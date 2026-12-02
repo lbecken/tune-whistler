@@ -68,7 +68,7 @@ The question was whether a trained model would beat signal processing for whistl
    computed locally in time (σ = 5 s) and unwrapped, so slow drift is followed without a jump of a
    semitone halfway through. It is shown to the user ("tuning +25¢").
 
-**Verified:** `STRESS=1 npx vitest run tests/stress.test.ts` synthesises 60 random melodies with
+**Verified:** `STRESS=1 npx vitest run tests/stress.test.ts --silent=false` synthesises 60 random melodies with
 vibrato up to ±45 cents, glides, scoops, breath noise, tuning offsets up to ±40 cents and drift.
 52/60 come out exactly right; the note error rate is 0.83%. The remaining errors are repeated notes
 separated by less than ~10 ms of silence, which no detector can hear as two notes.
@@ -94,7 +94,10 @@ separated by less than ~10 ms of silence, which no detector can hear as two note
   triplet feel. Triplets inside simple meters are not supported yet.
 - **Verified:** tempo within 3% for 72–140 qpm with ±12 ms jitter; complete audio → score runs for
   Ode to Joy (4/4), Happy Birthday (3/4 with pickup) and Frère Jacques (eighths) in
-  `tests/pipeline.test.ts`; and in the browser smoke test (D14).
+  `tests/pipeline.test.ts`; and in the browser smoke test (D14). In the accuracy survey (D4), 51 of
+  the 52 melodies whose notes were detected exactly also get exactly the right rhythm (counting
+  half/double tempo as right); 1.4% of onsets are misplaced overall, all in one melody where an
+  early error of one sixteenth carried through.
 
 ## D6. iOS audio details
 
