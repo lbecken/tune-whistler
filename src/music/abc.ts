@@ -56,7 +56,9 @@ export function toAbc(score: Score, options: AbcOptions = {}): AbcResult {
       const start = out.length;
       let token = '';
       if (e.kind === 'rest') {
-        token = e.wholeBar ? (score.meter.num === 4 && score.meter.den === 4 ? 'z16' : 'Z') : `z${abcLength(e.ticks)}`;
+        // A full-bar rest is written with its length: abcjs draws a one-bar `Z` as a
+        // multi-measure rest.
+        token = `z${abcLength(e.ticks)}`;
       } else {
         if (options.noteNames && e.first && e.spelling) token += `"_${noteName(e.spelling, options.noteNames, false)}"`;
         token += abcPitch(e.spelling!, e.accidental) + abcLength(e.ticks);

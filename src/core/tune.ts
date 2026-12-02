@@ -1,0 +1,152 @@
+// A saved tune: the recording's analysis plus the editable score.
+import type { FrameTrack } from '../dsp/pitch';
+import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../dsp/notes';
+import { transcribe } from '../music/quantize';
+import { type Meter, type Score } from '../music/score';
+import type { Settings } from './settings';
+
+export type StoredFrames = Omit<FrameTrack, 'length'>;
+
+export interface RhythmSettings {
+  grid: 3 | 6;
+  meter: Meter;
+  mode: 'free' | 'metronome';
+  /** Metronome mode: the click tempo. Free mode: a user-chosen tempo, if any. */
+  qpm?: number;
+  downbeatSec?: number;
+  /** null = automatic placement on the treble staff. */
+  octaveShift: number | null;
+}
+
+export interface TuneRecord {
+  id: string;
+  version: 1;
+  title: string;
+  createdAt: number;
+  updatedAt: number;
+  source: 'mic' | 'import';
+  durationSec: number;
+  sampleRate: number;
+  detection: {
+    notes: DetectedNote[];
+    tuningCents: number;
+    options: NoteDetectionOptions;
+  };
+  rhythm: RhythmSettings;
+  /** Octave shift that was applied when the score was made. */
+  appliedOctaveShift: number;
+  score: Score;
+  /** True after manual edits (re-transcribing would discard them). */
+  edited: boolean;
+}
+
+export function newId(): string {
+  const rand = crypto.getRandomValues(new Uint32Array(2));
+  return `${Date.now().toString(36)}-${rand[0].toString(36)}${rand[1].toString(36)}`;
+}
+
+export function defaultTitle(date = new Date()): string {
+  const day = date.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  const time = date.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' });
+  return `Tune · ${day}, ${time}`;
+}
+
+export function detectionOptions(settings: Settings): NoteDetectionOptions {
+  return { a4: settings.a4, sensitivity: settings.sensitivity, minNoteSec: 0.06, followDrift: true };
+}
+
+export function frameTrack(stored: StoredFrames): FrameTrack {
+  return { ...stored, length: stored.f0.length };
+}
+
+export interface NewTuneInput {
+  frames: FrameTrack;
+  durationSec: number;
+  sampleRate: number;
+  source: 'mic' | 'import';
+  title?: string;
+  metronome?: { qpm: number; meter: Meter };
+  downbeatSec?: number;
+}
+
+export function createTune(input: NewTuneInput, settings: Settings): TuneRecord {
+  const options = detectionOptions(settings);
+  const detection = detectNotes(input.frames, options);
+  const rhythm: RhythmSettings = {
+    grid: settings.grid,
+    meter: input.metronome?.meter ?? settings.meter,
+    mode: input.metronome && input.downbeatSec !== undefined ? 'metronome' : 'free',
+    qpm: input.metronome?.qpm,
+    downbeatSec: input.downbeatSec,
+    octaveShift: settings.autoOctave ? null : 0,
+  };
+  const { score, octaveShift } = transcribeWith(detection.notes, rhythm);
+  const now = Date.now();
+  return {
+    id: newId(),
+    version: 1,
+    title: input.title ?? defaultTitle(),
+    createdAt: now,
+    updatedAt: now,
+    source: input.source,
+    durationSec: input.durationSec,
+    sampleRate: input.sampleRate,
+    detection: { notes: detection.notes, tuningCents: detection.tuningCents, options },
+    rhythm,
+    appliedOctaveShift: octaveShift,
+    score,
+    edited: false,
+  };
+}
+
+function transcribeWith(notes: DetectedNote[], rhythm: RhythmSettings) {
+  return transcribe(notes, {
+    grid: rhythm.grid,
+    meter: rhythm.meter,
+    qpm: rhythm.qpm,
+    downbeatSec: rhythm.mode === 'metronome' ? rhythm.downbeatSec : undefined,
+    octaveShift: rhythm.octaveShift === null ? 'auto' : rhythm.octaveShift,
+  });
+}
+
+/** Re-runs the rhythm transcription with new settings (discards manual edits). */
+export function retranscribe(tune: TuneRecord, rhythm: Partial<RhythmSettings>, keepKey = false): TuneRecord {
+  const next: RhythmSettings = { ...tune.rhythm, ...rhythm };
+  const { score, octaveShift } = transcribeWith(tune.detection.notes, next);
+  return {
+    ...tune,
+    rhythm: next,
+    appliedOctaveShift: octaveShift,
+    score: keepKey ? { ...score, key: tune.score.key } : score,
+    edited: false,
+    updatedAt: Date.now(),
+  };
+}
+
+/** Re-runs note detection on the stored pitch track (e.g. with a different sensitivity). */
+export function redetect(tune: TuneRecord, frames: FrameTrack, options: NoteDetectionOptions): TuneRecord {
+  const detection = detectNotes(frames, options);
+  return retranscribe({ ...tune, detection: { notes: detection.notes, tuningCents: detection.tuningCents, options } }, {});
+}
+
+export function storedFrames(f: FrameTrack): StoredFrames {
+  return {
+    sampleRate: f.sampleRate,
+    hop: f.hop,
+    window: f.window,
+    f0: f.f0.slice(0, f.length),
+    clarity: f.clarity.slice(0, f.length),
+    db: f.db.slice(0, f.length),
+  };
+}
+
+/** A safe file name from a title. */
+export function fileName(title: string, ext: string): string {
+  const base = title
+    .normalize('NFKD')
+    .replace(/[^\w\s-]/g, '')
+    .trim()
+    .replace(/\s+/g, '-')
+    .slice(0, 60);
+  return `${base || 'tune'}.${ext}`;
+}

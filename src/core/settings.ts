@@ -1,0 +1,87 @@
+// User preferences, kept in localStorage and shared through a tiny external store.
+import { useSyncExternalStore } from 'react';
+import type { Meter } from '../music/score';
+import type { NoteNaming } from '../music/theory';
+
+export interface Settings {
+  /** Reference pitch of A4 in Hz. */
+  a4: number;
+  naming: NoteNaming;
+  /** Print note names under the staff. */
+  showNoteNames: boolean;
+  /** Note detection sensitivity, 0 … 1. */
+  sensitivity: number;
+  /** Rhythm grid in ticks: 3 = sixteenths, 6 = eighths. */
+  grid: 3 | 6;
+  meter: Meter;
+  /** Place the melody on the treble staff (whistles sound an octave or two higher). */
+  autoOctave: boolean;
+  /** Record with a click track. */
+  metronome: boolean;
+  metronomeQpm: number;
+  countInBars: number;
+  metronomeVolume: number;
+  playbackSpeed: number;
+  playMetronome: boolean;
+  /** Seen the first-run tips. */
+  onboarded: boolean;
+}
+
+export const DEFAULT_SETTINGS: Settings = {
+  a4: 440,
+  naming: 'letters',
+  showNoteNames: false,
+  sensitivity: 0.5,
+  grid: 3,
+  meter: { num: 4, den: 4 },
+  autoOctave: true,
+  metronome: false,
+  metronomeQpm: 90,
+  countInBars: 1,
+  metronomeVolume: 0.6,
+  playbackSpeed: 1,
+  playMetronome: false,
+  onboarded: false,
+};
+
+const KEY = 'tune-whistler.settings.v1';
+const listeners = new Set<() => void>();
+
+function load(): Settings {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (raw) return { ...DEFAULT_SETTINGS, ...(JSON.parse(raw) as Partial<Settings>) };
+  } catch {
+    // private mode or corrupt value: use defaults
+  }
+  return { ...DEFAULT_SETTINGS };
+}
+
+let current: Settings = typeof localStorage === 'undefined' ? { ...DEFAULT_SETTINGS } : load();
+
+export function getSettings(): Settings {
+  return current;
+}
+
+export function updateSettings(patch: Partial<Settings>): void {
+  current = { ...current, ...patch };
+  try {
+    localStorage.setItem(KEY, JSON.stringify(current));
+  } catch {
+    // storage full or unavailable: keep the in-memory value
+  }
+  for (const fn of listeners) fn();
+}
+
+export function resetSettings(): void {
+  updateSettings({ ...DEFAULT_SETTINGS, onboarded: true });
+}
+
+function subscribe(fn: () => void): () => void {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+}
+
+export function useSettings(): Settings {
+  return useSyncExternalStore(subscribe, getSettings, getSettings);
+}

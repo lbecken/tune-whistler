@@ -16,6 +16,7 @@
   },
   "dependencies": {
     "abcjs": "6.7.3",
+    "lucide-react": "1.78.0",
     "pitchy": "4.1.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -23,6 +24,7 @@
   },
   "devDependencies": {
     "@tonejs/midi": "2.0.28",
+    "@types/node": "22.19.1",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.0",

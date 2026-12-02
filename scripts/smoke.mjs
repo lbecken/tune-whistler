@@ -1,0 +1,176 @@
+// Browser smoke test: builds nothing itself; run `npm run fixture && npm run build` first.
+//
+// Serves dist/ with `vite preview`, opens it in headless Chromium at iPhone 11 size, feeds
+// fixtures/whistle.wav in as the microphone, records, and checks the transcription, editing,
+// playback, export and offline support. Screenshots go to test-results/.
+//
+//   node scripts/smoke.mjs [--shots] [--dark]
+import { spawn } from 'node:child_process';
+import { mkdirSync, readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { resolve } from 'node:path';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const root = resolve(import.meta.dirname, '..');
+const out = resolve(root, 'test-results');
+mkdirSync(out, { recursive: true });
+const shots = process.argv.includes('--shots');
+const dark = process.argv.includes('--dark');
+const port = 4179;
+const base = `http://localhost:${port}/`;
+
+function check(cond, msg) {
+  if (!cond) throw new Error(`FAILED: ${msg}`);
+  console.log(`ok - ${msg}`);
+}
+
+const server = spawn(process.execPath, [resolve(root, 'node_modules/vite/bin/vite.js'), 'preview', '--port', String(port), '--strictPort'], {
+  cwd: root,
+  stdio: ['ignore', 'pipe', 'pipe'],
+});
+process.on('exit', () => server.kill());
+for (let i = 0; ; i++) {
+  try {
+    if ((await fetch(base)).ok) break;
+  } catch {
+    // not up yet
+  }
+  if (i > 100) throw new Error('preview server did not start');
+  await new Promise((r) => setTimeout(r, 200));
+}
+
+const browser = await chromium.launch({
+  args: [
+    '--use-fake-ui-for-media-stream',
+    '--use-fake-device-for-media-stream',
+    `--use-file-for-fake-audio-capture=${resolve(root, 'fixtures/whistle.wav')}%noloop`,
+    '--autoplay-policy=no-user-gesture-required',
+  ],
+});
+const errors = [];
+try {
+  const context = await browser.newContext({
+    viewport: { width: 414, height: 896 },
+    deviceScaleFactor: shots ? 2 : 1,
+    isMobile: true,
+    hasTouch: true,
+    permissions: ['microphone'],
+    acceptDownloads: true,
+    colorScheme: dark ? 'dark' : 'light',
+  });
+  const page = await context.newPage();
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  page.on('pageerror', (e) => errors.push(String(e)));
+  const shot = (name) => page.screenshot({ path: resolve(out, `${name}${dark ? '-dark' : ''}.png`), fullPage: false });
+
+  await page.goto(base);
+  await page.waitForSelector('text=Whistle it. See it. Play it.');
+  if (shots) await shot('01-library-empty');
+  check(true, 'library loads');
+
+  await page.click('button[aria-label="Record a new tune"]');
+  await page.waitForSelector('text=Tips for a clean transcription');
+  if (shots) await shot('02-record-idle');
+
+  await page.click('button[aria-label="Start recording"]');
+  await page.waitForSelector('button[aria-label="Stop recording"]', { timeout: 10000 });
+  check(true, 'recording starts with the (fake) microphone');
+  await page.waitForTimeout(9000);
+  if (shots) await shot('03-recording');
+  await page.waitForTimeout(10500);
+  await page.click('button[aria-label="Stop recording"]');
+  await page.waitForURL(/#\/tune\//, { timeout: 20000 });
+  await page.waitForSelector('.score-host svg', { timeout: 10000 });
+  await page.waitForTimeout(500);
+  check(true, 'stopping opens the editor with a rendered staff');
+
+  const chips = await page.$$eval('.info-row .chip', (els) => els.map((e) => e.textContent.trim()));
+  console.log('   info:', chips.join(' | '));
+  check(chips[0] === 'G major', `key detected as G major (${chips[0]})`);
+  const notesChip = chips.find((c) => c.endsWith('notes'));
+  check(notesChip === '30 notes', `30 notes detected (${notesChip})`);
+  const tempo = Number(chips.find((c) => c.includes('='))?.split('=')[1]);
+  check(Math.abs(tempo - 120) <= 4, `tempo about 120 (${tempo})`);
+  const tuning = chips.find((c) => c.includes('tuning'));
+  check(/\+2\d¢/.test(tuning ?? ''), `tuning offset about +25 cents (${tuning})`);
+  if (shots) await shot('04-editor');
+
+  const noteCount = await page.$$eval('.score-host .abcjs-note', (els) => els.length);
+  check(noteCount >= 30, `staff shows the notes (${noteCount} note heads)`);
+
+  // Select a note and edit it.
+  await page.locator('.score-host .abcjs-note').nth(2).click({ force: true });
+  await page.waitForSelector('.note-tools');
+  const before = await page.$eval('.note-tools .label b', (e) => e.textContent);
+  await page.click('button[aria-label="Higher"]');
+  const after = await page.$eval('.note-tools .label b', (e) => e.textContent);
+  check(before !== after, `editing a note changes it (${before} → ${after})`);
+  if (shots) await shot('05-note-selected');
+  await page.click('button[aria-label="Undo"]');
+  const undone = await page.$eval('.note-tools .label b', (e) => e.textContent);
+  check(undone === before, 'undo restores the note');
+  await page.click('button[aria-label="Done editing"]');
+
+  // Piano playback highlights notes.
+  await page.click('button[aria-label="Play"]');
+  await page.waitForSelector('.score-host .tw-playing', { timeout: 15000 });
+  check(true, 'piano playback runs and highlights the playing note');
+  await page.waitForTimeout(800);
+  if (shots) await shot('06-playing');
+  await page.click('button[aria-label="Stop"]');
+
+  // Export MIDI.
+  await page.click('button[aria-label="Export"]');
+  await page.waitForSelector('text=MIDI file');
+  await page.waitForTimeout(400);
+  if (shots) await shot('07-export');
+  const [download] = await Promise.all([page.waitForEvent('download'), page.click('text=MIDI file')]);
+  const path = await download.path();
+  const bytes = readFileSync(path);
+  check(bytes.subarray(0, 4).toString() === 'MThd', `MIDI export (${download.suggestedFilename()}, ${bytes.length} bytes)`);
+  const [xml] = await Promise.all([page.waitForEvent('download'), page.click('text=MusicXML')]);
+  check(readFileSync(await xml.path(), 'utf8').includes('<score-partwise'), 'MusicXML export');
+  await page.click('.sheet button[aria-label="Close"]');
+
+  // Tune settings sheet.
+  await page.click('.info-row .chip >> nth=0');
+  await page.waitForSelector('text=Key and pitch');
+  await page.waitForTimeout(400);
+  if (shots) await shot('08-tune-sheet');
+  await page.click('.sheet button[aria-label="Close"]');
+
+  // Pitch view.
+  await page.click('role=tab[name="Pitch"]');
+  await page.waitForSelector('.pitch-view canvas');
+  await page.waitForTimeout(300);
+  if (shots) await shot('09-pitch');
+
+  // Library lists the tune; reload keeps it (IndexedDB).
+  await page.click('button[aria-label="Back to library"]');
+  await page.waitForSelector('.tune-item');
+  await page.reload();
+  await page.waitForSelector('.tune-item');
+  check(true, 'the tune is saved and listed after a reload');
+  if (shots) await shot('10-library');
+
+  await page.click('button[aria-label="Settings"]');
+  await page.waitForSelector('text=Sheet music');
+  if (shots) await shot('11-settings');
+
+  // Offline: the service worker serves the app.
+  await page.goto(base);
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.waitForTimeout(1500);
+  await context.setOffline(true);
+  await page.reload();
+  await page.waitForSelector('.tune-item', { timeout: 10000 });
+  check(true, 'works offline after the first visit');
+  await context.setOffline(false);
+
+  const relevant = errors.filter((e) => !/favicon/i.test(e));
+  check(relevant.length === 0, `no console errors${relevant.length ? ':\n' + relevant.join('\n') : ''}`);
+  console.log('\nAll smoke checks passed.');
+} finally {
+  await browser.close();
+  server.kill();
+}

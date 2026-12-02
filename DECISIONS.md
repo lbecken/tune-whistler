@@ -1,0 +1,191 @@
+# Decisions
+
+Each significant choice, the alternatives, and why. "Verified" means it was run and measured;
+everything else is a reasoned choice still to be confirmed on a real iPhone.
+
+## D1. A web app (PWA) on GitHub Pages, not a native app
+
+- **Chosen:** TypeScript + React + Vite, deployed to GitHub Pages like the owner's karaoke and
+  jigsaw apps, installable with Share → Add to Home Screen and usable offline.
+- **Considered:** native Swift (AVAudioEngine) or a Capacitor wrapper. Native audio would be
+  slightly lower latency, but needs Xcode, a developer account and App Store review.
+- **Why web works on an iPhone 11:** current Safari on iOS has everything this app needs:
+  `getUserMedia` (also in Home Screen apps), AudioWorklet (Safari 14.5+), Web Audio, IndexedDB with
+  Blobs, service workers, the Web Share API with files (iOS 15+), the Screen Wake Lock API and
+  `navigator.audioSession` (Safari 16.4+). The A13 chip runs the pitch analysis at well under 1% CPU.
+
+## D2. Toolchain versions (pinned exactly)
+
+Same versions as the karaoke app: Vite 8.4.0, TypeScript 7.0.2, Vitest 5.1.2, React 19.3.1.
+Libraries: abcjs 6.7.3 (sheet music), Tone.js 15.1.22 (the current stable `latest` tag; 15.5.x is
+the `next` prerelease line), pitchy 4.1.0 (autocorrelation), lucide-react 1.78.0 (icons).
+@tonejs/midi 2.0.28 is a dev dependency, used only by the tests to read our MIDI files back.
+
+## D3. Pitch detection: classic DSP (McLeod Pitch Method), not a neural model or an "SLM"
+
+The question was whether a trained model would beat signal processing for whistling on a phone.
+
+- **What whistling looks like:** almost a pure sine wave, roughly 500 Hz–4 kHz, with very weak
+  harmonics and some breath noise. That is the easiest possible input for autocorrelation
+  methods: there is no missing fundamental, so octave errors (the main weakness of YIN/MPM on
+  voices and instruments) hardly occur.
+- **CREPE** (CNN, the best-known neural pitch tracker): its 360 output bins cover C1–B7, i.e.
+  32.7 Hz–1975.5 Hz. Whistles regularly go above 2 kHz, which CREPE cannot represent at all. It also
+  costs megabytes of weights and continuous GPU/CPU work on the phone. Published comparisons show
+  its advantage over YIN depends on the dataset; on clean monophonic signals the classic methods
+  are already near perfect.
+- **SPICE / Basic Pitch** (Spotify, note transcription): useful for polyphonic or noisy music,
+  but Basic Pitch runs offline on whole files via TensorFlow.js (extra runtime + model), and
+  neither is tuned for whistling. A transcription model also hides the per-frame pitch we want to
+  show live while the user whistles.
+- **Small language models** work on text tokens, not audio; they do not estimate pitch. (Audio
+  language models exist, but they are far too large for a phone browser and still not as precise
+  as DSP for pitch.)
+- **Chosen:** the McLeod Pitch Method (MPM; the algorithm behind the Tartini tuner), using the
+  FFT autocorrelation from the `pitchy` library and our own peak picking. We restrict the lag
+  search to 70 Hz–5 kHz and to at most half the window, which avoids the unreliable long-lag
+  peaks that make plain MPM report false pitches on noise. Window ≈ 40 ms (2048 samples at
+  48 kHz), hop 10 ms. Humming and singing work too.
+- **Verified** (`tests/pitch.test.ts`): within 3 cents from 110 Hz to 4.2 kHz at 44.1 and 48 kHz;
+  noise gives low clarity; a strong second harmonic causes no octave error.
+
+## D4. From pitch frames to notes
+
+`src/dsp/notes.ts`:
+
+1. **Voicing** – loud enough (an adaptive threshold between the recording's own noise floor and
+   its loud periodic frames) and periodic enough (MPM clarity, with hysteresis).
+2. **Level on a short window.** The loudness used for gaps and dips is measured over 10 ms at the
+   frame centre, not over the 40 ms pitch window, which would hide the 20–50 ms gaps between
+   re-articulated notes.
+3. **Note changes** – a voiced stretch is split where the pitch leaves the running note pitch by
+   more than 0.6 semitone for 30 ms (vibrato stays inside), where the level dips sharply (repeated
+   notes tongued without a full silence), and where a segment's two halves sit clearly apart
+   (catches semitone steps blurred by vibrato and glides).
+4. **Glides and scoops** – segments under 60 ms, and short segments whose middle keeps moving,
+   are transitions; their time goes to the neighbouring notes.
+5. **Tuning** – the whistler's offset from the A440 grid is a duration-weighted circular mean,
+   computed locally in time (σ = 5 s) and unwrapped, so slow drift is followed without a jump of a
+   semitone halfway through. It is shown to the user ("tuning +25¢").
+
+**Verified:** `STRESS=1 npx vitest run tests/stress.test.ts` synthesises 60 random melodies with
+vibrato up to ±45 cents, glides, scoops, breath noise, tuning offsets up to ±40 cents and drift.
+52/60 come out exactly right; the note error rate is 0.83%. The remaining errors are repeated notes
+separated by less than ~10 ms of silence, which no detector can hear as two notes.
+**To confirm:** thresholds on real whistling on an iPhone.
+
+## D5. Rhythm: tempo search with drift tracking, pickup detection, metronome mode
+
+`src/music/quantize.ts`:
+
+- **Free tempo:** every tempo from 40 to 240 quarter notes per minute (1% steps, then refined) is
+  scored by quantizing the note-to-note intervals one after another with a slowly adapting beat
+  length (so natural rushing and dragging is followed), plus small preferences for common note
+  values and for tempos near 100. Halving/doubling ambiguity is inherent; the user can halve or
+  double note values in the Tune sheet.
+- **Barlines:** the position of the first note in its bar (the pickup) is chosen so that long
+  notes and the last note fall on strong beats (finds Happy Birthday's anacrusis).
+- **Rests** are written only for clear silences (at least ~1.6 sixteenths and 35% of the interval);
+  otherwise notes are legato to the next note, as people write melodies.
+- **Metronome mode:** tempo and downbeat come from the click track. The singer's constant
+  lead/lag (and audio latency) is removed as a circular mean before rounding; notes during the
+  count-in become a pickup.
+- **Grid:** 16th notes by default, 8th notes optional. Compound meters (6/8, 9/8, 12/8) cover
+  triplet feel. Triplets inside simple meters are not supported yet.
+- **Verified:** tempo within 3% for 72–140 qpm with ±12 ms jitter; complete audio → score runs for
+  Ode to Joy (4/4), Happy Birthday (3/4 with pickup) and Frère Jacques (eighths) in
+  `tests/pipeline.test.ts`; and in the browser smoke test (D14).
+
+## D6. iOS audio details
+
+- **No voice processing:** `echoCancellation`, `noiseSuppression` and `autoGainControl` are off.
+  Noise suppression treats a steady whistle as noise and removes it.
+- **AudioContext in the gesture:** the recording context is created and resumed synchronously in
+  the tap handler, before `getUserMedia` is awaited (iOS only starts audio from a gesture).
+- **Audio session:** `navigator.audioSession.type = 'play-and-record'` while recording, then
+  `'playback'` after the microphone is released. Without this, iOS keeps the quiet voice-call
+  route after recording (WebKit bugs 218012, 236219) and the ring/silent switch mutes playback.
+  The microphone tracks are stopped and the recording context closed as soon as recording ends.
+- **Worklet routed to the destination** through a silent gain node: Safari does not run audio
+  nodes that are not connected to the output.
+- **Metronome click is a filtered noise burst**, not a beep, so the pitch tracker does not take
+  the click picked up by the microphone for a whistled note.
+- **Screen wake lock** while recording.
+- **To confirm on the device:** playback volume after recording; behaviour with AirPods
+  (Bluetooth adds ~150–250 ms output latency, which metronome mode partly compensates).
+
+## D7. Exports: our own MIDI writer, MusicXML, ABC
+
+- **MIDI:** format 1 (tempo/meter/key conductor track + melody track, piano program), written by
+  `src/music/midi.ts`. @tonejs/midi's encoder writes key signatures with the wrong offset (C major
+  becomes "14 sharps"), so we only use it in tests to read our files back. A pickup is placed at the
+  end of an empty first bar so DAW bar numbers line up.
+- **MusicXML 4.0** for notation programs (MuseScore, Sibelius, Finale, Dorico), with ties, beams,
+  accidentals and an implicit pickup measure.
+- **ABC** (plain text, popular for folk tunes) and the **original recording** as WAV.
+- On iPhone, files go through the share sheet (Save to Files, AirDrop, GarageBand…); elsewhere
+  they download. Print / Save as PDF prints only the score.
+
+## D8. Playback: Tone.js Sampler with the Salamander Grand Piano, self-hosted
+
+- 29 MP3 samples (every minor third, C1–C8; 1.9 MB) from the Salamander Grand Piano by Alexander
+  Holm (CC BY 3.0), as published by the Tone.js project, are served from this site so playback
+  works offline and does not depend on another host.
+- Tone.js handles sample re-pitching, release tails and sample-accurate scheduling (Transport +
+  Draw for the note highlight). It is loaded lazily, so the library screen starts fast and no
+  AudioContext exists before the user taps.
+- Speeds 0.5×–1.25×, loop, metronome, "play from the selected note", and the original recording
+  with the same note highlighting.
+
+## D9. Offline support with our own service worker
+
+`vite.config.ts` writes `sw.js` at build time with the list of every built file (app, samples,
+icons). Navigation is network-first (new versions arrive on the next visit), everything else is
+cache-first. The cache name changes with the file list, and old caches are deleted.
+**Verified** offline reload in the smoke test.
+
+## D10. Storage in IndexedDB
+
+Three stores: `tunes` (title, detected notes, score; small, so the library list loads fast),
+`frames` (the pitch track, for the Pitch view and re-detection) and `audio` (the recording as
+16-bit mono WAV at the device rate, about 5.5 MB per minute at 48 kHz). Recordings are capped at
+5 minutes. `navigator.storage.persist()` is requested on the first save. Nothing is uploaded.
+
+## D11. Sheet music with abcjs, with our own engraving rules
+
+- **Considered:** VexFlow (needs manual layout, line breaking and beaming), OpenSheetMusicDisplay
+  (MusicXML renderer, much larger).
+- **Chosen:** abcjs renders, wraps lines to the phone width, and reports taps on notes. The
+  musical decisions are ours (`src/music/engrave.ts`): splitting at barlines and beats, keeping the
+  middle of a 4/4 bar visible, ties, rests that do not span beats, accidentals per bar (a tied note
+  across a barline does not repeat its accidental), beaming by beat, and pitch spelling from the key
+  on the line of fifths. The same engraving feeds MusicXML, so both always agree.
+- Key detection: Krumhansl–Schmuckler profiles on a duration-weighted pitch-class histogram, plus
+  a bonus for the key whose tonic is a held final note.
+
+## D12. Octave placement
+
+Whistles sound one to two octaves above where melodies are usually written. By default the
+melody is moved by whole octaves so its median note sits near the middle of the treble staff
+(the Tune sheet says "written 1 octave lower than whistled"). Settings → "Fit melody to the treble
+staff" turns this off. The Pitch view always shows the pitch as whistled.
+
+## D13. Work on `main` without pull requests
+
+The owner asked for commits to go straight to `main`. `deploy-pages.yml` tests, builds and deploys
+every push to `main`; `ci.yml` tests other branches.
+
+## D14. Testing
+
+- Unit tests (Vitest, Node): pitch accuracy, note detection on synthetic whistles
+  (`scripts/whistle-synth.mjs` models vibrato, scoops, glides, breath noise, tuning offset and
+  drift), tempo and rhythm, key finding and spelling, engraving, ABC/MusicXML/MIDI output, WAV.
+- Browser smoke test (`npm run smoke`): headless Chromium at iPhone 11 size with a synthetic
+  whistle WAV as the fake microphone: record → transcription (key, tempo, notes, tuning) → edit →
+  undo → piano playback → MIDI and MusicXML export → reload → offline.
+
+## Not yet / ideas
+
+- Real-device tuning of thresholds with recordings of the owner's whistling.
+- Triplets in simple meters and swing; tempo changes within a tune.
+- Choice of playback instrument; chord suggestions; MIDI import.
