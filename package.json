@@ -1,0 +1,33 @@
+{
+  "name": "tune-whistler",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "fixture": "node scripts/make-whistle.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "dependencies": {
+    "abcjs": "6.7.3",
+    "pitchy": "4.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tone": "15.1.22"
+  },
+  "devDependencies": {
+    "@tonejs/midi": "2.0.28",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}
