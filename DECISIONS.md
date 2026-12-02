@@ -114,6 +114,15 @@ separated by less than ~10 ms of silence, which no detector can hear as two note
 - **Metronome click is a filtered noise burst**, not a beep, so the pitch tracker does not take
   the click picked up by the microphone for a whistled note.
 - **Screen wake lock** while recording.
+- **Interruptions:** a phone call, Siri, switching apps or the screen locking takes the microphone
+  away on iOS. The recorder watches the context state, page visibility and the microphone track,
+  and stops and saves what was recorded so far instead of freezing. (The wake lock is ignored in
+  Home Screen apps before iOS 18.4, WebKit bug 254545, so a long take can be cut by Auto-Lock.)
+- **First tap:** Tone.js is preloaded shortly after start, so the Play tap can resume audio
+  synchronously inside the gesture; if it still cannot, the app says "tap play again" instead of
+  hanging.
+- **Taps vs. scrolls:** abcjs selects a note on touchend even after a scroll, so the score view
+  ignores note taps whose finger moved more than 10 px, and duplicate taps within 500 ms.
 - **To confirm on the device:** playback volume after recording; behaviour with AirPods
   (Bluetooth adds ~150–250 ms output latency, which metronome mode partly compensates).
 
@@ -143,8 +152,15 @@ separated by less than ~10 ms of silence, which no detector can hear as two note
 ## D9. Offline support with our own service worker
 
 `vite.config.ts` writes `sw.js` at build time with the list of every built file (app, samples,
-icons). Navigation is network-first (new versions arrive on the next visit), everything else is
-cache-first. The cache name changes with the file list, and old caches are deleted.
+icons). Navigation is network-first with a 3 s fallback to the cache (a weak signal must not leave
+the Home Screen app blank); everything else is cache-first. The cache name is a hash of every
+file's contents, so any change produces a new worker and cache.
+
+Updates do not take over an open page: iOS keeps Home Screen apps alive for days, and a worker
+that activated itself would delete the cache holding the code chunks the open page still needs
+(a blank screen when it lazy-loads the editor). Instead the new worker waits, the library shows
+"A new version is ready → Update", and only then does it activate and reload. An error boundary
+reloads once if a code chunk still fails to load.
 **Verified** offline reload in the smoke test.
 
 ## D10. Storage in IndexedDB

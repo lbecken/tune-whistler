@@ -54,10 +54,20 @@ export class Recorder {
   private nextClick = 0;
   private clickIndex = 0;
   private onLimit: (() => void) | null = null;
+  private onInterrupt: (() => void) | null = null;
+  private interruptCleanup: (() => void) | null = null;
 
   /** Called once the recording reaches MAX_RECORDING_SEC. */
   set onMaxLength(cb: (() => void) | null) {
     this.onLimit = cb;
+  }
+
+  /**
+   * Called when iOS takes the microphone or audio away: screen lock, a phone call, Siri, or
+   * switching apps. The caller should stop and keep what was recorded so far.
+   */
+  set onInterrupted(cb: (() => void) | null) {
+    this.onInterrupt = cb;
   }
 
   static supported(): boolean {
@@ -107,6 +117,7 @@ export class Recorder {
         if (this.analyzer.durationSec >= MAX_RECORDING_SEC) this.onLimit?.();
       };
       if (metronome) this.startMetronome(metronome);
+      this.watchInterruptions(ctx, this.stream);
       this.releaseWake = await keepAwake();
     } catch (e) {
       await this.teardown();
@@ -183,6 +194,29 @@ export class Recorder {
     await this.teardown();
   }
 
+  private watchInterruptions(ctx: AudioContext, stream: MediaStream): void {
+    let fired = false;
+    const fire = () => {
+      if (fired || !this.analyzer) return;
+      fired = true;
+      this.onInterrupt?.();
+    };
+    const onState = () => {
+      // iOS reports 'interrupted' (or 'suspended') when a call, Siri or the lock screen takes over.
+      if ((ctx.state as string) !== 'running') fire();
+    };
+    const onVisibility = () => document.visibilityState === 'hidden' && fire();
+    ctx.addEventListener('statechange', onState);
+    document.addEventListener('visibilitychange', onVisibility);
+    const tracks = stream.getAudioTracks();
+    tracks.forEach((t) => t.addEventListener('ended', fire));
+    this.interruptCleanup = () => {
+      ctx.removeEventListener('statechange', onState);
+      document.removeEventListener('visibilitychange', onVisibility);
+      tracks.forEach((t) => t.removeEventListener('ended', fire));
+    };
+  }
+
   private beatSec(m: MetronomeOptions): number {
     return (60 / m.qpm) * (beatTicks(m.meter) / TPQ);
   }
@@ -214,6 +248,8 @@ export class Recorder {
   }
 
   private async teardown(): Promise<void> {
+    this.interruptCleanup?.();
+    this.interruptCleanup = null;
     window.clearInterval(this.clickTimer);
     this.clickTimer = 0;
     this.releaseWake?.();

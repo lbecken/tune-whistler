@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Mic, Settings, Upload } from 'lucide-react';
 import { navigate } from '../router';
+import { applyUpdate, useUpdateReady } from '../update';
 import { toast } from '../components/Toast';
 import { addTune, listTunes } from '../../core/db';
 import { createTune, storedFrames, type TuneRecord } from '../../core/tune';
@@ -47,6 +48,7 @@ function Thumb({ tune }: { tune: TuneRecord }) {
 
 export function Library() {
   const settings = useSettings();
+  const updateReady = useUpdateReady();
   const [tunes, setTunes] = useState<TuneRecord[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [importing, setImporting] = useState<number | null>(null);
@@ -115,6 +117,14 @@ export function Library() {
           />
         </section>
 
+        {updateReady && (
+          <div className="banner info row" role="status">
+            <span className="spacer">A new version of Tune Whistler is ready.</span>
+            <button className="btn small primary" onClick={applyUpdate}>
+              Update
+            </button>
+          </div>
+        )}
         {error && <div className="banner err">{error}</div>}
 
         {tunes && tunes.length > 0 && <div className="section-title">Your tunes</div>}

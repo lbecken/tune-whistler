@@ -11,12 +11,33 @@ let Tone: typeof ToneNS | null = null;
 let toneLoading: Promise<typeof ToneNS> | null = null;
 function loadTone(): Promise<typeof ToneNS> {
   if (!toneLoading) {
-    toneLoading = import('tone').then((m) => {
-      Tone = m;
-      return m;
-    });
+    toneLoading = import('tone')
+      .then((m) => {
+        Tone = m;
+        return m;
+      })
+      .catch((e: unknown) => {
+        toneLoading = null; // allow a retry
+        throw e;
+      });
   }
   return toneLoading;
+}
+
+/**
+ * Loads Tone.js ahead of the first tap. iOS only starts audio from inside a tap handler, and
+ * `unlock()` can resume synchronously only if Tone is already loaded.
+ */
+export function preloadAudioEngine(): void {
+  void loadTone().catch(() => {});
+}
+
+/** iOS would not start audio (the first tap came before the audio engine was ready). */
+export class AudioLockedError extends Error {
+  constructor() {
+    super('Tap again to start the sound.');
+    this.name = 'AudioLockedError';
+  }
 }
 
 const SAMPLE_URLS: Record<string, string> = (() => {
@@ -110,14 +131,13 @@ class PianoPlayer {
   /** Must run inside a tap handler the first time (iOS unlocks audio only from a gesture). */
   async unlock(): Promise<void> {
     setAudioSession('playback');
-    // Inside a tap, resume the context synchronously when Tone is already loaded (iOS needs
-    // the resume call to happen in the gesture, not after an await).
-    if (Tone) {
-      if (Tone.getContext().state !== 'running') await Tone.start();
-      return;
-    }
-    const T = await loadTone();
-    if (T.getContext().state !== 'running') await T.start();
+    // When Tone is loaded, `T.start()` (and the context's resume) runs synchronously inside the
+    // tap. Otherwise it runs after an await, outside the gesture, and iOS keeps it pending until
+    // the next tap: do not wait for that forever.
+    const T = Tone ?? (await loadTone());
+    if (T.getContext().state === 'running') return;
+    await Promise.race([T.start(), new Promise((r) => setTimeout(r, 1200))]);
+    if (T.getContext().state !== 'running') throw new AudioLockedError();
   }
 
   async previewNote(midi: number, seconds = 0.5): Promise<void> {

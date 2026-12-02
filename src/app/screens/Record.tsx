@@ -55,6 +55,8 @@ export function Record() {
     const rec = new Recorder();
     recorderRef.current = rec;
     rec.onMaxLength = () => stopRef.current();
+    // Screen lock, a call or switching apps ends the recording; keep what was whistled so far.
+    rec.onInterrupted = () => stopRef.current();
     setPhase('starting');
     try {
       await rec.start(

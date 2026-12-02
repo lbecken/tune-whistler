@@ -7,7 +7,7 @@ import { SettingsScreen } from './screens/Settings';
 // The editor pulls in abcjs (sheet music); load it only when a tune is opened.
 const TuneEditor = lazy(() => import('./screens/TuneEditor').then((m) => ({ default: m.TuneEditor })));
 import { ToastHost } from './components/Toast';
-import { player } from '../audio/player';
+import { player, preloadAudioEngine } from '../audio/player';
 
 export function App() {
   const route = useRoute();
@@ -16,6 +16,10 @@ export function App() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [route.name]);
+  useEffect(() => {
+    const t = window.setTimeout(preloadAudioEngine, 1200);
+    return () => window.clearTimeout(t);
+  }, []);
   return (
     <>
       {route.name === 'library' && <Library />}

@@ -28,6 +28,10 @@ export function ScoreView({ score, noteNames, selectedId, playingId, uncertain, 
   const onSelectRef = useRef(onSelect);
   onSelectRef.current = onSelect;
   const clickedRef = useRef(false);
+  // abcjs selects on touchend without checking whether the finger moved, so a scroll that
+  // starts on the staff would select (and play) a note. Track the gesture ourselves.
+  const touchRef = useRef<{ x: number; y: number; moved: boolean } | null>(null);
+  const lastPickRef = useRef<{ id: number | null; at: number }>({ id: null, at: 0 });
 
   const { abc, map } = useMemo(() => toAbc(score, { noteNames, showTempo: true }), [score, noteNames]);
 
@@ -67,9 +71,15 @@ export function ScoreView({ score, noteNames, selectedId, playingId, uncertain, 
       format: { titlefont: '"-apple-system", system-ui 17', tempofont: '"-apple-system", system-ui 12', annotationfont: '"-apple-system", system-ui 11' },
       clickListener: (abcelem) => {
         clickedRef.current = true;
+        if (touchRef.current?.moved) return;
         const pos = (abcelem as unknown as { startChar?: number }).startChar ?? -1;
         const hit = map.find((m) => pos >= m.start && pos < m.end);
-        onSelectRef.current(hit ? hit.noteId : null);
+        const id = hit ? hit.noteId : null;
+        // iOS may follow a touch with emulated mouse events: one tap, one selection.
+        const now = performance.now();
+        if (id === lastPickRef.current.id && now - lastPickRef.current.at < 500) return;
+        lastPickRef.current = { id, at: now };
+        onSelectRef.current(id);
       },
     });
     // Map note ids to their SVG elements (a tied note has several).
@@ -119,6 +129,15 @@ export function ScoreView({ score, noteNames, selectedId, playingId, uncertain, 
   return (
     <div
       className="paper"
+      onTouchStart={(e) => {
+        const t = e.touches[0];
+        touchRef.current = { x: t.clientX, y: t.clientY, moved: false };
+      }}
+      onTouchMove={(e) => {
+        const t = e.touches[0];
+        const s = touchRef.current;
+        if (s && Math.hypot(t.clientX - s.x, t.clientY - s.y) > 10) s.moved = true;
+      }}
       onClick={() => {
         // Taps outside any note clear the selection.
         if (!clickedRef.current) onSelectRef.current(null);

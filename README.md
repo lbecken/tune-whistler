@@ -7,7 +7,9 @@ Whistle a melody into your phone and get it back as **sheet music**, a **piano p
 
 Everything runs on your device: pitch detection, notation and the piano. Recordings never leave
 the phone, and after the first visit the app works offline. On iPhone, open it in Safari and use
-**Share → Add to Home Screen** for a full-screen app.
+**Share → Add to Home Screen** for a full-screen app. Do this to keep your tunes: Safari may clear
+the storage of websites you have not visited for a few weeks, but not of Home Screen apps. Export
+anything you want to keep long term.
 
 ## What it does
 

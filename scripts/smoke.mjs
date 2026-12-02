@@ -157,6 +157,18 @@ try {
   await page.waitForSelector('text=Sheet music');
   if (shots) await shot('11-settings');
 
+  // An interruption (app sent to the background, screen locked) stops and keeps the recording.
+  await page.goto(`${base}#/record`);
+  await page.click('button[aria-label="Start recording"]');
+  await page.waitForSelector('button[aria-label="Stop recording"]', { timeout: 10000 });
+  await page.waitForTimeout(2500);
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { value: 'hidden', configurable: true });
+    document.dispatchEvent(new Event('visibilitychange'));
+  });
+  await page.waitForSelector('button[aria-label="Stop recording"]', { state: 'detached', timeout: 8000 });
+  check(true, 'going to the background stops the recording instead of freezing');
+
   // Offline: the service worker serves the app.
   await page.goto(base);
   await page.evaluate(() => navigator.serviceWorker.ready);

@@ -8,7 +8,7 @@ import { PitchRoll } from '../components/PitchView';
 import { ExportSheet, TuneSettingsSheet } from '../components/TuneSheets';
 import { Sheet } from '../components/Sheet';
 import { toast } from '../components/Toast';
-import { player } from '../../audio/player';
+import { AudioLockedError, player } from '../../audio/player';
 import { decodeWav } from '../../audio/wav';
 import { deleteTune, getAudio, getFrames } from '../../core/db';
 import { frameTrack } from '../../core/tune';
@@ -132,8 +132,8 @@ export function TuneEditor({ id }: { id: string }) {
             onEnd: () => setPlayingId(null),
           });
         }
-      } catch {
-        toast('Playback failed. Tap play again.');
+      } catch (e) {
+        toast(e instanceof AudioLockedError ? 'Tap play again to start the sound.' : 'Playback failed. Tap play again.');
       }
     },
     [tune, source, selNote, settings.playbackSpeed, settings.playMetronome, loop, loadAudio, stop],
@@ -150,7 +150,7 @@ export function TuneEditor({ id }: { id: string }) {
         case 'octave-up': {
           const d = { down: -1, up: 1, 'octave-down': -12, 'octave-up': 12 }[a];
           editor.edit((s) => transposeNote(s, idn, d));
-          void player.previewNote(Math.max(21, Math.min(108, selNote.midi + d)), 0.35);
+          player.previewNote(Math.max(21, Math.min(108, selNote.midi + d)), 0.35).catch(() => {});
           break;
         }
         case 'earlier':
@@ -187,7 +187,7 @@ export function TuneEditor({ id }: { id: string }) {
           if (selIndex < notes.length - 1) setSelected(notes[selIndex + 1].id);
           break;
         case 'preview':
-          void player.previewNote(selNote.midi);
+          player.previewNote(selNote.midi).catch(() => toast('Tap again to hear the note.'));
           break;
         case 'close':
           setSelected(null);
@@ -340,7 +340,7 @@ export function TuneEditor({ id }: { id: string }) {
               onSelect={(nid) => {
                 setSelected(nid);
                 const n = notes.find((x) => x.id === nid);
-                if (n && !player.playing) void player.previewNote(n.midi, 0.35);
+                if (n && !player.playing) player.previewNote(n.midi, 0.35).catch(() => {});
               }}
             />
             {score.notes.length > 0 && (
