@@ -38,6 +38,40 @@ export interface TuneRecord {
   score: Score;
   /** True after manual edits (re-transcribing would discard them). */
   edited: boolean;
+  /** What the microphone actually delivered (recordings only; tunes from before D15 lack it). */
+  capture?: CaptureInfo;
+  /** Set when the owner exports the tune as a benchmark clip (D15). */
+  benchmark?: BenchmarkLabel;
+}
+
+/**
+ * The audio setup at record time. iOS may ignore the constraints we ask for (sample rate, voice
+ * processing), so the benchmark records what the track reports. JSON-serialisable; the device
+ * identifiers (deviceId, groupId) are removed because clips may end up in a public repository.
+ */
+export interface CaptureInfo {
+  trackSettings: Record<string, unknown>;
+  trackCapabilities?: Record<string, unknown>;
+  trackLabel: string;
+  requested: MediaTrackConstraints;
+  contextSampleRate: number;
+  baseLatency?: number;
+  outputLatency?: number;
+  audioSessionType?: string;
+  /** The metronome click was playing. */
+  metronome: boolean;
+  userAgent: string;
+  /** Running as a Home Screen app. */
+  standalone: boolean;
+  recordedAt: string;
+}
+
+export interface BenchmarkLabel {
+  inputType: 'whistle' | 'hum' | 'sing';
+  /** The owner confirms the score in the bundle is the correct transcription. */
+  verified: boolean;
+  /** Free text: tune name, room, anything unusual. */
+  notes: string;
 }
 
 export function newId(): string {
@@ -67,6 +101,7 @@ export interface NewTuneInput {
   title?: string;
   metronome?: { qpm: number; meter: Meter };
   downbeatSec?: number;
+  capture?: CaptureInfo;
 }
 
 export function createTune(input: NewTuneInput, settings: Settings): TuneRecord {
@@ -96,6 +131,7 @@ export function createTune(input: NewTuneInput, settings: Settings): TuneRecord 
     appliedOctaveShift: octaveShift,
     score,
     edited: false,
+    ...(input.capture ? { capture: input.capture } : {}),
   };
 }
 
@@ -140,13 +176,18 @@ export function storedFrames(f: FrameTrack): StoredFrames {
   };
 }
 
-/** A safe file name from a title. */
-export function fileName(title: string, ext: string): string {
+/** A title reduced to letters, digits, '-' and '_', for file and folder names. */
+export function safeName(title: string): string {
   const base = title
     .normalize('NFKD')
     .replace(/[^\w\s-]/g, '')
     .trim()
     .replace(/\s+/g, '-')
     .slice(0, 60);
-  return `${base || 'tune'}.${ext}`;
+  return base || 'tune';
+}
+
+/** A safe file name from a title. */
+export function fileName(title: string, ext: string): string {
+  return `${safeName(title)}.${ext}`;
 }

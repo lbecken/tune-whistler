@@ -89,6 +89,7 @@ export function Record() {
           source: 'mic',
           metronome: result.metronome ? { qpm: result.metronome.qpm, meter: result.metronome.meter } : undefined,
           downbeatSec: result.downbeatSec,
+          capture: result.capture,
         },
         settings,
       );

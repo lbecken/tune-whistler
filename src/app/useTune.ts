@@ -6,6 +6,11 @@ import type { Score } from '../music/score';
 
 const MAX_HISTORY = 100;
 
+/** Undo/redo restores the score, not the benchmark label (it was set at export, without an undo step). */
+function keepLabel(restored: TuneRecord, current: TuneRecord): TuneRecord {
+  return current.benchmark ? { ...restored, benchmark: current.benchmark } : restored;
+}
+
 export interface TuneEditor {
   tune: TuneRecord | null;
   missing: boolean;
@@ -110,8 +115,9 @@ export function useTuneEditor(id: string): TuneEditor {
   );
 
   const undo = useCallback(() => {
-    const prev = past.current.pop();
-    if (!prev || !tune) return;
+    const popped = past.current.pop();
+    if (!popped || !tune) return;
+    const prev = keepLabel(popped, tune);
     future.current.push(tune);
     setTune(prev);
     schedule(prev);
@@ -119,8 +125,9 @@ export function useTuneEditor(id: string): TuneEditor {
   }, [tune, schedule]);
 
   const redo = useCallback(() => {
-    const next = future.current.pop();
-    if (!next || !tune) return;
+    const popped = future.current.pop();
+    if (!popped || !tune) return;
+    const next = keepLabel(popped, tune);
     past.current.push(tune);
     setTune(next);
     schedule(next);

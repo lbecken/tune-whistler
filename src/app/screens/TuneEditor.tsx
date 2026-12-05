@@ -439,7 +439,7 @@ export function TuneEditor({ id }: { id: string }) {
       </div>
 
       {sheet === 'tune' && <TuneSettingsSheet editor={editor} onClose={() => setSheet(null)} />}
-      {sheet === 'export' && <ExportSheet tune={tune} onClose={() => setSheet(null)} />}
+      {sheet === 'export' && <ExportSheet tune={tune} onLabel={(benchmark) => editor.patch({ benchmark })} onClose={() => setSheet(null)} />}
       {sheet === 'more' && (
         <Sheet title="More" onClose={() => setSheet(null)}>
           <div className="group export-list">

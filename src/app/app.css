@@ -259,6 +259,11 @@ p { margin: 0.35rem 0; }
 .export-item .ic { width: 38px; height: 38px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; flex: none; }
 .export-item .t { font-weight: 600; }
 .export-item .d { font-size: 0.8rem; color: var(--muted); }
+.check-field { justify-content: flex-start; cursor: pointer; }
+.check-field input { width: 22px; height: 22px; flex: none; accent-color: var(--accent); margin: 0; }
+/* 16px or more, or iOS zooms the page when the field gets focus. */
+.text-input { width: 100%; font-size: 1rem; border: 1px solid var(--border); border-radius: 9px; background: var(--panel); padding: 0.45rem 0.6rem; }
+.text-input:focus { outline: none; border-color: var(--accent); }
 
 /* ---------- Toast & overlays ---------- */
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(10.5rem + var(--safe-bottom)); z-index: 60; background: var(--fg); color: var(--bg); padding: 0.6rem 1rem; border-radius: 12px; font-size: 0.9rem; box-shadow: var(--shadow); max-width: calc(100% - 2rem); animation: fade 0.15s ease; }

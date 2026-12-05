@@ -1,6 +1,6 @@
 // The "Tune" settings sheet (key, transpose, meter, tempo, rhythm) and the export sheet.
 import { useEffect, useState } from 'react';
-import { FileCode, FileMusic, FileText, Music4, Printer, AudioLines } from 'lucide-react';
+import { FileCode, FileMusic, FileText, Music4, Printer, AudioLines, FlaskConical } from 'lucide-react';
 import { Sheet, Stepper } from './Sheet';
 import { toast } from './Toast';
 import { shareOrDownload } from '../share';
@@ -13,6 +13,8 @@ import { toMidi } from '../../music/midi';
 import { toMusicXml } from '../../music/musicxml';
 import { toAbc } from '../../music/abc';
 import type { TuneEditor } from '../useTune';
+import { type BenchmarkLabel, buildBundle, guessInputType } from '../../core/bundle';
+import { benchmarkClip } from '../benchmark';
 
 // 24 keys: signatures from 5 flats to 6 sharps (D♭ … F♯ major, B♭ … D♯ minor).
 const KEY_OPTIONS: Key[] = (['major', 'minor'] as const).flatMap((mode) =>
@@ -238,19 +240,50 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
   );
 }
 
-export function ExportSheet({ tune, onClose }: { tune: TuneRecord; onClose: () => void }) {
+export function ExportSheet({ tune, onLabel, onClose }: { tune: TuneRecord; onLabel?: (label: BenchmarkLabel) => void; onClose: () => void }) {
   const [audio, setAudio] = useState<Blob | null | undefined>(undefined);
+  const [wav, setWav] = useState<Uint8Array | null>(null);
+  const [bench, setBench] = useState(false);
   useEffect(() => {
-    // Fetched up front: the share sheet must open directly from the tap.
+    // Fetched up front: the share sheet must open directly from the tap. The bytes too, so the
+    // benchmark clip can be zipped synchronously inside that tap.
+    let alive = true;
     getAudio(tune.id)
-      .then((b) => setAudio(b ?? null))
-      .catch(() => setAudio(null));
+      .then(async (b) => {
+        if (!alive) return;
+        setAudio(b ?? null);
+        if (b) {
+          const bytes = new Uint8Array(await b.arrayBuffer());
+          if (alive) setWav(bytes);
+        }
+      })
+      .catch(() => alive && setAudio(null));
+    return () => {
+      alive = false;
+    };
   }, [tune.id]);
 
   const send = async (blob: Blob, ext: string) => {
     const res = await shareOrDownload(blob, fileName(tune.title, ext), tune.title);
     if (res === 'downloaded') toast(`Saved ${fileName(tune.title, ext)}`);
   };
+
+  if (bench && wav) {
+    return (
+      <Sheet title="Benchmark clip" onClose={onClose}>
+        <BenchmarkForm
+          tune={tune}
+          onExport={(label) => {
+            // Zipping a few MB of stored data is fast enough to stay inside the tap's activation.
+            const zip = buildBundle([benchmarkClip(tune, label, wav)]);
+            const shared = send(new Blob([zip as Uint8Array<ArrayBuffer>], { type: 'application/zip' }), 'bench.zip');
+            onLabel?.(label); // saved in the background by the editor
+            return shared;
+          }}
+        />
+      </Sheet>
+    );
+  }
 
   const items = [
     {
@@ -277,6 +310,13 @@ export function ExportSheet({ tune, onClose }: { tune: TuneRecord; onClose: () =
       desc: audio === null ? 'Not available for this tune' : 'Your whistling, as a WAV file',
       disabled: !audio,
       run: () => audio && send(audio, 'wav'),
+    },
+    {
+      icon: <FlaskConical size={20} />,
+      title: 'Benchmark clip',
+      desc: audio === null ? 'Needs the original recording' : 'Recording + corrected score, for accuracy testing',
+      disabled: !audio || !wav,
+      run: () => setBench(true),
     },
     {
       icon: <Printer size={20} />,
@@ -309,3 +349,48 @@ export function ExportSheet({ tune, onClose }: { tune: TuneRecord; onClose: () =
   );
 }
 
+
+const INPUT_TYPES: { value: BenchmarkLabel['inputType']; label: string }[] = [
+  { value: 'whistle', label: 'Whistle' },
+  { value: 'hum', label: 'Hum' },
+  { value: 'sing', label: 'Sing' },
+];
+
+function BenchmarkForm({ tune, onExport }: { tune: TuneRecord; onExport: (label: BenchmarkLabel) => Promise<void> }) {
+  const [inputType, setInputType] = useState(tune.benchmark?.inputType ?? guessInputType(tune));
+  const [verified, setVerified] = useState(tune.benchmark?.verified ?? false);
+  const [notes, setNotes] = useState(tune.benchmark?.notes ?? '');
+
+  return (
+    <>
+      <div className="group">
+        <div className="field">
+          <span className="lbl">
+            <span>Sound</span>
+          </span>
+          <div className="segmented" role="radiogroup" aria-label="Input type">
+            {INPUT_TYPES.map((t) => (
+              <button key={t.value} role="radio" aria-checked={inputType === t.value} className={inputType === t.value ? 'on' : ''} onClick={() => setInputType(t.value)}>
+                {t.label}
+              </button>
+            ))}
+          </div>
+        </div>
+        <label className="field check-field">
+          <input type="checkbox" checked={verified} onChange={(e) => setVerified(e.target.checked)} />
+          <span>The score is correct (I fixed every wrong note and rhythm)</span>
+        </label>
+        <div className="field">
+          <input className="text-input" type="text" aria-label="Notes" placeholder="Tune name, room, anything unusual" value={notes} onChange={(e) => setNotes(e.target.value)} />
+        </div>
+      </div>
+      {!verified && <p className="tiny muted">Unverified clips are kept, but not used as ground truth.</p>}
+      <button className="btn primary block" style={{ marginTop: '0.8rem' }} onClick={() => void onExport({ inputType, verified, notes: notes.trim() })}>
+        Export clip
+      </button>
+      <p className="tiny muted" style={{ marginTop: '0.8rem' }}>
+        A ZIP with the recording, this score and the microphone settings (no device identifiers). Made on your phone; nothing is uploaded.
+      </p>
+    </>
+  );
+}

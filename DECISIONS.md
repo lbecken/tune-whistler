@@ -203,8 +203,31 @@ every push to `main`; `ci.yml` tests other branches.
   whistle WAV as the fake microphone: record → transcription (key, tempo, notes, tuning) → edit →
   undo → piano playback → MIDI and MusicXML export → reload → offline.
 
+## D15. Benchmark clips
+
+Every threshold in D4 and D5 was tuned on synthetic audio. To measure accuracy on real recordings,
+the owner turns a tune into a ground-truth clip: Export → **Benchmark clip** asks whether it was
+whistled, hummed or sung, whether the score is now correct (unverified clips are kept but not
+used as ground truth), and for a note. The label is stored on the tune (`benchmark`), and
+Settings → **Export all benchmark clips** exports every labelled tune at once.
+
+- **Bundle** (`src/core/bundle.ts`, pure so the Node harness can read it): a ZIP with
+  `bundle.json` (format name and version, app version, label, the complete tune record – detected
+  notes, tuning, detection options, rhythm settings, octave shift, corrected score – and the app
+  settings; pretty-printed for readable git diffs) and `audio.wav`. Several clips: one folder each.
+- **Capture info:** iOS may ignore the constraints we ask for, so at record time the tune keeps
+  what the microphone track reports (`getSettings()`, `getCapabilities()`, its label), the
+  requested constraints, the context's sample rate and latencies, the audio session type, whether
+  the metronome played, the user agent and whether it ran as a Home Screen app. `deviceId` and
+  `groupId` are removed: clips may end up in a public repository.
+- **Our own store-only ZIP writer/reader** (`src/core/zip.ts`, ~150 lines): WAV hardly compresses,
+  and it avoids a dependency. Opens in Files, Finder and `unzip`; archives re-zipped with
+  compression are rejected with a clear message.
+- **Parts of at most 20 MB**, because GitHub's web upload takes 25 MB per file. Preparing (loading
+  the recordings) and sharing are two taps, since iOS opens the share sheet only from a tap.
+
 ## Not yet / ideas
 
-- Real-device tuning of thresholds with recordings of the owner's whistling.
+- Real-device tuning of thresholds with recordings of the owner's whistling (collected with D15).
 - Triplets in simple meters and swing; tempo changes within a tune.
 - Choice of playback instrument; chord suggestions; MIDI import.
