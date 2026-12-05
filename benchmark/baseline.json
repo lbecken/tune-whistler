@@ -1,0 +1,18 @@
+{
+  "pipeline": "current",
+  "commit": "a600244",
+  "date": "2026-12-05T23:17:34.435Z",
+  "groups": {
+    "synthetic": {
+      "clips": 24,
+      "notes": 384,
+      "noteErrorRate": 0.0078,
+      "f1": 0.9961,
+      "exact": 21,
+      "ioiErrorRate": 0.0028,
+      "durationErrorRate": 0.0079,
+      "barPositionErrorRate": null,
+      "rhythmExact": 20
+    }
+  }
+}

@@ -4,3 +4,6 @@ test-results/
 fixtures/
 *.log
 .DS_Store
+
+# Benchmark output (benchmark/README.md)
+benchmark/results/

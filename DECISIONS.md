@@ -202,6 +202,8 @@ every push to `main`; `ci.yml` tests other branches.
 - Browser smoke test (`npm run smoke`): headless Chromium at iPhone 11 size with a synthetic
   whistle WAV as the fake microphone: record → transcription (key, tempo, notes, tuning) → edit →
   undo → piano playback → MIDI and MusicXML export → reload → offline.
+- Accuracy on real recordings: `npm run bench` (D16); its metrics and loader are unit-tested in
+  `npm test`, the benchmark itself is not.
 
 ## D15. Benchmark clips
 
@@ -225,6 +227,41 @@ Settings → **Export all benchmark clips** exports every labelled tune at once.
   compression are rejected with a clear message.
 - **Parts of at most 20 MB**, because GitHub's web upload takes 25 MB per file. Preparing (loading
   the recordings) and sharing are two taps, since iOS opens the share sheet only from a tap.
+
+## D16. Accuracy benchmark
+
+Every later algorithm change is measured, so the harness came first (`bench/`,
+`benchmark/README.md`).
+
+- **Ground truth** is the owner's corrected score from the benchmark clips (D15), which has no
+  reliable times in seconds, so the **metrics are sequence-based** (`bench/metrics.ts`, pure and
+  unit-tested). Notes: the predicted MIDI sequence (of the score the app shows) is transposed by
+  the constant shift (±36 semitones) with the smallest edit distance – ties go to octaves, then
+  to the smallest shift – and aligned to the truth by Levenshtein with a backtrace traced from the
+  start of the tune (match/substitution before deletion before insertion), so a fused repeat
+  lines up with its first note. Errors fall into five disjoint classes: wrong pitch (semitone /
+  octave / other), merged and split (a deletion or insertion inside a run of equal pitches with a
+  correct match), missed and extra (the rest). Rhythm, on matched pairs regardless of pitch, at
+  the tempo scale ×½, ×1 or ×2 with the fewest errors: inter-onset intervals only between pairs
+  adjacent in both sequences (one early mistake counts once), written lengths (except right
+  before an inserted/deleted note, whose time they necessarily absorb), and bar position
+  ((start − pickup) mod bar, only at scale 1). Groups are micro-averaged.
+- **Fair input:** a clip is replayed with its own detection options, the truth's meter (the owner
+  chooses it in the app), the recorded grid, and in metronome mode the click's tempo and downbeat;
+  never a tempo the owner typed, nor the key. Pipelines are named entries in `bench/pipelines.ts`
+  (`BENCH_PIPELINE=a,b`); `current` is exactly what the app does.
+- **Dev/test split** by a hash of the clip id (overridable in `benchmark/splits.json`): tuning
+  looks only at dev; test is held out. A **synthetic group** (the first 24 melodies of the D4
+  survey) keeps the harness useful without real clips; it agrees with the survey (3 of the same
+  melodies wrong, note error rate 0.8%). Its bar positions are not judged (random rhythms have
+  no metre).
+- **Runner:** a separate Vitest config (`vitest.bench.config.ts`), because Vitest is the repo's
+  only TypeScript runner; no new dependency, and `npm test` stays fast. An unreadable clip or an
+  unknown pipeline fails the run; accuracy numbers never do. `benchmark/baseline.json` (committed)
+  holds the reference numbers and every run prints the change; `benchmark/results/` is
+  regenerated each run and ignored by git. CI runs it and puts the report on the run's summary.
+- **Noise:** the planned 20 clips are about 480 notes; differences under ~2 points are not
+  meaningful.
 
 ## Not yet / ideas
 
