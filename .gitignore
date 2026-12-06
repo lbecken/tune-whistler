@@ -7,3 +7,6 @@ fixtures/
 
 # Benchmark output (benchmark/README.md)
 benchmark/results/
+
+# Agent worktrees
+.claude/worktrees/
