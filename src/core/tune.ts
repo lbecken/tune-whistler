@@ -189,6 +189,15 @@ function transcribeWith(notes: DetectedNote[], rhythm: RhythmSettings, engine: E
   });
 }
 
+/**
+ * Whether the tune sheet may suggest another meter ("Sounds like 3/4", D19): only for tunes whose
+ * rhythm stage is the metrical model (the hint comes from it) and in free tempo (a metronome take's
+ * meter was the click's).
+ */
+export function offersMeterHint(tune: TuneRecord): boolean {
+  return ENGINE_DEFS[tuneEngine(tune)].transcribe.rhythmModel === 'metrical' && tune.rhythm.mode === 'free';
+}
+
 /** Re-runs the rhythm transcription with new settings (discards manual edits). */
 export function retranscribe(tune: TuneRecord, rhythm: Partial<RhythmSettings>, keepKey = false): TuneRecord {
   const next: RhythmSettings = { ...tune.rhythm, ...rhythm };

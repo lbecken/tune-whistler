@@ -288,8 +288,9 @@ working (shown as "New (earlier version)", re-detected with v2's options).
   D18. Each is a descriptor with its stages: `analyze` (sync, with progress, and async),
   `detectionOptions` + `detect` (the note stage; `detectWithEngine` is the one function new
   tunes, re-detection, re-analysis, the worker and the benchmark call) and `transcribe` (the
-  engine's own rhythm-stage options; empty for all three so far). The app and the benchmark
-  pipelines (`current` = classic, `v2` = v2, `v3n` = v3) all run through it, so they cannot
+  engine's own rhythm-stage options: v3 the metrical model, D19; classic and v2 none, i.e. D5).
+  The app and the benchmark pipelines (`current` = classic, `v2` = v2, `v3` = v3) all run
+  through it, so they cannot
   drift apart. Pipelines take only the user-level options of a clip (A4, sensitivity, shortest
   note, drift) and add their engine's own, so a clip recorded with one engine cannot leak its
   options into the other pipeline.
@@ -373,7 +374,8 @@ the same `NoteDetectionResult`, and `detectNotes` is unchanged.
   `transcribe`. The onset curve is stored with the frames (D10), so re-detection with another
   sensitivity reruns the same search; a track stored without it gets the level-rise fallback.
   The notes' `confidence` and `doubt` are stored but not shown (their calibration is weak, below).
-  The bench pipeline `v3n` is now this engine; its numbers did not change.
+  The bench pipeline `v3n` is now this engine; its numbers did not change. Since D19 the engine's
+  rhythm stage is the metrical one (pipeline `v3`); `v3n` keeps v3's notes with the greedy stage.
 
 - **Chosen:** exact dynamic programming over frames. The model is a semi-Markov segmentation into
   REST and NOTE(semitone), written as a frame HMM with counter states: per semitone, attack frames
@@ -540,9 +542,12 @@ the same `NoteDetectionResult`, and `detectNotes` is unchanged.
 
 ## D19. Rhythm as a joint search over bar position and tempo
 
-`src/music/metrical.ts`, opt-in: `transcribe(…, { rhythmModel: 'metrical' })` (bench pipelines
-`v2m`, and `v3` = `v3n`'s notes). The greedy stage (D5) stays the default and is unchanged, as is
-metronome mode (a known tempo and downbeat always use D5's rounding: nothing is left to search).
+`src/music/metrical.ts`, the rhythm stage of engine v3 (New, the default): `ENGINE_DEFS.v3.transcribe
+= { rhythmModel: 'metrical' }`, which every path that makes a score spreads (new tunes, re-detection,
+re-analysis, Shortest note, Detect rhythm again; the bench pipeline `v3`). Classic and v2 tunes keep
+the greedy stage (D5), unchanged, also on Detect rhythm again; so does metronome mode in every
+engine (a known tempo and downbeat use D5's rounding: nothing is left to search). Bench: `v3n` =
+v3's notes with the greedy stage, `v2m` = v2 with the metrical one.
 Rule: when the timing is clear, write what was performed; the metrical prior only decides what the
 timing leaves ambiguous.
 
@@ -608,8 +613,9 @@ timing leaves ambiguous.
   ×2 misses short rests (hard dur +2–3 pp).
 - **Alternatives** (`rhythmAlternatives`; `transcribe` returns them as scores, the first is the
   shown one): double and half time, each with its own best downbeat, and up to 2 other downbeats
-  within 6 nats; `relative` = log probability difference to the best. **Meter scoring**
-  (`scoreMeters`): one decode per meter. **Diagnostics:** `readingTerms` splits a reading's log
+  within 6 nats; `relative` = log probability difference to the best (no UI: the sheet has Halve /
+  Double and Barlines ◀ ▶, pure score edits). **Meter scoring** (`scoreMeters`): one decode per
+  meter; `scoreBarlines`: the best downbeat per meter for fixed note values. **Diagnostics:** `readingTerms` splits a reading's log
   probability into start, tempo preference, tempo walk, onset prior, timing and last note.
 - **Verified** (synthetic; IOI / dur / bar err, rhythm exact; `synthetic` = clean, no bar err).
   Oracle = performed notes, no detection:
@@ -634,12 +640,30 @@ timing leaves ambiguous.
   errors are final notes lengthened to the barline (end prior), the other 8 sit on the 8
   misread intervals (of ≈ 360). Hard groups: whole-take downbeat shifts, half/double time on
   slow hums (counted right), takes with many extra notes; on 1001 the metrical oracle has fewer
-  IOI errors but fewer fully exact takes than greedy (13 vs 15 whistle). 200 notes: decode 35 ms, `transcribe` with alternatives 37–40 ms, three meters
-  92 ms (greedy 2 ms; the first cold call ≈ 80 ms).
+  IOI errors but fewer fully exact takes than greedy (13 vs 15 whistle). 200 notes: decode
+  35 ms, `transcribe` with alternatives 37–40 ms, three meters 92 ms (greedy 2 ms; the first cold
+  call ≈ 80 ms); a 5-minute take (540 notes) 95–105 ms on the main thread (Node, desktop CPU).
+- **Meter hint** (tune sheet, next to Time signature; `src/music/meterHint.ts`): "Sounds like 3/4
+  — Switch" when another meter family bars the score's own note values (`scoreBarlines`, with each
+  note's recorded timing) at least `METER_HINT_MARGIN` = 8 nats (≈ 3000:1) better than the
+  score's own family. Families: duple (2/4, 4/4), triple (3/4, 3/8), compound duple (6/8, 12/8),
+  compound triple (9/8): 2/4 vs 4/4 can never trigger it. 3/8 is never suggested (one beat per bar:
+  every eighth can be a downbeat, and ragtime figures fit it 8–10 nats better than their 2/4). No
+  hint under 12 notes, for tunes without the metrical stage, in metronome mode, or for notes
+  without recorded timing. Calibration (corpus + a waltz, 80–150 qpm, 15 ms or 25 ms + 8% drift):
+  in their own meter, the best other family led by ≤ 1.8 nats (whole takes) and ≤ 6.0 (first 12
+  notes); 3/4 and 6/8 tunes transcribed in 4/4 got their family back by ≥ 15 nats in 10–16 of 16
+  takes each (the rest: no hint, or, when the 4/4 reading had halved the values of a fast 3/4 tune,
+  6/8, which then bars those values right). Happy Birthday stays ambiguous (≤ 2 nats): no hint.
+  Switch = the Time signature control's `setMeter` (undoable), plus the downbeat found in the new
+  meter while the notes are those the hint was computed for. Computed after the sheet opens and
+  when the meter or the note positions change; 15 ms (30 notes) to 140–180 ms (540 notes).
+  Shortest note now re-transcribes in the score's current meter, as Detect rhythm again does
+  (before, a meter chosen in the sheet was lost there).
 - **To confirm on real clips:** the timing floor and the per-take noise scale on real whistling;
   downbeats and pickups of real tunes (the synthetic ones are a poor test of them); syncopated
-  repertoire beyond the 8 figures (swing, pop); release/articulation values; whether to make it
-  the default.
+  repertoire beyond the 8 figures (swing, pop); release/articulation values; how often the meter
+  hint appears on real takes, and whether 8 nats is still conservative there.
 
 ## D20. The analysis runs in a Web Worker
 

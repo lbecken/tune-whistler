@@ -7,7 +7,7 @@
 //             a pitch-adaptive level) → detectNotes with dips measured unsmoothed against the
 //             median level. Never offered for new tunes; tunes made with it keep working.
 //   v3      – v2's analysis plus the onset strength from the audio → segmentNotes (the global
-//             note search). The default.
+//             note search), then the metrical rhythm stage (D19). The default.
 import { type RoutingEvidence, type TakeSource, analyzeTake, analyzeTakeAsync } from '../dsp/analyze';
 import { DEFAULT_DETECTION, type DetectedNote, type NoteDetectionOptions, type NoteDetectionResult, detectNotes } from '../dsp/notes';
 import { type FrameTrack, analyzeBuffer, analyzeBufferChunks } from '../dsp/pitch';
@@ -60,7 +60,8 @@ interface TakeResult {
  * An engine: its three stages. `analyze` turns audio into a frame track (sync for the benchmark,
  * the tests and the analysis worker; async, yielding to the event loop, for the main thread), `detect` turns a frame track
  * into notes (also used on stored tracks when the user re-detects), and `transcribe` holds the
- * engine's own options for the rhythm stage (none yet: every engine uses the same one).
+ * engine's own options for the rhythm stage (v3: the metrical model, D19; classic and v2: the
+ * greedy tempo search, D5). Every path that makes or remakes a score spreads them.
  */
 export interface EngineDescriptor {
   analyze(samples: Float32Array, sampleRate: number, onProgress?: (fraction: number) => void): TakeResult;
@@ -100,7 +101,8 @@ export const ENGINE_DEFS: Record<Engine, EngineDescriptor> = {
     // segmentNotes takes only the user-level options; the onset curve comes with the frames.
     detectionOptions: (user) => ({ ...user }),
     detect: (frames, options) => segmentNotes(frames, options),
-    transcribe: {},
+    // The metrical rhythm stage (D19); metronome-mode takes still use the click grid.
+    transcribe: { rhythmModel: 'metrical' },
   },
 };
 

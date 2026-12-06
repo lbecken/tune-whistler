@@ -871,6 +871,45 @@ export function scoreMeters(notes: readonly TimedNote[], meters: readonly Meter[
   return scored.map((s) => ({ ...s, relative: s.logProb - top })).sort((a, b) => b.logProb - a.logProb);
 }
 
+export interface BarlineScore extends MeterScore {
+  /** The best downbeat for these note values in `meter`: the pickup in ticks. */
+  pickup: number;
+}
+
+/**
+ * How well each meter bars a given rhythm: the note values stay as written (`starts` in ticks,
+ * first note at 0, and the last note's `finalDur`), only the downbeat is searched. Answers "which
+ * barlines suit this score", where scoreMeters answers "which meter suits this take" (with the
+ * note values re-read in each meter). Best first; −Infinity where the values do not fit the grid.
+ */
+export function scoreBarlines(
+  notes: readonly TimedNote[],
+  meters: readonly Meter[],
+  starts: readonly number[],
+  finalDur: number,
+  o: Omit<DecodeOptions, 'meter'>,
+): BarlineScore[] {
+  const sorted = notes.slice().sort((a, b) => a.start - b.start);
+  if (sorted.length === 0 || starts.length !== sorted.length) return meters.map((meter) => ({ meter, logProb: -Infinity, relative: 0, pickup: 0 }));
+  // The take's timing noise: estimated once, in the first meter (it hardly depends on the meter).
+  const timingScale = o.timingScale ?? bestStyle({ ...o, meter: meters[0] }, sorted).timingScale;
+  const scored = meters.map((meter) => {
+    let best = { meter, logProb: -Infinity, relative: 0, pickup: 0 };
+    for (const m of buildModels({ ...o, meter, timingScale })) {
+      const steps = starts.slice(1).map((s, i) => (s - starts[i]) / m.unit);
+      const fin = finalDur / m.unit;
+      const fits = (n: number) => Number.isInteger(n) && n >= 1 && n <= m.maxSteps;
+      if (!steps.every(fits) || !fits(fin)) continue;
+      for (const sc of scoreStarts(m, sorted, steps, fin)) {
+        if (sc.logProb > best.logProb) best = { meter, logProb: sc.logProb, relative: 0, pickup: sc.j0 === 0 ? 0 : m.bar - sc.j0 * m.unit };
+      }
+    }
+    return best;
+  });
+  const top = Math.max(...scored.map((s) => s.logProb));
+  return scored.map((s) => ({ ...s, relative: s.logProb - top })).sort((a, b) => b.logProb - a.logProb);
+}
+
 /** The log probability of a reading split into the model's terms (for diagnosis). */
 export interface ReadingTerms {
   start: number;
