@@ -1,5 +1,5 @@
 // The benchmark runner (DECISIONS.md D16): loads the owner's clips from benchmark/clips, adds the
-// synthetic group, runs each selected pipeline, scores it and formats the report. Everything
+// synthetic groups, runs each selected pipeline, scores it and formats the report. Everything
 // here is a plain function so tests can run it on a temporary folder; the `npm run bench` entry
 // point is benchmark.bench.ts.
 import { execSync } from 'node:child_process';
@@ -13,7 +13,7 @@ import { type Score, meterLabel } from '../src/music/score';
 import { keyName, midiName } from '../src/music/theory';
 import { type ClipMetrics, type GroupMetrics, type NoteOp, aggregate, noteErrors, scoreClip } from './metrics';
 import { type Pipeline, type PipelineInput, selectPipelines } from './pipelines';
-import { SYNTH_COUNT, syntheticItems } from './synthetic';
+import { HARD_COUNT, SYNTH_COUNT, hardItems, syntheticItems } from './synthetic';
 
 export const ROOT = fileURLToPath(new URL('..', import.meta.url));
 export const BENCH_DIR = join(ROOT, 'benchmark');
@@ -26,6 +26,8 @@ export interface BenchItem {
   id: string;
   name: string;
   source: 'real' | 'synthetic';
+  /** Synthetic items: the report group (default `synthetic`). */
+  group?: string;
   inputType: InputType;
   split?: Split;
   /** Bundle file, relative to the clips folder. */
@@ -190,6 +192,7 @@ export interface ClipResult {
   id: string;
   name: string;
   source: 'real' | 'synthetic';
+  group?: string;
   inputType: InputType;
   split?: Split;
   file?: string;
@@ -243,6 +246,7 @@ export function evaluateItem(pipeline: Pipeline, item: BenchItem): ClipResult {
     id: item.id,
     name: item.name,
     source: item.source,
+    ...(item.group ? { group: item.group } : {}),
     inputType: item.inputType,
     ...(item.split ? { split: item.split } : {}),
     ...(item.file ? { file: item.file } : {}),
@@ -256,9 +260,13 @@ export function evaluateItem(pipeline: Pipeline, item: BenchItem): ClipResult {
   };
 }
 
+/** Synthetic groups, in report order (bench/synthetic.ts). */
+export const SYNTH_GROUPS = ['synthetic', 'synth-whistle-hard', 'synth-hum-hard'];
+
 /** The reported groups, in order; groups without clips are left out. */
 export function groupResults(clips: readonly ClipResult[]): GroupResult[] {
-  const groups: Array<[string, (c: ClipResult) => boolean]> = [['synthetic', (c) => c.source === 'synthetic']];
+  const synth = (name: string) => (c: ClipResult) => c.source === 'synthetic' && (c.group ?? 'synthetic') === name;
+  const groups: Array<[string, (c: ClipResult) => boolean]> = SYNTH_GROUPS.map((name) => [name, synth(name)]);
   for (const split of ['dev', 'test'] as const) {
     const real = (c: ClipResult) => c.source === 'real' && c.split === split;
     groups.push([`${split}/whistle`, (c) => real(c) && c.inputType === 'whistle']);
@@ -275,15 +283,17 @@ export interface RunOptions {
   clipsDir: string;
   splitsFile?: string;
   pipelines: Pipeline[];
-  /** Number of synthetic melodies (0: none). */
+  /** Number of melodies in the `synthetic` group (0: none). */
   synthetic: number;
+  /** Number of melodies in each of the hard synthetic groups (default 0: none). */
+  hard?: number;
   commit?: string;
   date?: Date;
 }
 
 export function runBenchmark(o: RunOptions): BenchResult {
   const loaded = loadClips(o.clipsDir, o.splitsFile ? readSplits(o.splitsFile) : {});
-  const items = [...syntheticItems(o.synthetic), ...loaded.items];
+  const items = [...syntheticItems(o.synthetic), ...hardItems(o.hard ?? 0), ...loaded.items];
   const pipelines = o.pipelines.map((p) => {
     const clips = items.map((item) => evaluateItem(p, item));
     return { pipeline: p.name, description: p.description, clips, groups: groupResults(clips) };
@@ -509,7 +519,7 @@ export function formatReport(result: BenchResult, baseline: Baseline | null): Re
   const header = `${result.date.slice(0, 19).replace('T', ' ')} UTC · commit ${result.commit} · ${realCount} real clip(s) from ${result.clipsDir}`;
   con.push(`Tune Whistler accuracy benchmark — ${header}`);
   md.push(header, '');
-  if (realCount === 0) both('No verified real clips yet: only the synthetic group is scored (see benchmark/README.md).');
+  if (realCount === 0) both('No verified real clips yet: only the synthetic groups are scored (see benchmark/README.md).');
   for (const w of result.warnings) both(`Warning: ${w}`);
   if (result.skipped.length) {
     both(`Not scored (${result.skipped.length}):`);
@@ -567,7 +577,9 @@ export function main({ env = process.env, log = console.log }: MainOptions = {})
   const clipsDir = resolve(ROOT, env.BENCH_CLIPS ?? join(BENCH_DIR, 'clips'));
   const synthetic = env.BENCH_SYNTHETIC !== undefined ? Number(env.BENCH_SYNTHETIC) : SYNTH_COUNT;
   if (!Number.isInteger(synthetic) || synthetic < 0) throw new Error(`BENCH_SYNTHETIC must be a whole number, not "${env.BENCH_SYNTHETIC}"`);
-  const result = runBenchmark({ clipsDir, splitsFile: join(BENCH_DIR, 'splits.json'), pipelines, synthetic });
+  const hard = env.BENCH_SYNTH_HARD !== undefined ? Number(env.BENCH_SYNTH_HARD) : HARD_COUNT;
+  if (!Number.isInteger(hard) || hard < 0) throw new Error(`BENCH_SYNTH_HARD must be a whole number, not "${env.BENCH_SYNTH_HARD}"`);
+  const result = runBenchmark({ clipsDir, splitsFile: join(BENCH_DIR, 'splits.json'), pipelines, synthetic, hard });
 
   const baselineFile = join(BENCH_DIR, 'baseline.json');
   const baseline = readBaseline(baselineFile);

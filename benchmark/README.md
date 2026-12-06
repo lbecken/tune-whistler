@@ -69,7 +69,8 @@ npm run bench:update                   # also rewrite benchmark/baseline.json fr
 ```
 
 Other settings: `BENCH_CLIPS=<folder>` reads clips from another folder, `BENCH_SYNTHETIC=<n>` sets
-the number of synthetic melodies (default 24, 0 = none). CI runs `npm run bench` on every push
+the number of melodies in the `synthetic` group (default 24, 0 = none), `BENCH_SYNTH_HARD=<n>` the
+number in each of the two hard synthetic groups (default 24, 0 = none). CI runs `npm run bench` on every push
 and shows `latest.md` on the run's summary page; it fails only when a clip cannot be read, never
 because of the numbers.
 
@@ -81,9 +82,26 @@ history of accuracy is in git. `results/latest.*` is gitignored: it is regenerat
 
 ## Reading the table
 
-One row per group: `synthetic` (random melodies made by `scripts/whistle-synth.mjs`, known
-answer), then the real clips by split (`dev`, `test`) and by sound (`whistle`, `hum+sing`), and
-`all` per split.
+One row per group: three synthetic groups made by `scripts/whistle-synth.mjs` (known answer),
+then the real clips by split (`dev`, `test`) and by sound (`whistle`, `hum+sing`), and `all` per
+split.
+
+- `synthetic` – 24 random clean whistled melodies (no metre). Nearly perfect today; it mostly
+  checks that the harness works and that nothing broke.
+- `synth-whistle-hard` – 24 whistled tunes in 4/4 or 3/4 (some with a pickup) with repeated
+  notes, semitones, leaps up to an octave, sixteenths to whole notes and rests, played with human
+  timing (onset jitter, tempo drift of 5–8 %) and rendered with the synthesiser's realism
+  features: irregular vibrato and pitch wander, scoops, overshoots, falls at note ends, repeated
+  notes re-articulated by a level dip instead of silence, breaths, loudness changes, room
+  reverberation, background noise, rumble, mains hum, phone gain control and clipping, drawn per
+  tune from easy to nasty.
+- `synth-hum-hard` – the same kind of tunes hummed (110–440 Hz, a buzzy voice through
+  "mm"/"doo"/"da" formants, sometimes with a weak fundamental).
+
+**Synthetic numbers are a development aid, not the verdict.** They let a change to the pitch
+tracker be measured before real recordings exist, but a synthesiser never sounds quite like a
+person, and trackers tuned on synthetic whistles are known to do worse on real ones. Only the
+real clips decide whether a change is accepted.
 
 - **notes** – notes in your corrected scores.
 - **noteErr** – note errors divided by the number of notes. The note errors are:
@@ -102,7 +120,7 @@ answer), then the real clips by split (`dev`, `test`) and by sound (`whistle`, `
   notes that were both found, so one mistake counts once rather than shifting everything after it.
 - **dur err** – how often a note's written length is wrong.
 - **bar err** – how often a note sits in the wrong place in the bar (e.g. the pickup was missed,
-  so every note is a beat off). Not shown for synthetic melodies (random rhythms have no real
+  so every note is a beat off). Not shown for the `synthetic` group (random rhythms have no real
   barlines) or when the tune was read at half/double speed.
 - **rhythm exact** – clips with no interval or length error and no missing/extra/merged/split note.
 

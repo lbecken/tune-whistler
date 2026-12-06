@@ -255,6 +255,13 @@ Every later algorithm change is measured, so the harness came first (`bench/`,
   survey) keeps the harness useful without real clips; it agrees with the survey (3 of the same
   melodies wrong, note error rate 0.8%). Its bar positions are not judged (random rhythms have
   no metre).
+- **Hard synthetic groups** (`synth-whistle-hard`, `synth-hum-hard`, 24 tunes each), because the
+  clean group is too easy to measure pitch-tracker changes: metred tunes (4/4, 3/4, pickups,
+  repeats, rests, leaps) with human timing, rendered with the synthesiser's opt-in `realism`
+  features (irregular pitch, dip-articulated repeats, a formant-filtered hummed voice, reverb,
+  noise, rumble, AGC, clipping; defaults unchanged bit for bit). Truth is the intended score; a
+  repeat always has a silence ≥ 40 ms or a dip ≥ 10 dB for ≥ 30 ms. Bar positions are judged.
+  Calibrated to 10–35% note errors with `current`. A development aid only: real clips decide.
 - **Runner:** a separate Vitest config (`vitest.bench.config.ts`), because Vitest is the repo's
   only TypeScript runner; no new dependency, and `npm test` stays fast. An unreadable clip or an
   unknown pipeline fails the run; accuracy numbers never do. `benchmark/baseline.json` (committed)
