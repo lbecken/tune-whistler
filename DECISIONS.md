@@ -345,6 +345,180 @@ benchmark it is the app's default **recognition engine**; the original one stays
   whistles; whether reverberant real rooms split whistles like the synthesiser's; the routing and
   voicing thresholds against real noise.
 
+## D18. Note segmentation as one global search (experimental, bench pipeline `v3n`)
+
+`detectNotes` makes its decisions locally and in order: split at level dips, cut at pitch jumps,
+then glue, trim and filter. A wrong early decision cannot be undone by a later one. On the
+held-out hard takes (seeds from 1001, looked at once before any work), 16 of v2's 20 wrong-pitch
+notes on whistles were segmentation errors: a predicted note spanning another performed note or
+a boundary (merged or missed re-articulations in reverberant rooms, RT60 0.44–0.93 s). Four were
+60–80 ms pieces of a scoop or glide, measured 70–120 cents off. None were tuning or rounding
+errors. `segmentNotes` (`src/dsp/segment.ts`) instead decodes the whole take at once. It returns
+the same `NoteDetectionResult`, and `detectNotes` is unchanged.
+
+- **Chosen:** exact dynamic programming over frames. The model is a semi-Markov segmentation into
+  REST and NOTE(semitone), written as a frame HMM with counter states: per semitone, attack frames
+  A₀…A₇, a sustain state and release frames R₀…R₇. It minimises
+
+  Σ_rest V_i + Σ_note w_i·ρ(q_i − m) + Σ_notes (P_note − κ·ℓ_start) + short-note penalty,
+
+  where:
+  - V_i is the frame's voicing log-odds: the smaller of the level above the adaptive threshold
+    (per `voicingDb`) and the clarity above 0.815 − 0.1·sensitivity (per `voicingClarity`),
+    clamped to ±`voicingCap`.
+  - w_i = clamp(1 + V_i/cap, 0, 1) is how much a frame's pitch counts.
+  - ρ(d) = ln(1 + (d/σ)²) is a Cauchy misfit to the tuning-corrected semitone.
+  - In a note's first and last `transitionMs`, a frame's misfit is capped at ρ(`transitionCents`).
+  - ℓ is the onset strength at its local peaks (±2 frames, capped at 2Θ), and κ = P_note/Θ.
+  - A note shorter than `minNoteSec` pays P_note·(1 − L/L_min).
+  - A note may follow a note on the same semitone only after one of ≥ `minNoteSec`. So a
+    re-articulation costs nothing net only when its onset evidence reaches Θ.
+
+  A note's onset is the first frame of its voiced sound, attack included.
+
+  Tuning and segmentation alternate. The first tuning comes from the circular mean of 180 ms
+  pitch averages, taken where they hold within a semitone; plain frames crowd at the vibrato
+  extremes and were 50 cents off. Each round then re-estimates tuning and drift (σ 5 s) from the
+  notes' stable parts. Each note's semitone is then chosen from its stable part (weighted median
+  of the sustain frames) by (d − c)²/(2·`intonationCents`²) − `keyPrior`·ln(Krumhansl share of
+  that pitch class in the detected key). Touching same-semitone notes are then merged unless
+  their onset evidence reaches Θ.
+- **Onset strength** (`src/dsp/onset.ts`, `analyzeTake(…, { onsets: true })` →
+  `FrameTrack.onset`):
+  - Two cues from a 1024-sample (21 ms) Hann STFT on the frame centres. The first is normalised
+    spectral flux (100 Hz–5 kHz). The second is complex-domain deviation (Bello/Duxbury) at the
+    tonal lobes of f0 and its harmonics.
+  - Each cue is taken above its local background: the 85th percentile of ±150 ms, leaving out
+    ±20 ms. In units of 0.2 (flux) and 0.25 (phase), the two are summed.
+  - Separation, measured on the development seeds at true same-pitch legato re-articulations
+    (68 whistled, 56 hummed) against held-note frames. Figures are AUC / true-positive rate at
+    2% false positives:
+
+    | cue | whistle | whistle, RT60 ≥ 0.5 vs vibrato-in-reverb | hum |
+    |---|---|---|---|
+    | flux | 0.992 / 0.91 | 0.964 / 0.70 | 0.998 / 1.00 |
+    | phase | 0.974 / 0.85 | 0.948 / 0.65 | 0.997 / 1.00 |
+    | flux + phase | 0.990 / 0.90 | 0.969 / 0.83 | – |
+    | level rise | 0.982 / 0.82 | 0.929 / 0.74 | 0.995 / 1.00 |
+    | level dip | 0.984 / 0.85 | 0.940 | 0.989 |
+    | clarity dip | 0.920 / 0.38 | 0.874 | 0.990 |
+    | out-of-lobe burst | 0.534 / 0.06 | 0.495 | 0.485 |
+    | burst relative to the note | 0.928 | 0.801 | 0.959 |
+
+    Flux + phase is kept because it is best where it matters (whistles in reverb, against
+    vibrato). Dropped:
+    - The consonant burst: the synthesiser's air noise and reverb mask it. It is the only cue
+      that also fires inside clean notes (10% of windows).
+    - Clarity: weak alone and adds nothing in combination.
+    - The level cues: they add nothing to flux + phase.
+    - SuperFlux and phase deviation from the f0 track: no better.
+  - Caveat: the synthesiser keeps phase continuous across a re-articulation. The phase cue's
+    value here therefore comes from magnitude, and a real phase reset could not be tested.
+  - Tracks without audio cues (stored tunes) fall back to the level rise above its background,
+    in units of 3.5 dB.
+- **Parameters** (`DEFAULT_SEGMENT`, plus the existing `minNoteSec` and `sensitivity`):
+
+  | parameter | default | meaning |
+  |---|---|---|
+  | `pitchToleranceCents` | 25 | σ of the robust misfit: scatter of a held note's frames |
+  | `transitionMs` | 80 | how long a note's pitch may wander at each end (scoop, glide, fall) |
+  | `transitionCents` | 50 | misfit cap per frame inside that zone |
+  | `noteCost` | 8 nats | what one more note must earn: about 4 frames clearly at another pitch |
+  | `repeatEvidence` (Θ) | 2 onset units | onset evidence a same-pitch re-articulation needs |
+  | `voicingDb` | 6 dB | level difference worth one nat of voicing evidence |
+  | `voicingClarity` | 0.1 | clarity difference worth one nat |
+  | `voicingCap` | 2 nats | most voicing evidence one frame carries |
+  | `intonationCents` | 30 | scatter of a note around its semitone after tuning |
+  | `keyPrior` | 1 | weight of the Krumhansl profile as a log-prior (0 = off) |
+  | `tuningRounds` | 3 | tuning ↔ segmentation rounds |
+
+- **Sensitivity** (development seeds; hard whistle + hum note error, default 4.8%, i.e. 54
+  errors; synthetic errors in brackets, default 1, v2 2):
+
+  | parameter | ×0.5 | ×2 |
+  |---|---|---|
+  | `pitchToleranceCents` | 7.7% (4) | 6.6% (2) |
+  | `transitionMs` | 4.7% (1) | 5.6% (2) |
+  | `transitionCents` | 6.4% (1) | 5.6% (2) |
+  | `noteCost` | 7.1% (1) | 8.2% (4) |
+  | `repeatEvidence` | 8.9% (0): 63 splits | 10.1% (1): 91 merges |
+  | `voicingDb` | 4.7% (1) | 7.9% (1) |
+  | `voicingClarity` | 5.0% (1) | 7.3% (3) |
+  | `voicingCap` | 8.0% (5) | 4.7% (1) |
+  | `intonationCents` | 4.8% (1) | 5.0% (4) |
+  | `keyPrior` | 4.8% (1) | 4.9% (1) |
+  | `minNoteSec` (0.06 s) | 5.6% (11) | 6.4% (2) |
+  | `tuningRounds` 1 | 4.8% (1) | – |
+
+  The sensitivity setting (0 / 0.25 / 0.75 / 1) gives 5.0 / 5.0 / 4.8 / 4.8% on these takes,
+  where voicing is clear. It still does its job. On hand-built tracks the quietest note kept
+  goes from about −35 dB (s = 0) to below −55 dB (s ≥ 0.5) beside −20 dB notes, and the least
+  periodic from clarity ≈ 0.9 to 0.8. This is a unit test.
+
+  Three parameters do nothing on the synthetic takes:
+  - `keyPrior` changed 0 notes on the development seeds. After tuning the stable-part pitches are
+    within ±30 cents of a semitone, so no note is ambiguous; a unit test shows that it decides a
+    note 47 cents between two semitones.
+  - Extra tuning rounds.
+  - `intonationCents` below the default.
+
+  They are kept because real intonation is worse than the synthesiser's. Θ (`repeatEvidence`) is
+  the sharpest parameter. Without audio onsets (the level-rise fallback) hard is 7.8% and
+  synthetic 4 errors.
+
+- **Considered, not adopted:**
+  - A λ discount ramp on the misfit in the attack and release. Vibrato exploited it: a "note"
+    every cycle.
+  - A naive-Bayes sum of the level and clarity evidence. Clarity then overrode the level, and a
+    quiet interfering tone became notes.
+  - A repeat cost of P_note + Θ: 119 merges.
+  - Onset rewards without peak picking: they were harvested by 2-frame notes.
+  - A local median or 90th-percentile ±250 ms background, and a peaks-only background:
+    respectively Θ-sensitive, suppressing fast repeats, and worse.
+  - Beam pruning: not needed. The exact decode of a 30 s take is ~90 ms.
+- **Verified** (note errors P/Mg/Ms/S/X; IOI, dur and bar error as in D16):
+
+  | seeds | group | current | v2 | v3n |
+  |---|---|---|---|---|
+  | dev (1) | synthetic | 0.8% | 0.5% (0/0/1/0/1) | 0.3% (0/1/0/0/0) |
+  | dev (1) | whistle-hard | 13.8%, IOI 26.4, bar 58.3 | 7.8% (6/16/3/15/3), IOI 11.9, dur 12.5, bar 47.3 | **4.9%** (2/16/2/7/0), IOI 12.6, dur 13.2, bar 53.8 |
+  | dev (1) | hum-hard | 13.6%, IOI 20.3, bar 59.3 | 10.8% (5/13/5/14/24), IOI 19.8, dur 20.4, bar 58.2 | **4.8%** (3/9/7/5/3), IOI 5.5, dur 6.8, bar 44.6 |
+  | dev (501) | hard total | – | 9.4% | 5.6% |
+  | held-out (1001) | whistle-hard | 14.9%, IOI 19.9, bar 53.6 | 11.2% (20/10/3/22/8), IOI 18.5, dur 18.5, bar 53.2 | **7.1%** (12/15/7/5/1), IOI 12.9, dur 13.5, bar 46.2 |
+  | held-out (1001) | hum-hard | 10.7%, IOI 16.3, bar 54.2 | 9.6% (6/14/1/13/19), IOI 15.5, dur 16.6, bar 58.6 | **6.9%** (6/14/10/2/6), IOI 8.8, dur 10.2, bar 51.9 |
+
+  The `current` and `v2` rows are unchanged by this work, and routing is 72/72 and 48/48.
+
+  Held-out is worse than dev. On whistles, wrong pitch goes 2 → 12 and missed 2 → 7; on hums,
+  missed 7 → 10. Held-out was run once at the end and nothing was tuned on it.
+
+  Two rhythm regressions against v2 on dev whistles:
+  - IOI 11.9 → 12.6 and bar 47.3 → 53.8.
+  - The note onsets of matched notes are as accurate as v2's: median +3 ms vs +1 ms, 11 vs 12
+    more than 50 ms off. So the regression is in transcription's tempo and grid choice on a few
+    takes, not in the segmentation.
+
+  Timing (Node):
+  - `segmentNotes` takes 66–82 ms on a 30 s take (`detectNotes` 13–21 ms), and 1.1–1.9 s on a
+    5-minute take.
+  - The onset cues add 130–160 ms per 30 s of audio, against 450–660 ms for `analyzeTake`.
+
+  Confidence calibration (dev, 1480 notes, 46 with an error):
+  - Confidence < 0.5 flags 4.8% of notes, with precision 13% (base rate 3.1%) and recall 20%.
+    Confidence < 0.7 gives precision 11% and recall 43%.
+  - Error rate by confidence band: 0–0.2: 5%; 0.2–0.4: 14%; 0.4–0.6: 17%; 0.6–0.8: 2.5%;
+    0.8–1: 2.0%.
+  - Most remaining merges have no onset evidence at all, so no margin can flag them.
+
+- **To confirm on real clips:**
+  - The phase cue at real re-articulations: real tongue and lip attacks reset phase and add a
+    noise burst, which the synthesiser does not.
+  - The calibration of Θ in real rooms and phone noise floors. It is the most sensitive
+    parameter.
+  - Whether confidence < 0.5 picks out notes worth showing as doubtful.
+  - The onset cost for 5-minute takes on phones: one extra STFT, ~5 ms per second of audio in
+    Node.
+
 ## Not yet / ideas
 
 - Real-device tuning of thresholds with recordings of the owner's whistling (collected with D15).

@@ -4,6 +4,8 @@ import type { RoutingEvidence, TakeSource } from '../src/dsp/analyze';
 import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../src/dsp/notes';
 import { type Engine, analyzeWithEngine, userDetectionOptions } from '../src/core/engine';
 import { transcribe } from '../src/music/quantize';
+import { analyzeTake } from '../src/dsp/analyze';
+import { segmentNotes } from '../src/dsp/segment';
 import type { Meter, Score } from '../src/music/score';
 
 /**
@@ -87,9 +89,33 @@ const v2 = enginePipeline(
   'high-pass → whistle/voice routing → spectral whistle tracker or MPM (pitch-adaptive level) → detectNotes (unsmoothed dips vs the median level) → transcribe',
 );
 
+/**
+ * v2's analysis plus onset strength from the audio, then the note segmentation as one global
+ * search (src/dsp/segment.ts, DECISIONS.md D18) instead of detectNotes; the clip's user-level
+ * options only (no engine-specific detectNotes options apply).
+ */
+const v3n: Pipeline = {
+  name: 'v3n',
+  description: 'v2 analysis + onset strength → global note segmentation (segmentNotes) → transcribe',
+  run({ samples, sampleRate, detection, rhythm }) {
+    const { frames, source, routing } = analyzeTake(samples, sampleRate, { onsets: true });
+    const { notes } = segmentNotes(frames, userDetectionOptions(detection));
+    const metronome = rhythm.mode === 'metronome';
+    const { score } = transcribe(notes, {
+      grid: rhythm.grid,
+      meter: rhythm.meter,
+      qpm: metronome ? rhythm.qpm : undefined,
+      downbeatSec: metronome ? rhythm.downbeatSec : undefined,
+      octaveShift: 'auto',
+    });
+    return { notes, score, routing: { source, evidence: routing } };
+  },
+};
+
 export const PIPELINES: Record<string, Pipeline> = {
   current,
   v2,
+  v3n,
 };
 
 export const DEFAULT_PIPELINE = 'current';

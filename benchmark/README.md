@@ -126,7 +126,10 @@ real clips decide whether a change is accepted.
   barlines) or when the tune was read at half/double speed.
 - **rhythm exact** – clips with no interval or length error and no missing/extra/merged/split note.
 
-Pipelines that send each take to a whistle or a voice analysis path (`v2`) add a **routing**
+Pipeline `v3n` (experimental, DECISIONS.md D18) is the `v2` analysis plus onset strength, with
+the notes found by one global search (`segmentNotes`) instead of `detectNotes`.
+
+Pipelines that send each take to a whistle or a voice analysis path (`v2`, `v3n`) add a **routing**
 line: how many whistled clips went to the whistle path and hummed/sung ones to the voice path,
 with the reason for each wrong one; `latest.json` has the path and its evidence per clip.
 
