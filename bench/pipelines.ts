@@ -3,7 +3,7 @@
 import type { RoutingEvidence, TakeSource } from '../src/dsp/analyze';
 import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../src/dsp/notes';
 import { type Engine, analyzeWithEngine, userDetectionOptions } from '../src/core/engine';
-import { transcribe } from '../src/music/quantize';
+import { type RhythmModel, transcribe } from '../src/music/quantize';
 import type { Meter, Score } from '../src/music/score';
 
 /**
@@ -30,6 +30,12 @@ export interface PipelineInput {
     qpm?: number;
     downbeatSec?: number;
   };
+  /**
+   * Synthetic items only: the notes as the synthesiser performed them (onset jitter, tempo drift
+   * and early/late ends included, true pitches), for judging the rhythm stage on its own
+   * ("-oracle" pipelines, D19). Never used by the other pipelines.
+   */
+  oracleNotes?: DetectedNote[];
 }
 
 export interface PipelineOutput {
@@ -44,6 +50,8 @@ export interface Pipeline {
   name: string;
   description: string;
   run(input: PipelineInput): PipelineOutput;
+  /** Needs `oracleNotes`: the runner skips items without them (real clips). */
+  oracle?: boolean;
 }
 
 /**
@@ -51,7 +59,7 @@ export interface Pipeline {
  * app does: the engine's frames, the clip's user-level detection options plus the engine's own,
  * then the rhythm transcription.
  */
-export function enginePipeline(name: string, engine: Engine, description: string): Pipeline {
+export function enginePipeline(name: string, engine: Engine, description: string, rhythmModel: RhythmModel = 'greedy'): Pipeline {
   return {
     name,
     description,
@@ -65,6 +73,7 @@ export function enginePipeline(name: string, engine: Engine, description: string
         qpm: metronome ? rhythm.qpm : undefined,
         downbeatSec: metronome ? rhythm.downbeatSec : undefined,
         octaveShift: 'auto',
+        rhythmModel,
       });
       const { source, routing } = r.analysis;
       return { notes, score, ...(source && routing ? { routing: { source, evidence: routing } } : {}) };
@@ -87,9 +96,33 @@ const v2 = enginePipeline(
   'high-pass → whistle/voice routing → spectral whistle tracker or MPM (pitch-adaptive level) → detectNotes (unsmoothed dips vs the median level) → transcribe',
 );
 
+/** v2's analysis and notes with the metrical rhythm stage (D19). */
+const v2m = enginePipeline('v2m', 'v2', 'as v2, with the metrical rhythm model (joint bar position + tempo, D19) instead of the greedy tempo search', 'metrical');
+
+/**
+ * The rhythm stage alone (D19): the synthetic takes' performed notes instead of detected ones,
+ * so note-detection errors do not mix into the rhythm columns. Real clips have no such notes and
+ * are skipped.
+ */
+function oraclePipeline(name: string, rhythmModel: RhythmModel, description: string): Pipeline {
+  return {
+    name,
+    description,
+    oracle: true,
+    run({ oracleNotes, rhythm }) {
+      const notes = oracleNotes ?? [];
+      const { score } = transcribe(notes, { grid: rhythm.grid, meter: rhythm.meter, octaveShift: 'auto', rhythmModel });
+      return { notes, score };
+    },
+  };
+}
+
 export const PIPELINES: Record<string, Pipeline> = {
   current,
   v2,
+  v2m,
+  'greedy-oracle': oraclePipeline('greedy-oracle', 'greedy', 'performed notes of the synthetic takes (no detection) → greedy rhythm stage (as current/v2)'),
+  'metrical-oracle': oraclePipeline('metrical-oracle', 'metrical', 'performed notes of the synthetic takes (no detection) → metrical rhythm stage (as v2m)'),
 };
 
 export const DEFAULT_PIPELINE = 'current';

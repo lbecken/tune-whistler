@@ -3,7 +3,7 @@
 // (its first N melodies), so numbers stay comparable with it; a check that the harness works.
 // `synth-whistle-hard` / `synth-hum-hard` (below): metred melodies with the synthesiser's realism
 // features, to measure pitch-tracker changes before real clips exist.
-import { DEFAULT_DETECTION } from '../src/dsp/notes';
+import { DEFAULT_DETECTION, type DetectedNote } from '../src/dsp/notes';
 import { autoOctaveShift } from '../src/music/quantize';
 import { type Score, type ScoreNote, SIXTEENTH, TPQ } from '../src/music/score';
 import { detectKey } from '../src/music/theory';
@@ -73,8 +73,14 @@ export function syntheticItem(seed: number): BenchItem {
       sampleRate: SR,
       detection: { ...DEFAULT_DETECTION },
       rhythm: { grid: 3, meter: truth.meter, mode: 'free' },
+      oracleNotes: performedNotes(notes),
     },
   };
+}
+
+/** The synthesiser's notes as a perfect note detector would report them (oracle pipelines). */
+function performedNotes(notes: readonly SynthNote[]): DetectedNote[] {
+  return notes.map((n) => ({ start: n.start, end: n.start + n.dur, pitch: n.midi, midi: n.midi, cents: 0, clarity: 1, db: -20 }));
 }
 
 export function syntheticItems(count = SYNTH_COUNT): BenchItem[] {
@@ -406,6 +412,7 @@ export function hardItem(voice: HardVoice, seed: number): BenchItem {
       sampleRate: SYNTH_SAMPLE_RATE,
       detection: { ...DEFAULT_DETECTION },
       rhythm: { grid: 3, meter: take.truth.meter, mode: 'free' },
+      oracleNotes: performedNotes(take.notes),
     },
   };
 }

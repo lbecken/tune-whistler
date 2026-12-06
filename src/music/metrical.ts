@@ -1,0 +1,754 @@
+// Rhythm as a joint search over bar position and tempo (DECISIONS.md D19): a metrical hidden
+// Markov model in the style of Nakamura et al. (2017) and Cemgil & Kappen (2003).
+//
+// Hidden state at each note: where it sits in the bar (a position on the tick grid) and the
+// tempo (one of ~90 log-spaced bins). From one note to the next the position moves on by the
+// written inter-onset interval and the tempo takes a small random step; the observed interval in
+// seconds is the written one times the tempo, plus timing noise. Viterbi finds the most probable
+// positions and tempi for the whole take at once, so tempo and quantisation are decided together
+// and one badly timed note cannot shift the notes after it.
+//
+// Priors (musical knowledge, not fitted to our synthetic takes):
+// - Onsets: every grid position of the bar has a probability that a note starts there, by its
+//   metrical level (downbeat, half bar, beat, eighth, sixteenth) relative to the level of the
+//   last onset. The chance of the next onset d ticks ahead is "nothing in between, then an onset"
+//   (Temperley, Music and Probability, 2007). This makes strong positions likelier, penalises long
+//   notes that hide a stronger beat (syncopation), and so prefers the simpler score. The values
+//   are counted on 18 hand-encoded public-domain melodies (tests/rhythm-corpus.ts) and rounded.
+// - Tempo: a preference for beats near 100 per minute, applied per note, which settles the
+//   half/double-time choice when the onset prior alone is indifferent (e.g. tunes in eighths).
+// - Start: most tunes start on a downbeat; pickups are usually one beat or less.
+// - End: the last note's written end is usually a barline.
+//
+// After the onsets, written lengths are decided note by note: legato to the next note, or a
+// shorter note followed by a rest, whichever explains the measured sounding length better
+// (offsets are much noisier than onsets, and people release notes early).
+import { type Meter, TPQ, barTicks, beatTicks, isCompound } from './score';
+
+/** What the rhythm stage needs from a note. */
+export interface TimedNote {
+  start: number;
+  end: number;
+}
+
+export interface MetricalParams {
+  /** Timing noise of an inter-onset interval that does not shrink with it (s). Onsets scatter by
+   * about 15–25 ms; an interval has two of them. */
+  timingFloorSec: number;
+  /** Timing noise that grows with the interval (fraction of it). */
+  timingRel: number;
+  /** Share of intervals that are badly timed or cut by a spurious onset (a broad component). */
+  outlier: number;
+  /** Standard deviation of the change of log tempo from one note to the next. */
+  tempoWalk: number;
+  /** Centre of the per-note tempo preference (quarter notes per minute). */
+  preferredQpm: number;
+  /** Spread of the tempo preference, in octaves of tempo. */
+  tempoSpreadOctaves: number;
+  /** Tempi considered (quarter notes per minute). */
+  qpmRange: [number, number];
+  /** Ratio between neighbouring tempo bins. */
+  tempoStep: number;
+  /** A note before a rest, and the last note, sound for about this share of their written length. */
+  releaseRatio: number;
+  /** Spread of that share (natural log). */
+  releaseSpread: number;
+  /** Silence between notes that are written legato: a fixed part (s)… */
+  articulationSec: number;
+  /** …and a part proportional to the interval. */
+  articulationRel: number;
+  /** Prior probability that a note is followed by a written rest. */
+  restProb: number;
+  /** Onset probability of a sixteenth position (simple meters); the corpus has almost none. */
+  sixteenthProb: number;
+  /** Probability that a position at least as strong as the last onset's has no onset. */
+  syncopation: number;
+}
+
+export const METRICAL_DEFAULTS: MetricalParams = {
+  timingFloorSec: 0.025,
+  timingRel: 0.05,
+  outlier: 0.03,
+  tempoWalk: 0.033,
+  preferredQpm: 100,
+  tempoSpreadOctaves: 0.7,
+  qpmRange: [40, 240],
+  tempoStep: 1.02,
+  releaseRatio: 0.9,
+  releaseSpread: 0.2,
+  articulationSec: 0.07,
+  articulationRel: 0.1,
+  restProb: 0.1,
+  sixteenthProb: 0.02,
+  syncopation: 0.02,
+};
+
+// ---------------------------------------------------------------------------------------------
+// Metrical levels and onset probabilities
+
+/** 0 downbeat, 1 middle of a 4/4 or 12/8 bar, 2 beat, 3 first subdivision, 4 second, 5 finer. */
+export type Level = 0 | 1 | 2 | 3 | 4 | 5;
+
+/** The pulse: dotted quarter in 6/8, 9/8, 12/8; eighth in 3/8; else the beat. */
+function pulseTicks(meter: Meter): number {
+  if (isCompound(meter)) return 18;
+  if (meter.den === 8) return 6;
+  return beatTicks(meter);
+}
+
+export function levelOf(tick: number, meter: Meter): Level {
+  const bar = barTicks(meter);
+  const t = ((tick % bar) + bar) % bar;
+  if (t === 0) return 0;
+  const compound = isCompound(meter);
+  if (((meter.num === 4 && meter.den === 4) || (compound && meter.num === 12)) && t === bar / 2) return 1;
+  const pulse = pulseTicks(meter);
+  if (t % pulse === 0) return 2;
+  const sub = pulse === 6 ? 3 : 6;
+  if (t % sub === 0) return 3;
+  if (t % 3 === 0) return 4;
+  return 5;
+}
+
+/**
+ * Probability that a note starts at a grid position, given the level of the position where the
+ * last note started (Lerdahl & Jackendoff's "no syncopation" and "long notes on strong beats").
+ * Counted on the melodies in tests/rhythm-corpus.ts, 2 220 grid positions:
+ * - A position at least as strong as the last onset's almost always has an onset: a note does
+ *   not hide a stronger beat than its own. Exceptions (syncopations, rests on strong beats) are
+ *   5 of 304: `syncopation` (2%).
+ * - A weaker position has an onset with a probability by its level: after a downbeat or half
+ *   bar the next beat 134 of 234 (0.55), the half bar after a downbeat 2 of 18 (0.2 after
+ *   smoothing), an eighth 88 of 606 (0.15; compound meters 30 of 115, 0.26), a sixteenth almost
+ *   never in simple meters (4 of 893) and 14 of 153 in compound ones; these are raised to
+ *   `sixteenthProb` (and 2.5 times that) because whistled tunes do have dotted rhythms and runs.
+ * Level 5 (finer than a sixteenth, e.g. triplets) has probability 0: those positions are off the
+ * grid. Enabling triplets later means a 1-tick grid and a value for their level here.
+ */
+function weakOnsetProbs(meter: Meter, p: MetricalParams): number[] {
+  if (isCompound(meter)) return [1, 0.2, 0.55, 0.26, Math.min(0.5, 2.5 * p.sixteenthProb), 0];
+  return [1, 0.2, 0.55, 0.15, p.sixteenthProb, 0];
+}
+
+function onsetProb(level: Level, lastLevel: Level, weak: number[], p: MetricalParams): number {
+  if (level === 5) return 0;
+  return level <= lastLevel ? 1 - p.syncopation : weak[level];
+}
+
+/**
+ * Where the last note's written end falls. Printed tunes end on a barline, or, after a pickup,
+ * where the pickup started (the last bar completes the first): 16 of the 18 corpus tunes do one
+ * or the other (the rest end with a rest). Half each, and 10% for any other position, weighted
+ * by level.
+ */
+const END_BARLINE = 0.45;
+const END_PICKUP = 0.45;
+const END_OTHER = 0.1;
+const END_OTHER_WEIGHT = [1, 0.5, 0.5, 0.2, 0.05, 0];
+/** How likely a rest starts at a position of each level (relative weights). */
+const REST_START_PROB = [1, 1, 1, 0.5, 0.1, 0];
+
+// ---------------------------------------------------------------------------------------------
+// The model for one meter and grid
+
+const LN2PI_2 = 0.5 * Math.log(2 * Math.PI);
+/** Timing noise is Student-t with 4 degrees of freedom: a Gaussian core with heavier tails, so a
+ * timing noise set a little too small does not make the tempo chase every late note. */
+const NU = 4;
+/** log Γ(5/2) − log Γ(2) − ½ log(4π). */
+const T_CONST = Math.log(0.75 * Math.sqrt(Math.PI)) - 0.5 * Math.log(NU * Math.PI);
+/** Search: states more than this many nats behind the best are dropped (exact in practice). */
+const BEAM = 30;
+/** Intervals more than this factor away from the expected length are left to the outlier part. */
+const OUTLIER_RANGE = Math.log(1.6);
+const OUTLIER_FACTOR = 1.6;
+
+function logAddExp(a: number, b: number): number {
+  if (a === -Infinity) return b;
+  if (b === -Infinity) return a;
+  return a > b ? a + Math.log1p(Math.exp(b - a)) : b + Math.log1p(Math.exp(a - b));
+}
+
+interface Model {
+  meter: Meter;
+  params: MetricalParams;
+  unit: number;
+  bar: number;
+  /** Grid positions per bar. */
+  J: number;
+  /** Longest interval, in grid steps. */
+  maxSteps: number;
+  /** prior[j * (maxSteps + 1) + n]: log P(next onset n steps after position j). */
+  prior: Float64Array;
+  K: number;
+  /** Seconds per tick of each tempo bin. */
+  spt: Float64Array;
+  qpm: Float64Array;
+  /** Per-note tempo preference. */
+  pref: Float64Array;
+  W: number;
+  walk: Float64Array;
+  init: Float64Array;
+  /** Share of END_OTHER for each position. */
+  endOther: Float64Array;
+  /** log P(last note ends at position e) with the start position unknown (its prior). */
+  endMarginal: Float64Array;
+  restLog: Float64Array;
+}
+
+export interface ModelOptions {
+  grid: number;
+  meter: Meter;
+  /** A known tempo (the user typed it): the search stays close to it. */
+  qpm?: number;
+  params?: Partial<MetricalParams>;
+}
+
+function buildModel(o: ModelOptions): Model {
+  const params = { ...METRICAL_DEFAULTS, ...o.params };
+  const meter = o.meter;
+  const unit = o.grid;
+  const bar = barTicks(meter);
+  const J = bar / unit;
+  const maxSteps = Math.ceil(Math.max(2 * bar, 8 * TPQ) / unit);
+  const weak = weakOnsetProbs(meter, params);
+  const levels = Array.from({ length: J }, (_, j) => levelOf(j * unit, meter));
+  const S = maxSteps + 1;
+  const prior = new Float64Array(J * S).fill(-Infinity);
+  for (let j = 0; j < J; j++) {
+    let skipped = 0;
+    for (let n = 1; n <= maxSteps; n++) {
+      const to = (j + n) % J;
+      const v = onsetProb(levels[to], levels[j], weak, params);
+      prior[j * S + n] = skipped + Math.log(v);
+      skipped += Math.log1p(-v);
+    }
+  }
+  const q = weak;
+
+  let [lo, hi] = params.qpmRange;
+  let prefCentre = params.preferredQpm;
+  let prefSpread = params.tempoSpreadOctaves;
+  if (o.qpm) {
+    lo = o.qpm / 1.15;
+    hi = o.qpm * 1.15;
+    prefCentre = o.qpm;
+    prefSpread = 0.05;
+  }
+  const qpms: number[] = [];
+  for (let x = lo; x <= hi * 1.0001; x *= params.tempoStep) qpms.push(x);
+  const K = qpms.length;
+  const qpm = Float64Array.from(qpms);
+  const spt = Float64Array.from(qpms, (x) => 60 / x / TPQ);
+  const pref = Float64Array.from(qpms, (x) => -0.5 * (Math.log2(x / prefCentre) / prefSpread) ** 2);
+  const sigmaBins = params.tempoWalk / Math.log(params.tempoStep);
+  const W = Math.max(1, Math.ceil(3 * sigmaBins));
+  const walkRaw = Array.from({ length: 2 * W + 1 }, (_, i) => -0.5 * ((i - W) / sigmaBins) ** 2);
+  const walkNorm = walkRaw.reduce((a, b) => logAddExp(a, b), -Infinity);
+  const walk = Float64Array.from(walkRaw, (v) => v - walkNorm);
+
+  // Start: a downbeat (60%), the last beat before one (one-beat pickup, 20%), anywhere else by
+  // the onset prior of its level (20%). Corpus: 11 of 18 tunes start on the downbeat, 5 of the
+  // 7 pickups are one beat or less.
+  const init = new Float64Array(J);
+  const pulse = pulseTicks(meter);
+  const lastBeat = (bar - pulse) / unit;
+  let otherSum = 0;
+  for (let j = 1; j < J; j++) if (j !== lastBeat) otherSum += q[levelOf(j * unit, meter)];
+  for (let j = 0; j < J; j++) {
+    if (j === 0) init[j] = Math.log(0.6);
+    else if (j === lastBeat) init[j] = Math.log(0.2);
+    else init[j] = Math.log(0.2 * (otherSum > 0 ? q[levelOf(j * unit, meter)] / otherSum : 0));
+  }
+  const endW = Array.from({ length: J }, (_, j) => END_OTHER_WEIGHT[levelOf(j * unit, meter)]);
+  const endWSum = endW.reduce((a, b) => a + b, 0);
+  const endOther = Float64Array.from(endW, (w) => w / endWSum);
+  const endMarginal = Float64Array.from({ length: J }, (_, e) => Math.log((e === 0 ? END_BARLINE : 0) + END_PICKUP * Math.exp(init[e]) + END_OTHER * endOther[e]));
+  const restLog = Float64Array.from({ length: J }, (_, j) => Math.log(REST_START_PROB[levelOf(j * unit, meter)]));
+  return { meter, params, unit, bar, J, maxSteps, prior, K, spt, qpm, pref, W, walk, init, endOther, endMarginal, restLog };
+}
+
+/** log P(last note ends at each position | the first note was at position j0). */
+function endGiven(m: Model, j0: number): Float64Array {
+  return Float64Array.from({ length: m.J }, (_, e) => Math.log((e === 0 ? END_BARLINE : 0) + (e === j0 ? END_PICKUP : 0) + END_OTHER * m.endOther[e]));
+}
+
+/** log density of an observed interval `x` (s) when `mu` (s) was intended. */
+function logEmission(x: number, mu: number, p: MetricalParams): number {
+  const r = Math.log(x / mu);
+  const s = Math.sqrt(p.timingRel ** 2 + (p.timingFloorSec / mu) ** 2);
+  const z = r / s;
+  const g = Math.log1p(-p.outlier) + T_CONST - ((NU + 1) / 2) * Math.log1p((z * z) / NU) - Math.log(s);
+  const out = Math.abs(r) <= OUTLIER_RANGE ? Math.log(p.outlier / (2 * OUTLIER_RANGE)) : -Infinity;
+  return logAddExp(g, out);
+}
+
+/** log density (per second) of a sounding length `s` for a written length of `w` seconds. */
+function logRelease(s: number, w: number, p: MetricalParams, outlier = 0.05): number {
+  const r = Math.log(Math.max(1e-3, s) / (p.releaseRatio * w));
+  const z = r / p.releaseSpread;
+  const g = Math.log1p(-outlier) - 0.5 * z * z - Math.log(p.releaseSpread * s) - LN2PI_2;
+  const range = Math.log(4);
+  const out = Math.abs(r) <= range ? Math.log(outlier / (2 * range * s)) : -Infinity;
+  return logAddExp(g, out);
+}
+
+/** Best written length (grid steps) of the last note starting at grid position j, and its log score. */
+function finalLength(m: Model, endLog: Float64Array, j: number, sounding: number, spt: number): { steps: number; log: number } {
+  let best = { steps: 1, log: -Infinity };
+  for (let n = 1; n <= m.maxSteps; n++) {
+    const end = endLog[(j + n) % m.J];
+    if (end === -Infinity) continue;
+    // Its length is the least certain of all (held as long as the singer likes): only where it
+    // ends counts, not which beats it covers.
+    const v = end + logRelease(sounding, n * m.unit * spt, m.params);
+    if (v > best.log) best = { steps: n, log: v };
+  }
+  return best;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Decoding
+
+export interface RhythmReading {
+  /** Note starts in ticks from the first note (the first is 0). */
+  starts: number[];
+  /** Written lengths in ticks. */
+  durs: number[];
+  /** Anacrusis in ticks (0 when the first note is on a downbeat). */
+  pickup: number;
+  /** Representative tempo: median of the local tempo along the take (quarter notes per minute). */
+  qpm: number;
+  /** Joint log probability of this reading under the model (onsets, tempi, last note). */
+  logProb: number;
+}
+
+interface Path {
+  /** Bar position (grid index) of the first note. */
+  j0: number;
+  /** Intervals in grid steps. */
+  steps: number[];
+  /** Tempo bin of each note (the tempo of the interval ending at it; note 0: the initial one). */
+  k: number[];
+  finalSteps: number;
+  logProb: number;
+}
+
+/** Viterbi over the whole take; with `fixedJ0`, only readings whose first note is at that position. */
+function viterbi(m: Model, notes: readonly TimedNote[], fixedJ0?: number): Path {
+  const { J, K, W, maxSteps, spt, pref, walk, prior, params } = m;
+  const S = maxSteps + 1;
+  const N = notes.length;
+  const JK = J * K;
+  let delta = new Float64Array(JK);
+  for (let j = 0; j < J; j++) {
+    const init = fixedJ0 === undefined || fixedJ0 === j ? m.init[j] : -Infinity;
+    for (let k = 0; k < K; k++) delta[j * K + k] = init + pref[k];
+  }
+  const back = new Int32Array(Math.max(0, N - 1) * JK);
+  const backSteps = new Int16Array(Math.max(0, N - 1) * JK);
+  const M = new Float64Array(JK);
+  const Marg = new Int32Array(JK);
+  const emis = new Float64Array(S);
+  const colActive = new Uint8Array(K);
+  for (let i = 1; i < N; i++) {
+    const x = Math.max(0.01, notes[i].start - notes[i - 1].start);
+    // Tempo step: M[j,k'] = max_k delta[j,k] + walk(k' − k), only near the live tempo bins.
+    M.fill(-Infinity);
+    colActive.fill(0);
+    for (let j = 0; j < J; j++) {
+      const row = j * K;
+      let kmin = K;
+      let kmax = -1;
+      for (let k = 0; k < K; k++) {
+        if (delta[row + k] !== -Infinity) {
+          if (k < kmin) kmin = k;
+          kmax = k;
+        }
+      }
+      if (kmax < 0) continue;
+      for (let k2 = Math.max(0, kmin - W); k2 <= Math.min(K - 1, kmax + W); k2++) {
+        colActive[k2] = 1;
+        let best = -Infinity;
+        let arg = -1;
+        const a = Math.max(0, k2 - W);
+        const b = Math.min(K - 1, k2 + W);
+        for (let k = a; k <= b; k++) {
+          const v = delta[row + k] + walk[k2 - k + W];
+          if (v > best) {
+            best = v;
+            arg = k;
+          }
+        }
+        M[row + k2] = best;
+        Marg[row + k2] = arg;
+      }
+    }
+    const next = new Float64Array(JK).fill(-Infinity);
+    const off = (i - 1) * JK;
+    for (let k2 = 0; k2 < K; k2++) {
+      if (!colActive[k2]) continue;
+      const stepSec = m.unit * spt[k2];
+      let lo = Math.ceil(x / OUTLIER_FACTOR / stepSec);
+      let hi = Math.floor((x * OUTLIER_FACTOR) / stepSec);
+      lo = Math.min(maxSteps, Math.max(1, lo));
+      hi = Math.min(maxSteps, Math.max(lo, hi));
+      for (let n = lo; n <= hi; n++) emis[n] = logEmission(x, n * stepSec, params);
+      for (let j = 0; j < J; j++) {
+        const base = M[j * K + k2];
+        if (base === -Infinity) continue;
+        const pr = j * S;
+        for (let n = lo; n <= hi; n++) {
+          const pv = prior[pr + n];
+          if (pv === -Infinity) continue;
+          const v = base + pv + emis[n];
+          const to = ((j + n) % J) * K + k2;
+          if (v > next[to]) {
+            next[to] = v;
+            back[off + to] = j * K + Marg[j * K + k2];
+            backSteps[off + to] = n;
+          }
+        }
+      }
+      for (let j = 0; j < J; j++) next[j * K + k2] += pref[k2];
+    }
+    // Beam: drop states that are hopelessly behind.
+    let top = -Infinity;
+    for (let t = 0; t < JK; t++) if (next[t] > top) top = next[t];
+    for (let t = 0; t < JK; t++) if (next[t] < top - BEAM) next[t] = -Infinity;
+    delta = next;
+  }
+  // The last note: its written length and where it ends.
+  const last = notes[N - 1];
+  const sounding = Math.max(0.01, last.end - last.start);
+  let bestIdx = 0;
+  let bestVal = -Infinity;
+  let bestFinal = 1;
+  const endLog = fixedJ0 === undefined ? m.endMarginal : endGiven(m, fixedJ0);
+  for (let j = 0; j < J; j++) {
+    for (let k = 0; k < K; k++) {
+      const d = delta[j * K + k];
+      if (d === -Infinity) continue;
+      const f = finalLength(m, endLog, j, sounding, spt[k]);
+      if (d + f.log > bestVal) {
+        bestVal = d + f.log;
+        bestIdx = j * K + k;
+        bestFinal = f.steps;
+      }
+    }
+  }
+  const steps: number[] = new Array(Math.max(0, N - 1));
+  const ks: number[] = new Array(N);
+  let idx = bestIdx;
+  for (let i = N - 1; i >= 1; i--) {
+    const off = (i - 1) * JK;
+    ks[i] = idx % K;
+    steps[i - 1] = backSteps[off + idx];
+    idx = back[off + idx];
+  }
+  ks[0] = idx % K;
+  return { j0: Math.floor(idx / K), steps, k: ks, finalSteps: bestFinal, logProb: bestVal };
+}
+
+interface StartScore {
+  j0: number;
+  logProb: number;
+  /** Tempo bin of each note. */
+  k: number[];
+  finalSteps: number;
+}
+
+/**
+ * Log probability of a fixed reading (intervals in grid steps) for each possible position of
+ * the first note in `starts` (default: all), maximised over the tempo path. With `finalSteps`
+ * the last note's length is fixed too. All starts share one pass, so the emissions are computed
+ * once per note.
+ */
+function scoreStarts(m: Model, notes: readonly TimedNote[], steps: readonly number[], finalSteps?: number, starts?: readonly number[]): StartScore[] {
+  const { K, W, J, spt, pref, walk, prior, maxSteps, params } = m;
+  const S = maxSteps + 1;
+  const N = notes.length;
+  const js = starts ?? Array.from({ length: J }, (_, j) => j);
+  const R = js.length;
+  let delta = new Float64Array(R * K);
+  let next = new Float64Array(R * K);
+  for (let r = 0; r < R; r++) for (let k = 0; k < K; k++) delta[r * K + k] = m.init[js[r]] + pref[k];
+  const back = new Int16Array(Math.max(0, N - 1) * R * K);
+  const kmin = new Int32Array(R).fill(0);
+  const kmax = new Int32Array(R).fill(K - 1);
+  const emis = new Float64Array(K);
+  let cum = 0;
+  for (let i = 1; i < N; i++) {
+    const n = steps[i - 1];
+    const x = Math.max(0.01, notes[i].start - notes[i - 1].start);
+    let lo = K;
+    let hi = -1;
+    for (let r = 0; r < R; r++) {
+      if (kmax[r] < 0) continue;
+      lo = Math.min(lo, Math.max(0, kmin[r] - W));
+      hi = Math.max(hi, Math.min(K - 1, kmax[r] + W));
+    }
+    for (let k2 = lo; k2 <= hi; k2++) emis[k2] = logEmission(x, n * m.unit * spt[k2], params) + pref[k2];
+    next.fill(-Infinity);
+    const off = (i - 1) * R * K;
+    for (let r = 0; r < R; r++) {
+      if (kmax[r] < 0) continue;
+      const j = (js[r] + cum) % J;
+      const pv = n >= 1 && n <= maxSteps ? prior[j * S + n] : -Infinity;
+      const row = r * K;
+      const a0 = Math.max(0, kmin[r] - W);
+      const b0 = Math.min(K - 1, kmax[r] + W);
+      let top = -Infinity;
+      for (let k2 = a0; k2 <= b0; k2++) {
+        let best = -Infinity;
+        let arg = 0;
+        for (let k = Math.max(kmin[r], k2 - W); k <= Math.min(kmax[r], k2 + W); k++) {
+          const v = delta[row + k] + walk[k2 - k + W];
+          if (v > best) {
+            best = v;
+            arg = k;
+          }
+        }
+        const v = best + pv + emis[k2];
+        next[row + k2] = v;
+        back[off + row + k2] = arg;
+        if (v > top) top = v;
+      }
+      // Beam, as in viterbi(), per start.
+      kmin[r] = K;
+      kmax[r] = -1;
+      for (let k2 = a0; k2 <= b0; k2++) {
+        if (!(next[row + k2] >= top - BEAM)) next[row + k2] = -Infinity;
+        else {
+          if (k2 < kmin[r]) kmin[r] = k2;
+          kmax[r] = k2;
+        }
+      }
+    }
+    [delta, next] = [next, delta];
+    cum += n;
+  }
+  const last = notes[N - 1];
+  const sounding = Math.max(0.01, last.end - last.start);
+  const out: StartScore[] = [];
+  for (let r = 0; r < R; r++) {
+    const j0 = js[r];
+    const j = (j0 + cum) % J;
+    const endLog = endGiven(m, j0);
+    let bestK = 0;
+    let bestVal = -Infinity;
+    let bestFinal = 1;
+    for (let k = Math.max(0, kmin[r]); k <= kmax[r]; k++) {
+      const d = delta[r * K + k];
+      if (d === -Infinity) continue;
+      let f: { steps: number; log: number };
+      if (finalSteps !== undefined) {
+        f = { steps: finalSteps, log: endLog[(j + finalSteps) % J] + logRelease(sounding, finalSteps * m.unit * spt[k], params) };
+      } else f = finalLength(m, endLog, j, sounding, spt[k]);
+      if (d + f.log > bestVal) {
+        bestVal = d + f.log;
+        bestK = k;
+        bestFinal = f.steps;
+      }
+    }
+    const ks = new Array<number>(N);
+    ks[N - 1] = bestK;
+    for (let i = N - 1; i >= 1; i--) ks[i - 1] = back[(i - 1) * R * K + r * K + ks[i]];
+    out.push({ j0, logProb: bestVal, k: ks, finalSteps: bestFinal });
+  }
+  return out;
+}
+
+function scorePath(m: Model, notes: readonly TimedNote[], j0: number, steps: readonly number[], finalSteps?: number): StartScore {
+  return scoreStarts(m, notes, steps, finalSteps, [j0])[0];
+}
+
+/** Median of the local tempo (±2 intervals around each note), in quarter notes per minute. */
+function medianTempo(notes: readonly TimedNote[], startsTicks: readonly number[]): number {
+  const N = notes.length;
+  if (N < 2) return NaN;
+  const local: number[] = [];
+  for (let i = 0; i < N - 1; i++) {
+    const a = Math.max(0, i - 2);
+    const b = Math.min(N - 1, i + 3);
+    const sec = notes[b].start - notes[a].start;
+    const ticks = startsTicks[b] - startsTicks[a];
+    if (sec > 0 && ticks > 0) local.push((60 * ticks) / TPQ / sec);
+  }
+  local.sort((x, y) => x - y);
+  const h = local.length >> 1;
+  return local.length % 2 ? local[h] : (local[h - 1] + local[h]) / 2;
+}
+
+/**
+ * Written lengths in grid steps: legato up to the next note, or a shorter note and a rest when
+ * that explains the measured sounding length better. `spt` is the local tempo of each note.
+ */
+function writtenSteps(m: Model, notes: readonly TimedNote[], j0: number, steps: readonly number[], spt: readonly number[], finalSteps: number): number[] {
+  const p = m.params;
+  const out: number[] = [];
+  let j = j0;
+  for (let i = 0; i < notes.length; i++) {
+    if (i === notes.length - 1) {
+      out.push(finalSteps);
+      break;
+    }
+    const d = steps[i];
+    const x = notes[i + 1].start - notes[i].start;
+    const s = Math.max(0.01, Math.min(x, notes[i].end - notes[i].start));
+    const gap = x - s;
+    const sa = Math.sqrt(p.articulationSec ** 2 + (p.articulationRel * x) ** 2);
+    // Legato: the silence is articulation (half-normal).
+    let best = Math.log1p(-p.restProb) + Math.log(2) - 0.5 * (gap / sa) ** 2 - Math.log(sa) - LN2PI_2;
+    let bestL = d;
+    for (let L = 1; L < d; L++) {
+      const pos = m.restLog[(j + L) % m.J];
+      if (pos === -Infinity) continue;
+      const v = Math.log(p.restProb) + pos + logRelease(s, L * m.unit * spt[i], p);
+      if (v > best) {
+        best = v;
+        bestL = L;
+      }
+    }
+    out.push(bestL);
+    j = (j + d) % m.J;
+  }
+  return out;
+}
+
+function reading(m: Model, notes: readonly TimedNote[], j0: number, steps: readonly number[], ks: readonly number[], finalSteps: number, logProb: number): RhythmReading {
+  const u = m.unit;
+  const starts = [0];
+  for (const n of steps) starts.push(starts[starts.length - 1] + n * u);
+  // The tempo of note i's own interval is the bin of note i + 1.
+  const spt = notes.map((_, i) => m.spt[ks[Math.min(ks.length - 1, i + 1)]]);
+  const durs = writtenSteps(m, notes, j0, steps, spt, finalSteps).map((n) => n * u);
+  const p0 = j0 * u;
+  const qpm = notes.length >= 2 ? medianTempo(notes, starts) : m.qpm[ks[0]];
+  return { starts, durs, pickup: p0 === 0 ? 0 : m.bar - p0, qpm, logProb };
+}
+
+export interface DecodeOptions extends ModelOptions {}
+
+/** The most probable rhythm of a take (notes sorted by start). */
+export function decodeRhythm(notes: readonly TimedNote[], o: DecodeOptions): RhythmReading {
+  if (notes.length === 0) return { starts: [], durs: [], pickup: 0, qpm: o.qpm ?? 100, logProb: 0 };
+  const m = buildModel(o);
+  const path = bestPath(m, notes);
+  return reading(m, notes, path.j0, path.steps, path.k, path.finalSteps, path.logProb);
+}
+
+/**
+ * The most probable reading. The end of the tune depends on where it started (a pickup), which
+ * the Viterbi state does not hold, so: decode once with the start marginalised in the end prior,
+ * find the best start for those intervals, and if it differs from the first pass's, decode again
+ * with that start fixed and keep the better of the two.
+ */
+function bestPath(m: Model, notes: readonly TimedNote[]): Path {
+  const first = viterbi(m, notes);
+  const re = bestDownbeat(m, notes, first.steps);
+  if (!re) return first;
+  const rescored: Path = { j0: re.j0, steps: first.steps, k: re.k, finalSteps: re.finalSteps, logProb: re.logProb };
+  if (re.j0 === first.j0) return rescored;
+  // The intervals were decoded for another start: decode again with this start.
+  const fixed = viterbi(m, notes, re.j0);
+  return fixed.logProb > rescored.logProb ? fixed : rescored;
+}
+
+// ---------------------------------------------------------------------------------------------
+// Alternatives and meter scores
+
+export type AlternativeKind = 'best' | 'half' | 'double' | 'downbeat';
+
+export interface RhythmAlternative {
+  kind: AlternativeKind;
+  reading: RhythmReading;
+  /** logProb − the best reading's logProb (≤ 0 for all but rounding). */
+  relative: number;
+}
+
+export interface AlternativesOptions extends DecodeOptions {
+  /** Other downbeats are listed when within this many nats of the best (default 6). */
+  downbeatWithin?: number;
+  /** At most this many other downbeats (default 2). */
+  maxDownbeats?: number;
+}
+
+/** Best first position for fixed intervals, and its score. */
+function bestDownbeat(m: Model, notes: readonly TimedNote[], steps: readonly number[], finalSteps?: number): StartScore | null {
+  let best: StartScore | null = null;
+  for (const sc of scoreStarts(m, notes, steps, finalSteps)) if (sc.logProb > -Infinity && (!best || sc.logProb > best.logProb)) best = sc;
+  return best;
+}
+
+/**
+ * The best reading and plausible others, best first: the same rhythm at double time (all
+ * written values ×2) and half time (÷2, when it stays on the grid), and other downbeats (the
+ * same intervals with the barlines elsewhere) that score within `downbeatWithin` nats.
+ * Each re-scaled reading gets its own best downbeat. `relative` is the difference in log
+ * probability to the best reading (e.g. −2.3 = ten times less likely).
+ */
+export function rhythmAlternatives(notes: readonly TimedNote[], o: AlternativesOptions): RhythmAlternative[] {
+  if (notes.length === 0) return [];
+  const m = buildModel(o);
+  const path = bestPath(m, notes);
+  const best = reading(m, notes, path.j0, path.steps, path.k, path.finalSteps, path.logProb);
+  const out: RhythmAlternative[] = [{ kind: 'best', reading: best, relative: 0 }];
+
+  // Half/double time are re-scalings of the best reading's written values (tempo with them),
+  // scored in a model whose tempo range reaches that tempo (a known tempo is not imposed).
+  const [lo, hi] = { ...METRICAL_DEFAULTS, ...o.params }.qpmRange;
+  for (const [kind, f] of [['double', 2], ['half', 0.5]] as const) {
+    const q = best.qpm * f;
+    const wide = buildModel({ ...o, qpm: undefined, params: { ...o.params, qpmRange: [Math.min(lo, best.qpm / 1.3, q / 1.3), Math.max(hi, best.qpm * 1.3, q * 1.3)] } });
+    const steps = path.steps.map((n) => n * f);
+    const fin = path.finalSteps * f;
+    if (!steps.every((n) => Number.isInteger(n) && n >= 1 && n <= m.maxSteps) || !Number.isInteger(fin) || fin < 1 || fin > m.maxSteps) continue;
+    const b = bestDownbeat(wide, notes, steps, fin);
+    if (!b) continue;
+    const r = reading(wide, notes, b.j0, steps, b.k, b.finalSteps, b.logProb);
+    // Lengths are the best reading's, re-scaled (a consistent re-scaling).
+    r.durs = best.durs.map((d) => d * f);
+    const refined = scorePath(wide, notes, path.j0, path.steps, path.finalSteps).logProb;
+    out.push({ kind, reading: r, relative: b.logProb - refined });
+  }
+
+  const within = o.downbeatWithin ?? 6;
+  const maxDown = o.maxDownbeats ?? 2;
+  const others: RhythmAlternative[] = [];
+  for (const sc of scoreStarts(m, notes, path.steps)) {
+    if (sc.j0 === path.j0) continue;
+    const rel = sc.logProb - path.logProb;
+    if (!(rel >= -within)) continue;
+    const r = reading(m, notes, sc.j0, path.steps, sc.k, sc.finalSteps, sc.logProb);
+    others.push({ kind: 'downbeat', reading: r, relative: rel });
+  }
+  others.sort((a, b) => b.relative - a.relative);
+  out.push(...others.slice(0, maxDown));
+  return out;
+}
+
+export interface MeterScore {
+  meter: Meter;
+  logProb: number;
+  /** logProb − the best meter's logProb. */
+  relative: number;
+}
+
+/**
+ * How well the take fits each meter: the log probability of its best reading in that meter,
+ * best first. Cheap (one decode per meter), so the UI can suggest "this may be in 3/4".
+ */
+export function scoreMeters(notes: readonly TimedNote[], meters: readonly Meter[], o: Omit<DecodeOptions, 'meter'>): MeterScore[] {
+  if (notes.length === 0) return meters.map((meter) => ({ meter, logProb: 0, relative: 0 }));
+  const scored = meters.map((meter) => ({ meter, logProb: bestPath(buildModel({ ...o, meter }), notes).logProb }));
+  const top = Math.max(...scored.map((s) => s.logProb));
+  return scored.map((s) => ({ ...s, relative: s.logProb - top })).sort((a, b) => b.logProb - a.logProb);
+}
+
+/** Exposed for tests: the log probability of a given reading (first note's bar position and starts in ticks). */
+export function readingLogProb(notes: readonly TimedNote[], o: DecodeOptions, firstPosition: number, starts: readonly number[], finalDur?: number): number {
+  const m = buildModel(o);
+  const steps = starts.slice(1).map((s, i) => (s - starts[i]) / m.unit);
+  return scorePath(m, notes, firstPosition / m.unit, steps, finalDur === undefined ? undefined : finalDur / m.unit).logProb;
+}
