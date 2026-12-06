@@ -8,7 +8,7 @@ import { decodeRhythm, levelOf, readingLogProb, rhythmAlternatives, scoreMeters 
 import { engrave, isWritable } from '../src/music/engrave';
 import { type Meter, type Score, barTicks, isCompound } from '../src/music/score';
 import { MELODIES, rng, timeMelody } from '../scripts/whistle-synth.mjs';
-import { CORPUS, type CorpusTune } from './rhythm-corpus';
+import { CORPUS, type CorpusTune, SYNCOPATED } from './rhythm-corpus';
 
 const Q4: Meter = { num: 4, den: 4 };
 const Q3: Meter = { num: 3, den: 4 };
@@ -265,7 +265,7 @@ describe('metrical rhythm: alternatives and meters', () => {
 
   it('prefers 3/4 for waltz tunes and 4/4 for Ode to Joy', () => {
     const meters: Meter[] = [Q4, Q3, { num: 6, den: 8 }];
-    const waltz: CorpusTune = { name: 'waltz', meter: Q3, pickup: 0, rhythm: Array.from({ length: 4 }, () => [8, 4, 4, 4, 4, 8, 4, 4, 4, 12]).flat() };
+    const waltz: CorpusTune = { name: 'waltz', meter: Q3, pickup: 0, rhythm: Array.from({ length: 4 }, () => [8, 4, 4, 4, 4, 8, 4, 12]).flat() };
     for (const tune of [waltz, CORPUS.find((c) => c.name === 'Amazing Grace')!]) {
       const { notes } = perform(tune, 110, 0.015, 0.05, 2);
       const s = scoreMeters(notes, meters, { grid: 3 });
@@ -305,36 +305,115 @@ describe('metrical rhythm: alternatives and meters', () => {
   });
 });
 
-describe('metrical rhythm: priors agree with the hand-encoded tunes', () => {
-  it('a note almost never hides a position at least as strong as its own; weaker positions follow the stated rates', () => {
-    let strong = 0;
-    let strongOnsets = 0;
-    let beatAfterBar = 0;
-    let beatAfterBarOnsets = 0;
-    for (const t of CORPUS) {
-      const bar16 = barTicks(t.meter) / 3;
-      const pos0 = (bar16 - t.pickup) % bar16;
-      const onsets = new Set<number>();
-      let abs = 0;
-      for (const x of t.rhythm) {
-        if (x > 0) onsets.add(abs);
-        abs += Math.abs(x);
-      }
-      let last = -1;
-      for (let a = 0; a < abs; a++) {
-        const lv = levelOf(((pos0 + a) % bar16) * 3, t.meter);
-        if (last >= 0 && lv <= last) {
-          strong++;
-          if (onsets.has(a)) strongOnsets++;
-        }
-        if (last >= 0 && last <= 1 && lv === 2 && !isCompound(t.meter)) {
-          beatAfterBar++;
-          if (onsets.has(a)) beatAfterBarOnsets++;
-        }
-        if (onsets.has(a)) last = lv;
+describe('metrical rhythm: syncopation and unmetred rhythms', () => {
+  // Written intervals up to half/double time: the number of intervals that differ.
+  function ioiErrors(pred: number[], truth: number[]) {
+    return Math.min(...[1, 2, 0.5].map((f) => pred.slice(1).filter((s, i) => (s - pred[i]) * f !== truth[i + 1] - truth[i]).length));
+  }
+
+  it('writes syncopated figures exactly when played with ≤ 15 ms jitter', () => {
+    for (const t of SYNCOPATED) {
+      for (const qpm of [80, 100, 120]) {
+        const { notes, starts } = perform(t, qpm, 0.015, 0, qpm + 1);
+        const { score } = transcribe(notes, metrical({ grid: 3, meter: t.meter }));
+        expect(ioiErrors(score.notes.map((n) => n.start), starts), `${t.name} at ${qpm} qpm`).toBe(0);
+        expectValidScore(score);
       }
     }
-    expect(1 - strongOnsets / strong).toBeLessThan(0.03); // model: 2%
-    expect(Math.abs(beatAfterBarOnsets / beatAfterBar - 0.55)).toBeLessThan(0.05); // model: 0.55
+  });
+
+  it('syncopated figures nearly survive ±25 ms jitter and ±8% tempo drift', () => {
+    let wrong = 0;
+    let intervals = 0;
+    let exact = 0;
+    let runs = 0;
+    for (const t of SYNCOPATED) {
+      for (const [qpm, drift] of [[80, 0.08], [100, -0.08], [120, 0.08], [120, -0.08]] as const) {
+        const { notes, starts } = perform(t, qpm, 0.025, drift, qpm * 3 + (drift > 0 ? 1 : 0));
+        const { score } = transcribe(notes, metrical({ grid: 3, meter: t.meter }));
+        const e = ioiErrors(score.notes.map((n) => n.start), starts);
+        wrong += e;
+        intervals += starts.length - 1;
+        runs++;
+        if (e === 0) exact++;
+      }
+    }
+    expect(exact / runs).toBeGreaterThanOrEqual(0.9);
+    expect(wrong / intervals).toBeLessThan(0.01);
+  });
+
+  it('writes unmetred random rhythms as performed when the timing is clear', () => {
+    // The bench's `synthetic` group in miniature: lengths drawn at random from a sixteenth to a
+    // half note (no metre, syncopations anywhere), ±10 ms jitter, 70–150 qpm.
+    let wrong = 0;
+    let intervals = 0;
+    for (let seed = 1; seed <= 24; seed++) {
+      const r = rng(seed * 31);
+      const rhythm = Array.from({ length: 16 }, () => [2, 2, 4, 4, 4, 4, 6, 8, 1][Math.floor(r() * 9)]);
+      const t: CorpusTune = { name: `random ${seed}`, meter: Q4, pickup: 0, rhythm };
+      const { notes, starts } = perform(t, 70 + r() * 80, 0.01, 0, seed);
+      const { score } = transcribe(notes, metrical({ grid: 3, meter: Q4 }));
+      wrong += ioiErrors(score.notes.map((n) => n.start), starts);
+      intervals += starts.length - 1;
+    }
+    expect(wrong / intervals).toBeLessThan(0.03);
+  });
+
+  it('tells a folk tune from a syncopated one', () => {
+    const ode = decodeRhythm(perform(CORPUS[0], 100, 0.015).notes, { grid: 3, meter: Q4 });
+    expect(ode.style).toBe('folk');
+    const rag = SYNCOPATED.find((t) => t.name.startsWith('The Entertainer'))!;
+    expect(decodeRhythm(perform(rag, 100, 0.015).notes, { grid: 3, meter: rag.meter }).style).toBe('syncopated');
+  });
+});
+
+describe('metrical rhythm: priors agree with the hand-encoded tunes', () => {
+  /**
+   * The model's onset statistics counted on a set of tunes: how often a note that does not start
+   * on a downbeat runs through the first position at least as strong as its start (syncopation),
+   * and how often the other positions of each level have an onset.
+   */
+  function count(tunes: CorpusTune[]) {
+    let first = 0;
+    let firstOnsets = 0;
+    const byLevel = Array.from({ length: 6 }, () => [0, 0]);
+    for (const t of tunes) {
+      const bar = barTicks(t.meter);
+      const onsets: number[] = [];
+      let pos = (bar - t.pickup * 3) % bar;
+      for (const x of t.rhythm) {
+        if (x > 0) onsets.push(pos);
+        pos += Math.abs(x) * 3;
+      }
+      for (let i = 0; i + 1 < onsets.length; i++) {
+        const la = levelOf(onsets[i], t.meter);
+        let passed = false;
+        for (let p = onsets[i] + 3; p <= onsets[i + 1]; p += 3) {
+          const l = levelOf(p, t.meter);
+          const onset = p === onsets[i + 1];
+          if (!passed && la > 0 && l <= la) {
+            passed = true;
+            first++;
+            if (onset) firstOnsets++;
+          } else if (!isCompound(t.meter)) {
+            byLevel[l][1]++;
+            if (onset) byLevel[l][0]++;
+          }
+        }
+      }
+    }
+    return { syncopation: 1 - firstOnsets / first, rate: byLevel.map(([o, n]) => (n ? o / n : NaN)) };
+  }
+
+  it('the folk and syncopated styles have the rates stated in the model', () => {
+    const folk = count(CORPUS);
+    expect(folk.syncopation).toBeLessThan(0.01); // model: 0.01
+    expect(folk.rate[4]).toBeLessThan(0.01); // sixteenths, model: 0.006
+    expect(Math.abs(folk.rate[2] - 0.6)).toBeLessThan(0.05); // beats
+    expect(Math.abs(folk.rate[3] - 0.13)).toBeLessThan(0.02); // eighths
+    const sync = count(SYNCOPATED);
+    expect(Math.abs(sync.syncopation - 0.4)).toBeLessThan(0.03); // model: 0.4
+    expect(Math.abs(sync.rate[4] - 0.16)).toBeLessThan(0.02); // model: 0.16
+    expect(Math.abs(sync.rate[3] - 0.34)).toBeLessThan(0.02); // model: 0.34
   });
 });

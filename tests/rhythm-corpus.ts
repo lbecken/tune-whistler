@@ -125,3 +125,68 @@ export const CORPUS: CorpusTune[] = [
     rhythm: [4, 4, 4, 4, 4, 4, 8, 4, 4, 4, 4, 12, -4, 4, 4, 4, 4, 4, 4, 8, 4, 4, 4, 4, 16],
   },
 ];
+
+/**
+ * Syncopated rhythms, so that the priors are not those of nursery and folk tunes alone: ragtime,
+ * Latin-American and jazz-age figures, ties over the barline, off-beat phrases. Encoded by hand;
+ * the two Joplin entries follow the usual printed form of the opening as closely as a rhythm-only
+ * encoding needs (repeats written out); the others are the standard figures in short melodies.
+ */
+export const SYNCOPATED: CorpusTune[] = [
+  {
+    // Pickup D–D♯–E, the E–C cells with the long C tied over the barline, the sixteenth run.
+    name: 'The Entertainer (Joplin, opening)',
+    meter: Q2,
+    pickup: 3,
+    rhythm: [1, 1, 1, 2, 1, 2, 1, 6, 1, 1, 1, 1, 1, 1, 2, 1, 2, 6, 1, 1, 1, 2, 1, 2, 1, 6, 1, 1, 1, 1, 1, 1, 2, 1, 2, 9],
+  },
+  {
+    // Sixteenth–eighth–sixteenth cells and a note tied over the barline.
+    name: 'Maple Leaf Rag (Joplin, opening figure)',
+    meter: Q2,
+    pickup: 0,
+    rhythm: [1, 2, 1, 2, 2, 1, 2, 1, 1, 2, 3, 2, 1, 2, 1, 8, 1, 2, 1, 2, 2, 1, 2, 1, 1, 2, 3, 2, 1, 2, 1, 8],
+  },
+  {
+    // Dotted eighth, sixteenth, two eighths.
+    name: 'Habanera rhythm',
+    meter: Q2,
+    pickup: 0,
+    rhythm: [...Array.from({ length: 7 }, () => [3, 1, 2, 2]).flat(), 8],
+  },
+  {
+    // 3 + 3 + 2 eighths.
+    name: 'Tresillo',
+    meter: Q4,
+    pickup: 0,
+    rhythm: [6, 6, 4, 6, 6, 4, 6, 6, 2, 2, 6, 6, 4, 16],
+  },
+  {
+    // Beat 1 and the "and" of 2, held.
+    name: 'Charleston',
+    meter: Q4,
+    pickup: 0,
+    rhythm: [6, 10, 4, 4, 4, 4, 6, 10, 4, 4, 8, 6, 10, 4, 4, 4, 4, 6, 10, 16],
+  },
+  {
+    // The next bar's first note comes an eighth early and is tied over the barline.
+    name: 'Anticipations (ties over the barline)',
+    meter: Q4,
+    pickup: 0,
+    rhythm: [4, 4, 4, 2, 6, 4, 4, 2, 10, 4, 4, 2, 2, 4, 8, 4, 4, 4, 2, 6, 4, 4, 2, 10, 4, 4, 16],
+  },
+  {
+    // Phrases that start on the "and" and push across the beats.
+    name: 'Off-beat phrases',
+    meter: Q4,
+    pickup: 0,
+    rhythm: [2, 4, 4, 4, 2, -2, 4, 2, 4, 4, 2, 4, 4, 4, 2, -2, 2, 2, 2, 8, 2, 4, 4, 4, 2, 16],
+  },
+  {
+    // The short–long "Scotch snap" of strathspeys.
+    name: 'Scotch snap (strathspey)',
+    meter: Q4,
+    pickup: 0,
+    rhythm: [1, 3, 1, 3, 4, 4, 1, 3, 3, 1, 8, 1, 3, 1, 3, 4, 4, 3, 1, 4, 8],
+  },
+];
