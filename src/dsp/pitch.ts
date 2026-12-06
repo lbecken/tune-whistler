@@ -29,6 +29,11 @@ export interface FrameTrack {
    * window so that the brief gaps between re-articulated notes stay visible.
    */
   db: Float32Array;
+  /**
+   * Optional onset strength per frame (onset units, src/dsp/onset.ts), computed from the audio by
+   * analyses that ask for it (DECISIONS.md D18). Absent in older stored tracks.
+   */
+  onset?: Float32Array;
 }
 
 export interface AnalysisParams {

@@ -28,6 +28,13 @@ export interface DetectedNote {
   clarity: number;
   /** Mean level, dBFS. */
   db: number;
+  /**
+   * Optional (note segmentation, src/dsp/segment.ts, DECISIONS.md D18): 0 … 1, how clearly this
+   * note beats its best alternative labelling; detectNotes does not set it.
+   */
+  confidence?: number;
+  /** Optional: what that alternative is ('pitch', 'merge', 'split' or 'onset'; see segment.ts). */
+  doubt?: 'pitch' | 'merge' | 'split' | 'onset';
 }
 
 export interface NoteDetectionOptions {

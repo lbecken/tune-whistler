@@ -14,6 +14,7 @@
 import { RealFFT } from './fft';
 import { zeroPhaseBand } from './filter';
 import { levelThreshold } from './notes';
+import { trackOnsets } from './onset';
 import { F0_MIN, type FrameTrack, analyzeBuffer, analyzeBufferSync } from './pitch';
 import { WHISTLE_BAND_HI, WHISTLE_BAND_LO, trackWhistleChunks } from './whistle';
 
@@ -86,6 +87,12 @@ export interface AnalyzeTakeOptions {
    * own 10 ms level (of the filtered take).
    */
   voiceLevel?: 'pitch' | 'fixed' | 'mpm';
+  /**
+   * Also compute the onset strength per frame from the filtered take (FrameTrack.onset; used by
+   * the note segmentation, src/dsp/segment.ts, DECISIONS.md D18). Off by default: the frames are
+   * then exactly as before.
+   */
+  onsets?: boolean;
 }
 
 export interface TakeAnalysis {
@@ -98,10 +105,16 @@ interface Resolved {
   source: 'auto' | TakeSource;
   highPassHz: number;
   voiceLevel: 'pitch' | 'fixed' | 'mpm';
+  onsets: boolean;
 }
 
 function resolve(o: AnalyzeTakeOptions): Resolved {
-  return { source: o.source ?? 'auto', highPassHz: o.highPassHz ?? HIGH_PASS_HZ, voiceLevel: o.voiceLevel ?? 'pitch' };
+  return { source: o.source ?? 'auto', highPassHz: o.highPassHz ?? HIGH_PASS_HZ, voiceLevel: o.voiceLevel ?? 'pitch', onsets: o.onsets ?? false };
+}
+
+/** Adds the onset strength to the frames when asked for. */
+function withOnsets(frames: FrameTrack, x: Float32Array, o: Resolved): FrameTrack {
+  return o.onsets ? { ...frames, onset: trackOnsets(frames, x) } : frames;
 }
 
 function prefilter(samples: Float32Array, sampleRate: number, o: Resolved): Float32Array {
@@ -117,9 +130,9 @@ export function analyzeTake(samples: Float32Array, sampleRate: number, options: 
   if (source === 'whistle') {
     const run = trackWhistleChunks(x, sampleRate);
     run.step(Infinity);
-    return { frames: run.track, source, routing };
+    return { frames: withOnsets(run.track, x, o), source, routing };
   }
-  return { frames: voiceTrack(mpm, x, o), source, routing };
+  return { frames: withOnsets(voiceTrack(mpm, x, o), x, o), source, routing };
 }
 
 /** The same, yielding to the event loop now and then; `onProgress` gets 0 … 1. */
@@ -142,10 +155,12 @@ export async function analyzeTakeAsync(
       if (onProgress) onProgress(0.7 + (0.3 * run.done) / Math.max(1, run.total));
       await yieldToLoop();
     }
+    if (o.onsets) await yieldToLoop();
+    const frames = withOnsets(run.track, x, o);
     onProgress?.(1);
-    return { frames: run.track, source, routing };
+    return { frames, source, routing };
   }
-  const frames = voiceTrack(mpm, x, o);
+  const frames = withOnsets(voiceTrack(mpm, x, o), x, o);
   onProgress?.(1);
   return { frames, source, routing };
 }
