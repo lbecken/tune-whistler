@@ -4,10 +4,11 @@ import { navigate } from '../router';
 import { applyUpdate, useUpdateReady } from '../update';
 import { toast } from '../components/Toast';
 import { addTune, listTunes } from '../../core/db';
-import { createTune, engineInput, storedFrames, type TuneRecord } from '../../core/tune';
+import { createTune, detectionOptions, engineInput, storedFrames, type TuneRecord } from '../../core/tune';
 import { getSettings, useSettings } from '../../core/settings';
-import { type EngineResult, analyzeWithEngineAsync, classicFromFrames } from '../../core/engine';
-import { decodeAudioFile, encodeWav } from '../../audio/wav';
+import { type EngineDetection, type EngineResult, analyzeWithEngineAsync, classicFromFrames } from '../../core/engine';
+import { decodeAudioFile, encodeWavAsync } from '../../audio/wav';
+import { analyseTake, fromWav } from '../analysis';
 import { displayTempo, meterLabel, scoreEnd } from '../../music/score';
 import { keyName } from '../../music/theory';
 
@@ -67,22 +68,36 @@ export function Library() {
     setImporting(0);
     try {
       const { samples, sampleRate } = await decodeAudioFile(file);
-      if (samples.length / sampleRate > 600) throw new Error('Recordings up to 10 minutes can be imported.');
+      const durationSec = samples.length / sampleRate;
+      if (durationSec > 600) throw new Error('Recordings up to 10 minutes can be imported.');
       const settings = getSettings();
+      // The WAV first: the samples go to the analysis worker afterwards (transferred, not copied).
+      const wav = await encodeWavAsync(samples, sampleRate);
       let analysis: EngineResult;
+      let detected: EngineDetection | undefined;
       try {
-        analysis = await analyzeWithEngineAsync(settings.engine, samples, sampleRate, (f) => setImporting(f));
+        const a = await analyseTake({
+          audio: { samples, sampleRate },
+          engine: settings.engine,
+          user: detectionOptions(settings),
+          onProgress: setImporting,
+          transfer: true,
+          recover: fromWav(wav),
+        });
+        analysis = a.result;
+        detected = a.detected;
       } catch (e) {
         if (settings.engine === 'classic') throw e;
         // Keep the import with the original method rather than losing it.
-        const classic = await analyzeWithEngineAsync('classic', samples, sampleRate, (f) => setImporting(f));
-        analysis = classicFromFrames(classic.frames, `v2 analysis failed: ${(e as Error)?.message ?? String(e)}`);
+        const take = await fromWav(wav)();
+        const classic = await analyzeWithEngineAsync('classic', take.samples, take.sampleRate, (f) => setImporting(f));
+        analysis = classicFromFrames(classic.frames, `${settings.engine} analysis failed: ${(e as Error)?.message ?? String(e)}`);
       }
       const tune = createTune(
-        { ...engineInput(analysis), durationSec: samples.length / sampleRate, sampleRate, source: 'import', title: file.name.replace(/\.[^.]+$/, '') },
+        { ...engineInput(analysis, detected), durationSec, sampleRate, source: 'import', title: file.name.replace(/\.[^.]+$/, '') },
         settings,
       );
-      await addTune(tune, encodeWav(samples, sampleRate), storedFrames(analysis.frames));
+      await addTune(tune, wav, storedFrames(analysis.frames));
       navigate({ name: 'tune', id: tune.id });
       if (tune.score.notes.length === 0) toast('No notes were found in that file.');
     } catch (e) {

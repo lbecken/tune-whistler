@@ -166,7 +166,8 @@ reloads once if a code chunk still fails to load.
 ## D10. Storage in IndexedDB
 
 Three stores: `tunes` (title, detected notes, score; small, so the library list loads fast),
-`frames` (the pitch track, for the Pitch view and re-detection) and `audio` (the recording as
+`frames` (the pitch track, for the Pitch view and re-detection; with engine v3 also its onset
+curve, D18, so "Detect notes again" can rerun the note search; older tracks lack it) and `audio` (the recording as
 16-bit mono WAV at the device rate, about 5.5 MB per minute at 48 kHz). Recordings are capped at
 5 minutes. `navigator.storage.persist()` is requested on the first save. Nothing is uploaded.
 
@@ -200,9 +201,12 @@ every push to `main`; `ci.yml` tests other branches.
   (`scripts/whistle-synth.mjs` models vibrato, scoops, glides, breath noise, tuning offset and
   drift), tempo and rhythm, key finding and spelling, engraving, ABC/MusicXML/MIDI output, WAV.
 - Browser smoke test (`npm run smoke`): headless Chromium at iPhone 11 size with a synthetic
-  whistle WAV as the fake microphone: record (default engine) → transcription (key, tempo, notes,
-  tuning) → edit → undo → piano playback → MIDI and MusicXML export → re-analyse with the classic
-  engine → undo → reload → offline.
+  whistle WAV as the fake microphone: record (default engine, in the analysis worker) →
+  transcription (key, tempo, notes, tuning) → edit → undo → piano playback → MIDI and MusicXML
+  export → re-analyse with the classic engine → undo → reload → offline, and offline an import of
+  the same WAV is analysed in the worker loaded from the cache (exactly 30 notes). The recording
+  may give 31: Chromium's fake microphone now and then delivers a 10 ms block of silence in the
+  middle of a note, which v3 rightly hears as a gap.
 - Accuracy on real recordings: `npm run bench` (D16); its metrics and loader are unit-tested in
   `npm test`, the benchmark itself is not.
 
@@ -271,20 +275,27 @@ Every later algorithm change is measured, so the harness came first (`bench/`,
 - **Noise:** the planned 20 clips are about 480 notes; differences under ~2 points are not
   meaningful.
 
-## D17. Whistle/voice routing, band-limiting and a spectral whistle tracker (engine "New", the default)
+## D17. Whistle/voice routing, band-limiting and a spectral whistle tracker (engine `v2`)
 
-A second analysis path, `analyzeTake` (`src/dsp/analyze.ts`). Since it measured better on the
-benchmark it is the app's default **recognition engine**; the original one stays selectable.
+A second analysis path, `analyzeTake` (`src/dsp/analyze.ts`). It measured better on the
+benchmark and was the default **recognition engine** ("New") until D18's note stage replaced its
+`detectNotes`: the app's "New" is now `v3` = this analysis plus D18. `v2` was never released; it is
+no longer offered, a stored setting of `v2` loads as `v3`, and tunes analysed with it keep
+working (shown as "New (earlier version)", re-detected with v2's options).
 
 - **Engines** (`src/core/engine.ts`, the one place that defines them): `classic` = the MPM track
-  and the default `detectNotes` options; `v2` = `analyzeTake` and the dip options below. The app
-  and the benchmark pipelines (`current` = classic, `v2` = v2) both run through it, so they cannot
+  and the default `detectNotes` options; `v2` = `analyzeTake` and the dip options below; `v3` =
+  D18. Each is a descriptor with its stages: `analyze` (sync, with progress, and async),
+  `detectionOptions` + `detect` (the note stage; `detectWithEngine` is the one function new
+  tunes, re-detection, re-analysis, the worker and the benchmark call) and `transcribe` (the
+  engine's own rhythm-stage options; empty for all three so far). The app and the benchmark
+  pipelines (`current` = classic, `v2` = v2, `v3n` = v3) all run through it, so they cannot
   drift apart. Pipelines take only the user-level options of a clip (A4, sensitivity, shortest
   note, drift) and add their engine's own, so a clip recorded with one engine cannot leak its
   options into the other pipeline.
-- **In the app:** Settings → Recognition engine (New / Classic) applies to new recordings and
-  imports. The live pitch display always uses the recorder's MPM frames; after stop, New analyses
-  the whole take again (yielding, with progress) and its frames are stored. If that throws, the
+- **In the app:** Settings → Recognition engine (New = v3 / Classic) applies to new recordings
+  and imports. The live pitch display always uses the recorder's MPM frames; after stop, New
+  analyses the whole take again (in a worker, D20) and its frames are stored. If that fails, the
   take is kept with the live frames and the classic options. Each tune records how its frames
   were made (`analysis`: engine, routed source, routing evidence, fallback; older tunes: classic),
   and every re-detection uses the options of that engine.
@@ -345,7 +356,7 @@ benchmark it is the app's default **recognition engine**; the original one stays
   whistles; whether reverberant real rooms split whistles like the synthesiser's; the routing and
   voicing thresholds against real noise.
 
-## D18. Note segmentation as one global search (experimental, bench pipeline `v3n`)
+## D18. Note segmentation as one global search (engine `v3`, "New", the default; bench pipeline `v3n`)
 
 `detectNotes` makes its decisions locally and in order: split at level dips, cut at pitch jumps,
 then glue, trim and filter. A wrong early decision cannot be undone by a later one. On the
@@ -355,6 +366,14 @@ a boundary (merged or missed re-articulations in reverberant rooms, RT60 0.44–
 60–80 ms pieces of a scoop or glide, measured 70–120 cents off. None were tuning or rounding
 errors. `segmentNotes` (`src/dsp/segment.ts`) instead decodes the whole take at once. It returns
 the same `NoteDetectionResult`, and `detectNotes` is unchanged.
+
+- **In the app** since it measured better on held-out takes (note errors whistle / hum: classic
+  14.9 / 10.7%, v2 11.2 / 9.6%, v3 7.1 / 6.9%): engine `v3` = v2's analysis with the onset curve
+  → `segmentNotes` (user-level options only: A4, sensitivity, shortest note, drift) → the same
+  `transcribe`. The onset curve is stored with the frames (D10), so re-detection with another
+  sensitivity reruns the same search; a track stored without it gets the level-rise fallback.
+  The notes' `confidence` and `doubt` are stored but not shown (their calibration is weak, below).
+  The bench pipeline `v3n` is now this engine; its numbers did not change.
 
 - **Chosen:** exact dynamic programming over frames. The model is a semi-Markov segmentation into
   REST and NOTE(semitone), written as a frame HMM with counter states: per semitone, attack frames
@@ -621,6 +640,53 @@ timing leaves ambiguous.
   downbeats and pickups of real tunes (the synthetic ones are a poor test of them); syncopated
   repertoire beyond the 8 figures (swing, pop); release/articulation values; whether to make it
   the default.
+
+## D20. The analysis runs in a Web Worker
+
+After stop, the v3 analysis of a 5-minute take is ≈ 10 s of computation; on the main thread,
+even in chunks, it blocked for 50–100 ms every few hundred ms and, for the onset cues and the
+note search (which cannot yield), 2.2 s at a stretch (desktop Chromium; several times that on a
+phone). `src/app/analysis.ts` now runs analysis and note detection in a dedicated worker
+(`src/app/analysis.worker.ts`; the message handler is the pure `src/core/analysisJob.ts`, tested
+in Node); the rhythm stage stays on the main thread in `createTune`/`reanalyse`, which reuse the
+worker's notes only if they are exactly the engine's note stage with the tune's options.
+
+- **Used for** stop-recording, import, re-analysis (the stored WAV's bytes are transferred and
+  decoded in the worker) and re-detection on tracks of ≥ 60 s (v3's search is 1.1–1.9 s for 5
+  minutes in Node; shorter tracks take < 0.2 s, less than starting a worker, and stay on the main
+  thread).
+- **One worker per job**, terminated when it ends: the worker's copies of the take are released
+  at once, and a second recording cannot receive the first one's result (each job has its own
+  worker, id and promise; a take still being saved when the user leaves the Record screen is
+  saved but no longer navigates).
+- **Fallback:** if the worker cannot be created, does not say it has loaded within 10 s, errors,
+  or is silent for 60 s, the same engine runs on the main thread as before (identical notes if
+  the samples were never sent or the worker handed them back; otherwise the take is re-read from
+  its WAV). The samples are only sent after the worker reports that it loaded. If that fails too,
+  a recording keeps the live classic frames, an import the classic analysis (D17).
+- **Offline:** Vite builds the worker into its own self-contained file next to the app's
+  (`assets/analysis.worker-<hash>.js`), which the build's file list puts in the service worker's
+  precache; its URL is resolved against the app's own script, so it works under any base path.
+  The smoke test imports a take while offline.
+- **Copies of a 5-minute take** (48 kHz: 57.6 MB as float, 28.8 MB as WAV, 115 MB as float64).
+  Before: the recorder's buffer (doubled up to 92 MB), a copy of it (57.6), the filter's float64
+  scratch (115, transient) and its output (57.6), a copy of that for the pitch pass (57.6) and
+  the WAV (28.8), all on the main thread. Now: the recorder's buffer grows only to the 5-minute
+  cap (58 MB) and is handed over without a copy, the WAV is written in 10 s steps, the samples are
+  transferred (not copied) to the worker, which holds them plus the filter's scratch and output;
+  the pitch pass reads the filtered take in place. An imported WAV is no longer copied before it
+  is decoded. Headless Chromium, 5-minute import: main-thread heap peak 231–255 MB (v2 on the
+  main thread) → 116–145 MB. The renderer process's peak RSS did not go down (+200–260 MB
+  against +80–200 MB before; noisy, and the worker's own heap and code come on top). Not done:
+  filtering the transferred samples in place would save one more 57.6 MB in the worker.
+- **Cost** (headless Chromium, desktop CPU): 20 s take: stop → editor 0.6–1.5 s as before (the
+  worker's own time ≈ 0.6 s), no main-thread task ≥ 50 ms from the analysis (before 55–90 ms).
+  5-minute import: 10.7–12.3 s, of which ≈ 10.5 s in the worker; the longest main-thread task is
+  0.2–0.5 s, building and engraving the 540-note score afterwards. v3 on the main thread (the
+  fallback) takes about as long but blocks for 2.2 s at once.
+- **iOS caveats (untested):** module workers need Safari 15; the built worker is a plain script,
+  so an older Safari either runs it anyway or throws and gets the fallback. The worker's memory
+  counts against the same WebContent process limit as the page.
 
 ## Not yet / ideas
 
