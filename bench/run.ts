@@ -12,6 +12,7 @@ import { decodeWav } from '../src/audio/wav';
 import { type Score, meterLabel } from '../src/music/score';
 import { keyName, midiName } from '../src/music/theory';
 import { type ClipMetrics, type GroupMetrics, type NoteOp, aggregate, noteErrors, scoreClip } from './metrics';
+import type { RoutingEvidence } from '../src/dsp/analyze';
 import { type Pipeline, type PipelineInput, selectPipelines } from './pipelines';
 import { HARD_COUNT, SYNTH_COUNT, hardItems, syntheticItems } from './synthetic';
 
@@ -203,6 +204,8 @@ export interface ClipResult {
   predInfo: ScoreInfo;
   metrics: ClipMetrics;
   ms: number;
+  /** Pipelines with whistle/voice routing: the path this clip was routed to, and the evidence. */
+  routing?: { source: 'whistle' | 'voice'; evidence: RoutingEvidence };
 }
 
 export interface ScoreInfo {
@@ -240,7 +243,7 @@ function info(s: Score): ScoreInfo {
 
 export function evaluateItem(pipeline: Pipeline, item: BenchItem): ClipResult {
   const t0 = performance.now();
-  const { score } = pipeline.run(item.input);
+  const { score, routing } = pipeline.run(item.input);
   const ms = performance.now() - t0;
   return {
     id: item.id,
@@ -257,6 +260,7 @@ export function evaluateItem(pipeline: Pipeline, item: BenchItem): ClipResult {
     predInfo: info(score),
     metrics: scoreClip(item.truth, score, { barPosition: item.judgeBarPosition !== false }),
     ms: Math.round(ms),
+    ...(routing ? { routing } : {}),
   };
 }
 
@@ -502,6 +506,23 @@ export function alignmentDiff(c: ClipResult, chunk = 16, maxChunks = 3): string[
   return out;
 }
 
+/**
+ * Routing accuracy of a pipeline that routes takes (null otherwise): whistled clips should go to
+ * the whistle path, hummed and sung ones to the voice path.
+ */
+export function routingSummary(clips: readonly ClipResult[]): string | null {
+  const routed = clips.filter((c) => c.routing);
+  if (routed.length === 0) return null;
+  const expected = (c: ClipResult) => (c.inputType === 'whistle' ? 'whistle' : 'voice');
+  const ok = routed.filter((c) => c.routing!.source === expected(c)).length;
+  const part = (type: 'whistle' | 'voice') => {
+    const g = routed.filter((c) => expected(c) === type);
+    return `${type === 'whistle' ? 'whistled' : 'hummed/sung'} → ${type} ${g.filter((c) => c.routing!.source === type).length}/${g.length}`;
+  };
+  const wrong = routed.filter((c) => c.routing!.source !== expected(c)).map((c) => `${c.id} (${c.inputType} → ${c.routing!.source}: ${c.routing!.evidence.reason})`);
+  return `routing: ${ok}/${routed.length} correct (${part('whistle')}, ${part('voice')})${wrong.length ? `; wrong: ${wrong.join('; ')}` : ''}`;
+}
+
 export interface Report {
   console: string;
   markdown: string;
@@ -533,6 +554,11 @@ export function formatReport(result: BenchResult, baseline: Baseline | null): Re
     con.push(table(GROUP_HEAD, rows, false));
     md.push(table(GROUP_HEAD, rows, true), '');
     if (p.groups.some((g) => g.name.startsWith('test/'))) both('test/* is held out: tune algorithms on dev/* only.');
+    const routingLine = routingSummary(p.clips);
+    if (routingLine) {
+      con.push('', routingLine);
+      md.push('', routingLine, '');
+    }
     if (baseline) {
       con.push('', `vs baseline (${baseline.pipeline} @ ${baseline.commit}):`);
       md.push('', `**vs baseline** (\`${baseline.pipeline}\` @ ${baseline.commit}):`, '');

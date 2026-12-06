@@ -39,6 +39,26 @@ export interface NoteDetectionOptions {
   minNoteSec: number;
   /** Follow slow tuning drift (true) or use one tuning offset for the whole recording. */
   followDrift: boolean;
+  /**
+   * Estimate each note's pitch from its stable core (frames whose pitch holds still, weighted by
+   * clarity and level) instead of the trimmed median of the whole segment, so scoops and
+   * fall-offs do not pull it. Off by default (DECISIONS.md D17).
+   */
+  stableCorePitch?: boolean;
+  /**
+   * Smooth the level over 3 frames before looking for re-articulation dips (default true, as
+   * before). The frame level is already a ≈10 ms average; smoothing it again spreads a 30 ms dip
+   * over 50 ms and makes it shallower (DECISIONS.md D17).
+   */
+  dipSmoothing?: boolean;
+  /**
+   * What a re-articulation dip is measured against (default 'max', as before): the loudest frame
+   * within 200 ms on each side, or 'median': the median level of the 100 ms on each side, starting
+   * 20 ms from the dip. The median is the note's sustained level; the maximum of a level that
+   * fluctuates (tremolo, a pure tone fading in and out in a reverberant room) overstates it and
+   * turns ordinary fluctuations into "dips" (DECISIONS.md D17).
+   */
+  dipReference?: 'max' | 'median';
 }
 
 export const DEFAULT_DETECTION: NoteDetectionOptions = {
@@ -138,11 +158,12 @@ export function detectNotes(track: FrameTrack, options: Partial<NoteDetectionOpt
     i = j;
   }
 
-  // Smoothed level for dip detection.
+  // Level for dip detection, smoothed over 3 frames unless `dipSmoothing` is false.
   const dbs = new Float32Array(n);
+  const dipSpan = o.dipSmoothing === false ? 0 : 1;
   for (let i = 0; i < n; i++) {
-    const lo = Math.max(0, i - 1);
-    const hi = Math.min(n - 1, i + 1);
+    const lo = Math.max(0, i - dipSpan);
+    const hi = Math.min(n - 1, i + dipSpan);
     let sum = 0;
     for (let k = lo; k <= hi; k++) sum += track.db[k];
     dbs[i] = sum / (hi - lo + 1);
@@ -204,8 +225,19 @@ export function detectNotes(track: FrameTrack, options: Partial<NoteDetectionOpt
         if (!(dbs[j] <= dbs[j - 1] && dbs[j] <= dbs[j + 1])) continue;
         let before = -Infinity;
         let after = -Infinity;
-        for (let k = Math.max(sa, j - 20); k < j; k++) before = Math.max(before, dbs[k]);
-        for (let k = j + 1; k < Math.min(sb, j + 21); k++) after = Math.max(after, dbs[k]);
+        if (o.dipReference === 'median') {
+          // The sustained level on each side: frames 3–12 away (20 ms clear of the dip's flanks,
+          // about the length of a short note).
+          scratch.length = 0;
+          for (let k = Math.max(sa, j - 12); k < j - 2; k++) scratch.push(dbs[k]);
+          before = scratch.length ? median(scratch) : -Infinity;
+          scratch.length = 0;
+          for (let k = j + 3; k < Math.min(sb, j + 13); k++) scratch.push(dbs[k]);
+          after = scratch.length ? median(scratch) : -Infinity;
+        } else {
+          for (let k = Math.max(sa, j - 20); k < j; k++) before = Math.max(before, dbs[k]);
+          for (let k = j + 1; k < Math.min(sb, j + 21); k++) after = Math.max(after, dbs[k]);
+        }
         if (before - dbs[j] >= dipDb && after - dbs[j] >= dipDb) {
           cuts.push({ at: j, hard: true });
           hardAt.add(j);
@@ -342,6 +374,17 @@ export function detectNotes(track: FrameTrack, options: Partial<NoteDetectionOpt
     merged.push({ ...w, g: { ...w.g } });
   }
 
+  // 7. Optionally re-measure each final note's pitch from its stable core. Only here, after the
+  // merge: the pieces a note is cut into (e.g. by a wide vibrato) are judged on the trimmed
+  // median, and a piece's still frames are its vibrato extremes, which would keep it apart.
+  if (o.stableCorePitch) {
+    const P = (i: number) => contour[i];
+    for (const w of merged) {
+      w.g.pitch = stableCorePitch(P, w.g.a, w.g.b, track, scratch);
+      w.midi = Math.round(w.g.pitch - w.offset);
+    }
+  }
+
   const notes: DetectedNote[] = merged.map(({ g, offset, midi }) => {
     const start = frameTime(track, g.a) - hopSec / 2;
     const end = frameTime(track, g.b - 1) + hopSec / 2;
@@ -391,6 +434,49 @@ function robustPitch(P: (i: number) => number, a: number, b: number, scratch: nu
   scratch.length = 0;
   for (let i = a + trim; i < b - trim; i++) scratch.push(P(i));
   return median(scratch);
+}
+
+/**
+ * Largest pitch slope (semitones per second) of a frame that counts as holding still: the peak
+ * slope of a ±30-cent, 6 Hz vibrato (2π · 6 · 0.3 ≈ 11 st/s), typical of whistling and humming.
+ * Scoops, overshoots and fall-offs (50–200 cents in 20–120 ms) are mostly faster.
+ */
+export const STABLE_SLOPE_ST_PER_SEC = 12;
+
+/**
+ * Note pitch from its stable core: a clarity × amplitude weighted median over the frames whose
+ * local pitch slope is below STABLE_SLOPE_ST_PER_SEC. Falls back to the trimmed median when the
+ * note is too short (< 6 frames) or fewer than a third of its frames hold still.
+ */
+function stableCorePitch(P: (i: number) => number, a: number, b: number, track: FrameTrack, scratch: number[]): number {
+  const len = b - a;
+  if (len < 6) return robustPitch(P, a, b, scratch);
+  const hopSec = track.hop / track.sampleRate;
+  const maxStep = STABLE_SLOPE_ST_PER_SEC * hopSec;
+  const vals: number[] = [];
+  const ws: number[] = [];
+  for (let i = a; i < b; i++) {
+    const lo = Math.max(a, i - 1);
+    const hi = Math.min(b - 1, i + 1);
+    const slope = Math.abs(P(hi) - P(lo)) / (hi - lo);
+    if (!(slope <= maxStep) || !Number.isFinite(P(i))) continue;
+    vals.push(P(i));
+    ws.push(Math.max(1e-6, track.clarity[i]) * Math.pow(10, track.db[i] / 20));
+  }
+  if (vals.length < Math.max(3, len / 3)) return robustPitch(P, a, b, scratch);
+  return weightedMedian(vals, ws);
+}
+
+function weightedMedian(values: number[], weights: number[]): number {
+  const idx = values.map((_, i) => i).sort((x, y) => values[x] - values[y]);
+  let total = 0;
+  for (const w of weights) total += w;
+  let acc = 0;
+  for (const i of idx) {
+    acc += weights[i];
+    if (acc >= total / 2) return values[i];
+  }
+  return values[idx[idx.length - 1]];
 }
 
 export function circularMean(values: number[], weights: number[]): number {

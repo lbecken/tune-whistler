@@ -1,5 +1,6 @@
 // Transcription pipelines the benchmark can run (DECISIONS.md D16). To try an algorithm change,
 // add an entry to PIPELINES and run `BENCH_PIPELINE=current,<name> npm run bench`.
+import { type RoutingEvidence, type TakeSource, analyzeTake } from '../src/dsp/analyze';
 import { analyzeBufferSync } from '../src/dsp/pitch';
 import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../src/dsp/notes';
 import { transcribe } from '../src/music/quantize';
@@ -33,6 +34,8 @@ export interface PipelineOutput {
   notes: DetectedNote[];
   /** What the app would show. This is what gets scored. */
   score: Score;
+  /** Pipelines that route a take to a whistle or a voice path: where it went, and why. */
+  routing?: { source: TakeSource; evidence: RoutingEvidence };
 }
 
 export interface Pipeline {
@@ -60,8 +63,33 @@ const current: Pipeline = {
   },
 };
 
+/**
+ * The D17 "quick wins": zero-phase high-pass, whistle/voice routing per take, the spectral
+ * whistle tracker for whistled takes, the pitch-adaptive voice level, and re-articulation dips
+ * measured without extra smoothing against the median level around them. (The stable-core note
+ * pitch exists as an option but is off: it made no measurable difference.)
+ */
+const v2: Pipeline = {
+  name: 'v2',
+  description: 'high-pass → whistle/voice routing → spectral whistle tracker or MPM (pitch-adaptive level) → detectNotes (unsmoothed dips vs the median level) → transcribe',
+  run({ samples, sampleRate, detection, rhythm }) {
+    const { frames, source, routing } = analyzeTake(samples, sampleRate);
+    const { notes } = detectNotes(frames, { ...detection, dipSmoothing: false, dipReference: 'median' });
+    const metronome = rhythm.mode === 'metronome';
+    const { score } = transcribe(notes, {
+      grid: rhythm.grid,
+      meter: rhythm.meter,
+      qpm: metronome ? rhythm.qpm : undefined,
+      downbeatSec: metronome ? rhythm.downbeatSec : undefined,
+      octaveShift: 'auto',
+    });
+    return { notes, score, routing: { source, evidence: routing } };
+  },
+};
+
 export const PIPELINES: Record<string, Pipeline> = {
   current,
+  v2,
 };
 
 export const DEFAULT_PIPELINE = 'current';

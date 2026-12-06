@@ -124,6 +124,10 @@ real clips decide whether a change is accepted.
   barlines) or when the tune was read at half/double speed.
 - **rhythm exact** – clips with no interval or length error and no missing/extra/merged/split note.
 
+Pipelines that send each take to a whistle or a voice analysis path (`v2`) add a **routing**
+line: how many whistled clips went to the whistle path and hummed/sung ones to the voice path,
+with the reason for each wrong one; `latest.json` has the path and its evidence per clip.
+
 Under the table: a line per real clip (`P/Mg/Ms/S/X` are the five note errors; **shift** is how
 many semitones the app's notes were moved to line up with yours, normally 0; **scale** ×½ or ×2
 means the app wrote it at double or half speed, which is accepted; **tempo** is the app's tempo

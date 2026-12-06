@@ -270,6 +270,59 @@ Every later algorithm change is measured, so the harness came first (`bench/`,
 - **Noise:** the planned 20 clips are about 480 notes; differences under ~2 points are not
   meaningful.
 
+## D17. Whistle/voice routing, band-limiting and a spectral whistle tracker (bench pipeline v2)
+
+A second analysis path, `analyzeTake` (`src/dsp/analyze.ts`), measured as the benchmark pipeline
+`v2`. The app and the `current` pipeline are unchanged (every new `detectNotes` option defaults to
+today's behaviour); wiring it into the app is a separate step.
+
+- **High-pass** (`src/dsp/filter.ts`): 4th-order Butterworth run forward and backward (zero phase,
+  so onsets stay put), designed so the whole filter is −3 dB at 55 Hz: below F0_MIN = 70 Hz (loses
+  < 1.5 dB there), ≥ 20 dB down at 30 Hz. No low-pass: nothing above the whistle band matters to
+  either tracker.
+- **Routing** per take from the first MPM pass: frames with clarity ≥ 0.9 above the voicing level
+  are measured (≤ 400 of them); a frame is whistle-like if its pitch is ≥ 350 Hz (the whistle
+  tracker's band edge) and its harmonics 2–4 inside the band are ≤ −15 dB re the fundamental
+  (keeps the tracker's clarity ≥ 0.97; whistles are ≈ −45 dB, voices ≈ −5 … −15 dB). `whistle`
+  only if ≥ 90% of ≥ 20 such frames are whistle-like; anything else (hums, singing, low whistles,
+  mixed takes, too little pitch) goes to `voice`, the general path. The decision and its evidence
+  (frames, fraction, median pitch, median harmonic level, reason) are returned.
+- **Whistle tracker** (`src/dsp/whistle.ts`, own radix-2 real FFT in `src/dsp/fft.ts`, no new
+  dependency): periodic Hann window of 1024 samples at 44.1/48 kHz (≈21 ms, the power of two
+  ≥ 20 ms), 10 ms hop as before, 4× zero padding, strongest peak in 350–5000 Hz, parabola on the
+  log power. Band-limiting is done in the spectral domain: a time-domain band-pass would tilt the
+  spectrum across the main lobe near its edge and bias the peak by tens of cents. Clarity = share
+  of the in-band power inside the peak's main lobe (±2 bins) ≈ S/(S+N), the quantity the NSDF
+  peak approximates, so the D4 thresholds keep their meaning (clean sine 0.9995, white noise ≈ 0.1).
+  Level = in-band power of the same frame, calibrated to dBFS (Hann's energy-weighted duration is
+  ≈ 11 ms, i.e. the 10 ms centre level of the MPM path).
+- **Voice level**: Hann-weighted level of the filtered take over two periods of the frame's own
+  pitch (ripple-free for any pitch), clamped to 10–29 ms (29 ms = two periods of F0_MIN).
+- **Dips** (`detectNotes` options `dipSmoothing: false`, `dipReference: 'median'`): the frame
+  level is already a ≈10 ms average, so it is no longer smoothed again (which spread a 30 ms dip
+  over 50 ms and made it shallower), and a dip is measured against the median level of the 100 ms
+  on each side (from 20 ms away) instead of the loudest frame within 200 ms, which in a
+  fluctuating level (tremolo; a pure tone fading in and out in a reverberant room) overstates the
+  note's level. The two only work together: without smoothing but with the maximum, reverberant
+  whistles split 74 times.
+- **Stable-core pitch** (`stableCorePitch`, off in v2): clarity × amplitude weighted median of the
+  frames whose pitch slope is < 12 st/s (peak slope of a ±30-cent 6 Hz vibrato), applied to the
+  final notes. Only helps notes of ≤ 150 ms with both a scoop and a fall (MPM: −21 → −7 cents); at
+  ≥ 200 ms the trimmed median is already exact. Bench: one note. Not worth enabling.
+- **Verified** (synthetic only; `current` → `v2`, note errors P/Mg/Ms/S/X): clean 0.8% → 0.5%;
+  whistle-hard 13.8% → 7.8% (16/30/5/17/8 → 6/16/3/15/3), IOI 26.4% → 11.9%, dur 25.6% →
+  12.5%, bar 58.3% → 47.3%; hum-hard 13.6% → 10.8% (8/26/5/16/22 → 5/13/5/14/24). Routing 72/72.
+  Ablations: the dip change gives most of the merge reduction (alone on `current`: 9.7% / 11.3%);
+  the tracker gives the pitch, glide and rhythm gains (v2 with everything routed to `voice`:
+  whistle-hard 10.0%, IOI 22.1%); the pitch-adaptive level beats the MPM's 10 ms level (hum 11.3%)
+  and a fixed 29 ms window (13.2%, it hides dips); the high-pass is neutral (hum 10.4% without,
+  within noise) but kept, because rumble louder than the tune otherwise defeats routing (unit
+  test). A time-domain band-pass level for whistles (10 ms) was 2 notes better but 4 points worse
+  in rhythm: not adopted. 30 s take: 0.6 s in Node (whistle), 0.4 s (voice).
+- **To confirm on real clips:** routing on real hums/singing above 350 Hz and on low or breathy
+  whistles; whether reverberant real rooms split whistles like the synthesiser's; the routing and
+  voicing thresholds against real noise.
+
 ## Not yet / ideas
 
 - Real-device tuning of thresholds with recordings of the owner's whistling (collected with D15).
