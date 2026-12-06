@@ -1,0 +1,40 @@
+{
+  "pipeline": "current",
+  "commit": "e7d7b90",
+  "date": "2026-12-06T11:50:24.803Z",
+  "groups": {
+    "synthetic": {
+      "clips": 24,
+      "notes": 384,
+      "noteErrorRate": 0.0078,
+      "f1": 0.9961,
+      "exact": 21,
+      "ioiErrorRate": 0.0028,
+      "durationErrorRate": 0.0079,
+      "barPositionErrorRate": null,
+      "rhythmExact": 20
+    },
+    "synth-whistle-hard": {
+      "clips": 24,
+      "notes": 549,
+      "noteErrorRate": 0.1384,
+      "f1": 0.9154,
+      "exact": 0,
+      "ioiErrorRate": 0.2641,
+      "durationErrorRate": 0.256,
+      "barPositionErrorRate": 0.583,
+      "rhythmExact": 0
+    },
+    "synth-hum-hard": {
+      "clips": 24,
+      "notes": 567,
+      "noteErrorRate": 0.1358,
+      "f1": 0.9255,
+      "exact": 2,
+      "ioiErrorRate": 0.2035,
+      "durationErrorRate": 0.2137,
+      "barPositionErrorRate": 0.593,
+      "rhythmExact": 2
+    }
+  }
+}

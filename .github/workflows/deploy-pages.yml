@@ -34,6 +34,14 @@ jobs:
       - name: Test
         run: npm test
 
+      # Accuracy report (benchmark/README.md), shown on the run's summary page. Never blocks a
+      # deploy: an unreadable clip shows as a failed step here and fails CI on other branches.
+      - name: Benchmark
+        continue-on-error: true
+        run: |
+          npm run bench
+          cat benchmark/results/latest.md >> "$GITHUB_STEP_SUMMARY"
+
       - name: Build
         run: npm run build
 

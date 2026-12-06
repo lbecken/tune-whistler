@@ -5,17 +5,36 @@ import { Stepper, Switch } from '../components/Sheet';
 import { toast } from '../components/Toast';
 import { deleteAll, listTunes } from '../../core/db';
 import { resetSettings, updateSettings, useSettings } from '../../core/settings';
+import { ENGINES, ENGINE_LABEL } from '../../core/engine';
 import { METERS, meterLabel } from '../../music/score';
+import { type PreparedParts, benchmarkTunes, prepareAllClips } from '../benchmark';
+import { shareOrDownloadFiles } from '../share';
 
 export function SettingsScreen() {
   const s = useSettings();
   const [storage, setStorage] = useState<string>('');
   const [count, setCount] = useState<number | null>(null);
+  const [benchCount, setBenchCount] = useState(0);
+  // Two taps: loading recordings is async, and iOS only opens the share sheet straight from a tap.
+  const [bench, setBench] = useState<{ progress: string } | PreparedParts | null>(null);
+
+  const prepareBench = async () => {
+    setBench({ progress: 'Loading…' });
+    try {
+      setBench(await prepareAllClips((done, total) => setBench({ progress: `Loading ${done} of ${total}…` })));
+    } catch (e) {
+      setBench(null);
+      toast(`Could not prepare the clips: ${(e as Error).message}`);
+    }
+  };
 
   useEffect(() => {
     listTunes()
       .then((t) => setCount(t.length))
       .catch(() => setCount(0));
+    benchmarkTunes()
+      .then((t) => setBenchCount(t.length))
+      .catch(() => setBenchCount(0));
     navigator.storage
       ?.estimate?.()
       .then((e) => setStorage(`${((e.usage ?? 0) / 1e6).toFixed(1)} MB used`))
@@ -100,6 +119,19 @@ export function SettingsScreen() {
             </div>
             <div className="field">
               <span className="lbl">
+                <span>Recognition engine</span>
+                <span className="hint">New handles repeated notes and noise better</span>
+              </span>
+              <div className="segmented" role="radiogroup" aria-label="Recognition engine">
+                {ENGINES.map((e) => (
+                  <button key={e} role="radio" aria-checked={s.engine === e} className={s.engine === e ? 'on' : ''} onClick={() => updateSettings({ engine: e })}>
+                    {ENGINE_LABEL[e]}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div className="field">
+              <span className="lbl">
                 <span>Metronome volume</span>
               </span>
               <input type="range" min={0} max={1} step={0.05} value={s.metronomeVolume} aria-label="Metronome volume" onChange={(e) => updateSettings({ metronomeVolume: Number(e.target.value) })} />
@@ -129,6 +161,8 @@ export function SettingsScreen() {
                   if (!window.confirm('Delete all tunes and recordings? This cannot be undone.')) return;
                   await deleteAll();
                   setCount(0);
+                  setBenchCount(0);
+                  setBench(null);
                   toast('All tunes deleted.');
                 }}
               >
@@ -142,6 +176,40 @@ export function SettingsScreen() {
               <button className="btn small" onClick={() => (resetSettings(), toast('Settings reset.'))}>
                 Reset
               </button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div className="section-title">Accuracy testing</div>
+          <div className="group">
+            <div className="field">
+              <span className="lbl">
+                <span>Export all benchmark clips ({benchCount})</span>
+                <span className="hint">
+                  {bench === null
+                    ? 'Tunes exported as a benchmark clip, in ZIP files of up to 20 MB'
+                    : 'progress' in bench
+                      ? bench.progress
+                      : `Ready: ${bench.files.length} file${bench.files.length === 1 ? '' : 's'}, ${(bench.files.reduce((n, f) => n + f.size, 0) / 1e6).toFixed(1)} MB${bench.missing ? ` (${bench.missing} without a recording skipped)` : ''}`}
+                </span>
+              </span>
+              {bench && 'files' in bench ? (
+                <button
+                  className="btn small primary"
+                  disabled={bench.files.length === 0}
+                  onClick={async () => {
+                    const res = await shareOrDownloadFiles(bench.files, 'Benchmark clips');
+                    if (res === 'downloaded') toast(`Saved ${bench.files.length} file${bench.files.length === 1 ? '' : 's'}`);
+                  }}
+                >
+                  Share
+                </button>
+              ) : (
+                <button className="btn small" disabled={benchCount === 0 || bench !== null} onClick={() => void prepareBench()}>
+                  Prepare
+                </button>
+              )}
             </div>
           </div>
         </div>

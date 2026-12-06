@@ -10,7 +10,7 @@ import { Sheet } from '../components/Sheet';
 import { toast } from '../components/Toast';
 import { AudioLockedError, player } from '../../audio/player';
 import { decodeWav } from '../../audio/wav';
-import { deleteTune, getAudio, getFrames } from '../../core/db';
+import { deleteTune, getAudio } from '../../core/db';
 import { frameTrack } from '../../core/tune';
 import { updateSettings, useSettings } from '../../core/settings';
 import type { FrameTrack } from '../../dsp/pitch';
@@ -63,9 +63,6 @@ export function TuneEditor({ id }: { id: string }) {
   useEffect(() => {
     void player.load().catch(() => toast('Could not load the piano sounds.'));
     let alive = true;
-    getFrames(id)
-      .then((f) => alive && f && setFrames(frameTrack(f)))
-      .catch(() => {});
     getAudio(id)
       .then((b) => alive && setHasAudio(!!b))
       .catch(() => {});
@@ -74,6 +71,18 @@ export function TuneEditor({ id }: { id: string }) {
       player.stop();
     };
   }, [id]);
+
+  // The pitch track; loaded again when a re-analysis (or undo/redo across one) replaced it.
+  const { loadFrames, framesRevision } = editor;
+  useEffect(() => {
+    let alive = true;
+    loadFrames()
+      .then((f) => alive && setFrames(f ? frameTrack(f) : null))
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [loadFrames, framesRevision]);
 
   useEffect(() => player.subscribe(() => setIsPlaying(player.playing)), []);
 
@@ -439,7 +448,7 @@ export function TuneEditor({ id }: { id: string }) {
       </div>
 
       {sheet === 'tune' && <TuneSettingsSheet editor={editor} onClose={() => setSheet(null)} />}
-      {sheet === 'export' && <ExportSheet tune={tune} onClose={() => setSheet(null)} />}
+      {sheet === 'export' && <ExportSheet tune={tune} onLabel={(benchmark) => editor.patch({ benchmark })} onClose={() => setSheet(null)} />}
       {sheet === 'more' && (
         <Sheet title="More" onClose={() => setSheet(null)}>
           <div className="group export-list">

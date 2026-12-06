@@ -7,6 +7,7 @@
 // noise suppression treats a steady whistle as noise and eats it. See DECISIONS.md D6.
 import { type FrameTrack, StreamAnalyzer } from '../dsp/pitch';
 import { type Meter, barTicks, beatTicks, TPQ } from '../music/score';
+import type { CaptureInfo } from '../core/tune';
 import { keepAwake, setAudioSession } from './session';
 
 export interface MetronomeOptions {
@@ -24,6 +25,8 @@ export interface RecordingResult {
   /** Recording time (s) of the first downbeat after the count-in, in metronome mode. */
   downbeatSec?: number;
   metronome?: MetronomeOptions;
+  /** What the microphone actually delivered; undefined if the browser would not say. */
+  capture?: CaptureInfo;
 }
 
 export type RecorderErrorKind = 'unsupported' | 'denied' | 'no-device' | 'failed';
@@ -38,6 +41,61 @@ export class RecorderError extends Error {
 }
 
 export const MAX_RECORDING_SEC = 300;
+
+const AUDIO_CONSTRAINTS: MediaTrackConstraints = {
+  echoCancellation: false,
+  noiseSuppression: false,
+  autoGainControl: false,
+  channelCount: 1,
+};
+
+/** Drops the device identifiers: clips may be published (DECISIONS.md D15). */
+function withoutIds(o: object): Record<string, unknown> {
+  const { deviceId: _d, groupId: _g, ...rest } = o as Record<string, unknown>;
+  return JSON.parse(JSON.stringify(rest)) as Record<string, unknown>;
+}
+
+/**
+ * Reads what the track and context really are. Must run while the track is live (it is stopped
+ * at teardown). Never throws: missing information must not break a recording.
+ */
+export function captureInfo(stream: MediaStream, ctx: AudioContext, metronome: boolean): CaptureInfo | undefined {
+  try {
+    const track = stream.getAudioTracks()[0];
+    if (!track) return undefined;
+    let trackCapabilities: Record<string, unknown> | undefined;
+    try {
+      const caps = track.getCapabilities?.();
+      if (caps) trackCapabilities = withoutIds(caps);
+    } catch {
+      // not implemented (older Safari)
+    }
+    const nav = navigator as Navigator & { audioSession?: { type?: string }; standalone?: boolean };
+    let standalone = nav.standalone === true;
+    try {
+      standalone ||= !!window.matchMedia?.('(display-mode: standalone)').matches;
+    } catch {
+      // no matchMedia
+    }
+    const out = (ctx as AudioContext & { outputLatency?: number }).outputLatency;
+    return {
+      trackSettings: withoutIds(track.getSettings()),
+      ...(trackCapabilities ? { trackCapabilities } : {}),
+      trackLabel: track.label,
+      requested: { ...AUDIO_CONSTRAINTS },
+      contextSampleRate: ctx.sampleRate,
+      ...(typeof ctx.baseLatency === 'number' ? { baseLatency: ctx.baseLatency } : {}),
+      ...(typeof out === 'number' ? { outputLatency: out } : {}),
+      ...(nav.audioSession?.type ? { audioSessionType: nav.audioSession.type } : {}),
+      metronome,
+      userAgent: navigator.userAgent,
+      standalone,
+      recordedAt: new Date().toISOString(),
+    };
+  } catch {
+    return undefined;
+  }
+}
 
 export class Recorder {
   private ctx: AudioContext | null = null;
@@ -56,6 +114,7 @@ export class Recorder {
   private onLimit: (() => void) | null = null;
   private onInterrupt: (() => void) | null = null;
   private interruptCleanup: (() => void) | null = null;
+  private capture: CaptureInfo | undefined;
 
   /** Called once the recording reaches MAX_RECORDING_SEC. */
   set onMaxLength(cb: (() => void) | null) {
@@ -85,14 +144,7 @@ export class Recorder {
     this.ctx = ctx;
     const resumed = ctx.resume();
     try {
-      this.stream = await navigator.mediaDevices.getUserMedia({
-        audio: {
-          echoCancellation: false,
-          noiseSuppression: false,
-          autoGainControl: false,
-          channelCount: 1,
-        },
-      });
+      this.stream = await navigator.mediaDevices.getUserMedia({ audio: { ...AUDIO_CONSTRAINTS } });
     } catch (e) {
       await this.teardown();
       const name = (e as DOMException)?.name;
@@ -102,6 +154,8 @@ export class Recorder {
     }
     try {
       await resumed;
+      // After resume, so the context reports its real latencies.
+      this.capture = captureInfo(this.stream, ctx, !!metronome);
       await ctx.audioWorklet.addModule(new URL('worklets/capture-processor.js', document.baseURI).href);
       this.analyzer = new StreamAnalyzer(ctx.sampleRate);
       this.source = ctx.createMediaStreamSource(this.stream);
@@ -185,9 +239,10 @@ export class Recorder {
       downbeatSec = downbeatCtx - firstSampleTime + out + (ctx.baseLatency ?? 0);
     }
     const sampleRate = ctx?.sampleRate ?? 48000;
+    const capture = this.capture;
     await this.teardown();
     if (!analyzer) throw new RecorderError('failed', 'Recording did not start.');
-    return { audio: analyzer.audio(), sampleRate, frames: analyzer.finish(), downbeatSec, metronome };
+    return { audio: analyzer.audio(), sampleRate, frames: analyzer.finish(), downbeatSec, metronome, capture };
   }
 
   async cancel(): Promise<void> {
@@ -266,6 +321,7 @@ export class Recorder {
     this.source = null;
     this.analyzer = null;
     this.metronome = undefined;
+    this.capture = undefined;
     this.firstFrame = -1;
     const ctx = this.ctx;
     this.ctx = null;

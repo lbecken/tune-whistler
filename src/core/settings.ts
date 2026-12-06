@@ -2,6 +2,7 @@
 import { useSyncExternalStore } from 'react';
 import type { Meter } from '../music/score';
 import type { NoteNaming } from '../music/theory';
+import type { Engine } from './engine';
 
 export interface Settings {
   /** Reference pitch of A4 in Hz. */
@@ -11,6 +12,8 @@ export interface Settings {
   showNoteNames: boolean;
   /** Note detection sensitivity, 0 … 1. */
   sensitivity: number;
+  /** Recognition engine for new recordings and imports (DECISIONS.md D17). */
+  engine: Engine;
   /** Rhythm grid in ticks: 3 = sixteenths, 6 = eighths. */
   grid: 3 | 6;
   meter: Meter;
@@ -32,6 +35,7 @@ export const DEFAULT_SETTINGS: Settings = {
   naming: 'letters',
   showNoteNames: false,
   sensitivity: 0.5,
+  engine: 'v2',
   grid: 3,
   meter: { num: 4, den: 4 },
   autoOctave: true,
@@ -47,10 +51,14 @@ export const DEFAULT_SETTINGS: Settings = {
 const KEY = 'tune-whistler.settings.v1';
 const listeners = new Set<() => void>();
 
+/** Stored settings over the defaults: keys added since they were saved get their default. */
+export function mergeSettings(raw: string | null): Settings {
+  return raw ? { ...DEFAULT_SETTINGS, ...(JSON.parse(raw) as Partial<Settings>) } : { ...DEFAULT_SETTINGS };
+}
+
 function load(): Settings {
   try {
-    const raw = localStorage.getItem(KEY);
-    if (raw) return { ...DEFAULT_SETTINGS, ...(JSON.parse(raw) as Partial<Settings>) };
+    return mergeSettings(localStorage.getItem(KEY));
   } catch {
     // private mode or corrupt value: use defaults
   }

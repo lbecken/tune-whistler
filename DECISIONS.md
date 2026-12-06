@@ -200,11 +200,153 @@ every push to `main`; `ci.yml` tests other branches.
   (`scripts/whistle-synth.mjs` models vibrato, scoops, glides, breath noise, tuning offset and
   drift), tempo and rhythm, key finding and spelling, engraving, ABC/MusicXML/MIDI output, WAV.
 - Browser smoke test (`npm run smoke`): headless Chromium at iPhone 11 size with a synthetic
-  whistle WAV as the fake microphone: record → transcription (key, tempo, notes, tuning) → edit →
-  undo → piano playback → MIDI and MusicXML export → reload → offline.
+  whistle WAV as the fake microphone: record (default engine) → transcription (key, tempo, notes,
+  tuning) → edit → undo → piano playback → MIDI and MusicXML export → re-analyse with the classic
+  engine → undo → reload → offline.
+- Accuracy on real recordings: `npm run bench` (D16); its metrics and loader are unit-tested in
+  `npm test`, the benchmark itself is not.
+
+## D15. Benchmark clips
+
+Every threshold in D4 and D5 was tuned on synthetic audio. To measure accuracy on real recordings,
+the owner turns a tune into a ground-truth clip: Export → **Benchmark clip** asks whether it was
+whistled, hummed or sung, whether the score is now correct (unverified clips are kept but not
+used as ground truth), and for a note. The label is stored on the tune (`benchmark`), and
+Settings → **Export all benchmark clips** exports every labelled tune at once.
+
+- **Bundle** (`src/core/bundle.ts`, pure so the Node harness can read it): a ZIP with
+  `bundle.json` (format name and version, app version, label, the complete tune record – detected
+  notes, tuning, detection options, rhythm settings, octave shift, corrected score – and the app
+  settings; pretty-printed for readable git diffs) and `audio.wav`. Several clips: one folder each.
+- **Capture info:** iOS may ignore the constraints we ask for, so at record time the tune keeps
+  what the microphone track reports (`getSettings()`, `getCapabilities()`, its label), the
+  requested constraints, the context's sample rate and latencies, the audio session type, whether
+  the metronome played, the user agent and whether it ran as a Home Screen app. `deviceId` and
+  `groupId` are removed: clips may end up in a public repository.
+- **Our own store-only ZIP writer/reader** (`src/core/zip.ts`, ~150 lines): WAV hardly compresses,
+  and it avoids a dependency. Opens in Files, Finder and `unzip`; archives re-zipped with
+  compression are rejected with a clear message.
+- **Parts of at most 20 MB**, because GitHub's web upload takes 25 MB per file. Preparing (loading
+  the recordings) and sharing are two taps, since iOS opens the share sheet only from a tap.
+
+## D16. Accuracy benchmark
+
+Every later algorithm change is measured, so the harness came first (`bench/`,
+`benchmark/README.md`).
+
+- **Ground truth** is the owner's corrected score from the benchmark clips (D15), which has no
+  reliable times in seconds, so the **metrics are sequence-based** (`bench/metrics.ts`, pure and
+  unit-tested). Notes: the predicted MIDI sequence (of the score the app shows) is transposed by
+  the constant shift (±36 semitones) with the smallest edit distance – ties go to octaves, then
+  to the smallest shift – and aligned to the truth by Levenshtein with a backtrace traced from the
+  start of the tune (match/substitution before deletion before insertion), so a fused repeat
+  lines up with its first note. Errors fall into five disjoint classes: wrong pitch (semitone /
+  octave / other), merged and split (a deletion or insertion inside a run of equal pitches with a
+  correct match), missed and extra (the rest). Rhythm, on matched pairs regardless of pitch, at
+  the tempo scale ×½, ×1 or ×2 with the fewest errors: inter-onset intervals only between pairs
+  adjacent in both sequences (one early mistake counts once), written lengths (except right
+  before an inserted/deleted note, whose time they necessarily absorb), and bar position
+  ((start − pickup) mod bar, only at scale 1). Groups are micro-averaged.
+- **Fair input:** a clip is replayed with its own (user-level) detection options, the truth's meter (the owner
+  chooses it in the app), the recorded grid, and in metronome mode the click's tempo and downbeat;
+  never a tempo the owner typed, nor the key. Pipelines are named entries in `bench/pipelines.ts`
+  (`BENCH_PIPELINE=a,b`); `current` and `v2` are exactly the app's two engines (D17).
+- **Dev/test split** by a hash of the clip id (overridable in `benchmark/splits.json`): tuning
+  looks only at dev; test is held out. A **synthetic group** (the first 24 melodies of the D4
+  survey) keeps the harness useful without real clips; it agrees with the survey (3 of the same
+  melodies wrong, note error rate 0.8%). Its bar positions are not judged (random rhythms have
+  no metre).
+- **Hard synthetic groups** (`synth-whistle-hard`, `synth-hum-hard`, 24 tunes each), because the
+  clean group is too easy to measure pitch-tracker changes: metred tunes (4/4, 3/4, pickups,
+  repeats, rests, leaps) with human timing, rendered with the synthesiser's opt-in `realism`
+  features (irregular pitch, dip-articulated repeats, a formant-filtered hummed voice, reverb,
+  noise, rumble, AGC, clipping; defaults unchanged bit for bit). Truth is the intended score; a
+  repeat always has a silence ≥ 40 ms or a dip ≥ 10 dB for ≥ 30 ms. Bar positions are judged.
+  Calibrated to 10–35% note errors with `current`. A development aid only: real clips decide.
+- **Runner:** a separate Vitest config (`vitest.bench.config.ts`), because Vitest is the repo's
+  only TypeScript runner; no new dependency, and `npm test` stays fast. An unreadable clip or an
+  unknown pipeline fails the run; accuracy numbers never do. `benchmark/baseline.json` (committed)
+  holds the reference numbers and every run prints the change; `benchmark/results/` is
+  regenerated each run and ignored by git. CI runs it and puts the report on the run's summary.
+- **Noise:** the planned 20 clips are about 480 notes; differences under ~2 points are not
+  meaningful.
+
+## D17. Whistle/voice routing, band-limiting and a spectral whistle tracker (engine "New", the default)
+
+A second analysis path, `analyzeTake` (`src/dsp/analyze.ts`). Since it measured better on the
+benchmark it is the app's default **recognition engine**; the original one stays selectable.
+
+- **Engines** (`src/core/engine.ts`, the one place that defines them): `classic` = the MPM track
+  and the default `detectNotes` options; `v2` = `analyzeTake` and the dip options below. The app
+  and the benchmark pipelines (`current` = classic, `v2` = v2) both run through it, so they cannot
+  drift apart. Pipelines take only the user-level options of a clip (A4, sensitivity, shortest
+  note, drift) and add their engine's own, so a clip recorded with one engine cannot leak its
+  options into the other pipeline.
+- **In the app:** Settings → Recognition engine (New / Classic) applies to new recordings and
+  imports. The live pitch display always uses the recorder's MPM frames; after stop, New analyses
+  the whole take again (yielding, with progress) and its frames are stored. If that throws, the
+  take is kept with the live frames and the classic options. Each tune records how its frames
+  were made (`analysis`: engine, routed source, routing evidence, fallback; older tunes: classic),
+  and every re-detection uses the options of that engine.
+- **Re-analyse:** Tune → Re-analyse with New/Classic runs an engine on the stored recording and
+  replaces the stored frames, notes and score (the current rhythm settings; edits are discarded,
+  as with the other re-detections). It is one undo step: each history entry remembers its pitch
+  track (kept in memory, ≈ 360 kB for 5 minutes), and undo/redo across a re-analysis writes the
+  record and its track back together, so the Pitch view and "Detect notes again" never see a
+  track from another analysis. The tune sheet shows "Engine: New · detected as whistle".
+- **Cost in the browser:** a 19.6 s whistled take in headless Chromium (desktop CPU): stop →
+  editor 0.5–0.75 s; re-analysis with New 0.95 s including the WAV decode; longest main-thread
+  task ≈ 0.1 s.
+
+- **High-pass** (`src/dsp/filter.ts`): 4th-order Butterworth run forward and backward (zero phase,
+  so onsets stay put), designed so the whole filter is −3 dB at 55 Hz: below F0_MIN = 70 Hz (loses
+  < 1.5 dB there), ≥ 20 dB down at 30 Hz. No low-pass: nothing above the whistle band matters to
+  either tracker.
+- **Routing** per take from the first MPM pass: frames with clarity ≥ 0.9 above the voicing level
+  are measured (≤ 400 of them); a frame is whistle-like if its pitch is ≥ 350 Hz (the whistle
+  tracker's band edge) and its harmonics 2–4 inside the band are ≤ −15 dB re the fundamental
+  (keeps the tracker's clarity ≥ 0.97; whistles are ≈ −45 dB, voices ≈ −5 … −15 dB). `whistle`
+  only if ≥ 90% of ≥ 20 such frames are whistle-like; anything else (hums, singing, low whistles,
+  mixed takes, too little pitch) goes to `voice`, the general path. The decision and its evidence
+  (frames, fraction, median pitch, median harmonic level, reason) are returned.
+- **Whistle tracker** (`src/dsp/whistle.ts`, own radix-2 real FFT in `src/dsp/fft.ts`, no new
+  dependency): periodic Hann window of 1024 samples at 44.1/48 kHz (≈21 ms, the power of two
+  ≥ 20 ms), 10 ms hop as before, 4× zero padding, strongest peak in 350–5000 Hz, parabola on the
+  log power. Band-limiting is done in the spectral domain: a time-domain band-pass would tilt the
+  spectrum across the main lobe near its edge and bias the peak by tens of cents. Clarity = share
+  of the in-band power inside the peak's main lobe (±2 bins) ≈ S/(S+N), the quantity the NSDF
+  peak approximates, so the D4 thresholds keep their meaning (clean sine 0.9995, white noise ≈ 0.1).
+  Level = in-band power of the same frame, calibrated to dBFS (Hann's energy-weighted duration is
+  ≈ 11 ms, i.e. the 10 ms centre level of the MPM path).
+- **Voice level**: Hann-weighted level of the filtered take over two periods of the frame's own
+  pitch (ripple-free for any pitch), clamped to 10–29 ms (29 ms = two periods of F0_MIN).
+- **Dips** (`detectNotes` options `dipSmoothing: false`, `dipReference: 'median'`): the frame
+  level is already a ≈10 ms average, so it is no longer smoothed again (which spread a 30 ms dip
+  over 50 ms and made it shallower), and a dip is measured against the median level of the 100 ms
+  on each side (from 20 ms away) instead of the loudest frame within 200 ms, which in a
+  fluctuating level (tremolo; a pure tone fading in and out in a reverberant room) overstates the
+  note's level. The two only work together: without smoothing but with the maximum, reverberant
+  whistles split 74 times.
+- **Stable-core pitch** (`stableCorePitch`, off in v2): clarity × amplitude weighted median of the
+  frames whose pitch slope is < 12 st/s (peak slope of a ±30-cent 6 Hz vibrato), applied to the
+  final notes. Only helps notes of ≤ 150 ms with both a scoop and a fall (MPM: −21 → −7 cents); at
+  ≥ 200 ms the trimmed median is already exact. Bench: one note. Not worth enabling.
+- **Verified** (synthetic only; `current` → `v2`, note errors P/Mg/Ms/S/X): clean 0.8% → 0.5%;
+  whistle-hard 13.8% → 7.8% (16/30/5/17/8 → 6/16/3/15/3), IOI 26.4% → 11.9%, dur 25.6% →
+  12.5%, bar 58.3% → 47.3%; hum-hard 13.6% → 10.8% (8/26/5/16/22 → 5/13/5/14/24). Routing 72/72.
+  Ablations: the dip change gives most of the merge reduction (alone on `current`: 9.7% / 11.3%);
+  the tracker gives the pitch, glide and rhythm gains (v2 with everything routed to `voice`:
+  whistle-hard 10.0%, IOI 22.1%); the pitch-adaptive level beats the MPM's 10 ms level (hum 11.3%)
+  and a fixed 29 ms window (13.2%, it hides dips); the high-pass is neutral (hum 10.4% without,
+  within noise) but kept, because rumble louder than the tune otherwise defeats routing (unit
+  test). A time-domain band-pass level for whistles (10 ms) was 2 notes better but 4 points worse
+  in rhythm: not adopted. 30 s take: 0.6 s in Node (whistle), 0.4 s (voice).
+- **To confirm on real clips:** routing on real hums/singing above 350 Hz and on low or breathy
+  whistles; whether reverberant real rooms split whistles like the synthesiser's; the routing and
+  voicing thresholds against real noise.
 
 ## Not yet / ideas
 
-- Real-device tuning of thresholds with recordings of the owner's whistling.
+- Real-device tuning of thresholds with recordings of the owner's whistling (collected with D15).
 - Triplets in simple meters and swing; tempo changes within a tune.
 - Choice of playback instrument; chord suggestions; MIDI import.

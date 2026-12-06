@@ -6,7 +6,8 @@ import { Stepper } from '../components/Sheet';
 import { MAX_RECORDING_SEC, Recorder, RecorderError } from '../../audio/recorder';
 import { isIOS } from '../../audio/session';
 import { addTune } from '../../core/db';
-import { createTune, storedFrames } from '../../core/tune';
+import { createTune, engineInput, storedFrames } from '../../core/tune';
+import { type EngineResult, analyzeWithEngineAsync, classicFromFrames } from '../../core/engine';
 import { encodeWav } from '../../audio/wav';
 import { updateSettings, useSettings } from '../../core/settings';
 import { METERS, meterLabel } from '../../music/score';
@@ -24,6 +25,8 @@ export function Record() {
   const recorderRef = useRef<Recorder | null>(null);
   const [phase, setPhase] = useState<Phase>('idle');
   const [elapsed, setElapsed] = useState(0);
+  /** Progress of the analysis after stop (new engine), 0 … 1. */
+  const [analysing, setAnalysing] = useState<number | null>(null);
   const [info, setInfo] = useState<LiveInfo>({ midi: null, cents: 0 });
   const [beat, setBeat] = useState<{ beat: number; beatsPerBar: number; countIn: boolean } | null>(null);
   const [error, setError] = useState<{ kind: string; message: string } | null>(null);
@@ -81,14 +84,30 @@ export function Record() {
     try {
       const result = await rec.stop();
       recorderRef.current = null;
+      // The live MPM frames drove the pitch display. The new engine analyses the whole take
+      // again; if that fails for any reason, the take is kept with the live (classic) frames.
+      let analysis: EngineResult;
+      if (settings.engine === 'v2') {
+        try {
+          setAnalysing(0);
+          analysis = await analyzeWithEngineAsync('v2', result.audio, result.sampleRate, setAnalysing);
+        } catch (e) {
+          analysis = classicFromFrames(result.frames, `v2 analysis failed: ${(e as Error)?.message ?? String(e)}`);
+        } finally {
+          setAnalysing(null);
+        }
+      } else {
+        analysis = classicFromFrames(result.frames);
+      }
       const tune = createTune(
         {
-          frames: result.frames,
+          ...engineInput(analysis),
           durationSec: result.audio.length / result.sampleRate,
           sampleRate: result.sampleRate,
           source: 'mic',
           metronome: result.metronome ? { qpm: result.metronome.qpm, meter: result.metronome.meter } : undefined,
           downbeatSec: result.downbeatSec,
+          capture: result.capture,
         },
         settings,
       );
@@ -97,7 +116,7 @@ export function Record() {
         setError({ kind: 'empty', message: 'No notes were heard. Whistle a little louder or closer to the phone, and try again.' });
         return;
       }
-      await addTune(tune, encodeWav(result.audio, result.sampleRate), storedFrames(result.frames));
+      await addTune(tune, encodeWav(result.audio, result.sampleRate), storedFrames(analysis.frames));
       navigate({ name: 'tune', id: tune.id }, true);
     } catch (e) {
       setPhase('idle');
@@ -236,6 +255,15 @@ export function Record() {
           </div>
         )}
       </main>
+      {analysing !== null && (
+        <div className="busy" role="status">
+          <div className="spinner" />
+          Listening to the recording…
+          <div className="progress">
+            <div style={{ width: `${Math.round(analysing * 100)}%` }} />
+          </div>
+        </div>
+      )}
     </div>
   );
 }

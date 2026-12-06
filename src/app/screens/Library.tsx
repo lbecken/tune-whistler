@@ -4,9 +4,9 @@ import { navigate } from '../router';
 import { applyUpdate, useUpdateReady } from '../update';
 import { toast } from '../components/Toast';
 import { addTune, listTunes } from '../../core/db';
-import { createTune, storedFrames, type TuneRecord } from '../../core/tune';
+import { createTune, engineInput, storedFrames, type TuneRecord } from '../../core/tune';
 import { getSettings, useSettings } from '../../core/settings';
-import { analyzeBuffer } from '../../dsp/pitch';
+import { type EngineResult, analyzeWithEngineAsync, classicFromFrames } from '../../core/engine';
 import { decodeAudioFile, encodeWav } from '../../audio/wav';
 import { displayTempo, meterLabel, scoreEnd } from '../../music/score';
 import { keyName } from '../../music/theory';
@@ -68,12 +68,21 @@ export function Library() {
     try {
       const { samples, sampleRate } = await decodeAudioFile(file);
       if (samples.length / sampleRate > 600) throw new Error('Recordings up to 10 minutes can be imported.');
-      const frames = await analyzeBuffer(samples, sampleRate, (f) => setImporting(f));
+      const settings = getSettings();
+      let analysis: EngineResult;
+      try {
+        analysis = await analyzeWithEngineAsync(settings.engine, samples, sampleRate, (f) => setImporting(f));
+      } catch (e) {
+        if (settings.engine === 'classic') throw e;
+        // Keep the import with the original method rather than losing it.
+        const classic = await analyzeWithEngineAsync('classic', samples, sampleRate, (f) => setImporting(f));
+        analysis = classicFromFrames(classic.frames, `v2 analysis failed: ${(e as Error)?.message ?? String(e)}`);
+      }
       const tune = createTune(
-        { frames, durationSec: samples.length / sampleRate, sampleRate, source: 'import', title: file.name.replace(/\.[^.]+$/, '') },
-        getSettings(),
+        { ...engineInput(analysis), durationSec: samples.length / sampleRate, sampleRate, source: 'import', title: file.name.replace(/\.[^.]+$/, '') },
+        settings,
       );
-      await addTune(tune, encodeWav(samples, sampleRate), storedFrames(frames));
+      await addTune(tune, encodeWav(samples, sampleRate), storedFrames(analysis.frames));
       navigate({ name: 'tune', id: tune.id });
       if (tune.score.notes.length === 0) toast('No notes were found in that file.');
     } catch (e) {
