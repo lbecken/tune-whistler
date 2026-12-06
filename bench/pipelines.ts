@@ -1,8 +1,8 @@
 // Transcription pipelines the benchmark can run (DECISIONS.md D16). To try an algorithm change,
 // add an entry to PIPELINES and run `BENCH_PIPELINE=current,<name> npm run bench`.
-import { type RoutingEvidence, type TakeSource, analyzeTake } from '../src/dsp/analyze';
-import { analyzeBufferSync } from '../src/dsp/pitch';
+import type { RoutingEvidence, TakeSource } from '../src/dsp/analyze';
 import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../src/dsp/notes';
+import { type Engine, analyzeWithEngine, userDetectionOptions } from '../src/core/engine';
 import { transcribe } from '../src/music/quantize';
 import type { Meter, Score } from '../src/music/score';
 
@@ -10,6 +10,8 @@ import type { Meter, Score } from '../src/music/score';
  * What a pipeline gets for one clip. The runner fills it in the way the app would see the
  * recording, without leaking any of the owner's corrections:
  * - `detection`: the clip's own `tune.detection.options` (sensitivity, A4, …) as set in the app.
+ *   Pipelines use only its user-level fields (userDetectionOptions): a clip recorded with one
+ *   engine stores that engine's own options too, which must not leak into another pipeline.
  * - `rhythm.meter`: the TRUTH score's meter (in the app the owner picks the meter; the pipeline
  *   does not estimate it).
  * - `rhythm.grid`: `tune.rhythm.grid`.
@@ -44,48 +46,46 @@ export interface Pipeline {
   run(input: PipelineInput): PipelineOutput;
 }
 
-/** Exactly what the app does today (createTune in src/core/tune.ts). */
-const current: Pipeline = {
-  name: 'current',
-  description: 'MPM pitch track → detectNotes → transcribe, as in the app',
-  run({ samples, sampleRate, detection, rhythm }) {
-    const frames = analyzeBufferSync(samples, sampleRate);
-    const { notes } = detectNotes(frames, detection);
-    const metronome = rhythm.mode === 'metronome';
-    const { score } = transcribe(notes, {
-      grid: rhythm.grid,
-      meter: rhythm.meter,
-      qpm: metronome ? rhythm.qpm : undefined,
-      downbeatSec: metronome ? rhythm.downbeatSec : undefined,
-      octaveShift: 'auto',
-    });
-    return { notes, score };
-  },
-};
+/**
+ * A pipeline that runs one of the app's recognition engines (src/core/engine.ts) exactly as the
+ * app does: the engine's frames, the clip's user-level detection options plus the engine's own,
+ * then the rhythm transcription.
+ */
+export function enginePipeline(name: string, engine: Engine, description: string): Pipeline {
+  return {
+    name,
+    description,
+    run({ samples, sampleRate, detection, rhythm }) {
+      const r = analyzeWithEngine(engine, samples, sampleRate);
+      const { notes } = detectNotes(r.frames, { ...userDetectionOptions(detection), ...r.detection });
+      const metronome = rhythm.mode === 'metronome';
+      const { score } = transcribe(notes, {
+        grid: rhythm.grid,
+        meter: rhythm.meter,
+        qpm: metronome ? rhythm.qpm : undefined,
+        downbeatSec: metronome ? rhythm.downbeatSec : undefined,
+        octaveShift: 'auto',
+      });
+      const { source, routing } = r.analysis;
+      return { notes, score, ...(source && routing ? { routing: { source, evidence: routing } } : {}) };
+    },
+  };
+}
+
+/** The app's classic engine (the original method). */
+const current = enginePipeline('current', 'classic', 'MPM pitch track → detectNotes → transcribe, as in the app');
 
 /**
- * The D17 "quick wins": zero-phase high-pass, whistle/voice routing per take, the spectral
- * whistle tracker for whistled takes, the pitch-adaptive voice level, and re-articulation dips
- * measured without extra smoothing against the median level around them. (The stable-core note
- * pitch exists as an option but is off: it made no measurable difference.)
+ * The app's default engine since D17: zero-phase high-pass, whistle/voice routing per take, the
+ * spectral whistle tracker for whistled takes, the pitch-adaptive voice level, and
+ * re-articulation dips measured without extra smoothing against the median level around them.
+ * (The stable-core note pitch exists as an option but is off: it made no measurable difference.)
  */
-const v2: Pipeline = {
-  name: 'v2',
-  description: 'high-pass → whistle/voice routing → spectral whistle tracker or MPM (pitch-adaptive level) → detectNotes (unsmoothed dips vs the median level) → transcribe',
-  run({ samples, sampleRate, detection, rhythm }) {
-    const { frames, source, routing } = analyzeTake(samples, sampleRate);
-    const { notes } = detectNotes(frames, { ...detection, dipSmoothing: false, dipReference: 'median' });
-    const metronome = rhythm.mode === 'metronome';
-    const { score } = transcribe(notes, {
-      grid: rhythm.grid,
-      meter: rhythm.meter,
-      qpm: metronome ? rhythm.qpm : undefined,
-      downbeatSec: metronome ? rhythm.downbeatSec : undefined,
-      octaveShift: 'auto',
-    });
-    return { notes, score, routing: { source, evidence: routing } };
-  },
-};
+const v2 = enginePipeline(
+  'v2',
+  'v2',
+  'high-pass → whistle/voice routing → spectral whistle tracker or MPM (pitch-adaptive level) → detectNotes (unsmoothed dips vs the median level) → transcribe',
+);
 
 export const PIPELINES: Record<string, Pipeline> = {
   current,

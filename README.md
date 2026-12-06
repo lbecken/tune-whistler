@@ -22,7 +22,8 @@ anything you want to keep long term.
   along), move its start, split it, join it to the previous note, or delete it. Undo/redo.
   Notes that sat between two pitches are shown in orange so you know where to look.
 - **Tune settings:** key, transpose, time signature, tempo, half/double note values, move the
-  barlines, re-detect rhythm (8th or 16th grid) or notes (sensitivity).
+  barlines, re-detect rhythm (8th or 16th grid) or notes (sensitivity), or re-analyse the
+  recording with the other recognition engine to compare.
 - **Play** on a sampled grand piano at 0.5×–1.25× speed, with loop and metronome, from the
   selected note; or play your original recording with the notes highlighted. The **Pitch** view
   shows the measured pitch curve against the detected notes.
@@ -35,6 +36,8 @@ anything you want to keep long term.
 - Hold the phone 20–40 cm from your mouth, in a quiet room.
 - Start repeated notes with a light "tu" so they don't merge into one long note.
 - If notes are missed, raise **Sensitivity** (Settings, or Tune → Detect notes again).
+- Settings → **Recognition engine**: *New* (default) handles repeated notes, background noise and
+  fast tunes better; *Classic* is the original method. Tune → Re-analyse tries the other one.
 - If the rhythm reads twice too fast or slow, use Tune → Note values → Halve/Double.
 - Humming and singing work too; whistling is the most accurate.
 
@@ -62,7 +65,7 @@ reasoning, alternatives and measurements are in **[DECISIONS.md](DECISIONS.md)**
 src/dsp/        pitch tracking (pitch.ts) and note detection (notes.ts)
 src/music/      score model and edits, quantization, key/spelling, engraving, ABC/MusicXML/MIDI
 src/audio/      microphone recorder, iOS audio session, piano player, WAV
-src/core/       tune records, IndexedDB storage, settings
+src/core/       tune records, recognition engines, IndexedDB storage, settings
 src/app/        React screens and components
 public/         AudioWorklet, piano samples, icons, manifest
 scripts/        synthetic whistle generator, browser smoke test, icon renderer

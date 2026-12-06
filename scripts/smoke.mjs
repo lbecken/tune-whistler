@@ -132,11 +132,35 @@ try {
   check(readFileSync(await xml.path(), 'utf8').includes('<score-partwise'), 'MusicXML export');
   await page.click('.sheet button[aria-label="Close"]');
 
-  // Tune settings sheet.
+  // Tune settings sheet: recorded with the default (new) engine.
   await page.click('.info-row .chip >> nth=0');
   await page.waitForSelector('text=Key and pitch');
   await page.waitForTimeout(400);
   if (shots) await shot('08-tune-sheet');
+  const engineLine = () => page.$eval('[data-testid="engine-line"]', (e) => e.textContent.trim());
+  const line1 = await engineLine();
+  check(line1 === 'Engine: New · detected as whistle', `recorded with the new engine (${line1})`);
+
+  // Re-analyse with the classic engine (pre-selected: the other one), then undo it.
+  check(
+    (await page.getAttribute('.sheet [role="radiogroup"][aria-label="Re-analyse with"] [aria-checked="true"]', 'role')) === 'radio' &&
+      (await page.textContent('.sheet [role="radiogroup"][aria-label="Re-analyse with"] [aria-checked="true"]')).trim() === 'Classic',
+    'the classic engine is pre-selected for re-analysis',
+  );
+  await page.click('.sheet .field:has-text("Re-analyse recording") button');
+  await page.waitForFunction(() => document.querySelector('[data-testid="engine-line"]')?.textContent.includes('Classic'), null, { timeout: 20000 });
+  await page.waitForSelector('.toast:has-text("Re-analysed")', { timeout: 5000 });
+  const toastText = await page.textContent('.toast');
+  check(/^Re-analysed with the classic engine: 30 notes$/.test(toastText.trim()), `re-analysis with the classic engine (${toastText.trim()})`);
+  await page.click('.sheet button[aria-label="Close"]');
+  const classicChips = await page.$$eval('.info-row .chip', (els) => els.map((e) => e.textContent.trim()));
+  console.log('   classic:', classicChips.join(' | '));
+  check(classicChips[0] === 'G major' && classicChips.includes('30 notes'), 'classic engine: G major, 30 notes');
+  await page.click('button[aria-label="Undo"]');
+  await page.click('.info-row .chip >> nth=0');
+  await page.waitForSelector('text=Key and pitch');
+  await page.waitForFunction(() => document.querySelector('[data-testid="engine-line"]')?.textContent.includes('New'), null, { timeout: 5000 });
+  check(true, 'undo brings back the new engine’s transcription');
   await page.click('.sheet button[aria-label="Close"]');
 
   // Pitch view.

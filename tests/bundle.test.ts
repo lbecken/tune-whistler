@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { analyzeBufferSync } from '../src/dsp/pitch';
-import { createTune } from '../src/core/tune';
+import { createTune, engineInput } from '../src/core/tune';
+import { analyzeWithEngine } from '../src/core/engine';
 import { DEFAULT_SETTINGS } from '../src/core/settings';
 import { decodeWav } from '../src/audio/wav';
 import { BUNDLE_FORMAT, type BenchmarkClip, buildBundle, buildBundleParts, guessInputType, makeManifest, parseBundle } from '../src/core/bundle';
@@ -57,6 +58,21 @@ describe('benchmark bundle', () => {
     const { samples, sampleRate } = decodeWav(back.wav.slice().buffer);
     expect(sampleRate).toBe(SR);
     expect(samples.length).toBe((ode.wav.length - 44) / 2);
+  });
+
+  it('round-trips the analysis info of a tune made with the new engine', () => {
+    const notes = timeMelody(MELODIES.odeToJoy, { qpm: 100, legato: 0.85, seed: 4 });
+    const audio = synthWhistle({ notes, sampleRate: SR, seed: 4 });
+    const r = analyzeWithEngine('v2', audio, SR);
+    const tune = createTune({ ...engineInput(r), durationSec: audio.length / SR, sampleRate: SR, source: 'mic', title: 'v2' }, DEFAULT_SETTINGS);
+    const label = { inputType: 'whistle' as const, verified: true, notes: '' };
+    const [back] = parseBundle(buildBundle([{ manifest: makeManifest(tune, label, DEFAULT_SETTINGS, '1.0.0+test'), wav: encodeWav(audio, SR) }]));
+    expect(back.manifest.tune.analysis).toEqual(r.analysis);
+    expect(back.manifest.tune.analysis?.engine).toBe('v2');
+    expect(back.manifest.tune.analysis?.source).toBe('whistle');
+    expect(back.manifest.tune.analysis?.routing?.reason).toMatch(/whistle-like/);
+    expect(back.manifest.tune.detection.options).toEqual(tune.detection.options);
+    expect(back.manifest.settings.engine).toBe('v2');
   });
 
   it('writes pretty-printed JSON', () => {

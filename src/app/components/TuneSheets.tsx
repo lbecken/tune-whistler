@@ -1,11 +1,14 @@
 // The "Tune" settings sheet (key, transpose, meter, tempo, rhythm) and the export sheet.
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { FileCode, FileMusic, FileText, Music4, Printer, AudioLines, FlaskConical } from 'lucide-react';
 import { Sheet, Stepper } from './Sheet';
 import { toast } from './Toast';
 import { shareOrDownload } from '../share';
-import { getAudio, getFrames } from '../../core/db';
-import { type TuneRecord, fileName, frameTrack, redetect, retranscribe } from '../../core/tune';
+import { getAudio } from '../../core/db';
+import { type TuneRecord, fileName, frameTrack, reanalyse, redetect, retranscribe, storedFrames } from '../../core/tune';
+import { ENGINES, ENGINE_LABEL, type Engine, analyzeWithEngineAsync, describeAnalysis, tuneEngine } from '../../core/engine';
+import { decodeWav } from '../../audio/wav';
 import { getSettings } from '../../core/settings';
 import { METERS, displayTempo, meterLabel, scaleDurations, setMeter, shiftBarlines, transposeAll } from '../../music/score';
 import { type Key, detectKey, keyName } from '../../music/theory';
@@ -35,18 +38,59 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
   const keyValue = `${score.key.fifths}:${score.key.mode}`;
   const grid = tune.rhythm.grid;
 
+  // Re-analysis: the other engine than the one that made the current notes, by default.
+  const [engine, setEngine] = useState<Engine>(tuneEngine(tune) === 'v2' ? 'classic' : 'v2');
+  const [progress, setProgress] = useState<number | null>(null);
+  const [hasAudio, setHasAudio] = useState<boolean | null>(null);
+  useEffect(() => {
+    let alive = true;
+    getAudio(tune.id)
+      .then((b) => alive && setHasAudio(!!b))
+      .catch(() => alive && setHasAudio(false));
+    return () => {
+      alive = false;
+    };
+  }, [tune.id]);
+
   const redetectNotes = async () => {
     if (!confirmDiscard(tune)) return;
     setBusy(true);
     try {
-      const frames = await getFrames(tune.id);
+      const frames = await editor.loadFrames();
       if (!frames) {
         toast('The pitch data for this tune is missing.');
         return;
       }
-      editor.replace(redetect(tune, frameTrack(frames), { ...tune.detection.options, sensitivity, a4: settings.a4 }));
+      // Only the user-level options change; the engine's own follow the stored frames.
+      editor.replace(redetect(tune, frameTrack(frames), { sensitivity, a4: settings.a4 }));
       toast('Notes detected again.');
     } finally {
+      setBusy(false);
+    }
+  };
+
+  const reanalyseRecording = async () => {
+    if (!confirmDiscard(tune)) return;
+    setBusy(true);
+    setProgress(0);
+    try {
+      const blob = await getAudio(tune.id);
+      if (!blob) {
+        toast('The original recording is not available.');
+        return;
+      }
+      const { samples, sampleRate } = decodeWav(await blob.arrayBuffer());
+      const previous = await editor.loadFrames();
+      const result = await analyzeWithEngineAsync(engine, samples, sampleRate, setProgress);
+      const next = reanalyse(tune, result, { sensitivity });
+      await editor.replaceAnalysis(next, storedFrames(result.frames), previous);
+      setEngine(engine === 'v2' ? 'classic' : 'v2'); // ready to compare back
+      const as = result.analysis.source ? ` (${result.analysis.source})` : '';
+      toast(`Re-analysed with the ${ENGINE_LABEL[engine].toLowerCase()} engine${as}: ${next.score.notes.length} notes`);
+    } catch (e) {
+      toast(`Could not re-analyse: ${(e as Error)?.message ?? String(e)}`);
+    } finally {
+      setProgress(null);
       setBusy(false);
     }
   };
@@ -235,7 +279,42 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
             Redo
           </button>
         </div>
+        <div className="field">
+          <span className="lbl">
+            <span>Re-analyse with</span>
+            <span className="hint">{hasAudio === false ? 'Needs the original recording' : 'Analyses the recording again'}</span>
+          </span>
+          <div className="segmented" role="radiogroup" aria-label="Re-analyse with">
+            {ENGINES.map((e) => (
+              <button key={e} role="radio" aria-checked={engine === e} className={engine === e ? 'on' : ''} disabled={busy} onClick={() => setEngine(e)}>
+                {ENGINE_LABEL[e]}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="field">
+          <span className="lbl">
+            <span>Re-analyse recording</span>
+            <span className="hint" data-testid="engine-line">
+              Engine: {describeAnalysis(tune.analysis)}
+            </span>
+          </span>
+          <button className="btn small" disabled={busy || !hasAudio} onClick={() => void reanalyseRecording()}>
+            Redo
+          </button>
+        </div>
       </div>
+      {progress !== null &&
+        createPortal(
+          <div className="busy" role="status">
+            <div className="spinner" />
+            Listening to the recording…
+            <div className="progress">
+              <div style={{ width: `${Math.round(progress * 100)}%` }} />
+            </div>
+          </div>,
+          document.body,
+        )}
     </Sheet>
   );
 }

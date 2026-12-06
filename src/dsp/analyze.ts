@@ -1,5 +1,5 @@
-// Take analysis with whistle/voice routing (DECISIONS.md D17): the second analysis path, used by
-// the benchmark's `v2` pipeline. The app still uses analyzeBuffer (src/dsp/pitch.ts).
+// Take analysis with whistle/voice routing (DECISIONS.md D17): the `v2` recognition engine
+// (src/core/engine.ts), the app's default; `classic` is analyzeBuffer (src/dsp/pitch.ts).
 //
 // 1. Zero-phase high-pass of the whole take (rumble, handling noise, DC). Neutral on the
 //    benchmark, but rumble louder than the tune otherwise breaks the routing pass.

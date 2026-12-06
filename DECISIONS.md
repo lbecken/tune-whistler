@@ -200,8 +200,9 @@ every push to `main`; `ci.yml` tests other branches.
   (`scripts/whistle-synth.mjs` models vibrato, scoops, glides, breath noise, tuning offset and
   drift), tempo and rhythm, key finding and spelling, engraving, ABC/MusicXML/MIDI output, WAV.
 - Browser smoke test (`npm run smoke`): headless Chromium at iPhone 11 size with a synthetic
-  whistle WAV as the fake microphone: record → transcription (key, tempo, notes, tuning) → edit →
-  undo → piano playback → MIDI and MusicXML export → reload → offline.
+  whistle WAV as the fake microphone: record (default engine) → transcription (key, tempo, notes,
+  tuning) → edit → undo → piano playback → MIDI and MusicXML export → re-analyse with the classic
+  engine → undo → reload → offline.
 - Accuracy on real recordings: `npm run bench` (D16); its metrics and loader are unit-tested in
   `npm test`, the benchmark itself is not.
 
@@ -246,10 +247,10 @@ Every later algorithm change is measured, so the harness came first (`bench/`,
   adjacent in both sequences (one early mistake counts once), written lengths (except right
   before an inserted/deleted note, whose time they necessarily absorb), and bar position
   ((start − pickup) mod bar, only at scale 1). Groups are micro-averaged.
-- **Fair input:** a clip is replayed with its own detection options, the truth's meter (the owner
+- **Fair input:** a clip is replayed with its own (user-level) detection options, the truth's meter (the owner
   chooses it in the app), the recorded grid, and in metronome mode the click's tempo and downbeat;
   never a tempo the owner typed, nor the key. Pipelines are named entries in `bench/pipelines.ts`
-  (`BENCH_PIPELINE=a,b`); `current` is exactly what the app does.
+  (`BENCH_PIPELINE=a,b`); `current` and `v2` are exactly the app's two engines (D17).
 - **Dev/test split** by a hash of the clip id (overridable in `benchmark/splits.json`): tuning
   looks only at dev; test is held out. A **synthetic group** (the first 24 melodies of the D4
   survey) keeps the harness useful without real clips; it agrees with the survey (3 of the same
@@ -270,11 +271,32 @@ Every later algorithm change is measured, so the harness came first (`bench/`,
 - **Noise:** the planned 20 clips are about 480 notes; differences under ~2 points are not
   meaningful.
 
-## D17. Whistle/voice routing, band-limiting and a spectral whistle tracker (bench pipeline v2)
+## D17. Whistle/voice routing, band-limiting and a spectral whistle tracker (engine "New", the default)
 
-A second analysis path, `analyzeTake` (`src/dsp/analyze.ts`), measured as the benchmark pipeline
-`v2`. The app and the `current` pipeline are unchanged (every new `detectNotes` option defaults to
-today's behaviour); wiring it into the app is a separate step.
+A second analysis path, `analyzeTake` (`src/dsp/analyze.ts`). Since it measured better on the
+benchmark it is the app's default **recognition engine**; the original one stays selectable.
+
+- **Engines** (`src/core/engine.ts`, the one place that defines them): `classic` = the MPM track
+  and the default `detectNotes` options; `v2` = `analyzeTake` and the dip options below. The app
+  and the benchmark pipelines (`current` = classic, `v2` = v2) both run through it, so they cannot
+  drift apart. Pipelines take only the user-level options of a clip (A4, sensitivity, shortest
+  note, drift) and add their engine's own, so a clip recorded with one engine cannot leak its
+  options into the other pipeline.
+- **In the app:** Settings → Recognition engine (New / Classic) applies to new recordings and
+  imports. The live pitch display always uses the recorder's MPM frames; after stop, New analyses
+  the whole take again (yielding, with progress) and its frames are stored. If that throws, the
+  take is kept with the live frames and the classic options. Each tune records how its frames
+  were made (`analysis`: engine, routed source, routing evidence, fallback; older tunes: classic),
+  and every re-detection uses the options of that engine.
+- **Re-analyse:** Tune → Re-analyse with New/Classic runs an engine on the stored recording and
+  replaces the stored frames, notes and score (the current rhythm settings; edits are discarded,
+  as with the other re-detections). It is one undo step: each history entry remembers its pitch
+  track (kept in memory, ≈ 360 kB for 5 minutes), and undo/redo across a re-analysis writes the
+  record and its track back together, so the Pitch view and "Detect notes again" never see a
+  track from another analysis. The tune sheet shows "Engine: New · detected as whistle".
+- **Cost in the browser:** a 19.6 s whistled take in headless Chromium (desktop CPU): stop →
+  editor 0.5–0.75 s; re-analysis with New 0.95 s including the WAV decode; longest main-thread
+  task ≈ 0.1 s.
 
 - **High-pass** (`src/dsp/filter.ts`): 4th-order Butterworth run forward and backward (zero phase,
   so onsets stay put), designed so the whole filter is −3 dB at 55 Hz: below F0_MIN = 70 Hz (loses

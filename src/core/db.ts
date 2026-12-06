@@ -79,6 +79,15 @@ export async function addTune(tune: TuneRecord, audio: Blob | null, frames: Stor
   void navigator.storage?.persist?.().catch(() => false);
 }
 
+/** Replaces a tune's record and its pitch track together, atomically (re-analysis and its undo). */
+export async function putTuneAndFrames(tune: TuneRecord, frames: StoredFrames): Promise<void> {
+  const db = await open();
+  const tx = db.transaction(['tunes', 'frames'], 'readwrite');
+  tx.objectStore('tunes').put(tune);
+  tx.objectStore('frames').put(frames, tune.id);
+  await done(tx);
+}
+
 export async function getFrames(id: string): Promise<StoredFrames | undefined> {
   const db = await open();
   return request(db.transaction('frames', 'readonly').objectStore('frames').get(id) as IDBRequest<StoredFrames | undefined>);

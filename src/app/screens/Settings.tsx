@@ -5,6 +5,7 @@ import { Stepper, Switch } from '../components/Sheet';
 import { toast } from '../components/Toast';
 import { deleteAll, listTunes } from '../../core/db';
 import { resetSettings, updateSettings, useSettings } from '../../core/settings';
+import { ENGINES, ENGINE_LABEL } from '../../core/engine';
 import { METERS, meterLabel } from '../../music/score';
 import { type PreparedParts, benchmarkTunes, prepareAllClips } from '../benchmark';
 import { shareOrDownloadFiles } from '../share';
@@ -115,6 +116,19 @@ export function SettingsScreen() {
                 <span className="hint">Raise it for quiet or breathy whistling; lower it in noisy places</span>
               </span>
               <input type="range" min={0} max={1} step={0.05} value={s.sensitivity} aria-label="Sensitivity" onChange={(e) => updateSettings({ sensitivity: Number(e.target.value) })} />
+            </div>
+            <div className="field">
+              <span className="lbl">
+                <span>Recognition engine</span>
+                <span className="hint">New handles repeated notes and noise better</span>
+              </span>
+              <div className="segmented" role="radiogroup" aria-label="Recognition engine">
+                {ENGINES.map((e) => (
+                  <button key={e} role="radio" aria-checked={s.engine === e} className={s.engine === e ? 'on' : ''} onClick={() => updateSettings({ engine: e })}>
+                    {ENGINE_LABEL[e]}
+                  </button>
+                ))}
+              </div>
             </div>
             <div className="field">
               <span className="lbl">

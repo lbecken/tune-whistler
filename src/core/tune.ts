@@ -4,6 +4,7 @@ import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../ds
 import { transcribe } from '../music/quantize';
 import { type Meter, type Score } from '../music/score';
 import type { Settings } from './settings';
+import { type EngineResult, type TuneAnalysis, engineDetectionOptions, tuneEngine, userDetectionOptions } from './engine';
 
 export type StoredFrames = Omit<FrameTrack, 'length'>;
 
@@ -42,6 +43,8 @@ export interface TuneRecord {
   capture?: CaptureInfo;
   /** Set when the owner exports the tune as a benchmark clip (D15). */
   benchmark?: BenchmarkLabel;
+  /** The engine that made the stored pitch track (D17). Missing on older tunes: classic. */
+  analysis?: TuneAnalysis;
 }
 
 /**
@@ -102,10 +105,19 @@ export interface NewTuneInput {
   metronome?: { qpm: number; meter: Meter };
   downbeatSec?: number;
   capture?: CaptureInfo;
+  /** How `frames` were made (default: classic, no record). */
+  analysis?: TuneAnalysis;
+  /** The engine's own detectNotes options (EngineResult.detection), on top of the settings. */
+  detectionOverrides?: Partial<NoteDetectionOptions>;
+}
+
+/** The engine-specific part of NewTuneInput, from an engine result. */
+export function engineInput(r: EngineResult): Pick<NewTuneInput, 'frames' | 'analysis' | 'detectionOverrides'> {
+  return { frames: r.frames, analysis: r.analysis, detectionOverrides: r.detection };
 }
 
 export function createTune(input: NewTuneInput, settings: Settings): TuneRecord {
-  const options = detectionOptions(settings);
+  const options: NoteDetectionOptions = { ...detectionOptions(settings), ...input.detectionOverrides };
   const detection = detectNotes(input.frames, options);
   const rhythm: RhythmSettings = {
     grid: settings.grid,
@@ -132,6 +144,7 @@ export function createTune(input: NewTuneInput, settings: Settings): TuneRecord 
     score,
     edited: false,
     ...(input.capture ? { capture: input.capture } : {}),
+    ...(input.analysis ? { analysis: input.analysis } : {}),
   };
 }
 
@@ -159,10 +172,27 @@ export function retranscribe(tune: TuneRecord, rhythm: Partial<RhythmSettings>, 
   };
 }
 
-/** Re-runs note detection on the stored pitch track (e.g. with a different sensitivity). */
-export function redetect(tune: TuneRecord, frames: FrameTrack, options: NoteDetectionOptions): TuneRecord {
+/**
+ * Re-runs note detection on the stored pitch track (e.g. with a different sensitivity). Only the
+ * user-level options are taken from `user` (the rest from the tune's current options); the
+ * engine-specific ones always follow the engine that made the stored frames.
+ */
+export function redetect(tune: TuneRecord, frames: FrameTrack, user: Partial<NoteDetectionOptions> = {}): TuneRecord {
+  const options = engineDetectionOptions(tuneEngine(tune), { ...tune.detection.options, ...user });
   const detection = detectNotes(frames, options);
   return retranscribe({ ...tune, detection: { notes: detection.notes, tuningCents: detection.tuningCents, options } }, {});
+}
+
+/**
+ * The tune with a new analysis of its recording (another engine, or the same one again): new
+ * notes from `result`'s frames with the tune's user-level options (`user` overrides them) and the
+ * engine's own, then the rhythm with the tune's current rhythm settings. Discards manual edits; keeps the title, the
+ * capture info and the benchmark label. The caller stores `result.frames` with it.
+ */
+export function reanalyse(tune: TuneRecord, result: EngineResult, user: Partial<NoteDetectionOptions> = {}): TuneRecord {
+  const options = { ...userDetectionOptions({ ...tune.detection.options, ...user }), ...result.detection };
+  const detection = detectNotes(result.frames, options);
+  return retranscribe({ ...tune, analysis: result.analysis, detection: { notes: detection.notes, tuningCents: detection.tuningCents, options } }, {});
 }
 
 export function storedFrames(f: FrameTrack): StoredFrames {
