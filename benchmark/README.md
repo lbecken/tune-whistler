@@ -68,7 +68,9 @@ BENCH_PIPELINE=current,new npm run bench   # compare pipelines (registered in be
 npm run bench:update                   # also rewrite benchmark/baseline.json from the first pipeline
 ```
 
-Other settings: `BENCH_CLIPS=<folder>` reads clips from another folder, `BENCH_SYNTHETIC=<n>` sets
+Other settings: `BENCH_HARD_FIRST_SEED=<n>` (e.g. 1001) makes the hard synthetic groups from fresh
+melodies, to confirm a change on takes it was not tuned on (the baseline comparison only means
+something with the default, 1). `BENCH_CLIPS=<folder>` reads clips from another folder, `BENCH_SYNTHETIC=<n>` sets
 the number of melodies in the `synthetic` group (default 24, 0 = none), `BENCH_SYNTH_HARD=<n>` the
 number in each of the two hard synthetic groups (default 24, 0 = none). CI runs `npm run bench` on every push
 and shows `latest.md` on the run's summary page; it fails only when a clip cannot be read, never

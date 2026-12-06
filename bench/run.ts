@@ -291,13 +291,15 @@ export interface RunOptions {
   synthetic: number;
   /** Number of melodies in each of the hard synthetic groups (default 0: none). */
   hard?: number;
+  /** First seed of the hard groups (default 1, the development set; see hardItems). */
+  hardFirstSeed?: number;
   commit?: string;
   date?: Date;
 }
 
 export function runBenchmark(o: RunOptions): BenchResult {
   const loaded = loadClips(o.clipsDir, o.splitsFile ? readSplits(o.splitsFile) : {});
-  const items = [...syntheticItems(o.synthetic), ...hardItems(o.hard ?? 0), ...loaded.items];
+  const items = [...syntheticItems(o.synthetic), ...hardItems(o.hard ?? 0, o.hardFirstSeed ?? 1), ...loaded.items];
   const pipelines = o.pipelines.map((p) => {
     const clips = items.map((item) => evaluateItem(p, item));
     return { pipeline: p.name, description: p.description, clips, groups: groupResults(clips) };
@@ -605,7 +607,9 @@ export function main({ env = process.env, log = console.log }: MainOptions = {})
   if (!Number.isInteger(synthetic) || synthetic < 0) throw new Error(`BENCH_SYNTHETIC must be a whole number, not "${env.BENCH_SYNTHETIC}"`);
   const hard = env.BENCH_SYNTH_HARD !== undefined ? Number(env.BENCH_SYNTH_HARD) : HARD_COUNT;
   if (!Number.isInteger(hard) || hard < 0) throw new Error(`BENCH_SYNTH_HARD must be a whole number, not "${env.BENCH_SYNTH_HARD}"`);
-  const result = runBenchmark({ clipsDir, splitsFile: join(BENCH_DIR, 'splits.json'), pipelines, synthetic, hard });
+  const hardFirstSeed = env.BENCH_HARD_FIRST_SEED !== undefined ? Number(env.BENCH_HARD_FIRST_SEED) : 1;
+  if (!Number.isInteger(hardFirstSeed) || hardFirstSeed < 1) throw new Error(`BENCH_HARD_FIRST_SEED must be a whole number ≥ 1, not "${env.BENCH_HARD_FIRST_SEED}"`);
+  const result = runBenchmark({ clipsDir, splitsFile: join(BENCH_DIR, 'splits.json'), pipelines, synthetic, hard, hardFirstSeed });
 
   const baselineFile = join(BENCH_DIR, 'baseline.json');
   const baseline = readBaseline(baselineFile);

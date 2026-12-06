@@ -410,6 +410,10 @@ export function hardItem(voice: HardVoice, seed: number): BenchItem {
   };
 }
 
-export function hardItems(count = HARD_COUNT): BenchItem[] {
-  return (['whistle', 'hum'] as const).flatMap((voice) => Array.from({ length: count }, (_, i) => hardItem(voice, i + 1)));
+/**
+ * `firstSeed` 1 gives the development set that algorithms are tuned on. Any other value gives
+ * fresh melodies (same generator) to confirm a finished change on takes it was not tuned on.
+ */
+export function hardItems(count = HARD_COUNT, firstSeed = 1): BenchItem[] {
+  return (['whistle', 'hum'] as const).flatMap((voice) => Array.from({ length: count }, (_, i) => hardItem(voice, firstSeed + i)));
 }
