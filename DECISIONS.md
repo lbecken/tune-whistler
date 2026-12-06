@@ -288,8 +288,9 @@ working (shown as "New (earlier version)", re-detected with v2's options).
   D18. Each is a descriptor with its stages: `analyze` (sync, with progress, and async),
   `detectionOptions` + `detect` (the note stage; `detectWithEngine` is the one function new
   tunes, re-detection, re-analysis, the worker and the benchmark call) and `transcribe` (the
-  engine's own rhythm-stage options; empty for all three so far). The app and the benchmark
-  pipelines (`current` = classic, `v2` = v2, `v3n` = v3) all run through it, so they cannot
+  engine's own rhythm-stage options: v3 the metrical model, D19; classic and v2 none, i.e. D5).
+  The app and the benchmark pipelines (`current` = classic, `v2` = v2, `v3` = v3) all run
+  through it, so they cannot
   drift apart. Pipelines take only the user-level options of a clip (A4, sensitivity, shortest
   note, drift) and add their engine's own, so a clip recorded with one engine cannot leak its
   options into the other pipeline.
@@ -373,7 +374,8 @@ the same `NoteDetectionResult`, and `detectNotes` is unchanged.
   `transcribe`. The onset curve is stored with the frames (D10), so re-detection with another
   sensitivity reruns the same search; a track stored without it gets the level-rise fallback.
   The notes' `confidence` and `doubt` are stored but not shown (their calibration is weak, below).
-  The bench pipeline `v3n` is now this engine; its numbers did not change.
+  The bench pipeline `v3n` is now this engine; its numbers did not change. Since D19 the engine's
+  rhythm stage is the metrical one (pipeline `v3`); `v3n` keeps v3's notes with the greedy stage.
 
 - **Chosen:** exact dynamic programming over frames. The model is a semi-Markov segmentation into
   REST and NOTE(semitone), written as a frame HMM with counter states: per semitone, attack frames
@@ -537,6 +539,131 @@ the same `NoteDetectionResult`, and `detectNotes` is unchanged.
   - Whether confidence < 0.5 picks out notes worth showing as doubtful.
   - The onset cost for 5-minute takes on phones: one extra STFT, ~5 ms per second of audio in
     Node.
+
+## D19. Rhythm as a joint search over bar position and tempo
+
+`src/music/metrical.ts`, the rhythm stage of engine v3 (New, the default): `ENGINE_DEFS.v3.transcribe
+= { rhythmModel: 'metrical' }`, which every path that makes a score spreads (new tunes, re-detection,
+re-analysis, Shortest note, Detect rhythm again; the bench pipeline `v3`). Classic and v2 tunes keep
+the greedy stage (D5), unchanged, also on Detect rhythm again; so does metronome mode in every
+engine (a known tempo and downbeat use D5's rounding: nothing is left to search). Bench: `v3n` =
+v3's notes with the greedy stage, `v2m` = v2 with the metrical one.
+Rule: when the timing is clear, write what was performed; the metrical prior only decides what the
+timing leaves ambiguous.
+
+- **Chosen:** a metrical HMM (Cemgil & Kappen 2003, Nakamura et al. 2017) decoded with Viterbi.
+  State per note = (grid position in the bar, tempo bin); 91 bins at 2% steps over 40–240 qpm.
+  Transition = the written interval (1 … max(2 bars, 2 whole notes) grid steps) and a Gaussian
+  step of log tempo. The start position is not in the state, so the end prior marginalises it in
+  a first pass; all starts are then rescored with the intervals fixed, and if a different start
+  wins, Viterbi runs again with it fixed. Written lengths are decided per note afterwards: legato
+  (the gap is articulation) or a shorter note plus a rest, by likelihood; the final note's length
+  by its sounding length and the end prior. `Score.qpm` = median local tempo (±2 intervals).
+- **Timing (emission):** the log ratio of measured to written interval is Gaussian with
+  σ = √(`timingRel`² + (`timingFloorSec`/interval)²): absolute onset jitter (two onsets of
+  ≈ 18 ms each) plus a small relative part; slow drift is the tempo walk's job, not noise. Mixed
+  with a rare `outlier` (uniform over ×/÷2) and, for the shortest written value only, an
+  `ornament` part (a grace note or a detection blip sounding 20–80 ms). A misread interval
+  therefore costs its full Gaussian penalty, up to 8–10 nats (4–4.4 σ) where the outlier takes
+  over. **Per-take noise:** sloppy and tight performers differ by more than any fixed σ suits, so
+  each take picks the noise scale ×0.5/1/2/4 by maximum likelihood (jointly with the onset style);
+  `RhythmReading.timingScale` reports it.
+- **Onset prior** (Lerdahl & Jackendoff, Temperley): a note starting off the downbeat is charged
+  syncopation once, at the first position at least as strong as its own start that it holds
+  through; every other position it passes or lands on has its level's onset probability. Two
+  styles, a take-level latent (`syncopatedStyle` 0.3): **folk** (18 tunes, `CORPUS`) and
+  **syncopated** (8 figures, `SYNCOPATED`: The Entertainer and Maple Leaf Rag openings, habanera,
+  tresillo, Charleston, ties over the barline, off-beat phrases, Scotch snap; rhythm only, as
+  commonly printed). Counted per style with add-one smoothing, never fitted to synthetic takes:
+  folk downbeat 5/8, half bar 2/11, beat 135/217, eighth 58/452, sixteenth 4/860, syncopation
+  1/216 (compound: beat 5/6, eighth 30/104, sixteenth 14/187); syncopated downbeat 5/5, half bar
+  4/4, beat 27/47, eighth 43/126, sixteenth 47/297, syncopation 46/115. Start: downbeat 0.6, last
+  beat 0.2, rest by level. End: barline 0.45, where the pickup started 0.45, elsewhere 0.1.
+- **Diagnosis of the first version** (clean `synthetic` IOI 0.3% → 23%): term by term, true vs
+  chosen reading, the onset prior won. It charged ln 0.02 for *every* skipped position at least
+  as strong as the last onset, so after one off-beat onset each following note paid again (7–24
+  nats per misread interval, 22–206 per take), while the Student-t (ν = 4) with a 3% outlier over
+  ×/÷1.6 capped the timing penalty of a wrong interval at 4–5 nats: one syncopation (3.9 nats)
+  overrode timing evidence at z ≈ 2.4–3.9, and the tempo walk (0.033) absorbed half of each
+  misreading. Tempo preference and walk differences were < 1.5 nats; end and start priors
+  2–6 nats. After the per-note fix a single misread interval still re-phased the rest of an
+  unmetred take onto the grid (10–60 nats): fixed by the uncapped Gaussian and the style mixture.
+- **Considered:** per-skipped-position syncopation (above); Student-t timing (caps the evidence);
+  one pooled onset prior (syncopated tunes need 40% syncopation, folk 0.5%); a relative ornament
+  part (clean takes then read in half time); a fixed timing noise (clean 22.5% with the floor ×2);
+  a single residual-based noise estimate (partly robust); the tempo preference once per take
+  instead of per note (clean 2.2% for every spread, but half/double time left to chance: 8–12 of
+  24 hard takes scaled instead of 0–3, detected whistle seed 501 8.3% → 13.6%).
+- **Parameters** (`METRICAL_DEFAULTS`): `timingFloorSec` 25 ms, `timingRel` 1.5%, `outlier`
+  0.1%, `ornament` 10% of one-step notes; `tempoWalk` 0.015 (σ of log tempo per note: ±8% drift
+  over 30–50 notes); `preferredQpm` 100, `tempoSpreadOctaves` 0.7 per note (the beat level:
+  half/double time); `releaseRatio` 0.9, `releaseSpread` 0.2 (notes before a rest and the last
+  note sound ≈ 90% of their value); `articulationSec` 70 ms + `articulationRel` 10% (legato gap,
+  half-normal); `restProb` 0.1; the onset probabilities above (`folkSixteenth` 0.006,
+  `folkSyncopation` 0.01, `syncSixteenth` 0.16, `syncSyncopation` 0.4). A typed tempo narrows the
+  search to ±15%. Beam 15 nats.
+- **Sensitivity** (each ×0.5 / ×2, dev seeds 1 and 501, oracle and detected notes, IOI err):
+  timing floor, rel, outlier, ornament, walk, style prior, sixteenth/syncopation rates, release,
+  articulation, rest: clean 1.7–3.1%, hard oracle ≤ 3.5% (walk ×2: 1.5%), hard detected
+  5.4–9.5%; nothing collapses (defaults: clean 2.2, oracle 0.0–3.1, detected 5.4–8.3). Moves:
+  `tempoSpreadOctaves` 0.35 clean 8.9%, detected hum 9.9–12.0%; `preferredQpm` 70.7 / 141
+  detected up to 10.9–13.4% (half/double readings); `syncSyncopation` 0.8 (a style where most notes
+  syncopate) detected 7.9–17.6%; bar err moves with `releaseSpread` and `releaseRatio`
+  (downbeats from note ends). Articulation ×0.5 writes rests in legato takes (clean dur 12.5%),
+  ×2 misses short rests (hard dur +2–3 pp).
+- **Alternatives** (`rhythmAlternatives`; `transcribe` returns them as scores, the first is the
+  shown one): double and half time, each with its own best downbeat, and up to 2 other downbeats
+  within 6 nats; `relative` = log probability difference to the best (no UI: the sheet has Halve /
+  Double and Barlines ◀ ▶, pure score edits). **Meter scoring** (`scoreMeters`): one decode per
+  meter; `scoreBarlines`: the best downbeat per meter for fixed note values. **Diagnostics:** `readingTerms` splits a reading's log
+  probability into start, tempo preference, tempo walk, onset prior, timing and last note.
+- **Verified** (synthetic; IOI / dur / bar err, rhythm exact; `synthetic` = clean, no bar err).
+  Oracle = performed notes, no detection:
+
+  | seeds | group | v2 → v2m | v3n → v3 | greedy-oracle → metrical-oracle |
+  |---|---|---|---|---|
+  | any | synthetic | 0.3/0.8, 20 → 2.8/5.0, 8 | 0.0/0.5, 22 → 2.2/4.5, 9 | 0.0/0.5, 22 → 2.2/4.4, 9 |
+  | dev 1 | whistle-hard | 11.9/12.5/47.3, 2 → 6.5/7.2/24.7, 3 | 12.6/13.2/53.8, 2 → 5.2/5.9/15.4, 6 | 6.3/6.7/31.9, 9 → 0.6/1.8/21.7, 17 |
+  | dev 1 | hum-hard | 19.8/20.4/58.2, 3 → 5.4/7.1/25.8, 6 | 5.5/6.8/44.6, 5 → 3.5/4.7/19.6, 13 | 1.3/2.1/35.4, 13 → 0.0/0.7/5.4, 22 |
+  | dev 501 | whistle-hard | 21.5/21.7/63.0, 1 → 8.3/9.3/30.4, 5 | 16.3/16.2/49.5, 1 → 6.8/8.1/32.7, 4 | 7.4/7.3/38.7, 9 → 3.1/3.9/24.8, 14 |
+  | dev 501 | hum-hard | 16.0/16.6/42.2, 2 → 6.9/7.2/16.6, 4 | 11.3/12.0/40.7, 6 → 3.1/3.6/12.2, 9 | 2.2/2.4/33.2, 16 → 0.4/0.9/9.0, 20 |
+  | held-out 2001 (fresh) | whistle-hard | 13.8/13.8/71.6, 6 → 8.3/9.8/35.7, 5 | 14.1/13.9/63.1, 3 → 5.7/6.9/24.4, 5 | 4.2/4.2/55.3, 12 → 0.4/1.1/18.1, 20 |
+  | held-out 2001 (fresh) | hum-hard | 15.2/16.9/57.0, 5 → 5.3/6.9/19.5, 5 | 11.9/12.8/49.5, 1 → 5.7/6.7/23.1, 8 | 4.6/5.3/40.7, 13 → 0.8/1.5/15.8, 19 |
+  | 1001 (previously seen) | whistle-hard | 18.5/18.5/53.2, 4 → 10.2/11.9/36.1, 6 | 12.9/13.5/46.2, 4 → 5.6/6.9/35.7, 7 | 4.4/5.1/34.0, 15 → 1.1/3.0/33.3, 13 |
+  | 1001 (previously seen) | hum-hard | 15.5/16.6/58.6, 3 → 7.1/9.0/31.6, 1 | 8.8/10.2/51.9, 4 → 4.0/5.0/19.5, 5 | 3.4/4.9/49.5, 10 → 0.4/1.8/25.9, 15 |
+
+  Held-out 2001 was run once, after all tuning; 1001 had been seen once by the first version.
+
+  Corpus with 15 ms jitter at 80/100/120 qpm: folk 108/108 and syncopated 48/48 exact; ±25 ms
+  jitter and ±8% drift: 216/216 and 95/96. Unmetred random rhythms (±10 ms): IOI err 1.4%.
+  Remaining clean errors: the `synthetic` tunes stop anywhere in the bar, so 9 of 17 duration
+  errors are final notes lengthened to the barline (end prior), the other 8 sit on the 8
+  misread intervals (of ≈ 360). Hard groups: whole-take downbeat shifts, half/double time on
+  slow hums (counted right), takes with many extra notes; on 1001 the metrical oracle has fewer
+  IOI errors but fewer fully exact takes than greedy (13 vs 15 whistle). 200 notes: decode
+  35 ms, `transcribe` with alternatives 37–40 ms, three meters 92 ms (greedy 2 ms; the first cold
+  call ≈ 80 ms); a 5-minute take (540 notes) 95–105 ms on the main thread (Node, desktop CPU).
+- **Meter hint** (tune sheet, next to Time signature; `src/music/meterHint.ts`): "Sounds like 3/4
+  — Switch" when another meter family bars the score's own note values (`scoreBarlines`, with each
+  note's recorded timing) at least `METER_HINT_MARGIN` = 8 nats (≈ 3000:1) better than the
+  score's own family. Families: duple (2/4, 4/4), triple (3/4, 3/8), compound duple (6/8, 12/8),
+  compound triple (9/8): 2/4 vs 4/4 can never trigger it. 3/8 is never suggested (one beat per bar:
+  every eighth can be a downbeat, and ragtime figures fit it 8–10 nats better than their 2/4). No
+  hint under 12 notes, for tunes without the metrical stage, in metronome mode, or for notes
+  without recorded timing. Calibration (corpus + a waltz, 80–150 qpm, 15 ms or 25 ms + 8% drift):
+  in their own meter, the best other family led by ≤ 1.8 nats (whole takes) and ≤ 6.0 (first 12
+  notes); 3/4 and 6/8 tunes transcribed in 4/4 got their family back by ≥ 15 nats in 10–16 of 16
+  takes each (the rest: no hint, or, when the 4/4 reading had halved the values of a fast 3/4 tune,
+  6/8, which then bars those values right). Happy Birthday stays ambiguous (≤ 2 nats): no hint.
+  Switch = the Time signature control's `setMeter` (undoable), plus the downbeat found in the new
+  meter while the notes are those the hint was computed for. Computed after the sheet opens and
+  when the meter or the note positions change; 15 ms (30 notes) to 140–180 ms (540 notes).
+  Shortest note now re-transcribes in the score's current meter, as Detect rhythm again does
+  (before, a meter chosen in the sheet was lost there).
+- **To confirm on real clips:** the timing floor and the per-take noise scale on real whistling;
+  downbeats and pickups of real tunes (the synthetic ones are a poor test of them); syncopated
+  repertoire beyond the 8 figures (swing, pop); release/articulation values; how often the meter
+  hint appears on real takes, and whether 8 nats is still conservative there.
 
 ## D20. The analysis runs in a Web Worker
 

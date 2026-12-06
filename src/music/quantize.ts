@@ -11,6 +11,10 @@
 import type { DetectedNote } from '../dsp/notes';
 import { type Key, detectKey } from './theory';
 import { type Meter, type Score, type ScoreNote, barTicks, beatTicks, isCompound, SIXTEENTH } from './score';
+import { type MetricalParams, type RhythmReading, type AlternativeKind, rhythmAlternatives } from './metrical';
+
+/** 'greedy': the original tempo search (D5). 'metrical': the joint bar-position/tempo model (D19). */
+export type RhythmModel = 'greedy' | 'metrical';
 
 export interface RhythmOptions {
   /** Grid in ticks: 3 = sixteenth notes, 6 = eighth notes. */
@@ -20,6 +24,10 @@ export interface RhythmOptions {
   qpm?: number;
   /** Time in seconds of the first downbeat (metronome mode). Requires `qpm`. */
   downbeatSec?: number;
+  /** Free-tempo rhythm stage (default 'greedy'). Metronome mode always uses the click grid. */
+  rhythmModel?: RhythmModel;
+  /** Metrical model only: parameter overrides (for experiments). */
+  metricalParams?: Partial<MetricalParams>;
 }
 
 export interface TranscribeOptions extends RhythmOptions {
@@ -33,6 +41,17 @@ export interface TranscribeResult {
   score: Score;
   octaveShift: number;
   estimatedQpm: number;
+  /**
+   * Metrical model only: other plausible readings, best first (the first is `score` itself):
+   * half/double time and other downbeats, with `relative` = log probability − the best one's.
+   */
+  alternatives?: ScoreAlternative[];
+}
+
+export interface ScoreAlternative {
+  kind: AlternativeKind;
+  score: Score;
+  relative: number;
 }
 
 /** Cost of an interval of `d` sixteenth notes: common values are cheap. */
@@ -182,6 +201,10 @@ export function transcribe(detected: DetectedNote[], options: TranscribeOptions)
     };
   }
 
+  if (options.rhythmModel === 'metrical' && !(options.qpm && options.downbeatSec !== undefined)) {
+    return transcribeMetrical(notes, options, octaveShift);
+  }
+
   const onsets = notes.map((n) => n.start);
   let qpm: number;
   let pos: number[]; // grid steps
@@ -247,6 +270,29 @@ export function transcribe(detected: DetectedNote[], options: TranscribeOptions)
     score: { qpm: Math.round(qpm), meter, key, pickup, notes: scoreNotes, nextId: scoreNotes.length + 1 },
     octaveShift,
     estimatedQpm: qpm,
+  };
+}
+
+/** Free tempo with the metrical model (D19). `notes` are sorted and non-empty. */
+function transcribeMetrical(notes: DetectedNote[], options: TranscribeOptions, octaveShift: number): TranscribeResult {
+  const alts = rhythmAlternatives(notes, { grid: options.grid, meter: options.meter, qpm: options.qpm, params: options.metricalParams });
+  const toScore = (r: RhythmReading, key?: Score['key']): Score => {
+    const scoreNotes: ScoreNote[] = notes.map((n, i) => ({
+      id: i + 1,
+      midi: Math.max(21, Math.min(108, n.midi + 12 * octaveShift)),
+      start: r.starts[i],
+      dur: r.durs[i],
+      src: { start: n.start, end: n.end, cents: n.cents, clarity: n.clarity },
+    }));
+    const k = key ?? options.key ?? detectKey(scoreNotes.map((n) => ({ midi: n.midi, weight: n.dur })));
+    return { qpm: Math.round(r.qpm), meter: options.meter, key: k, pickup: r.pickup, notes: scoreNotes, nextId: scoreNotes.length + 1 };
+  };
+  const score = toScore(alts[0].reading);
+  return {
+    score,
+    octaveShift,
+    estimatedQpm: alts[0].reading.qpm,
+    alternatives: alts.map((a, i) => ({ kind: a.kind, score: i === 0 ? score : toScore(a.reading, score.key), relative: a.relative })),
   };
 }
 

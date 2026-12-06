@@ -3,7 +3,7 @@
 import type { RoutingEvidence, TakeSource } from '../src/dsp/analyze';
 import type { DetectedNote, NoteDetectionOptions } from '../src/dsp/notes';
 import { ENGINE_DEFS, type Engine, analyzeWithEngine, detectWithEngine } from '../src/core/engine';
-import { transcribe } from '../src/music/quantize';
+import { type RhythmModel, transcribe } from '../src/music/quantize';
 import type { Meter, Score } from '../src/music/score';
 
 /**
@@ -30,6 +30,12 @@ export interface PipelineInput {
     qpm?: number;
     downbeatSec?: number;
   };
+  /**
+   * Synthetic items only: the notes as the synthesiser performed them (onset jitter, tempo drift
+   * and early/late ends included, true pitches), for judging the rhythm stage on its own
+   * ("-oracle" pipelines, D19). Never used by the other pipelines.
+   */
+  oracleNotes?: DetectedNote[];
 }
 
 export interface PipelineOutput {
@@ -44,15 +50,18 @@ export interface Pipeline {
   name: string;
   description: string;
   run(input: PipelineInput): PipelineOutput;
+  /** Needs `oracleNotes`: the runner skips items without them (real clips). */
+  oracle?: boolean;
 }
 
 /**
  * A pipeline that runs one of the app's recognition engines (src/core/engine.ts) exactly as the
  * app does: the engine's frames, its note stage with the clip's user-level detection options
  * (detectWithEngine drops everything else), then the rhythm transcription with the engine's own
- * rhythm options under the clip's.
+ * rhythm options under the clip's. `rhythmModel` overrides the engine's rhythm stage (for
+ * comparisons only).
  */
-export function enginePipeline(name: string, engine: Engine, description: string): Pipeline {
+export function enginePipeline(name: string, engine: Engine, description: string, rhythmModel?: RhythmModel): Pipeline {
   return {
     name,
     description,
@@ -67,6 +76,7 @@ export function enginePipeline(name: string, engine: Engine, description: string
         qpm: metronome ? rhythm.qpm : undefined,
         downbeatSec: metronome ? rhythm.downbeatSec : undefined,
         octaveShift: 'auto',
+        ...(rhythmModel ? { rhythmModel } : {}),
       });
       const { source, routing } = r.analysis;
       return { notes, score, ...(source && routing ? { routing: { source, evidence: routing } } : {}) };
@@ -89,24 +99,72 @@ const v2 = enginePipeline(
   'high-pass → whistle/voice routing → spectral whistle tracker or MPM (pitch-adaptive level) → detectNotes (unsmoothed dips vs the median level) → transcribe',
 );
 
+/** v2's analysis and notes with the metrical rhythm stage (D19). */
+const v2m = enginePipeline(
+  'v2m',
+  'v2',
+  'as v2, with the metrical rhythm model (joint bar position + tempo, D19) instead of the greedy tempo search',
+  'metrical',
+);
+
+/**
+ * The rhythm stage alone (D19): the synthetic takes' performed notes instead of detected ones,
+ * so note-detection errors do not mix into the rhythm columns. Real clips have no such notes and
+ * are skipped.
+ */
+function oraclePipeline(name: string, rhythmModel: RhythmModel, description: string): Pipeline {
+  return {
+    name,
+    description,
+    oracle: true,
+    run({ oracleNotes, rhythm }) {
+      const notes = oracleNotes ?? [];
+      const { score } = transcribe(notes, { grid: rhythm.grid, meter: rhythm.meter, octaveShift: 'auto', rhythmModel });
+      return { notes, score };
+    },
+  };
+}
+
 /**
  * The app's default engine since D18 (`v3`): v2's analysis plus onset strength from the audio,
  * then the note segmentation as one global search (src/dsp/segment.ts) instead of detectNotes,
  * with the clip's user-level options only.
  */
-const v3n = enginePipeline('v3n', 'v3', 'v2 analysis + onset strength → global note segmentation (segmentNotes) → transcribe');
+const v3 = enginePipeline(
+  'v3',
+  'v3',
+  'v2 analysis + onset strength → global note segmentation (segmentNotes) → metrical rhythm stage (D19), as in the app',
+);
+
+/** v3's notes with the greedy rhythm stage (D5), as engine v3 was before D19. */
+const v3n = enginePipeline('v3n', 'v3', 'v2 analysis + onset strength → global note segmentation (segmentNotes) → transcribe (greedy)', 'greedy');
 
 export const PIPELINES: Record<string, Pipeline> = {
   current,
   v2,
+  v2m,
   v3n,
+  v3,
+  'greedy-oracle': oraclePipeline(
+    'greedy-oracle',
+    'greedy',
+    'performed notes of the synthetic takes (no detection) → greedy rhythm stage (as current/v2)',
+  ),
+  'metrical-oracle': oraclePipeline(
+    'metrical-oracle',
+    'metrical',
+    'performed notes of the synthetic takes (no detection) → metrical rhythm stage (as v2m)',
+  ),
 };
 
 export const DEFAULT_PIPELINE = 'current';
 
 /** Parses `BENCH_PIPELINE` ("a" or "a,b"); throws for unknown names. */
 export function selectPipelines(spec: string | undefined): Pipeline[] {
-  const names = (spec ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+  const names = (spec ?? '')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
   if (names.length === 0) names.push(DEFAULT_PIPELINE);
   return names.map((name) => {
     const p = PIPELINES[name];

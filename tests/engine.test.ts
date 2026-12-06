@@ -2,6 +2,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   ENGINES,
+  ENGINE_DEFS,
   analyzeWithEngine,
   analyzeWithEngineAsync,
   classicFromFrames,
@@ -11,7 +12,8 @@ import {
   tuneEngine,
   userDetectionOptions,
 } from '../src/core/engine';
-import { createTune, engineInput, frameTrack, reanalyse, redetect, storedFrames } from '../src/core/tune';
+import { type TuneRecord, createTune, engineInput, frameTrack, offersMeterHint, reanalyse, redetect, retranscribe, storedFrames } from '../src/core/tune';
+import { transcribe } from '../src/music/quantize';
 import { buildBundle, makeManifest, parseBundle } from '../src/core/bundle';
 import { segmentNotes } from '../src/dsp/segment';
 import { DEFAULT_SETTINGS, mergeSettings } from '../src/core/settings';
@@ -261,6 +263,15 @@ describe('engine v3', () => {
     expect(describeAnalysis(again.analysis)).toBe('New (earlier version) · detected as whistle');
   });
 
+  it('the benchmark pipelines v3 and v3n are this engine with the metrical and the greedy rhythm stage', () => {
+    const item = hardItem('whistle', 2);
+    const v3 = PIPELINES.v3.run(item.input);
+    expect(v3.notes).toEqual(PIPELINES.v3n.run(item.input).notes);
+    const t = { grid: item.input.rhythm.grid, meter: item.input.rhythm.meter, octaveShift: 'auto' as const };
+    expect(v3.score).toEqual(transcribe(v3.notes, { ...t, rhythmModel: 'metrical' }).score);
+    expect(PIPELINES.v3n.run(item.input).score).toEqual(transcribe(v3.notes, t).score);
+  });
+
   it('the benchmark pipeline v3n is this engine', () => {
     const item = hardItem('whistle', 2);
     const out = PIPELINES.v3n.run(item.input);
@@ -268,6 +279,66 @@ describe('engine v3', () => {
     expect(out.notes).toEqual(segmentNotes(frames, userDetectionOptions(item.input.detection)).notes);
     // Another engine's options in the clip do not leak in.
     expect(PIPELINES.v3n.run({ ...item.input, detection: { ...item.input.detection, ...V2_OPTIONS } }).notes).toEqual(out.notes);
+  });
+
+  it('uses the metrical rhythm stage on every path that makes a score; classic and v2 keep the greedy one', () => {
+    expect(ENGINE_DEFS.v3.transcribe.rhythmModel).toBe('metrical');
+    expect(ENGINE_DEFS.classic.transcribe.rhythmModel ?? 'greedy').toBe('greedy');
+    expect(ENGINE_DEFS.v2.transcribe.rhythmModel ?? 'greedy').toBe('greedy');
+    const rhythmOf = (t: TuneRecord, rhythmModel: 'greedy' | 'metrical') =>
+      transcribe(t.detection.notes, {
+        grid: t.rhythm.grid,
+        meter: t.rhythm.meter,
+        qpm: t.rhythm.qpm,
+        downbeatSec: t.rhythm.mode === 'metronome' ? t.rhythm.downbeatSec : undefined,
+        octaveShift: 'auto',
+        rhythmModel,
+      }).score;
+    const differs = (t: TuneRecord) => expect(rhythmOf(t, 'metrical')).not.toEqual(rhythmOf(t, 'greedy'));
+
+    const tune = createTune({ ...input, ...engineInput(r) }, DEFAULT_SETTINGS);
+    expect(tune.score).toEqual(rhythmOf(tune, 'metrical'));
+    const scores = [
+      retranscribe(tune, { grid: 6 }, true), // Shortest note
+      retranscribe(tune, { meter: { num: 3, den: 4 } }, true), // Detect rhythm again in another meter
+      retranscribe(tune, { qpm: 90 }), // a known tempo (free mode): the search stays within ±15% of it
+      redetect(tune, r.frames, { sensitivity: 0.3 }),
+      reanalyse(tune, r),
+    ];
+    for (const t of scores) expect(t.score).toEqual({ ...rhythmOf(t, 'metrical'), key: t.score.key });
+    // On a take where the two stages disagree, a v3 tune gets the metrical reading.
+    const hardNotes = hardItem('whistle', 1).input.oracleNotes!;
+    const hard = retranscribe({ ...tune, detection: { ...tune.detection, notes: hardNotes } }, {});
+    differs(hard);
+    expect(hard.score).toEqual({ ...rhythmOf(hard, 'metrical'), key: hard.score.key });
+    // A known tempo picks the reading: at half the performed tempo every value is written half as long.
+    const half = retranscribe(tune, { qpm: tune.score.qpm / 2 });
+    expect(half.score.notes.map((n) => 2 * n.start)).toEqual(tune.score.notes.map((n) => n.start));
+    expect(Math.abs(half.score.qpm / (tune.score.qpm / 2) - 1)).toBeLessThan(0.05);
+
+    // Re-analysed with classic: greedy, as classic tunes always were; and back.
+    const classic = reanalyse(tune, analyzeWithEngine('classic', audio, SR));
+    expect(classic.score).toEqual(rhythmOf(classic, 'greedy'));
+    expect(retranscribe(classic, {}).score).toEqual(rhythmOf(classic, 'greedy'));
+    expect(reanalyse(classic, r).score).toEqual(tune.score);
+    const v2 = createTune({ ...input, ...engineInput(analyzeWithEngine('v2', audio, SR)) }, DEFAULT_SETTINGS);
+    expect(v2.score).toEqual(rhythmOf(v2, 'greedy'));
+    expect(retranscribe(v2, { grid: 6 }).score).toEqual(rhythmOf({ ...v2, rhythm: { ...v2.rhythm, grid: 6 } }, 'greedy'));
+
+    // Metronome takes keep the click grid (the greedy stage's known-tempo path).
+    const click = createTune({ ...input, ...engineInput(r), metronome: { qpm: 110, meter: { num: 4, den: 4 } }, downbeatSec: 0.5 }, DEFAULT_SETTINGS);
+    expect(click.rhythm.mode).toBe('metronome');
+    expect(click.score).toEqual(rhythmOf(click, 'greedy'));
+    expect(retranscribe(click, {}).score).toEqual(rhythmOf(click, 'greedy'));
+  });
+
+  it('offers the meter hint only for free-tempo tunes of the metrical rhythm stage', () => {
+    const tune = createTune({ ...input, ...engineInput(r) }, DEFAULT_SETTINGS);
+    expect(offersMeterHint(tune)).toBe(true);
+    expect(offersMeterHint({ ...tune, rhythm: { ...tune.rhythm, mode: 'metronome' } })).toBe(false);
+    expect(offersMeterHint({ ...tune, analysis: { engine: 'classic' } })).toBe(false);
+    expect(offersMeterHint({ ...tune, analysis: undefined })).toBe(false);
+    expect(offersMeterHint({ ...tune, analysis: { engine: 'v2' } })).toBe(false);
   });
 
   it('a bundle keeps the v3 analysis and the notes’ confidence and doubt', () => {

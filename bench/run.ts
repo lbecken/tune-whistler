@@ -301,7 +301,7 @@ export function runBenchmark(o: RunOptions): BenchResult {
   const loaded = loadClips(o.clipsDir, o.splitsFile ? readSplits(o.splitsFile) : {});
   const items = [...syntheticItems(o.synthetic), ...hardItems(o.hard ?? 0, o.hardFirstSeed ?? 1), ...loaded.items];
   const pipelines = o.pipelines.map((p) => {
-    const clips = items.map((item) => evaluateItem(p, item));
+    const clips = items.filter((item) => !p.oracle || item.input.oracleNotes).map((item) => evaluateItem(p, item));
     return { pipeline: p.name, description: p.description, clips, groups: groupResults(clips) };
   });
   return {

@@ -47,8 +47,9 @@ Pitch detection is classic signal processing (the McLeod Pitch Method), which is
 whistling (an almost pure tone up to ~4 kHz) and costs well under 1% CPU on an iPhone 11. Neural
 pitch trackers such as CREPE stop at 1975 Hz and would add megabytes of model for no gain; language
 models do not do pitch at all. Notes are found by one search over the whole take (repeated notes,
-vibrato, glides, tuning drift); rhythm comes from a tempo search that follows natural speeding up
-and slowing down. The analysis of a recording runs in a background thread (a Web Worker), so the
+vibrato, glides, tuning drift); rhythm comes from one joint search over tempo and position in the
+bar that writes what was performed when the timing is clear and follows natural speeding up and
+slowing down (the Classic engine keeps the earlier tempo search). The analysis of a recording runs in a background thread (a Web Worker), so the
 app stays responsive. The full reasoning, alternatives and measurements are in **[DECISIONS.md](DECISIONS.md)**.
 
 | Part | Library |

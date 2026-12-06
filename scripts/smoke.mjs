@@ -173,11 +173,12 @@ try {
   await page.waitForFunction(() => document.querySelector('[data-testid="engine-line"]')?.textContent.includes('Classic'), null, { timeout: 20000 });
   await page.waitForSelector('.toast:has-text("Re-analysed")', { timeout: 5000 });
   const toastText = await page.textContent('.toast');
-  check(/^Re-analysed with the classic engine: 30 notes$/.test(toastText.trim()), `re-analysis with the classic engine (${toastText.trim()})`);
+  // The classic engine does not bridge capture dropouts (D21): a fake-microphone glitch can split a note.
+  check(/^Re-analysed with the classic engine: 3[01] notes$/.test(toastText.trim()), `re-analysis with the classic engine (${toastText.trim()})`);
   await page.click('.sheet button[aria-label="Close"]');
   const classicChips = await page.$$eval('.info-row .chip', (els) => els.map((e) => e.textContent.trim()));
   console.log('   classic:', classicChips.join(' | '));
-  check(classicChips[0] === 'G major' && classicChips.includes('30 notes'), 'classic engine: G major, 30 notes');
+  check(classicChips[0] === 'G major' && (classicChips.includes('30 notes') || classicChips.includes('31 notes')), 'classic engine: G major, 30 notes (31 after a capture dropout)');
   await page.click('button[aria-label="Undo"]');
   await page.click('.info-row .chip >> nth=0');
   await page.waitForSelector('text=Key and pitch');

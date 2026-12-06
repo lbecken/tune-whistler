@@ -6,12 +6,13 @@ import { Sheet, Stepper } from './Sheet';
 import { toast } from './Toast';
 import { shareOrDownload } from '../share';
 import { getAudio } from '../../core/db';
-import { type TuneRecord, fileName, frameTrack, reanalyse, redetect, retranscribe, storedFrames, tuneUserOptions } from '../../core/tune';
+import { type TuneRecord, fileName, frameTrack, offersMeterHint, reanalyse, redetect, retranscribe, storedFrames, tuneUserOptions } from '../../core/tune';
 import { DEFAULT_ENGINE, ENGINES, ENGINE_LABEL, type Engine, describeAnalysis, tuneEngine } from '../../core/engine';
 import { analyseTake, detectStored, fromWav } from '../analysis';
 import { getSettings } from '../../core/settings';
 import { METERS, displayTempo, meterLabel, scaleDurations, setMeter, shiftBarlines, transposeAll } from '../../music/score';
 import { type Key, detectKey, keyName } from '../../music/theory';
+import { type MeterHint, applyMeterHint, meterHint, meterHintLabel } from '../../music/meterHint';
 import { toMidi } from '../../music/midi';
 import { toMusicXml } from '../../music/musicxml';
 import { toAbc } from '../../music/abc';
@@ -53,6 +54,17 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
       alive = false;
     };
   }, [tune.id]);
+
+  // "Sounds like 3/4": computed after the sheet opens and again only when the meter or the note
+  // positions change (not on transposing, key or tempo edits), never during render.
+  const [hint, setHint] = useState<MeterHint | null>(null);
+  const hintKey = `${tune.id} ${meterLabel(score.meter)} ${grid} ${score.notes.map((n) => n.start).join(',')}`;
+  useEffect(() => {
+    setHint(null);
+    if (!offersMeterHint(tune)) return;
+    const timer = setTimeout(() => setHint(meterHint(score, { grid })), 0);
+    return () => clearTimeout(timer);
+  }, [hintKey]);
 
   const redetectNotes = async () => {
     if (!confirmDiscard(tune)) return;
@@ -176,21 +188,29 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
         <div className="field">
           <span className="lbl">
             <span>Time signature</span>
+            {hint && <span className="hint">{meterHintLabel(hint)}</span>}
           </span>
-          <select
-            aria-label="Time signature"
-            value={meterLabel(score.meter)}
-            onChange={(e) => {
-              const m = METERS.find((x) => meterLabel(x) === e.target.value)!;
-              editor.edit((s) => setMeter(s, m));
-            }}
-          >
-            {METERS.map((m) => (
-              <option key={meterLabel(m)} value={meterLabel(m)}>
-                {meterLabel(m)}
-              </option>
-            ))}
-          </select>
+          <div className="row">
+            {hint && (
+              <button className="btn small" onClick={() => editor.edit((s) => applyMeterHint(s, hint))} aria-label={`Switch to ${meterLabel(hint.meter)}`}>
+                Switch
+              </button>
+            )}
+            <select
+              aria-label="Time signature"
+              value={meterLabel(score.meter)}
+              onChange={(e) => {
+                const m = METERS.find((x) => meterLabel(x) === e.target.value)!;
+                editor.edit((s) => setMeter(s, m));
+              }}
+            >
+              {METERS.map((m) => (
+                <option key={meterLabel(m)} value={meterLabel(m)}>
+                  {meterLabel(m)}
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
         <div className="field">
           <span className="lbl">
@@ -249,7 +269,8 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
                 className={grid === g ? 'on' : ''}
                 role="radio"
                 aria-checked={grid === g}
-                onClick={() => grid !== g && confirmDiscard(tune) && editor.replace(retranscribe(tune, { grid: g }, true))}
+                // In the score's current meter (the Time signature control only re-bars the score).
+                onClick={() => grid !== g && confirmDiscard(tune) && editor.replace(retranscribe(tune, { grid: g, meter: score.meter }, true))}
               >
                 {g === 6 ? '♪ 8th' : '♬ 16th'}
               </button>
