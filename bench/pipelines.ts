@@ -4,6 +4,8 @@ import type { RoutingEvidence, TakeSource } from '../src/dsp/analyze';
 import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../src/dsp/notes';
 import { type Engine, analyzeWithEngine, userDetectionOptions } from '../src/core/engine';
 import { type RhythmModel, transcribe } from '../src/music/quantize';
+import { analyzeTake } from '../src/dsp/analyze';
+import { segmentNotes } from '../src/dsp/segment';
 import type { Meter, Score } from '../src/music/score';
 
 /**
@@ -97,7 +99,12 @@ const v2 = enginePipeline(
 );
 
 /** v2's analysis and notes with the metrical rhythm stage (D19). */
-const v2m = enginePipeline('v2m', 'v2', 'as v2, with the metrical rhythm model (joint bar position + tempo, D19) instead of the greedy tempo search', 'metrical');
+const v2m = enginePipeline(
+  'v2m',
+  'v2',
+  'as v2, with the metrical rhythm model (joint bar position + tempo, D19) instead of the greedy tempo search',
+  'metrical',
+);
 
 /**
  * The rhythm stage alone (D19): the synthetic takes' performed notes instead of detected ones,
@@ -117,19 +124,63 @@ function oraclePipeline(name: string, rhythmModel: RhythmModel, description: str
   };
 }
 
+/**
+ * v2's analysis plus onset strength from the audio, then the note segmentation as one global
+ * search (src/dsp/segment.ts, DECISIONS.md D18) instead of detectNotes; the clip's user-level
+ * options only (no engine-specific detectNotes options apply).
+ */
+function segmentPipeline(name: string, description: string, rhythmModel: RhythmModel = 'greedy'): Pipeline {
+  return {
+    name,
+    description,
+    run({ samples, sampleRate, detection, rhythm }) {
+      const { frames, source, routing } = analyzeTake(samples, sampleRate, { onsets: true });
+      const { notes } = segmentNotes(frames, userDetectionOptions(detection));
+      const metronome = rhythm.mode === 'metronome';
+      const { score } = transcribe(notes, {
+        grid: rhythm.grid,
+        meter: rhythm.meter,
+        qpm: metronome ? rhythm.qpm : undefined,
+        downbeatSec: metronome ? rhythm.downbeatSec : undefined,
+        octaveShift: 'auto',
+        rhythmModel,
+      });
+      return { notes, score, routing: { source, evidence: routing } };
+    },
+  };
+}
+
+const v3n = segmentPipeline('v3n', 'v2 analysis + onset strength → global note segmentation (segmentNotes) → transcribe');
+
+/** v3n's notes with the metrical rhythm stage (D19). */
+const v3 = segmentPipeline('v3', 'as v3n, with the metrical rhythm model (D19) instead of the greedy tempo search', 'metrical');
+
 export const PIPELINES: Record<string, Pipeline> = {
   current,
   v2,
   v2m,
-  'greedy-oracle': oraclePipeline('greedy-oracle', 'greedy', 'performed notes of the synthetic takes (no detection) → greedy rhythm stage (as current/v2)'),
-  'metrical-oracle': oraclePipeline('metrical-oracle', 'metrical', 'performed notes of the synthetic takes (no detection) → metrical rhythm stage (as v2m)'),
+  v3n,
+  v3,
+  'greedy-oracle': oraclePipeline(
+    'greedy-oracle',
+    'greedy',
+    'performed notes of the synthetic takes (no detection) → greedy rhythm stage (as current/v2)',
+  ),
+  'metrical-oracle': oraclePipeline(
+    'metrical-oracle',
+    'metrical',
+    'performed notes of the synthetic takes (no detection) → metrical rhythm stage (as v2m)',
+  ),
 };
 
 export const DEFAULT_PIPELINE = 'current';
 
 /** Parses `BENCH_PIPELINE` ("a" or "a,b"); throws for unknown names. */
 export function selectPipelines(spec: string | undefined): Pipeline[] {
-  const names = (spec ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+  const names = (spec ?? '')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
   if (names.length === 0) names.push(DEFAULT_PIPELINE);
   return names.map((name) => {
     const p = PIPELINES[name];

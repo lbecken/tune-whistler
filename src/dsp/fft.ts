@@ -49,6 +49,19 @@ export class RealFFT {
    * samples, or fewer: the rest are taken as zeros (zero padding).
    */
   powerSpectrum(input: ArrayLike<number>, power: Float64Array): void {
+    this.transform(input, power, null);
+  }
+
+  /**
+   * Writes the complex spectrum X[k] = re[k] + i·im[k], k = 0 … size/2 (arrays of length
+   * ≥ size/2 + 1). Same input convention as powerSpectrum.
+   */
+  spectrum(input: ArrayLike<number>, outRe: Float64Array, outIm: Float64Array): void {
+    this.transform(input, outRe, outIm);
+  }
+
+  /** The FFT; writes |X|² into `a` (b null) or X into a + i·b. */
+  private transform(input: ArrayLike<number>, a: Float64Array, b: Float64Array | null): void {
     const m = this.half;
     const re = this.re;
     const im = this.im;
@@ -97,7 +110,10 @@ export class RealFFT {
       const wi = this.sinS[k];
       const xr = er + or * wr - oi * wi;
       const xi = ei + or * wi + oi * wr;
-      power[k] = xr * xr + xi * xi;
+      if (b) {
+        a[k] = xr;
+        b[k] = xi;
+      } else a[k] = xr * xr + xi * xi;
     }
   }
 }
