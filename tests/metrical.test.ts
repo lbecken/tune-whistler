@@ -260,7 +260,12 @@ describe('metrical rhythm: alternatives and meters', () => {
     const o = { grid: 3, meter: Q4 };
     const r = decodeRhythm(notes, o);
     const p0 = (barTicks(Q4) - r.pickup) % barTicks(Q4);
-    expect(readingLogProb(notes, o, p0, r.starts, r.durs[r.durs.length - 1])).toBeCloseTo(r.logProb, 6);
+    // At the timing noise the decoder estimated for this take (here half the nominal: 15 ms jitter).
+    expect(r.timingScale).toBe(0.5);
+    expect(readingLogProb(notes, { ...o, timingScale: r.timingScale }, p0, r.starts, r.durs[r.durs.length - 1])).toBeCloseTo(r.logProb, 6);
+    // It is the most probable reading: the same notes a sixteenth later score lower.
+    const shifted = [...r.starts.slice(0, 5), ...r.starts.slice(5).map((s) => s + 3)];
+    expect(readingLogProb(notes, { ...o, timingScale: r.timingScale }, p0, shifted)).toBeLessThan(r.logProb);
   });
 
   it('prefers 3/4 for waltz tunes and 4/4 for Ode to Joy', () => {
@@ -357,6 +362,15 @@ describe('metrical rhythm: syncopation and unmetred rhythms', () => {
       intervals += starts.length - 1;
     }
     expect(wrong / intervals).toBeLessThan(0.03);
+  });
+
+  it('estimates the timing noise of the take: wider for a sloppy performance', () => {
+    const t = CORPUS[0];
+    const clean = decodeRhythm(perform(t, 100, 0.005, 0, 1).notes, { grid: 3, meter: Q4 });
+    const sloppy = perform(t, 100, 0.06, 0.08, 1);
+    const r = decodeRhythm(sloppy.notes, { grid: 3, meter: Q4 });
+    expect(clean.timingScale).toBeLessThan(r.timingScale);
+    expect(r.timingScale).toBeGreaterThanOrEqual(1);
   });
 
   it('tells a folk tune from a syncopated one', () => {
