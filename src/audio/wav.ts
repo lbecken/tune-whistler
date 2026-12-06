@@ -1,13 +1,32 @@
 // 16-bit PCM WAV encoding/decoding for stored recordings and the "export recording" action.
 
 export function encodeWav(samples: Float32Array, sampleRate: number): Blob {
-  const buf = new ArrayBuffer(44 + samples.length * 2);
+  const { buf, v } = wavHeader(samples.length, sampleRate);
+  writePcm16(v, samples, 0, samples.length);
+  return new Blob([buf], { type: 'audio/wav' });
+}
+
+/**
+ * The same bytes as encodeWav, converting about 10 s of audio at a time and yielding to the event
+ * loop in between, so a 5-minute take does not block the main thread for long.
+ */
+export async function encodeWavAsync(samples: Float32Array, sampleRate: number, chunk = 1 << 19): Promise<Blob> {
+  const { buf, v } = wavHeader(samples.length, sampleRate);
+  for (let from = 0; from < samples.length; from += chunk) {
+    writePcm16(v, samples, from, Math.min(samples.length, from + chunk));
+    if (from + chunk < samples.length) await new Promise((r) => setTimeout(r, 0));
+  }
+  return new Blob([buf], { type: 'audio/wav' });
+}
+
+function wavHeader(n: number, sampleRate: number): { buf: ArrayBuffer; v: DataView } {
+  const buf = new ArrayBuffer(44 + n * 2);
   const v = new DataView(buf);
   const str = (o: number, s: string) => {
     for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i));
   };
   str(0, 'RIFF');
-  v.setUint32(4, 36 + samples.length * 2, true);
+  v.setUint32(4, 36 + n * 2, true);
   str(8, 'WAVE');
   str(12, 'fmt ');
   v.setUint32(16, 16, true);
@@ -18,12 +37,15 @@ export function encodeWav(samples: Float32Array, sampleRate: number): Blob {
   v.setUint16(32, 2, true);
   v.setUint16(34, 16, true);
   str(36, 'data');
-  v.setUint32(40, samples.length * 2, true);
-  for (let i = 0; i < samples.length; i++) {
+  v.setUint32(40, n * 2, true);
+  return { buf, v };
+}
+
+function writePcm16(v: DataView, samples: Float32Array, from: number, to: number): void {
+  for (let i = from; i < to; i++) {
     const x = Math.max(-1, Math.min(1, samples[i]));
     v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true);
   }
-  return new Blob([buf], { type: 'audio/wav' });
 }
 
 /** Decodes PCM WAV (8/16/24/32-bit integer or 32-bit float), mixing to mono. */
@@ -73,7 +95,7 @@ export function decodeWav(data: ArrayBuffer): { samples: Float32Array; sampleRat
 export async function decodeAudioFile(file: Blob): Promise<{ samples: Float32Array; sampleRate: number }> {
   const data = await file.arrayBuffer();
   try {
-    return decodeWav(data.slice(0));
+    return decodeWav(data); // reads `data` without changing it: no copy needed
   } catch {
     // not WAV: let the browser decode it
   }

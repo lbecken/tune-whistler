@@ -46,9 +46,10 @@ anything you want to keep long term.
 Pitch detection is classic signal processing (the McLeod Pitch Method), which is near perfect for
 whistling (an almost pure tone up to ~4 kHz) and costs well under 1% CPU on an iPhone 11. Neural
 pitch trackers such as CREPE stop at 1975 Hz and would add megabytes of model for no gain; language
-models do not do pitch at all. Notes are segmented with vibrato, glide and tuning-drift handling;
-rhythm comes from a tempo search that follows natural speeding up and slowing down. The full
-reasoning, alternatives and measurements are in **[DECISIONS.md](DECISIONS.md)**.
+models do not do pitch at all. Notes are found by one search over the whole take (repeated notes,
+vibrato, glides, tuning drift); rhythm comes from a tempo search that follows natural speeding up
+and slowing down. The analysis of a recording runs in a background thread (a Web Worker), so the
+app stays responsive. The full reasoning, alternatives and measurements are in **[DECISIONS.md](DECISIONS.md)**.
 
 | Part | Library |
 | --- | --- |
@@ -62,11 +63,11 @@ reasoning, alternatives and measurements are in **[DECISIONS.md](DECISIONS.md)**
 ## Project layout
 
 ```
-src/dsp/        pitch tracking (pitch.ts) and note detection (notes.ts)
+src/dsp/        pitch tracking (pitch.ts, analyze.ts), onset strength, note detection (segment.ts, notes.ts)
 src/music/      score model and edits, quantization, key/spelling, engraving, ABC/MusicXML/MIDI
 src/audio/      microphone recorder, iOS audio session, piano player, WAV
 src/core/       tune records, recognition engines, IndexedDB storage, settings
-src/app/        React screens and components
+src/app/        React screens and components, the analysis worker
 public/         AudioWorklet, piano samples, icons, manifest
 scripts/        synthetic whistle generator, browser smoke test, icon renderer
 tests/          unit tests (Vitest)

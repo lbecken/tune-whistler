@@ -1,5 +1,6 @@
-// Take analysis with whistle/voice routing (DECISIONS.md D17): the `v2` recognition engine
-// (src/core/engine.ts), the app's default; `classic` is analyzeBuffer (src/dsp/pitch.ts).
+// Take analysis with whistle/voice routing (DECISIONS.md D17): the analysis of the `v2` and `v3`
+// recognition engines (src/core/engine.ts; v3, the app's default, adds the onset strength);
+// `classic` is analyzeBuffer (src/dsp/pitch.ts).
 //
 // 1. Zero-phase high-pass of the whole take (rumble, handling noise, DC). Neutral on the
 //    benchmark, but rumble louder than the tune otherwise breaks the routing pass.
@@ -15,7 +16,7 @@ import { RealFFT } from './fft';
 import { zeroPhaseBand } from './filter';
 import { levelThreshold } from './notes';
 import { trackOnsets } from './onset';
-import { F0_MIN, type FrameTrack, analyzeBuffer, analyzeBufferSync } from './pitch';
+import { F0_MIN, type FrameTrack, analyzeBuffer, analyzeBufferChunks } from './pitch';
 import { WHISTLE_BAND_HI, WHISTLE_BAND_LO, trackWhistleChunks } from './whistle';
 
 export type TakeSource = 'whistle' | 'voice';
@@ -121,18 +122,32 @@ function prefilter(samples: Float32Array, sampleRate: number, o: Resolved): Floa
   return o.highPassHz > 0 ? zeroPhaseBand(samples, sampleRate, { highPassHz: o.highPassHz }) : samples;
 }
 
-/** Synchronous take analysis (tests, the benchmark, workers). */
-export function analyzeTake(samples: Float32Array, sampleRate: number, options: AnalyzeTakeOptions = {}): TakeAnalysis {
+/**
+ * Synchronous take analysis (tests, the benchmark, the analysis worker). `onProgress` gets 0 … 1
+ * now and then (the same fractions as analyzeTakeAsync); the result does not depend on it.
+ */
+export function analyzeTake(
+  samples: Float32Array,
+  sampleRate: number,
+  options: AnalyzeTakeOptions = {},
+  onProgress?: (fraction: number) => void,
+): TakeAnalysis {
   const o = resolve(options);
   const x = prefilter(samples, sampleRate, o);
-  const mpm = analyzeBufferSync(x, sampleRate);
+  const pass = analyzeBufferChunks(x, sampleRate);
+  while (!pass.step(400)) onProgress?.((0.7 * pass.done) / Math.max(1, pass.total));
+  const mpm = pass.track;
   const { source, routing } = route(mpm, x, o);
   if (source === 'whistle') {
     const run = trackWhistleChunks(x, sampleRate);
-    run.step(Infinity);
-    return { frames: withOnsets(run.track, x, o), source, routing };
+    while (!run.step(400)) onProgress?.(0.7 + (0.3 * run.done) / Math.max(1, run.total));
+    const frames = withOnsets(run.track, x, o);
+    onProgress?.(1);
+    return { frames, source, routing };
   }
-  return { frames: withOnsets(voiceTrack(mpm, x, o), x, o), source, routing };
+  const frames = withOnsets(voiceTrack(mpm, x, o), x, o);
+  onProgress?.(1);
+  return { frames, source, routing };
 }
 
 /** The same, yielding to the event loop now and then; `onProgress` gets 0 … 1. */

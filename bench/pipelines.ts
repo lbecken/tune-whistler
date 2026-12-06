@@ -1,11 +1,9 @@
 // Transcription pipelines the benchmark can run (DECISIONS.md D16). To try an algorithm change,
 // add an entry to PIPELINES and run `BENCH_PIPELINE=current,<name> npm run bench`.
 import type { RoutingEvidence, TakeSource } from '../src/dsp/analyze';
-import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../src/dsp/notes';
-import { type Engine, analyzeWithEngine, userDetectionOptions } from '../src/core/engine';
+import type { DetectedNote, NoteDetectionOptions } from '../src/dsp/notes';
+import { ENGINE_DEFS, type Engine, analyzeWithEngine, detectWithEngine } from '../src/core/engine';
 import { transcribe } from '../src/music/quantize';
-import { analyzeTake } from '../src/dsp/analyze';
-import { segmentNotes } from '../src/dsp/segment';
 import type { Meter, Score } from '../src/music/score';
 
 /**
@@ -50,8 +48,9 @@ export interface Pipeline {
 
 /**
  * A pipeline that runs one of the app's recognition engines (src/core/engine.ts) exactly as the
- * app does: the engine's frames, the clip's user-level detection options plus the engine's own,
- * then the rhythm transcription.
+ * app does: the engine's frames, its note stage with the clip's user-level detection options
+ * (detectWithEngine drops everything else), then the rhythm transcription with the engine's own
+ * rhythm options under the clip's.
  */
 export function enginePipeline(name: string, engine: Engine, description: string): Pipeline {
   return {
@@ -59,9 +58,10 @@ export function enginePipeline(name: string, engine: Engine, description: string
     description,
     run({ samples, sampleRate, detection, rhythm }) {
       const r = analyzeWithEngine(engine, samples, sampleRate);
-      const { notes } = detectNotes(r.frames, { ...userDetectionOptions(detection), ...r.detection });
+      const { notes } = detectWithEngine(engine, r.frames, detection);
       const metronome = rhythm.mode === 'metronome';
       const { score } = transcribe(notes, {
+        ...ENGINE_DEFS[engine].transcribe,
         grid: rhythm.grid,
         meter: rhythm.meter,
         qpm: metronome ? rhythm.qpm : undefined,
@@ -90,27 +90,11 @@ const v2 = enginePipeline(
 );
 
 /**
- * v2's analysis plus onset strength from the audio, then the note segmentation as one global
- * search (src/dsp/segment.ts, DECISIONS.md D18) instead of detectNotes; the clip's user-level
- * options only (no engine-specific detectNotes options apply).
+ * The app's default engine since D18 (`v3`): v2's analysis plus onset strength from the audio,
+ * then the note segmentation as one global search (src/dsp/segment.ts) instead of detectNotes,
+ * with the clip's user-level options only.
  */
-const v3n: Pipeline = {
-  name: 'v3n',
-  description: 'v2 analysis + onset strength → global note segmentation (segmentNotes) → transcribe',
-  run({ samples, sampleRate, detection, rhythm }) {
-    const { frames, source, routing } = analyzeTake(samples, sampleRate, { onsets: true });
-    const { notes } = segmentNotes(frames, userDetectionOptions(detection));
-    const metronome = rhythm.mode === 'metronome';
-    const { score } = transcribe(notes, {
-      grid: rhythm.grid,
-      meter: rhythm.meter,
-      qpm: metronome ? rhythm.qpm : undefined,
-      downbeatSec: metronome ? rhythm.downbeatSec : undefined,
-      octaveShift: 'auto',
-    });
-    return { notes, score, routing: { source, evidence: routing } };
-  },
-};
+const v3n = enginePipeline('v3n', 'v3', 'v2 analysis + onset strength → global note segmentation (segmentNotes) → transcribe');
 
 export const PIPELINES: Record<string, Pipeline> = {
   current,

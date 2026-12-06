@@ -1,22 +1,26 @@
 // Recognition engines (src/core/engine.ts) and how tunes and the benchmark use them (D17).
 import { describe, expect, it } from 'vitest';
 import {
+  ENGINES,
   analyzeWithEngine,
   analyzeWithEngineAsync,
   classicFromFrames,
   describeAnalysis,
+  detectWithEngine,
   engineDetectionOptions,
   tuneEngine,
   userDetectionOptions,
 } from '../src/core/engine';
-import { createTune, engineInput, reanalyse, redetect } from '../src/core/tune';
+import { createTune, engineInput, frameTrack, reanalyse, redetect, storedFrames } from '../src/core/tune';
+import { buildBundle, makeManifest, parseBundle } from '../src/core/bundle';
+import { segmentNotes } from '../src/dsp/segment';
 import { DEFAULT_SETTINGS, mergeSettings } from '../src/core/settings';
 import { analyzeTake } from '../src/dsp/analyze';
 import { DEFAULT_DETECTION, detectNotes } from '../src/dsp/notes';
 import { type FrameTrack, analyzeBufferSync } from '../src/dsp/pitch';
 import { PIPELINES } from '../bench/pipelines';
 import { hardItem } from '../bench/synthetic';
-import { MELODIES, synthWhistle, timeMelody } from '../scripts/whistle-synth.mjs';
+import { MELODIES, encodeWav as encodeWavBytes, synthWhistle, timeMelody } from '../scripts/whistle-synth.mjs';
 
 const SR = 48000;
 const V2_OPTIONS = { dipSmoothing: false, dipReference: 'median' } as const;
@@ -36,7 +40,6 @@ describe('engines', () => {
   it('classic is the MPM track with the default detection options, bit for bit', async () => {
     const r = analyzeWithEngine('classic', audio, SR);
     sameFrames(r.frames, analyzeBufferSync(audio, SR));
-    expect(r.detection).toEqual({});
     expect(r.analysis).toEqual({ engine: 'classic' });
     expect(engineDetectionOptions('classic', DEFAULT_DETECTION)).toEqual(DEFAULT_DETECTION);
     const progress: number[] = [];
@@ -49,7 +52,7 @@ describe('engines', () => {
     const r = analyzeWithEngine('v2', audio, SR);
     const t = analyzeTake(audio, SR);
     sameFrames(r.frames, t.frames);
-    expect(r.detection).toEqual(V2_OPTIONS);
+    expect(r.frames.onset).toBeUndefined();
     expect(r.analysis).toEqual({ engine: 'v2', source: 'whistle', routing: t.routing });
     expect(JSON.parse(JSON.stringify(r.analysis))).toEqual(r.analysis);
     expect(engineDetectionOptions('v2', { ...DEFAULT_DETECTION, sensitivity: 0.8 })).toEqual({ ...DEFAULT_DETECTION, sensitivity: 0.8, ...V2_OPTIONS });
@@ -72,11 +75,13 @@ describe('engines', () => {
 
   it('describes the analysis for the tune sheet', () => {
     expect(describeAnalysis(undefined)).toBe('Classic');
-    expect(describeAnalysis({ engine: 'v2', source: 'whistle' })).toBe('New · detected as whistle');
-    expect(describeAnalysis({ engine: 'v2', source: 'voice' })).toBe('New · detected as voice (hum or song)');
+    expect(describeAnalysis({ engine: 'v3', source: 'whistle' })).toBe('New · detected as whistle');
+    expect(describeAnalysis({ engine: 'v3', source: 'voice' })).toBe('New · detected as voice (hum or song)');
+    expect(describeAnalysis({ engine: 'v2', source: 'whistle' })).toBe('New (earlier version) · detected as whistle');
     expect(describeAnalysis({ engine: 'classic', fallback: 'v2 analysis failed: x' })).toMatch(/^Classic \(/);
     expect(tuneEngine({})).toBe('classic');
     expect(tuneEngine({ analysis: { engine: 'v2' } })).toBe('v2');
+    expect(ENGINES).toEqual(['v3', 'classic']);
   });
 });
 
@@ -161,11 +166,120 @@ describe('benchmark pipelines', () => {
 });
 
 describe('settings', () => {
-  it('default to the new engine, also for settings saved before it existed', () => {
-    expect(DEFAULT_SETTINGS.engine).toBe('v2');
+  it('default to the new engine (v3), also for settings saved before it existed', () => {
+    expect(DEFAULT_SETTINGS.engine).toBe('v3');
     const old = JSON.stringify({ ...DEFAULT_SETTINGS, engine: undefined, sensitivity: 0.7 });
     expect(mergeSettings(old)).toEqual({ ...DEFAULT_SETTINGS, sensitivity: 0.7 });
     expect(mergeSettings(JSON.stringify({ engine: 'classic' })).engine).toBe('classic');
     expect(mergeSettings(null)).toEqual(DEFAULT_SETTINGS);
+  });
+
+  it('map the unreleased v2 (and anything unknown) to v3', () => {
+    expect(mergeSettings(JSON.stringify({ ...DEFAULT_SETTINGS, engine: 'v2', sensitivity: 0.3 }))).toEqual({ ...DEFAULT_SETTINGS, engine: 'v3', sensitivity: 0.3 });
+    expect(mergeSettings(JSON.stringify({ engine: 'v9' })).engine).toBe('v3');
+  });
+});
+
+describe('engine v3', () => {
+  const input = { durationSec: audio.length / SR, sampleRate: SR, source: 'mic' as const };
+  const r = analyzeWithEngine('v3', audio, SR);
+
+  it('is v2’s analysis with the onset curve, then segmentNotes with the user-level options', async () => {
+    const t = analyzeTake(audio, SR, { onsets: true });
+    sameFrames(r.frames, t.frames);
+    expect(Array.from(r.frames.onset!)).toEqual(Array.from(t.frames.onset!));
+    sameFrames(r.frames, analyzeWithEngine('v2', audio, SR).frames); // same track, plus the onsets
+    expect(r.analysis).toEqual({ engine: 'v3', source: 'whistle', routing: t.routing });
+    expect(engineDetectionOptions('v3', { ...DEFAULT_DETECTION, ...V2_OPTIONS, sensitivity: 0.7 })).toEqual({ ...DEFAULT_DETECTION, sensitivity: 0.7 });
+    const d = detectWithEngine('v3', r.frames, { sensitivity: 0.7 });
+    expect(d.options).toEqual({ ...DEFAULT_DETECTION, sensitivity: 0.7 });
+    expect(d.notes).toEqual(segmentNotes(r.frames, { ...DEFAULT_DETECTION, sensitivity: 0.7 }).notes);
+    expect(d.notes.every((n) => typeof n.confidence === 'number' && typeof n.doubt === 'string')).toBe(true);
+    const progress: number[] = [];
+    const a = await analyzeWithEngineAsync('v3', audio, SR, (f) => progress.push(f));
+    sameFrames(a.frames, r.frames);
+    expect(Array.from(a.frames.onset!)).toEqual(Array.from(r.frames.onset!));
+    expect(progress.at(-1)).toBe(1);
+    // The synchronous path reports the same progress and gives the same frames.
+    const syncProgress: number[] = [];
+    sameFrames(analyzeWithEngine('v3', audio, SR, (f) => syncProgress.push(f)).frames, r.frames);
+    expect(syncProgress.at(-1)).toBe(1);
+    expect(syncProgress.every((f, i) => i === 0 || f >= syncProgress[i - 1])).toBe(true);
+  });
+
+  it('createTune, redetect and reanalyse go through the same note stage and store the same options', () => {
+    const settings = { ...DEFAULT_SETTINGS, sensitivity: 0.6 };
+    const tune = createTune({ ...input, ...engineInput(r) }, settings);
+    const opts = { ...DEFAULT_DETECTION, sensitivity: 0.6 };
+    expect(tune.analysis).toEqual(r.analysis);
+    expect(tune.detection.options).toEqual(opts);
+    expect(tune.detection.notes).toEqual(segmentNotes(r.frames, opts).notes);
+    expect(tune.score.notes.length).toBe(MELODIES.odeToJoy.length);
+    // A precomputed detection (the worker's) is used only when it is exactly the same stage.
+    const pre = detectWithEngine('v3', r.frames, opts);
+    expect(createTune({ ...input, ...engineInput(r, pre) }, settings)).toEqual({ ...tune, id: expect.any(String), createdAt: expect.any(Number), updatedAt: expect.any(Number) });
+    const fake = { ...pre, notes: pre.notes.slice(0, 3) };
+    expect(createTune({ ...input, ...engineInput(r, fake) }, settings).detection.notes).toEqual(fake.notes);
+    expect(createTune({ ...input, ...engineInput(r, { ...fake, options: { ...opts, sensitivity: 0.2 } }) }, settings).detection.notes).toEqual(tune.detection.notes);
+    expect(createTune({ ...input, ...engineInput(r, { ...fake, engine: 'v2' }) }, settings).detection.notes).toEqual(tune.detection.notes);
+
+    // Re-detection on the stored frames (as IndexedDB returns them) with another sensitivity.
+    const stored = frameTrack(structuredClone(storedFrames(r.frames)));
+    expect(stored.onset).toBeDefined();
+    const again = redetect(tune, stored, { sensitivity: 0.3 });
+    expect(again.detection.options).toEqual({ ...DEFAULT_DETECTION, sensitivity: 0.3 });
+    expect(again.detection.notes).toEqual(segmentNotes(r.frames, { ...DEFAULT_DETECTION, sensitivity: 0.3 }).notes);
+    expect(again.analysis).toEqual(tune.analysis);
+    expect(redetect(tune, stored).detection).toEqual(tune.detection);
+    expect(redetect(tune, stored, { sensitivity: 0.3 }, detectWithEngine('v3', stored, { ...opts, sensitivity: 0.3 }))).toEqual({ ...again, updatedAt: expect.any(Number) });
+
+    // Stored frames without the onset curve: still v3's note stage, with its level-rise fallback.
+    const { onset: _onset, ...withoutOnset } = storedFrames(r.frames);
+    const old = frameTrack(withoutOnset);
+    const fallback = redetect(tune, old);
+    expect(fallback.detection.options).toEqual(opts);
+    expect(fallback.detection.notes).toEqual(segmentNotes(old, opts).notes);
+    expect(segmentNotes(old, opts).onsets).toBe('track');
+    expect(fallback.score.notes.length).toBe(MELODIES.odeToJoy.length);
+
+    // Re-analysis to classic and back to v3: the same as making the tune with that engine.
+    const classic = reanalyse(tune, analyzeWithEngine('classic', audio, SR));
+    expect(classic.detection.options).toEqual(opts);
+    const back = reanalyse(classic, r);
+    expect(back.detection).toEqual(tune.detection);
+    expect(back.analysis).toEqual(tune.analysis);
+    expect(back.score).toEqual(tune.score);
+  });
+
+  it('v2 tunes keep working: their re-detection uses v2’s options and detectNotes', () => {
+    const v2 = analyzeWithEngine('v2', audio, SR);
+    const tune = createTune({ ...input, ...engineInput(v2) }, DEFAULT_SETTINGS);
+    expect(tune.analysis?.engine).toBe('v2');
+    const again = redetect(tune, frameTrack(storedFrames(v2.frames)), { sensitivity: 0.4 });
+    expect(again.detection.options).toEqual({ ...DEFAULT_DETECTION, sensitivity: 0.4, ...V2_OPTIONS });
+    expect(again.detection.notes).toEqual(detectNotes(v2.frames, again.detection.options).notes);
+    expect(describeAnalysis(again.analysis)).toBe('New (earlier version) · detected as whistle');
+  });
+
+  it('the benchmark pipeline v3n is this engine', () => {
+    const item = hardItem('whistle', 2);
+    const out = PIPELINES.v3n.run(item.input);
+    const frames = analyzeWithEngine('v3', item.input.samples, item.input.sampleRate).frames;
+    expect(out.notes).toEqual(segmentNotes(frames, userDetectionOptions(item.input.detection)).notes);
+    // Another engine's options in the clip do not leak in.
+    expect(PIPELINES.v3n.run({ ...item.input, detection: { ...item.input.detection, ...V2_OPTIONS } }).notes).toEqual(out.notes);
+  });
+
+  it('a bundle keeps the v3 analysis and the notes’ confidence and doubt', () => {
+    const tune = createTune({ ...input, ...engineInput(r), title: 'Ode' }, DEFAULT_SETTINGS);
+    const label = { inputType: 'whistle' as const, verified: true, notes: '' };
+    const zip = buildBundle([{ manifest: makeManifest(tune, label, DEFAULT_SETTINGS, '1.0.0'), wav: encodeWavBytes(audio.subarray(0, 4800), SR) }]);
+    const [clip] = parseBundle(zip);
+    expect(clip.manifest.tune.analysis).toEqual(tune.analysis);
+    expect(clip.manifest.tune.analysis?.engine).toBe('v3');
+    expect(clip.manifest.tune.detection).toEqual(JSON.parse(JSON.stringify(tune.detection))); // JSON: -0 → 0
+    expect(clip.manifest.tune.detection.notes[0].confidence).toBeTypeOf('number');
+    expect(clip.manifest.tune.detection.notes[0].doubt).toBeTypeOf('string');
+    expect(clip.manifest.settings.engine).toBe('v3');
   });
 });

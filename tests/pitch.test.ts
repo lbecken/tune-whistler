@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { analyzeBufferSync, hzToMidi, PitchDetector, analysisParams } from '../src/dsp/pitch';
+import { StreamAnalyzer, analyzeBuffer, analyzeBufferSync, hzToMidi, PitchDetector, analysisParams } from '../src/dsp/pitch';
 import { rng } from '../scripts/whistle-synth.mjs';
 
 function sine(freq: number, sr: number, seconds: number, amp = 0.3, noise = 0, seed = 1): Float32Array {
@@ -54,5 +54,35 @@ describe('analyzeBufferSync', () => {
     expect(track.length).toBe(Math.floor((sr - track.window) / track.hop) + 1);
     const mid = Math.floor(track.length / 2);
     expect(Math.abs(track.f0[mid] - 1000)).toBeLessThan(1);
+  });
+});
+
+describe('whole-buffer analysis without a copy', () => {
+  it('gives the stream analyser’s frames bit for bit, sync and async', async () => {
+    const sr = 48000;
+    const x = sine(660, sr, 2.37, 0.3, 0.05, 3);
+    const s = new StreamAnalyzer(sr, 0.5);
+    for (let i = 0; i < x.length; i += 2048) s.push(x.subarray(i, i + 2048));
+    const want = s.finish();
+    for (const got of [analyzeBufferSync(x, sr), await analyzeBuffer(x, sr)]) {
+      expect(got.length).toBe(want.length);
+      expect(Array.from(got.f0)).toEqual(Array.from(want.f0));
+      expect(Array.from(got.clarity)).toEqual(Array.from(want.clarity));
+      expect(Array.from(got.db)).toEqual(Array.from(want.db));
+    }
+  });
+
+  it('caps the recorder buffer’s growth and hands the samples over without a copy', () => {
+    const sr = 1000;
+    const s = new StreamAnalyzer(sr, 1, 5);
+    const x = sine(50, sr, 4.5);
+    for (let i = 0; i < x.length; i += 256) s.push(x.subarray(i, i + 256));
+    const audio = s.takeAudio();
+    expect(Array.from(audio)).toEqual(Array.from(x));
+    expect(audio.buffer.byteLength).toBe(5 * sr * 4); // 1 → 2 → 4 → 5 s, not 8
+    // Past the cap it still grows.
+    const t = new StreamAnalyzer(sr, 1, 2);
+    t.push(new Float32Array(3500));
+    expect(t.takeAudio().length).toBe(3500);
   });
 });

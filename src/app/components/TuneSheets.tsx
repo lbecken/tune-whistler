@@ -6,9 +6,9 @@ import { Sheet, Stepper } from './Sheet';
 import { toast } from './Toast';
 import { shareOrDownload } from '../share';
 import { getAudio } from '../../core/db';
-import { type TuneRecord, fileName, frameTrack, reanalyse, redetect, retranscribe, storedFrames } from '../../core/tune';
-import { ENGINES, ENGINE_LABEL, type Engine, analyzeWithEngineAsync, describeAnalysis, tuneEngine } from '../../core/engine';
-import { decodeWav } from '../../audio/wav';
+import { type TuneRecord, fileName, frameTrack, reanalyse, redetect, retranscribe, storedFrames, tuneUserOptions } from '../../core/tune';
+import { DEFAULT_ENGINE, ENGINES, ENGINE_LABEL, type Engine, describeAnalysis, tuneEngine } from '../../core/engine';
+import { analyseTake, detectStored, fromWav } from '../analysis';
 import { getSettings } from '../../core/settings';
 import { METERS, displayTempo, meterLabel, scaleDurations, setMeter, shiftBarlines, transposeAll } from '../../music/score';
 import { type Key, detectKey, keyName } from '../../music/theory';
@@ -38,8 +38,10 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
   const keyValue = `${score.key.fifths}:${score.key.mode}`;
   const grid = tune.rhythm.grid;
 
-  // Re-analysis: the other engine than the one that made the current notes, by default.
-  const [engine, setEngine] = useState<Engine>(tuneEngine(tune) === 'v2' ? 'classic' : 'v2');
+  // Re-analysis: the other engine than the one that made the current notes, by default (a tune
+  // made with the earlier new engine, v2, offers Classic too; New is always the current one).
+  const otherEngine = (e: Engine): Engine => (e === 'classic' ? DEFAULT_ENGINE : 'classic');
+  const [engine, setEngine] = useState<Engine>(otherEngine(tuneEngine(tune)));
   const [progress, setProgress] = useState<number | null>(null);
   const [hasAudio, setHasAudio] = useState<boolean | null>(null);
   useEffect(() => {
@@ -61,8 +63,11 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
         toast('The pitch data for this tune is missing.');
         return;
       }
-      // Only the user-level options change; the engine's own follow the stored frames.
-      editor.replace(redetect(tune, frameTrack(frames), { sensitivity, a4: settings.a4 }));
+      // Only the user-level options change; the note stage is that of the engine that made the
+      // stored frames (a long track is detected in the worker; redetect then reuses that result).
+      const user = { sensitivity, a4: settings.a4 };
+      const detected = await detectStored(frames, tuneEngine(tune), tuneUserOptions(tune, user));
+      editor.replace(redetect(tune, frameTrack(frames), user, detected));
       toast('Notes detected again.');
     } finally {
       setBusy(false);
@@ -79,12 +84,19 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
         toast('The original recording is not available.');
         return;
       }
-      const { samples, sampleRate } = decodeWav(await blob.arrayBuffer());
       const previous = await editor.loadFrames();
-      const result = await analyzeWithEngineAsync(engine, samples, sampleRate, setProgress);
-      const next = reanalyse(tune, result, { sensitivity });
+      // The WAV is decoded and analysed in the worker (its bytes are transferred there).
+      const user = { sensitivity };
+      const { result, detected } = await analyseTake({
+        audio: { wav: await blob.arrayBuffer() },
+        engine,
+        user: tuneUserOptions(tune, user),
+        onProgress: setProgress,
+        recover: fromWav(blob),
+      });
+      const next = reanalyse(tune, result, user, detected);
       await editor.replaceAnalysis(next, storedFrames(result.frames), previous);
-      setEngine(engine === 'v2' ? 'classic' : 'v2'); // ready to compare back
+      setEngine(otherEngine(engine)); // ready to compare back
       const as = result.analysis.source ? ` (${result.analysis.source})` : '';
       toast(`Re-analysed with the ${ENGINE_LABEL[engine].toLowerCase()} engine${as}: ${next.score.notes.length} notes`);
     } catch (e) {

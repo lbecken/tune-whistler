@@ -2,7 +2,7 @@
 import { useSyncExternalStore } from 'react';
 import type { Meter } from '../music/score';
 import type { NoteNaming } from '../music/theory';
-import type { Engine } from './engine';
+import { DEFAULT_ENGINE, ENGINES, type Engine } from './engine';
 
 export interface Settings {
   /** Reference pitch of A4 in Hz. */
@@ -12,7 +12,7 @@ export interface Settings {
   showNoteNames: boolean;
   /** Note detection sensitivity, 0 … 1. */
   sensitivity: number;
-  /** Recognition engine for new recordings and imports (DECISIONS.md D17). */
+  /** Recognition engine for new recordings and imports (DECISIONS.md D17, D18): one of ENGINES. */
   engine: Engine;
   /** Rhythm grid in ticks: 3 = sixteenths, 6 = eighths. */
   grid: 3 | 6;
@@ -35,7 +35,7 @@ export const DEFAULT_SETTINGS: Settings = {
   naming: 'letters',
   showNoteNames: false,
   sensitivity: 0.5,
-  engine: 'v2',
+  engine: DEFAULT_ENGINE,
   grid: 3,
   meter: { num: 4, den: 4 },
   autoOctave: true,
@@ -51,9 +51,14 @@ export const DEFAULT_SETTINGS: Settings = {
 const KEY = 'tune-whistler.settings.v1';
 const listeners = new Set<() => void>();
 
-/** Stored settings over the defaults: keys added since they were saved get their default. */
+/**
+ * Stored settings over the defaults: keys added since they were saved get their default. An
+ * engine that is no longer offered becomes the default: 'v2' (never released) is now 'v3'.
+ */
 export function mergeSettings(raw: string | null): Settings {
-  return raw ? { ...DEFAULT_SETTINGS, ...(JSON.parse(raw) as Partial<Settings>) } : { ...DEFAULT_SETTINGS };
+  const s: Settings = raw ? { ...DEFAULT_SETTINGS, ...(JSON.parse(raw) as Partial<Settings>) } : { ...DEFAULT_SETTINGS };
+  if (!ENGINES.includes(s.engine)) s.engine = DEFAULT_ENGINE;
+  return s;
 }
 
 function load(): Settings {

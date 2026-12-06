@@ -6,9 +6,10 @@ import { Stepper } from '../components/Sheet';
 import { MAX_RECORDING_SEC, Recorder, RecorderError } from '../../audio/recorder';
 import { isIOS } from '../../audio/session';
 import { addTune } from '../../core/db';
-import { createTune, engineInput, storedFrames } from '../../core/tune';
-import { type EngineResult, analyzeWithEngineAsync, classicFromFrames } from '../../core/engine';
-import { encodeWav } from '../../audio/wav';
+import { createTune, detectionOptions, engineInput, storedFrames } from '../../core/tune';
+import { type EngineDetection, type EngineResult, classicFromFrames } from '../../core/engine';
+import { encodeWavAsync } from '../../audio/wav';
+import { analyseTake, fromWav } from '../analysis';
 import { updateSettings, useSettings } from '../../core/settings';
 import { METERS, meterLabel } from '../../music/score';
 import { midiName } from '../../music/theory';
@@ -50,8 +51,17 @@ export function Record() {
     return () => cancelAnimationFrame(raf);
   }, [phase]);
 
-  // Leaving the screen cancels a recording in progress.
-  useEffect(() => () => void recorderRef.current?.cancel(), []);
+  // Leaving the screen cancels a recording in progress. A take that is already being analysed is
+  // still saved, but then does not take the user away from wherever they went (e.g. a new
+  // recording on a new Record screen; each analysis has its own worker and result).
+  const mounted = useRef(true);
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+      void recorderRef.current?.cancel();
+    };
+  }, []);
 
   const start = async () => {
     setError(null);
@@ -84,15 +94,30 @@ export function Record() {
     try {
       const result = await rec.stop();
       recorderRef.current = null;
-      // The live MPM frames drove the pitch display. The new engine analyses the whole take
-      // again; if that fails for any reason, the take is kept with the live (classic) frames.
+      const { sampleRate } = result;
+      const durationSec = result.audio.length / sampleRate;
+      // The WAV first: the samples go to the analysis worker afterwards (transferred, not copied).
+      const wav = await encodeWavAsync(result.audio, sampleRate);
+      // The live MPM frames drove the pitch display. The chosen engine analyses the whole take
+      // again, in a worker (or on the main thread if there is none); if that fails for any
+      // reason, the take is kept with the live (classic) frames.
       let analysis: EngineResult;
-      if (settings.engine === 'v2') {
+      let detected: EngineDetection | undefined;
+      if (settings.engine !== 'classic') {
         try {
           setAnalysing(0);
-          analysis = await analyzeWithEngineAsync('v2', result.audio, result.sampleRate, setAnalysing);
+          const a = await analyseTake({
+            audio: { samples: result.audio, sampleRate },
+            engine: settings.engine,
+            user: detectionOptions(settings),
+            onProgress: setAnalysing,
+            transfer: true,
+            recover: fromWav(wav),
+          });
+          analysis = a.result;
+          detected = a.detected;
         } catch (e) {
-          analysis = classicFromFrames(result.frames, `v2 analysis failed: ${(e as Error)?.message ?? String(e)}`);
+          analysis = classicFromFrames(result.frames, `${settings.engine} analysis failed: ${(e as Error)?.message ?? String(e)}`);
         } finally {
           setAnalysing(null);
         }
@@ -101,9 +126,9 @@ export function Record() {
       }
       const tune = createTune(
         {
-          ...engineInput(analysis),
-          durationSec: result.audio.length / result.sampleRate,
-          sampleRate: result.sampleRate,
+          ...engineInput(analysis, detected),
+          durationSec,
+          sampleRate,
           source: 'mic',
           metronome: result.metronome ? { qpm: result.metronome.qpm, meter: result.metronome.meter } : undefined,
           downbeatSec: result.downbeatSec,
@@ -116,8 +141,8 @@ export function Record() {
         setError({ kind: 'empty', message: 'No notes were heard. Whistle a little louder or closer to the phone, and try again.' });
         return;
       }
-      await addTune(tune, encodeWav(result.audio, result.sampleRate), storedFrames(analysis.frames));
-      navigate({ name: 'tune', id: tune.id }, true);
+      await addTune(tune, wav, storedFrames(analysis.frames));
+      if (mounted.current) navigate({ name: 'tune', id: tune.id }, true);
     } catch (e) {
       setPhase('idle');
       setError({ kind: 'failed', message: `Could not save the recording: ${(e as Error).message}` });

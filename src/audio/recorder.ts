@@ -19,6 +19,7 @@ export interface MetronomeOptions {
 }
 
 export interface RecordingResult {
+  /** The take. A view of a buffer that may be longer (it can be transferred as a whole). */
   audio: Float32Array;
   sampleRate: number;
   frames: FrameTrack;
@@ -157,7 +158,9 @@ export class Recorder {
       // After resume, so the context reports its real latencies.
       this.capture = captureInfo(this.stream, ctx, !!metronome);
       await ctx.audioWorklet.addModule(new URL('worklets/capture-processor.js', document.baseURI).href);
-      this.analyzer = new StreamAnalyzer(ctx.sampleRate);
+      // Capped at the recording limit (+2 s for the blocks that arrive while stopping), so a 5-minute
+      // take ends in a buffer of its own size rather than a doubled one.
+      this.analyzer = new StreamAnalyzer(ctx.sampleRate, 30, MAX_RECORDING_SEC + 2);
       this.source = ctx.createMediaStreamSource(this.stream);
       this.node = new AudioWorkletNode(ctx, 'capture-processor', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] });
       const mute = ctx.createGain();
@@ -242,7 +245,8 @@ export class Recorder {
     const capture = this.capture;
     await this.teardown();
     if (!analyzer) throw new RecorderError('failed', 'Recording did not start.');
-    return { audio: analyzer.audio(), sampleRate, frames: analyzer.finish(), downbeatSec, metronome, capture };
+    // The analyser's own sample buffer, not a copy (the recorder is done with it).
+    return { frames: analyzer.finish(), audio: analyzer.takeAudio(), sampleRate, downbeatSec, metronome, capture };
   }
 
   async cancel(): Promise<void> {

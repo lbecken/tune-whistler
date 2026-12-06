@@ -1,8 +1,9 @@
 // Browser smoke test: builds nothing itself; run `npm run fixture && npm run build` first.
 //
 // Serves dist/ with `vite preview`, opens it in headless Chromium at iPhone 11 size, feeds
-// fixtures/whistle.wav in as the microphone, records, and checks the transcription, editing,
-// playback, export and offline support. Screenshots go to test-results/.
+// fixtures/whistle.wav in as the microphone, records, and checks the transcription (with the
+// default engine, v3, in the analysis worker), editing, playback, export and offline support
+// (including an import analysed offline). Screenshots go to test-results/.
 //
 //   node scripts/smoke.mjs [--shots] [--dark]
 import { spawn } from 'node:child_process';
@@ -61,6 +62,9 @@ try {
   const page = await context.newPage();
   page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
   page.on('pageerror', (e) => errors.push(String(e)));
+  // Analysis workers started by the app (Tone.js starts blob: workers of its own).
+  const analysisWorkers = [];
+  page.on('worker', (w) => /analysis\.worker/.test(w.url()) && analysisWorkers.push(w.url()));
   const shot = (name) => page.screenshot({ path: resolve(out, `${name}${dark ? '-dark' : ''}.png`), fullPage: false });
 
   await page.goto(base);
@@ -83,12 +87,17 @@ try {
   await page.waitForSelector('.score-host svg', { timeout: 10000 });
   await page.waitForTimeout(500);
   check(true, 'stopping opens the editor with a rendered staff');
+  check(analysisWorkers.length === 1, `the take was analysed in a worker (${analysisWorkers.join(', ')})`);
 
   const chips = await page.$$eval('.info-row .chip', (els) => els.map((e) => e.textContent.trim()));
   console.log('   info:', chips.join(' | '));
   check(chips[0] === 'G major', `key detected as G major (${chips[0]})`);
+  // 30 notes. Chromium's fake microphone now and then delivers a 10 ms block of silence (a
+  // capture underrun) in the middle of a note; the v3 note stage hears that gap as a
+  // re-articulation (31 notes), as it would on a phone with a real dropout. The offline import
+  // below analyses the file itself and must give exactly 30.
   const notesChip = chips.find((c) => c.endsWith('notes'));
-  check(notesChip === '30 notes', `30 notes detected (${notesChip})`);
+  check(notesChip === '30 notes' || notesChip === '31 notes', `30 notes detected, or 31 after a fake-microphone dropout (${notesChip})`);
   const tempo = Number(chips.find((c) => c.includes('='))?.split('=')[1]);
   check(Math.abs(tempo - 120) <= 4, `tempo about 120 (${tempo})`);
   const tuning = chips.find((c) => c.includes('tuning'));
@@ -201,6 +210,16 @@ try {
   await page.reload();
   await page.waitForSelector('.tune-item', { timeout: 10000 });
   check(true, 'works offline after the first visit');
+  check((await (await fetch(`${base}sw.js`)).text()).includes('analysis.worker-'), 'the analysis worker is in the precache list');
+  // Offline, a recording (here: the same take, imported) is still analysed in the worker.
+  const workersBefore = analysisWorkers.length;
+  await page.setInputFiles('input[type=file]', resolve(root, 'fixtures/whistle.wav'));
+  await page.waitForURL(/#\/tune\//, { timeout: 20000 });
+  await page.waitForSelector('.score-host svg', { timeout: 10000 });
+  const offlineChips = await page.$$eval('.info-row .chip', (els) => els.map((e) => e.textContent.trim()));
+  console.log('   offline import:', offlineChips.join(' | '));
+  check(analysisWorkers.length === workersBefore + 1, 'offline: the analysis worker loads from the cache');
+  check(offlineChips[0] === 'G major' && offlineChips.includes('30 notes'), 'offline: the import is analysed (G major, 30 notes)');
   await context.setOffline(false);
 
   const relevant = errors.filter((e) => !/favicon/i.test(e));

@@ -60,7 +60,7 @@ describe('benchmark bundle', () => {
     expect(samples.length).toBe((ode.wav.length - 44) / 2);
   });
 
-  it('round-trips the analysis info of a tune made with the new engine', () => {
+  it('round-trips the analysis info of a tune made with the earlier new engine (v2)', () => {
     const notes = timeMelody(MELODIES.odeToJoy, { qpm: 100, legato: 0.85, seed: 4 });
     const audio = synthWhistle({ notes, sampleRate: SR, seed: 4 });
     const r = analyzeWithEngine('v2', audio, SR);
@@ -72,7 +72,7 @@ describe('benchmark bundle', () => {
     expect(back.manifest.tune.analysis?.source).toBe('whistle');
     expect(back.manifest.tune.analysis?.routing?.reason).toMatch(/whistle-like/);
     expect(back.manifest.tune.detection.options).toEqual(tune.detection.options);
-    expect(back.manifest.settings.engine).toBe('v2');
+    expect(back.manifest.settings.engine).toBe('v3');
   });
 
   it('writes pretty-printed JSON', () => {

@@ -184,9 +184,16 @@ export class StreamAnalyzer {
   private samples: Float32Array;
   private sampleCount = 0;
   private track: FrameTrack;
+  /** The sample buffer never grows beyond this many samples unless more arrive (recording cap). */
+  private readonly maxSamples: number;
 
-  constructor(sampleRate: number, initialSeconds = 30) {
+  /**
+   * `maxSeconds`: the longest audio expected (the recording cap). The sample buffer doubles as it
+   * fills, but not beyond this, so a capped take ends in a buffer of about its own size.
+   */
+  constructor(sampleRate: number, initialSeconds = 30, maxSeconds = Infinity) {
     this.sampleRate = sampleRate;
+    this.maxSamples = Math.ceil(sampleRate * maxSeconds);
     this.params = analysisParams(sampleRate);
     this.detector = new PitchDetector(this.params.window, sampleRate);
     this.samples = new Float32Array(Math.ceil(sampleRate * initialSeconds));
@@ -235,6 +242,18 @@ export class StreamAnalyzer {
     return this.samples.slice(0, this.sampleCount);
   }
 
+  /**
+   * All samples received so far WITHOUT a copy: a view of the analyser's own buffer, which the
+   * analyser gives up (it cannot take more audio afterwards). The view's buffer may be longer
+   * than the view, so it can be transferred to a worker as is.
+   */
+  takeAudio(): Float32Array {
+    const out = this.samples.subarray(0, this.sampleCount);
+    this.samples = new Float32Array(0);
+    this.sampleCount = 0;
+    return out;
+  }
+
   /** The frame track trimmed to its valid length. */
   finish(): FrameTrack {
     const t = this.track;
@@ -243,8 +262,9 @@ export class StreamAnalyzer {
 
   private ensureSamples(n: number): void {
     if (n <= this.samples.length) return;
-    let size = this.samples.length * 2;
+    let size = Math.max(1, this.samples.length * 2);
     while (size < n) size *= 2;
+    if (n <= this.maxSamples) size = Math.min(size, this.maxSamples);
     const next = new Float32Array(size);
     next.set(this.samples.subarray(0, this.sampleCount));
     this.samples = next;
@@ -266,6 +286,45 @@ export class StreamAnalyzer {
 }
 
 /**
+ * Analyses a whole buffer in place (no copy of the audio), in steps of up to `maxFrames` frames.
+ * The same frames, bit for bit, as pushing the buffer through a StreamAnalyzer.
+ */
+export function analyzeBufferChunks(audio: Float32Array, sampleRate: number) {
+  const params = analysisParams(sampleRate);
+  const { window, hop } = params;
+  const detector = new PitchDetector(window, sampleRate);
+  const total = audio.length >= window ? Math.floor((audio.length - window) / hop) + 1 : 0;
+  const track: FrameTrack = {
+    sampleRate,
+    hop,
+    window,
+    length: total,
+    f0: new Float32Array(total),
+    clarity: new Float32Array(total),
+    db: new Float32Array(total),
+  };
+  let i = 0;
+  return {
+    track,
+    total,
+    get done() {
+      return i;
+    },
+    /** Analyses up to `maxFrames` more frames; true when finished. */
+    step(maxFrames: number): boolean {
+      const end = Math.min(total, i + maxFrames);
+      for (; i < end; i++) {
+        const res = detector.detect(audio, i * hop);
+        track.f0[i] = res.f0;
+        track.clarity[i] = res.clarity;
+        track.db[i] = res.db;
+      }
+      return i >= total;
+    },
+  };
+}
+
+/**
  * Analyses a whole buffer, yielding to the event loop now and then so the UI stays responsive.
  */
 export async function analyzeBuffer(
@@ -273,21 +332,21 @@ export async function analyzeBuffer(
   sampleRate: number,
   onProgress?: (fraction: number) => void,
 ): Promise<FrameTrack> {
-  const analyzer = new StreamAnalyzer(sampleRate, audio.length / sampleRate + 1);
-  const chunk = sampleRate; // one second at a time
-  for (let i = 0; i < audio.length; i += chunk) {
-    analyzer.push(audio.subarray(i, Math.min(audio.length, i + chunk)));
-    if (onProgress) onProgress(Math.min(1, (i + chunk) / audio.length));
-    if ((i / chunk) % 4 === 3) await new Promise((r) => setTimeout(r, 0));
+  const run = analyzeBufferChunks(audio, sampleRate);
+  const chunk = Math.max(1, Math.round(sampleRate / run.track.hop)); // one second at a time
+  for (let k = 0; !run.step(chunk); k++) {
+    if (onProgress) onProgress(run.done / run.total);
+    if (k % 4 === 3) await new Promise((r) => setTimeout(r, 0));
   }
-  return analyzer.finish();
+  onProgress?.(1);
+  return run.track;
 }
 
 /** Synchronous variant for tests and workers. */
 export function analyzeBufferSync(audio: Float32Array, sampleRate: number): FrameTrack {
-  const analyzer = new StreamAnalyzer(sampleRate, audio.length / sampleRate + 1);
-  analyzer.push(audio);
-  return analyzer.finish();
+  const run = analyzeBufferChunks(audio, sampleRate);
+  run.step(Infinity);
+  return run.track;
 }
 
 export function hzToMidi(hz: number, a4 = 440): number {

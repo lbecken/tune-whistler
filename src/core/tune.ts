@@ -1,11 +1,27 @@
 // A saved tune: the recording's analysis plus the editable score.
 import type { FrameTrack } from '../dsp/pitch';
-import { type DetectedNote, type NoteDetectionOptions, detectNotes } from '../dsp/notes';
+import type { DetectedNote, NoteDetectionOptions } from '../dsp/notes';
 import { transcribe } from '../music/quantize';
 import { type Meter, type Score } from '../music/score';
 import type { Settings } from './settings';
-import { type EngineResult, type TuneAnalysis, engineDetectionOptions, tuneEngine, userDetectionOptions } from './engine';
+import {
+  ENGINE_DEFS,
+  type Engine,
+  type EngineDetection,
+  type EngineResult,
+  type TuneAnalysis,
+  type UserDetectionOptions,
+  detectWithEngine,
+  detectionMatches,
+  tuneEngine,
+  userDetectionOptions,
+} from './engine';
 
+/**
+ * A pitch track as stored in IndexedDB (structured clone): the arrays trimmed to their length.
+ * `onset` (engine v3) is the onset strength the note stage needs to re-detect with another
+ * sensitivity; tracks stored before it existed lack it.
+ */
 export type StoredFrames = Omit<FrameTrack, 'length'>;
 
 export interface RhythmSettings {
@@ -107,18 +123,32 @@ export interface NewTuneInput {
   capture?: CaptureInfo;
   /** How `frames` were made (default: classic, no record). */
   analysis?: TuneAnalysis;
-  /** The engine's own detectNotes options (EngineResult.detection), on top of the settings. */
-  detectionOverrides?: Partial<NoteDetectionOptions>;
+  /**
+   * The note stage's result if it already ran (in the analysis worker). Used only if it is
+   * exactly what createTune would compute (same engine and options); otherwise detection runs here.
+   */
+  detected?: EngineDetection;
 }
 
-/** The engine-specific part of NewTuneInput, from an engine result. */
-export function engineInput(r: EngineResult): Pick<NewTuneInput, 'frames' | 'analysis' | 'detectionOverrides'> {
-  return { frames: r.frames, analysis: r.analysis, detectionOverrides: r.detection };
+/** The engine-specific part of NewTuneInput, from an engine result (and its notes, if known). */
+export function engineInput(r: EngineResult, detected?: EngineDetection): Pick<NewTuneInput, 'frames' | 'analysis' | 'detected'> {
+  return { frames: r.frames, analysis: r.analysis, ...(detected ? { detected } : {}) };
+}
+
+/** The note stage of `engine` on `frames` with `user`'s user-level options, or `detected` if that is it. */
+function detectionFor(engine: Engine, frames: FrameTrack, user: Partial<NoteDetectionOptions>, detected?: EngineDetection): TuneRecord['detection'] {
+  const d = detectionMatches(detected, engine, user) ? detected : detectWithEngine(engine, frames, user);
+  return { notes: d.notes, tuningCents: d.tuningCents, options: d.options };
+}
+
+/** The user-level options a re-detection or re-analysis of `tune` uses: the tune's, then `user`'s. */
+export function tuneUserOptions(tune: TuneRecord, user: Partial<NoteDetectionOptions> = {}): UserDetectionOptions {
+  return userDetectionOptions({ ...tune.detection.options, ...user });
 }
 
 export function createTune(input: NewTuneInput, settings: Settings): TuneRecord {
-  const options: NoteDetectionOptions = { ...detectionOptions(settings), ...input.detectionOverrides };
-  const detection = detectNotes(input.frames, options);
+  const engine = input.analysis?.engine ?? 'classic';
+  const detection = detectionFor(engine, input.frames, detectionOptions(settings), input.detected);
   const rhythm: RhythmSettings = {
     grid: settings.grid,
     meter: input.metronome?.meter ?? settings.meter,
@@ -127,7 +157,7 @@ export function createTune(input: NewTuneInput, settings: Settings): TuneRecord 
     downbeatSec: input.downbeatSec,
     octaveShift: settings.autoOctave ? null : 0,
   };
-  const { score, octaveShift } = transcribeWith(detection.notes, rhythm);
+  const { score, octaveShift } = transcribeWith(detection.notes, rhythm, engine);
   const now = Date.now();
   return {
     id: newId(),
@@ -138,7 +168,7 @@ export function createTune(input: NewTuneInput, settings: Settings): TuneRecord 
     source: input.source,
     durationSec: input.durationSec,
     sampleRate: input.sampleRate,
-    detection: { notes: detection.notes, tuningCents: detection.tuningCents, options },
+    detection,
     rhythm,
     appliedOctaveShift: octaveShift,
     score,
@@ -148,8 +178,9 @@ export function createTune(input: NewTuneInput, settings: Settings): TuneRecord 
   };
 }
 
-function transcribeWith(notes: DetectedNote[], rhythm: RhythmSettings) {
+function transcribeWith(notes: DetectedNote[], rhythm: RhythmSettings, engine: Engine) {
   return transcribe(notes, {
+    ...ENGINE_DEFS[engine].transcribe,
     grid: rhythm.grid,
     meter: rhythm.meter,
     qpm: rhythm.qpm,
@@ -161,7 +192,7 @@ function transcribeWith(notes: DetectedNote[], rhythm: RhythmSettings) {
 /** Re-runs the rhythm transcription with new settings (discards manual edits). */
 export function retranscribe(tune: TuneRecord, rhythm: Partial<RhythmSettings>, keepKey = false): TuneRecord {
   const next: RhythmSettings = { ...tune.rhythm, ...rhythm };
-  const { score, octaveShift } = transcribeWith(tune.detection.notes, next);
+  const { score, octaveShift } = transcribeWith(tune.detection.notes, next, tuneEngine(tune));
   return {
     ...tune,
     rhythm: next,
@@ -173,26 +204,27 @@ export function retranscribe(tune: TuneRecord, rhythm: Partial<RhythmSettings>, 
 }
 
 /**
- * Re-runs note detection on the stored pitch track (e.g. with a different sensitivity). Only the
- * user-level options are taken from `user` (the rest from the tune's current options); the
- * engine-specific ones always follow the engine that made the stored frames.
+ * Re-runs note detection on the stored pitch track (e.g. with a different sensitivity), with the
+ * note stage of the engine that made the stored frames (for v3 that is segmentNotes, which uses
+ * the stored onset curve, or its level-rise fallback for a track stored without one). Only the
+ * user-level options are taken from `user` (the rest from the tune's current options).
+ * `detected`: the same detection already computed elsewhere (the analysis worker).
  */
-export function redetect(tune: TuneRecord, frames: FrameTrack, user: Partial<NoteDetectionOptions> = {}): TuneRecord {
-  const options = engineDetectionOptions(tuneEngine(tune), { ...tune.detection.options, ...user });
-  const detection = detectNotes(frames, options);
-  return retranscribe({ ...tune, detection: { notes: detection.notes, tuningCents: detection.tuningCents, options } }, {});
+export function redetect(tune: TuneRecord, frames: FrameTrack, user: Partial<NoteDetectionOptions> = {}, detected?: EngineDetection): TuneRecord {
+  const detection = detectionFor(tuneEngine(tune), frames, tuneUserOptions(tune, user), detected);
+  return retranscribe({ ...tune, detection }, {});
 }
 
 /**
  * The tune with a new analysis of its recording (another engine, or the same one again): new
  * notes from `result`'s frames with the tune's user-level options (`user` overrides them) and the
- * engine's own, then the rhythm with the tune's current rhythm settings. Discards manual edits; keeps the title, the
- * capture info and the benchmark label. The caller stores `result.frames` with it.
+ * engine's note stage, then the rhythm with the tune's current rhythm settings. Discards manual
+ * edits; keeps the title, the capture info and the benchmark label. The caller stores
+ * `result.frames` with it. `detected`: as for redetect.
  */
-export function reanalyse(tune: TuneRecord, result: EngineResult, user: Partial<NoteDetectionOptions> = {}): TuneRecord {
-  const options = { ...userDetectionOptions({ ...tune.detection.options, ...user }), ...result.detection };
-  const detection = detectNotes(result.frames, options);
-  return retranscribe({ ...tune, analysis: result.analysis, detection: { notes: detection.notes, tuningCents: detection.tuningCents, options } }, {});
+export function reanalyse(tune: TuneRecord, result: EngineResult, user: Partial<NoteDetectionOptions> = {}, detected?: EngineDetection): TuneRecord {
+  const detection = detectionFor(result.engine, result.frames, tuneUserOptions(tune, user), detected);
+  return retranscribe({ ...tune, analysis: result.analysis, detection }, {});
 }
 
 export function storedFrames(f: FrameTrack): StoredFrames {
@@ -203,6 +235,7 @@ export function storedFrames(f: FrameTrack): StoredFrames {
     f0: f.f0.slice(0, f.length),
     clarity: f.clarity.slice(0, f.length),
     db: f.db.slice(0, f.length),
+    ...(f.onset ? { onset: f.onset.slice(0, f.length) } : {}),
   };
 }
 
