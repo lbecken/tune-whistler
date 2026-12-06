@@ -345,6 +345,80 @@ benchmark it is the app's default **recognition engine**; the original one stays
   whistles; whether reverberant real rooms split whistles like the synthesiser's; the routing and
   voicing thresholds against real noise.
 
+## D19. Rhythm as a joint search over bar position and tempo
+
+`src/music/metrical.ts`, opt-in: `transcribe(…, { rhythmModel: 'metrical' })` (bench pipeline
+`v2m`). The greedy stage (D5) stays the default and is unchanged, as is metronome mode (a known
+tempo and downbeat always use D5's rounding: there is nothing left to search).
+
+- **Chosen:** a metrical HMM (Cemgil & Kappen 2003, Nakamura et al. 2017) decoded with Viterbi.
+  State per note = (grid position in the bar, tempo bin); 91 bins at 2% steps over 40–240 qpm.
+  Transition = the written interval (1 … max(2 bars, 2 whole notes) grid steps) and a Gaussian
+  step of log tempo. Emission = the measured interval vs written × tempo. The start position
+  is not in the state, so the end prior marginalises it in a first pass; all starts are then
+  rescored with the intervals fixed, and if a different start wins, Viterbi runs again with it
+  fixed (the better of the two is kept). Written lengths are then decided per note: legato
+  (the gap is articulation) or a shorter note plus a rest, by likelihood; the final note's length
+  by its sounding length and the end prior. `Score.qpm` = median local tempo (±2 intervals).
+- **Onset prior** (Temperley's "nothing in between, then an onset"): a position at least as strong
+  as the last onset's has an onset with 1 − `syncopation`; a weaker one with a probability by its
+  level (half bar 0.2, beat 0.55, eighth 0.15 / compound 0.26, sixteenth `sixteenthProb` /
+  2.5× in compound). Counted on 18 hand-encoded public-domain tunes (`tests/rhythm-corpus.ts`)
+  and rounded; never fitted to synthetic takes. Level 5 (finer than a sixteenth) has 0: triplets
+  later = a finer grid plus a value for that level. Start: downbeat 0.6, last beat 0.2, rest by
+  level. End: barline 0.45, where the pickup started 0.45, elsewhere 0.1 (16/18 corpus tunes).
+- **Considered:** independent per-position onset probabilities (symmetric in 3/4, so it missed
+  Happy Birthday's pickup; corpus pickups 55/70 → 66/70 with the conditional one); a Gaussian
+  emission (detected-whistle IOI 6.7% → 15.7% with the timing floor ×0.5; Student-t: 9.9%);
+  the D5 skip/strong-beat penalties on the final note (worse bar errors); a lighter tail (ν = 8,
+  30) or a narrower outlier range for the `synthetic` group (below): 17–20% instead of 22%, the
+  hard groups about the same, not worth giving up the robustness.
+- **Parameters** (`METRICAL_DEFAULTS`): timing noise of an interval in log ratio,
+  Student-t ν = 4, scale √(`timingRel`² + (`timingFloorSec`/interval)²) = 5% and 25 ms (two onsets
+  of 15–25 ms scatter); `outlier` 3% uniform over ×/÷1.6 (badly timed or cut intervals);
+  `tempoWalk` 0.033 (≈ 3% tempo change per note at 1 σ, ±8% drift over a tune is easy);
+  `preferredQpm` 100 and `tempoSpreadOctaves` 0.7 per note (half/double choice); `releaseRatio`
+  0.9 and `releaseSpread` 0.2 (notes before a rest and the last note sound ≈ 90% of their value);
+  `articulationSec` 70 ms + `articulationRel` 10% (gap of a legato note, half-normal); `restProb`
+  0.1; `sixteenthProb` 0.02; `syncopation` 0.02 (corpus 5/304). A typed tempo narrows the search
+  to ±15%. Beam: states 30 nats behind the best are dropped.
+- **Sensitivity** (each ×0.5 / ×2; early release 5% / 20%), dev seeds 1 and 501, IOI err of
+  oracle and detected notes: nothing collapses. IOI err stays 0.4–2.6% (oracle) and 6.1–10.3%
+  (detected; defaults 0.6–2.2 / 7.3–9.5); dur err ≤ 3.5% oracle except articulation ×2
+  (4.0–4.8%), ≤ 12.2% detected. Bar err moves most (14–52%), with `syncopation`,
+  `releaseSpread`, `tempoSpreadOctaves` and `preferredQpm`: those decide whole-take downbeat and
+  half/double readings.
+- **Alternatives** (`rhythmAlternatives`; `transcribe` returns them as scores, the first is the
+  shown one): double and half time (all written values ×2 / ÷2, when it stays on the grid), each
+  with its own best downbeat, and up to 2 other downbeats within 6 nats; `relative` = log
+  probability difference to the best. **Meter scoring** (`scoreMeters`): one decode per meter.
+  On the corpus the right meter family wins 16/18 (2/4 vs 4/4 ties as expected; Happy Birthday
+  reads as 4/4 by 1.4 nats, When the Saints as 3/4). No UI yet.
+- **Verified** (synthetic; IOI / dur / bar err, rhythm exact). Oracle = performed notes, no
+  detection (`greedy-oracle` → `metrical-oracle`):
+
+  | seeds | group | v2 → v2m | greedy-oracle → metrical-oracle |
+  |---|---|---|---|
+  | dev 1 | whistle-hard | 11.9/12.5/47.3, 2 → 7.3/7.6/23.0, 5 | 6.3/6.7/31.9, 9 → 1.1/1.1/23.0, 20 |
+  | dev 1 | hum-hard | 19.8/20.4/58.2, 3 → 7.9/8.7/43.7, 5 | 1.3/2.1/35.4, 13 → 0.6/1.6/28.5, 17 |
+  | dev 501 | whistle-hard | 21.5/21.7/63.0, 1 → 9.5/10.7/32.6, 4 | 7.4/7.3/38.7, 9 → 2.2/3.0/30.1, 15 |
+  | dev 501 | hum-hard | 16.0/16.6/42.2, 2 → 7.5/8.1/20.4, 4 | 2.2/2.4/33.2, 16 → 1.3/2.1/20.1, 16 |
+  | held-out 1001 | whistle-hard | 18.5/18.5/53.2, 4 → 13.9/16.0/46.5, 4 | 4.4/5.1/34.0, 15 → 1.8/2.7/30.6, 15 |
+  | held-out 1001 | hum-hard | 15.5/16.6/58.6, 3 → 7.3/8.8/23.9, 2 | 3.4/4.9/49.5, 10 → 0.0/1.6/29.8, 15 |
+
+  The `synthetic` group gets worse: IOI 0.3% → 23.0% (oracle 0.0% → 21.7%). Its rhythms are
+  random note lengths with no metre (an eighth of them sixteenths, syncopations everywhere); the
+  onset prior regularises them toward metrical rhythms, by design. Corpus tunes at 80–120 qpm
+  with ±25 ms jitter and ±8% drift: IOIs exact 108/108 (greedy 103/108). Remaining errors on the
+  hard groups: whole-take downbeat shifts (the synthetic tunes place note lengths independently
+  of the bar, so their downbeat cues are weak), half/double time on slow hums (counted right),
+  a 3:4 tempo misreading (one held-out take), and takes with many extra notes. 200 notes:
+  decode 23 ms, `transcribe` with alternatives 35 ms, three meters 62 ms (greedy 2 ms; the
+  first cold call ≈ 60–100 ms).
+- **To confirm on real clips:** downbeats and pickups of real tunes (the synthetic ones are a
+  poor test of them); syncopated repertoire (pop, swing) against the 2% syncopation prior; the
+  release/articulation values for real whistling and humming; whether to make it the default.
+
 ## Not yet / ideas
 
 - Real-device tuning of thresholds with recordings of the owner's whistling (collected with D15).
