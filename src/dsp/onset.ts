@@ -17,6 +17,8 @@
 // Dropped (see D18 for the numbers): out-of-lobe "consonant" energy bursts (air noise and
 // reverberation mask the 5–15 ms burst), the dip in tonality (clarity) and the level dip / rise,
 // which add nothing to these two. The level rise alone is the fallback for tracks without audio.
+// Frames disturbed by a capture dropout (src/dsp/dropout.ts, D21) carry no onset evidence.
+import { type SampleRange, framesTouching } from './dropout';
 import { RealFFT } from './fft';
 import type { FrameTrack } from './pitch';
 
@@ -45,11 +47,17 @@ export interface OnsetCues {
   phase: Float32Array;
 }
 
+/** STFT length of the onset cues: the power of two ≥ 20 ms. */
+export function onsetFftSize(sampleRate: number): number {
+  let N = 64;
+  while (N < sampleRate * 0.02) N *= 2;
+  return N;
+}
+
 /** The raw cues for every frame of `track`, from the (filtered) take `x` it was made from. */
 export function onsetCues(x: Float32Array, track: FrameTrack): OnsetCues {
   const sr = track.sampleRate;
-  let N = 64;
-  while (N < sr * 0.02) N *= 2;
+  const N = onsetFftSize(sr);
   const fft = new RealFFT(N);
   const win = new Float64Array(N);
   for (let i = 0; i < N; i++) win[i] = 0.5 - 0.5 * Math.cos((2 * Math.PI * i) / N);
@@ -109,14 +117,68 @@ export function onsetCues(x: Float32Array, track: FrameTrack): OnsetCues {
 }
 
 /**
+ * Frames whose cues a capture dropout disturbs (inclusive ranges): those whose STFT window
+ * touches it (widened by `pad` samples), plus the two after, whose flux and phase prediction
+ * compare with those frames.
+ */
+export function onsetDropoutFrames(track: FrameTrack, dropouts: readonly SampleRange[], pad: number): Array<[number, number]> {
+  const N = onsetFftSize(track.sampleRate);
+  const spans = framesTouching(dropouts, track.length, track.hop, Math.round(track.window / 2 - N / 2), N, pad);
+  const out: Array<[number, number]> = [];
+  for (const [a, b0] of spans) {
+    const b = Math.min(track.length - 1, b0 + 2);
+    const prev = out[out.length - 1];
+    if (prev && a <= prev[1] + 1) prev[1] = Math.max(prev[1], b);
+    else out.push([a, b]);
+  }
+  return out;
+}
+
+/** Mask of the frames whose cues capture dropouts disturb (onsetDropoutFrames); null if none. */
+export function dropoutMask(track: FrameTrack, dropouts: readonly SampleRange[], pad: number): Uint8Array | null {
+  const spans = onsetDropoutFrames(track, dropouts, pad);
+  if (spans.length === 0) return null;
+  const m = new Uint8Array(track.length);
+  for (const [a, b] of spans) m.fill(1, a, b + 1);
+  return m;
+}
+
+/**
+ * A copy of `a` with each run of masked frames replaced by the median of the unmasked values
+ * within ±BACKGROUND_FRAMES of it: what a held note's cue typically is there, so the run counts
+ * in the background of the frames around it like the note it interrupted.
+ */
+function fillMasked(a: Float32Array, mask: Uint8Array): Float32Array {
+  const out = a.slice();
+  const n = a.length;
+  for (let i = 0; i < n; ) {
+    if (!mask[i]) {
+      i++;
+      continue;
+    }
+    let j = i;
+    while (j < n && mask[j]) j++;
+    const vals: number[] = [];
+    for (let k = Math.max(0, i - BACKGROUND_FRAMES); k < Math.min(n, j + BACKGROUND_FRAMES); k++) if (!mask[k]) vals.push(a[k]);
+    vals.sort((x, y) => x - y);
+    const v = vals.length ? vals[vals.length >> 1] : 0;
+    out.fill(v, i, j);
+    i = j;
+  }
+  return out;
+}
+
+/**
  * Each value minus its local background: the BACKGROUND_QUANTILE of the values within
  * ±BACKGROUND_FRAMES, leaving out ±BACKGROUND_SKIP around the frame itself; floored at 0.
+ * Frames marked in `skip` are 0.
  */
-function aboveBackground(a: ArrayLike<number>): Float32Array {
+function aboveBackground(a: ArrayLike<number>, skip: Uint8Array | null = null): Float32Array {
   const n = a.length;
   const out = new Float32Array(n);
   const buf: number[] = [];
   for (let i = 0; i < n; i++) {
+    if (skip?.[i]) continue;
     buf.length = 0;
     for (let k = Math.max(0, i - BACKGROUND_FRAMES); k <= Math.min(n - 1, i + BACKGROUND_FRAMES); k++) {
       if (Math.abs(k - i) > BACKGROUND_SKIP) buf.push(a[k]);
@@ -131,10 +193,17 @@ function aboveBackground(a: ArrayLike<number>): Float32Array {
   return out;
 }
 
-/** Onset strength in onset units per frame, from the audio cues. */
-export function onsetStrength(cues: OnsetCues): Float32Array {
-  const f = aboveBackground(cues.flux);
-  const p = aboveBackground(cues.phase);
+/**
+ * Onset strength in onset units per frame, from the audio cues. Frames marked in `skip` (disturbed
+ * by a capture dropout, dropoutMask; D21) get 0, and count in the background of the frames around
+ * them as the median cue nearby (fillMasked): the glitch's own flux and phase spike neither makes
+ * an onset nor, by raising the background, hides a real one next to it. (Leaving those frames
+ * out of the background instead, or interpolating across them, each lost a real re-articulation
+ * 0.1 s from a dropout on the development takes; the median lost none.)
+ */
+export function onsetStrength(cues: OnsetCues, skip: Uint8Array | null = null): Float32Array {
+  const f = aboveBackground(skip ? fillMasked(cues.flux, skip) : cues.flux, skip);
+  const p = aboveBackground(skip ? fillMasked(cues.phase, skip) : cues.phase, skip);
   const out = new Float32Array(f.length);
   for (let i = 0; i < f.length; i++) out[i] = f[i] / ONSET_FLUX_UNIT + p[i] / ONSET_PHASE_UNIT;
   return out;
@@ -159,7 +228,15 @@ export function onsetStrengthFromTrack(track: FrameTrack): Float32Array {
   return out;
 }
 
-/** Onset strength for a take: cues from the audio when given, else the track-only fallback. */
-export function trackOnsets(track: FrameTrack, x?: Float32Array): Float32Array {
-  return x ? onsetStrength(onsetCues(x, track)) : onsetStrengthFromTrack(track);
+/** Extra margin (s) around a dropout within which an onset frame counts as touched by it. */
+export const ONSET_DROPOUT_PAD_SEC = 0.002;
+
+/**
+ * Onset strength for a take: cues from the audio when given (bridged across `dropouts`, sample
+ * ranges of `x`, D21), else the track-only fallback.
+ */
+export function trackOnsets(track: FrameTrack, x?: Float32Array, dropouts: readonly SampleRange[] = []): Float32Array {
+  if (!x) return onsetStrengthFromTrack(track);
+  const skip = dropouts.length ? dropoutMask(track, dropouts, Math.round(ONSET_DROPOUT_PAD_SEC * track.sampleRate)) : null;
+  return onsetStrength(onsetCues(x, track), skip);
 }

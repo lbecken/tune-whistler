@@ -1,6 +1,7 @@
 // AudioWorklet that forwards microphone audio to the main thread in blocks of 2048 samples,
 // together with the context frame of each block's first sample (used to line the recording up
-// with the metronome clicks). Plain JS in public/ so it loads without bundling.
+// with the metronome clicks, and to notice lost or overlapping blocks: src/audio/capture.ts).
+// Plain JS in public/ so it loads without bundling.
 class CaptureProcessor extends AudioWorkletProcessor {
   constructor() {
     super();

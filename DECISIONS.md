@@ -205,8 +205,8 @@ every push to `main`; `ci.yml` tests other branches.
   transcription (key, tempo, notes, tuning) → edit → undo → piano playback → MIDI and MusicXML
   export → re-analyse with the classic engine → undo → reload → offline, and offline an import of
   the same WAV is analysed in the worker loaded from the cache (exactly 30 notes). The recording
-  may give 31: Chromium's fake microphone now and then delivers a 10 ms block of silence in the
-  middle of a note, which v3 rightly hears as a gap.
+  must give exactly 30 as well: the capture glitches of Chromium's fake microphone (lost blocks,
+  10 ms of zeros) are bridged (D21); the test prints the take's `CaptureInfo.dropouts`.
 - Accuracy on real recordings: `npm run bench` (D16); its metrics and loader are unit-tested in
   `npm test`, the benchmark itself is not.
 
@@ -584,6 +584,62 @@ worker's notes only if they are exactly the engine's note stage with the tune's 
 - **iOS caveats (untested):** module workers need Safari 15; the built worker is a plain script,
   so an older Safari either runs it anyway or throws and gets the fallback. The worker's memory
   counts against the same WebContent process limit as the page.
+
+## D21. Capture dropouts are bridged, not heard as notes
+
+A capture glitch inside a held note — Chromium's fake microphone now and then inserts a 10 ms
+block of exact zeros; phones underrun too — looked like a re-articulation to v3's onset cues
+(D18) and split the note. Nobody re-articulates in 10 ms, and a real dip, however short, is
+never digital silence.
+
+- **Rule** (`src/dsp/dropout.ts`, on the raw take): a run of samples with |x| < 2⁻¹⁶ (half a
+  16-bit step: 0 in a WAV, exactly 0 in a zero-filled block) is a dropout if it lasts 1–40 ms,
+  touches neither end of the take, and the 10 ms on each side of it (its non-zero samples) are
+  above max(−80 dBFS, min(floor + 15 dB, loud − 25 dB)), from the take's 10th / 90th percentile
+  10 ms levels. Why: 1 ms (48 samples) is far longer than a zero crossing and shorter than one
+  render quantum (128 samples), the smallest block a glitch loses; a room's noise is several
+  16-bit steps, so it never stays at 0 for 1 ms (and if it did, its flanks are at the floor);
+  > 40 ms is a real gap and is left alone, as are leading/trailing and muted-input silence. Only
+  candidate runs cost anything (Node: 5 minutes of tone 45 ms, of digital silence 22 ms — one
+  long run, no ranges; with 300 dropouts 97 ms, the 10 ms block levels for the floor included).
+- **Repair** (`src/dsp/analyze.ts`, the v2 and v3 engines): the frames whose pitch window touches
+  a dropout (± 2 ms) get f0 (log-linear), clarity and level interpolated from the clean frames on
+  either side (copied from the nearer one at a note edge) and are left out of the routing
+  evidence; for v3 the onset cues of the frames whose STFT touches it, plus the two after (flux
+  and phase prediction compare with them), get onset strength 0 and count in their neighbours'
+  background as the median cue around them. Interpolating the cues, or leaving them out of the
+  background, each lost a real re-articulation 0.1 s from a dropout on the development takes;
+  the median lost none. The audio that is stored and exported is not touched. `classic` is left
+  as it was (it never split on these gaps: the smoke test's classic re-analysis was always 30).
+- **Recorder** (`src/audio/capture.ts`): the worklet reports each block's first context frame.
+  A later frame than expected (lost samples) is padded with zeros, at most 1 s (a longer gap is
+  shortened to 1 s; the timeline after it is early by the rest); an earlier one (overlap,
+  duplicate) loses the samples for times already recorded. `CaptureInfo.dropouts` records lost
+  gaps (count, total, longest ms), overlaps, and `zeroRuns`: findDropouts on the finished take,
+  i.e. what the analysis bridges — padded gaps of ≤ 40 ms as well as zero blocks inserted before
+  the worklet, which leave no frame gap. Only the audio decides what is bridged, so imports and
+  re-analysis behave the same.
+- **Verified:** the synthetic takes contain no zero runs inside sound (none ≥ 16 samples in the
+  120 `synthetic`, hard development and hard fresh-seed takes, AGC and clipping included), so
+  `BENCH_PIPELINE=current,v2,v3n npm run bench` is identical before and after. Hard development
+  takes with 1–3 zero blocks of 10/20 ms placed inside notes ≥ 0.4 s, away from attack and
+  release: v3 notes identical to the clean take (pitches, onsets ± 1 frame) in 95/96 cases (the
+  other moved one onset 40 ms in an unrelated note: the global search is near a tie there),
+  0/96 without the bridge. `BENCH_DROPOUTS=1 npx vitest run --config vitest.bench.config.ts
+  bench/dropouts.bench.ts` (3 dropouts of 10 or 20 ms per take at seeded random places inside
+  notes, attacks included), note error rate clean → bridged → not bridged: whistle v3 4.9 → 5.3
+  → 10.0%, hum v3 4.8 → 5.1 → 12.0%, whistle v2 7.8 → 8.4 → 10.4%, hum v2 10.8 → 11.3 → 16.6%
+  (splits: v3 7 → 6 → 34 and 5 → 5 → 45). The smoke take (Ode to Joy, 30 notes) with one
+  10 ms zero block in the middle of each note in turn: 30 notes in 30/30 cases (28/30 split
+  without the bridge). Smoke test, 10 runs, all exactly 30 notes: the fake microphone left a
+  10 ms zero run inside a note in 2 of them (bridged), and one 8.7 ms frame gap in the silence
+  before the tune in another (padded, nothing to bridge).
+- **Limits:** a dropout during an attack can hide that attack's onset cue (the frames it touches,
+  ≈ 40–60 ms, carry no onset evidence), and a re-articulation within those frames of a dropout is
+  lost. Glitches that are not zeros are still heard: lost samples the recorder did not see (a
+  pure phase jump in a steady tone; the phase cue fires on it exactly as on a tongued re-attack,
+  `tests/dropout.test.ts` documents that it gives two notes), near-zero but noisy blocks,
+  repeated (duplicated) blocks, clicks. Gaps > 40 ms are heard as breaks.
 
 ## Not yet / ideas
 

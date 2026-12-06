@@ -1,13 +1,15 @@
 // Microphone recording with live pitch analysis and an optional metronome / count-in.
 //
 // Audio path: getUserMedia → MediaStreamAudioSourceNode → AudioWorklet (capture-processor.js)
-// → main thread → StreamAnalyzer (pitch per 10 ms frame). The worklet's output goes to a silent
+// → main thread → CaptureTimeline (lost samples become zeros, overlaps are dropped; D21)
+// → StreamAnalyzer (pitch per 10 ms frame). The worklet's output goes to a silent
 // gain node, because Safari only runs nodes that are connected to the destination.
 // Browser voice processing (echo cancellation, noise suppression, auto gain) is switched off:
 // noise suppression treats a steady whistle as noise and eats it. See DECISIONS.md D6.
 import { type FrameTrack, StreamAnalyzer } from '../dsp/pitch';
 import { type Meter, barTicks, beatTicks, TPQ } from '../music/score';
 import type { CaptureInfo } from '../core/tune';
+import { CaptureTimeline } from './capture';
 import { keepAwake, setAudioSession } from './session';
 
 export interface MetronomeOptions {
@@ -106,6 +108,7 @@ export class Recorder {
   private analyzer: StreamAnalyzer | null = null;
   private releaseWake: (() => void) | null = null;
   private firstFrame = -1;
+  private timeline: CaptureTimeline | null = null;
   private clickTimer = 0;
   private clickBuffers: { accent: AudioBuffer; beat: AudioBuffer } | null = null;
   private metronome: MetronomeOptions | undefined;
@@ -161,6 +164,7 @@ export class Recorder {
       // Capped at the recording limit (+2 s for the blocks that arrive while stopping), so a 5-minute
       // take ends in a buffer of its own size rather than a doubled one.
       this.analyzer = new StreamAnalyzer(ctx.sampleRate, 30, MAX_RECORDING_SEC + 2);
+      this.timeline = new CaptureTimeline(ctx.sampleRate);
       this.source = ctx.createMediaStreamSource(this.stream);
       this.node = new AudioWorkletNode(ctx, 'capture-processor', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] });
       const mute = ctx.createGain();
@@ -168,9 +172,10 @@ export class Recorder {
       this.source.connect(this.node).connect(mute).connect(ctx.destination);
       this.node.port.onmessage = (e: MessageEvent) => {
         const d = e.data as { frame?: number; samples?: Float32Array; done?: boolean };
-        if (!d.samples || !this.analyzer) return;
+        if (!d.samples || !this.analyzer || !this.timeline) return;
         if (this.firstFrame < 0) this.firstFrame = d.frame ?? 0;
-        this.analyzer.push(d.samples);
+        // Lost samples become zeros, overlapping ones are dropped (src/audio/capture.ts, D21).
+        for (const chunk of this.timeline.accept(d.frame, d.samples)) this.analyzer.push(chunk);
         if (this.analyzer.durationSec >= MAX_RECORDING_SEC) this.onLimit?.();
       };
       if (metronome) this.startMetronome(metronome);
@@ -242,11 +247,20 @@ export class Recorder {
       downbeatSec = downbeatCtx - firstSampleTime + out + (ctx.baseLatency ?? 0);
     }
     const sampleRate = ctx?.sampleRate ?? 48000;
-    const capture = this.capture;
+    const timeline = this.timeline;
+    let capture = this.capture;
     await this.teardown();
     if (!analyzer) throw new RecorderError('failed', 'Recording did not start.');
     // The analyser's own sample buffer, not a copy (the recorder is done with it).
-    return { frames: analyzer.finish(), audio: analyzer.takeAudio(), sampleRate, downbeatSec, metronome, capture };
+    const audio = analyzer.takeAudio();
+    if (capture && timeline) {
+      try {
+        capture = { ...capture, dropouts: timeline.stats(audio) };
+      } catch {
+        // diagnostics only
+      }
+    }
+    return { frames: analyzer.finish(), audio, sampleRate, downbeatSec, metronome, capture };
   }
 
   async cancel(): Promise<void> {
@@ -324,6 +338,7 @@ export class Recorder {
     this.node = null;
     this.source = null;
     this.analyzer = null;
+    this.timeline = null;
     this.metronome = undefined;
     this.capture = undefined;
     this.firstFrame = -1;

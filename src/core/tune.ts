@@ -1,4 +1,5 @@
 // A saved tune: the recording's analysis plus the editable score.
+import type { DropoutStats } from '../audio/capture';
 import type { FrameTrack } from '../dsp/pitch';
 import type { DetectedNote, NoteDetectionOptions } from '../dsp/notes';
 import { transcribe } from '../music/quantize';
@@ -83,6 +84,12 @@ export interface CaptureInfo {
   /** Running as a Home Screen app. */
   standalone: boolean;
   recordedAt: string;
+  /**
+   * Capture glitches in this take (src/audio/capture.ts, D21): samples lost between blocks (padded
+   * with zeros), overlapping blocks, and the short zero runs inside sound that the analysis
+   * bridges. Missing on takes recorded before it existed.
+   */
+  dropouts?: DropoutStats;
 }
 
 export interface BenchmarkLabel {

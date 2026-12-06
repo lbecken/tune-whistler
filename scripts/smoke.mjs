@@ -92,12 +92,25 @@ try {
   const chips = await page.$$eval('.info-row .chip', (els) => els.map((e) => e.textContent.trim()));
   console.log('   info:', chips.join(' | '));
   check(chips[0] === 'G major', `key detected as G major (${chips[0]})`);
-  // 30 notes. Chromium's fake microphone now and then delivers a 10 ms block of silence (a
-  // capture underrun) in the middle of a note; the v3 note stage hears that gap as a
-  // re-articulation (31 notes), as it would on a phone with a real dropout. The offline import
-  // below analyses the file itself and must give exactly 30.
+  // Chromium's fake microphone now and then delivers a 10 ms block of zeros (a capture underrun)
+  // in the middle of a note. The analysis bridges such dropouts (DECISIONS.md D21), so the take
+  // gives exactly the 30 notes of the file; the capture info records what was found.
   const notesChip = chips.find((c) => c.endsWith('notes'));
-  check(notesChip === '30 notes' || notesChip === '31 notes', `30 notes detected, or 31 after a fake-microphone dropout (${notesChip})`);
+  check(notesChip === '30 notes', `30 notes detected (${notesChip})`);
+  const capture = await page.evaluate(
+    () =>
+      new Promise((resolve, reject) => {
+        const req = indexedDB.open('tune-whistler');
+        req.onerror = () => reject(req.error);
+        req.onsuccess = () => {
+          const all = req.result.transaction('tunes').objectStore('tunes').getAll();
+          all.onerror = () => reject(all.error);
+          all.onsuccess = () => resolve(all.result.find((t) => t.source === 'mic')?.capture ?? null);
+        };
+      }),
+  );
+  console.log('   capture dropouts:', JSON.stringify(capture?.dropouts));
+  check(!!capture?.dropouts?.zeroRuns && !!capture.dropouts.lost && !!capture.dropouts.overlaps, 'the capture info records the dropouts');
   const tempo = Number(chips.find((c) => c.includes('='))?.split('=')[1]);
   check(Math.abs(tempo - 120) <= 4, `tempo about 120 (${tempo})`);
   const tuning = chips.find((c) => c.includes('tuning'));

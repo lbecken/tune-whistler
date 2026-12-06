@@ -12,6 +12,12 @@
 //    with its in-band level.
 //    voice: the MPM track with its level re-measured on the filtered take over two periods of
 //    the frame's pitch.
+// Capture dropouts (short runs of digital silence inside sound, src/dsp/dropout.ts, D21) are
+// found in the raw take first; the frames whose windows touch one get their features
+// interpolated from the clean frames around it, the routing pass skips them, and the frames
+// whose onset cues they disturb carry no onset evidence, so a glitch is not heard as a note
+// boundary. The audio itself is not changed.
+import { type SampleRange, findDropouts, framesTouching } from './dropout';
 import { RealFFT } from './fft';
 import { zeroPhaseBand } from './filter';
 import { levelThreshold } from './notes';
@@ -94,12 +100,19 @@ export interface AnalyzeTakeOptions {
    * then exactly as before.
    */
   onsets?: boolean;
+  /**
+   * Bridge capture dropouts (findDropouts on the raw take; D21). Default true. A take without
+   * dropouts gives exactly the same frames either way.
+   */
+  bridgeDropouts?: boolean;
 }
 
 export interface TakeAnalysis {
   frames: FrameTrack;
   source: TakeSource;
   routing: RoutingEvidence;
+  /** The capture dropouts that were bridged (sample ranges of the take). */
+  dropouts: SampleRange[];
 }
 
 interface Resolved {
@@ -107,15 +120,81 @@ interface Resolved {
   highPassHz: number;
   voiceLevel: 'pitch' | 'fixed' | 'mpm';
   onsets: boolean;
+  bridgeDropouts: boolean;
 }
 
 function resolve(o: AnalyzeTakeOptions): Resolved {
-  return { source: o.source ?? 'auto', highPassHz: o.highPassHz ?? HIGH_PASS_HZ, voiceLevel: o.voiceLevel ?? 'pitch', onsets: o.onsets ?? false };
+  return {
+    source: o.source ?? 'auto',
+    highPassHz: o.highPassHz ?? HIGH_PASS_HZ,
+    voiceLevel: o.voiceLevel ?? 'pitch',
+    onsets: o.onsets ?? false,
+    bridgeDropouts: o.bridgeDropouts ?? true,
+  };
 }
 
-/** Adds the onset strength to the frames when asked for. */
-function withOnsets(frames: FrameTrack, x: Float32Array, o: Resolved): FrameTrack {
-  return o.onsets ? { ...frames, onset: trackOnsets(frames, x) } : frames;
+/**
+ * Extra margin (s) around a dropout within which a frame counts as touched by it: the zero-phase
+ * high-pass spreads the glitch's edges a little into the audio around it.
+ */
+export const DROPOUT_PAD_SEC = 0.002;
+
+/** Frames of `track` whose analysis window touches a dropout (inclusive ranges). */
+export function dropoutFrames(track: FrameTrack, dropouts: readonly SampleRange[]): Array<[number, number]> {
+  return framesTouching(dropouts, track.length, track.hop, 0, track.window, Math.round(DROPOUT_PAD_SEC * track.sampleRate));
+}
+
+/**
+ * The track with f0, clarity and level of every frame touched by a dropout replaced from the
+ * clean frames on either side: interpolated (f0 on a log scale) when both are voiced, else copied
+ * from the nearer one (a dropout at a note's edge). A new track; `track` is not changed.
+ */
+export function bridgeFrames(track: FrameTrack, dropouts: readonly SampleRange[]): FrameTrack {
+  const spans = dropoutFrames(track, dropouts);
+  if (spans.length === 0) return track;
+  const f0 = track.f0.slice();
+  const clarity = track.clarity.slice();
+  const db = track.db.slice();
+  const n = track.length;
+  for (const [first, last] of spans) {
+    const l = first - 1;
+    const r = last + 1;
+    if (l < 0 && r >= n) continue;
+    const voiced = l >= 0 && r < n && f0[l] > 0 && f0[r] > 0;
+    for (let i = first; i <= last; i++) {
+      if (voiced) {
+        const t = (i - l) / (r - l);
+        f0[i] = f0[l] * Math.pow(f0[r] / f0[l], t);
+        clarity[i] = clarity[l] + (clarity[r] - clarity[l]) * t;
+        db[i] = db[l] + (db[r] - db[l]) * t;
+      } else {
+        const k = r >= n || (l >= 0 && i - l <= r - i) ? l : r;
+        f0[i] = f0[k];
+        clarity[i] = clarity[k];
+        db[i] = db[k];
+      }
+    }
+  }
+  return { ...track, f0, clarity, db };
+}
+
+function takeDropouts(samples: Float32Array, sampleRate: number, o: Resolved): SampleRange[] {
+  return o.bridgeDropouts ? findDropouts(samples, sampleRate) : [];
+}
+
+/** Bridges the dropouts in the frames and adds the onset strength when asked for. */
+function finish(frames: FrameTrack, x: Float32Array, o: Resolved, dropouts: readonly SampleRange[]): FrameTrack {
+  const bridged = bridgeFrames(frames, dropouts);
+  return o.onsets ? { ...bridged, onset: trackOnsets(bridged, x, dropouts) } : bridged;
+}
+
+/** Routing frames to leave out: the ones touched by a dropout (null when there are none). */
+function skipMask(track: FrameTrack, dropouts: readonly SampleRange[]): Uint8Array | null {
+  const spans = dropoutFrames(track, dropouts);
+  if (spans.length === 0) return null;
+  const m = new Uint8Array(track.length);
+  for (const [a, b] of spans) m.fill(1, a, b + 1);
+  return m;
 }
 
 function prefilter(samples: Float32Array, sampleRate: number, o: Resolved): Float32Array {
@@ -133,21 +212,22 @@ export function analyzeTake(
   onProgress?: (fraction: number) => void,
 ): TakeAnalysis {
   const o = resolve(options);
+  const dropouts = takeDropouts(samples, sampleRate, o);
   const x = prefilter(samples, sampleRate, o);
   const pass = analyzeBufferChunks(x, sampleRate);
   while (!pass.step(400)) onProgress?.((0.7 * pass.done) / Math.max(1, pass.total));
-  const mpm = pass.track;
-  const { source, routing } = route(mpm, x, o);
+  const mpm = bridgeFrames(pass.track, dropouts);
+  const { source, routing } = route(mpm, x, o, skipMask(mpm, dropouts));
   if (source === 'whistle') {
     const run = trackWhistleChunks(x, sampleRate);
     while (!run.step(400)) onProgress?.(0.7 + (0.3 * run.done) / Math.max(1, run.total));
-    const frames = withOnsets(run.track, x, o);
+    const frames = finish(run.track, x, o, dropouts);
     onProgress?.(1);
-    return { frames, source, routing };
+    return { frames, source, routing, dropouts };
   }
-  const frames = withOnsets(voiceTrack(mpm, x, o), x, o);
+  const frames = finish(voiceTrack(mpm, x, o), x, o, dropouts);
   onProgress?.(1);
-  return { frames, source, routing };
+  return { frames, source, routing, dropouts };
 }
 
 /** The same, yielding to the event loop now and then; `onProgress` gets 0 … 1. */
@@ -158,11 +238,12 @@ export async function analyzeTakeAsync(
   onProgress?: (fraction: number) => void,
 ): Promise<TakeAnalysis> {
   const o = resolve(options);
+  const dropouts = takeDropouts(samples, sampleRate, o);
   const x = prefilter(samples, sampleRate, o);
   await yieldToLoop();
   // The MPM pass is the larger part of the work for voice takes; the whistle pass adds ≈ 1/3.
-  const mpm = await analyzeBuffer(x, sampleRate, onProgress ? (f) => onProgress(0.7 * f) : undefined);
-  const { source, routing } = route(mpm, x, o);
+  const mpm = bridgeFrames(await analyzeBuffer(x, sampleRate, onProgress ? (f) => onProgress(0.7 * f) : undefined), dropouts);
+  const { source, routing } = route(mpm, x, o, skipMask(mpm, dropouts));
   if (source === 'whistle') {
     const run = trackWhistleChunks(x, sampleRate);
     const chunk = 400; // ≈ 4 s of audio per step
@@ -171,13 +252,13 @@ export async function analyzeTakeAsync(
       await yieldToLoop();
     }
     if (o.onsets) await yieldToLoop();
-    const frames = withOnsets(run.track, x, o);
+    const frames = finish(run.track, x, o, dropouts);
     onProgress?.(1);
-    return { frames, source, routing };
+    return { frames, source, routing, dropouts };
   }
-  const frames = withOnsets(voiceTrack(mpm, x, o), x, o);
+  const frames = finish(voiceTrack(mpm, x, o), x, o, dropouts);
   onProgress?.(1);
-  return { frames, source, routing };
+  return { frames, source, routing, dropouts };
 }
 
 function yieldToLoop(): Promise<void> {
@@ -220,11 +301,20 @@ export function hannLevels(x: Float32Array, track: FrameTrack, lenOf: (f0: numbe
 // ---------------------------------------------------------------------------------------------
 // Routing
 
-/** Decides whistle vs voice from the first-pass MPM track of the filtered take. */
-export function route(mpm: FrameTrack, x: Float32Array, o: { source: 'auto' | TakeSource } = { source: 'auto' }): { source: TakeSource; routing: RoutingEvidence } {
+/**
+ * Decides whistle vs voice from the first-pass MPM track of the filtered take. Frames marked in
+ * `skip` (touched by a capture dropout) are not used as evidence.
+ */
+export function route(
+  mpm: FrameTrack,
+  x: Float32Array,
+  o: { source: 'auto' | TakeSource } = { source: 'auto' },
+  skip: Uint8Array | null = null,
+): { source: TakeSource; routing: RoutingEvidence } {
   const thr = levelThreshold(mpm, 0.5);
   const confident: number[] = [];
   for (let i = 0; i < mpm.length; i++) {
+    if (skip?.[i]) continue;
     if (mpm.f0[i] > 0 && mpm.clarity[i] >= 0.9 && mpm.db[i] >= thr) confident.push(i);
   }
   const f0s = confident.map((i) => mpm.f0[i]).sort((a, b) => a - b);
