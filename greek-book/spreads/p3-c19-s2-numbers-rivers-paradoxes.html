@@ -6,7 +6,7 @@
     .p3c19s2 .xref::before { content: "\2192\2009"; }
 
     /* thinker cards */
-    .p3c19s2 .card { --img-h: 62mm; }
+    .p3c19s2 .card { --img-h: 60.5mm; }
     .p3c19s2 .card > img, .p3c19s2 .card > .p3c19s2-strings { flex: 0 0 var(--img-h); height: var(--img-h); min-height: 0; }
     .p3c19s2 .card .card-body { display: flex; flex-direction: column; gap: 1.3mm; padding: 2.4mm 3.2mm 2.8mm; font: 400 8pt/10.8pt var(--f-sans); }
     .p3c19s2 .card .card-body p { margin: 0; }
@@ -63,7 +63,7 @@
     .p3c19s2 .p3c19s2-ws .row { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 0; }
     .p3c19s2 .p3c19s2-ws .f { padding: 0 2.6mm; border-left: .25mm solid var(--rule); display: flex; flex-direction: column; gap: 1mm; }
     .p3c19s2 .p3c19s2-ws .f:first-child { padding-left: 0; border-left: 0; }
-    .p3c19s2 .p3c19s2-ws .n { font: 700 21pt/.9 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; white-space: nowrap; }
+    .p3c19s2 .p3c19s2-ws .n { font: 700 27pt/.9 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; white-space: nowrap; }
     .p3c19s2 .p3c19s2-ws .n small { font-size: .5em; font-weight: 600; }
     .p3c19s2 .p3c19s2-ws .l { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); }
     .p3c19s2 .p3c19s2-ws .l b { color: var(--ink); }
@@ -142,7 +142,7 @@
         <p>Over a hundred riddling sayings survive. His one genuine river saying:</p>
         <p class="q">“On those who step into the same rivers, other and other waters flow.” <span class="src">our translation</span></p>
         <p>The rivers stay the same; the water changes. He called war “the father of all” and the world “an ever-living Fire” (tr. Burnet).</p>
-        <p class="pic"><b>Raphael’s Heraclitus,</b> about 1510, has Michelangelo’s face.</p>
+        <p class="pic"><b>Raphael’s Heraclitus,</b> about 1510, modeled on Michelangelo.</p>
       </div>
     </article>
   </div>
@@ -221,8 +221,9 @@
         <p>Parmenides’ follower defended him with paradoxes. Aristotle reports four arguments against motion.</p>
         <p>In one, a flying arrow always fills a space its own size, so it is always at rest.</p>
         <svg class="p3c19s2-g p3c19s2-mini" viewBox="0 0 54 12" role="img" aria-label="The same arrow shown at three instants, each time filling a box exactly its own size.">
-          <g id="p3c19s2-arw"><rect class="dash" x="0.5" y="2.2" width="15" height="4"/><path d="M1.6 4.2 H13" stroke="#1E1A17" stroke-width=".45"/><path d="M14.6 4.2 l-2.2 -1.1 v2.2 Z" fill="#1E1A17"/><path d="M1.4 4.2 l1.2 -1.2 M1.4 4.2 l1.2 1.2 M2.6 4.2 l1.2 -1.2 M2.6 4.2 l1.2 1.2" stroke="#B9502B" stroke-width=".35"/></g>
-          <use href="#p3c19s2-arw" x="19"/><use href="#p3c19s2-arw" x="38"/>
+          <g transform="translate(0 0)"><rect class="dash" x="0.5" y="2.2" width="15" height="4"/><path d="M1.6 4.2 H13" stroke="#1E1A17" stroke-width=".45"/><path d="M14.6 4.2 l-2.2 -1.1 v2.2 Z" fill="#1E1A17"/><path d="M1.4 4.2 l1.2 -1.2 M1.4 4.2 l1.2 1.2 M2.6 4.2 l1.2 -1.2 M2.6 4.2 l1.2 1.2" stroke="#B9502B" stroke-width=".35" fill="none"/></g>
+          <g transform="translate(19 0)"><rect class="dash" x="0.5" y="2.2" width="15" height="4"/><path d="M1.6 4.2 H13" stroke="#1E1A17" stroke-width=".45"/><path d="M14.6 4.2 l-2.2 -1.1 v2.2 Z" fill="#1E1A17"/><path d="M1.4 4.2 l1.2 -1.2 M1.4 4.2 l1.2 1.2 M2.6 4.2 l1.2 -1.2 M2.6 4.2 l1.2 1.2" stroke="#B9502B" stroke-width=".35" fill="none"/></g>
+          <g transform="translate(38 0)"><rect class="dash" x="0.5" y="2.2" width="15" height="4"/><path d="M1.6 4.2 H13" stroke="#1E1A17" stroke-width=".45"/><path d="M14.6 4.2 l-2.2 -1.1 v2.2 Z" fill="#1E1A17"/><path d="M1.4 4.2 l1.2 -1.2 M1.4 4.2 l1.2 1.2 M2.6 4.2 l1.2 -1.2 M2.6 4.2 l1.2 1.2" stroke="#B9502B" stroke-width=".35" fill="none"/></g>
           <text class="sm" x="8" y="10.6" text-anchor="middle">this instant</text><text class="sm" x="27" y="10.6" text-anchor="middle">the next</text><text class="sm" x="46" y="10.6" text-anchor="middle">the next</text>
         </svg>
         <p class="pic"><b>Zeno at the doors</b> of Truth and Falsehood, 1588–95.</p>
@@ -233,8 +234,16 @@
       <div class="card-body">
         <h4>Empedocles</h4>
         <div class="role">Akragas, Sicily · 400s BCE</div>
-        <p>Everything is made of four “roots”: fire, air, water and earth, mixed by Love and separated by Strife.</p>
-        <p>In 1992 pieces of his lost poem were recognized on a papyrus from Roman Egypt at Strasbourg; over seventy lines appeared in 1999.</p>
+        <p>Everything is made of four “roots”, mixed by Love and separated by Strife:</p>
+        <svg class="p3c19s2-g p3c19s2-mini" viewBox="0 0 54 13" role="img" aria-label="The four roots, fire, air, water and earth: Love mixes them together and Strife pulls them apart.">
+          <circle cx="3" cy="5.5" r="2.3" fill="#B9502B"/><circle cx="11.5" cy="5.5" r="2.3" fill="#C9D9DE" stroke="#5A5048" stroke-width=".2"/><circle cx="20" cy="5.5" r="2.3" fill="#1D5C85"/><circle cx="28.5" cy="5.5" r="2.3" fill="#8A6A3A"/>
+          <text class="sm" x="3" y="11.8" text-anchor="middle">fire</text><text class="sm" x="11.5" y="11.8" text-anchor="middle">air</text><text class="sm" x="20" y="11.8" text-anchor="middle">water</text><text class="sm" x="28.5" y="11.8" text-anchor="middle">earth</text>
+          <path d="M33 4.6 H40.4" stroke="#B9502B" stroke-width=".4"/><path d="M41.6 4.6 l-1.6 -.8 v1.6 Z" fill="#B9502B"/>
+          <path d="M34.2 7.4 H41.6" stroke="#5A5048" stroke-width=".4"/><path d="M33 7.4 l1.6 -.8 v1.6 Z" fill="#5A5048"/>
+          <text class="sm" x="37.3" y="2.9" text-anchor="middle" style="fill:#B9502B">Love</text><text class="sm" x="37.3" y="11.2" text-anchor="middle">Strife</text>
+          <circle cx="46" cy="4.7" r="1.7" fill="#B9502B"/><circle cx="49.2" cy="4.9" r="1.7" fill="#C9D9DE" stroke="#5A5048" stroke-width=".2"/><circle cx="46.3" cy="7.7" r="1.7" fill="#1D5C85"/><circle cx="49.4" cy="7.9" r="1.7" fill="#8A6A3A"/>
+        </svg>
+        <p>In 1992 over seventy lines of his lost poem were recognized on a papyrus at Strasbourg (published 1999).</p>
         <p>His leap into Etna is a later legend.</p>
         <p class="pic"><b>An imagined Empedocles,</b> engraving, 1580.</p>
       </div>

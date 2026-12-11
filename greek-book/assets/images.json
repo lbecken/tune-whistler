@@ -3079,6 +3079,71 @@
       1172
     ]
   },
+  "c14s2-coin-aegina-turtle": {
+    "file": "assets/img/c14s2-coin-aegina-turtle.jpg",
+    "title": "Stater (coin) depicting a sea turtle, Aegina, silver, Art Institute of Chicago 1923.1124",
+    "author": "Art Institute of Chicago",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.artic.edu/artworks/9636",
+    "origin": "url",
+    "originalUrl": "https://www.artic.edu/iiif/2/12a31b80-4def-a0e9-070d-366799ad6953/full/1686,/0/default.jpg",
+    "width": 465,
+    "height": 465,
+    "note": "",
+    "ref": "https://www.artic.edu/iiif/2/12a31b80-4def-a0e9-070d-366799ad6953/full/1686,/0/default.jpg",
+    "crop": [
+      0.1038,
+      0.238,
+      0.2758,
+      0.5477
+    ]
+  },
+  "c14s2-coin-athens-owl": {
+    "file": "assets/img/c14s2-coin-athens-owl.jpg",
+    "title": "Tetradrachm (coin) depicting the goddess Athena (owl side), Athens, about 490 BCE, silver, Art Institute of Chicago 1923.1130",
+    "author": "Art Institute of Chicago",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.artic.edu/artworks/9653",
+    "origin": "url",
+    "originalUrl": "https://www.artic.edu/iiif/2/a472b104-a418-2b81-4772-788ce16ec99e/full/1686,/0/default.jpg",
+    "width": 570,
+    "height": 570,
+    "note": "",
+    "ref": "https://www.artic.edu/iiif/2/a472b104-a418-2b81-4772-788ce16ec99e/full/1686,/0/default.jpg",
+    "crop": [
+      0.5958,
+      0.232,
+      0.3381,
+      0.6714
+    ]
+  },
+  "c14s2-coin-corinth-pegasus": {
+    "file": "assets/img/c14s2-coin-corinth-pegasus.jpg",
+    "title": "Silver stater of Corinth, Pegasus with koppa, 555–515 BCE, British Museum",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corinth_-_555-515_BC_-_silver_stater_-_Pegasos_-_swastika_-_London_BM_RPK-p5B-3-Cor.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Corinth_-_555-515_BC_-_silver_stater_-_Pegasos_-_swastika_-_London_BM_RPK-p5B-3-Cor.jpg",
+    "width": 978,
+    "height": 978,
+    "note": "",
+    "ref": "File:Corinth - 555-515 BC - silver stater - Pegasos - swastika - London BM RPK-p5B-3-Cor.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.141,
+      0.142,
+      0.7,
+      0.7
+    ],
+    "sourceSize": [
+      1397,
+      1397
+    ]
+  },
   "c14s2-coin-lydia-electrum": {
     "file": "assets/img/c14s2-coin-lydia-electrum.jpg",
     "title": "Lydian electrum trite (third-stater), lion's head, 600–530 BCE, British Museum 1866,1201.3671",
@@ -3102,6 +3167,53 @@
     "sourceSize": [
       1338,
       1338
+    ]
+  },
+  "c14s2-coin-sardis-gold": {
+    "file": "assets/img/c14s2-coin-sardis-gold.jpg",
+    "title": "Gold stater, lion and bull, Sardis, ca. 560–546 BCE, Metropolitan Museum of Art 26.59.2",
+    "author": "Lydian, Archaic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/252454",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-17994-001.jpg",
+    "width": 1932,
+    "height": 1932,
+    "note": "",
+    "ref": "252454",
+    "credit": "The Metropolitan Museum of Art, Gift of The American Society for the Excavation of Sardis, 1926 (26.59.2)",
+    "crop": [
+      0.256,
+      0.178,
+      0.483,
+      0.644
+    ]
+  },
+  "c14s2-paestum-basilica": {
+    "file": "assets/img/c14s2-paestum-basilica.jpg",
+    "title": "The 'Basilica' (first temple of Hera), Paestum, mid-500s BCE, east view",
+    "author": "PaestumPaestum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Hera_(Paestum),_East_view.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Temple_of_Hera_%28Paestum%29%2C_East_view.jpg/3840px-Temple_of_Hera_%28Paestum%29%2C_East_view.jpg",
+    "width": 2600,
+    "height": 1035,
+    "note": "",
+    "ref": "File:Temple of Hera (Paestum), East view.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "crop": [
+      0.03,
+      0.22,
+      0.95,
+      0.64
+    ],
+    "sourceSize": [
+      7798,
+      4608
     ]
   },
   "c14s2-vix-krater": {

@@ -585,37 +585,37 @@ Dates below are from the official Ministry leaflet (TAP 2019) unless stated; Pau
 
 | Place | Pleiades ID | Lat | Lon | Why |
 |---|---|---|---|---|
-| Olympia | 570531 | 37.64 | 21.63 | the sanctuary |
-| Temple of Zeus, Olympia | 316294900 | 37.64 | 21.63 | |
-| Elis (city) | 570220 | 37.89 | 21.37 | organisers; athletes trained here |
-| Elis (region) | 570221 | 37.75 | 21.69 | |
-| Lepreon | 570423 | 37.44 | 21.72 | cause of 420 BCE dispute |
-| Delphi | 540726 | 38.48 | 22.50 | Pythian Games |
-| Isthmos (Isthmus of Corinth) | 570317 | 37.94 | 22.99 | Isthmian Games |
-| Temple of Poseidon at Isthmia | 107524051 | 37.92 | 22.99 | Isthmian sanctuary |
-| Nemea | 570504 | 37.81 | 22.71 | Nemean Games |
-| Athens | 579885 | 37.97 | 23.72 | Panathenaia; Solon; 1896 |
-| Sparta | 570685 | 37.08 | 22.42 | Cynisca, Chionis, Euryleonis |
-| Croton | 452317 | 39.08 | 17.13 | Milo, Astylos, Phayllos |
-| Rhodes (city) | 590030 | 36.44 | 28.23 | Leonidas |
-| Ialysos (Rhodes) | 589815 | 36.40 | 28.14 | Diagoras' family |
-| Thasos (city) | 501634 | 40.78 | 24.72 | Theagenes |
-| Skotoussa (Thessaly) | 541107 | 39.38 | 22.54 | Polydamas |
-| Phigaleia | 570598 | 37.40 | 21.84 | Arrhachion |
-| Megara | 570468 | 37.99 | 23.34 | Orsippus |
-| Smyrna (old) | 550771 | 38.46 | 27.17 | Onomastus, first boxing victor |
-| Syracuse | 462503 | 37.07 | 15.28 | Lygdamis; Hieron (Pindar Ol. 1) |
-| Camarina | 462126 | 36.87 | 14.45 | Psaumis (mule cart, Pindar Ol. 4–5) |
-| Thurii | 452457 | 39.72 | 16.49 | Dorieus proclaimed as Thurian |
-| Mantinea | 570459 | 37.62 | 22.39 | allies guarding 420 games |
-| Heraia (Arcadia) | 570287 | 37.61 | 21.86 | Damaretus, first armed-race winner |
-| Sicyon | 570668 | 37.98 | 22.71 | sculptor Cleon (Zanes) |
-| Krannon | 540886 | 39.50 | 22.30 | first horse-race winner |
-| Halicarnassus | 599636 | 37.04 | 27.42 | Phormio, bribed boxer |
-| Cyzicus | 511218 | 40.39 | 27.88 | Prytanis, bribed boxer |
-| Thebes | 541138 | 38.32 | 23.32 | Pagondas, first chariot winner |
+| Olympia | 570531 | 37.64 | 21.63 | the sanctuary [OK] Pleiades re-opened |
+| Temple of Zeus, Olympia | 316294900 | 37.64 | 21.63 | [OK] Pleiades re-opened |
+| Elis (city) | 570220 | 37.89 | 21.37 | organisers; athletes trained here [OK] Pleiades re-opened |
+| Elis (region) | 570221 | 37.75 | 21.69 | [OK] Pleiades re-opened |
+| Lepreon | 570423 | 37.44 | 21.72 | cause of 420 BCE dispute [OK] Pleiades re-opened |
+| Delphi | 540726 | 38.48 | 22.50 | Pythian Games [OK] Pleiades re-opened |
+| Isthmos (Isthmus of Corinth) | 570317 | 37.94 | 22.99 | Isthmian Games [OK] Pleiades re-opened |
+| Temple of Poseidon at Isthmia | 107524051 | 37.92 | 22.99 | Isthmian sanctuary [OK] Pleiades re-opened |
+| Nemea | 570504 | 37.81 | 22.71 | Nemean Games [OK] Pleiades re-opened |
+| Athens | 579885 | 37.97 | 23.72 | Panathenaia; Solon; 1896 [OK] Pleiades re-opened |
+| Sparta | 570685 | 37.08 | 22.42 | Cynisca, Chionis, Euryleonis [OK] Pleiades re-opened |
+| Croton | 452317 | 39.08 | 17.13 | Milo, Astylos, Phayllos [OK] Pleiades re-opened |
+| Rhodes (city) | 590030 | 36.44 | 28.23 | Leonidas [OK] Pleiades re-opened |
+| Ialysos (Rhodes) | 589815 | 36.40 | 28.14 | Diagoras' family [OK] Pleiades re-opened |
+| Thasos (city) | 501634 | 40.78 | 24.72 | Theagenes [OK] Pleiades re-opened |
+| Skotoussa (Thessaly) | 541107 | 39.38 | 22.54 | Polydamas [OK] Pleiades re-opened |
+| Phigaleia | 570598 | 37.40 | 21.84 | Arrhachion [OK] Pleiades re-opened |
+| Megara | 570468 | 37.99 | 23.34 | Orsippus [OK] Pleiades re-opened |
+| Smyrna (old) | 550771 | 38.46 | 27.17 | Onomastus, first boxing victor [OK] Pleiades re-opened |
+| Syracuse | 462503 | 37.07 | 15.28 | Lygdamis; Hieron (Pindar Ol. 1) [OK] Pleiades re-opened |
+| Camarina | 462126 | 36.87 | 14.45 | Psaumis (mule cart, Pindar Ol. 4–5) [OK] Pleiades re-opened |
+| Thurii | 452457 | 39.72 | 16.49 | Dorieus proclaimed as Thurian [OK] Pleiades re-opened |
+| Mantinea | 570459 | 37.62 | 22.39 | allies guarding 420 games [OK] Pleiades re-opened |
+| Heraia (Arcadia) | 570287 | 37.61 | 21.86 | Damaretus, first armed-race winner [OK] Pleiades re-opened |
+| Sicyon | 570668 | 37.98 | 22.71 | sculptor Cleon (Zanes) [OK] Pleiades re-opened |
+| Krannon | 540886 | 39.50 | 22.30 | first horse-race winner [OK] Pleiades re-opened |
+| Halicarnassus | 599636 | 37.04 | 27.42 | Phormio, bribed boxer [OK] Pleiades re-opened |
+| Cyzicus | 511218 | 40.39 | 27.88 | Prytanis, bribed boxer [OK] Pleiades re-opened |
+| Thebes | 541138 | 38.32 | 23.32 | Pagondas, first chariot winner [OK] Pleiades re-opened |
 
-Optional "where champions came from" map: the cities above plus Lindos (589913; 36.09, 28.09). Use Natural Earth base. Note Croton, Syracuse, Camarina, Thurii, Smyrna, Cyzicus show the colonial world (Ch. 14).
+Optional "where champions came from" map: the cities above plus Lindos (589913; 36.09, 28.09). Use Natural Earth base. Note Croton, Syracuse, Camarina, Thurii, Smyrna, Cyzicus show the colonial world (Ch. 14). **Verifier [OK]:** Lindos 589913 re-opened (36.09, 28.09).
 
 ### Diagram 1 — Olympia site plan, "as it looked about 300 BCE" (see 1.29)
 - **Base**: redraw from the numbered plan in the Ministry/TAP leaflet (2019) — 23 numbered items; check against a DAI plan before print.
@@ -624,6 +624,7 @@ Optional "where champions came from" map: the cities above plus Lindos (589913; 
 - **Outside the Altis**: Bouleuterion (south), South Stoa (south), Leonidaion (south-west), workshop of Pheidias (west), Theokoleon (west), baths (west), stadium (east), hippodrome (south-east of stadium; show as hatched "location uncertain — traces found 2008").
 - **Omit for c. 300 BCE** (or show ghosted with dates): palaestra (3rd c.), gymnasium (2nd c.), vaulted tunnel (late 3rd c.), Nymphaion (160 CE), Nero's villa.
 - **Scale bar**: stadium race distance 192.27 m gives a built-in scale.
+- **Verifier [FIXED]:** (a) draw **12 Zanes** bases, not the 16 visible today (6 from 388 BCE, 6 from 332 BCE; Paus. 5.21.2–5, 5.21.5); (b) the stadium was entered by a plain passage c. 300 BCE: the vaulted tunnel is late 3rd c. BCE (Ministry Odysseus; TAP), so ghost it; (c) Theokoleon (mid-5th c.) and Greek baths/pool (5th c.) are in, west of the Altis; (d) Echo Stoa c. 350 BCE (98 m), South Stoa c. 360–350, Leonidaion c. 330, Philippeion 338–after 336 are all in; (e) palaestra (3rd c.), gymnasium (2nd c.), Ptolemaic monument (mid-3rd c.), Nymphaeum (160 CE), Nero's house (65–67 CE) ghosted; (f) the hippodrome's location is still officially unknown (Ministry): hatched, labelled "location uncertain", no dimensions; (g) scale: "about 192 m" between the stone sills, not 192.27. The plan base should be the Ministry/TAP plan; "check against a DAI plan" remains open (DAI project page 404). See the clean table in the Verification log.
 
 ### Diagram 2 — The stadium
 - Rectangle 212.54 × 28.50 m floor (TAP); stone sills (balbides) at each end, 192.27 m apart (Ephorate); grooves for toes; post sockets (Lee).
@@ -632,88 +633,93 @@ Optional "where champions came from" map: the cities above plus Lindos (589913; 
 - West end: vaulted tunnel ("Secret Entrance", Paus. 6.20.8; built late 3rd c. BCE) leading from the Altis past the Zanes.
 - Heraia inset: girls' course shortened by about one sixth (≈160 m).
 - Starting stance inset: standing start, left foot slightly ahead (Lee).
+- **Verifier [FIXED]:** floor 212.54 m long; width 28.50 m (TAP) or 30–34 m (Ministry): draw about 30 m, no figure printed; sills "about 192 m" apart (Ministry 192.27; Lee 192.28; Perseus 191.78); capacity "40,000–45,000 (modern estimate)"; the tunnel is late 3rd c. BCE with a Roman porch, so not on a 5th–4th-c. view. The Demeter Chamyne altar and the judges' stand: [OK] (Paus. 6.20.9; TAP). Heraia inset [OK] (Paus. 5.16.3). Starting-stance inset [OK] (Lee 2004).
 
 ### Diagram 3 — "Five days at Olympia" strip (label as modern reconstruction; see 2.46)
 - Solid: five days (Pindar Ol. 5); oath in the Bouleuterion before Zeus Horkios (Paus. 5.24.9); pankration separated from the chariot race and pentathlon after 472 BCE (Paus. 5.9.3); victors feasted in the Prytaneion (5.15.12).
 - Italic/dashed: placement of each event on a particular day; the full-moon hecatomb on the middle day; prize-giving on the last day (UNVERIFIED reconstruction).
+- **Verifier [HEDGE]:** the day-by-day layout is Judith Swaddling's reconstruction (*The Ancient Olympic Games*, British Museum 1980, p. 53): credit it, "one modern reconstruction". The solid items [OK]: Pindar Ol. 5.6 ("five-day contests"), Paus. 5.24.9, 5.9.3, 5.15.12.
 
 ### Diagram 4 — Event icons with "added in" dates (table 2.16)
 Stadion 776 · Diaulos 724 · Dolichos 720 · Pentathlon & wrestling 708 · Boxing 688 · Four-horse chariot 680 · Pankration & horse race 648 · Boys' events 632 · Race in armour 520 · Mule cart 500–444 · Two-horse chariot 408 · (all traditional).
+- **Verifier [FIXED]:** add "Two-foal chariot 264" (Eusebius, Ol. 129; dossier table had 268); label the mule cart "Mule-cart race (apene) 500–444" (Paus. 5.9.1–2: added Ol. 70, abolished Ol. 84) [OK]; dolichos 720 rests on Eusebius/Frazer's note [HEDGE]; keep "(all traditional)".
 
 ### Diagram 5 — Pentathlon panel
 Five icons: discus · javelin (with thong) · jump with halteres · stadion run · wrestling. Caption: "How the winner was chosen is still a mystery" (Kyle; Harris 1972).
+- **Verifier [OK]:** five events (Simonides epigram AP 16.3 via Kyle; Kyle on the scoring mystery). Do not print a halter weight (cut).
 
 ### Diagram 6 — Map of the four crown games + timeline wheel
 Olympia (Olympic years), Delphi (Ol. year 3), Isthmia and Nemea (every two years). Kyle: "at least one festival each year".
+- **Verifier [OK]**, with the cycle table in the Verification log (Olympic and Pythian every four years; Nemean and Isthmian every two; FHW, Paus. 10.7.4, Thuc. 8.9–10).
 
 ---
 
 ## POPULAR ERRORS TO AVOID
 
-1. **"The Olympics began in 776 BCE."** → "Traditionally 776 BCE", a date worked out c. 400 BCE (Christesen; claim 2.1).
-2. **"The Olympic truce stopped all wars."** → It protected travellers to and from the games; Sparta was fined in 420 and Arcadians fought in the sanctuary in 364 (Young 2004; Thuc. 5.49).
-3. **"Theodosius banned the games in 393 CE."** → No evidence for 393; probably ended early 5th century under Theodosius II (Remijsen; Kennell BMCR 2016). World Athletics (2004) still repeats 393 — do not copy.
-4. **"Ancient athletes were amateurs."** → Professionals; rich rewards at home (Young; Kyle; Plutarch *Sol.* 23; IG I³ 131).
-5. **"There was a torch relay to Olympia."** → Invented for Berlin 1936 by Carl Diem's organising committee (USHMM; Young; OpenLearn).
-6. **"The five rings are ancient / found at Delphi."** → 1913 (Coubertin); Delphi stone = 1936 film prop (Young).
-7. **"There was an ancient marathon race."** → First held 1896 (Lee; Kyle).
-8. **"All women were banned on pain of death and some were executed."** → Pausanias says no woman was ever caught except Kallipateira, who was let go; maidens could watch; the priestess of Demeter Chamyne sat by the track (Paus. 5.6.7–8; 6.20.9; Scanlon).
-9. **"Kallipateira was Diagoras' mother/wife."** → His daughter; mother of the boxer Pisirodus (Paus. 6.7.2).
-10. **"The charioteer was the winner."** → The owner won (Kyle; Thuc. 5.50 Lichas). That is how Cynisca won.
-11. **"Cynisca drove her chariot."** → She owned and bred the horses; her inscription says "winning the race with my chariot of swift-footed horses" (AP 13.16), Pausanias "bred horses" (3.8.1).
-12. **"Athletes always competed naked from the start."** → Belts/loincloths earlier; Pausanias dates the change to Orsippus (720), Thucydides says it ended only "a few years" before his own time (Thuc. 1.6).
-13. **"The prize was only a wreath."** → At Olympia, yes; at home: cash, free meals for life, statues, odes (Plut.; IG I³ 131; Paus. 5.21.1).
-14. **"Milo carried a calf daily and was eaten by wolves" as history.** → Late stories (Quintilian 1st c. CE; Pausanias 2nd c. CE).
-15. **"Chionis jumped 52 feet" as fact.** → Sources disagree (22 ft in the Armenian Eusebius); probably a multiple jump or error.
-16. **"The vaulted tunnel is Classical."** → Late 3rd century BCE (TAP), possibly with a Roman porch.
-17. **"Leonidas of Rhodes was the Spartan king Leonidas."** → Different man, 300 years later.
-18. **"The flame is lit with an ancient ceremony."** → Ceremony in its current form dates from 1936 (NBC/AP).
+1. [OK] **"The Olympics began in 776 BCE."** → "Traditionally 776 BCE", a date worked out c. 400 BCE (Christesen; claim 2.1). **Verifier:** Plutarch Numa 1.4; Brunet BMCR on Christesen.
+2. [OK] **"The Olympic truce stopped all wars."** → It protected travellers to and from the games; Sparta was fined in 420 and Arcadians fought in the sanctuary in 364 (Young 2004; Thuc. 5.49). **Verifier:** Thuc. 5.49–50 (Crawley); Young 2004; Xen. Hell. 7.4.28–32 for 364 not opened — keep "fought in the sanctuary in 364" as [HEDGE], Young only.
+3. [OK] **"Theodosius banned the games in 393 CE."** → No evidence for 393; probably ended early 5th century under Theodosius II (Remijsen; Kennell BMCR 2016). World Athletics (2004) still repeats 393 — do not copy. **Verifier:** Kennell BMCR 2016 ("baseless").
+4. [OK] **"Ancient athletes were amateurs."** → Professionals; rich rewards at home (Young; Kyle; Plutarch *Sol.* 23; IG I³ 131). **Verifier:** Young 2004 re-read; Plut. Sol. 23 (LacusCurtius).
+5. [OK] **"There was a torch relay to Olympia."** → Invented for Berlin 1936 by Carl Diem's organising committee (USHMM; Young; OpenLearn). **Verifier:** USHMM; Young 2004.
+6. [OK] **"The five rings are ancient / found at Delphi."** → 1913 (Coubertin); Delphi stone = 1936 film prop (Young). **Verifier:** Young 2004 (rings 1913, film prop). Barney 1992 links it to Diem's ceremony: say "made for the 1936 Games".
+7. [OK] **"There was an ancient marathon race."** → First held 1896 (Lee; Kyle). **Verifier:** Lee; Kyle.
+8. [OK] **"All women were banned on pain of death and some were executed."** → Pausanias says no woman was ever caught except Kallipateira, who was let go; maidens could watch; the priestess of Demeter Chamyne sat by the track (Paus. 5.6.7–8; 6.20.9; Scanlon). **Verifier:** Paus. 5.6.7–8, 6.20.9 (Frazer).
+9. [OK] **"Kallipateira was Diagoras' mother/wife."** → His daughter; mother of the boxer Pisirodus (Paus. 6.7.2). **Verifier:** Paus. 6.7.2 (Frazer); Pausanias names her Kallipateira, "or Pherenice, as she is called by others" (5.6.7) — use Kallipateira.
+10. [OK] **"The charioteer was the winner."** → The owner won (Kyle; Thuc. 5.50 Lichas). That is how Cynisca won. **Verifier:** Thuc. 5.50; Kyle.
+11. [OK] **"Cynisca drove her chariot."** → She owned and bred the horses; her inscription says "winning the race with my chariot of swift-footed horses" (AP 13.16), Pausanias "bred horses" (3.8.1). **Verifier:** AP 13.16 (Paton); Paus. 3.8.1.
+12. [OK] **"Athletes always competed naked from the start."** → Belts/loincloths earlier; Pausanias dates the change to Orsippus (720), Thucydides says it ended only "a few years" before his own time (Thuc. 1.6). **Verifier:** Thuc. 1.6; Paus. 1.44.1 (Frazer).
+13. [OK] **"The prize was only a wreath."** → At Olympia, yes; at home: cash, free meals for life, statues, odes (Plut.; IG I³ 131; Paus. 5.21.1).
+14. [OK] **"Milo carried a calf daily and was eaten by wolves" as history.** → Late stories (Quintilian 1st c. CE; Pausanias 2nd c. CE). **Verifier:** Quintilian 1.9.5 (LacusCurtius); Paus. 6.14.8.
+15. [OK] **"Chionis jumped 52 feet" as fact.** → Sources disagree (22 ft in the Armenian Eusebius); probably a multiple jump or error. **Verifier:** see 3.x note: Eusebius κβ´ = 22.
+16. [OK] **"The vaulted tunnel is Classical."** → Late 3rd century BCE (TAP), possibly with a Roman porch. **Verifier:** Ministry Odysseus; TAP. The municipality site's "Roman" date is wrong.
+17. [OK] **"Leonidas of Rhodes was the Spartan king Leonidas."** → Different man, 300 years later. **Verifier:** Paus. 6.13.4; Eusebius (164–152 BCE).
+18. [HEDGE] **"The flame is lit with an ancient ceremony."** → Ceremony in its current form dates from 1936 (NBC/AP). **Verifier:** say "the flame-lighting ceremony at Olympia was first staged in 1936" (USHMM; Young).
 
 ---
 
 ## STRIKING DETAILS (sourced)
 
-1. A statue was put on trial for murder and thrown into the sea — Theagenes of Thasos (Paus. 6.11.6–8).
-2. A wrestler won while dead: Arrhachion, 564 BCE (Paus. 8.40.2).
-3. A mother disguised as a trainer leapt the fence when her son won; afterwards trainers had to attend naked (Paus. 5.6.8).
-4. Cheats paid for a row of bronze Zeus statues lining the way to the stadium — the "Zanes" (Paus. 5.21).
-5. Athens refused to pay a cheat's fine until Delphi went on strike: no oracles until they paid (Paus. 5.21.5).
-6. A Spartan who sneaked his chariot in as "Boeotian" was flogged on the track for crowning his own charioteer (Thuc. 5.50).
-7. False starts were punished with a beating (Hdt. 8.59).
-8. Zeus "Averter of Flies" got a sacrifice to chase flies over the river (Paus. 5.14.1).
-9. Emperor Nero fell out of his ten-horse chariot, did not finish — and was crowned anyway; the Eleans later erased that Olympiad (Suet. *Nero* 24; Paus. 10.36.9).
-10. The great altar was made of ash from burnt thigh bones, about 7 m high (Paus. 5.13.8–9).
-11. Pheidias' Zeus was so big that if he stood up he would "unroof the temple" (Strabo 8.3.30).
-12. A cup scratched "I belong to Pheidias" was found in his workshop (1958).
-13. The Persians were told the Greeks were busy at the Olympics while Thermopylae was fought — for an olive wreath (Hdt. 8.26).
-14. One Olympic oak column still stood in Hera's temple in Pausanias' day (5.16.1).
-15. The hippodrome had a ghost, Taraxippus, "the terror of the horses" (Paus. 6.20.15).
-16. A mechanical starting gate for chariots: a bronze eagle flew up and a dolphin dropped (Paus. 6.20.12–13).
-17. Polydamas held up a cave roof — and died (Paus. 6.5.9).
-18. Akmatidas won the pentathlon "without dust" — nobody dared face him (jumping weight inscription, Harris 1972).
-19. The first torches of 1936 were made by Krupp, the arms company (Young 2004).
-20. In 2004 the shot put was held in the ancient stadium, before up to 18,000 people sitting on the grass (World Athletics).
+1. [OK] A statue was put on trial for murder and thrown into the sea — Theagenes of Thasos (Paus. 6.11.6–8). **Verifier:** Paus. 6.11.6–8 (Frazer).
+2. [OK] A wrestler won while dead: Arrhachion, 564 BCE (Paus. 8.40.2). **Verifier:** Paus. 8.40.1–2; Eusebius 564 BCE.
+3. [OK] A mother disguised as a trainer leapt the fence when her son won; afterwards trainers had to attend naked (Paus. 5.6.8). **Verifier:** Paus. 5.6.7–8.
+4. [OK] Cheats paid for a row of bronze Zeus statues lining the way to the stadium — the "Zanes" (Paus. 5.21). **Verifier:** Paus. 5.21.2–5.
+5. [OK] Athens refused to pay a cheat's fine until Delphi went on strike: no oracles until they paid (Paus. 5.21.5). **Verifier:** Paus. 5.21.5.
+6. [OK] A Spartan who sneaked his chariot in as "Boeotian" was flogged on the track for crowning his own charioteer (Thuc. 5.50). **Verifier:** Thuc. 5.50.
+7. [OK] False starts were punished with a beating (Hdt. 8.59). **Verifier:** Hdt. 8.59 (Macaulay).
+8. [OK] Zeus "Averter of Flies" got a sacrifice to chase flies over the river (Paus. 5.14.1). **Verifier:** Paus. 5.14.1 (Frazer: "sent packing across the Alpheus").
+9. [FIXED] Emperor Nero fell out of his ten-horse chariot, did not finish — and was crowned anyway; the Eleans later erased that Olympiad (Suet. *Nero* 24; Paus. 10.36.9). **Verifier:** Suet. Nero 24.2 [OK] (ten-horse team, thrown, crowned). But Paus. 10.36.9 does not name Nero: it says the 211th Olympiad "is the only Olympiad which is omitted in the Elean register". Safe: "Pausanias says the Eleans later left that Olympiad out of their records."
+10. [HEDGE] The great altar was made of ash from burnt thigh bones, about 7 m high (Paus. 5.13.8–9). **Verifier:** Paus. 5.13.9: "twenty-two feet" in all (Frazer) — print "about 7 m (22 Greek feet)".
+11. [OK] Pheidias' Zeus was so big that if he stood up he would "unroof the temple" (Strabo 8.3.30). **Verifier:** Strabo 8.3.30 (Jones).
+12. [HEDGE] A cup scratched "I belong to Pheidias" was found in his workshop (1958). **Verifier:** found 1958 (Cline 2019); Ministry calls the vessel an oinochoe, others a cup: say "a little jug or cup".
+13. [OK] The Persians were told the Greeks were busy at the Olympics while Thermopylae was fought — for an olive wreath (Hdt. 8.26). **Verifier:** Hdt. 8.26.
+14. [HEDGE] One Olympic oak column still stood in Hera's temple in Pausanias' day (5.16.1). **Verifier:** Paus. 5.16.1: "in the back chamber one of the two pillars is of oak" — drop "Olympic"; say "an oak column".
+15. [OK] The hippodrome had a ghost, Taraxippus, "the terror of the horses" (Paus. 6.20.15). **Verifier:** Paus. 6.20.15–19.
+16. [OK] A mechanical starting gate for chariots: a bronze eagle flew up and a dolphin dropped (Paus. 6.20.12–13). **Verifier:** Paus. 6.20.10–14 (Frazer).
+17. [OK] Polydamas held up a cave roof — and died (Paus. 6.5.9). **Verifier:** Paus. 6.5.4–9.
+18. [CUT] Akmatidas won the pentathlon "without dust" — nobody dared face him (jumping weight inscription, Harris 1972). **Verifier:** inscription/caption not opened; Harris 1972 not seen.
+19. [OK] The first torches of 1936 were made by Krupp, the arms company (Young 2004). **Verifier:** Young 2004: "made by the Krupp Company".
+20. [HEDGE] In 2004 the shot put was held in the ancient stadium, before up to 18,000 people sitting on the grass (World Athletics). **Verifier:** held 18 Aug 2004; World Athletics "an estimated 18,000"; official limit 15,000 (VOA); SI/Time "more than 10,000". Print "thousands of spectators sitting on the grass".
 
 ---
 
 ## QUOTABLE PASSAGES (public domain; wording checked against the named edition)
 
-1. Pausanias 5.10.1 (Frazer 1898): "there is nothing on which the blessing of God rests in so full a measure as the rites of Eleusis and the Olympic games."
-2. Pausanias 5.6.7 (Frazer 1898): "It is a law of Elis to cast down from this mountain any women who shall be found to have come to the Olympic games, or even to have crossed the Alpheus on the forbidden days."
-3. Pausanias 5.21.4 (Frazer 1898): "an Olympic victory is to be gained, not by money, but by fleetness of foot and strength of body."
-4. Pausanias 8.40.2 (Frazer 1898): "The Eleans crowned and proclaimed victorious the dead body of Arrhachion."
-5. Thucydides 1.6 (Crawley 1874): "Formerly, even in the Olympic contests, the athletes who contended wore belts across their middles; and it is but a few years since that the practice ceased."
-6. Herodotus 8.26 (Macaulay 1890): "Ah! Mardonios, what kind of men are these against whom thou hast brought us to fight, who make their contest not for money but for honour!"
-7. Herodotus 8.59 (Macaulay 1890): "Themistocles, at the games those who stand forth for the contest before the due time are beaten with rods." / "Yes, but those who remain behind are not crowned."
-8. Epictetus, *Discourses* 1.6 (Long 1877): "Are you not scorched? Are you not pressed by a crowd? Are you not without comfortable means of bathing? Are you not wet when it rains?"
-9. Pindar, *Olympian* 1.1–7 (Myers 1874): "Best is Water of all… so neither shall we find any games greater than the Olympic whereof to utter our voice".
-10. Cynisca's inscription, *Anth. Pal.* 13.16 (Paton 1918): "I assert that I am the only woman in all Greece who won this crown."
-11. Plutarch, *Agesilaus* 20.1 (Perrin 1917): "the victory there was not a mark of any great excellence, but simply of wealth and lavish outlay."
-12. Strabo 8.3.30 (Jones 1927): "if Zeus arose and stood erect he would unroof the temple."
-13. Suetonius, *Nero* 24.2 (Rolfe 1914): "he was unable to hold out and gave up before the end of the course; but he received the crown just the same."
-14. Homer, *Odyssey* 8.147–148 (Murray 1919): "there is no greater glory for a man so long as he lives than that which he achieves by his own hands and his feet."
-15. *Greek Anthology* 9.58 (Antipater, tr. Paton, vol. 3, first printed 1915): "the statue of Zeus by the Alpheus".
-16. Quintilian 1.9.5 (Butler 1920): "Milo, having accustomed himself to carrying a calf every day, ended by carrying it when grown to a bull."
+1. [OK] Pausanias 5.10.1 (Frazer 1898): "there is nothing on which the blessing of God rests in so full a measure as the rites of Eleusis and the Olympic games." **Verifier:** Frazer 1898 vol. 1 (OCR re-read).
+2. [OK] Pausanias 5.6.7 (Frazer 1898): "It is a law of Elis to cast down from this mountain any women who shall be found to have come to the Olympic games, or even to have crossed the Alpheus on the forbidden days." **Verifier:** Frazer.
+3. [OK] Pausanias 5.21.4 (Frazer 1898): "an Olympic victory is to be gained, not by money, but by fleetness of foot and strength of body." **Verifier:** Frazer.
+4. [OK] Pausanias 8.40.2 (Frazer 1898): "The Eleans crowned and proclaimed victorious the dead body of Arrhachion." **Verifier:** Frazer.
+5. [OK] Thucydides 1.6 (Crawley 1874): "Formerly, even in the Olympic contests, the athletes who contended wore belts across their middles; and it is but a few years since that the practice ceased." **Verifier:** Gutenberg #7142 (Crawley d. 1893); not page-scan checked.
+6. [OK] Herodotus 8.26 (Macaulay 1890): "Ah! Mardonios, what kind of men are these against whom thou hast brought us to fight, who make their contest not for money but for honour!" **Verifier:** Gutenberg #2707 (Macaulay d. 1915).
+7. [OK] Herodotus 8.59 (Macaulay 1890): "Themistocles, at the games those who stand forth for the contest before the due time are beaten with rods." / "Yes, but those who remain behind are not crowned." **Verifier:** Gutenberg #2707.
+8. [OK] Epictetus, *Discourses* 1.6 (Long 1877): "Are you not scorched? Are you not pressed by a crowd? Are you not without comfortable means of bathing? Are you not wet when it rains?" **Verifier:** Gutenberg #10661 (Long d. 1879); not page-scan checked.
+9. [HEDGE] Pindar, *Olympian* 1.1–7 (Myers 1874): "Best is Water of all… so neither shall we find any games greater than the Olympic whereof to utter our voice". **Verifier:** text checked in Gutenberg #10717 = Myers 1904 edition (wording as 1874 likely); cite "Myers (1874; 1904 reprint)"; Myers d. 1911.
+10. [OK] Cynisca's inscription, *Anth. Pal.* 13.16 (Paton 1918): "I assert that I am the only woman in all Greece who won this crown." **Verifier:** archive.org Paton vol. 5 (Paton d. 1921).
+11. [OK] Plutarch, *Agesilaus* 20.1 (Perrin 1917): "the victory there was not a mark of any great excellence, but simply of wealth and lavish outlay." **Verifier:** LacusCurtius (Perrin d. 1920).
+12. [OK] Strabo 8.3.30 (Jones 1927): "if Zeus arose and stood erect he would unroof the temple." **Verifier:** Jones d. 1954 (not 1932): life+70 PD from 2025 — safe.
+13. [OK] Suetonius, *Nero* 24.2 (Rolfe 1914): "he was unable to hold out and gave up before the end of the course; but he received the crown just the same." **Verifier:** LacusCurtius (Rolfe d. 1943).
+14. [OK] Homer, *Odyssey* 8.147–148 (Murray 1919): "there is no greater glory for a man so long as he lives than that which he achieves by his own hands and his feet." **Verifier:** archive.org Murray 1919 (Murray d. 1940 per a secondary source, 1945 in dossier: either is safe).
+15. [OK] *Greek Anthology* 9.58 (Antipater, tr. Paton, vol. 3, first printed 1915): "the statue of Zeus by the Alpheus". **Verifier:** archive.org Paton vol. 3.
+16. [OK] Quintilian 1.9.5 (Butler 1920): "Milo, having accustomed himself to carrying a calf every day, ended by carrying it when grown to a bull." **Verifier:** LacusCurtius; Butler d. 1951 (not 1938) — safe.
 
 Modern short quotations usable with credit (copyright): Young 2004 ("Nonsense… Ancient Olympic athletes were professionals"); Kyle 2004; Scanlon 2004; Remijsen as quoted by Kennell ("baseless").
 
@@ -721,56 +727,73 @@ Modern short quotations usable with credit (copyright): Young 2004 ("Nonsense…
 
 ## IMAGE WISHLIST (Wikimedia Commons titles confirmed to exist via the Commons API this session; licence as shown in the file's metadata)
 
-Museum notes: photos of objects in Greek state museums (Olympia, Delphi, Athens NAM) are freely licensed as photographs, but **Greek law (Law 3028/2002) requires permission/fees for commercial reproduction of images of antiquities in Greek museums and sites** — flag for the publisher (not verified in a source this session: UNVERIFIED legal point; check). British Museum's own images are CC BY-NC-SA (not acceptable); the BM-object photos below are by independent photographers under free licences. Vatican Museums: check terms for commercial use. Met images: CC0.
+Museum notes: photos of objects in Greek state museums (Olympia, Delphi, Athens NAM) are freely licensed as photographs, but **Greek law (Law 3028/2002) requires permission/fees for commercial reproduction of images of antiquities in Greek museums and sites** — flag for the publisher (not verified in a source this session: UNVERIFIED legal point; check). British Museum's own images are CC BY-NC-SA (not acceptable); the BM-object photos below are by independent photographers under free licences. Vatican Museums: check terms for commercial use. Met images: CC0. **Verifier [HEDGE]:** all 45 Commons titles re-checked via the Commons API (exist; author and licence match). The Greek-law point is still not verified in a primary legal text: treat every Greek state site/museum photo as needing permission for a commercial book, and prefer the open-access alternatives below. None of the 46 files is already in assets/images.json (checked; Ch. 10 registers other Olympia metope files).
 
 | # | What it shows | Commons file title / record | Author | Licence | Note |
 |---|---|---|---|---|---|
-| 1 | Stadium entrance tunnel (vault) seen from the track | File:Olympia - Stadium Entrance.jpg | Ingo Mehling | CC BY-SA 3.0 | hero image for Spread 1 |
-| 2 | Stadium tunnel from outside | File:Olympia stadium entrance 2010.jpg | Wknight94 | CC BY-SA 3.0 | |
-| 3 | Stone starting line (balbis) | File:Olympia stadium starting line.jpg (also … line 2/3/4.jpg) | Wknight94 | CC BY-SA 3.0 | close-up of grooves |
-| 4 | Aerial view of the stadium | File:Top down aerial of the Stadium in Olympia, Greece (51223830819).jpg | dronepicr | CC BY 2.0 | shows track and banks |
-| 5 | Temple of Hera ruins | File:Temple of Hera in Olympia (2019).jpg | Annatsach | CC BY-SA 4.0 | flame-lighting site today |
-| 6 | Restored column of the temple of Zeus | File:A restored column of the Temple of Zeus in Olympia on October 14, 2020.jpg | George E. Koronaios | CC BY-SA 4.0 | column drums |
-| 7 | Fallen/standing column, temple of Zeus | File:Column in Temple of Zeus in Olympia 2.jpg | Wknight94 | CC BY-SA 3.0 | |
-| 8 | Reconstruction drawing, temple of Zeus | File:Reconstruction drawing of the Temple of Zeus, Olympia, Greece (01).jpg | unknown | Public domain (per file) | check source/age before use |
-| 9 | Zeus statue imagined (1815) | File:Le Jupiter Olympien ou l'art de la sculpture antique.jpg | Quatremère de Quincy | Public domain | historic reconstruction, caption as such |
-| 10 | Palaestra colonnade | File:Olympia Palaestra panoramic.jpg | Wknight94 | CC BY-SA 3.0 | 3rd c. BCE building |
-| 11 | Bases of the Zanes outside the tunnel | File:Olympia Bases of the Zanes from SW (1993).jpg | Mark Landon | CC BY 4.0 | |
-| 12 | Zanes bases (alt.) | File:Greece-0528 - Bases of Zanes (4th – 1st century BC).jpg | Dennis G. Jarvis | CC BY-SA 2.0 | |
-| 13 | Workshop of Pheidias (and later church) | File:Workshop of Phidias - Ancient Olympia.jpg | Annatsach | CC BY-SA 4.0 | |
-| 14 | Clay moulds from Pheidias' workshop | File:Clay molds, workshop of Phidias, AM Olympia, Olym27.jpg | Zde | CC BY-SA 4.0 | Greek museum object |
-| 15 | The cup "I belong to Pheidias" (ΦΕΙΔΙΟ ΕΙΜΙ) | File:Phidias cup.jpg | Muriel Pécastaing-Boissière | CC BY-SA 3.0 | Greek museum object; check resolution |
-| 16 | Nike of Paionios | File:Nike of Paionios, Olympia Archaeological Museum (16309967616).jpg | Carole Raddato | CC BY-SA 2.0 | |
-| 17 | Hermes and the infant Dionysus | File:Hermes bearing the infant Dionysus, traditionally attributed to Praxiteles and dated to the 4th century BC, discovered in 1877 in the ruins of the Temple of Hera at Olympia, Archaeological Museum of Olympia (16373294135).jpg | Carole Raddato | CC BY-SA 2.0 | nude male statue (museum standard) |
-| 18 | Philippeion | File:Philippeion - Olympia - 1.jpg | Annatsach | CC BY-SA 4.0 | |
-| 19 | Leonidaion | File:Olympia, Leonidaion 2015-09 (1).jpg | HerrAdams | CC BY-SA 4.0 | |
-| 20 | Model of Olympia c. 100 BC (BM, 1980) | File:Model of ancient Olympia, British Museum1.jpg (…2–6) | Carole Raddato | CC BY-SA 2.0 | label "about 100 BC"; good for site plan check |
-| 21 | Panathenaic prize amphora: men running (Euphiletos Painter, c. 530 BCE; Met 14.130.12) | File:Terracotta Panathenaic prize amphora MET DT5492.jpg | Met | CC0 | nude runners |
-| 22 | Panathenaic prize amphora signed by Nikias, footrace (Met 1978.11.13, c. 560–550) | File:Terracotta Panathenaic prize amphora (jar) MET DT10092.jpg | Met | CC0 | inscription "one of the prizes from Athens" (per Met) |
-| 23 | Panathenaic prize amphora: pankration with judge (Kleophrades Painter, c. 500; Met 16.71) | File:Pankration Black Terracotta Panathenaic prize amphora Attributed to the Kleophrades Painter.jpg | Met | CC0 | judge with switch |
-| 24 | Panathenaic amphora: chariot (Lydos; Florence 97779) | File:Panathenaic amphora Firenze Museo archeologico 97779.jpg | Lydos (photo PD) | Public domain | |
-| 25 | Boxers on amphora of Panathenaic shape (Antimenes Painter, Met 06.1021.51) | File:Boxers Panathenaic Met 06.1021.51.jpg | — | CC BY 2.5 | "Panathenaic shape", not an official prize |
-| 26 | Panathenaic prize amphora: chariot race, 410–400 BCE, from Taucheira (BM) | File:Panathenaic prize amphora of a chariot race, Made in Athens about 410–400 BC, found at Taucheira in Cyrenaica, modern Libya, Winning at the ancient Games, British Museum (7642691328).jpg | Carole Raddato | CC BY-SA 2.0 | |
-| 27 | Athlete with jumping weights (red-figure kylix, Boston MFA 98.876) | File:Red-figure kylix athlete with jumping weights (Boston MFA 98.876).jpg | Mark Landon | CC BY 4.0 | pentathlon jump |
-| 28 | Akmatidas' stone jumping weight (Olympia A 189) | File:Greek jumping weights.jpg | MatthiasKabel | CC BY 2.5 | caption gives 4.629 kg |
-| 29 | Lead halteres from Taranto (5th c. BCE) | File:Halteres, V sec. a.C. -FG.jpg | Fabrizio Garrisi | CC BY-SA 4.0 | |
-| 30 | Inscribed discus of Asklepiades (Munich replica of Olympia inv. 7567) | File:Ancient discus dedicated to zeus.jpg | MatthiasKabel | CC BY 2.5 | replica — say so |
-| 31 | Discus and halter in Olympia's games museum | File:Pieces into Museum of the History of the Ancient Olympic Games.jpg | Davide Mauro | CC BY-SA 4.0 | |
-| 32 | Strigil and aryballos | File:Strigil and aryballos (SK Dresden ZV 442, ZV 887).jpg | Mark Landon | CC BY 4.0 | athlete's kit |
-| 33 | Met bronze strigil, 5th–4th c. BCE | Met 14.105.2 (API: isPublicDomain true) | Met | CC0 | open-access record |
-| 34 | Bronze statuette of a discus thrower, 5th c. BCE | Met 25.78.34 (API: PD) | Met | CC0 | |
-| 35 | Charioteer of Delphi (478–475 BCE) | File:Aurige. Musée Delphes. Grèce.png | Jebulon | CC0 | Pythian victory monument |
-| 36 | Motya Charioteer (c. 460–450 BCE) | File:The Motya Charioteer, made by a Greek sculptor in Sicily, about 460-450 BC, found in 1979 on the Sicilian island of Motya (Mozia), Winning at the ancient Games, British Museum (7642718644).jpg | Carole Raddato | CC BY-SA 2.0 | identity debated (charioteer?) |
-| 37 | "Terme Boxer" / Boxer of the Quirinal | File:Boxer of Quirinal, Greek Hellenistic bronze sculpture of a sitting nude boxer at rest, 100-50 BC, Palazzo Massimo alle Terme, Rome (13332776905).jpg | Carole Raddato | CC BY-SA 2.0 | **Hellenistic** (caption 100–50 BC; date debated) — not Classical; shows leather hand-wraps, cauliflower ears |
-| 38 | Bronze running girl, 520–500 BCE (BM 1876,0510.1) | File:Spartan running girl.jpg | Caeciliusinhorto | CC BY-SA 4.0 | Heraia-style dress; Spartan? hedge |
-| 39 | Running girl ("Atalanta Barberini"), Vatican | File:Running girl (so-called “Atalanta Barberini”) wearing a short chiton, either Neo-Attic, mid 1st c. BCE, or Hadrianic, Gallery of the Candelabra, Vatican Museums (31617811454).jpg | Carole Raddato | CC BY-SA 2.0 | Roman-era; Vatican terms |
-| 40 | Cynisca's statue base, inscription | File:Statue base of Kyniska (close up of inscription), Museum of the Olympic Games in Antiquity, Ancient Olympia.jpg | Peter J. Miller | CC BY-SA 4.0 | |
-| 41 | 1936 torchbearer (German Federal Archive) | File:Bundesarchiv Bild 146-1976-116-08A, Olympische Spiele, Fackelläufer.jpg | Bundesarchiv | CC BY-SA 3.0 de | caption plainly as Nazi-era propaganda event |
-| 42 | Fritz Schilgen entering the Berlin stadium with the torch, 1 Aug 1936 | File:Fritz Schilgen 1936 Summer Olympics.jpg | anonymous | Public domain (per file; Polish PD rationale — verify) | |
-| 43 | Spyridon Louis, 1896 | File:Spyridon Louis 1896.jpg | unknown | Public domain | |
-| 44 | Panathenaic Stadium on opening day 1896 | File:Panathenaic Stadium 1896 oppening.jpg | unknown | Public domain | |
-| 45 | Panathenaic Stadium today | File:Panathenaic stadium Athens Greece.jpg | Jebulon | CC0 | |
-| 46 | Discobolus (Lancelotti; Roman copy of Myron) | File:Discobolus Lancelotti Massimo.jpg | Marie-Lan Nguyen | Public domain | Roman copy — say so |
+| 1 | Stadium entrance tunnel (vault) seen from the track | File:Olympia - Stadium Entrance.jpg | Ingo Mehling | CC BY-SA 3.0 | hero image for Spread 1 — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 2 | Stadium tunnel from outside | File:Olympia stadium entrance 2010.jpg | Wknight94 | CC BY-SA 3.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 3 | Stone starting line (balbis) | File:Olympia stadium starting line.jpg (also … line 2/3/4.jpg) | Wknight94 | CC BY-SA 3.0 | close-up of grooves — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 4 | Aerial view of the stadium | File:Top down aerial of the Stadium in Olympia, Greece (51223830819).jpg | dronepicr | CC BY 2.0 | shows track and banks — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 5 | Temple of Hera ruins | File:Temple of Hera in Olympia (2019).jpg | Annatsach | CC BY-SA 4.0 | flame-lighting site today — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 6 | Restored column of the temple of Zeus | File:A restored column of the Temple of Zeus in Olympia on October 14, 2020.jpg | George E. Koronaios | CC BY-SA 4.0 | column drums — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 7 | Fallen/standing column, temple of Zeus | File:Column in Temple of Zeus in Olympia 2.jpg | Wknight94 | CC BY-SA 3.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 8 | Reconstruction drawing, temple of Zeus | File:Reconstruction drawing of the Temple of Zeus, Olympia, Greece (01).jpg | unknown | Public domain (per file) | check source/age before use — [HEDGE] PD claim rests on the file page only; origin not traced — use only after checking source |
+| 9 | Zeus statue imagined (1815) | File:Le Jupiter Olympien ou l'art de la sculpture antique.jpg | Quatremère de Quincy | Public domain | historic reconstruction, caption as such — [OK] 1815 print, PD |
+| 10 | Palaestra colonnade | File:Olympia Palaestra panoramic.jpg | Wknight94 | CC BY-SA 3.0 | 3rd c. BCE building — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use; 3rd-c. building, not on the 300 BCE plan |
+| 11 | Bases of the Zanes outside the tunnel | File:Olympia Bases of the Zanes from SW (1993).jpg | Mark Landon | CC BY 4.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 12 | Zanes bases (alt.) | File:Greece-0528 - Bases of Zanes (4th – 1st century BC).jpg | Dennis G. Jarvis | CC BY-SA 2.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use; bases 4th c. BCE–2nd c. CE |
+| 13 | Workshop of Pheidias (and later church) | File:Workshop of Phidias - Ancient Olympia.jpg | Annatsach | CC BY-SA 4.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 14 | Clay moulds from Pheidias' workshop | File:Clay molds, workshop of Phidias, AM Olympia, Olym27.jpg | Zde | CC BY-SA 4.0 | Greek museum object — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 15 | The cup "I belong to Pheidias" (ΦΕΙΔΙΟ ΕΙΜΙ) | File:Phidias cup.jpg | Muriel Pécastaing-Boissière | CC BY-SA 3.0 | Greek museum object; check resolution — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use; the Ministry calls it an oinochoe (small jug) |
+| 16 | Nike of Paionios | File:Nike of Paionios, Olympia Archaeological Museum (16309967616).jpg | Carole Raddato | CC BY-SA 2.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 17 | Hermes and the infant Dionysus | File:Hermes bearing the infant Dionysus, traditionally attributed to Praxiteles and dated to the 4th century BC, discovered in 1877 in the ruins of the Temple of Hera at Olympia, Archaeological Museum of Olympia (16373294135).jpg | Carole Raddato | CC BY-SA 2.0 | nude male statue (museum standard) — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 18 | Philippeion | File:Philippeion - Olympia - 1.jpg | Annatsach | CC BY-SA 4.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 19 | Leonidaion | File:Olympia, Leonidaion 2015-09 (1).jpg | HerrAdams | CC BY-SA 4.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 20 | Model of Olympia c. 100 BC (BM, 1980) | File:Model of ancient Olympia, British Museum1.jpg (…2–6) | Carole Raddato | CC BY-SA 2.0 | label "about 100 BC"; good for site plan check — [HEDGE] BM model shows Olympia "as it looked around 100 BC" — many later buildings; not a 300 BCE source |
+| 21 | Panathenaic prize amphora: men running (Euphiletos Painter, c. 530 BCE; Met 14.130.12) | File:Terracotta Panathenaic prize amphora MET DT5492.jpg | Met | CC0 | nude runners — [OK] Met CC0 |
+| 22 | Panathenaic prize amphora signed by Nikias, footrace (Met 1978.11.13, c. 560–550) | File:Terracotta Panathenaic prize amphora (jar) MET DT10092.jpg | Met | CC0 | inscription "one of the prizes from Athens" (per Met) — [OK] Met CC0 |
+| 23 | Panathenaic prize amphora: pankration with judge (Kleophrades Painter, c. 500; Met 16.71) | File:Pankration Black Terracotta Panathenaic prize amphora Attributed to the Kleophrades Painter.jpg | Met | CC0 | judge with switch — [OK] Met CC0 |
+| 24 | Panathenaic amphora: chariot (Lydos; Florence 97779) | File:Panathenaic amphora Firenze Museo archeologico 97779.jpg | Lydos (photo PD) | Public domain | — [HEDGE] 914 × 782 px only — check print size; Italian state museum (Florence): Italian cultural-heritage code may also restrict commercial use |
+| 25 | Boxers on amphora of Panathenaic shape (Antimenes Painter, Met 06.1021.51) | File:Boxers Panathenaic Met 06.1021.51.jpg | — | CC BY 2.5 | "Panathenaic shape", not an official prize — [FIXED] use the Met's own CC0 image of 06.1021.51 (objectID 247223; c. 520 BCE; Antimenes Painter) instead of this CC BY 2.5 file |
+| 26 | Panathenaic prize amphora: chariot race, 410–400 BCE, from Taucheira (BM) | File:Panathenaic prize amphora of a chariot race, Made in Athens about 410–400 BC, found at Taucheira in Cyrenaica, modern Libya, Winning at the ancient Games, British Museum (7642691328).jpg | Carole Raddato | CC BY-SA 2.0 | — [OK] independent photo, CC BY-SA 2.0 |
+| 27 | Athlete with jumping weights (red-figure kylix, Boston MFA 98.876) | File:Red-figure kylix athlete with jumping weights (Boston MFA 98.876).jpg | Mark Landon | CC BY 4.0 | pentathlon jump — [OK] Boston MFA object; CC BY 4.0 photo |
+| 28 | Akmatidas' stone jumping weight (Olympia A 189) | File:Greek jumping weights.jpg | MatthiasKabel | CC BY 2.5 | caption gives 4.629 kg — [CUT] weight caption unverified (fact cut) and Greek museum object; use only without the weight |
+| 29 | Lead halteres from Taranto (5th c. BCE) | File:Halteres, V sec. a.C. -FG.jpg | Fabrizio Garrisi | CC BY-SA 4.0 | — [HEDGE] Italian state museum (Taranto): check Italian rules |
+| 30 | Inscribed discus of Asklepiades (Munich replica of Olympia inv. 7567) | File:Ancient discus dedicated to zeus.jpg | MatthiasKabel | CC BY 2.5 | replica — say so — [HEDGE] replica in Munich; caption as replica; weight not printed |
+| 31 | Discus and halter in Olympia's games museum | File:Pieces into Museum of the History of the Ancient Olympic Games.jpg | Davide Mauro | CC BY-SA 4.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use |
+| 32 | Strigil and aryballos | File:Strigil and aryballos (SK Dresden ZV 442, ZV 887).jpg | Mark Landon | CC BY 4.0 | athlete's kit — [OK] Dresden; CC BY 4.0 |
+| 33 | Met bronze strigil, 5th–4th c. BCE | Met 14.105.2 (API: isPublicDomain true) | Met | CC0 | open-access record — [OK] Met API isPublicDomain true |
+| 34 | Bronze statuette of a discus thrower, 5th c. BCE | Met 25.78.34 (API: PD) | Met | CC0 | — [OK] Met API PD |
+| 35 | Charioteer of Delphi (478–475 BCE) | File:Aurige. Musée Delphes. Grèce.png | Jebulon | CC0 | Pythian victory monument — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use (Delphi Museum) |
+| 36 | Motya Charioteer (c. 460–450 BCE) | File:The Motya Charioteer, made by a Greek sculptor in Sicily, about 460-450 BC, found in 1979 on the Sicilian island of Motya (Mozia), Winning at the ancient Games, British Museum (7642718644).jpg | Carole Raddato | CC BY-SA 2.0 | identity debated (charioteer?) — [HEDGE] object belongs to the Whitaker Foundation/Sicily (lent to BM 2012); identity debated |
+| 37 | "Terme Boxer" / Boxer of the Quirinal | File:Boxer of Quirinal, Greek Hellenistic bronze sculpture of a sitting nude boxer at rest, 100-50 BC, Palazzo Massimo alle Terme, Rome (13332776905).jpg | Carole Raddato | CC BY-SA 2.0 | **Hellenistic** (caption 100–50 BC; date debated) — not Classical; shows leather hand-wraps, cauliflower ears — [HEDGE] Italian state museum (Palazzo Massimo): check Italian rules; date Hellenistic |
+| 38 | Bronze running girl, 520–500 BCE (BM 1876,0510.1) | File:Spartan running girl.jpg | Caeciliusinhorto | CC BY-SA 4.0 | Heraia-style dress; Spartan? hedge — [FIXED] find-spot: the Commons caption says "Prizren, Serbia"; Prizren is in Kosovo and the find-spot is queried — caption "said to be from Prizren"; "Spartan?" hedge kept |
+| 39 | Running girl ("Atalanta Barberini"), Vatican | File:Running girl (so-called “Atalanta Barberini”) wearing a short chiton, either Neo-Attic, mid 1st c. BCE, or Hadrianic, Gallery of the Candelabra, Vatican Museums (31617811454).jpg | Carole Raddato | CC BY-SA 2.0 | Roman-era; Vatican terms — [HEDGE] Vatican terms |
+| 40 | Cynisca's statue base, inscription | File:Statue base of Kyniska (close up of inscription), Museum of the Olympic Games in Antiquity, Ancient Olympia.jpg | Peter J. Miller | CC BY-SA 4.0 | — [HEDGE] Greek state site/museum: Law 3028/2002 permission likely needed for commercial use; only 675 × 506 px — too small for print |
+| 41 | 1936 torchbearer (German Federal Archive) | File:Bundesarchiv Bild 146-1976-116-08A, Olympische Spiele, Fackelläufer.jpg | Bundesarchiv | CC BY-SA 3.0 de | caption plainly as Nazi-era propaganda event — [HEDGE] 789 × 556 px only — small; Bundesarchiv CC BY-SA 3.0 de requires credit "Bundesarchiv, Bild 146-1976-116-08A" |
+| 42 | Fritz Schilgen entering the Berlin stadium with the torch, 1 Aug 1936 | File:Fritz Schilgen 1936 Summer Olympics.jpg | anonymous | Public domain (per file; Polish PD rationale — verify) | — [HEDGE] Polish PD rationale unverified — check before use |
+| 43 | Spyridon Louis, 1896 | File:Spyridon Louis 1896.jpg | unknown | Public domain | — [OK] PD (1896) |
+| 44 | Panathenaic Stadium on opening day 1896 | File:Panathenaic Stadium 1896 oppening.jpg | unknown | Public domain | — [FIXED] file dated 1896-04-05; the opening day was 6 April 1896 (Olympedia) — caption "opening day, 6 April 1896" |
+| 45 | Panathenaic Stadium today | File:Panathenaic stadium Athens Greece.jpg | Jebulon | CC0 | — [HEDGE] Greek state monument (Panathenaic Stadium): possible permission issue |
+| 46 | Discobolus (Lancelotti; Roman copy of Myron) | File:Discobolus Lancelotti Massimo.jpg | Marie-Lan Nguyen | Public domain | Roman copy — say so — [HEDGE] Italian state museum (Palazzo Massimo): check Italian rules; Roman copy |
+
+
+**Verifier: open-access alternatives (museum records opened via the Met v1.1 API and the Cleveland open-access API; all CC0/public domain)**
+
+| # | What it shows | Record | Author | Licence | Note |
+|---|---|---|---|---|---|
+| 47 | Bronze strigil | Met 74.51.5470 | Met | CC0 | alternative to #32 |
+| 48 | Panathenaic prize amphora (further examples) | Met 99.13.1; 56.171.3; 56.171.4; 56.171.5; 56.171.6a,b; 07.286.79; 07.286.80 | Met | CC0 | choose by event shown; check each record's scene |
+| 49 | Boxers amphora of Panathenaic shape (replaces #25) | Met 06.1021.51 (objectID 247223) | Met | CC0 | c. 520 BCE, Antimenes Painter |
+| 50 | Youth with jumping weights (bronze) | Cleveland 1985.79 | CMA | CC0 | Roman, c. 40–70 CE — say so |
+| 51 | Athlete making an offering (bronze) | Cleveland 1955.684 | CMA | CC0 | c. 450–425 BCE |
+| 52 | Black-figure oinochoe with boxers | Cleveland 1916.1062 | CMA | CC0 | c. 550–540 BCE |
+| 53 | Bronze boxer statuette | Cleveland 1985.137 | CMA | CC0 | 100–30 BCE |
+| 54 | Cockleshell aryballos (oil flask) | Cleveland 1932.199 | CMA | CC0 | late 500s–early 400s BCE; athlete's oil |
+| 55 | Statue of an athlete | Cleveland 1924.1046 | CMA | CC0 | Roman, 1–100 CE |
+
+No open-access halter (jumping weight) with a recorded weight was found.
 
 Not found on Commons this session: Polydamas base (Olympia), Arrhachion statue (Olympia/Phigaleia), the 1936 Delphi ring stone. Berlin relay map: File:Olimpiai lang 1936.png (Fausto, CC BY-SA 3.0) — a modern route map, could be redrawn.
 
@@ -823,44 +846,44 @@ Not found on Commons this session: Polydamas base (Olympia), Arrhachion statue (
 
 ## OPEN QUESTIONS AND UNVERIFIED ITEMS
 
-1. Temple of Zeus excavated dimensions (stylobate c. 64 × 28 m) — UNVERIFIED; need DAI/Ministry source.
-2. Statue of Zeus height: only estimates (12–13 m); its fate (Constantinople fire) — UNVERIFIED.
-3. Pheidias cup: Greek reading via search summary of CARC; date (third quarter vs later 5th century) and attribution debated.
-4. Vaulted tunnel date: TAP "end of the 3rd c. BC" vs Ephorate "constructed in Roman times" with Hellenistic propylon.
-5. 192.27 m vs 192.28 m (Lee) — rounding; derivation from 600 feet × 0.32045 m not checked in a primary report.
-6. Stadium phases (I–III) and dates — not checked.
-7. Hippodrome: only geophysical indications (2008); dimensions from a medieval text.
-8. Number of treasuries (11 or 12) — UNVERIFIED.
-9. Leonidaion: Pausanias calls Leonidas "a native"; Ministry says Leonidas of Naxos (inscription not seen).
-10. Hellanodikai purple robes — no ancient source found. The "25th Olympiad" nine-judge passage is a textual crux (95th?).
-11. Halteres weights generally; Akmatidas weight 4.629 kg from a Commons caption only; discus weights.
-12. Five-day day-by-day schedule — modern reconstruction, not checked in Miller/Golden.
-13. Milo's full victory dates (540, 516); the Diodorus Sybaris campaign.
-14. Chionis' 52 ft (Africanus) — not opened; Armenian Eusebius says 22 ft.
-15. Phayllos' 55-ft jump epigram — not opened.
-16. Isthmian founding date (582/584) and the celery-vs-pine crown history — UNVERIFIED.
-17. Panathenaic amphora capacity (one metretes) and "one of the prizes from Athens" wording — via search summary of Met labels (Met pages blocked); IG II² 2311 numbers not opened.
-18. Purple, golden-sickle, "boy with both parents alive" cutting the olive — scholia not opened; omit.
-19. Xenophon *Agesilaus* 9.6 — not opened (Perseus 503); Plutarch used instead.
-20. Cynisca base details (find year 1879, inv. 696, Apelleas son of Kallikles) — via CARC search summary; CARC blocked.
-21. Women victors after Belistiche (Zeuxo etc.) — not opened.
-22. Much Wenlock (1850; Coubertin 1890) — snippets only.
-23. Athens 1896 numbers: IOC 241/14/43 (snippet) vs Olympedia 176/13 (opened).
-24. Phelps comparison — journalism only; IOC page not reachable.
-25. 1928/1932 tower flames (no relay) — snippet only.
-26. Greek law on commercial reproduction of antiquities' images — check with publisher.
-27. Pausanias' dates (c. 150s–170s CE) — standard but not checked here.
-28. Isthmian/Nemean "biennial" cycle, Pythian "every four years in year 3 of the Olympiad" — Nemea biennial sourced (Rose); others medium.
-29. Herodes' Nymphaion date: TAP "AD 160"; other books 149–153 — unresolved; and the "ended water shortage" claim (Lucian) — not opened.
-30. Bronze victor plaque (late 4th c. CE) details — not opened.
+1. Temple of Zeus excavated dimensions (stylobate c. 64 × 28 m) — UNVERIFIED; need DAI/Ministry source. **Verifier:** RESOLVED: 27.68 × 64.12 m (Perseus, after Mallwitz/Dinsmoor).
+2. Statue of Zeus height: only estimates (12–13 m); its fate (Constantinople fire) — UNVERIFIED. **Verifier:** PARTLY: "over 12 m" (Ministry); fate not checked — do not print.
+3. Pheidias cup: Greek reading via search summary of CARC; date (third quarter vs later 5th century) and attribution debated. **Verifier:** PARTLY: found 1958 (Cline 2019); vessel type disputed (Ministry: oinochoe).
+4. Vaulted tunnel date: TAP "end of the 3rd c. BC" vs Ephorate "constructed in Roman times" with Hellenistic propylon. **Verifier:** RESOLVED: late 3rd c. BCE, Roman porch (Ministry Odysseus; TAP). The "Ephorate" site was the municipality's.
+5. 192.27 m vs 192.28 m (Lee) — rounding; derivation from 600 feet × 0.32045 m not checked in a primary report. **Verifier:** RESOLVED as rounding: Ministry 192.27 = 600 × 32.04 cm; print "about 192 m".
+6. Stadium phases (I–III) and dates — not checked. **Verifier:** PARTLY: visible Stadium III is 5th c. (Ministry); earlier phases not printed.
+7. Hippodrome: only geophysical indications (2008); dimensions from a medieval text. **Verifier:** OPEN: Ministry says location unknown; Mainz release inconsistent.
+8. Number of treasuries (11 or 12) — UNVERIFIED. **Verifier:** RESOLVED: 12 foundations excavated; Pausanias names 10.
+9. Leonidaion: Pausanias calls Leonidas "a native"; Ministry says Leonidas of Naxos (inscription not seen). **Verifier:** RESOLVED: inscription Leonidas son of Leotas of Naxos (Ministry).
+10. Hellanodikai purple robes — no ancient source found. The "25th Olympiad" nine-judge passage is a textual crux (95th?). **Verifier:** PARTLY: robes CUT; judges crux reported (Frazer note; Spiro 95th).
+11. Halteres weights generally; Akmatidas weight 4.629 kg from a Commons caption only; discus weights. **Verifier:** CUT: no weights printed.
+12. Five-day day-by-day schedule — modern reconstruction, not checked in Miller/Golden. **Verifier:** RESOLVED as reconstruction: Swaddling 1980 p. 53.
+13. Milo's full victory dates (540, 516); the Diodorus Sybaris campaign. **Verifier:** PARTLY: Eusebius 532; 540/516 and Diodorus not printed.
+14. Chionis' 52 ft (Africanus) — not opened; Armenian Eusebius says 22 ft. **Verifier:** OPEN: 22 vs 52 ft — hedge.
+15. Phayllos' 55-ft jump epigram — not opened. **Verifier:** PARTLY: Suda phi 144 for the epigram; Phayllos had no Olympic win (Paus. 10.9.2).
+16. Isthmian founding date (582/584) and the celery-vs-pine crown history — UNVERIFIED. **Verifier:** PARTLY: FHW c. 582 (581); pine then celery, both later.
+17. Panathenaic amphora capacity (one metretes) and "one of the prizes from Athens" wording — via search summary of Met labels (Met pages blocked); IG II² 2311 numbers not opened. **Verifier:** PARTLY: about 39 L via search summaries; IG II² 2311 unreachable.
+18. Purple, golden-sickle, "boy with both parents alive" cutting the olive — scholia not opened; omit. **Verifier:** CUT.
+19. Xenophon *Agesilaus* 9.6 — not opened (Perseus 503); Plutarch used instead. **Verifier:** OPEN: Plutarch used.
+20. Cynisca base details (find year 1879, inv. 696, Apelleas son of Kallikles) — via CARC search summary; CARC blocked. **Verifier:** OPEN: details not printed.
+21. Women victors after Belistiche (Zeuxo etc.) — not opened. **Verifier:** CUT (Zeuxo).
+22. Much Wenlock (1850; Coubertin 1890) — snippets only. **Verifier:** RESOLVED: 22 Oct 1850 (Olympedia).
+23. Athens 1896 numbers: IOC 241/14/43 (snippet) vs Olympedia 176/13 (opened). **Verifier:** PARTLY: Olympedia 176/13/43 opened; IOC unreachable.
+24. Phelps comparison — journalism only; IOC page not reachable. **Verifier:** PARTLY: 13th individual title 2016 (press).
+25. 1928/1932 tower flames (no relay) — snippet only. **Verifier:** CUT.
+26. Greek law on commercial reproduction of antiquities' images — check with publisher. **Verifier:** OPEN: publisher to check.
+27. Pausanias' dates (c. 150s–170s CE) — standard but not checked here. **Verifier:** OPEN (standard, not printed as exact).
+28. Isthmian/Nemean "biennial" cycle, Pythian "every four years in year 3 of the Olympiad" — Nemea biennial sourced (Rose); others medium. **Verifier:** RESOLVED: FHW; Paus. 10.7.4.
+29. Herodes' Nymphaion date: TAP "AD 160"; other books 149–153 — unresolved; and the "ended water shortage" claim (Lucian) — not opened. **Verifier:** RESOLVED: AD 160 (TAP; Ministry); Lucian not opened.
+30. Bronze victor plaque (late 4th c. CE) details — not opened. **Verifier:** OPEN: not printed.
 
 ---
 
 ## BIBLIOGRAPHY (opened this session)
 
 **Primary texts (scans/transcriptions of printed public-domain translations)**
-1. Pausanias, tr. J. G. Frazer, *Pausanias's Description of Greece*, vol. I (1898) — archive.org `pausaniassdescri01pausuoft` (djvu text). Also vol. VI (Indices) `in.ernet.dli.2015.282571` (opened by mistake; index only).
-2. Thucydides, tr. R. Crawley — Project Gutenberg #7142.
+1. Pausanias, tr. J. G. Frazer, *Pausanias's Description of Greece*, vol. I (1898) — archive.org `pausaniassdescri01pausuoft` (djvu text). Also vol. VI (Indices) `in.ernet.dli.2015.282571` (opened by mistake; index only). **Verifier:** RESOLVED: 27.68 × 64.12 m (Perseus, after Mallwitz/Dinsmoor).
+2. Thucydides, tr. R. Crawley — Project Gutenberg #7142. **Verifier:** PARTLY: "over 12 m" (Ministry); fate not checked — do not print.
 3. Herodotus, tr. G. C. Macaulay (1890) — Gutenberg #2456 (vol. 2), #2707 (vol. 1).
 4. Plutarch, *Solon* and *Agesilaus*, tr. B. Perrin (Loeb) — LacusCurtius.
 5. Strabo 8.3.30, tr. H. L. Jones (Loeb 1927) — LacusCurtius.

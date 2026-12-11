@@ -515,6 +515,7 @@ Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δ�
 | c. 485–480 (debated) | Kritios Boy | ~~0.86~~ 1.17 (Perseus) |
 
 ### 3f. Vase shapes chart: see claim 119 (Met CC0 examples). Add **kalathos** (Munich 2416) and **volute krater** (François Vase).
+**Verifier [OK]:** all claim-119 Met objects re-opened via the API (CC0). The kalathos and volute-krater images are not free (Munich/Florence); draw those two shapes as outlines instead.
 
 ---
 
@@ -540,7 +541,7 @@ Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δ�
 
 ## 5. STRIKING DETAILS (for captions and boxes)
 
-- Hermes made the first lyre on the day he was born, from a tortoise and seven sheep-gut strings (h.Herm.; claim 6).
+- **[OK]** Hermes made the first lyre on the day he was born, from a tortoise and seven sheep-gut strings (h.Herm. 47–51; claim 6).
 - **[FIXED]** Archilochus boasts of throwing away his shield to save his life: "I saved myself. What do I care about that shield? Let it go; I'll get another one no worse" (fr. 5, own literal from West's text; claim ~~20~~ 19). Old: "Let the shield go; I'll buy another just as good".
 - **[HEDGE]** A "nothing is unexpected" poem about the sun going dark at noon (fr. 122; claim 15). The speaker is a character (a father), per Aristotle.
 - **[FIXED]** In ~~1897~~ 1898 the editors of the first Sappho papyrus wrote that it was "not very likely that we shall find another poem of Sappho" — dozens followed (claim 53).
@@ -584,6 +585,8 @@ Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δ�
 
 Licences marked **[checked]** were read this session from the Commons API (`prop=imageinfo&iiprop=extmetadata`, LicenseShortName and Artist) or the Met API (`isPublicDomain: true` = Met Open Access CC0). Others are **[licence NOT checked]**: Commons was rate-limiting (HTTP 429) at the end of the session. **Museum restrictions:** Greek state museums (NAM Athens, Acropolis Museum, Delphi, Samos, Paros) — under Greek law commercial reproduction of antiquities in state museums may require permission and a fee from the Ministry of Culture / HOCRED even when the photo is CC-licensed (rule from general knowledge: UNVERIFIED; publisher to confirm). Vatican Museums — photos of their objects are subject to Vatican permission for commercial use (UNVERIFIED; check). Florence (MANN Naples and MAN Florence are Italian state museums: the Italian Cultural Heritage Code requires authorisation for commercial reproduction — UNVERIFIED, check).
 
+**Verifier note on this section:** in the final pass, every Met record was re-opened through the Met Collection API (all CC0), and Commons file pages were read through the REST page endpoint until Commons began refusing requests (HTTP 429). Rows that I could not re-open are tagged [HEDGE] even where the researcher marked them [checked]. Three images are already used elsewhere in the book (#19, #26, #29) and are [CUT]. The Greek, Vatican and Italian museum restrictions remain unverified rules: the publisher must confirm them. **Nudity/explicitness:** kouroi (#1–3, #8, #39–41) are nude male figures, museum-standard. Euthymides side B (#28) shows nude revellers but is not explicit. No item listed here is known to be explicit, but every vase must be eyeballed on all sides.
+
 | # | Shows | File / record | Author | Licence | Notes |
 |---|---|---|---|---|---|
 | 1 | New York Kouros, full figure | Met 32.11.1, primary image DP-23263-005.jpg (Met API object 253370) | The Met | CC0 [checked] | best free kouros **[OK]** Met API re-opened in the final pass (object 253370, isPublicDomain true). Not yet used in the book. Nude male (museum-standard). |
@@ -597,7 +600,7 @@ Licences marked **[checked]** were read this session from the Commons API (`prop
 | 9 | Peplos Kore (marble) | Commons "File:ACMA 679 Kore 1.JPG" | (Commons user; artist field blank) | CC BY-SA 2.5 [checked] | Acropolis Museum **[HEDGE]** Commons REST page re-opened: cc-by-sa-2.5, but the Author field is blank: find the credit before use. Acropolis Museum (Greek state). |
 | 10 | Peplos Kore, painted cast by Gilliéron (Munich cast museum) | Commons "File:Painted plaster cast of Acropolis kore 679 by Emile Gilliéron (Museum für Abgüsse Klassischer Bildwerke München DL 116) 02.jpg" | Mark Landon | CC BY 4.0 [checked] | colour reconstruction (older) **[OK]** Commons REST page re-opened: PD-art-70-3d plus Cc-by-4.0 Mark Landon (photo of a cast). Credit "Mark Landon, CC BY 4.0". |
 | 11 | Peplos Kore, Cambridge cast and Cook's painted reconstruction side by side | Commons "File:Peplos Kore, cast and reconstruction, Cambridge Museum of Classical Archaeology, 154248.jpg" | Zde | CC BY-SA 4.0 [checked] | perfect "white vs painted" pair **[HEDGE]** licence NOT re-confirmed (Commons 429 throughout the final pass); dossier reading CC BY-SA 4.0, Zde. Best "white vs painted" pair: re-check first. |
-| 12 | Gilliéron's 1887 watercolour of kore 679 (paint traces) | Commons "File:Watercolor of Acropolis kore 679 by Émile Gilliéron (ArchEph 1887, pl 9).jpg" | Émile Gilliéron | Public domain [checked] | evidence for paint **[OK]** licence page not re-opened (429), but published 1887; Émile Gilliéron (father) d. 13 Oct 1924 and his son d. 1939 (Wikidata): PD everywhere by age. |
+| 12 | Gilliéron's 1887 watercolour of kore 679 (paint traces) | Commons "File:Watercolor of Acropolis kore 679 by Émile Gilliéron (ArchEph 1887, pl 9).jpg" | Émile Gilliéron | Public domain [checked] | evidence for paint **[OK]** Commons REST page re-opened: PD-art / PD-old-auto-expired, deathyear=1924; published 1887; Émile Gilliéron (father) d. 13 Oct 1924 and his son d. 1939 (Wikidata): PD everywhere by age. |
 | 13 | Brygos Painter kalathos Munich 2416: Alcaeus and Sappho | Commons "File:Brygos Painter ARV 385 228 Alkaios and Sappho - Dionysos and maenad (05).jpg" | ArchaiOptix | CC BY-SA 4.0 [checked] | 3648×5296 px; German state museum, no restriction known **[HEDGE]** licence NOT re-confirmed (429); dossier reading CC BY-SA 4.0, ArchaiOptix. Munich museum page not opened. Side B (Dionysus and maenad) not explicit per the file title; eyeball. |
 | 14 | Warsaw hydria, Sappho with lyre (Sappho Painter, inv. 142333) | search Commons "Sappho hydria Warsaw" / National Museum Warsaw digital collection | — | [licence NOT checked] | claim 121 **[HEDGE]** not checked (no Commons access); the Warsaw National Museum digital collection was not opened. Caption: "one of the earliest pictures labeled with Sappho's name, c. 500 BCE". |
 | 15 | Pompeii "Sappho" fresco (MANN 9084) | Commons "Woman with wax tablets and stylus (so-called Sappho)" — exact title NOT checked | — | likely PD-Art [NOT checked] | **caption must say it is NOT Sappho** **[HEDGE]** not checked. MANN inv. 9084 confirmed (ancientrome.ru, photo Marie-Lan Nguyen, who usually releases PD/CC BY: check). Italian state museum: authorisation rule for commercial reproduction (not verified). Caption must say it is NOT Sappho. |
@@ -630,7 +633,7 @@ Licences marked **[checked]** were read this session from the Commons API (`prop
 | 42 | Bacchylides papyrus (BL Papyrus 733) | British Library Digitised Manuscripts | — | [NOT checked] | **[HEDGE]** not checked; British Library digitised-manuscripts service not opened. Rights to be cleared with the BL. |
 | 43 | Wharton's 1887 title page / Swinburne sapphics | archive.org scan of Wharton 1887 | — | PD (1887) | **[OK]** archive.org scan sapphomemoirtext00sappiala opened; published 1887; Wharton d. 1895: PD. |
 
-**Symposium flag:** before using any kylix or krater by the Brygos Painter, Pedieus Painter, Nikosthenes, etc., check both sides and the tondo: many show sex. The Met CC0 items above were chosen from tags without explicit content, but each must be eyeballed.
+**Symposium flag:** before using any kylix or krater by the Brygos Painter, Pedieus Painter, Nikosthenes, etc., check both sides and the tondo: many show sex. The Met CC0 items above were chosen from tags without explicit content, but each must be eyeballed. **Verifier [OK]**: this flag stands.
 
 ---
 
@@ -732,3 +735,167 @@ Licences marked **[checked]** were read this session from the Commons API (`prop
 40. Oxyrhynchus Papyri project page: http://www.papyrology.ox.ac.uk/POxy/
 
 (Search-engine summaries used for Munich 2301/2307/2416/8729, the Warsaw hydria, the Pompeii fresco, Aristodikos, the Elgin lyre and the Perserschutt excavators are not listed as sources; the claims resting on them are marked medium or UNVERIFIED.)
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1–123) is tagged in place, with a **Verifier** note under it. I also tagged the translations list in the header, the numbers table, the map table, the diagrams, the popular errors, the striking details, the quotable passages, the image wishlist and sections 8–10. I re-opened every source I relied on in this pass. Where a source could not be reached, it is named below, and no claim resting only on such a source is marked [OK].
+
+**Tally.** Numbered claims: **58 OK, 15 FIXED, 47 HEDGE, 3 CUT** (123). Elsewhere:
+- header translations list: 1 OK, 3 FIXED (death years now sourced);
+- numbers table: 25 OK, 8 FIXED, 7 HEDGE, 1 CUT (41 rows; two rows carry an extra HEDGE on interpretation);
+- map rows: 18 OK (every Pleiades ID and coordinate matches);
+- diagrams: 3a OK; 3b OK/HEDGE (kollopes, magas); 3c HEDGE (4-line layout fixed; syllable example unchecked); 3d OK with one fix; 3e FIXED (five heights or dates corrected, one row cut); 3f OK;
+- popular errors: 10 OK, 5 HEDGE;
+- striking details: 7 OK, 4 HEDGE, 3 FIXED;
+- quotations: 6 OK, 5 FIXED, 3 HEDGE, plus 2 added (Q15 Cicero, Q16 Cox);
+- images: 20 OK, 20 HEDGE, 3 CUT (already used elsewhere in the book).
+
+The high HEDGE count reflects the subject: Sappho's biography is mostly ancient guesswork, sculpture heights differ between catalogues, and several key sources were blocked. Most HEDGEs come with safe wording that is ready to print.
+
+**Sources unreachable this session** (anything resting only on these is HEDGE, not OK): British Museum collection pages (403: Elgin lyre and auloi, Penthesilea amphora, Bacchylides papyrus); British Library manuscripts; CARC/Beazley Archive (bot check; Beazley data only via search summaries); Brill and De Gruyter Brill (403/405; the retraction was confirmed through Crossref instead); PHI Greek inscriptions (Cloudflare; the Greek came via published reproductions); AIO (500); OpenEdition/Mazet 2023 (bot check); Smarthistory, World History Encyclopedia, Etymonline (403); Met website pages (429; the Met API worked); Acropolis Museum and NAM per-object pages; Munich Antikensammlungen pages; Bristol research portal; the CHS Hammerstaedt page (not re-opened); Wikimedia Commons from midway through the final pass (HTTP 429 on every endpoint).
+
+### Corrections (before → after → source)
+
+1. **Hermes' lyre lines (claim 6):** "h.Herm. c. 41–51" → reeds, hide, arms, crossbar and seven strings at **47–51** (scooping out 41–42) → Evelyn-White 1914, pp. 366–367 (scan).
+2. **Archilochus fr. 5, line 3 (claim 19, Q5, striking details):** Plutarch's variant αὐτὸς δ᾽ ἐξέφυγον θανάτου τέλος (Augustana) and the free "I'll buy another" → standard text αὐτὸν δ᾽ ἐξεσάωσα· τί μοι μέλει ἀσπὶς ἐκείνη; with a new literal → Edmonds 1931 fr. 6 with apparatus (= West 5).
+3. **Cologne Epode date (claim 22):** "1st/2nd century" → **2nd century CE** → Marcovich offprint p. 1.
+4. **Suda's fathers (claim 26):** "daughter of Scamandronymus or seven others" → list **begins with Simon**, eight names, Scamandronymus last → Suda On Line σ 107.
+5. **Comedy as the source of gossip (claim 29):** Plautus read as Greek comedy → Plautus is **Roman**; the Greek source is Attic comedies of the 4th century BCE → Companion p. 2; Rayor & Lardinois pp. 5–6.
+6. **"About 650 lines survive" (claim 34, numbers table, section 10):** UNVERIFIED → **sourced**: "roughly 10,000 lines, of which only 650 survive" → Rayor & Lardinois, *Sappho* (CUP 2014), p. 7.
+7. **Provenance of the Brothers Poem (claim 58):** "Christie's auction of papyri" → "of **manuscripts**", 28 Nov 2011 → Sampson, BASP 57 (2020) pp. 143–144, 165.
+8. **£12 million (numbers table, striking details):** "Christie's valuation" → **an asking price reported by two prospective buyers**; whether it sold is unknown → Sampson pp. 145–148.
+9. **Sapphic stanza (claim 66, 3c):** short "fifth line" → **fourth** line (3 × 11 syllables + adonic) → Wharton 1908.
+10. **Hdt. 1.31 (claim 73):** "statues of them" → Godley: "**images** of them"; Godley spells Cleobis → Godley 1920 scan pp. 35–37.
+11. **Phrasikleia Greek (claim 90, Q11):** unverified text → σε͂μα Φρασικλείας· κόρε κεκλέσομαι αἰεί, ἀντὶ γάμο παρὰ θεο͂ν τοῦτο λαχο͂σ᾽ ὄνομα → IG I³ 1261 = CEG 24 as reproduced by Sententiae Antiquae (PHI blocked).
+12. **Kroisos (claim 91, Q10, 3e):** c. 530, Smarthistory wording under CC BY-NC-SA → **530–520 BCE**, 1.94 m, "sawn for export", Greek Στῆθι καὶ οἴκτιρον Κροίσου παρὰ σῆμα θανόντος / ὅν ποτ᾽ ἐνὶ προμάχοις ὤλεσε θοῦρος Ἄρης with our own literal → Perseus NM 3851; Friedländer & Hoffleit 1948 p. 86 (CEG 27).
+13. **Aristodikos (claim 94, 3e):** 510–500 → **500–490 BCE** → Perseus NM 3938.
+14. **Euthydikos kore (claim 95, 3e):** upper part "1.24 m" → upper part (Acr. 686) **0.589 m**; row removed from the ruler → Perseus.
+15. **Kritios Boy (claim 96, 3e):** 0.86 m → **1.167 m** (1.24 m as restored); head and date debated → Perseus Acr. 698.
+16. **Ridgway on the Archaic smile (claim 102):** "a carver's solution for curving the mouth round the block" → "may not have been intentional… but simply an effort to make the faces look more natural and pleasant" → Eurozine, 18 Sept 2008.
+17. **Firing (claim 107, 3d):** any reducing stage at 900–950 °C → stage 1 oxidising up to about 850–900 °C; reducing **as the temperature falls**; then reoxidising → Solard et al. 2023.
+18. **Nikandre (numbers table, 3e):** 1.75 m "high" → **about 1.8 m** (MCA 1.75; Perseus 1.90, 640–630) → MCA; Perseus.
+19. **Antenor kore (numbers table, 3e):** 2.51 m → **2.01 m without plinth / 2.155 m with plinth**; print "over 2 m" → Perseus Acr. 681.
+20. **First Sappho papyrus (striking details):** "In 1897 the editors wrote…" → **1898** → P. Oxy. I preface (scan).
+21. **Paton's *Greek Anthology* III (claim 45, Q1):** 1917 → scan reads "First printed **1915**" → archive.org greekanthology03pato.
+22. **Havell verse (claim 40, Q3):** "in Wharton" → in **Havell's own Longinus** (1890), ch. X → Gutenberg #17957.
+23. **Eclipse alternatives (claim 17):** "27 June 660 BCE (total)" → NASA's 27 June eclipse is **661 BCE (−0660) and annular**; real alternative 14 Mar **711 BCE**, total → NASA Five Millennium Canon.
+24. **Death years (header, Q-table):** "not checked" → Edmonds 18 Mar 1958; Godley 27 Jun 1925; Havell 1913; Paton 21 Apr 1921; Sandys 1922; Oldfather 20 Aug 1954; Evelyn-White 9 Sep 1924; Wharton 1895; Jebb 1905; Cox 9 Apr 1942 → Wikidata (SPARQL).
+25. **Fr. 2 striking detail:** cited claim 44 → claim **43**, reworded with "much of one poem" (also quoted by Hermogenes and Athenaeus) → Augustana header; Rayor & Lardinois p. 8.
+26. **Sensitive topics 9.3 and 9.5:** "a long poem about a seduction" and "has been accused of / denies" → **no description** of the Cologne Epode beyond "a long new poem was published in 1974", and **no named individual** → the brief.
+
+### Cuts
+
+- Claim 13 (Elgin auloi details: BM page unreachable); claim 14 (tortoise-shell lyre finds at Bassae/Argos: no source); claim 64 (allegations against a named living person: barred by the brief).
+- Numbers-table row "220+ vases from the Cuccumella" (Mazet unreachable).
+- Ruler-timeline row for the Euthydikos kore (wrong height; a fragment).
+- Images #19, #26, #29 (already used in the book).
+- Wording cuts inside claims: "learn it and die" (the Solon/Sappho anecdote in its punchy form); "Book 9 = wedding songs" as fact; the "27 June 660 BCE total eclipse"; the Smarthistory Kroisos translation (licence); MCA's 0.86 m for the Kritios Boy; "the first known artistic trash talk"; "valued at £12 million"; Ridgway's supposed "carver's solution".
+
+### Residual risks the writers must hedge
+
+1. **Sappho's life:** apart from Herodotus on Charaxus, everything (parents, husband, daughter, exile, death) comes from later sources and the comic tradition. Use "ancient writers said…". The Suda's dates are a guess.
+2. **The papyri scandal:** name no individuals; give no price; do not say "forgery". The poem is generally thought genuine (Companion pp. 6–7; Brill retraction notice: "no evidence… not authentic"). The papyrus's location and owner are unknown.
+3. **Fr. 122 eclipse:** "probably 6 April 648 BCE"; the speaker is a character (a father, per Aristotle), not necessarily Archilochus.
+4. **Thermopylae epitaph:** "traditionally credited to Simonides". Herodotus names Simonides only for Megistias' epitaph. Cicero credits him with the Spartan one. Coordinate with Ch. 22.
+5. **Sculpture numbers:** heights differ by catalogue (with or without plinth). Use rounded figures from the safe list. Cleobis and Biton: "probably". The Kritios Boy's head and date are debated. Lady of Auxerre: "probably made in Crete".
+6. **François Vase counts:** "more than 200 figures and over 100 inscriptions". Do not print 121 or 131.
+7. **Earliest images of Sappho:** the Warsaw hydria is "one of the earliest pictures labeled with her name". The Pompeii fresco is not Sappho.
+8. **Translations:** Edmonds is US-only public domain (UK/EU from 2029). The Oldfather 1933 Loeb is PD outside the US since 2025; its US renewal is unchecked. All the others are PD everywhere. Archilochus, the inscriptions, fr. 16 and the Kroisos and Phrasikleia epigrams use our own literals.
+9. **Image rights:** 20 image entries remain unconfirmed because Commons blocked the final pass (items 5, 11, 13 and the searches for 14–17, 25, 27, 28, 30, 38–42). Two CC files lack an author field (#6, #9). Rules for Greek state museums, the Vatican and Italian state museums are unverified: the publisher must confirm. BM images are non-commercial only. Free fallbacks: Met 32.11.1 kouros, Met 07.306 kore, Met 17.230.14 Exekias, and the Met vases in claim 119.
+10. **Explicit material:** say nothing about the Cologne Epode beyond its 1974 publication. Eyeball every symposium vase on all sides; Euthymides side B shows nude revellers.
+11. **"Lesbian"/"sapphic":** dates of the word history are from Merriam-Webster (the noun's first use is 1732); Etymonline only via search. Keep the history general.
+
+### Consistency with other dossiers
+
+- **Ch. 15** (research/15-hoplites-tyrants-lawgivers.md, claim 57) recommends Babbitt's Plutarch verse version of the shield poem, which follows Plutarch's variant line 3 ("from the clutches of Death"). If both chapters quote it, either use one version or note that ancient sources quote the line in two forms. This chapter uses West's text in its own literal.
+- **Ch. 14** cites Hdt. 2.135 (Charaxus at Naucratis) as UNVERIFIED; it is verified here (Godley 1920 p. 439).
+- **Names:** use "Cleobis and Biton" (WRITING.md familiar-English rule; Godley's spelling). No spread yet prints Kleobis. The opener already names this chapter "Sappho's Lyre".
+- **Images already used:** cover-exekias-dionysus-cup; c08-bronze-lyre-player (Met 08.258.5); met-herakles-apollo-tripod-amphora (Met 63.11.6).
+
+### Verified coordinates (Pleiades JSON, reprPoint, rounded)
+
+| Place (book form) | Pleiades ID | Lat | Lon |
+|---|---|---|---|
+| Lesbos (island) | 550696 | 39.18 | 26.24 |
+| Mytilene | 550763 | 39.11 | 26.55 |
+| Eresos | 550533 | 39.13 | 25.94 |
+| Paros (island) | 599868 | 37.06 | 25.20 |
+| Paros (town) | 599867 | 37.09 | 25.15 |
+| Naxos (town) | 599821 | 37.10 | 25.38 |
+| Apollonas quarry, Naxos | 599508 | 37.18 | 25.55 |
+| Thebes | 541138 | 38.32 | 23.32 |
+| Athens | 579885 | 37.97 | 23.72 |
+| Corinth | 570182 | 37.91 | 22.88 |
+| Delphi | 540726 | 38.48 | 22.50 |
+| Samos (town) | 599925 | 37.69 | 26.94 |
+| Samos (island) | 599926 | 37.73 | 26.84 |
+| Sounion (cape) | 580108 | 37.65 | 24.03 |
+| Anavyssos (Pleiades: Anaphlystos) | 579866 | 37.74 | 23.95 |
+| Merenda (Pleiades: Myrrinous) | 580030 | 37.87 | 23.97 |
+| Vulci | 413393 | 42.42 | 11.63 |
+| Chiusi (Clusium) | 413096 | 43.02 | 11.95 |
+
+Teos, Ceos, Sparta, Oxyrhynchus, Agrigento and Delos: not checked; look them up before use.
+
+### Safe-to-print summary (final wording; BCE/CE, American spelling)
+
+**Sappho**
+1. Sappho lived in Mytilene on the island of Lesbos around 600 BCE. A later encyclopedia, the Suda, dates her to 612–609 BCE; some ancient writers said she was born at Eresos.
+2. Ancient scholars collected her songs into about nine books, roughly 10,000 lines. Only about 650 lines survive.
+3. Only one song, the Hymn to Aphrodite (28 lines), has come down whole, because the critic Dionysius of Halicarnassus quoted all of it in the 1st century BCE.
+4. A Sapphic stanza has three long lines of eleven syllables and a short fourth line of five.
+5. Herodotus names her brother Charaxus, who bought the freedom of an enslaved courtesan in Egypt and "was bitterly attacked by Sappho in one of her poems" (tr. Godley).
+6. The story that she leapt from a cliff for love of a ferryman named Phaon is a later legend; nothing in her poems mentions it.
+7. There is no good evidence that Sappho ran a school for girls; that idea was invented by 19th-century scholars.
+8. Many of Sappho's songs speak of her love and desire for women. She also wrote wedding songs and hymns to the gods. The modern words "lesbian" (from her island, Lesbos) and "sapphic" (from her name) come from her fame, but the ancient Greeks did not sort people into such categories.
+9. An ancient epigram, said to be by Plato, calls her the tenth Muse: "Some say the Muses are nine, but how carelessly! Look at the tenth, Sappho from Lesbos" (tr. Paton).
+10. Fragment 16 (own literal): "Some say an army of horsemen, some of foot-soldiers, some of ships, is the most beautiful thing on the black earth; but I say it is whatever one loves."
+11. The Roman poet Catullus turned one of her poems (fr. 31) into Latin.
+12. Her words survive in three ways: quotations by later writers, papyrus scraps dug up in Egypt from the 1890s onward, and a broken piece of pottery on which much of one poem was copied.
+13. In 1898 the editors of the first Sappho papyrus from Oxyrhynchus wrote, "It is not very likely that we shall find another poem of Sappho." Many more have been found since.
+14. A papyrus published in 2004 made her poem on old age (the Tithonus poem) nearly complete.
+15. In 2014 a new poem about her brothers was announced. The stories first told about where the papyrus came from turned out to be untrue, and where it really came from is still unknown. Most experts think the poem itself is genuine, but nobody knows who owns the papyrus or where it is now.
+16. A one-line caption for the Pompeii fresco: "A young woman from Pompeii, often wrongly called Sappho."
+17. An Athenian water jar in Warsaw (about 500 BCE) shows Sappho playing a lyre, with her name written beside her: one of the earliest pictures labeled with her name.
+
+**Archilochus, Alcaeus, Pindar and others**
+18. Archilochus of Paros (7th century BCE), shield poem (own literal from West's text): "Some Saian is delighting in my shield, a blameless weapon, which I left beside a bush, not willingly; but I saved myself. What do I care about that shield? Let it go; I'll get another one no worse."
+19. Plutarch tells that the Spartans drove Archilochus out of their city because of this poem.
+20. One poem by Archilochus describes the sun going dark at midday, probably the total eclipse of 6 April 648 BCE. The speaker may be a character in the poem, not the poet himself.
+21. A long new poem by Archilochus was published in 1974.
+22. In early Greek, "elegy" meant a kind of meter, not a sad poem.
+23. The aulos was not a flute but a reed instrument, more like an oboe, often played as a pair of pipes.
+24. In a Homeric Hymn, the baby god Hermes makes the first lyre from a tortoise shell, ox hide, two arms, a crossbar and seven strings of sheep gut.
+25. Pindar of Thebes wrote songs for victors at the games. Forty-five survive, including "Creatures of a day… Man is but a dream of a shadow" (tr. Sandys).
+26. Poems by Bacchylides reached the British Museum from Egypt in 1896 in about 200 scraps and were published in 1897.
+27. Hipparchus, son of the Athenian tyrant Peisistratus, sent a fifty-oared warship to fetch the poet Anacreon (as a dialogue attributed to Plato tells it).
+28. "Go tell the Spartans, thou that passest by, / That here obedient to their words we lie" (tr. Godley). The epitaph for the Spartans at Thermopylae is traditionally credited to the poet Simonides.
+
+**Sculpture**
+29. Nikandre of Naxos dedicated a nearly life-size marble statue of a woman to Artemis on Delos in the mid-600s BCE, with her name carved on it.
+30. The Lady of Auxerre, a limestone statuette about 65 cm tall from about 640 BCE, was probably made in Crete and is now in the Louvre.
+31. The New York kouros (about 590–580 BCE) is 1.95 m tall and belongs to the Metropolitan Museum.
+32. The Sounion kouros (about 600 BCE) is about 3 m tall; the Samos kouros (about 570 BCE) is nearly 5 m, almost three times a person's height.
+33. Two larger-than-life marble youths at Delphi (about 580 BCE) probably show Cleobis and Biton, the brothers who pulled their mother's cart 45 stades (about 8 km) to Hera's temple (Herodotus 1.31).
+34. Phrasikleia's statue (about 550–540 BCE, 1.76 m) was found in 1972 at Merenda in Attica. Its base reads (own literal): "Tomb of Phrasikleia. I shall be called maiden forever, having received this name from the gods instead of marriage." The sculptor signed it: Aristion of Paros.
+35. The Kroisos kouros (530–520 BCE, 1.94 m) marked a soldier's grave. Its base reads (own literal): "Stand and mourn beside the grave-marker of dead Kroisos, whom raging Ares destroyed as he fought in the front line." In modern times it was dug up illegally and sawn into pieces for export.
+36. Greek statues were painted. The Peplos Kore (about 530 BCE, about 1.2 m) still shows traces of color.
+37. The kore by Antenor (about 530–520 BCE) is over 2 m tall; its base probably records a gift by Nearchos the potter.
+38. Aristodikos (about 500 BCE, 1.95 m) is one of the last kouroi.
+39. The Kritios Boy (about 1.17 m, around 480 BCE) rests his weight on one leg, a new, relaxed pose.
+40. Nobody knows what the "Archaic smile" meant; it appears even on statues of the dead.
+41. The historian Diodorus tells that two Samian sculptors made the halves of one statue in different cities and the halves fitted perfectly, using an Egyptian system that divided the body into 21¼ parts.
+
+**Vases**
+42. Black-figure painting began in Corinth around 700 BCE and in Athens about 80 years later. Red-figure was invented in Athens around 525 BCE.
+43. In black-figure, details were scratched into the paint before firing.
+44. Pots were fired in three stages: with air, up to about 850–900 °C, turning everything red; without air, so everything turned black; and with air again, so the clay turned red while the sealed gloss stayed black.
+45. The François Vase (about 570 BCE), found near Chiusi in 1844–45, has more than 200 figures and over 100 inscriptions. In 1900 a museum guard smashed it into 638 pieces; it was put back together.
+46. On Exekias' amphora in the Vatican (540–530 BCE, 61 cm tall), Achilles and Ajax bend over a game, and the words "four" and "three" are written beside their mouths.
+47. The painter Euthymides wrote "as never Euphronios" beside his figures (about 510 BCE), one of the earliest artist's boasts we know.
+48. Etruscan nobles bought Athenian vases and buried them in their tombs; in the 1800s collectors dug them up in huge numbers, especially at Vulci.
+49. On a tall vase by the Brygos Painter (about 470 BCE), now in Munich, Alcaeus and Sappho appear together, with their names written beside them.
+
+**Do not print:** "650 lines" without "about"; "valued at £12 million"; the name of any person connected with the Brothers Poem papyrus, or any allegation or arrest; any description or quotation of the Cologne Epode; "the only complete poem" without the fr. 1 wording above; "27 June 660 BCE total eclipse"; "Simonides wrote 'Go tell the Spartans'" as fact; "121 inscriptions" or "131 inscriptions"; the Kritios Boy at 0.86 m; the Euthydikos kore at 1.24 m; the Antenor kore at 2.51 m; the Smarthistory Kroisos translation; Edmonds' translations in a UK/EU edition before 2029; "the Pompeii portrait of Sappho"; "the first artistic trash talk"; "Sappho's school"; "the earliest image of Sappho"; any image already used elsewhere in the book (#19, #26, #29).

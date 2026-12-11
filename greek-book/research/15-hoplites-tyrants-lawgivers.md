@@ -384,77 +384,81 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 "Firm" = fixed by an inscription, archaeology, or a reliable chain of 5th-century evidence. "Traditional" = from later chronographers; quote as "about" or "traditionally".
 
-| Event | Date (BCE) | Status | Basis |
-|---|---|---|---|
-| Argos panoply buried with a warrior | late 8th c., c. 720 | firm (archaeology, ± a generation) | Courbin 1957 |
-| Pheidon of Argos | 8th or 7th c. | hopeless | Paus. 6.22.2 vs Hdt 6.127 |
-| Chigi vase painted | c. 650–640 | firm (style dating) | Villa Giulia 22679 |
-| Cypselus seizes Corinth | c. 657 | traditional | later chronographers (Hdt 5.92 gives only reign lengths) |
-| Orthagorid tyranny at Sicyon begins | c. 650? | traditional | Arist. Pol. 1315b (100 years) |
-| Cylon's attempt | c. 632 (an Olympic year) | traditional | Thuc 1.126; Kenyon's note |
-| Draco's laws | 621/0 | traditional (archon Aristaichmus) | Ath. Pol. 4.1 |
-| Solon's archonship | 594/3 | traditional, widely accepted; some argue later (c. 570s) | Ath. Pol. 5; Diog. Laert. 1.62 |
-| Peisistratos' first coup | 561/0 | traditional | Ath. Pol. 14.1 |
-| Battle of Pallene, third rule begins | 546 | fairly firm | Ath. Pol. 15; Hdt 1.62 |
-| Polycrates' rule on Samos | c. 535–522 | fairly firm (end linked to Persian chronology) | Hdt 3.39, 3.120–125 |
-| Eupalinos tunnel | c. 530 (± 10) | archaeology + Herodotus | Kienast; Hdt 3.60 |
-| Death of Peisistratos | 528/7 | fairly firm | Ath. Pol. 17.1 |
-| Cleisthenes archon under the tyrants | 525/4 | firm (inscription) | IG I³ 1031 archon list |
-| Hipparchus murdered (Panathenaia) | 514 | firm | Thuc 6.54–59; Ath. Pol. 18 |
-| Hippias expelled by Sparta | 511/10 | firm | Ath. Pol. 19.6; Hdt 5.64–65 |
-| Cleisthenes' reforms | 508/7 | firm | Ath. Pol. 21.1 |
-| Salamis decree (hoplite equipment at own cost) | c. 510–500 | firm (inscription, date approx.) | IG I³ 1 |
-| Miltiades' helmet dedicated at Olympia | c. 490 | firm-ish (letter forms, and Marathon link is an inference) | SEG 14.351 |
-| First ostracism (Hipparchus son of Charmus) | 488/7 | firm | Ath. Pol. 22.4 |
-| Kritios and Nesiotes' tyrannicide group set up | 477/6 | fairly firm (one ancient source) | Parian Marble |
-| Pylos shield captured | 425 | firm | Thuc 4.38; inscription |
-| Draco's homicide law re-inscribed | 409/8 | firm (inscription) | IG I³ 104 |
-| Gortyn code inscribed | c. 450 | approximate (letter forms) | Gagarin |
+| Event | Date (BCE) | Status | Basis | Verifier |
+|---|---|---|---|---|
+| Argos panoply buried with a warrior | late 8th c., c. 720 | firm (archaeology, ± a generation) | Courbin 1957 | [OK] Courbin: 'fin du VIIIe siècle'. Print 'late 700s BCE (about 720)'. |
+| Pheidon of Argos | 8th or 7th c. | hopeless | Paus. 6.22.2 vs Hdt 6.127 | [OK] Frazer 6.22.2 (8th Olympiad) vs Godley 6.127 (wooer's father, c. 575) checked. Print 'dates unknown, perhaps 600s'. |
+| Chigi vase painted | c. 650–640 | firm (style dating) | Villa Giulia 22679 | [OK] D'Acunto '650-640'. Style dating: 'about 650–640'. Ch. 13 item 7 'c. 650' agrees. |
+| Cypselus seizes Corinth | c. 657 | traditional | later chronographers (Hdt 5.92 gives only reign lengths) | [HEDGE] Godley's note gives 655; others 657. Print 'about 655 BCE (traditional)'. |
+| Orthagorid tyranny at Sicyon begins | c. 650? | traditional | Arist. Pol. 1315b (100 years) | [HEDGE] Ellis (Gutenberg #6762) says only that it 'continued longer than any other' and omits the 'hundred years' of the Greek; the Greek figure was not checked in a printed edition. Print 'about 650s BCE (traditional)'. |
+| Cylon's attempt | c. 632 (an Olympic year) | traditional | Thuc 1.126; Kenyon's note | [HEDGE] Crawley 1.126 confirms the Olympic-festival setting but no year. Print 'about 630 BCE'. |
+| Draco's laws | 621/0 | traditional (archon Aristaichmus) | Ath. Pol. 4.1 | [OK] Kenyon 1895 (scan): 'in the archonship of Aristaichmus'. Traditional; Ch. 13 item 12 agrees. |
+| Solon's archonship | 594/3 | traditional, widely accepted; some argue later (c. 570s) | Ath. Pol. 5; Diog. Laert. 1.62 | [HEDGE] Kenyon's note: 'traditional date … 594 b.c.'. **Ch. 13 item 13 labels this 'firm (archon year)'**: a label conflict, not a date conflict. Both chapters should print '594 BCE'; Ch. 15 adds 'traditional date' only if it mentions the debate. Diog. Laert. not re-opened. |
+| Peisistratus' first coup | 561/0 | traditional | Ath. Pol. 14.1 | [OK] Kenyon 1895: archon Comeas, note '560 B.C.'. Ch. 13 item 17 calls it 'firm-ish': compatible. |
+| Battle of Pallene, third rule begins | 546 | fairly firm | Ath. Pol. 15; Hdt 1.62 | [HEDGE] The figure comes from Ath. Pol.'s year counts, which Kenyon's own note says do not add up. Print 'about 546 BCE'. |
+| Polycrates' rule on Samos | c. 535–522 | fairly firm (end linked to Persian chronology) | Hdt 3.39, 3.120–125 | [HEDGE] Godley 3.39, 3.120–125 checked; no years given. Print 'about 535–522 BCE'. |
+| Eupalinos tunnel | c. 530 (± 10) | archaeology + Herodotus | Kienast; Hdt 3.60 | [FIXED] Was 'c. 530 (± 10)'. Now 'probably c. 550–530, dug over 8–15 years' (Apostol; Tokmakidis; Kienast not opened; see claim 133). |
+| Death of Peisistratus | 528/7 | fairly firm | Ath. Pol. 17.1 | [OK] Kenyon 1895 17.1, archon Philoneos; note '527 B.C.'. Ch. 13 item 22 '528/7 firm-ish' agrees. |
+| Cleisthenes archon under the tyrants | 525/4 | firm (inscription) | IG I³ 1031 archon list | [OK] IG I³ 1031: Hippias, [Kl]eisthen[es], [M]iltiades (524/3). The name is heavily restored: 'firm' for the year, 'probable' for the name. |
+| Hipparchus murdered (Panathenaia) | 514 | firm | Thuc 6.54–59; Ath. Pol. 18 | [OK] Counted back from 511/10: Crawley 6.59 'Hippias, after reigning three years longer'; Kenyon 1895 19.1 'About three years after the death of Hipparchus' he began fortifying Munychia. Print '514 BCE'. |
+| Hippias expelled by Sparta | 511/10 | firm | Ath. Pol. 19.6; Hdt 5.64–65 | [OK] Kenyon's note: 'established independently as the year 511-10 b.c.'. Ch. 13 item 23 agrees. |
+| Cleisthenes' reforms | 508/7 | firm | Ath. Pol. 21.1 | [OK] Kenyon 21.1, archonship of Isagoras (note '508 B.C.'). Ch. 13 item 24 agrees. |
+| Salamis decree (hoplite equipment at own cost) | c. 510–500 | firm (inscription, date approx.) | IG I³ 1 | [FIXED] Was 'c. 510–500'. Now 'c. 508–500?' (AIO's date, with its question mark). |
+| Miltiades' helmet dedicated at Olympia | c. 490 | firm-ish (letter forms; the Marathon link is an inference) | SEG 14.351 | [OK] Livius 'circa 490 BCE'; the Koronaios Commons description says '500–490 B.C.'. Print 'about 490 BCE'. |
+| First ostracism (Hipparchus son of Charmus) | 488/7 | firm | Ath. Pol. 22.4 | [OK] Kenyon 1895 22.3–4: 'two years after this victory [Marathon] … the first person ostracised was … Hipparchus son of Charmus, of the deme of Collytus'. |
+| Kritios and Nesiotes' tyrannicide group set up | 477/6 | fairly firm (one ancient source) | Parian Marble | [HEDGE] Parian Marble ep. 54 seen only through secondary citations. Print 'in 477/6 BCE' with no stronger claim. |
+| Pylos shield captured | 425 | firm | Thuc 4.38; inscription | [OK] Crawley 4.38; Agora 425/4. |
+| Draco's homicide law re-inscribed | 409/8 | firm (inscription) | IG I³ 104 | [OK] AIO (IG I³ 104, archon Diokles 409/8). |
+| Gortyn code inscribed | c. 450 | approximate (letter forms) | Gagarin | [HEDGE] Gagarin not re-opened; Commons title says 'early 5th c.'. Print 'about 450 BCE or a little earlier'. |
+
+**Dates-table verifier note.** 'Traditional' rows can be printed with 'about' or 'traditionally'. 'Firm' rows from 528/7 on rest on Ath. Pol.'s archon-dated chain, which Kenyon's own notes take as secure (511/10, 508/7). Every date checked against Ch. 13 §12: the only difference is the 'firm' label on 594/3 (see that row).
 
 ---
 
 ## 2. Numbers table
 
-| Quantity | Value | Confidence | Source (claim no.) |
-|---|---|---|---|
-| Aspis diameter | c. 80–100 cm, typically c. 90 cm | high | 4–5 |
-| Aspis weight (reconstructions) | 3.2–9 kg; most estimates 6–7 kg | medium | 7 |
-| Bronze facing thickness | c. 0.25–0.5 mm | medium | 5 |
-| Pylos shield (Agora B 262) | oval, preserved width 0.97 m | high | 9–10 |
-| Spartans captured at Sphacteria | 292 of 420 (c. 120 Spartiates) | high | 11 |
-| Corinthian helmet weight | c. 2 kg early; 1–1.5 kg later | medium | 14 |
-| Cleveland helmet 2024.63 | 23.5 × 19.5 × 27 cm | high | 12–13 |
-| Bronze bell cuirass | up to c. 4.5 kg | medium | 17–18 |
-| Linen corslet (reconstruction) | c. 3.5–4 kg | medium | 19–22 |
-| Greaves | 450–1,100 g each; pair c. 1.4–1.6 kg | medium | 23 |
-| Spear | haft c. 2–2.5 m (up to 3 m claimed), c. 1.5 kg; head 20–35 cm | medium | 24–26 |
-| Whole panoply (modern) | c. 13–25 kg (Krentz 13–21; Schwartz 15–30) | medium | 29–30 |
-| Old textbook figure | "70 lb" (≈32 kg) — from a 19th-c. German 72 Pfund misread | high (as error) | 28 |
-| Hoplite class share of citizens | perhaps 15 % or so (van Wees) to a third (others) | low–medium | 33–34 |
-| Chigi olpe height | 26 cm | high | 35 |
-| Phalanx depth | usually 8; Thebans 25 at Delium | high | 44 |
-| Battle deaths (Krentz 1985) | losers c. 14 %, winners c. 5 % | high (as Krentz's figures) | 50–51 |
-| Draco's homicide court | 51 *ephetai* | high | 81 |
-| Solon's classes | 500 / 300 / 200 measures + thetes | high (text) | 89 |
-| Peisistratos' tax | a tenth (Ath. Pol.) or a twentieth (Thuc.) | high (conflict is real) | 97 |
-| Peisistratid rule | 33 years from first coup; 19 in power (Ath. Pol.); tyranny ended 49 years after 561/0 | high (text) | 95, 109 |
-| Families expelled by Cleomenes | 700 | high (text) | 113 |
-| Cleisthenes' tribes / trittyes / Council | 10 / 30 / 500 | high | 114 |
-| Demes | c. 139–140 | `UNVERIFIED` this session | 115 |
-| Known ostracisms | under 20; 9 certain (Kagan 1961) | medium | 120 |
-| Gortyn code | 12 columns; c. 9 m long × 1.72 m high | high | 123 |
-| Gortyn rape fines | 100 staters (free) / 10 / double for a slave | high | 125 |
-| Eupalinos tunnel | 1,036 m; c. 1.8 × 1.8 m; up to c. 180 m below summit | high | 127 |
-| Tunnel meeting error | c. 60 cm vertical at junction; small horizontal offset | medium | 129 |
-| Pipe trench depth | c. 3–3.5 m (north) to 8.5–9 m (south) | medium | 130 |
-| Digging time | c. 8–15 years | low–medium | 132 |
-| Polycrates' fleet | 100 penteconters, 1,000 archers | high (text; Herodotus' figure) | 72 |
+| Quantity | Value | Confidence | Source (claim no.) | Verifier |
+|---|---|---|---|---|
+| Aspis diameter | c. 80–100 cm, typically c. 90 cm | high | 4–5 | [HEDGE] Devereaux 'roughly 90cm'; Pylos shield 0.97 m wide (oval). Print 'about 90 cm'. Confidence: medium. |
+| Aspis weight (reconstructions) | 3.2–9 kg; most estimates 6–7 kg | medium | 7 | [OK] Krentz 3.2–6.8 (via Manning); Devereaux 6–7, up to 9, lowest c. 3.5. |
+| Bronze facing thickness | c. 0.25–0.5 mm | medium | 5 | [OK] Devereaux 2025; Krentz table note (0.5 mm). |
+| Pylos shield (Agora B 262) | oval, preserved width 0.97 m | high | 9–10 | [OK] Agora record. |
+| Spartans captured at Sphacteria | 292 of 420 (c. 120 Spartiates) | high | 11 | [OK] Crawley 4.38: 'three hundred all but eight'. |
+| Corinthian helmet weight | c. 2 kg early; 1–1.5 kg later | medium | 14 | [HEDGE] Devereaux only ('close to 2kg'); Krentz 1.2 kg. No museum weight found. |
+| Cleveland helmet 2024.63 | 23.5 × 19.5 × 27 cm | high | 12–13 | [OK] Cleveland API. |
+| Bronze bell cuirass | up to c. 4.5 kg | medium | 17–18 | [OK] Devereaux 3.5–4.5 kg; Krentz body armor 3.6–6.8 kg (any type). Print 'about 3.5–4.5 kg'. |
+| Linen corslet (reconstruction) | c. 3.5–4 kg | medium | 19–22 | [HEDGE] Devereaux's figure; Aldrete figures not opened. |
+| Greaves | 450–1,100 g each; pair c. 1.4–1.6 kg | medium | 23 | [FIXED] Pair 'c. 1.3–1.6 kg' (Krentz 1.3; Devereaux c. 1.5). |
+| Spear | haft c. 2–2.5 m (up to 3 m claimed), c. 1.5 kg; head 20–35 cm | medium | 24–26 | [HEDGE] No printed source opened for length. Print 'about 2–2.5 m (some say up to 3 m)'; weight c. 1.5 kg (Krentz, Devereaux). |
+| Whole panoply (modern) | c. 13–25 kg (Krentz 13–21; Schwartz 15–30) | medium | 29–30 | [OK] Krentz 13–21 (via Manning); Devereaux 13–23, 'forced' 15–25; Schwartz 15–30 (via Devereaux). Print 'about 15–25 kg'. |
+| Old textbook figure | "70 lb" (≈32 kg) — from a 19th-c. German 72 Pfund misread | high (as error) | 28 | [FIXED] Not a 'misread': Delbrück took over Rüstow & Köchly's 72 Pfund (1852), c. 36 kg; English writers rounded to c. 70 lb (32–33 kg). |
+| Hoplite class share of citizens | perhaps 15 % or so (van Wees) to a third (others) | low–medium | 33–34 | [HEDGE] Van Wees 'no more than 15 % or so of the total population' (via Sears); the 'third' estimate not traced to a named scholar this session. Print 'a minority: perhaps one man in seven, perhaps one in three'. |
+| Chigi olpe height | 26 cm | high | 35 | [OK] D'Acunto. |
+| Phalanx depth | usually 8; Thebans 25 at Delium | high | 44 | [OK] Crawley 5.68, 4.93–94, 6.67. |
+| Battle deaths (Krentz 1985) | losers c. 14 %, winners c. 5 % | high (as Krentz's figures) | 50–51 | [OK] Krentz 1985: 17 battles, 472–371 BCE. Classical, not Archaic: say so. |
+| Draco's homicide court | 51 *ephetai* | high | 81 | [OK] AIO, IG I³ 104. |
+| Solon's classes | 500 / 300 / 200 measures + thetes | high (text) | 89 | [OK] Kenyon 1895 7.4; Perrin *Solon* 18. |
+| Peisistratus' tax | a tenth (Ath. Pol.) or a twentieth (Thuc.) | high (conflict is real) | 97 | [OK] Kenyon 16.4; Crawley 6.54.5. |
+| Peisistratid rule | 33 years from first coup; 19 in power (Ath. Pol.); tyranny ended 49 years after 561/0 | high (text) | 95, 109 | [OK] Kenyon 17.1 and 19.6 ('about seventeen years … nine and forty years'). |
+| Families expelled by Cleomenes | 700 | high (text) | 113 | [OK] Kenyon 20.3. |
+| Cleisthenes' tribes / trittyes / Council | 10 / 30 / 500 | high | 114 | [OK] Kenyon 21.2–4. |
+| Demes | c. 139–140 | `UNVERIFIED` this session | 115 | [HEDGE] 139 (Traill 1975) via search summaries only. Print 'about 140'. |
+| Known ostracisms | under 20; 9 certain (Kagan 1961) | medium | 120 | [OK] Kagan 1961 (a 1961 count). |
+| Gortyn code | 12 columns; c. 9 m long × 1.72 m high | high | 123 | [OK] Roby 1886. |
+| Gortyn rape fines | 100 staters (free) / 10 / double for a slave | high | 125 | [HEDGE] Not re-opened (claim 125). Do not print figures. |
+| Eupalinos tunnel | 1,036 m; c. 1.8 × 1.8 m; up to c. 180 m below summit | high | 127 | [HEDGE] 1,036 m (both); 1.8 × 1.8 m (Tokmakidis) vs 2 × 2 m (Apostol); 180 m (Tokmakidis). Print '1,036 m long, about 1.8–2 m high and wide'. |
+| Tunnel meeting error | c. 60 cm vertical at junction; small horizontal offset | medium | 129 | [OK] Apostol: floor drops 60 cm at the junction. Horizontal: Tokmakidis gives 15 m along and 8.2 m across from the ideal point (not a 'small' offset of the tunnels, but of the meeting point). |
+| Pipe trench depth | c. 3–3.5 m (north) to 8.5–9 m (south) | medium | 130 | [OK] Tokmakidis 3.5–8.5 m; Apostol c. 3 m to more than 9 m. Print 'about 3 to 9 m'. |
+| Digging time | c. 8–15 years | low–medium | 132 | [OK] Apostol 8–15 years; Tokmakidis c. 10. The 5,000 m³ figure that once sat in claim 132 is **cut**. |
+| Polycrates' fleet | 100 penteconters, 1,000 archers | high (text; Herodotus' figure) | 72 | [OK] Godley 3.39. |
 
 ---
 
 ## 3. Map and diagram data
 
 ### 3a. Map points (Pleiades; lat, long to 2 decimals)
+
+**Verifier [OK] (whole table):** all 26 Pleiades records re-fetched (JSON in the verifier's scratch folder); every ID and coordinate below matches the Pleiades representative point to 2 decimals. Pleiades titles differ in places (e.g. Sardis is 'Sardis/Hyde?'); the book's familiar names are fine. Use Pallene 580051 (38.02, 23.85) for the battle, not the modern town.
 
 | Place | Pleiades ID | Lat | Long | Why on the map |
 |---|---|---|---|---|
@@ -487,34 +491,40 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ### 3b. Hoplite cutaway — two periods, do not mix
 
+**Verifier [FIXED] (whole section, rewritten).** Each element is now marked **[attested]** (a surviving object or an image of the period shows it) or **[reconstructed]** (a modern estimate or inference). Weights and sizes are always reconstructed: no hoplite was ever weighed. Label the artwork 'Reconstruction'. The original researcher's wording is kept where it was right; changes are listed in the Verification log.
+
 **Hoplite c. 650 BCE (the Chigi-vase generation)**
-- Helmet: early Corinthian (raised from one sheet of bronze, nose-guard, cheek-pieces, no separate ear openings; holes along edges for a lining); tall crest on a stilt-like holder. Alternative for the late 8th c.: Argos "Kegelhelm" (conical, crest holder). Weight c. 1.5–2 kg.
-- Body: bronze bell cuirass (front and back plates, flared at the waist like a bell), like Argos — worn over a tunic. Up to c. 4.5 kg.
-- Legs: bronze greaves, sprung on (no straps), shaped to the calf.
-- Shield: aspis c. 90 cm, deeply dished, wooden core, bronze rim (some fully faced); left forearm through the central armband (*porpax*), left hand gripping the cord/handle near the rim (*antilabe*). Bold blazon (Chigi: gorgon, bird, lion, bull).
-- Weapons: on the Chigi vase, TWO spears each, with throwing loops (ankyle) — at least one probably thrown. No sword visible there, though swords exist.
-- Formation hint: Chigi shows lines in step with a piper (aulos player).
+- Helmet: early Corinthian, beaten from one sheet of bronze, with nose-guard and cheek-pieces, and no ear openings **[attested:** Met 20.51.2, 650–600 BCE; Olympia dedications; Corinthian helmets with tall crests on the Chigi vase (D'Acunto 'ad alto lophos')**]**. Tall crest on a stilt-like holder **[attested:** Chigi vase**]**. Weight c. 1.5–2 kg **[reconstructed:** Devereaux 2025**]**. Lining **[reconstructed]**. Do NOT use Cleveland 1926.54 (perhaps modern) as a model.
+- Alternative for the late 700s: the Argos helmet, 'an early bronze helmet with a tall crest-holder' **[attested:** Argos grave, Courbin 1957**]**. Do not call it a 'Kegelhelm' (type not confirmed for this find).
+- Body: bronze bell cuirass, front and back plates flared at the waist, over a tunic **[attested:** Argos, late 8th c.**]**; weight c. 3.5–4.5 kg **[reconstructed]**. Whether most men c. 650 wore one: **[reconstructed]**; show the man on the Chigi vase as the painter does, and do not claim all wore bronze.
+- Legs: bronze greaves shaped to the calf **[attested:** Chigi vase shows a man fastening his left greave**]**; 'sprung on, no straps' **[reconstructed:** standard view, not checked in a printed source**]**.
+- Shield: aspis, deeply dished, wooden core, bronze rim or thin facing **[attested:** surviving shields (Bomarzo, Olympia), Chigi blazons**]**; about 90 cm across, 6–7 kg **[reconstructed]**; armband (*porpax*) at the centre, handgrip (*antilabe*) at the rim **[attested** in vase paintings; described here from Devereaux**]**. Blazons on the Chigi vase include a gorgon, a bird, a lion and a bull **[attested]**.
+- Weapons: TWO spears each, one short and one long, both with throwing loops **[attested:** Chigi vase, D'Acunto**]**, so probably at least one was thrown **[reconstructed]**. No sword visible on the Chigi vase, though swords exist **[attested]**.
+- Formation hint: lines advancing in step to a piper (aulos player) **[attested:** Chigi vase**]**.
 
 **Hoplite c. 480 BCE (Marathon/Thermopylae generation)**
-- Helmet: later Corinthian (more shaped, lighter, 1–1.5 kg) or the open-faced Chalcidian/Attic types; crests lower or transverse for officers.
-- Body: tube-and-yoke corslet (linen and/or leather, sometimes with scales) with shoulder-yoke tied down at front and flaps (*pteruges*) at the hips. Rich men might still wear bronze ("muscle" cuirass).
-- Legs: greaves (fewer thigh/arm guards than in the 6th c.).
-- Shield: same aspis, ~90 cm.
-- Weapons: single thrusting spear c. 2–2.5 m with leaf-shaped iron head and bronze butt-spike (*sauroter*); short straight sword (*xiphos*) or curved chopper (*kopis*) on a baldric.
-- Total load c. 15–25 kg, NOT 30+.
+- Helmet: later Corinthian **[attested:** Miltiades' helmet, c. 490**]** or open-faced Chalcidian types **[attested:** Met 04.27.3, 2003.407.2**]**; 1–1.5 kg **[reconstructed]**. Crests lower or side-to-side for officers **[reconstructed:** not checked this session; omit unless an artist's source is given**]**.
+- Body: tube-and-yoke corslet with shoulder-pieces tied down at the front and flaps (*pteruges*) at the hips **[attested:** Aristion stele, c. 510; vase paintings**]**; made of linen and/or leather **[reconstructed:** no example survives (Aldrete)**]**, c. 3.5–4 kg **[reconstructed]**. Rich men might still wear bronze **[attested** in art; specific examples not checked**]**.
+- Legs: greaves **[attested:** Met 06.1076, 5th c., 41.6 cm long**]**.
+- Shield: the same aspis, about 90 cm **[attested** shape; size reconstructed**]**.
+- Weapons: one thrusting spear about 2–2.5 m long **[reconstructed:** no printed source opened; 'some say up to 3 m'**]** with an iron leaf-shaped head and a bronze butt-spike (*sauroter*) **[attested:** surviving heads and butts (Devereaux)**]**; a short straight sword (*xiphos*) or curved chopper (*kopis*) **[attested** in art and finds**]**, c. 0.5–0.7 kg **[reconstructed]**.
+- Total load: about 15–25 kg, NOT 30+ **[reconstructed]**.
 - Caution: the Argos panoply is a single, rich, early find; avoid showing every hoplite in bronze from head to toe.
 
 ### 3c. Phalanx diagram
-- Rows (files) eight deep, normally (Thuc 5.68.3); front about one metre per man (shield c. 90 cm) — `UNVERIFIED` exact spacing; modern estimates c. 0.9–1.8 m per man depending on "close" or "open" order.
-- Each man's shield covers his own left side and part of the right side of the man to his left; so each man leans toward his right-hand neighbour's shield. Result: the whole line drifts to the right (Thuc 5.71). Show arrows.
-- Right wing = place of honour (generals, best troops, Spartans at Plataea/Mantinea).
-- Light-armed troops (Tyrtaeus fr. 11) on the flanks or behind; show a few stone-throwers.
-- Two views: (a) revisionist — looser order, spear duels, men moving in and out; (b) orthodox — tight pushing (*othismos*), rear ranks shoving. Label it "Historians still argue which picture is right".
+**Verifier [HEDGE] (section):** depth and drift checked in Crawley; spacing not checked; show both views, labelled.
+- Files usually eight deep (Thuc. 5.68.3, 'generally ranged eight deep'); Thebans 25 deep at Delium (4.93). Front space per man: `UNVERIFIED`; modern estimates c. 0.9–1.8 m depending on 'close' or 'open' order. Draw about one metre and label it 'approx.'.
+- Each man's shield covers his own left side and partly the man on his left; each man edges toward his right-hand neighbor's shield, so the whole line drifts right (Thuc. 5.71, checked in Crawley). Show arrows.
+- Right wing = place of honor (generals, best troops).
+- Light-armed troops beside the hoplites (Tyrtaeus fr. 11; Banks 1853: 'crouching under your shields … make them fall with huge stones'). Show a few stone-throwers.
+- Two views: (a) looser order, men moving in and out (van Wees, Krentz); (b) tight pushing (*othismos*), rear ranks shoving (Hanson; Schwartz). Label: 'Historians still argue which picture is right'.
 
 ### 3d. Eupalinos tunnel plan and section
-- Plan: north entrance (near spring side) and south entrance (city side), 1,036 m apart along the line; south branch nearly straight; north branch with a deliberate bend (zigzag) in its last part before the junction; junction roughly in the middle-north (show ~2/3 from the south entrance per Apostol — `UNVERIFIED` exact proportion; check Apostol fig. 3 or Kienast plan).
-- Section: mountain profile, peak c. 225 m asl (`UNVERIFIED`; Tokmakidis gives 180 m above the tunnel at c. 55.8 m asl, so summit c. 235 m), level tunnel c. 1.8 × 1.8 m at c. 55–56 m asl, pipe trench below sloping from c. 3 m deep (north) to c. 8.5–9 m deep (south), with vertical shafts linking trench to tunnel; feeder aqueduct (c. 850 m) from the spring to the north entrance; city conduit beyond the south entrance.
-- Inset: cross-section of the tunnel (1.8 m square) with the trench and clay pipe (c. 25 cm diameter; `UNVERIFIED`).
+**Verifier [HEDGE] (section): the whole diagram must be labelled 'Reconstruction, after Kienast 1995 and Tokmakidis'.** Give ranges, not single numbers.
+- Plan: north and south entrances; 1,036 m of tunnel; south branch nearly straight; north branch zigzags before a sharp turn to the junction (Apostol). Where the teams met: `UNVERIFIED`; Kienast's plan (not opened) must be used. Do not draw '2/3' without it.
+- Section: mountain (Kastro/Ampelos); the tunnel lies up to about 180 m below the summit, level at about +55.8 m (Tokmakidis). Summit height: `UNVERIFIED` (180 + 55.8 implies c. 235 m; check a map before labelling); tunnel about 1.8–2 m high and wide; channel below it sloping from about 3 m deep (north) to about 9 m (south), with vertical shafts linking it to the tunnel; feeder conduit about 850–870 m from the spring; city conduit c. 520 m beyond the south end (Tokmakidis).
+- Meeting point inset: roof raised over the north tunnel's last 27 m and floor lowered over the south tunnel's last 25 m (Tokmakidis); floor drop of 60 cm at the junction (Apostol).
+- Clay-pipe diameter (c. 25 cm): `UNVERIFIED`, omit the figure.
 
 ---
 
