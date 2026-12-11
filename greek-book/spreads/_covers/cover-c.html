@@ -17,22 +17,21 @@
 <svg class="art" viewBox="0 0 216 280" aria-hidden="true">
   <defs>
     <!-- black-figure dolphin, facing right, ~42 mm long; incised belly line in clay colour -->
-    <g id="dolphin">
+    <g id="cc-dolphin">
       <path fill="#1B1714" d="M40,0 L34.5,-1.4 C32.5,-3.6 29,-5.2 24,-5.6 L16.5,-10.5 C17.2,-8 17.3,-6.6 16.6,-5.4 C11,-4.6 6.5,-3 3.6,-1.6 L-1.8,-6.2 C-0.8,-3.4 -0.4,-1.2 0.8,0 C-0.4,1.2 -0.8,3.4 -1.8,6.2 L3.6,1.8 C9,3.6 16,4.6 21.5,4.5 L20.5,9 L25.5,4.2 C29.5,3.6 32.8,2.4 34.5,1.1 Z"/>
       <path fill="none" stroke="#BF5A2E" stroke-width=".35" stroke-linecap="round" d="M6,1 C14,2.6 24,2.8 33,0.6"/>
       <circle cx="31.6" cy="-1.9" r=".55" fill="#BF5A2E"/>
     </g>
-    <path id="wave" fill="#1B1714" d="M0,10 C6,10 10.5,7.2 13.5,3.2 C16,0 20.6,-1 23.4,1.2 C25.6,3 25.2,6.4 22.4,6.6 C20.4,6.8 19.8,4.6 21.2,3.8 C18.6,3.6 17,6.4 18.4,8.6 C19.4,10 21.4,10.6 24,10.6 L24,14 L0,14 Z"/>
-    <clipPath id="sailclip"><path d="M61,75.6 Q105,70.4 151,75.6 L149,127 C139,123 124,131 105,127.5 C88,124.5 75,131 63,126.5 Z"/></clipPath>
+    <path id="cc-wave" fill="#1B1714" d="M0,10 C6,10 10.5,7.2 13.5,3.2 C16,0 20.6,-1 23.4,1.2 C25.6,3 25.2,6.4 22.4,6.6 C20.4,6.8 19.8,4.6 21.2,3.8 C18.6,3.6 17,6.4 18.4,8.6 C19.4,10 21.4,10.6 24,10.6 L24,14 L0,14 Z"/>
+    <pattern id="cc-tongues" x="12" y="13.6" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0.9,0 h4.2 v3.6 a2.1,2.1 0 0 1 -4.2,0 z" fill="#1B1714"/></pattern>
+    <clipPath id="cc-sailclip"><path d="M61,75.6 Q105,70.4 151,75.6 L149,127 C139,123 124,131 105,127.5 C88,124.5 75,131 63,126.5 Z"/></clipPath>
   </defs>
 
   <!-- the reserved panel (clay) on the black body of the vase -->
   <rect x="12" y="12" width="192" height="200" fill="#BF5A2E"/>
   <!-- tongue frieze at the top of the panel -->
   <rect x="12" y="12" width="192" height="1.6" fill="#1B1714"/>
-  <g fill="#1B1714">
-    <path id="tongue" d="M13.4,13.6 h4.2 v3.6 a2.1,2.1 0 0 1 -4.2,0 z"/>
-  </g>
+  <rect x="12" y="13.6" width="192" height="6" fill="url(#cc-tongues)"/>
 
   <!-- rigging behind the sail -->
   <g stroke="#1B1714" stroke-width=".45" fill="none" stroke-linecap="round">
@@ -44,7 +43,7 @@
   <rect x="101.6" y="63.4" width="8" height="2" rx=".6" fill="#1B1714"/>
   <!-- the sail: added white, with brails -->
   <path d="M61,75.6 Q105,70.4 151,75.6 L149,127 C139,123 124,131 105,127.5 C88,124.5 75,131 63,126.5 Z" fill="#F2E7CF"/>
-  <g clip-path="url(#sailclip)" stroke="#1B1714" stroke-width=".42" fill="none">
+  <g clip-path="url(#cc-sailclip)" stroke="#1B1714" stroke-width=".42" fill="none">
     <path d="M67,70 V132 M74,70 V132 M81,70 V132 M88,70 V132 M95,70 V132 M115,70 V132 M122,70 V132 M129,70 V132 M136,70 V132 M143,70 V132"/>
     <path d="M60,96 Q105,92 152,96" stroke-width=".3" opacity=".55"/>
   </g>
@@ -98,14 +97,14 @@
   <circle cx="166.5" cy="159.5" r="1.15" fill="#1B1714"/>
 
   <!-- dolphins -->
-  <use href="#dolphin" transform="translate(30 197) rotate(-10) scale(.82)"/>
-  <use href="#dolphin" transform="translate(88 200) rotate(5) scale(.82)"/>
-  <use href="#dolphin" transform="translate(146 195) rotate(-12) scale(.82)"/>
+  <use href="#cc-dolphin" transform="translate(30 197) rotate(-10) scale(.82)"/>
+  <use href="#cc-dolphin" transform="translate(88 200) rotate(5) scale(.82)"/>
+  <use href="#cc-dolphin" transform="translate(146 195) rotate(-12) scale(.82)"/>
 
   <!-- breaking waves along the foot of the panel: the black body below is the sea -->
   <g transform="translate(0 201)">
-    <use href="#wave" x="12"/><use href="#wave" x="36"/><use href="#wave" x="60"/><use href="#wave" x="84"/>
-    <use href="#wave" x="108"/><use href="#wave" x="132"/><use href="#wave" x="156"/><use href="#wave" x="180"/>
+    <use href="#cc-wave" x="12"/><use href="#cc-wave" x="36"/><use href="#cc-wave" x="60"/><use href="#cc-wave" x="84"/>
+    <use href="#cc-wave" x="108"/><use href="#cc-wave" x="132"/><use href="#cc-wave" x="156"/><use href="#cc-wave" x="180"/>
   </g>
 </svg>
   <div class="title">

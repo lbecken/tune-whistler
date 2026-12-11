@@ -10,9 +10,11 @@ node tools/map.mjs --all --png                 # rebuild every maps/*.json
 #   --debug    draw label collision boxes in red
 ```
 
-The tool prints the SVG size, the projection, the Natural Earth detail level and km per mm, and warns about labels that overlap another label or symbol. Fix them with `pos`, `dx`/`dy` or by moving region and sea labels. A finished map should give no warnings.
+The tool prints the SVG size, the projection, the Natural Earth detail level and km per mm, and the relief zoom and tile count. It warns about labels that overlap another label or symbol, route legs that cross land (`atSea`), and anything that could not be moved out of the gutter. Fix them with `pos`, `dx`/`dy` or by moving region and sea labels. A finished map should give no warnings.
 
-**Data.** Natural Earth (public domain) GeoJSON is downloaded on first use into `tools/cache/` (gitignored): land, minor islands, lakes, and rivers and lake centrelines, at 10m, 50m and 110m. The detail level is chosen automatically from the scale: below 8 km per mm the map uses 10m plus `ne_10m_minor_islands`, so Delos, Ithaca and Salamis are drawn. Otherwise it uses 50m. Insets use 110m when they are small enough. Geometry is clipped to the frame, simplified with Douglas–Peucker at about 0.22 pt (`simplify`), and written to 0.1 pt as relative path commands, so each map is about 60–80 KB. Reservoirs (modern dams) are left out of the lakes.
+**Data.** Natural Earth (public domain) GeoJSON is downloaded on first use into `tools/cache/` (gitignored): land, minor islands, lakes, and rivers and lake centrelines, at 10m, 50m and 110m. The detail level is chosen automatically from the scale: below 8 km per mm the map uses 10m plus `ne_10m_minor_islands`, so Delos, Ithaca and Salamis are drawn. Otherwise it uses 50m. Insets use 110m when they are small enough. Geometry is clipped to the frame, simplified with Douglas–Peucker at about 0.22 pt (`simplify`), and written to 0.1 pt as relative path commands, so the vector part of each map is about 60–80 KB. Reservoirs (modern dams) are left out of the lakes.
+
+**Relief data.** The shaded relief comes from the *Terrain Tiles* open dataset on AWS (Mapzen/Tilezen "terrarium" PNG tiles, `s3.amazonaws.com/elevation-tiles-prod`). The tiles are cached in `tools/cache/terrarium/` and the finished rasters in `tools/cache/relief/`, keyed by a hash of the spec, so rebuilds work offline. Attribution, which belongs in the book's credits: *Shaded relief from Terrain Tiles (AWS Open Data / Mapzen), incorporating SRTM and GMTED2010 elevation data courtesy of the U.S. Geological Survey, ETOPO1 courtesy of NOAA, and EU-DEM produced using Copernicus data and information funded by the European Union.* The relief is embedded in the SVG as base64 JPEG data URIs (no external files), at about 160–265 KB per map. With relief, the SVGs are 220–360 KB.
 
 **Units.** One SVG user unit is one point at the nominal size. The root element has `width="400mm" height="210mm"` and a `viewBox` in points. Place the SVG at its nominal width, for example `width:400mm`, and a label set at 7 pt prints at 7 pt. It also scales to fit any container. Map text is between 6.5 and 9 pt; only the cartouche title is larger.
 
@@ -37,14 +39,38 @@ The tool prints the SVG size, the projection, the Natural Earth detail level and
     "lakes": true, "minorIslands": true, "frame": true,
     "coast": "halo",                 // "halo" (light water along coasts) | "lines" (engraved water lines) | "none"
     "rivers": false,                 // true, or { "names": [...], "maxRank": 6, "detail": "10m" }
+    "relief": false,                 // true, or an options object (see Shaded relief)
     "graticule": false               // true or a step in degrees
   },
+  "gutter": { "at": "center", "width_mm": 24 },   // optional spread fold, see Gutter
   "labels":  [ … ], "routes": [ … ], "areas": [ … ], "markers": [ … ], "coast": [ … ],
   "legend":  { … } | false, "scalebar": { … } | false, "cartouche": { … }, "inset": { … }
 }
 ```
 
 **Projection defaults.** Near the equator (within 15°) the default is Mercator. Regional maps use a Lambert conformal conic. Maps wider than 25° of longitude or taller than 18° of latitude (the whole Mediterranean, Persia, Alexander's empire) use an Albers equal-area conic. Standard parallels sit at one sixth and five sixths of the bbox height, and the map is rotated to the bbox's central meridian. The other types are `mercator`, `transverseMercator`, `azimuthalEqualArea`, `conicEquidistant`, `equirectangular`, `naturalEarth`, `robinson`, `miller` and `orthographic`.
+
+### Shaded relief
+`layers.relief: true` adds a hillshade under the vector land. The elevation tiles are reprojected pixel by pixel into the map projection, shaded with a Horn gradient, and lit from several directions: mainly from the northwest, with softer fill from the west, north and southwest, at 45° altitude. The result is coloured toward warm brown shadows and cream highlights, with a slight tint on high ground, and clipped to land. The coastline is stroked on top. By default a gentle depth tint is also drawn over the sea: paler on the shelf, a little darker in deep water.
+
+Options, all optional:
+`{ "dpi": 200, "zoom": auto, "maxTiles": 360, "exaggeration": auto, "shadow": 0.62, "highlight": 0.55, "tint": 0.3, "blur": 1, "quality": 72, "sea": true, "seaDpi": 72, "shadowColor", "highlightColor", "highColor", "seaShallow", "seaDeep" }`.
+- `exaggeration` is chosen from the scale: about 6.5 for Greece and 11 for Alexander’s empire (capped at 14).
+- `sea: false` drops the depth tint.
+- Lower `dpi` or `quality` if a map's raster grows beyond about 600 KB.
+
+Over relief, land halos become paler and thinner so that the hills show through.
+
+### Gutter
+A map that runs across a two-page spread sets `"gutter": { "at": "center", "width_mm": 24 }`. `at` may also be an x position in mm from the left edge, and `gutter: true` means the centre with a 20 mm width.
+
+Labels, badges and markers, the legend, the cartouche, the scale bar and the inset all keep clear of that vertical band. Coastlines, relief, areas and route lines still cross it.
+- A placed label is penalised in the gutter and then slid sideways out of it.
+- Furniture is shifted out of it.
+- Anything that cannot be moved, such as a symbol at a fixed coordinate or a path label, is reported as `… in the gutter` / `could not be moved clear of the gutter`.
+- `--debug` shows the band in red.
+
+If a city falls in the fold, move the map with `projection.offset` (mm) or `zoom`, as `alexander.json` does.
 
 ### labels
 `{ "text", "lon", "lat", "kind", … }`. Use `\n` in `text` for line breaks.
@@ -76,7 +102,7 @@ Options:
 - `symbol` sets the symbol: a symbol name or `"none"`.
 - `badge` replaces the symbol with a numbered disc. A `battle` badge is crimson, and `badgeColor` sets another colour.
 - `halo` sets the halo: `"land"`, `"sea"`, `"paper"` or `false`. By default it follows whether the label sits on land or sea.
-- `leader: true` draws a hairline from the symbol to the label.
+- `leader: true` draws a hairline from the symbol to the label. When there is no symbol, it draws from the point itself. For small islands, combine it with `pos` and a large `gap` to set the name out in the sea (Ithaca in `greek-world.json`).
 - `priority` changes the placement order.
 - `allowOverlap` silences the overlap warning.
 
@@ -91,22 +117,25 @@ The line is smoothed with a Catmull–Rom spline (`tension`, default 0.5). Set `
 - `arrowSize` sets the arrowhead size.
 - `casing: false` removes the pale underline.
 - `label: { "text", "at": 0–1, "side": "above"|"below", "offset" }` sets text along the route.
+- `opacity` lightens a secondary strand, such as the Odyssey's blown-back leg (0.6, dotted, no casing).
+- `atSea: true` checks the smoothed line against the land polygons and warns `route N crosses land near …`. The check ignores the 6 pt around each stop. Add `via` points until the map builds cleanly.
 
 ### areas
 `{ "coords": [[lon,lat], …], "color", "opacity", "hatch", "legend", … }` tints a territory.
 
 - The polygon's winding is fixed automatically.
-- The tint is clipped to land unless you set `"clip": "none"`.
+- The tint is clipped to land (`clipToLand`, default true) unless you set `"clip": "none"` or `"clipToLand": false`.
+- `edge` sets the boundary: `"line"` (default dashed line), `"band"` (a soft inner colour band, `band` mm wide, default 7, fading inward), `"both"` (band plus a fine dashed edge) or `"none"`. The band is clipped to the area, so it never bleeds outward.
 - `hatch: true` or an angle in degrees hatches the area instead of filling it.
 - The dashed border can be changed with `stroke`, `dash` and `strokeWidth`, or removed with `"stroke": false`.
-- `smooth: true` rounds hand-drawn outlines.
+- `smooth: true`, or a Catmull–Rom tension such as `0.5`, rounds hand-drawn outlines. 80–120 points with `smooth: 0.5` gives a credible historical boundary.
 - The `legend` text adds a swatch to the key.
 
 ### markers
 `{ "type": "badge"|"star"|"swords"|"ship"|"dot"|"ring"|"triangle", "lon", "lat", "n", "color", "dx", "dy" }` draws a symbol with no label.
 
 ### legend, scalebar, cartouche, inset
-`position` is a keyword (`top-left`, `top-right`, `bottom-left`, `bottom-right`, `top` or `bottom`) or `[x, y]` in mm for the top-left corner. Labels are kept clear of all four boxes.
+The cartouche, key and scale bar share one border: a paper panel with a 0.8 pt rule and an inner hairline 2.2 pt inside it. `position` is a keyword (`top-left`, `top-right`, `bottom-left`, `bottom-right`, `top` or `bottom`) or `[x, y]` in mm for the top-left corner. Labels are kept clear of all four boxes.
 
 - **legend**: `{ title (default "Key"; null for none), items, note, width (mm), size, noteSize }`.
   - Without `items`, the key lists the routes and areas that have a `legend` text, then every symbol the map uses.
