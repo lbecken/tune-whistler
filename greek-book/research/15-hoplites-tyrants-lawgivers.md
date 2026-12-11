@@ -405,7 +405,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 - **Hippocleides "cares nought for that!"** — danced on his head on a table and lost a bride (Hdt 6.129). (70.)
 - **Polycrates' ring**: thrown into the sea, found in a fish (Hdt 3.40–43). (73.)
 - **Phye**: a tall woman dressed as Athena rode a chariot into Athens to bring Peisistratos back (Hdt 1.60). (96.)
-- **The Chigi painter's slip**: on one figure group the painter drew nine shields but ten heads; elsewhere four shields and ten legs (D'Acunto). (39.)
+- **The Chigi painter's slip**: on one figure group the painter drew nine shields but ten heads; in the front line four shields and four heads but ten legs (D'Acunto). (39.)
 - **The Tax-free Farm**: Peisistratos met a farmer on Hymettus who said a tenth went to Peisistratos — and freed him from tax (Ath. Pol. 16.6). (98.)
 - **Disarming trick**: Peisistratos held an assembly, spoke softly so the crowd moved close, while his men locked up their weapons (Ath. Pol. 15.4). (99.)
 - **Pylos shield**: bronze letters punched on it — "The Athenians from the Lacedaimonians at Pylos"; found in a well in 1936. (9–10.)
@@ -453,3 +453,118 @@ Format: **claim** — source (URL + locus) — confidence — note.
 **Q9. Herodotus 6.129, Godley vol. III:** "Hippocleides cares nought for that!" — claim 70.
 
 **Q10. Herodotus 5.78, Godley vol. III:** after the Athenians were freed of tyrants, "it is not in one way only but everywhere that equality is a good thing" (paraphrase; exact Godley wording `UNVERIFIED` this session — check the scan p. 87 before printing). Good spread-ending line.
+
+---
+
+## 8. Connections
+
+### EPIC / Odyssey threads (only where real)
+- **Homeric armour vs hoplite armour.** Homer's heroes carry body-covering shields (Ajax's "like a tower") and two spears, ride chariots to battle and fight duels; the Chigi vase still shows two spears and chariots in a lower frieze. Good link back to Ch. 6/7: the epics were taking final shape just as hoplite gear appeared, and scholars argue whether Homer's battles reflect massed fighting (van Wees reads the *Iliad* as showing mass combat with *promachoi*). — Medium; keep to "the poems mix old and new".
+- **Odysseus and the tyrant ideal (careful).** Odysseus is a *basileus*, not a tyrant; no direct link. Avoid inventing one.
+- **Peisistratos, Homer and the Panathenaia:** the tradition that the Peisistratids fixed the order of Homeric recitation at the Panathenaia (claim 103) links straight to the bards chapter (Ch. 6). Hedge.
+- **Archilochus' shield poem** is an anti-Homeric joke: in epic, losing your armour is shame; Archilochus doesn't care. Nice "voice of a real person" moment.
+
+### Meanwhile elsewhere (dates BCE)
+- c. 650–600: Assyria at its height and collapse (Nineveh falls 612).
+- c. 625–585: Lydian kings (Alyattes) and first electrum coins in Lydia/Ionia.
+- 597/586: Babylon takes Jerusalem; the Exile (contemporary with Solon).
+- c. 560–546: Croesus of Lydia (Hdt 1); falls to Cyrus 546 — the same year as Pallene.
+- 539: Cyrus takes Babylon.
+- 509: traditional founding of the Roman Republic, two years after Hippias' expulsion and one before Cleisthenes (traditional date; neat coincidence worth a hedge).
+- c. 551–479: Confucius (traditional dates).
+
+### Cross-references inside the book
+- Ch. 6 (bards and alphabet): written law needs writing; Peisistratid Homer.
+- Ch. 13/14 (colonies, if so planned): Zaleucus and Charondas in the west; Archilochus on Thasos.
+- Ch. 16 Sparta: Tyrtaeus, "with your shield or on it", Spartan role in expelling Hippias, Cleomenes.
+- Ch. 21 Marathon: Miltiades' helmet; hoplite equipment c. 490; Hippias returns with the Persians in 490.
+- Ch. 26 democracy: Cleisthenes' tribes and demes, ostracism and the ostraka, the tyrannicide statues as democratic symbols.
+- Ch. 18/30 (art/architecture if planned): Heraion of Samos, Olympieion begun by the Peisistratids (finished by Hadrian, c. 131 CE).
+
+---
+
+## 9. Sensitive topics
+
+1. **Debt-slavery.** Before Solon, poor Athenians who borrowed "on the security of their persons" could be enslaved and even sold abroad (Ath. Pol. 2, 6; Solon's poem Q5). Tell it plainly: "If you could not pay, you and your family could be sold as slaves." Solon banned loans on the person; he did not abolish slavery itself — chattel slaves (mostly foreigners) remained, and Athenian prosperity relied on them. Avoid suggesting Solon was an abolitionist.
+2. **Slavery in the Gortyn code.** The fines show slaves and free people valued differently; rape is among the offences, with fines graded by the status of the victim and attacker. For a 15-year-old: "The law punished crimes, including sexual assault, with fines that depended on whether the victim and the attacker were free or slaves — the law protected status, not equality." No more detail needed.
+3. **Battle violence.** Tyrtaeus fr. 10 describes an old man dying "with his privities all bloody in his hands". It is genuine and powerful about why the young should fight in front, but if quoted, cut at "breathing forth his stout soul in the dust" or summarize ("a horrible wound"). Krentz's casualty figures make the point without gore.
+4. **Polycrates' death.** Herodotus says Oroetes killed him "in a manner not fit to be told" and crucified the body (3.125). Say "killed by a Persian governor" — enough.
+5. **Torture of Aristogeiton.** Ath. Pol. 18 and later tradition say he was tortured before death. Mention in a phrase at most.
+6. **The tyrannicides' relationship.** Thucydides 6.54 says the plot sprang from "a love affair": Aristogeiton, a middle-aged citizen, was the lover of the young and beautiful Harmodius; Hipparchus tried to win Harmodius, was refused, and took revenge by insulting Harmodius' sister (she was invited to carry a basket in a procession and then sent away as "unworthy"). Per PLAN guidance (pederasty "noted briefly and factually as an unequal practice"), suggested wording:
+   > "Aristogeiton was the older lover of the young Harmodius — a kind of relationship between an adult man and a teenage youth that upper-class Athenians accepted, though it was unequal by nature. When Harmodius turned down the advances of Hipparchus, the tyrant's brother took revenge by publicly humiliating Harmodius' sister."
+   Do not sensationalize; do not erase (Thucydides makes it the cause).
+7. **Cylon's supporters killed at the altars** (Thuc 1.126) — sacrilege theme; fine to tell briefly, it explains the "curse of the Alcmaeonids" used later.
+8. **Infant/child references:** Cypselus as a baby hidden in a chest from would-be killers (Hdt 5.92) — a folktale; fine.
+9. **"Tyrant" and modern dictators.** Avoid casual comparisons with 20th-century dictators; explain the original neutral sense instead.
+
+---
+
+## 10. Open questions and UNVERIFIED items
+
+- Bomarzo shield inventory number (Vatican 12328?) and whether the Gary Todd Commons photo shows it — `UNVERIFIED` (claim 6).
+- Miltiades' helmet Olympia inventory (B 2600?) — `UNVERIFIED` (16).
+- Spear haft length 2.5–3 m: from Devereaux's blog; a printed source (e.g. Snodgrass, *Arms and Armour of the Greeks*) not opened (24).
+- Hoplite share of citizen body (15 % vs a third) — scholarly estimates, low confidence (33–34).
+- Traditional tyrant dates (Cypselus 657, etc.) are chronographers' constructions (65).
+- Draco's 621/0 and Solon's 594/3 are traditional; some scholars date Solon's reforms later (86).
+- Number of demes 139/140 (115); *isonomia* loci in Herodotus (117).
+- "With your shield or on it" locus in Plutarch's *Moralia* (58).
+- Arrian's account of the statue return (110).
+- "First public portrait statues of real people" (110).
+- Kienast's early start date for the tunnel — read through Apostol, not in Kienast directly (133).
+- Exact proportion of the tunnel where the teams met (3d).
+- Gortyn code "longest Greek inscription" (123).
+- Aegina's first coins c. 550 (137).
+- Hdt 5.78 exact Godley wording (Q10).
+- Edmonds OCR: re-proof every quoted word against the page image.
+- **Open scholarly questions to present as open:** how a phalanx actually fought; whether hoplites caused political change; whether the Draconian constitution existed (no); when ostracism was introduced; how Eupalinos kept direction.
+
+---
+
+## 11. Bibliography (sources opened this session)
+
+**Primary texts (printed PD scans unless noted)**
+1. Aristotle, *On the Constitution of Athens*, tr. F. G. Kenyon, 2nd ed., London 1895 (archive.org `aristotleonathen00aris`); 1912 reprint (`aristotleonathen00arisuoft`); Project Gutenberg #26095 (revised version, compared only).
+2. Aristotle, *Politics*, tr. W. Ellis (Gutenberg #6762).
+3. Aristotle, *Rhetoric* (Archilochus/Charon locus) — via Edmonds' testimonia.
+4. Herodotus, tr. A. D. Godley, Loeb 1920–22, vols I–III (DLI scans `in.ernet.dli.2015.30896`, `.69769`, `.69771`) and Perseus (Greek, and to compare modernized English).
+5. Thucydides, tr. R. Crawley (1874; Gutenberg #7142).
+6. Plutarch, *Lives* vol. I (Solon), tr. B. Perrin, Loeb 1914 (archive.org `plutarchs-lives-in-11-volumes.-vol.-1-loeb-46`).
+7. J. M. Edmonds, *Elegy and Iambus*, Loeb 1931, vols I–II (archive.org DLI scans; `in.ernet.dli.2015.12687` vol. II).
+8. Strabo, tr. H. L. Jones (LacusCurtius), books 6 and 8.
+9. Pausanias, tr. W. H. S. Jones (Theoi), book 1 and 6.
+10. Diogenes Laertius 1.62 (Perseus/Hicks) — Solon's Olympiad.
+11. Cicero, *De Oratore* 3.137; [Plato], *Hipparchus* 228b (Perseus).
+12. IG I³ 104 (Draco), AIO translation; telota.bbaw.de IG digital edition (CC BY 4.0) for IG I³ 104, 948, 1031.
+13. Salamis decree IG I³ 1 — AIO 1672.
+14. Fordham Ancient History Sourcebook, Gortyn code.
+
+**Modern scholarship and museum records**
+15. P. Krentz, "Casualties in Hoplite Battles", *GRBS* 26 (1985) 13–20 (PDF).
+16. P. Krentz, *The Battle of Marathon* (2010), weights table — via S. Manning, *Book and Sword* blog (2019).
+17. B. Devereaux, *A Collection of Unmitigated Pedantry*, hoplite series (21 Nov 2025).
+18. M. D'Acunto, study of the Chigi olpe (PDF).
+19. BMCR 2013.10.70 (M. Sears, review of Kagan & Viggiano eds., *Men of Bronze*).
+20. BMCR 2005.07.66 (review of van Wees, *Greek Warfare*).
+21. BMCR 2013.08.20 (review of Aldrete et al., *Reconstructing Ancient Linen Body Armor*).
+22. S. Wilson, review in *EXARC Journal* 2014/3 (CC BY).
+23. Aldrete linothorax project pages (UWGB).
+24. P. Courbin, "Une tombe géométrique d'Argos", *BCH* 81 (1957) 322–86 (abstract/record).
+25. A. J. Lazenby & D. Whitehead, "The Myth of the Hoplite's Hoplon", *CQ* 46 (1996) (record).
+26. Agora Excavations, Pylos shield B 262 (agathe.gr record).
+27. Cleveland Museum of Art open access API, 2024.63 Corinthian helmet.
+28. Metropolitan Museum API: 20.51.2, 1992.180.2, 55.11.10, 1989.281.49–.50.
+29. Livius.org: Miltiades' helmet; "tyrant" article.
+30. D. Pettegrew, "The Diolkos of Corinth", *AJA* 115.4 (2011) (abstract/summary).
+31. N. G. L. Hammond, "The Seisachtheia and the Nomothesia of Solon", *JHS* 60 (1940) (record).
+32. D. Kagan, "The Origin and Purposes of Ostracism", *Hesperia* 30 (1961) 393–401 (PDF).
+33. H. J. Roby, "The Twelve Tables of Gortyn", *LQR* 2 (1886) (PDF, Harvard Ames Foundation).
+34. J. Brouwers, "Set in stone: the law code of Gortyn", *Ancient World Magazine* (2020).
+35. T. M. Apostol, "The Tunnel of Samos", Caltech *Engineering & Science* 2004 No. 1 (PDF).
+36. Tokmakidis & Tokmakidis, survey of the Eupalinian aqueduct (AUTH, PDF).
+37. ToposText, Tunnel of Eupalinos entry.
+38. P. van Alfen, Wappenmünzen article, CoinWeek (10 March 2021).
+39. Museum of Classical Archaeology, Cambridge, cast record of the Tyrannicides (medium reliability).
+40. Pleiades gazetteer records (≈30 places, listed in 3a).
+41. Wikimedia Commons file pages (section 7).
+42. H. L. Lorimer, "The Hoplite Phalanx…", *BSA* 42 (1947) (record only).

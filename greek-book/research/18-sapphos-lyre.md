@@ -167,3 +167,429 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 — sources as listed — medium overall — Note: designer: plot only Sappho and Pindar as hard numbers (books then/now); others as icons. "Almost all women's voices but hers are lost": among Archaic poets, Sappho is essentially the only woman with substantial surviving work (other women poets known by name — e.g. Corinna, Telesilla, Praxilla, Erinna, Nossis, later — survive in tiny fragments; the Antipater/Nossis epigrams in AP 9 and 7 show they were admired). Names: Edmonds I OCR line 9570ff. (Nossis epigram); the general statement: medium (no survey source opened).
 
+
+---
+
+## SPREAD 2 — HOW AN ART STYLE GROWS UP
+
+Sources for heights and museum numbers: the University of Cambridge Museum of Classical Archaeology (MCA) cast records (`museum.classics.cam.ac.uk/collections/casts/<slug>`), which give the original's location, museum number, height and date, and the Metropolitan Museum Collection API (`collectionapi.metmuseum.org/public/collection/v1/objects/<id>`). The National Archaeological Museum (NAM, Athens), Acropolis Museum, British Museum and Louvre sites were blocked or not opened. **Heights are for the statue as preserved (MCA "height" is of the original as the cast reproduces it); give "about".**
+
+### 2A. The sculpture sequence (timeline data)
+
+83. **Lady of Auxerre** (Louvre Ma 3098): limestone statuette of a woman, about 0.65 m, c. 640 BCE; "Daedalic" style (flat triangular face, wig-like hair in layers, belted dress). Provenance uncertain: it turned up in the museum of Auxerre (France) and was identified by Maxime Collignon in 1907; probably made in Crete. — MCA cast record "Auxerre Goddess" (Louvre 3098, h. 0.65 m, c. 640 BCE, "yellowish grey limestone"); Commons file description "Dame d'Auxerre - Musée du Louvre AGER MND 847 ; Ma 3098.jpg" (640–630 BCE, Crete?) — high for number/date; 0.65 m vs 0.75 m in other sources (the larger figure includes the base?) — medium — Note: start of the timeline. Collignon 1907 and Cretan origin from Commons/search: medium.
+84. **Nikandre's kore** (NAM 1), from Delos, c. 650–625 BCE, 1.75 m: one of the earliest life-size Greek marble statues of a woman. Inscribed on the side: "Nikandre … daughter of Deinodikos the Naxian … dedicated me to the far-shooting archeress" (Artemis). — MCA cast record "Kore of Nikandre" — high — Note: the first Greek statue that "speaks" in the first person ("dedicated me"), like lyric poetry. It was made by and for a woman: a woman's voice in stone (section 9).
+85. **The New York Kouros** (Met 32.11.1), Attic, "ca. 590–580 BCE", Naxian marble, 194.6 × 51.6 × 63.2 cm, public domain (CC0). One of the earliest Attic marble statues of a youth. — Met API object 253370 (accessionNumber 32.11.1, objectDate, dimensions, isPublicDomain True; primaryImage DP-23263-005) — high — Note: best free image of a kouros. The Met calls it a grave marker (from memory of the Met label: UNVERIFIED this session — the API has no description field).
+86. **Kleobis and Biton** (Delphi Museum 467 and 1524), c. 580 BCE, 2.17 m (MCA), Argive work; inscription names the sculptor "...medes" (often restored as [Poly]medes) and the dedication by the Argives. Herodotus' Solon tells their story: the brothers pulled their mother's ox-cart 45 stades (c. 8 km) to the temple of Hera; she prayed that the goddess give them the best thing for men, and they fell asleep in the temple and never woke; "the Argives made and set up at Delphi statues of them". — MCA cast "Kleobis" (Delphi 467, 2.17 m, c. 580); Hdt. 1.31, Godley 1920 pp. 35–37 — high (Hdt.); "Polymedes" restoration medium — Note: whether the statues really are Kleobis and Biton is debated (some scholars read the inscription as the Dioskouroi) — UNVERIFIED this session; say "usually identified as". Second museum number (1524) from memory: UNVERIFIED.
+87. **The Sounion kouros** (NAM 2720), c. 600 BCE, **3.05 m**, from the sanctuary of Poseidon at Cape Sounion. — MCA cast "Sunium kouros" — high — Note: twice the height of a man; for the ruler timeline.
+88. **The Samos kouros**, dedicated by "Isches, son of Rhesis", c. 570 BCE, **4.80 m**, the largest surviving complete Archaic kouros in Greece; excavated in the Heraion of Samos in 1980, head found 1985; traces of dark paint and a painted rosette. — MCA cast record (Samos Museum, 4.80 m) — high — Note: tallest figure in the timeline. Its inscription says "Isches, son of Rhesis, set this up".
+89. **The Volomandra kouros** (NAM 1906), 560–550 BCE, 1.79 m. — MCA cast — high — Note: optional point.
+90. **Phrasikleia and her brother(?)**: found in **summer 1972** at Merenda (ancient Myrrhinous, Attica), two statues buried together in a pit. The kore is c. 1.76 m (with plinth), the kouros 1.89 m; c. 550–540 BCE; the base, known since 1729 (built into a church), is signed by **Aristion of Paros** and carries a two-line epigram. Translation (Ancient World Magazine): "Monument to Phrasikleia / Korē I shall forever be called / This name / Given to me by the gods / Instead of marriage." Well-preserved paint: red dress with rosettes and meanders, a lotus bud in her hand, a crown of lotus flowers. NAM 4889. — Ancient World Magazine article on Phrasikleia (opened); Commons file title "Aristone di paros, kore per la tomba di phrasikleia, da merenda (myrrhinous) in attica, 550-540 ac ca. 01, n. 4889.jpg" — high for date/find/artist; Greek text (IG I³ 1261) not opened: UNVERIFIED. My literal rendering from memory of the Greek (σῆμα Φρασικλείας· κόρη κεκλήσομαι αἰεί, ἀντὶ γάμου παρὰ θεῶν τοῦτο λαχοῦσ᾽ ὄνομα) — "Tomb of Phrasikleia. Maiden (kore) I shall be called forever, having received this name from the gods instead of marriage" — literal, for this book; Greek UNVERIFIED, check IG I³ 1261 — Note: a girl who died before marriage; the statue speaks in the first person. Moving and perfect for a teenage reader.
+91. **Kroisos (the Anavyssos kouros)** (NAM 3851), c. 530 BCE, about 1.94 m, from Anavyssos (ancient Anaphlystos), Attica. Base inscription (translation via Smarthistory/LibreTexts): "Stay and mourn at the monument of dead Kroisos, whom raging Ares slew as he fought in the front ranks." Illegally excavated and smuggled abroad, it was recovered and returned to Greece (1937, UNVERIFIED). — Smarthistory text via LibreTexts (opened); Commons title "Kroisos Kouros, NAMA 3851.jpg" — medium/high — Note: the muscles are now rounded, the smile still there; the dead man was a soldier. Greek (IG I³ 1240) not opened: UNVERIFIED. Year of recovery UNVERIFIED.
+92. **Peplos Kore** (Acropolis 679), c. 530 BCE, 1.18 m, found 1886 on the Acropolis. The MCA has a painted cast made in 1975 by Prof. Robert M. Cook, based on surviving paint traces and the watercolours of Émile Gilliéron (red "peplos", crown, earrings, meniskos (anti-bird spike), a ball). Newer reconstruction by Vinzenz Brinkmann and Ulrike Koch-Brinkmann ("Gods in Color" exhibition) reads the garment as an *ependytes* decorated with rows of animals, and identifies her as a goddess, probably Artemis (originally holding a bow and arrows). — MCA cast record "Peplos Kore" and painted-cast record — high for the MCA facts; Brinkmann identification medium (via MCA page) — Note: two reconstructions side by side = great spread image. The name "Peplos Kore" may be wrong about the dress itself.
+93. **Antenor's kore** (Acropolis 681), c. 530–520 BCE, 2.51 m (with base); the base says "Nearchos the potter dedicated this work as an offering to Athena / Antenor son of Eumares made the statue" (the base may not belong). Paint traces red, blue, green. — MCA cast record — high (as recorded); base attribution medium — Note: **a potter paying for a marble statue**: evidence potters could be wealthy (2H). Antenor later made the first Tyrannicides (pointer Ch. 15/23).
+94. **Aristodikos** (NAM 3938), c. 510–500 BCE, about 1.95 m, found in spring 1944 at Olympos in the Mesogeia (Attica); base inscribed ΑΡΙΣΤΟΔΙΚΟ (Aristodikos' [monument]). The last of the great kouroi: arms freed from the body, broader realism. — search summaries (Greek and German sources) — medium; find details low-medium — Note: no Cambridge record checked.
+95. **Kore of Euthydikos** (Acropolis 686 + 609), c. 490–480 BCE, 1.24 m (upper part) — the "sulky" kore, no smile. — MCA cast record — high for number/height/date — Note: the end of the smile.
+96. **Kritios Boy** (Acropolis 698), c. 485–480 BCE (traditional), 0.86 m: weight on the left leg, the right knee relaxed, hips tilted — the first clear **contrapposto** (Italian "counterpose") in Greek sculpture. The MCA notes that the head probably does not belong(?) and that the statue is "not thought to be a victim of the Persian destruction". — MCA cast record "Kritios Boy" — high (as recorded) — Note: the MCA wording should be checked by verifier: some scholars think the head does belong. Bridge to Ch. 27 (Classical sculpture). Date: see claim 105 (Stewart).
+97. **Dipylon Head** (NAM 3372), c. 600 BCE, 0.44 m (head only) — pointer to Ch. 6 (Dipylon). — MCA cast record — high.
+
+### 2B. The Egyptian connection
+
+98. **Diodorus' story of the two-half statue.** Diodorus says Telecles and Theodorus, sons of Rhoecus, made the wooden (*xoanon*) statue of Pythian Apollo for the Samians; half was made by Telecles on Samos and half by Theodorus at Ephesus, and the halves fitted perfectly. This was the Egyptian method: Egyptian sculptors divide "the structure of the entire body … into twenty-one parts and one-fourth"; the statue "is quite similar to those of the Egyptians, having arms stretched stiffly down the sides and the legs separated in a stride". — Diodorus Siculus 1.98.5–9, C. H. Oldfather (Loeb 1933), LacusCurtius — high — Note: Oldfather (died 1954) — in copyright outside the USA until 2025? (He died 1954 → PD in life+70 countries from 1 Jan 2025.) Death year from memory: UNVERIFIED. A story written 500 years later; treat as legend.
+99. **The Egyptian grid.** Egyptian artists of the 26th Dynasty (664–525 BCE) used a "second canon" grid of 21 squares (to the eye) on a standing figure: eye at 21, mouth 20, neck/shoulder 19, nipples 16, navel 13, buttocks 11, top of knee 7, bottom of knee 6. — J. B. Carter & L. J. Steinberg, "Kouroi and Statistics", *AJA* 114 (2010) 103–128, pp. 104–106 (using Theban Tomb 223) — high — Note: diagram data: overlay grid on the New York Kouros.
+100. **Guralnick vs. the statisticians.** Eleanor Guralnick (1978) argued that the New York, Melos, Tenea and Ptoon 12 kouroi "closely resemble the Egyptian Second Canon in their proportions from the eyes to the top of the knees", i.e. "conscious use of the contemporary Egyptian canon without major modification". Carter & Steinberg (2010) re-tested with new statistics and found the match not significant; regional workshop styles explain the proportions better, and there may be Near Eastern (Syria-Palestine) influence. — Carter & Steinberg 2010 (as above), pp. 104–108, 124–126 — high — Note: say "Greek sculptors probably learned big-stone carving from Egypt (Greeks traded at Naukratis from the 7th century), but they did not copy Egyptian measurements exactly." Naukratis link: Ch. 13/14 pointer; Naukratis facts not opened here.
+101. **Differences from Egypt** (for a side-by-side): Greek kouroi are nude (Egyptian standing men wear a kilt); they stand free, with no back pillar and with the stone cut away between arms and body and between the legs; the weight is evenly on both feet despite the left foot forward. — Diodorus 1.98 (stride and arms) + visual comparison — medium (descriptive; no single source opened listing these) — Note: verifier/art adviser to confirm wording.
+
+### 2C. The "Archaic smile"
+
+102. **Nobody knows what the smile meant.** Stephen Halliwell: "there is no ancient reference to it"; Brunilde Ridgway: "the apparent smile may not have been intentional" (a carver's solution for curving the mouth round the block). Other suggestions: a sign of being alive and well, or of divine favour. — Mirto Kindi(?), article in *Eurozine* (18 Sept 2008) quoting Halliwell and Ridgway — medium (secondary quotation of quotations) — Note: the smile appears on dead soldiers (Kroisos) and dying warriors (Aegina pediment) — so it is not "happiness". Aegina example from memory: UNVERIFIED.
+
+### 2D. Patrons and settings
+
+103. Statues were **dedications in sanctuaries** (Nikandre on Delos; the Acropolis korai; Samos, Sounion, Ptoon) **or grave markers** (Phrasikleia, Kroisos, Aristodikos), paid for by rich families and sometimes by craftsmen (Nearchos the potter, claim 93). The inscriptions say who set them up and for whom. — MCA records for Nikandre, Antenor kore, Samos kouros; Phrasikleia and Kroisos inscriptions (claims 84, 88, 90, 91, 93) — high (each case) — Note: general statement = synthesis.
+104. **Perserschutt ("Persian rubble").** When the Persians sacked the Acropolis in 480 BCE (Ch. 23) they smashed the statues; the Athenians later used the broken pieces as fill in terraces. Excavators (P. Kavvadias with W. Dörpfeld and G. Kawerau, 1885–1890) found the korai in these fills — which is why their paint survives. — Stewart 2008 abstract (concept); excavator names via search summary — high (concept) / medium (names, dates) — Note: the Peplos Kore was found 1886 (MCA).
+105. **But not all "Persian rubble" is pure.** Andrew Stewart (*AJA* 112.3, 2008, 377–412) argued that "the only deposit that appears to be pure Perserschutt … contained only archaic material"; the others are later fills (c. 467–430 BCE); so the Severe Style (and statues like the Kritios Boy, which the MCA notes is not thought to be a victim of 480) may begin only after 480 — perhaps with the Tyrannicides of 477/6. — Stewart, "The Persian and Carthaginian Invasions of 480 B.C.E. and the Beginning of the Classical Style", *AJA* 112 (2008), abstract (opened) — high (his view) — Note: write "the Kritios Boy was made around 480 BCE, just before or just after the Persian sack". Popular error: "the Kritios Boy was found in the Persian rubble so must be before 480" (section 4).
+
+### 2E. How a black-figure vase is made
+
+106. **Black-figure was invented in Corinth about 700 BCE**, adopted in Athens "about 80 years later", and "popular until about 500 B.C." Painters drew figures in black gloss on the unfired clay, then **incised** details through the gloss into the "leather-hard surface", adding red and white. — J. Paul Getty Museum, "Understanding Black- and Red-Figure Vases" (exhibition "The Colors of Clay", getty.edu) — high — Note: Corinth then Athens (cross-ref Ch. 12/13 trade).
+107. **The magic is in the firing (three stages, one firing).** The black "gloss" is not a glaze or a paint but a very fine, "levigated, non-calcareous, iron- and illite-rich clay slip" that is "vitrified through a three-stage oxidising-reducing-oxidising firing". Stage 1 (oxidising, air in, up to c. 850–900 °C): everything turns red (iron as hematite, Fe₂O₃). Stage 2 (reducing: vents closed, green wood or damp fuel gives smoke, CO): everything turns black (iron becomes magnetite FeO·Fe₂O₃ and hercynite FeO·Al₂O₃); the fine slip sinters and seals ("vitrifies"). Stage 3 (oxidising again, vents opened as the kiln cools): the porous body takes oxygen back and turns red/orange again (hematite), but the sealed slip cannot, and stays black. The process works only in a "very narrow range of temperatures". — B. Solard et al., *Archaeological and Anthropological Sciences* 15 (2023) 135, doi 10.1007/s12520-023-01822-4 (UCL open-access PDF), Introduction — high — Note: diagram data, 3 panels: RED → BLACK → RED + BLACK. Cianchetta et al. 2015 (*JAAS*) questioned whether one firing explains every effect: mention only as "scientists still argue about details". Temperatures for stage 2 (c. 900–950 °C) from memory: UNVERIFIED; give only "about 800–950 °C" if needed.
+108. **Before or after firing?** Getty says incision was done on the leather-hard (unfired) clay; the Vatican Museums' page on the Exekias amphora says details were engraved "after firing". The Getty account is the standard one; flag the Vatican wording as an error or translation slip. — Getty page; Vatican Museums page on Cat. 16757 — high (that they differ) — Note: section 4.
+
+### 2F. The masterpieces
+
+109. **The François Vase** (Florence, Museo Archeologico Nazionale, inv. 4209): an Attic black-figure volute krater signed twice, "Ergotimos m'epoiesen" ("Ergotimos made me") and "Kleitias m'egraphsen" ("Kleitias painted me"); c. 570 BCE (the thesis says 560–530: unusual; the conventional date is c. 570–560); height 66 cm; about 22 kg; capacity c. 80 litres; six friezes; **270 figures and 131 inscriptions** ("270 figure e 131 iscrizioni"). Found 1844–45 by Alessandro François in an Etruscan tomb at Fonte Rotella near **Chiusi**, in fragments (about two-thirds recovered at first). On **9 September 1900** a museum guard, Giuseppe Maglioni, smashed it into **638 pieces** with a stool(?); he was acquitted because of his mental state. Restored in 1902 (Pietro Zei) and again in 1973. — G. Amadori, tesi di laurea, Università di Padova (unipd thesis repository, opened) pp. on history and description; height from Commons file title — high for the counts as given by that source; "stool" UNVERIFIED (not in my notes) — Note: **the brief's figure of 121 inscriptions is not confirmed; my source says 131** (other counts exist; verifier to check a printed catalogue, e.g. Torelli 2007). Popular error candidate.
+110. **Exekias, Achilles and Ajax playing a board game** (Vatican, Museo Gregoriano Etrusco, Cat. 16757; Beazley inv. 344): black-figure amphora, 540–530 BCE, height 61.1 cm, mouth 27.8 cm; from Vulci; "donated to Pope Gregory XVI by the Candelori brothers in 1834"; signed as potter ("Exekias epoiesen") and painter. Labels near their mouths give the throws: Achilles "four" (τέσσαρα), Ajax "three" (τρία). Side B: the Dioskouroi (Castor and Pollux) at home with Leda and Tyndareus. — Vatican Museums object page (opened) — high — Note: the heroes play while Troy waits (Ch. 7 EPIC link). The Greek spelling of the numbers: from memory (TESARA / TRIA), verifier check.
+111. **Exekias' Dionysus cup** (Munich, Staatliche Antikensammlungen 8729, formerly 2044): c. 540–530 BCE, height 13.6 cm, diameter 30.5 cm, from Vulci: Dionysus reclining in a ship whose mast becomes a vine; dolphins (the pirates of the Homeric Hymn turned into dolphins); interior painted in "coral red" gloss. Signed "Exsekias epoiese". — search summaries (Munich museum / Commons) — medium — Note: tie to Homeric Hymn 7 (to Dionysus). Image probably available on Commons (Bibi Saint-Pol photos are often PD) — check in image list.
+112. **Exekias, Achilles killing Penthesilea** (British Museum 1836,0224.127, amphora from Vulci, c. 540–530 BCE). — NOT RESEARCHED (BM blocked); number from memory — UNVERIFIED — Note: legend says Achilles fell in love with her as he killed her.
+
+### 2G. Red-figure: the great switch (c. 530–520 BCE)
+
+113. **Red-figure was invented in Athens around 525 BCE** and practised "until the 300s B.C.": the painter outlined figures and painted the *background* black, leaving the figures in the red clay colour; details were drawn with brush lines (relief lines and diluted gloss) instead of incisions. — Getty "Understanding Black- and Red-Figure Vases" — high — Note: diagram: black-figure = black figures on red; red-figure = red figures on black. Inventor often said to be the Andokides Painter (workshop of the potter Andokides): medium (common attribution; "invented by" is a convention).
+114. **Bilingual vases**: some early vases have the same scene in black-figure on one side and red-figure on the other — e.g. Munich 2301, a belly amphora with Herakles feasting/reclining before Athena (black-figure side attributed to the Lysippides Painter, red-figure side to the Andokides Painter), c. 520–510 BCE. The Met's amphora 63.11.6 (ca. 530 BCE, H. 57.5 cm, potter Andokides, CC0) is another early red-figure work (tags: Apollo, Dionysus, maenads, satyrs, Herakles). — search summaries (Munich 2301); Met API 255154 — medium (Munich); high (Met data) — Note: "bilingual" = "two-language" vase. Whether Met 63.11.6 is bilingual: UNVERIFIED (the API gives no description; earlier search summary said "Herakles and the Nemean lion" — check before using).
+115. **Euthymides' taunt** (Munich 2307, red-figure amphora Type A, from Vulci, c. 510–500 BCE): next to revellers on one side he wrote **ὡς οὐδέποτε Εὐφρόνιος** — "as never Euphronios [did]" — boasting that he had drawn better than his rival Euphronios. Side A: Hector arming, with Priam and Hecuba. — search summaries (Munich museum descriptions and scholarly summaries) — medium (inscription well known; I did not open a printed edition) — Note: the "Pioneer Group" of red-figure painters experimented with twisting bodies and foreshortening. Cross-ref Ch. 7 (Euphronios krater, Sarpedon). Euthymides' signature "Euthymides son of Pollias egraphsen" on the same vase: from memory, UNVERIFIED.
+116. **Signatures.** Potters signed with *epoiesen* ("made [it]") and painters with *egraphsen* ("painted/drew [it]"): e.g. François Vase (claim 109), Exekias (110–111). Many painters are anonymous and known by modern names invented by J. D. Beazley (the "Andokides Painter", "Brygos Painter", "Sappho Painter") from a potter's name, a museum or a favourite subject. — Amadori thesis (signatures); Vatican page (Exekias) — high for examples; naming convention medium (general knowledge, consistent with the BAPD names) — Note: potters could be wealthy enough to dedicate marble (Nearchos, claim 93), but craftsmen were not top of society: keep it balanced (low on social status; no source opened).
+117. **How many?** The Beazley Archive Pottery Database (Oxford) "has just topped 120,000 records" (21 Sept 2020); a later University of Bern-hosted description says over 130,000 (search summary). — Oxford Faculty of Classics news item (opened, 21 Sept 2020); Bern figure medium — Note: say "more than 120,000 Athenian vases are catalogued".
+118. **Why so many Athenian vases were found in Italy.** Etruria was "une destination commerciale privilégiée pour la céramique d'Athènes" (a favoured market for Athenian pottery); Etruscan aristocrats buried them in family tombs. At **Vulci**, a tomb was discovered in 1828 by a ploughing farmer on the estate of Lucien Bonaparte, Prince of Canino, which set off mass excavation; the Cuccumella mound alone yielded more than 220 vases. The Exekias amphora (110), the Dionysus cup (111) and Euthymides' amphora (115) all come from Vulci; the François Vase from Chiusi. — C. Mazet, *MEFRA* 135-1 (2023) (opened, OpenEdition) — high — Note: SENSITIVE-ish: 19th-c. tomb-robbing for collectors; pots were often found intact because tombs protected them.
+
+### 2H. Vases for the symposium (shapes chart)
+
+119. **Shapes chart** (each with a public-domain Met example from the API, all CC0):
+
+| Shape | Greek meaning / use | Met example (accession, date, height) |
+|---|---|---|
+| amphora | two-handled storage/serving jar | 63.11.6 (Andokides, ca. 530, 57.5 cm); 17.230.14a,b neck-amphora (Exekias, ca. 540, 47 cm) |
+| krater (column-krater) | mixing bowl for wine and water | 31.11.11 (Lydos, ca. 550, 56.4 cm) |
+| krater (bell-krater) | mixing bowl | 21.88.73 (Polygnotos, ca. 450–440, 36 cm; musical instruments) |
+| psykter | wine cooler (floated in a krater of cold water) | 1989.281.69 (Oltos, ca. 520–510, 30.2 cm; warriors on dolphins) |
+| hydria | three-handled water jar | 1988.11.3 (Lydos, ca. 560, 50.1 cm; dancing) |
+| oinochoe | wine jug | 1974.11.4 (Andokides Painter, ca. 530, 23.9 cm); 1981.11.9 (Euthymides) |
+| kylix (eye-cup) | shallow drinking cup | 25.78.6 (Lydos, ca. 540, 11 cm high) |
+| lekythos | oil flask | 31.11.10 (Amasis Painter, ca. 550–530, 17.1 cm; women weaving) |
+
+— Met Collection API objects 255154, 250551, 253349, 251097, 255946, 255894, 255531, 251804, 253348 (opened this session; accession, date, height, artist, PD=True) — high — Note: the kalathos (Munich 2416, claim 120) is a basket-shaped vase. Use functions from general knowledge; psykter "floated in a krater" medium. **Check each image for nudity/explicitness before use** (several symposium cups are explicit; the ones listed are not flagged by tags except psykter 10.210.18 "male nudes, athletes" — fine at museum standard).
+
+### 2I. Sappho in vase painting (links the two spreads)
+
+120. **Munich 2416**, red-figure kalathos (basket-shaped vase) by the **Brygos Painter**, 480–470 BCE, from Agrigento (Sicily): **Alcaeus and Sappho**, both labelled, both holding barbitoi (long lyres); side B Dionysus and a maenad. — search summaries; Commons title "Brygos Painter ARV 385 228 Alkaios and Sappho - Dionysos and maenad (05).jpg" — medium — Note: made c. 100 years after Sappho lived: an image of the legend, not a portrait. Licence: see image list.
+121. **Warsaw hydria** (National Museum, Warsaw, inv. 142333), by the Sappho Painter, c. 510–500 BCE: Sappho (labelled) holding a lyre; Six's technique (figures in added colour on black). Often called the earliest image of Sappho; that claim is UNVERIFIED. — search summaries (Yatromanolakis; CAVI) — medium; date disputed (c. 510 vs early 5th century) — Note: another named Sappho is on Athens NAM 1260, a hydria of the Group of Polygnotos, c. 440–430, showing her reading from a scroll (medium).
+122. **Pompeii "Sappho" fresco** (Naples, Museo Archeologico Nazionale 9084, from Pompeii, 1st century CE): a young woman with a stylus and wax tablets. **It is NOT Sappho**: the name is a modern nickname; she is an anonymous Roman woman. — search summary (MANN inventory and descriptions) — medium (inventory number medium) — Note: section 4 popular error.
+123. **Temples and the orders** belong to Ch. 27: do not cover them here except a pointer ("While sculptors were learning to carve people, builders were learning to build in stone: see Chapter 27"). — PLAN.md — n/a.
+
+---
+
+## 2. NUMBERS TABLE
+
+| Number | What | Source (claim) | Confidence |
+|---|---|---|---|
+| 7 | strings on the classic lyre (Hermes' invention) | h.Herm., Evelyn-White 1914 (claim 6) | high |
+| 6 April 648 BCE (−647 Apr 06) | total solar eclipse; greatest eclipse 13:53:47 TD, duration 5 m 02 s | NASA catalogue (claim 17) | high (astronomy); link to poem medium |
+| 35 | lines in the Cologne Epode (P. Köln inv. 7511, 21 × 10 cm) | Marcovich / ZPE 14 (1974) (claim 22) | high |
+| 612–609 BCE | 42nd Olympiad, Suda's floruit for Sappho | Suda σ 107 (claim 26) | high (as stated) |
+| 9 | books of Sappho in the Alexandrian edition | Suda; Companion p. 1 (claims 2, 26) | high |
+| 10,000+ | lines of Sappho in antiquity ("probably") | Companion p. 1 (claim 2) | medium |
+| ~650 | lines surviving (brief's figure) | — | UNVERIFIED |
+| 28 | lines of fr. 1, the only poem complete from antiquity | Dionysius *De comp.* 23 (claim 34) | high |
+| 1898 | first Sappho papyrus from Oxyrhynchus published (P. Oxy. I 7) | Grenfell & Hunt (claim 52) | high |
+| 2004 | Tithonus poem published (Gronewald & Daniel, ZPE 147) | claim 54 | high |
+| 2014 | Brothers Poem announced (January) | claim 56 | high |
+| £12,000,000 | Christie's private-sale valuation of the "Sappho papyrus" offered 2013/2015 | Sampson BASP 2020 (claim 59) | high |
+| 2021 | Brill retracts the chapter on the Green Collection fragments | Nongbri (claim 61) | medium-high |
+| 9 | "the tenth Muse" epigram number: AP 9.506 | Paton 1917 (claim 45) | high |
+| 45 | Pindar's surviving victory odes (14 + 12 + 11 + 8) | Sandys 1915 (claim 77) | high |
+| 1896 / 1897 | Bacchylides papyrus to BM / Kenyon's edition | Jebb 1905 (claim 80) | high |
+| ~200 | fragments of the Bacchylides papyrus on arrival | Jebb (claim 80) | high |
+| c. 640 BCE / 0.65 m | Lady of Auxerre | MCA (claim 83) | high/medium |
+| 1.75 m | Nikandre's kore | MCA (84) | high |
+| 194.6 cm | New York Kouros, ca. 590–580 | Met API (85) | high |
+| 2.17 m | Kleobis (Delphi), c. 580 | MCA (86) | high |
+| 3.05 m | Sounion kouros, c. 600 | MCA (87) | high |
+| 4.80 m | Samos kouros (Isches), c. 570 | MCA (88) | high |
+| 1972 | Phrasikleia found at Merenda | AWM (90) | high |
+| 1.76 m | Phrasikleia kore | AWM (90) | high |
+| ~1.94 m | Kroisos, c. 530 | Smarthistory (91) | medium |
+| 1.18 m | Peplos Kore, c. 530 | MCA (92) | high |
+| 2.51 m | Antenor's kore (with base?) | MCA (93) | high (as recorded) |
+| ~1.95 m | Aristodikos, c. 510–500 | search (94) | medium |
+| 0.86 m | Kritios Boy, c. 485–480 | MCA (96) | high |
+| 21¼ | parts of the body in the Egyptian method (Diodorus) | Diod. 1.98 (98) | high |
+| 3 | firing stages (oxidising–reducing–oxidising) | Solard 2023 (107) | high |
+| c. 700 / c. 620 / c. 525 BCE | black-figure in Corinth / in Athens / red-figure invented | Getty (106, 113) | high |
+| 270 / 131 | figures / inscriptions on the François Vase (brief: 121) | Amadori thesis (109) | medium (counts vary) |
+| 638 | pieces after the 1900 smashing | Amadori (109) | high |
+| 66 cm | François Vase height | Commons title (109) | medium |
+| 61.1 cm | Exekias Achilles & Ajax amphora | Vatican (110) | high |
+| 1834 | Exekias amphora given to Gregory XVI | Vatican (110) | high |
+| 120,000+ | records in the Beazley Archive Pottery Database (2020) | Oxford news (117) | high |
+| 1828 | Vulci tombs discovered on the Bonaparte estate | Mazet 2023 (118) | high |
+| 220+ | vases from the Cuccumella mound at Vulci | Mazet (118) | high |
+
+---
+
+## 3. MAP AND DIAGRAM DATA
+
+### 3a. Map: Pleiades coordinates (reprPoint, opened as JSON this session; lat, lon to 2 decimals)
+
+| Place (book form) | Pleiades ID | Lat | Lon | Why on the map |
+|---|---|---|---|---|
+| Lesbos (island) | 550696 | 39.18 | 26.24 | Sappho, Alcaeus |
+| Mytilene | 550763 | 39.11 | 26.55 | Sappho's city |
+| Eresos | 550533 | 39.13 | 25.94 | Suda: Sappho's birthplace |
+| Paros (island) | 599868 | 37.06 | 25.20 | Archilochus; Aristion; marble |
+| Paros (town) | 599867 | 37.09 | 25.15 | Archilocheion |
+| Naxos (town) | 599821 | 37.10 | 25.38 | marble; Nikandre |
+| Apollonas quarry, Naxos | 599508 | 37.18 | 25.55 | unfinished kouros (optional) |
+| Thebes | 541138 | 38.32 | 23.32 | Pindar |
+| Athens | 579885 | 37.97 | 23.72 | vases, Acropolis korai |
+| Corinth | 570182 | 37.91 | 22.88 | black-figure invented |
+| Delphi | 540726 | 38.48 | 22.50 | Kleobis and Biton |
+| Samos (town) | 599925 | 37.69 | 26.94 | Anacreon, Polycrates, giant kouros |
+| Samos (island) | 599926 | 37.73 | 26.84 | |
+| Sounion (cape) | 580108 | 37.65 | 24.03 | Sounion kouros |
+| Anavyssos (Anaphlystos) | 579866 | 37.74 | 23.95 | Kroisos |
+| Merenda (Myrrhinous) | 580030 | 37.87 | 23.97 | Phrasikleia |
+| Vulci | 413393 | 42.42 | 11.63 | Etruscan tombs with Attic vases |
+| Chiusi (Clusium) | 413096 | 43.02 | 11.95 | François Vase |
+
+Optional extra points without opened Pleiades IDs: Teos (Anacreon), Ceos (Simonides, Bacchylides), Sparta (Alcman), Oxyrhynchus (papyri), Agrigento (Munich kalathos), Delos (Nikandre) — UNVERIFIED coordinates; look up before use. Note: the Parian Marble says Sappho fled to Sicily (claim 30) — a dashed arrow Lesbos → Sicily.
+
+### 3b. Lyre diagram (Greek part names)
+
+Label (from LSJ entries opened via Logeion and h.Herm.; claims 6–9): **chelys** (χέλυς, "tortoise", the shell sound-box); **pecheis** (πήχεις, the two arms); **zygon** (ζυγόν, the crossbar/yoke); **kollopes** (κόλλοπες, pegs or leather collars for tuning on the crossbar); **chordai** (χορδαί, 7 gut strings); **magas** (μαγάς, bridge); **plektron** (πλῆκτρον, plectrum, tied on a cord); skin (oxhide) stretched over the shell (h.Herm.). Elgin lyre (BM 1816,0610.501): wooden, with a ceramic copy of a tortoise-shell sound-box; restored. — confidence per claims 6–13; "magas" and "kollopes" glosses medium.
+
+### 3c. Sapphic stanza (scansion diagram)
+
+– = long, ∪ = short, × = either (claims 66–67):
+
+```
+Line 1:  – ∪ – × – ∪ ∪ – ∪ – ×
+Line 2:  – ∪ – × – ∪ ∪ – ∪ – ×
+Line 3:  – ∪ – × – ∪ ∪ – ∪ – ×
+Line 4:  – ∪ ∪ – ×            (the short "adonic")
+```
+Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δι-τα → – ∪ – ∪ – ∪ ∪ – ∪ – × (syllables: ποι long; κι short; λό long by position before θρ; θρο short = the free 4th position, filled short here; ᾱ- of ἀθανάτ᾽ long (epic lengthening, as in ᾱθάνατος); θα, να short; τ᾽Ἀ long by position before φρ; φρό short; δῑ long; τα free). This agrees with claim 67. My own analysis — medium; **verifier: confirm against a metrical commentary.** English model: Swinburne, *Sapphics* ("All the night sleep came not upon my eyelids"), quoted in Wharton (claim 68).
+
+### 3d. Black-figure and red-figure process (6 panels)
+
+1. Throw the pot on the wheel; let it dry to leather-hard (Getty).
+2a. Black-figure: paint the figures in gloss slip; incise details with a point; add red/white (Getty).
+2b. Red-figure: outline the figures, paint the background with gloss, draw details with fine lines and diluted gloss (Getty).
+3. Firing stage 1 — oxidising (vents open), up to c. 850–900 °C: all red (Solard 2023).
+4. Stage 2 — reducing (smoke, vents closed): all black; the slip seals (Solard).
+5. Stage 3 — reoxidising as the kiln cools: the body turns red again; the sealed slip stays black (Solard).
+
+### 3e. Ruler timeline (heights to scale, a 1.70 m teenager for comparison)
+
+| Date (BCE) | Statue | Height (m) |
+|---|---|---|
+| c. 640 | Lady of Auxerre | 0.65 |
+| c. 650–625 | Nikandre | 1.75 |
+| c. 600 | Sounion kouros | 3.05 |
+| c. 600 | Dipylon head (head only) | 0.44 |
+| 590–580 | New York Kouros | 1.95 |
+| c. 580 | Kleobis | 2.17 |
+| c. 570 | Samos kouros (Isches) | 4.80 |
+| 560–550 | Volomandra kouros | 1.79 |
+| c. 550–540 | Phrasikleia | 1.76 |
+| c. 530 | Kroisos | c. 1.94 |
+| c. 530 | Peplos Kore | 1.18 |
+| c. 530–520 | Antenor kore | 2.51 (with base) |
+| c. 510–500 | Aristodikos | c. 1.95 |
+| c. 490–480 | Euthydikos kore (upper part) | 1.24 |
+| c. 485–480 | Kritios Boy | 0.86 |
+
+### 3f. Vase shapes chart: see claim 119 (Met CC0 examples). Add **kalathos** (Munich 2416) and **volute krater** (François Vase).
+
+---
+
+## 4. POPULAR ERRORS
+
+1. **"Sappho ran a girls' school."** The "schoolmistress" idea comes from 19th-century German scholars (Welcker 1816; later Wilamowitz 1913), keen to explain her love poems away; Parker 1993: "On this slender basis has been erected the whole tower of Sappho Schoolmistress" (claim 49).
+2. **"Sappho killed herself for love of Phaon by leaping from the Leucadian cliff."** Later legend, partly from comedy; the Suda even invents a second Sappho to hold the story (claims 27–28).
+3. **"The Pompeii portrait of a woman with a stylus is Sappho."** It is an unnamed Roman woman of the 1st century CE (claim 122).
+4. **"Simonides wrote 'Go tell the Spartans'."** Herodotus credits Simonides only with the epitaph of the seer Megistias (claim 76).
+5. **"Elegy means a sad poem."** In Archaic Greek, *elegeia* is a metre (couplets) used for war, politics, love, drinking (claim 4).
+6. **"The aulos was a flute."** It was a pair of reed pipes, closer to an oboe (claims 10–11).
+7. **"The Cologne Epode was found in 1974."** It was *published* in 1974 (claim 22).
+8. **"The Brothers Poem came from mummy cartonnage / an old English collection."** The published provenance stories have been shown to be false; the real origin is unknown (claims 58–60).
+9. **"Black-figure details were engraved after firing."** Incision was done before firing (Getty), despite the Vatican page wording (claim 108).
+10. **"The François Vase has 121 inscriptions."** My opened source says 131 (claim 109). Counts vary by how one counts; do not print either without a printed catalogue check.
+11. **"Greek kouroi copy the Egyptian grid exactly."** Disputed: Carter & Steinberg 2010 (claim 100).
+12. **"Everything found in the Persian rubble is before 480."** Stewart 2008 (claim 105).
+13. **"Greek statues were white."** They were painted (Peplos Kore, Phrasikleia, Samos kouros, Antenor kore: claims 88, 90, 92, 93).
+14. **"The archaic smile shows happiness."** It appears on the dead and dying; meaning unknown (claim 102).
+15. **"Archilochus saw the eclipse in fr. 122."** Aristotle says the speaker in that poem is a character (a father), not the poet; and the eclipse date is inferred (claims 16–19).
+
+---
+
+## 5. STRIKING DETAILS (for captions and boxes)
+
+- Hermes made the first lyre on the day he was born, from a tortoise and seven sheep-gut strings (h.Herm.; claim 6).
+- Archilochus boasts of throwing away his shield to save his life: "Let the shield go; I'll buy another just as good" (fr. 5; claim 20).
+- A "nothing is unexpected" poem about the sun going dark at noon (fr. 122; claim 15).
+- In 1897 the editors of the first Sappho papyrus wrote that it was "not very likely that we shall find another poem of Sappho" — dozens followed (claim 53).
+- One Sappho poem (fr. 2) survives because someone copied it on a broken pot (claim 44).
+- A papyrus valued at £12 million came with a provenance story that turned out to be invented (claim 59).
+- A museum guard smashed the François Vase into 638 pieces in 1900 (claim 109).
+- Achilles and Ajax call out their dice throws, "four" and "three", in letters next to their mouths (claim 110).
+- A painter wrote "as never Euphronios!" next to his drawing — the first known artistic trash talk (claim 115).
+- Phrasikleia's statue says she was named "Kore" (maiden) forever instead of marriage (claim 90).
+- The Samos kouros is 4.80 m tall — almost three times a person (claim 88).
+- A potter, Nearchos, paid for a marble statue of a woman for Athena (claim 93).
+- Poets were hired by tyrants: Hipparchus sent a fifty-oared warship to fetch Anacreon (claim 74).
+- Bacchylides' poems came out of Egypt in some 200 scraps in 1896 and were glued back into rolls over 4 m long (claim 80).
+
+---
+
+## 6. QUOTABLE PASSAGES (public-domain wording; see claims for full loci)
+
+| # | Text | Translator, year, locus | PD status |
+|---|---|---|---|
+| Q1 | "Some say the Muses are nine, but how carelessly! Look at the tenth, Sappho from Lesbos." | W. R. Paton, *Greek Anthology* III (Loeb 1917), AP 9.506 | Paton died 1921 (not re-checked) → PD everywhere if correct |
+| Q2 | Sappho fr. 1 (Wharton literal; "weaver of wiles") | H. T. Wharton, *Sappho* (1887 scan; 1908 Gutenberg #57390) | PD everywhere (d. 1895) |
+| Q3 | Sappho fr. 31 (Wharton literal) and Havell verse "I deem that man divinely blest…" | Wharton 1887; Havell 1890 (in Wharton) | Wharton PD; Havell death unchecked |
+| Q4 | Sappho fr. 16, "the most beautiful thing on the black earth is whatever one loves" | literal, for this book (Greek in claim 41) | own |
+| Q5 | Archilochus fr. 5 W shield poem | literal, for this book (Greek in claim 20) | own |
+| Q6 | "Go tell the Spartans, thou that passest by, / That here obedient to their words we lie." | A. D. Godley, Herodotus vol. III (Loeb 1922), 7.228 | Godley died 1925 (not re-checked) → PD everywhere if correct |
+| Q7 | "Creatures of a day… Man is but a dream of a shadow" | J. E. Sandys, Pindar (Loeb 1915), Pyth. 8.95–97 | Sandys died 1922 (not re-checked) |
+| Q8 | "Even as water is most excellent…" | Sandys 1915, Ol. 1.1 | as Q7 |
+| Q9 | "Let us drink; why wait for the lamp-lighting? the day has but a finger' breadth to go." | J. M. Edmonds, *Lyra Graeca* I (1922), Alcaeus fr. 346 V. | **US-only PD** (Edmonds d. 1958) |
+| Q10 | "Stay and mourn at the monument of dead Kroisos…" | Smarthistory wording (not PD; licence CC BY-NC-SA) — make own literal from IG I³ 1240 once Greek is checked | own needed |
+| Q11 | "Tomb of Phrasikleia. Maiden I shall be called forever…" | literal, for this book; Greek UNVERIFIED (claim 90) | own |
+| Q12 | "arms stretched stiffly down the sides and the legs separated in a stride" | C. H. Oldfather, Diodorus I (Loeb 1933), 1.98.9 | US PD (1933, renewal unchecked); Oldfather death 1954 (memory) |
+| Q13 | Herodotus 2.135: Charaxus "was bitterly attacked by Sappho in one of her poems" | Godley 1920, vol. I | as Q6 |
+| Q14 | "On this slender basis has been erected the whole tower of Sappho Schoolmistress." | H. N. Parker, *TAPA* 123 (1993), quoted in Caciagli 2020 | copyright: short quotation only |
+
+---
+
+## 7. IMAGE WISHLIST
+
+Licences marked **[checked]** were read this session from the Commons API (`prop=imageinfo&iiprop=extmetadata`, LicenseShortName and Artist) or the Met API (`isPublicDomain: true` = Met Open Access CC0). Others are **[licence NOT checked]**: Commons was rate-limiting (HTTP 429) at the end of the session. **Museum restrictions:** Greek state museums (NAM Athens, Acropolis Museum, Delphi, Samos, Paros) — under Greek law commercial reproduction of antiquities in state museums may require permission and a fee from the Ministry of Culture / HOCRED even when the photo is CC-licensed (rule from general knowledge: UNVERIFIED; publisher to confirm). Vatican Museums — photos of their objects are subject to Vatican permission for commercial use (UNVERIFIED; check). Florence (MANN Naples and MAN Florence are Italian state museums: the Italian Cultural Heritage Code requires authorisation for commercial reproduction — UNVERIFIED, check).
+
+| # | Shows | File / record | Author | Licence | Notes |
+|---|---|---|---|---|---|
+| 1 | New York Kouros, full figure | Met 32.11.1, primary image DP-23263-005.jpg (Met API object 253370) | The Met | CC0 [checked] | best free kouros |
+| 2 | Kroisos (Anavyssos kouros) | Commons "File:Kouros NAMA 3851 Athens Greece.jpg" | Jebulon | CC0 [checked] | Greek state museum: permission note |
+| 3 | Sounion kouros | Commons "File:Cape Sounion kouros (NAMA 2720) 2017.jpg" | Peulle | CC BY-SA 4.0 [checked] | Greek state museum |
+| 4 | Phrasikleia kore | Commons "File:Phrasikleia Kore.jpg" | Yair-haklai | CC BY-SA 4.0 [checked] | Greek state museum |
+| 5 | Phrasikleia base with Aristion's signature | Commons "File:Phrasikleia Kore Pedastal.jpg" | R.Marthaler | CC BY-SA 4.0 [checked] | for the epigram |
+| 6 | Lady of Auxerre | Commons "File:Lady of Auxerre Louvre Ma3098 n1.jpg" | (unknown/ Commons user) | CC BY 2.5 [checked] | Louvre: no Greek-law issue |
+| 7 | Lady of Auxerre, cast in Cambridge | Commons "File:Lady of Auxerre University of Cambridge.jpg" | en:User:Neddyseagoon | CC BY-SA 3.0 [checked] | alternative |
+| 8 | Kleobis and Biton | Commons "File:Kleobis and Biton, 580 BC, AM of Delphi, 201360.jpg" | Zde | CC BY-SA 4.0 [checked] | Greek state museum |
+| 9 | Peplos Kore (marble) | Commons "File:ACMA 679 Kore 1.JPG" | (Commons user; artist field blank) | CC BY-SA 2.5 [checked] | Acropolis Museum |
+| 10 | Peplos Kore, painted cast by Gilliéron (Munich cast museum) | Commons "File:Painted plaster cast of Acropolis kore 679 by Emile Gilliéron (Museum für Abgüsse Klassischer Bildwerke München DL 116) 02.jpg" | Mark Landon | CC BY 4.0 [checked] | colour reconstruction (older) |
+| 11 | Peplos Kore, Cambridge cast and Cook's painted reconstruction side by side | Commons "File:Peplos Kore, cast and reconstruction, Cambridge Museum of Classical Archaeology, 154248.jpg" | Zde | CC BY-SA 4.0 [checked] | perfect "white vs painted" pair |
+| 12 | Gilliéron's 1887 watercolour of kore 679 (paint traces) | Commons "File:Watercolor of Acropolis kore 679 by Émile Gilliéron (ArchEph 1887, pl 9).jpg" | Émile Gilliéron | Public domain [checked] | evidence for paint |
+| 13 | Brygos Painter kalathos Munich 2416: Alcaeus and Sappho | Commons "File:Brygos Painter ARV 385 228 Alkaios and Sappho - Dionysos and maenad (05).jpg" | ArchaiOptix | CC BY-SA 4.0 [checked] | 3648×5296 px; German state museum, no restriction known |
+| 14 | Warsaw hydria, Sappho with lyre (Sappho Painter, inv. 142333) | search Commons "Sappho hydria Warsaw" / National Museum Warsaw digital collection | — | [licence NOT checked] | claim 121 |
+| 15 | Pompeii "Sappho" fresco (MANN 9084) | Commons "Woman with wax tablets and stylus (so-called Sappho)" — exact title NOT checked | — | likely PD-Art [NOT checked] | **caption must say it is NOT Sappho** |
+| 16 | A Sappho papyrus: P. Oxy. I 7 (fr. 5) or P. Oxy. 1231 (fr. 16) | Commons search "P. Oxy. 1231" / Bodleian or Oxyrhynchus Online; 1898 Grenfell & Hunt plate (PD) | — | [NOT checked] | plate in *Oxyrhynchus Papyri* I (1898) is PD; scan on archive.org |
+| 17 | Florence ostrakon with Sappho fr. 2 (PSI XIII 1300) | Commons search "PSI 1300" | — | [NOT checked] | |
+| 18 | Elgin lyre | BM 1816,0610.501 collection image (BM licence CC BY-NC-SA 4.0 for non-commercial only) | British Museum | [NOT checked; BM 403] | commercial use requires BM permission |
+| 19 | Lyre-player statuette | Met 08.258.5 (Greek, 3rd quarter 6th c.) | The Met | CC0 [checked: PD per API, earlier this session] | |
+| 20 | Cypriot lyre-player | Met 74.51.1667 (ca. 750–600 BCE) | The Met | CC0 [checked] | |
+| 21 | Aulos player | Met 74.51.2534 (Cypriot) | The Met | CC0 [checked] | |
+| 22 | Kitharode/musician on red-figure | Met 20.245 (Pan Painter, ca. 470, neck-amphora; tag "musical instruments") and 21.88.73 (Polygnotos bell-krater) | The Met | CC0 [checked] | confirm the scene visually |
+| 23 | Berlin Painter amphora (kitharode?) | Met 56.171.38 (ca. 490, 41.5 cm) | The Met | CC0 [checked] | scene not confirmed from API |
+| 24 | Exekias neck-amphora | Met 17.230.14a,b (ca. 540, 47 cm) | The Met | CC0 [checked] | free Exekias |
+| 25 | Exekias, Achilles and Ajax | Vatican 16757; Commons search "Exekias Vatican Achilles Ajax" | — | [NOT checked] | Vatican permission note |
+| 26 | Exekias Dionysus cup (Munich 8729) | Commons, e.g. Bibi Saint-Pol photos (often released PD) | — | [NOT checked] | |
+| 27 | François Vase (Florence 4209) | Commons file with "66 cm" in title (seen in search, exact title not recorded) | — | [NOT checked] | Italian state museum note |
+| 28 | Euthymides amphora Munich 2307 | Commons search | — | [NOT checked] | the "as never Euphronios" side |
+| 29 | Andokides Painter amphora (early red-figure) | Met 63.11.6 | The Met | CC0 [checked] | for 2G |
+| 30 | Bilingual amphora Munich 2301 | Commons search | — | [NOT checked] | |
+| 31 | Column-krater (shapes chart) | Met 31.11.11 (Lydos) | The Met | CC0 [checked] | |
+| 32 | Psykter | Met 1989.281.69 (Oltos, warriors on dolphins) | The Met | CC0 [checked] | delightful image |
+| 33 | Hydria | Met 1988.11.3 (Lydos) | The Met | CC0 [checked] | |
+| 34 | Oinochoe | Met 1974.11.4 (Andokides Painter) | The Met | CC0 [checked] | |
+| 35 | Kylix (eye-cup) | Met 25.78.6 (Lydos) | The Met | CC0 [checked] | |
+| 36 | Lekythos with women weaving | Met 31.11.10 (Amasis Painter) | The Met | CC0 [checked] | women's work: useful for section 9 |
+| 37 | Marble kore (late 6th c.) | Met 07.306 (105.4 cm) | The Met | CC0 [checked earlier] | free kore image |
+| 38 | Nikandre's kore | Commons search "Nikandre kore NAMA 1" | — | [NOT checked] | |
+| 39 | Samos kouros (Isches) | Commons search | — | [NOT checked] | the giant |
+| 40 | Kritios Boy | Commons search | — | [NOT checked] | contrapposto |
+| 41 | Aristodikos | Commons search | — | [NOT checked] | |
+| 42 | Bacchylides papyrus (BL Papyrus 733) | British Library Digitised Manuscripts | — | [NOT checked] | |
+| 43 | Wharton's 1887 title page / Swinburne sapphics | archive.org scan of Wharton 1887 | — | PD (1887) | |
+
+**Symposium flag:** before using any kylix or krater by the Brygos Painter, Pedieus Painter, Nikosthenes, etc., check both sides and the tondo: many show sex. The Met CC0 items above were chosen from tags without explicit content, but each must be eyeballed.
+
+---
+
+## 8. CONNECTIONS
+
+**EPIC / Odyssey thread:**
+- Sappho fr. 16 retells Helen leaving husband and child for Troy — lyric answering epic: Homer's war versus "whatever one loves" (claim 41).
+- Sappho fr. 44 (the wedding of Hector and Andromache, from papyrus P. Oxy. 1232 + 2076) describes the bride's arrival at Troy — the happy scene before the *Iliad*'s tragedy (content and papyrus numbers from memory: UNVERIFIED; not opened).
+- Archilochus' shield-throwing reverses the Homeric hero's shame at losing his shield (claim 20).
+- Exekias' Achilles and Ajax at the game board; Dionysus and the pirates (Homeric Hymn 7); Penthesilea; Euthymides' Hector arming (claims 110–115) — vases as epic illustrations.
+- The h.Herm. lyre story (claim 6) and the bard's lyre in the *Odyssey* (Phemius, Demodocus: Ch. 6 pointer).
+
+**Meanwhile elsewhere (c. 650–480 BCE)** — not opened this session; offer to the editor as UNVERIFIED suggestions: Assyria falls (Nineveh 612 BCE — same years as Sappho's floruit 612–609); Nebuchadnezzar's Babylon; Egypt's 26th Dynasty (the canon grid, claim 99, and Greek traders at Naukratis); Buddha and Confucius in the 6th–5th centuries; Etruscans buying Athenian vases (claim 118).
+
+**Cross-references in the book:** Ch. 6 (bards, alphabet; Dipylon); Ch. 7 (Euphronios krater; Troy); Ch. 13–14 (colonies, Naukratis, trade); Ch. 15 (Solon); Ch. 16 (Sparta, Alcman); Ch. 17 (games, Pindar); Ch. 15 (tyrants: Polycrates, Hipparchus; Tyrannicides); Ch. 22 (Thermopylae); Ch. 23 (Athens burned, 480: the Perserschutt); Ch. 24 (Herodotus); Ch. 27 (temples, Classical sculpture); Ch. 29 (A Day in Athens: the symposium) (all checked against PLAN.md).
+
+---
+
+## 9. SENSITIVE TOPICS
+
+1. **Sappho's love for women.** Say it plainly: many of her poems express desire for women and girls; the Companion speaks of her "openly homosexual orientation"; the words "sapphic" and "lesbian" come from her name and her island. Do not hedge with "friendship" or invent a school (claims 47–51). Avoid explicit language; her poems are not explicit. The age of the girls in her circle is unknown: do not speculate.
+2. **Pederasty.** Anacreon, Alcaeus, Pindar and the symposium vases include love between adult men and adolescent boys. If mentioned at all: one factual sentence ("Greek elite custom accepted relationships between men and teenage boys, which we see very differently today"). Not in images.
+3. **Explicit material.** The Cologne Epode of Archilochus is sexually explicit (claim 22): mention only that it is a long poem about a seduction. Many symposium cups (some by the Brygos Painter, Pedieus Painter etc.) are explicit: the art editor must check every vase image; those in claim 119 are not explicit.
+4. **Nudity.** Kouroi are nude (male), korai clothed; museum-standard nudity approved.
+5. **Papyrus scandal.** State facts with sources: false provenance documents (Sampson 2020), Brill retraction (2021). Allegations against Dirk Obbink (EES statements; he denies wrongdoing; reported arrest in 2024 should be checked against current news before printing — low). Do not say the papyri are forgeries: the texts are generally thought genuine (Companion pp. 6–7). Legal risk: use "has been accused of" and "denies".
+6. **Women's missing voices.** Sappho is almost the only Archaic woman whose words survive in quantity; Nikandre and Phrasikleia "speak" only through inscriptions written for them (claims 84, 90). Make this explicit.
+7. **Looting.** Vulci tombs were dug for collectors in the 19th century; Kroisos was illegally excavated and smuggled; many papyri come from the black market (claims 91, 109, 118, 58–63).
+8. **Mental illness.** The guard who smashed the François Vase: say "a museum guard"; do not sensationalise his illness.
+
+---
+
+## 10. OPEN QUESTIONS / UNVERIFIED
+
+- "About 650 lines of Sappho survive" — no opened source; find a count (e.g. Campbell Loeb intro or Companion).
+- Death years of Edmonds (1958), Godley (1925), Havell, Paton (1921), Sandys (1922), Oldfather (1954), Evelyn-White (1924): all from memory or unchecked; affect PD status outside the USA.
+- Greek texts not opened: Kroisos (IG I³ 1240), Phrasikleia (IG I³ 1261), Tithonus poem, Brothers Poem, West's line 3 of Archilochus fr. 5, Hdt. 7.228 Greek, Pindar Greek openings, Exekias "four/three" spelling.
+- Elgin lyre: BM record not opened (403); whether any real tortoise shell survives.
+- François Vase: 121 vs 131 inscriptions; date c. 570 vs thesis 560–530.
+- Warsaw hydria: "earliest image of Sappho"; date.
+- Munich 2416, 2301, 2307, 8729: details from search summaries; Munich museum pages not opened.
+- BM Penthesilea amphora: not researched.
+- Met 63.11.6: whether bilingual; the scene.
+- Kleobis and Biton vs Dioskouroi identification; second Delphi inventory number.
+- Kritios Boy head: belongs or not.
+- Aristodikos find-spot (Olympos vs near Keratea).
+- Lady of Auxerre height (0.65 vs 0.75 m).
+- Obbink legal status (check current news before printing).
+- Sappho fr. 44 papyrus numbers.
+- Scansion of fr. 1.1 (claim 67, section 3c): own analysis, check.
+
+---
+
+## 11. BIBLIOGRAPHY: SOURCES ACTUALLY OPENED THIS SESSION
+
+**Ancient texts and public-domain editions (scans and text files)**
+1. H. T. Wharton, *Sappho* (2nd ed. 1887), archive.org `sapphomemoirtext00sappiala`; 1908 ed., Project Gutenberg #57390.
+2. J. M. Edmonds, *Lyra Graeca* I (Loeb 1922), archive.org `lyragraecabeingr01edmouoft`, `lyragraeca0001jmed`; vol. II (1924) for Anacreon and Simonides.
+3. H. L. Havell, Longinus *On the Sublime* (1890), https://www.gutenberg.org/cache/epub/17957/pg17957.txt
+4. A. D. Godley, Herodotus I (1920) archive.org `in.ernet.dli.2015.30896`; III (1922) `herodotuswitheng03herouoft`.
+5. H. G. Evelyn-White, *Hesiod, the Homeric Hymns and Homerica* (1914), archive.org `hesiodhomerichym00hesi_0`.
+6. W. R. Paton, *The Greek Anthology* III (1917), archive.org `greekanthology03pato`.
+7. J. E. Sandys, *The Odes of Pindar* (1915), archive.org `odesofpindarsand00pinduoft`.
+8. R. C. Jebb, *Bacchylides* (1905), archive.org `bacchylidespoems00bacciala`.
+9. B. P. Grenfell & A. S. Hunt, *The Oxyrhynchus Papyri* I (1898), archive.org `oxyrhynchuspapyr01grenuoft`.
+10. C. H. Oldfather, Diodorus Siculus I (Loeb 1933), LacusCurtius: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/1D*.html (book 1.98).
+11. Bibliotheca Augustana (U. Harsch), Greek texts of Sappho and Archilochus: https://tha.de/~harsch/graeca/Chronologia/S_ante06/Sappho/sap_me00.html ; .../S_ante07/Archilochos/arc_intr.html, arc_eleg.html, arc_tetr.html
+12. Suda On Line, σ 107 and σ 108: https://www.cs.uky.edu/~raphael/sol/sol-entries/sigma/107
+13. Topostext, *Marmor Parium* (trans. Newing): https://topostext.org/work/119
+14. LSJ via the Logeion API: https://anastrophe.uchicago.edu/logeion-api/detail?type=normal&w=… (λύρα, λυρικός, ἐλεγεῖον, χέλυς, ζυγόν, κόλλοψ, βάρβιτος, αὐλός and others).
+
+**Modern scholarship**
+15. P. J. Finglass & A. Kelly (eds.), *The Cambridge Companion to Sappho* (2021), Introduction excerpt: https://assets.cambridge.org/97811071/89058/excerpt/9781107189058_excerpt.pdf
+16. S. Caciagli, Brill post-print 2020 (Sappho's circle): https://cris.unibo.it/bitstream/11585/952566/5/2020%20%20BRILL%20post%20print.pdf
+17. C. M. Sampson, "Deconstructing the Provenances of P.Sapph.Obbink", *BASP* 57 (2020) 143–169 (PDF via University of Manitoba MSpace: https://mspace.lib.umanitoba.ca/items/0db5ebf1-75b4-4c23-a6a2-deb3ed6bfb31).
+18. B. Nongbri, blog posts of 30 Oct 2020 and 30 Mar 2021: https://brentnongbri.com/2021/03/30/the-retraction-of-dirk-obbinks-sappho-chapter-and-the-question-of-authenticity/
+19. J. Hammerstaedt / D. Obbink pages at the Center for Hellenic Studies: https://www-current.chs.harvard.edu/?p=229163 ; https://classics-at.chs.harvard.edu/classics4-dirk-obbink-text-apparatus-criticus-and-translation/
+20. M. Marcovich, "A New Poem of Archilochus: P. Colon. inv. 7511" (offprint PDF): https://antiquitasviva.com/wp-content/uploads/2021/05/24.1-2.28.-marcovich-m.-a-new-poem-of-archilochus.-p.-colon.-inv.-7511.pdf
+21. Living Poets (Durham): https://livingpoets.dur.ac.uk/w/index.php/Mnesiepes_inscription ; .../Archilochus:_A_Guide_to_Selected_Sources
+22. Classical Quarterly abstract on the date of Archilochus: https://www.cambridge.org/core/journals/classical-quarterly/article/abs/date-of-archilochos1/671734C8D9ADD5EE99015C12064B9C3D
+23. University of Bristol, Sappho and Alcaeus project page: https://www.bristol.ac.uk/classics/research/projects/sappho-and-alcaeus/
+24. J. B. Carter & L. J. Steinberg, "Kouroi and Statistics", *AJA* 114 (2010): https://ajaonline.org/wp-content/uploads/2011/12/1141_Carter.pdf
+25. A. Stewart, *AJA* 112.3 (2008), abstract: https://www.ajaonline.org/node/240
+26. B. Solard et al., "Back to Black", *Archaeological and Anthropological Sciences* 15 (2023) 135, doi 10.1007/s12520-023-01822-4: https://discovery.ucl.ac.uk/10175828/1/Solard%20et%20al.%202023_Back%20to%20Black.pdf
+27. A. Amadori, tesi, Università di Padova (François Vase): https://thesis.unipd.it/retrieve/adb6a2cb-37bc-4e72-82e4-9d0589b326e2/Amadori_Alberto.pdf
+28. C. Mazet, *MEFRA* 135-1 (2023): https://journals.openedition.org/mefra/14520
+29. Ancient World Magazine, "Phrasikleia and the boy": https://www.ancientworldmagazine.com/articles/phrasikleia-boy-attic-statues/
+30. Eurozine (18 Sept 2008), "Why is laughter almost non-existent in ancient Greek sculpture?": https://eurozine.com/why-is-laughter-almost-non-existent-in-ancient-greek-sculpture
+31. Smarthistory via LibreTexts, Anavysos Kouros and Peplos Kore pages: https://human.libretexts.org/Bookshelves/Art/SmartHistory_of_Art_2e/ (10.3.03, 10.3.04)
+
+**Museums, databases, catalogues**
+32. J. Paul Getty Museum, "Understanding Black- and Red-Figure Vases": https://www.getty.edu/art/exhibitions/colors_clay/extra_understanding_vases.html ; Getty Voices "Attic pots and atomic particles": https://getty.edu/news/getty-voices-attic-pots-and-atomic-particles
+33. Vatican Museums, Exekias amphora page: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/museo-gregoriano-etrusco/sala-xix--emiciclo-inferiore--collezione-dei-vasi--ceramica-atti/anfora-attica-a-figure-nere-firmata-da-exekias.html
+34. Museum of Classical Archaeology, Cambridge, cast records: https://museum.classics.cam.ac.uk/collections/casts/<slug> (Auxerre goddess, Kore of Nikandre, Kleobis, Sunium kouros, Samian kouros, Volomandra kouros, Peplos kore and peplos-kore-restored, Antenor kore, Kore of Euthydikos, Kritios Boy, Dipylon head).
+35. Metropolitan Museum Collection API: https://collectionapi.metmuseum.org/public/collection/v1/objects/<id> (253370, 255154, 250551, 253349, 251097, 255946, 248306, 255894, 255531, 251804, 253348, 250994 and others listed in section 7).
+36. Oxford Faculty of Classics news, Beazley Archive 120,000 records: https://www.classics.ox.ac.uk/node/1273556
+37. NASA Five Millennium Canon of Solar Eclipses, −0699 to −0600: https://eclipse.gsfc.nasa.gov/SEcat5/SE-0699--0600.html
+38. Pleiades gazetteer JSON: https://pleiades.stoa.org/places/<id>/json (IDs in section 3a).
+39. Wikimedia Commons API (file titles and licence metadata, section 7).
+40. Oxyrhynchus Papyri project page: http://www.papyrology.ox.ac.uk/POxy/
+
+(Search-engine summaries used for Munich 2301/2307/2416/8729, the Warsaw hydria, the Pompeii fresco, Aristodikos, the Elgin lyre and the Perserschutt excavators are not listed as sources; the claims resting on them are marked medium or UNVERIFIED.)
