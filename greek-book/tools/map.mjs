@@ -424,7 +424,7 @@ function placeBox(position, w, h, W, H, margin) {
   return { x, y };
 }
 function niceKm(target) {
-  const nice = [1, 2, 5, 10, 20, 25, 50, 100, 150, 200, 250, 300, 400, 500, 750, 1000, 1500, 2000];
+  const nice = [1, 2, 4, 5, 10, 20, 40, 50, 100, 200, 300, 400, 500, 1000, 2000];
   let best = nice[0];
   for (const v of nice) if (v <= target) best = v;
   return best;
@@ -490,9 +490,10 @@ async function renderMap(spec, name, opt = {}) {
   }
   if (layers.rivers) {
     const ro = typeof layers.rivers === 'object' ? layers.rivers : {};
-    const maxRank = ro.maxRank ?? (detail === '10m' ? 9 : 7);
+    const maxRank = ro.maxRank ?? (ro.names ? 99 : detail === '10m' ? 9 : 7);
     const names = ro.names ? new Set(ro.names) : null;
-    const rivers = linesOf(await loadNE(`ne_${detail}_rivers_lake_centerlines`), (p) => p.featurecla === 'River' && (p.scalerank ?? 0) <= maxRank && (!names || names.has(p.name) || names.has(p.name_en)))
+    const rdet = ro.detail || detail;
+    const rivers = linesOf(await loadNE(`ne_${rdet}_rivers_lake_centerlines`), (p) => (p.featurecla === 'River' || (names && p.featurecla === 'Lake Centerline')) && (p.scalerank ?? 0) <= maxRank && (!names || names.has(p.name) || names.has(p.name_en)))
       .filter((p) => boundsHit(p.bounds, gb));
     const byW = new Map();
     for (const r of rivers) {
@@ -777,13 +778,14 @@ async function renderMap(spec, name, opt = {}) {
   // ---- scale bar -----------------------------------------------------------------
   if (spec.scalebar !== false) {
     const sb = spec.scalebar || {};
-    const km = sb.km || niceKm(W * 0.2 * kmPt);
+    const km = sb.km || niceKm(Math.min(W * 0.13, 150) * kmPt);
     const len = km / kmPt;
     const st = { font: 'sans', size: 6.6, weight: 400 };
     const k = styleClass({ ...st, color: 'ink' });
     const h = 3, pad = 5;
     const tail = textWidth(' km', st);
-    const bw = len + pad * 2 + tail + 4, bh = 19 + (sb.miles ? 12 : 0);
+    const miW = sb.miles ? (niceKm(km * 0.621371) / 0.621371) / kmPt + textWidth(' 0000 miles', st) : 0;
+    const bw = Math.max(len + tail + 4, miW) + pad * 2, bh = 19 + (sb.miles ? 12 : 0);
     const { x, y } = placeBox(sb.position || 'bottom-right', bw, bh, W, H, margin);
     let s = `<g transform="translate(${r1(x)} ${r1(y)})"><rect width="${r1(bw)}" height="${r1(bh)}" fill="${pal.paper}" fill-opacity="${sb.box === false ? 0 : 0.88}"${sb.box === false ? '' : ` stroke="${pal.frame}" stroke-width=".5"`}/>`;
     const by = 13;
@@ -918,7 +920,8 @@ async function renderMap(spec, name, opt = {}) {
       if (!best || sc < best.sc) best = { ...c, box, sc };
     });
     ch = best;
-    if (best.sc > 6 && !L.l.allowOverlap) warn(`label "${L.lines.map((q) => q.t).join(' ')}" overlaps (cost ${best.sc.toFixed(1)}, pos ${best.pos})`);
+    const hard = placed.reduce((a, p) => a + boxOverlap(best.box, p.box), 0) + obstacles.reduce((a, o) => a + (o.w >= 3 && o.owner !== L ? boxOverlap(best.box, o.box) : 0), 0);
+    if (hard > 3 && !L.l.allowOverlap) warn(`label "${L.lines.map((q) => q.t).join(' ')}" overlaps another label or symbol (${hard.toFixed(0)} pt², pos ${best.pos})`);
     placed.push({ box: best.box, L });
     // render
     const bx = ch.x0, by = ch.y0;

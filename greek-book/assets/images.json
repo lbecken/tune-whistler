@@ -147,8 +147,9 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Marble_statue_of_Poseidon_from_Melos._125-100_B.C.jpg",
     "origin": "Wikimedia Commons",
-    "width": 1733,
-    "height": 2600
+    "width": 1040,
+    "height": 1872,
+    "note": "cropped to the statue (x 0.2-0.8, y 0.06-0.78)"
   },
   "demo-schliemann": {
     "file": "assets/img/demo-schliemann.jpg",

@@ -153,6 +153,11 @@ svg { overflow: hidden; }
 .z-front { z-index: 4 !important; }
 
 /* stacks: a vertical flow of blocks inside one grid area */
+/* nested grid that keeps the spread's column lines (use c13 / c18e etc. inside) */
+.sub { display: grid; grid-template-columns: subgrid; row-gap: 4mm; align-content: start; }
+.sub.rows { grid-template-rows: subgrid; }
+.sub > * { min-width: 0; min-height: 0; }
+
 .stack { display: flex; flex-direction: column; gap: 4mm; }
 .stack.tight { gap: 2.5mm; }
 .stack.loose { gap: 6mm; }
@@ -278,6 +283,8 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .hero.scrim-left::after   { background: linear-gradient(to right, rgba(20,14,10,.8) 0%, rgba(20,14,10,.45) 30%, rgba(20,14,10,0) 58%); }
 .hero.scrim-right::after  { background: linear-gradient(to left, rgba(20,14,10,.8) 0%, rgba(20,14,10,.45) 30%, rgba(20,14,10,0) 58%); }
 .hero.scrim-full::after   { background: rgba(20,14,10,.42); }
+.hero.fade-left::after    { background: linear-gradient(to right, var(--black-glaze) 0%, rgba(27,23,20,.85) 12%, rgba(27,23,20,0) 42%); }
+.hero.fade-right::after   { background: linear-gradient(to left, var(--black-glaze) 0%, rgba(27,23,20,.85) 12%, rgba(27,23,20,0) 42%); }
 .hero.fade-paper::after   { background: linear-gradient(to bottom, rgba(245,239,226,0) 60%, var(--paper) 100%); }
 .hero .hero-credit, .hero figcaption {
   position: absolute; z-index: 1; right: 4mm; bottom: 3mm; max-width: 70mm; text-align: right;
@@ -293,8 +300,9 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .annotated.cutout > img { filter: drop-shadow(0 2mm 3mm rgba(40,25,10,.3)); }
 .annotated > svg.leaders { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2; }
 .leaders line, .leaders polyline { stroke: var(--leader, var(--ink)); stroke-width: .3mm; fill: none; vector-effect: non-scaling-stroke; }
-.leaders circle { fill: var(--paper); stroke: var(--leader, var(--ink)); stroke-width: .3mm; vector-effect: non-scaling-stroke; }
+.leaders circle { fill: none; stroke: none; }
 .leaders circle.dot { fill: var(--leader, var(--ink)); }
+.leaders circle.ring { fill: none; stroke: var(--leader, var(--ink)); stroke-width: .3mm; vector-effect: non-scaling-stroke; }
 .annotated .note {
   position: absolute; z-index: 3; width: var(--w, 40mm);
   font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft);
@@ -417,11 +425,12 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .num {
   display: inline-flex; align-items: center; justify-content: center;
   width: 3.9mm; height: 3.9mm; border-radius: 50%; vertical-align: .1mm;
-  background: var(--accent); color: #fff;
-  font: 700 7pt/1 var(--f-sans); font-style: normal; letter-spacing: 0; text-indent: 0;
+  background: var(--num, var(--accent)); color: #fff;
+  font: 700 7pt/1 var(--f-sans); font-style: normal; letter-spacing: 0; text-indent: 0; font-variant-numeric: lining-nums;
 }
 .num.sea { background: var(--aegean); }
 .num.ink { background: var(--ink); }
+.num.tc  { background: var(--terracotta); }
 
 /* ---------- 15. Horizontal timeline ------------------------------------- */
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; grid-template-rows: auto auto 1fr; column-gap: 3mm; }
@@ -446,8 +455,8 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 /* ---------- 16. Gallery of profile cards -------------------------------- */
 .gallery { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); grid-auto-rows: 1fr; gap: 4mm; }
 .card { display: flex; flex-direction: column; background: var(--paper-deep); min-height: 0; overflow: hidden; }
-.card > img { flex: 1 1 auto; min-height: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 20%); background: #d8ccb2; }
-.card .card-body { flex: 0 0 auto; padding: 2.4mm 3mm 3mm; font: 400 7.8pt/10.4pt var(--f-sans); }
+.card > img { flex: 0 0 var(--img-h, 64%); min-height: 0; width: 100%; height: var(--img-h, 64%); object-fit: cover; object-position: var(--pos, 50% 20%); background: #d8ccb2; }
+.card .card-body { flex: 1 1 auto; padding: 2.4mm 3mm 3mm; font: 400 7.8pt/10.4pt var(--f-sans); }
 .card h4 { display: flex; align-items: baseline; justify-content: space-between; gap: 2mm; font: 600 15pt/1 var(--f-display); color: var(--ink); margin-bottom: 1mm; }
 .card h4 .gr { font-size: 9.5pt; color: var(--accent); font-weight: 400; }
 .card .role { font: 700 6.8pt/1.25 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2mm; }
@@ -455,11 +464,11 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .card .attr::before { content: "Look for: "; font-weight: 700; color: var(--ink); }
 
 /* ---------- 17. Big question -------------------------------------------- */
-.bigq { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto; column-gap: 9mm; row-gap: 3.4mm; position: relative; }
+.bigq { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto 1fr; align-items: start; column-gap: 9mm; row-gap: 3.4mm; position: relative; }
 .bigq > .question { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 1.6mm; }
 .bigq > .question::before { content: "The big question"; font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
 .bigq > .question h3 { font: 600 26pt/26pt var(--f-display); color: var(--ink); text-wrap: balance; }
-.bigq > .side { font: 400 8.6pt/11.6pt var(--f-sans); padding-top: 2.6mm; border-top: 1.4mm solid; display: flex; flex-direction: column; gap: 1.8mm; }
+.bigq > .side { font: 400 9pt/12.4pt var(--f-sans); padding-top: 2.6mm; border-top: 1.4mm solid; display: flex; flex-direction: column; gap: 1.8mm; }
 .bigq > .side h4 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; }
 .bigq > .side.for { border-color: var(--aegean); }
 .bigq > .side.for h4 { color: var(--aegean); }
@@ -474,12 +483,14 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
   width: 7mm; height: 7mm; border-radius: 50%; background: var(--accent); color: var(--paper);
   font: 700 13pt/7mm var(--f-display); text-align: center;
 }
-.bigq > .verdict { grid-column: 1 / -1; background: var(--paper-deep); padding: 2.6mm 3.4mm; font: 400 8.6pt/11.6pt var(--f-sans); }
+.bigq > .verdict { grid-column: 1 / -1; align-self: end; background: var(--paper-deep); padding: 2.6mm 3.4mm; font: 400 8.6pt/11.6pt var(--f-sans); }
 .bigq > .verdict::before { content: "Verdict \2014 "; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 7.4pt; color: var(--accent); }
 
 /* ---------- 18. Maps ----------------------------------------------------- */
 .map { position: relative; margin: 0; overflow: hidden; background: var(--sea-light); }
 .map > svg { display: block; width: 100%; height: 100%; }
+.map.natural { align-self: start; background: none; }
+.map.natural > svg { height: auto; }
 .map.map-missing {
   display: flex; align-items: center; justify-content: center; text-align: center;
   background: repeating-linear-gradient(135deg, var(--sea-light) 0 4mm, #c6d8dd 4mm 8mm);
@@ -491,13 +502,14 @@ ol.legend { list-style: none; margin: 0; padding: 0; counter-reset: lg; display:
 ol.legend > li { counter-increment: lg; position: relative; padding-left: 6mm; }
 ol.legend > li::before {
   content: counter(lg); position: absolute; left: 0; top: .2mm;
-  width: 3.9mm; height: 3.9mm; border-radius: 50%; background: var(--accent); color: #fff;
+  width: 3.9mm; height: 3.9mm; border-radius: 50%; background: var(--num, var(--accent)); color: #fff;
   font: 700 7pt/3.9mm var(--f-sans); text-align: center;
 }
 ol.legend > li[value]::before { content: attr(value); }
 ol.legend b { font-weight: 700; }
-ol.legend.cols-2 { display: block; column-count: 2; column-gap: 4mm; }
-ol.legend.cols-2 > li { break-inside: avoid; margin-bottom: 1.8mm; }
+ol.legend.cols-2, ol.legend.cols-3 { display: block; column-count: 2; column-gap: 4mm; }
+ol.legend.cols-3 { column-count: 3; }
+ol.legend.cols-2 > li, ol.legend.cols-3 > li { break-inside: avoid; margin-bottom: 1.8mm; }
 
 /* ---------- 19. Numbered steps ------------------------------------------ */
 ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: st; display: flex; flex-direction: column; gap: 2.6mm; font: 400 8.4pt/11.4pt var(--f-sans); }
@@ -505,7 +517,7 @@ ol.steps > li { counter-increment: st; display: grid; grid-template-columns: 8mm
 ol.steps > li::before {
   content: counter(st); grid-row: span 2; width: 8mm; height: 8mm; border-radius: 50%;
   border: .5mm solid var(--accent); color: var(--accent);
-  font: 700 15pt/7mm var(--f-display); text-align: center;
+  font: 700 15pt/7mm var(--f-display); text-align: center; font-variant-numeric: lining-nums;
 }
 ol.steps > li b { display: block; font-weight: 700; }
 ol.steps.across { flex-direction: row; gap: 4mm; }
@@ -565,7 +577,6 @@ ol.steps.across > li::before { grid-row: auto; }
 .spread.dark .box.words blockquote { color: var(--paper); }
 .spread.dark .box.epic { background: radial-gradient(120% 80% at 85% -10%, rgba(184,137,43,.3), rgba(184,137,43,0) 60%), #0f0c0a; }
 .spread.dark .leaders { --leader: #D9CDB6; }
-.spread.dark .leaders circle { fill: var(--black-glaze); }
 .spread.dark .facts .lbl { color: #BDB19E; }
 .spread.dark .facts .lbl b { color: var(--paper); }
 .spread.dark .card { background: rgba(245,239,226,.07); }
