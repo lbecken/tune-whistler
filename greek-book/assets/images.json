@@ -2194,6 +2194,25 @@
       0.6
     ]
   },
+  "c12-ask-aegeus-kylix": {
+    "file": "assets/img/c12-ask-aegeus-kylix.jpg",
+    "title": "Aegeus consults Themis at Delphi; Attic red-figure kylix by the Kodros Painter, 440–430 BCE, Berlin F 2538",
+    "author": "Kodros Painter",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Themis_Aigeus_Antikensammlung_Berlin_F2538_n2.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Themis_Aigeus_Antikensammlung_Berlin_F2538_n2.jpg",
+    "width": 1767,
+    "height": 1737,
+    "note": "",
+    "ref": "File:Themis Aigeus Antikensammlung Berlin F2538 n2.jpg",
+    "credit": "User:Bibi Saint-Pol, own work, 2008-02-16",
+    "sourceSize": [
+      1767,
+      1737
+    ]
+  },
   "c12-ask-delphi-sanctuary": {
     "file": "assets/img/c12-ask-delphi-sanctuary.jpg",
     "title": "Delphi: the theatre, the temple of Apollo and the Athenian Treasury",
@@ -2211,6 +2230,25 @@
     "sourceSize": [
       4172,
       2652
+    ]
+  },
+  "c12-ask-dodona-theater": {
+    "file": "assets/img/c12-ask-dodona-theater.jpg",
+    "title": "The theater at the sanctuary of Zeus, Dodona",
+    "author": "Mark Landon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodona_1990_-_theater_from_S.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Dodona_1990_-_theater_from_S.jpg/3840px-Dodona_1990_-_theater_from_S.jpg",
+    "width": 2600,
+    "height": 1686,
+    "note": "",
+    "ref": "File:Dodona 1990 - theater from S.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4564,
+      2960
     ]
   },
   "c12-gift-asklepios-relief": {
