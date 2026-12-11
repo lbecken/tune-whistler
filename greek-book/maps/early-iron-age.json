@@ -24,7 +24,7 @@
  "legend": {
   "position": "top-right",
   "title": "Key",
-  "width": 44,
+  "width": 52,
   "items": [
    {
     "symbol": "star",
@@ -87,20 +87,26 @@
     },
     {
      "via": [
-      24.58,
-      37.7
+      24.6,
+      37.6
      ]
     },
     {
      "via": [
-      24.8,
-      37.56
+      24.82,
+      37.535
      ]
     },
     {
      "via": [
-      25.25,
-      37.3
+      25.05,
+      37.5
+     ]
+    },
+    {
+     "via": [
+      25.3,
+      37.32
      ]
     },
     {
@@ -117,25 +123,25 @@
     },
     {
      "via": [
-      27.1,
-      36.6
+      26.9,
+      36.55
      ]
     },
     {
      "via": [
-      27.5,
-      35.92
+      27.45,
+      35.8
      ]
     },
     [
      29.3,
-     35.9
+     35.75
     ]
    ],
    "style": "dashed",
    "color": "accent",
    "width": 0.9,
-   "arrows": "both",
+   "arrows": "end",
    "legend": "Euboean and Phoenician sea lanes",
    "atSea": true,
    "tension": 0.3
@@ -252,8 +258,8 @@
   {
    "text": "EUBOEA",
    "kind": "region",
-   "lon": 24.12,
-   "lat": 38.6,
+   "lon": 24.15,
+   "lat": 38.63,
    "size": 7,
    "rotate": -36
   },
@@ -285,7 +291,8 @@
    "lon": 23.8,
    "lat": 38.4,
    "pos": "E",
-   "dy": 0.6
+   "dy": 1.0,
+   "dx": 0.3
   },
   {
    "text": "Athens",

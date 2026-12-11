@@ -1636,6 +1636,113 @@
       3456
     ]
   },
+  "c09-crea-ludovisi-throne": {
+    "file": "assets/img/c09-crea-ludovisi-throne.jpg",
+    "title": "The 'Ludovisi Throne': Aphrodite rising from the sea, marble relief, c. 460 BCE, Palazzo Altemps, Rome",
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ludovisi_throne_Altemps_Inv8570.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Ludovisi_throne_Altemps_Inv8570.jpg",
+    "width": 2600,
+    "height": 1661,
+    "note": "",
+    "ref": "File:Ludovisi throne Altemps Inv8570.jpg",
+    "credit": "Marie-Lan Nguyen (September 2009)",
+    "sourceSize": [
+      3600,
+      2300
+    ]
+  },
+  "c09-crea-rhea-stone-pelike": {
+    "file": "assets/img/c09-crea-rhea-stone-pelike.jpg",
+    "title": "Rhea hands Kronos the swaddled stone, Attic red-figure pelike attributed to the Nausicaä Painter, c. 460–450 BCE, Met 06.1021.144",
+    "author": "Original painter: Unknown, attributed to the Nausicaä Painter Photograph: Met museum",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Rhea_handing_a_swaddled_stone_to_Cronus,_Attic_terracotta_pelike,_c._460%E2%80%93450_BC,_Met_06.1021.144.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Rhea_handing_a_swaddled_stone_to_Cronus%2C_Attic_terracotta_pelike%2C_c._460%E2%80%93450_BC%2C_Met_06.1021.144.jpg",
+    "width": 2599,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Rhea handing a swaddled stone to Cronus, Attic terracotta pelike, c. 460–450 BC, Met 06.1021.144.jpg",
+    "credit": "Met museum website: https://www.metmuseum.org/art/collection/search/247308",
+    "sourceSize": [
+      3791,
+      3792
+    ]
+  },
+  "c09-war-atlas-prometheus": {
+    "file": "assets/img/c09-war-atlas-prometheus.jpg",
+    "title": "Atlas and Prometheus, Laconian kylix by the Arkesilas Painter, c. 550 BCE, Vatican 16592",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arkesilas_Painter_-_Atlas_and_Prometheus_-_Vaticano_MV-MGE_16592_-_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Arkesilas_Painter_-_Atlas_and_Prometheus_-_Vaticano_MV-MGE_16592_-_01.jpg/3840px-Arkesilas_Painter_-_Atlas_and_Prometheus_-_Vaticano_MV-MGE_16592_-_01.jpg",
+    "width": 2600,
+    "height": 2261,
+    "note": "",
+    "ref": "File:Arkesilas Painter - Atlas and Prometheus - Vaticano MV-MGE 16592 - 01.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.08,
+      0.08,
+      0.86,
+      0.86
+    ],
+    "sourceSize": [
+      4980,
+      4331
+    ]
+  },
+  "c09-war-pandora-krater": {
+    "file": "assets/img/c09-war-pandora-krater.jpg",
+    "title": "Creation of Pandora, Attic red-figure calyx-krater by the Niobid Painter, British Museum 1856,1213.1",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Niobid_Painter_ARV_601_23_creation_of_Pandora_-_chorus_of_women_-_Pans_-_satyrs_and_maenad_(01).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Niobid_Painter_ARV_601_23_creation_of_Pandora_-_chorus_of_women_-_Pans_-_satyrs_and_maenad_%2801%29.jpg/1920px-Niobid_Painter_ARV_601_23_creation_of_Pandora_-_chorus_of_women_-_Pans_-_satyrs_and_maenad_%2801%29.jpg",
+    "width": 1920,
+    "height": 1214,
+    "note": "",
+    "ref": "File:Niobid Painter ARV 601 23 creation of Pandora - chorus of women - Pans - satyrs and maenad (01).jpg",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0.02,
+      1,
+      0.445
+    ],
+    "sourceSize": [
+      3362,
+      4779
+    ]
+  },
+  "c09-war-zeus-typhon": {
+    "file": "assets/img/c09-war-zeus-typhon.jpg",
+    "title": "Zeus attacks Typhon, Chalcidian black-figure hydria, Munich Staatliche Antikensammlungen 596",
+    "author": "User:Bibi Saint-Pol",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeus_Typhon_Staatliche_Antikensammlungen_596.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Zeus_Typhon_Staatliche_Antikensammlungen_596.jpg",
+    "width": 2016,
+    "height": 1264,
+    "note": "",
+    "ref": "File:Zeus Typhon Staatliche Antikensammlungen 596.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2016,
+      1264
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",

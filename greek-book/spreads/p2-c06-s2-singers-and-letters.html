@@ -14,11 +14,26 @@
     .sgl .text p + p { text-indent: 0; margin-top: 1.4mm; }
 
     /* Nestor's Cup: photo and drawing stacked, caption beside */
-    .sgl .nestor { display: grid; grid-template-columns: 1fr 41mm; grid-template-rows: 1fr auto; column-gap: 3mm; row-gap: 1.6mm; margin: 0; }
+    .sgl .nestor { display: grid; grid-template-columns: 1fr 46mm; grid-template-rows: 1fr auto; column-gap: 3mm; row-gap: 1.8mm; margin: 0; }
     .sgl .nestor img { display: block; width: 100%; height: 100%; object-fit: cover; min-height: 0; }
     .sgl .nestor .photo { grid-column: 1; grid-row: 1; object-position: 50% 45%; }
-    .sgl .nestor .drawing { grid-column: 1; grid-row: 2; height: auto; aspect-ratio: 2600 / 506; object-fit: contain; }
-    .sgl .nestor figcaption { grid-column: 2; grid-row: 1 / 3; align-self: end; }
+    .sgl .nestor .drawing { grid-column: 1 / -1; grid-row: 2; height: auto; aspect-ratio: 2600 / 506; object-fit: contain; }
+    .sgl .nestor figcaption { grid-column: 2; grid-row: 1; align-self: end; }
+
+    /* date diagram in the How box */
+    .sgl svg.dates { display: block; overflow: visible; margin-top: auto; }
+    .sgl svg.dates .grid line { stroke: color-mix(in srgb, #14425F 18%, transparent); stroke-width: .2; }
+    .sgl svg.dates .axis { stroke: #14425F; stroke-width: .3; }
+    .sgl svg.dates text { font-family: var(--f-sans); fill: #14425F; }
+    .sgl svg.dates .yr { font-size: 2.5px; text-anchor: middle; fill: var(--ink-soft); }
+    .sgl svg.dates .lb { font-size: 2.6px; font-weight: 600; }
+    .sgl svg.dates .lb.e { text-anchor: end; }
+    .sgl svg.dates .lb.b { font-weight: 700; }
+    .sgl svg.dates .pt { fill: #14425F; }
+    .sgl svg.dates .pt.alt, .sgl svg.dates .band.alt { fill: color-mix(in srgb, #14425F 45%, #fff); }
+    .sgl svg.dates .band { fill: #14425F; }
+    .sgl svg.dates .arrow { fill: none; stroke: color-mix(in srgb, #14425F 45%, #fff); stroke-width: .35; }
+    .sgl .box.words blockquote { font-size: 10pt; line-height: 13pt; }
 
     /* letter chart */
     .sgl .abc { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto; column-gap: 6mm; row-gap: 2.2mm; }
@@ -28,7 +43,7 @@
     .sgl .abc .head p { font: 400 8pt/10.6pt var(--f-sans); color: var(--ink-soft); }
     .sgl .abc table { border-collapse: collapse; width: 100%; align-self: start; }
     .sgl .abc th { font: 700 7pt/1.1 var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); text-align: left; padding: 0 1.2mm 1.2mm 0; border-bottom: .35mm solid var(--accent); vertical-align: bottom; }
-    .sgl .abc td { font: 400 8pt/1 var(--f-sans); color: var(--ink); padding: .55mm 1.2mm .55mm 0; border-bottom: .2mm solid color-mix(in srgb, var(--ink) 14%, transparent); vertical-align: middle; white-space: nowrap; }
+    .sgl .abc td { font: 400 8pt/1 var(--f-sans); color: var(--ink); padding: .4mm 1.2mm .4mm 0; border-bottom: .2mm solid color-mix(in srgb, var(--ink) 14%, transparent); vertical-align: middle; white-space: nowrap; }
     .sgl .abc td.g { font: 400 12pt/1 var(--f-greek); color: var(--accent); }
     .sgl .abc td.g small { font-size: 9.5pt; color: var(--ink); margin-left: 1mm; }
     .sgl .abc td.p .ph { font-size: 12pt; line-height: 1; color: var(--ink); display: inline-block; width: 5.2mm; }
@@ -57,31 +72,37 @@
   </header>
   <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Homer’s poems grew out of songs composed aloud. Greek had been written once before, in Linear B <span class="xref" data-chapter="3">Chapter 3</span>. Now the Greeks borrowed the Phoenicians’ letters and added something new: <b>vowels</b>.</p>
 
-  <figure class="fig" style="grid-column: c1 / c7e; grid-row: r3 / r8e; --pos: 50% 40%">
+  <figure class="fig" style="grid-column: c1 / c8e; grid-row: r3 / r9e; --pos: 50% 40%">
     <img data-img="c06-song-guslar-1931" alt="An old bearded man seated with a one-stringed fiddle and its bow, two boys in fezzes and two men standing beside him">
-    <figcaption><b>The singer and his listeners.</b> Arif Hajdarović with his gusle at Dobrun, near Višegrad, in August 1931, two years before Parry’s first trip; Slovenian Ethnographic Museum. Singers learned as boys, by listening.</figcaption>
+    <figcaption><b>A singer and his listeners.</b> Arif Hajdarović with his gusle at Dobrun, near Višegrad, in 1931, two years before Parry came; Slovenian Ethnographic Museum. Singers learned as boys, by listening.</figcaption>
   </figure>
 
-  <div class="text" style="grid-column: c8 / c12e; grid-row: r3 / r8e">
-    <h3 class="subhead">Composing as they sang</h3>
-    <p>In the 1930s Milman Parry recorded singers in Yugoslavia to find out how poems like Homer’s were made <span class="xref" data-chapter="8">Chapter 8</span>. His machine had two turntables, so no part of a song was lost when a disc ran out.</p>
-    <p>The singers had not memorized their songs, his colleague Albert Lord found. They composed as they performed, at ten to twenty lines a minute, to a one-stringed bowed instrument, the gusle. Every line had ten syllables, with a break after the fourth.</p>
-    <p>Their tool was the formula, in Parry’s words “a group of words which is regularly employed under the same metrical conditions to express a given essential idea”. Homer’s “swift-footed Achilles” is one <span class="xref" data-chapter="7">Chapter 7</span>.</p>
-    <p>Boys learned by listening, then trying, then singing before a critical audience. The star, Avdo Međedović, was 60 or 65. Lord called him “our Yugoslav Homer”.</p>
+  <div class="stack" style="grid-column: c9 / c12e; grid-row: r3 / r9e; justify-content: space-between">
+    <div class="text">
+      <h3 class="subhead">Composing as they sang</h3>
+      <p>In the 1930s Milman Parry recorded singers in Yugoslavia to learn how poems like Homer’s were made <span class="xref" data-chapter="8">Chapter 8</span>. His machine had two turntables, so no part of a song was lost when a disc ran out.</p>
+      <p>The singers, his student Albert Lord found, had not memorized their songs. They composed as they sang, ten to twenty lines a minute, to the gusle, a one-stringed bowed instrument.</p>
+      <p>Their tool was the formula, in Parry’s words “a group of words which is regularly employed under the same metrical conditions to express a given essential idea”, like Homer’s “swift-footed Achilles” <span class="xref" data-chapter="7">Chapter 7</span>. Lord called their star, Avdo Međedović, “our Yugoslav Homer”.</p>
+    </div>
+    <aside class="box myth">
+      <p class="claim">Great bards were blind, like Demodocus.</p>
+      <p class="truth">In 1930s Yugoslavia, Lord found, blind singers “were not important carriers of the tradition.” One kept his gusle in a bag so pranksters could not soap its string.</p>
+    </aside>
   </div>
 
-  <div class="text" style="grid-column: c1 / c5e; grid-row: r9 / r12e">
+  <div class="text" style="grid-column: c1 / c6e; grid-row: r10 / r12e">
     <h3 class="subhead">Bards inside the <i>Odyssey</i></h3>
-    <p>At the Phaeacian feast a herald leads in Demodocus. The Muse “gave him both good and evil; of his sight she deprived him, but gave him the gift of sweet song” <span class="ref">8.63–64</span>. His lyre hangs on a peg above his chair, with a cup of wine beside him <span class="ref">8.65–70</span>.</p>
-    <p>On Ithaca, Phemius must sing for the suitors <span class="ref">1.325–327</span>. When Odysseus kills them, he begs: “Self-taught am I, and the god has planted in my heart all manner of lays” <span class="ref">22.347–348</span>. He is spared. <span class="ref">Trans. A. T. Murray, 1919</span></p>
+    <p>The blind singer Demodocus entertains the Phaeacians. The Muse “gave him both good and evil; of his sight she deprived him, but gave him the gift of sweet song” <span class="ref">8.63–64</span>.</p>
+    <p>On Ithaca, Phemius must sing for the suitors <span class="ref">1.325–327</span>. When Odysseus kills them, Phemius begs, “Self-taught am I, and the god has planted in my heart all manner of lays” <span class="ref">22.347–348</span>, and is spared.</p>
   </div>
 
-  <aside class="box myth" style="grid-column: c6 / c9e; grid-row: r9 / r12e">
-    <p class="claim">Great bards were blind, like Demodocus.</p>
-    <p class="truth">In Yugoslavia in 1934–35, Lord wrote, blind singers “were not important carriers of the tradition.” One blind singer kept his gusle in a bag so that pranksters could not soap its string.</p>
+  <aside class="box words" style="grid-column: c7 / c9e; grid-row: r10 / r12e; align-self: start">
+    <blockquote>for men praise that song the most which comes the newest to their ears</blockquote>
+    <p class="source">Telemachus, <i>Odyssey</i> 1.351–352</p>
+    <p class="note">All <i>Odyssey</i> quotations: trans. A. T. Murray, 1919</p>
   </aside>
 
-  <aside class="box greek" style="grid-column: c10 / c12e; grid-row: r9 / r12e">
+  <aside class="box greek" style="grid-column: c10 / c12e; grid-row: r10 / r12e">
     <div class="word" lang="el">ἀοιδός</div>
     <div class="translit">aoidos <span class="pron">· ah-oy-DOSS</span></div>
     <p class="meaning">A singer of tales. Homer calls bards “the tribe of minstrels” <span class="ref">Od. 8.481</span>.</p>
@@ -89,32 +110,44 @@
   </aside>
 
   <!-- ===================== RIGHT PAGE: the letters ===================== -->
-  <div class="text" style="grid-column: c13 / c18e; grid-row: r1 / r3e">
+  <div class="text" style="grid-column: c13 / c18e; grid-row: r1 / r2e">
     <h3 class="subhead">Borrowed letters, new vowels</h3>
-    <p>Herodotus said Phoenicians “who came with Cadmus”, a hero of myth, brought the alphabet, and that Greeks called their letters <i>phoinikeia</i> <span class="ref">Histories 5.58</span>. The hero is legend; the Phoenician source is right.</p>
-    <p>Phoenician had 22 letters, all consonants. The Greeks turned letters for sounds Greek lacked into vowels: <i>aleph</i>, a catch in the throat, became alpha. New letters went on the end.</p>
+    <p>Herodotus said Phoenicians “who came with Cadmus”, a hero of myth, brought the alphabet <span class="ref">5.58, trans. Godley 1920</span>. The hero is legend; the source is right. Phoenician had 22 letters, all consonants. The Greeks turned letters for sounds Greek lacked into vowels, and added new letters at the end.</p>
   </div>
 
-  <aside class="box how" style="grid-column: c13 / c18e; grid-row: r4 / r6e">
+  <aside class="box how" style="grid-column: c13 / c18e; grid-row: r3 / r6e">
     <h3>When did it happen?</h3>
-    <p>Most scholars say around 800 BCE, in or just before the 8th century, a view going back to Rhys Carpenter in 1933. Many experts on Semitic scripts argue for the 11th to 9th century, and Willemijn Waal for about 1050 BCE or earlier, on materials that have rotted away. Her Leiden team adds radiocarbon dates: if Late Geometric pottery began a century earlier than thought, the first Greek inscriptions date to the 9th century. The question is open.</p>
+    <p>Most scholars say around 800 BCE, a view going back to Rhys Carpenter in 1933. Many experts on Semitic scripts prefer the 11th to 9th century, and Willemijn Waal about 1050 BCE or earlier, on materials that rotted away. Her Leiden team adds radiocarbon dates: if Late Geometric pottery began a century earlier than thought, the first Greek inscriptions date to the 9th century.</p>
+    <svg class="dates" viewBox="0 0 89 21" style="width: 89mm; height: 21mm" role="img" aria-label="Timeline of the proposed dates for the Greek alphabet, 1100 to 700 BCE">
+      <g class="grid"><line x1="4" y1="1" x2="4" y2="15.5"/><line x1="24.25" y1="1" x2="24.25" y2="15.5"/><line x1="44.5" y1="1" x2="44.5" y2="15.5"/><line x1="64.75" y1="1" x2="64.75" y2="15.5"/><line x1="85" y1="1" x2="85" y2="15.5"/></g>
+      <line class="axis" x1="4" y1="15.5" x2="85" y2="15.5"/>
+      <text class="yr" x="4" y="19.6">1100 BCE</text><text class="yr" x="24.25" y="19.6">1000</text><text class="yr" x="44.5" y="19.6">900</text><text class="yr" x="64.75" y="19.6">800</text><text class="yr" x="85" y="19.6">700</text>
+      <path class="arrow" d="M14.1 3.6 H6.2 M7.6 2.4 L5.8 3.6 L7.6 4.8"/><circle class="pt alt" cx="14.1" cy="3.6" r="1.1"/>
+      <text class="lb" x="16.4" y="4.6">Waal: c. 1050 or earlier</text>
+      <rect class="band alt" x="4" y="7" width="60.75" height="1.6"/>
+      <text class="lb" x="66.4" y="8.6">Semitists</text>
+      <rect class="band" x="44.5" y="11" width="20.25" height="1.6"/>
+      <text class="lb e" x="42.8" y="12.6">Radiocarbon</text>
+      <circle class="pt" cx="64.75" cy="3.6" r="1.4"/>
+      <text class="lb b" x="67.2" y="4.6">Most: c. 800</text>
+    </svg>
   </aside>
 
-  <figure class="fig" style="grid-column: c19 / c24e; grid-row: r1 / r3e; --pos: 50% 42%">
+  <figure class="fig" style="grid-column: c19 / c24e; grid-row: r1 / r3e; --pos: 50% 46%">
     <img data-img="c06-song-dipylon-jug" alt="A round-bellied clay jug with painted bands; a line of letters is scratched around its shoulder">
-    <figcaption><b>A prize for a dancer.</b> This Athenian jug, c. 740–730 BCE, carries the oldest Greek inscription from Athens, a hexameter: “Whoever of all the dancers now dances most playfully…” (translated for this book). National Archaeological Museum, Athens.</figcaption>
+    <figcaption><b>A prize for a dancer.</b> The oldest Greek inscription from Athens, c. 740–730 BCE, is a hexameter scratched on this jug: “Whoever of all the dancers now dances most playfully…” (translated for this book). National Archaeological Museum, Athens.</figcaption>
   </figure>
 
   <figure class="nestor" style="grid-column: c19 / c24e; grid-row: r4 / r6e">
     <img class="photo" data-img="c06-song-nestor-cup" alt="A small two-handled clay cup, reassembled from black-glazed fragments">
+    <figcaption class="caption"><b>Nestor’s Cup.</b> A clay cup from Rhodes, inscribed at Pithekoussai, Italy, in the second half of the 8th century BCE: “Nestor’s cup [I am?], good to drink from. Whoever drinks from this cup, at once desire for lovely-crowned Aphrodite will seize him” (translated for this book). Homer’s Nestor has a huge gold cup <span class="xref" data-chapter="7">Chapter 7</span>: a joke? A 2021 study of the burnt bones in its grave found probably three or more people, apparently no child, not the boy of older books. Archaeological Museum of Pithecusae, Ischia.</figcaption>
     <img class="drawing" data-img="c06-song-nestor-drawing" alt="Drawing of three lines of early Greek letters running right to left">
-    <figcaption class="caption"><b>Nestor’s Cup.</b> A clay cup from Rhodes, inscribed at Pithekoussai, Italy, in the second half of the 8th century BCE: “Nestor’s cup [I am?], good to drink from. Whoever drinks from this cup, at once desire for lovely-crowned Aphrodite will seize him” (translated for this book). Homer’s Nestor had a huge gold cup, so this may be a joke <span class="xref" data-chapter="7">Chapter 7</span>. Books say a boy was buried with it; a 2021 study found probably at least three people, apparently no child.</figcaption>
   </figure>
 
   <aside class="box abc" data-label="Write your name in Greek" style="grid-column: c13 / c24e; grid-row: r7 / r12e">
     <div class="head">
       <h3>From aleph to alpha</h3>
-      <p>Phoenician letter names began as words starting with the letter’s sound. We know them from Hebrew; “?” marks an uncertain meaning.</p>
+      <p>Each Phoenician name was a word starting with the letter’s sound. Names as recorded in Hebrew; ? = meaning uncertain.</p>
     </div>
     <table>
       <thead><tr><th>Phoenician</th><th>Meaning</th><th>Greek</th><th>Name</th><th>Sound</th><th>Latin</th></tr></thead>
@@ -158,8 +191,8 @@
         <div class="row"><span class="en">LUCAS</span><span class="gk" lang="el">ΛΟΥΚΑΣ</span><span class="lc" lang="el">Λουκας</span></div>
         <div class="row"><small>Early style, right to left:</small><span class="rtl" lang="el">ΛΟΥΚΑΣ</span></div>
       </div>
-      <p><b>Missing letters.</b> Greek has no J, V or W, and no C or Q. Use Κ for a hard c, Σ for a soft c, Ι for j, ΟΥ for “oo” or w. Later Greek wrote “h” as a mark, ῾, not a letter.</p>
-      <p><b>Why X says “ks”.</b> Euboean Greeks used X for “ks”; the earliest example, c. 720 BCE, is on a bowl from Nestor’s Cup’s grave. Their alphabet passed, largely through the Etruscans, to Rome and to us.</p>
+      <p><b>Missing letters.</b> Greek has no J, V, W, C or Q. Use Κ for a hard c, Σ for a soft c, Ι for j, and ΟΥ for “oo” or w.</p>
+      <p><b>Why X says “ks”.</b> Euboean Greeks used X for “ks” (earliest c. 720 BCE, on a bowl from Nestor’s Cup’s grave). Their alphabet reached Rome, largely through the Etruscans, and then us.</p>
     </div>
   </aside>
 

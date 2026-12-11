@@ -1,0 +1,213 @@
+<section class="spread ptl2" data-part="2" data-title="Songs and Gods at a Glance" data-runfoot="Part II · Songs and Gods at a Glance" data-from="-1100" data-to="-700" data-dates="Part II, c. 1100–700 BCE">
+
+  <style>
+    /* scoped to this spread: the Part II closing timeline (same system as the Part I timeline) */
+    .ptl2 > .ev, .ptl2 > .bar, .ptl2 > .tick, .ptl2 > .band, .ptl2 > .lane, .ptl2 > .dot, .ptl2 > .brk, .ptl2 > .lnk, .ptl2 > .note, .ptl2 > .scl { position: absolute; z-index: 3; }
+    .ptl2 .xref { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .ptl2 .xref::before { content: "\2192\2009"; }
+    .ptl2 .fwd { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .ptl2 .fwd::before { content: "\2192\2009"; }
+
+    /* event cards: the pole is the card's own border */
+    .ptl2 .ev { box-sizing: border-box; display: flex; flex-direction: column; gap: .9mm;
+      padding: 0 0 0 1.9mm; border-left: .3mm solid var(--accent);
+      font: 400 8pt/10.2pt var(--f-serif); color: var(--ink); }
+    .ptl2 .ev.r { border-left: 0; border-right: .3mm solid var(--accent); padding: 0 1.9mm 0 0; text-align: right; align-items: flex-end; }
+    .ptl2 .ev time { display: block; font: 700 7.2pt/1 var(--f-sans); letter-spacing: .03em; color: var(--accent); }
+    .ptl2 .ev p { margin: 0; }
+    .ptl2 .ev .thumb { display: block; width: 100%; height: var(--h); object-fit: cover; object-position: var(--pos, 50% 50%); margin-bottom: .6mm; }
+    .ptl2 .ev .it { display: flex; flex-direction: column; gap: .5mm; }
+    .ptl2 .ev.grp { gap: 1.6mm; }
+    .ptl2 .ev .trad { border-top: .25mm dashed var(--rule); padding-top: 1.3mm; font-style: italic; color: var(--ink-soft); }
+    .ptl2 .ev .trad time { color: var(--ink-soft); font-style: normal; text-transform: uppercase; letter-spacing: .12em; }
+    .ptl2 .ev.lo .trad time { color: var(--ink-soft); }
+    .ptl2 .ev.up::after, .ptl2 .ev.lo::after { content: ""; position: absolute; width: 1.9mm; height: 1.9mm; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); left: -1.1mm; }
+    .ptl2 .ev.up::after { bottom: -1mm; }
+    .ptl2 .ev.up.r::after { left: auto; right: -1.1mm; }
+    .ptl2 .ev.lo { justify-content: flex-start; border-color: var(--ink-soft); }
+    .ptl2 .ev.lo.r { border-color: var(--ink-soft); }
+    .ptl2 .ev.lo::after { top: -1mm; background: var(--ink-soft); }
+    .ptl2 .ev.lo.r::after { left: auto; right: -1.1mm; }
+    .ptl2 .ev.lo time { color: var(--ink); }
+    .ptl2 .ev.lo.trad::after { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--ink-soft), 0 0 0 .45mm var(--paper); }
+    .ptl2 .ev.lo.trad time { color: var(--ink-soft); text-transform: uppercase; letter-spacing: .1em; }
+    .ptl2 .ev.lo.trad p { font-style: italic; color: var(--ink-soft); }
+    .ptl2 .dot { width: 1.9mm; height: 1.9mm; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); transform: translate(-50%, -50%); }
+    .ptl2 .dot.lo { background: var(--ink-soft); }
+    .ptl2 .dot.trad { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--ink-soft); }
+
+    /* the axis */
+    .ptl2 .bar { background: var(--black-glaze); }
+    .ptl2 .bar.go { background: var(--accent); }
+    .ptl2 .lnk { border-top: .35mm dashed var(--ink-soft); }
+    .ptl2 .tick { font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .03em; transform: translateX(-50%); white-space: nowrap; }
+    .ptl2 .tick.go { transform: none; }
+    .ptl2 .scl { font: italic 400 7pt/1 var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+
+    /* chapter bands */
+    .ptl2 .band { box-sizing: border-box; padding: 0 1.6mm; display: flex; align-items: center; gap: 1.4mm;
+      font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
+    .ptl2 .band .xref { color: var(--paper); opacity: .9; font-weight: 600; }
+    .ptl2 .band.c6 { background: #7C6A55; }
+    .ptl2 .band.c78 { background: var(--accent); }
+
+    /* lane labels and notes */
+    .ptl2 .lane { font: 700 7pt/8.6pt var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+    .ptl2 .lane.lo { color: var(--ink-soft); }
+    .ptl2 .note { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink); }
+    .ptl2 .note h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; }
+    .ptl2 .note.hand p { font: italic 400 9pt/12pt var(--f-serif); }
+    .ptl2 .note.hand p b { font-style: normal; color: var(--accent); }
+  </style>
+
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Part II · Songs and Gods</div>
+    <h1>Songs and Gods at a Glance</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end; font-size: 11.5pt; line-height: 15pt">Four centuries of Greece’s Early Iron Age, once called the “Dark Age”, from the end of the Mycenaean age to the first Greek writing, on one line. Above it, <b>the Greek world</b>; below it, what Assyria, Egypt, China and others were doing at the same time.</p>
+
+  <!-- lane labels -->
+  <div class="lane" style="left: 12mm; top: 148.5mm; width: 30mm">In the Greek<br>world ▲</div>
+  <div class="lane lo" style="left: 12mm; top: 173.5mm; width: 32mm">▼ Meanwhile,<br>elsewhere</div>
+
+  <!-- the axis: 1100–800 BCE at 1 cm = 20 years (left page), 800–700 BCE at 1 cm = 7 years (right page) -->
+  <div class="bar" style="left: 46mm; width: 150mm; top: 165mm; height: 5mm"></div>
+  <div class="lnk" style="left: 196mm; width: 37mm; top: 167.33mm"></div>
+  <div class="bar" style="left: 233mm; width: 143mm; top: 165mm; height: 5mm"></div>
+  <div class="bar go" style="left: 376mm; width: 38mm; top: 165mm; height: 5mm"></div>
+  <svg class="brk" style="position: absolute; z-index: 3; left: 414mm; top: 163.5mm; width: 6mm; height: 8mm" viewBox="0 0 6 8"><path d="M0 0 L6 4 L0 8 Z" fill="var(--accent)"/></svg>
+  <div class="tick go" style="left: 380mm; top: 166.25mm">To Part III</div>
+  <svg class="brk" style="position: absolute; z-index: 4; left: 230.9mm; top: 163.8mm; width: 3.2mm; height: 7.4mm" viewBox="0 0 3.2 7.4"><path d="M0.6 7.4 L1.4 0 M1.8 7.4 L2.6 0" stroke="var(--ink-soft)" stroke-width=".35" fill="none"/></svg>
+  <div class="tick" style="left: 47.4mm; transform: none; top: 166.25mm">1100 BCE</div>
+  <div class="tick" style="left: 71mm; top: 166.25mm">1050</div>
+  <div class="tick" style="left: 96mm; top: 166.25mm">1000</div>
+  <div class="tick" style="left: 121mm; top: 166.25mm">950</div>
+  <div class="tick" style="left: 146mm; top: 166.25mm">900</div>
+  <div class="tick" style="left: 171mm; top: 166.25mm">850</div>
+  <div class="tick" style="left: 194.8mm; transform: translateX(-100%); top: 166.25mm">800</div>
+  <div class="tick" style="left: 235.4mm; transform: none; top: 166.25mm">800</div>
+  <div class="tick" style="left: 268.7mm; top: 166.25mm">775</div>
+  <div class="tick" style="left: 304.4mm; top: 166.25mm">750</div>
+  <div class="tick" style="left: 340.1mm; top: 166.25mm">725</div>
+  <div class="tick" style="left: 374.6mm; transform: translateX(-100%); top: 166.25mm">700</div>
+  <div class="scl" style="left: 100mm; top: 171.7mm">1 cm = 20 years</div>
+  <div class="scl" style="left: 274mm; top: 171.7mm">1 cm = 7 years</div>
+
+  <!-- chapter bands -->
+  <div class="band c6" style="left: 61mm; width: 135mm; top: 155.7mm; height: 4mm; padding-left: 88mm">Early Iron Age <span class="xref" data-chapter="6">Chapter 6</span></div>
+  <div class="band c6" style="left: 233mm; width: 143mm; top: 155.7mm; height: 4mm"></div>
+  <div class="band c78" style="left: 233mm; width: 181mm; top: 160.3mm; height: 4mm; padding-left: 2.5mm">The <i>Iliad</i> and the <i>Odyssey</i> are composed, 8th or 7th century BCE <span class="xref" data-chapter="7">Chapter 7</span> <span class="xref" data-chapter="8">Chapter 8</span></div>
+
+  <!-- ============ In the Greek world: left page (1100–800) ============ -->
+  <div class="ev up r" style="left: 27mm; width: 34mm; top: 84mm; height: 71.7mm">
+    <time>c. 1070 BCE</time><p><b>The Mycenaean age ends;</b> the Early Iron Age begins. <span class="xref" data-chapter="5">Chapter 5</span></p>
+  </div>
+  <div class="ev up grp" style="left: 71mm; width: 40mm; top: 57mm; height: 98.7mm">
+    <img data-img="c06-dark-protogeometric-oinochoe" class="thumb" style="--h: 19mm; --pos: 50% 45%" alt="Clay jug painted with bands and concentric circles">
+    <div class="it"><time>c. 1050 BCE</time><p><b>Protogeometric pottery</b> begins.</p></div>
+    <div class="it"><time>c. 1050 BCE</time><p><b>Lefkandi:</b> first burials in its Early Iron Age cemeteries.</p></div>
+    <div class="it"><time>c. 1050–900 BCE</time><p><b>Only about 90</b> known settlement sites in Greece, down from 296 in the 13th century.</p></div>
+  </div>
+  <div class="ev up" style="left: 96mm; width: 24mm; top: 130mm; height: 25.7mm">
+    <time>10th century BCE</time><p><b>Olympia:</b> earliest offerings at the sanctuary.</p>
+  </div>
+  <div class="ev up" style="left: 121mm; width: 34mm; top: 60mm; height: 95.7mm">
+    <time>c. 950 BCE</time><p><b>Lefkandi:</b> a man, a woman and four horses are buried in a 50-meter building. <span class="xref" data-chapter="6">Chapter 6</span></p>
+  </div>
+  <div class="ev up" style="left: 146mm; width: 34mm; top: 90mm; height: 65.7mm">
+    <img data-img="c06-dark-lefkandi-centaur" class="thumb" style="--h: 25mm; --pos: 50% 40%" alt="Clay figure of a centaur painted with dark stripes and checks"><time>c. 925–875 BCE</time><p><b>The Lefkandi centaur</b> is broken and buried in two graves.</p>
+  </div>
+  <div class="ev up r" style="left: 150mm; width: 33.5mm; top: 137.5mm; height: 18.2mm">
+    <time>c. 825 BCE</time><p><b>Lefkandi’s cemeteries</b> stop being used.</p>
+  </div>
+  <div class="ev up r" style="left: 160mm; width: 36mm; top: 60mm; height: 95.7mm">
+    <time>c. 800 BCE (some say much earlier)</time><p><b>Greeks adapt the Phoenician alphabet</b> and add vowels. <span class="xref" data-chapter="6">Chapter 6</span></p>
+  </div>
+
+  <!-- ============ In the Greek world: right page (800–700) ============ -->
+  <div class="ev up grp" style="left: 233mm; width: 33mm; top: 13mm; height: 142.7mm">
+    <div class="it"><time>c. 800 BCE</time><p><b>Al Mina:</b> Euboean Greeks trade in Syria.</p></div>
+    <div class="it"><time>First half of 8th century BCE</time><p><b>Eretria:</b> the oldest securely dated Greek writing on a pot in the Aegean.</p></div>
+    <div class="it"><time>First half of 8th century BCE or earlier</time><p><b>Osteria dell’Osa,</b> near Rome: letters scratched on a flask (reading disputed).</p></div>
+  </div>
+  <div class="ev up grp" style="left: 268mm; width: 27mm; top: 70mm; height: 85.7mm">
+    <div class="it"><time>c. 775 BCE</time><p><b>Euboeans settle Pithekoussai</b> on Ischia.</p></div>
+    <div class="it trad"><time>776 BCE, by tradition</time><p>The first Olympic Games, by later Greek reckoning. <span class="xref" data-chapter="17">Chapter 17</span></p></div>
+  </div>
+  <div class="ev up grp" style="left: 297mm; width: 27mm; top: 13mm; height: 142.7mm">
+    <img data-img="c06-dark-dipylon-amphora" class="thumb" style="--h: 40mm; --pos: 50% 40%" alt="Very tall clay amphora painted in bands of geometric pattern with a funeral scene">
+    <div class="it"><time>c. 760–750 BCE</time><p><b>The Dipylon Master</b> paints giant grave amphorae in Athens.</p></div>
+    <div class="it"><time>c. 750 BCE</time><p><b>Cumae</b> founded on the Italian coast.</p></div>
+  </div>
+  <div class="ev up grp" style="left: 326mm; width: 40mm; top: 13mm; height: 142.7mm">
+    <img data-img="c06-song-dipylon-jug" class="thumb" style="--h: 17mm; --pos: 50% 50%" alt="Clay jug decorated with geometric bands">
+    <div class="it"><time>c. 740–730 BCE</time><p><b>The Dipylon jug:</b> the oldest Greek sentence found in Athens is about dancing. <span class="xref" data-chapter="6">Chapter 6</span></p></div>
+    <img data-img="c06-song-nestor-cup" class="thumb" style="--h: 17mm; --pos: 50% 50%" alt="Small clay drinking cup with two handles">
+    <div class="it"><time>c. 730 BCE</time><p><b>Nestor’s Cup</b> is inscribed at Pithekoussai.</p></div>
+  </div>
+  <div class="ev up grp" style="left: 347.3mm; width: 66mm; top: 102mm; height: 53.7mm">
+    <div class="it"><time>c. 720 BCE</time><p><b>Pithekoussai:</b> a krater has the earliest X used for “ks”.</p></div>
+    <div class="it"><time>Late 8th century BCE</time><p><b>Geometric vases</b> fill with scenes of funerals, chariots, dances and shipwrecks.</p></div>
+    <div class="it"><time>c. 700 BCE</time><p><b>Lefkandi’s hilltop town</b> is abandoned.</p></div>
+  </div>
+  <div class="dot" style="left: 304.4mm; top: 155.7mm"></div>
+  <div class="dot" style="left: 333mm; top: 155.7mm"></div>
+  <div class="dot" style="left: 359mm; top: 155.7mm"></div>
+  <div class="dot" style="left: 375.9mm; top: 155.7mm"></div>
+  <div class="dot" style="left: 268.7mm; top: 155.7mm"></div>
+  <div class="dot trad" style="left: 266.8mm; top: 155.7mm"></div>
+
+  <div class="note" style="left: 46mm; top: 230mm; width: 92mm">
+    <h3>Reading the line</h3>
+    <p>The 8th century is drawn at nearly three times the scale of the centuries before it; a zigzag marks the change. Dates with “c.” are approximate. They rest on pottery styles, and a radiocarbon project argues that 8th-century dates may be too late.</p>
+  </div>
+
+  <!-- ============ Meanwhile, elsewhere: left page ============ -->
+  <div class="ev lo" style="left: 46mm; width: 25mm; top: 170.5mm; padding-top: 7.5mm">
+    <time>c. 1200–900 BCE</time><p><b>Mexico:</b> Olmec culture.</p>
+  </div>
+  <div class="ev lo" style="left: 73mm; width: 40mm; top: 170.5mm; padding-top: 38mm">
+    <time>1046–771 BCE</time><p><b>China:</b> the Western Zhou dynasty.</p>
+  </div>
+  <div class="ev lo" style="left: 96mm; width: 40mm; top: 170.5mm; padding-top: 7.5mm">
+    <time>c. 1000 BCE (debated)</time><p><b>Byblos:</b> King Ahiram’s sarcophagus inscription.</p>
+  </div>
+  <div class="ev lo" style="left: 154.5mm; width: 34mm; top: 170.5mm; padding-top: 48mm">
+    <time>883–859 BCE</time><p><b>Assyria:</b> Ashurnasirpal II rules.</p>
+  </div>
+  <div class="ev lo r trad" style="left: 157mm; width: 32mm; top: 170.5mm; padding-top: 7.5mm">
+    <time>814/813 BCE, by tradition</time><p><b>Carthage</b> founded by Tyrians (another ancient date: 825).</p>
+  </div>
+
+  <div class="note" style="left: 372mm; top: 13mm; width: 48mm">
+    <h3>Beyond the line</h3>
+    <p>The rest of Part II turns from dates to stories: gods, heroes, monsters and the Underworld. <span class="xref" data-chapter="9">Chapter 9</span> <span class="xref" data-chapter="10">Chapter 10</span> <span class="xref" data-chapter="11">Chapter 11</span> <span class="xref" data-chapter="12">Chapter 12</span></p>
+  </div>
+
+  <!-- ============ Meanwhile, elsewhere: right page ============ -->
+  <div class="ev lo" style="left: 248.7mm; width: 46mm; top: 170.5mm; padding-top: 40mm">
+    <time>c. 789–766 BCE</time><p><b>Urartu:</b> King Argishti I rules.</p>
+  </div>
+  <div class="ev lo trad" style="left: 300.1mm; width: 39mm; top: 170.5mm; padding-top: 46mm">
+    <time>753 BCE, by tradition</time><p><b>Rome</b> founded, by the Roman scholar Varro’s reckoning.</p>
+  </div>
+  <div class="ev lo" style="left: 311.6mm; width: 28mm; top: 170.5mm; padding-top: 7.5mm">
+    <time>745–727 BCE</time><p><b>Assyria:</b> Tiglath-pileser III rules.</p>
+  </div>
+  <div class="ev lo grp" style="left: 341.6mm; width: 32mm; top: 170.5mm; padding-top: 40mm">
+    <div class="it"><time>c. 724 BCE</time><p><b>Israel</b> becomes an Assyrian province.</p></div>
+    <div class="it"><time>720–715 BCE</time><p><b>Egypt:</b> Pharaoh Bocchoris. His scarab reaches a child’s grave at Pithekoussai.</p></div>
+  </div>
+  <div class="ev lo grp" style="left: 368.7mm; width: 47mm; top: 170.5mm; padding-top: 7.5mm">
+    <div class="it"><time>c. 705–690 BCE</time><p><b>Egypt:</b> the Kushite pharaoh Shabaqo rules.</p></div>
+    <div class="it"><time>701 BCE</time><p><b>Judah:</b> Sennacherib of Assyria attacks Lachish and threatens Jerusalem.</p></div>
+  </div>
+  <div class="dot lo" style="left: 347.3mm; top: 170mm"></div>
+  <div class="dot lo" style="left: 374.4mm; top: 170mm"></div>
+
+  <div class="note hand" style="left: 378mm; top: 212mm; width: 42mm">
+    <h3>What came next</h3>
+    <p>By about 700 BCE Lefkandi was empty. But Euboean Greeks had settled at <b>Pithekoussai</b> and <b>Cumae</b>, and their alphabet passed, largely by way of the Etruscans, into the Latin one we use today. <span class="fwd">Part III: The Rise of the Polis</span></p>
+  </div>
+</section>
