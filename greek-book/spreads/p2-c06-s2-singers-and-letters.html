@@ -14,7 +14,11 @@
     .sgl .text p + p { text-indent: 0; margin-top: 1.4mm; }
 
     /* Nestor's Cup: photo and drawing stacked, caption beside */
-    .sgl .nestor { display: grid; grid-template-columns: 1fr 46mm; grid-template-rows: 1fr auto; column-gap: 3mm; row-gap: 1.8mm; margin: 0; }
+    .sgl .nestor { display: grid; grid-template-columns: 1fr 46mm; grid-template-rows: 1fr auto auto; column-gap: 3mm; row-gap: 1.6mm; margin: 0; }
+    .sgl .jug { display: grid; grid-template-columns: 1fr 46mm; column-gap: 3mm; margin: 0; }
+    .sgl .jug img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+    .sgl .jug figcaption { align-self: end; }
+    .sgl .nestor .bones { grid-column: 1 / -1; grid-row: 3; }
     .sgl .nestor img { display: block; width: 100%; height: 100%; object-fit: cover; min-height: 0; }
     .sgl .nestor .photo { grid-column: 1; grid-row: 1; object-position: 50% 45%; }
     .sgl .nestor .drawing { grid-column: 1 / -1; grid-row: 2; height: auto; aspect-ratio: 2600 / 506; object-fit: contain; }
@@ -36,24 +40,24 @@
     .sgl .box.words blockquote { font-size: 10pt; line-height: 13pt; }
 
     /* letter chart */
-    .sgl .abc { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto; column-gap: 6mm; row-gap: 2.2mm; }
+    .sgl .abc { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto; column-gap: 6mm; row-gap: 1.8mm; }
     .sgl .abc::before { grid-column: 1 / -1; }
     .sgl .abc .head { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 5mm; }
     .sgl .abc .head h3 { white-space: nowrap; }
     .sgl .abc .head p { font: 400 8pt/10.6pt var(--f-sans); color: var(--ink-soft); }
     .sgl .abc table { border-collapse: collapse; width: 100%; align-self: start; }
     .sgl .abc th { font: 700 7pt/1.1 var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); text-align: left; padding: 0 1.2mm 1.2mm 0; border-bottom: .35mm solid var(--accent); vertical-align: bottom; }
-    .sgl .abc td { font: 400 8pt/1 var(--f-sans); color: var(--ink); padding: .4mm 1.2mm .4mm 0; border-bottom: .2mm solid color-mix(in srgb, var(--ink) 14%, transparent); vertical-align: middle; white-space: nowrap; }
-    .sgl .abc td.g { font: 400 12pt/1 var(--f-greek); color: var(--accent); }
+    .sgl .abc td { font: 400 8pt/1 var(--f-sans); color: var(--ink); padding: .25mm 1.2mm .25mm 0; border-bottom: .2mm solid color-mix(in srgb, var(--ink) 14%, transparent); vertical-align: middle; white-space: nowrap; }
+    .sgl .abc td.g { font: 400 11.5pt/1 var(--f-greek); color: var(--accent); }
     .sgl .abc td.g small { font-size: 9.5pt; color: var(--ink); margin-left: 1mm; }
-    .sgl .abc td.p .ph { font-size: 12pt; line-height: 1; color: var(--ink); display: inline-block; width: 5.2mm; }
+    .sgl .abc td.p .ph { font-size: 11.5pt; line-height: 1; color: var(--ink); display: inline-block; width: 5.2mm; }
     .sgl .abc td.p i { font: italic 400 8.2pt/1 var(--f-serif); }
     .sgl .abc td.m { color: var(--ink-soft); }
     .sgl .abc td.l { font-weight: 700; }
     .sgl .abc td.new { color: var(--ink-soft); font-style: italic; }
     .sgl .abc tr.lost td.g { color: color-mix(in srgb, var(--accent) 55%, var(--paper-deep)); }
     .sgl .abc tr.lost td.n::after { content: " (dropped)"; color: var(--ink-soft); font-size: 7pt; }
-    .sgl .abc .foot { grid-column: 1 / -1; display: grid; grid-template-columns: 62mm 1fr 1fr; column-gap: 6mm; border-top: .25mm solid var(--rule); padding-top: 2mm; }
+    .sgl .abc .foot { grid-column: 1 / -1; display: grid; grid-template-columns: 62mm 1fr 1fr; column-gap: 6mm; border-top: .25mm solid var(--rule); padding-top: 1.6mm; }
     .sgl .abc .foot p { font: 400 8pt/10.6pt var(--f-sans); }
     .sgl .abc .foot b { color: var(--accent); }
     .sgl .abc .demo { display: flex; flex-direction: column; gap: 1mm; }
@@ -72,37 +76,36 @@
   </header>
   <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Homer’s poems grew out of songs composed aloud. Greek had been written once before, in Linear B <span class="xref" data-chapter="3">Chapter 3</span>. Now the Greeks borrowed the Phoenicians’ letters and added something new: <b>vowels</b>.</p>
 
-  <figure class="fig" style="grid-column: c1 / c8e; grid-row: r3 / r9e; --pos: 50% 40%">
+  <figure class="fig" style="grid-column: c1 / c7e; grid-row: r3 / r8e; --pos: 50% 40%">
     <img data-img="c06-song-guslar-1931" alt="An old bearded man seated with a one-stringed fiddle and its bow, two boys in fezzes and two men standing beside him">
     <figcaption><b>A singer and his listeners.</b> Arif Hajdarović with his gusle at Dobrun, near Višegrad, in 1931, two years before Parry came; Slovenian Ethnographic Museum. Singers learned as boys, by listening.</figcaption>
   </figure>
 
-  <div class="stack" style="grid-column: c9 / c12e; grid-row: r3 / r9e; justify-content: space-between">
+  <div class="stack" style="grid-column: c8 / c12e; grid-row: r3 / r8e; justify-content: space-between">
     <div class="text">
       <h3 class="subhead">Composing as they sang</h3>
-      <p>In the 1930s Milman Parry recorded singers in Yugoslavia to learn how poems like Homer’s were made <span class="xref" data-chapter="8">Chapter 8</span>. His machine had two turntables, so no part of a song was lost when a disc ran out.</p>
-      <p>The singers, his student Albert Lord found, had not memorized their songs. They composed as they sang, ten to twenty lines a minute, to the gusle, a one-stringed bowed instrument.</p>
+      <p>In the 1930s Milman Parry recorded singers in Yugoslavia to learn how poems like Homer’s were made <span class="xref" data-chapter="8">Chapter 8</span>. His machine had two turntables, so no line was lost when a disc ran out.</p>
+      <p>The singers, his student Albert Lord found, had not memorized their songs. They composed as they sang, ten to twenty lines a minute, to the gusle, a one-stringed bowed instrument. Every line had ten syllables, with a break after the fourth.</p>
       <p>Their tool was the formula, in Parry’s words “a group of words which is regularly employed under the same metrical conditions to express a given essential idea”, like Homer’s “swift-footed Achilles” <span class="xref" data-chapter="7">Chapter 7</span>. Lord called their star, Avdo Međedović, “our Yugoslav Homer”.</p>
     </div>
-    <aside class="box myth">
-      <p class="claim">Great bards were blind, like Demodocus.</p>
-      <p class="truth">In 1930s Yugoslavia, Lord found, blind singers “were not important carriers of the tradition.” One kept his gusle in a bag so pranksters could not soap its string.</p>
+    <aside class="box words">
+      <blockquote>for men praise that song the most which comes the newest to their ears</blockquote>
+      <p class="source">Telemachus, <i>Odyssey</i> 1.351–352</p>
     </aside>
   </div>
 
-  <div class="text" style="grid-column: c1 / c6e; grid-row: r10 / r12e">
+  <div class="text" style="grid-column: c1 / c5e; grid-row: r9 / r12e">
     <h3 class="subhead">Bards inside the <i>Odyssey</i></h3>
-    <p>The blind singer Demodocus entertains the Phaeacians. The Muse “gave him both good and evil; of his sight she deprived him, but gave him the gift of sweet song” <span class="ref">8.63–64</span>.</p>
-    <p>On Ithaca, Phemius must sing for the suitors <span class="ref">1.325–327</span>. When Odysseus kills them, Phemius begs, “Self-taught am I, and the god has planted in my heart all manner of lays” <span class="ref">22.347–348</span>, and is spared.</p>
+    <p>At the Phaeacian feast a herald leads in the singer Demodocus and hangs his lyre on a peg above his chair <span class="ref">8.62–70</span>. The Muse “gave him both good and evil; of his sight she deprived him, but gave him the gift of sweet song” <span class="ref">8.63–64</span>.</p>
+    <p>On Ithaca, Phemius must sing for the suitors <span class="ref">1.325–327</span>. When Odysseus kills them, Phemius begs, “Self-taught am I, and the god has planted in my heart all manner of lays” <span class="ref">22.347–348</span>, and is spared. <span class="ref">Trans. A. T. Murray, 1919</span></p>
   </div>
 
-  <aside class="box words" style="grid-column: c7 / c9e; grid-row: r10 / r12e; align-self: start">
-    <blockquote>for men praise that song the most which comes the newest to their ears</blockquote>
-    <p class="source">Telemachus, <i>Odyssey</i> 1.351–352</p>
-    <p class="note">All <i>Odyssey</i> quotations: trans. A. T. Murray, 1919</p>
+  <aside class="box myth" style="grid-column: c6 / c9e; grid-row: r9 / r12e">
+    <p class="claim">Great bards were blind, like Demodocus.</p>
+    <p class="truth">In 1930s Yugoslavia, Lord found, blind singers “were not important carriers of the tradition.” “Our experience would not tend to verify the romantic picture of the blind bard.” One kept his gusle in a bag so pranksters could not soap its string.</p>
   </aside>
 
-  <aside class="box greek" style="grid-column: c10 / c12e; grid-row: r10 / r12e">
+  <aside class="box greek" style="grid-column: c10 / c12e; grid-row: r9 / r12e">
     <div class="word" lang="el">ἀοιδός</div>
     <div class="translit">aoidos <span class="pron">· ah-oy-DOSS</span></div>
     <p class="meaning">A singer of tales. Homer calls bards “the tribe of minstrels” <span class="ref">Od. 8.481</span>.</p>
@@ -118,36 +121,37 @@
   <aside class="box how" style="grid-column: c13 / c18e; grid-row: r3 / r6e">
     <h3>When did it happen?</h3>
     <p>Most scholars say around 800 BCE, a view going back to Rhys Carpenter in 1933. Many experts on Semitic scripts prefer the 11th to 9th century, and Willemijn Waal about 1050 BCE or earlier, on materials that rotted away. Her Leiden team adds radiocarbon dates: if Late Geometric pottery began a century earlier than thought, the first Greek inscriptions date to the 9th century.</p>
-    <svg class="dates" viewBox="0 0 89 21" style="width: 89mm; height: 21mm" role="img" aria-label="Timeline of the proposed dates for the Greek alphabet, 1100 to 700 BCE">
-      <g class="grid"><line x1="4" y1="1" x2="4" y2="15.5"/><line x1="24.25" y1="1" x2="24.25" y2="15.5"/><line x1="44.5" y1="1" x2="44.5" y2="15.5"/><line x1="64.75" y1="1" x2="64.75" y2="15.5"/><line x1="85" y1="1" x2="85" y2="15.5"/></g>
-      <line class="axis" x1="4" y1="15.5" x2="85" y2="15.5"/>
-      <text class="yr" x="4" y="19.6">1100 BCE</text><text class="yr" x="24.25" y="19.6">1000</text><text class="yr" x="44.5" y="19.6">900</text><text class="yr" x="64.75" y="19.6">800</text><text class="yr" x="85" y="19.6">700</text>
-      <path class="arrow" d="M14.1 3.6 H6.2 M7.6 2.4 L5.8 3.6 L7.6 4.8"/><circle class="pt alt" cx="14.1" cy="3.6" r="1.1"/>
-      <text class="lb" x="16.4" y="4.6">Waal: c. 1050 or earlier</text>
-      <rect class="band alt" x="4" y="7" width="60.75" height="1.6"/>
-      <text class="lb" x="66.4" y="8.6">Semitists</text>
-      <rect class="band" x="44.5" y="11" width="20.25" height="1.6"/>
-      <text class="lb e" x="42.8" y="12.6">Radiocarbon</text>
-      <circle class="pt" cx="64.75" cy="3.6" r="1.4"/>
-      <text class="lb b" x="67.2" y="4.6">Most: c. 800</text>
+    <svg class="dates" viewBox="0 0 89 33" style="width: 89mm; height: 33mm" role="img" aria-label="Timeline of the proposed dates for the Greek alphabet, 1100 to 700 BCE">
+      <g class="grid"><line x1="4" y1="1" x2="4" y2="27.5"/><line x1="24.25" y1="1" x2="24.25" y2="27.5"/><line x1="44.5" y1="1" x2="44.5" y2="27.5"/><line x1="64.75" y1="1" x2="64.75" y2="27.5"/><line x1="85" y1="1" x2="85" y2="27.5"/></g>
+      <line class="axis" x1="4" y1="27.5" x2="85" y2="27.5"/>
+      <text class="yr" x="4" y="31.6">1100 BCE</text><text class="yr" x="24.25" y="31.6">1000</text><text class="yr" x="44.5" y="31.6">900</text><text class="yr" x="64.75" y="31.6">800</text><text class="yr" x="85" y="31.6">700</text>
+      <path class="arrow" d="M14.1 4 H6.2 M7.6 2.8 L5.8 4 L7.6 5.2"/><circle class="pt alt" cx="14.1" cy="4" r="1.1"/>
+      <text class="lb" x="16.4" y="5">Waal: c. 1050 BCE or earlier</text>
+      <text class="lb" x="6" y="10.4">Many Semitists: 11th–9th century</text>
+      <rect class="band alt" x="4" y="11.6" width="60.75" height="1.6"/>
+      <rect class="band" x="44.5" y="17.6" width="20.25" height="1.6"/>
+      <text class="lb e" x="42.6" y="19.2">Radiocarbon argument: 9th century</text>
+      <circle class="pt" cx="64.75" cy="23.6" r="1.4"/>
+      <text class="lb b e" x="62.6" y="24.6">Most scholars: c. 800 BCE</text>
     </svg>
   </aside>
 
-  <figure class="fig" style="grid-column: c19 / c24e; grid-row: r1 / r3e; --pos: 50% 46%">
-    <img data-img="c06-song-dipylon-jug" alt="A round-bellied clay jug with painted bands; a line of letters is scratched around its shoulder">
-    <figcaption><b>A prize for a dancer.</b> The oldest Greek inscription from Athens, c. 740–730 BCE, is a hexameter scratched on this jug: “Whoever of all the dancers now dances most playfully…” (translated for this book). National Archaeological Museum, Athens.</figcaption>
+  <figure class="jug" style="grid-column: c19 / c24e; grid-row: r1 / r2e">
+    <img data-img="c06-song-dipylon-jug" style="object-position: 50% 50%" alt="A round-bellied clay jug with painted bands; a line of letters is scratched around its shoulder">
+    <figcaption class="caption"><b>A prize for a dancer.</b> Athens’ oldest Greek inscription, c. 740–730 BCE, is a hexameter scratched on this jug: “Whoever of all the dancers now dances most playfully…” (translated for this book). National Archaeological Museum, Athens.</figcaption>
   </figure>
 
-  <figure class="nestor" style="grid-column: c19 / c24e; grid-row: r4 / r6e">
+  <figure class="nestor" style="grid-column: c19 / c24e; grid-row: r3 / r6e">
     <img class="photo" data-img="c06-song-nestor-cup" alt="A small two-handled clay cup, reassembled from black-glazed fragments">
-    <figcaption class="caption"><b>Nestor’s Cup.</b> A clay cup from Rhodes, inscribed at Pithekoussai, Italy, in the second half of the 8th century BCE: “Nestor’s cup [I am?], good to drink from. Whoever drinks from this cup, at once desire for lovely-crowned Aphrodite will seize him” (translated for this book). Homer’s Nestor has a huge gold cup <span class="xref" data-chapter="7">Chapter 7</span>: a joke? A 2021 study of the burnt bones in its grave found probably three or more people, apparently no child, not the boy of older books. Archaeological Museum of Pithecusae, Ischia.</figcaption>
+    <figcaption class="caption"><b>Nestor’s Cup.</b> A clay cup from Rhodes, inscribed at Pithekoussai, Italy, in the second half of the 8th century BCE: “Nestor’s cup [I am?], good to drink from. Whoever drinks from this cup, at once desire for lovely-crowned Aphrodite will seize him” (translated for this book). Homer’s Nestor has a huge gold cup <span class="xref" data-chapter="7">Chapter 7</span>, so this may be a joke. Archaeological Museum of Pithecusae, Ischia.</figcaption>
     <img class="drawing" data-img="c06-song-nestor-drawing" alt="Drawing of three lines of early Greek letters running right to left">
+    <p class="caption bones"><b>Who drank from it?</b> Books said a boy was buried with the cup. A 2021 study of the burnt bones found probably three or more people, apparently none a child.</p>
   </figure>
 
   <aside class="box abc" data-label="Write your name in Greek" style="grid-column: c13 / c24e; grid-row: r7 / r12e">
     <div class="head">
       <h3>From aleph to alpha</h3>
-      <p>Each Phoenician name was a word starting with the letter’s sound. Names as recorded in Hebrew; ? = meaning uncertain.</p>
+      <p>Each name was a word starting with its letter’s sound. Names as recorded in Hebrew; ? = meaning uncertain.</p>
     </div>
     <table>
       <thead><tr><th>Phoenician</th><th>Meaning</th><th>Greek</th><th>Name</th><th>Sound</th><th>Latin</th></tr></thead>

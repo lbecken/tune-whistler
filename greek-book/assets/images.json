@@ -1121,11 +1121,17 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dipylon_Inscription.JPG",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dipylon_Inscription.JPG/3840px-Dipylon_Inscription.JPG",
-    "width": 2600,
-    "height": 1741,
+    "width": 1920,
+    "height": 1080,
     "note": "",
     "ref": "File:Dipylon Inscription.JPG",
     "credit": "Durutomo",
+    "crop": [
+      0.25,
+      0.2,
+      0.5,
+      0.42
+    ],
     "sourceSize": [
       3872,
       2592
@@ -1673,6 +1679,74 @@
       3791,
       3792
     ]
+  },
+  "c09-gods-hera": {
+    "file": "assets/img/c09-gods-hera.jpg",
+    "title": "Hera with sceptre and diadem, named HRA, tondo of an Attic white-ground cup by the Sabouroff Painter, c. 470–460 BCE, Munich, Staatliche Antikensammlungen 2685",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sabouroff_Painter_-_ARV_837_9_-_Hera_-_Triptolemos_with_Demeter_and_Persephone_-_M%C3%BCnchen_AS_2685_-_04.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Sabouroff_Painter_-_ARV_837_9_-_Hera_-_Triptolemos_with_Demeter_and_Persephone_-_M%C3%BCnchen_AS_2685_-_04.jpg/1920px-Sabouroff_Painter_-_ARV_837_9_-_Hera_-_Triptolemos_with_Demeter_and_Persephone_-_M%C3%BCnchen_AS_2685_-_04.jpg",
+    "width": 1614,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Sabouroff Painter - ARV 837 9 - Hera - Triptolemos with Demeter and Persephone - München AS 2685 - 04.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5352,
+      8621
+    ]
+  },
+  "c09-gods-zeus": {
+    "file": "assets/img/c09-gods-zeus.jpg",
+    "title": "Zeus with thunderbolt and eagle, Attic red-figure amphora by the Berlin Painter, c. 480–470 BCE, Louvre G 204",
+    "author": "Berlin Painter",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeus_Louvre_G204.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Zeus_Louvre_G204.jpg",
+    "width": 2600,
+    "height": 1836,
+    "note": "",
+    "ref": "File:Zeus Louvre G204.jpg",
+    "credit": "Bibi Saint-Pol, own work, 2007-09-09",
+    "sourceSize": [
+      2691,
+      1900
+    ]
+  },
+  "c09-tree-muses-sarcophagus": {
+    "file": "assets/img/c09-tree-muses-sarcophagus.jpg",
+    "title": "Marble sarcophagus with the contest between the Muses and the Sirens, Roman, 3rd quarter of the 3rd century CE, Met 10.104",
+    "author": "Roman, Late Imperial, Gallienic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248205",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP138718.jpg",
+    "width": 2600,
+    "height": 1230,
+    "note": "",
+    "ref": "248205",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1910 (10.104)"
+  },
+  "c09-tree-nike-lekythos": {
+    "file": "assets/img/c09-tree-nike-lekythos.jpg",
+    "title": "Winged Nike, Attic red-figure lekythos, manner of Douris, c. 480–470 BCE, Met 25.78.1",
+    "author": "Attributed to the manner of Douris",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/251799",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP102423.jpg",
+    "width": 1704,
+    "height": 2600,
+    "note": "",
+    "ref": "251799",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1925 (25.78.1)"
   },
   "c09-war-atlas-prometheus": {
     "file": "assets/img/c09-war-atlas-prometheus.jpg",
