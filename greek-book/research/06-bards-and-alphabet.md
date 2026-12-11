@@ -10,7 +10,7 @@ Researcher: first-pass deep research, 11 Dec 2026. Part II opener material (scen
   - Bk 22 checked against the DLI reprint scan `in.ernet.dli.2015.57796` and matched to Perseus `1999.01.0136`.
   - Greek of Od. 8.43–45 checked on Perseus `1999.01.0135`.
 - *Iliad*: Murray, Loeb 1924, scan `iliadmurray01homeuoft`.
-- Herodotus: A. D. Godley, Loeb 1920 (Perseus `1999.01.0126`). Godley died in 1925, so his translation is public domain in the UK/EU and the USA. Note: the summary of earlier notes said 1957. That is wrong; see section 10, item 1 for the check.
+- Herodotus: A. D. Godley, Loeb 1920 (Perseus `1999.01.0126`). Public domain in the USA. UK/EU status depends on Godley's death date, which I did not check in a source this session (I believe 1925; see section 10, item 1).
 - Strabo: H. L. Jones, Loeb 1923 (LacusCurtius). Jones died in 1932.
 - Hesiod: H. G. Evelyn-White, Loeb 1914 (Theoi transcription).
 - All four are public domain in the USA, being published before 1929.
@@ -87,8 +87,8 @@ Format: **claim** — source (URL + locus) — confidence — note.
     - a terracotta figure 36 cm high, "among the earliest representations of a centaur" and the largest terracotta centaur known;
     - found in 1969 on Toumba;
     - its head was in Tomb 1 and its body in Tomb 3, about 3 m apart: it was deliberately broken and buried in two graves;
-    - dated c. 900 BC;
-    - a cut on one knee may show the wounded Chiron (interpretation).
+    - dated c. 900 BC (Oxford caption); the tombs are dated 925–875 BC (AWM, after Desborough);
+    - often called "Chiron" (e.g. the Commons file title); that identification is an interpretation.
     — BSA, Desborough, Nicholls & Popham, "A Euboean Centaur", *BSA* 65 (1970), first page, https://resolve.cambridge.org/core/journals/annual-of-the-british-school-at-athens/article/abs/euboean-centaur1/C11F05DB6D7E90CA04ABECBE5ED44942; Ancient World Magazine, https://ancientworldmagazine.com/articles/centaur-lefkandi — high (size, findspot); low (Chiron) — Note: the Chiron identification is popular. Say "perhaps".
 34. **Xeropolis also produced Late Geometric house finds with "early graffiti in the Euboean alphabet".** — Oxford home — high — Note: a bridge to Spread 2. The same town shows both Dark Age wealth and early writing.
 
@@ -285,8 +285,8 @@ Format: **claim** — source (URL + locus) — confidence — note.
     - refs: CEG 454; SEG XIV 604; Meiggs–Lewis 1.
     Buchner dated the cup "around about 730 B.C.". — Valerio 2017; Buchner 1966 — high.
 110. **Greek text (Valerio 2017):**
-    "Νέστορός : [ἔ]μι : εὔποτ[ον] : ποτέ̄ριον / hὸς δ᾽ ἂν το̃δε πίε̄σι : ποτε̄ρί[ο̄] : αὐτίκα κε̃νον / hίμερος hαιρέ̄σει : καλλιστε[φά]νο̄ : Ἀφροδίτε̄ς"
-    — high — Note: the first word after Nestor's name is restored; some read Νέστορος ἦν "was". Valerio prints ̣[μ]ι ̣, i.e. [e]mi "I am".
+    "Νέστορός: ̣[μ]ι ̣: εὔποτ[ον]: ποτ(ε̄)ριον / hὸς δ᾽ ἂν το̃δε πίε̄σι: ποτε̄ρί[ο̄]: αὐτίκα κε̃νον / hίμερος hαιρε̄σει: καλλιστε[φά]νο̄: Ἀφροδίτε̄ς"
+    — high (copied as printed by Valerio) — Note: the word after Nestor's name is damaged and restored ([ε]μι, "I am"). Other readings exist (e.g. "was"); not checked in other editions.
     - **My own translation, flagged:** "I am the cup of Nestor, good to drink from. Whoever drinks from this cup, at once desire for lovely-crowned Aphrodite will seize him."
     - Basis: Valerio's Italian, "Di Nestore io sono la coppa, da cui si beve bene, e chi beva da questa coppa, subito lui prenderà il desiderio di Afrodite dalla bella corona."
 111. **The joke:** in the *Iliad* (11.632–637), Nestor's cup is huge, studded with gold, with four handles and doves. "Another man could scarce have availed to lift that cup from the table, when it was full, but old Nestor would raise it right easily." The Pithekoussai cup is a small clay cup. — Murray *Iliad* 1924 scan — high (the text); the joke is a common interpretation (Valerio discusses Homeric versus real-owner readings) — medium.
@@ -694,19 +694,16 @@ Sourcing notes:
 | 9th c. | Iron in everyday use; Euboean warrior-traders | Lemos; Mokrišová & Verčík |
 | c. 825 | Toumba cemetery ends | Oxford |
 | c. 800 (or earlier) | Greeks adapt the Phoenician alphabet | Amadasi Guzzo; Waal |
-| c. 800 | Oldest preserved tripod at Olympia (museum label) | Commons photo (low) |
 | late 9th/early 8th c. | Euboeans at Al Mina | Buchner 1966 |
 | first half 8th c. | Osteria dell'Osa letters (Latium) | Benelli |
 | c. 775 | Pithekoussai founded (Buchner's date) | Buchner 1966 |
 | 776 (trad.) | First Olympic Games (tradition) | UNVERIFIED (Ch. 17) |
 | c. 760–750 | Dipylon Master's grave amphorae (NAM 804, 803) | NAM |
 | c. 750 | Cumae founded | Buchner 1966 |
-| c. 750–735 | Met krater 14.130.14 | Met API |
 | c. 740–730 | Dipylon oinochoe inscribed | Greek Ministry; Cardin |
 | c. 730–700 | Nestor's Cup, Tomb 168 | Buchner; Valerio |
 | c. 720 | ΕΧΘΕΟ krater, earliest X = ks | Bourogiannis |
 | 2nd half 8th c. | Eretria abecedary fragment | Bourogiannis |
-| late 8th c. | Late Geometric house graffiti at Lefkandi | Oxford |
 | 800–600 | Homeric poems take their written shape | Ch. 0 |
 
 | Date (BCE) | Meanwhile, elsewhere | Source |
@@ -718,17 +715,15 @@ Sourcing notes:
 | ca. 883–859 | Ashurnasirpal II rules Assyria | Met 32.143.4 |
 | 825 or 814/813 | Carthage founded by Tyrians (tradition) | Livius, Carthage |
 | ca. 789–766 | Argishti I of Urartu | Met 1977.186 |
-| 811–783 | Adad-nirari III of Assyria | Livius, Tyre |
 | 800–500 | Chavín culture, Peru | Met 1999.365 |
 | 753 (trad.) | Rome founded (tradition) | UNVERIFIED |
 | 745–727 | Tiglath-pileser III | Livius, Tyre |
-| 750–690 | Late Villanovan Italy | Met 91.1.454 |
 | 720–715 | Pharaoh Bocchoris (scarab at Pithekoussai) | Buchner 1966 |
 | c. 724 | Israel becomes Assyrian province | Livius, Samaria |
 | ca. 705–690 | Kushite pharaoh Shabaqo | Met 55.144.6 |
 | 701 | Sennacherib's campaign: Lachish, Jerusalem | Livius, Tyre |
 
-(24 Aegean + 16 elsewhere = 40 rows. Trim to 35 by dropping the Met-object-only rows if needed.)
+(21 Aegean + 14 elsewhere = 35 rows. Optional extras if space allows: c. 800 oldest Olympia tripod (low, Commons label); Met krater 14.130.14, c. 750–735; Late Geometric graffiti at Lefkandi; Adad-nirari III 811–783; Late Villanovan Italy 750–690.)
 
 ---
 
