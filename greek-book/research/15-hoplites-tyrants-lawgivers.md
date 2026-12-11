@@ -112,7 +112,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 32. [OK] **An Athenian decree about settlers on Salamis (c. 508–500 BCE) requires them to provide weapons and mentions "thirty [drachmas?]", but the stone is broken and the link between the arms and the 30 drachmas is restored.** — Attic Inscriptions Online, AIO 1672 = IG I³ 1 = ML 14, trans. S. Lambert & J. Schneider, https://atticinscriptions.com/inscription/ML/14 — high (for what the stone shows) — Note: too uncertain for a fact strip.
     - **Verifier [OK]:** AIO (ML 14 = *IG* I³ 1 + Add. p. 935) re-opened: lines 9–10 'shall provide weapons . . . thirty [drachmas?]'; date '508-500 BC?'; commentary: the conventional restoration (own arms worth up to 30 dr.) 'is uncertain'. Keep it out of fact strips.
 33. [FIXED] **Hoplites had to buy their own equipment, so they came from families with some property.** The *Athenaion Politeia* says Draco's (supposed) constitution gave the franchise "to all who could furnish themselves with a military equipment". — Ath. Pol. 4.2, Kenyon (Gutenberg #26095) — high for the text — Note: most scholars regard Ath. Pol. 4's "Draconian constitution" as a later invention (see 2F); use it only to show how later Greeks linked arms and political rights.
-    - **Verifier [FIXED]:** Wording corrected to the printed Kenyon. **Was:** quoted from Gutenberg. **Now:** Kenyon 1895, Ath. Pol. 4.2 (scan, p. 6): 'The franchise was given to all who could furnish themselves with a military equipment.' (1891, 1895, 1912 and Oxford 1921 all have the same wording here.) The hedge stands: the 'Draconian constitution' is widely doubted (claim 84).
+    - **Verifier [FIXED]:** Wording corrected to the printed Kenyon. **Was:** quoted from Gutenberg. **Now:** Kenyon 1895, Ath. Pol. 4.2 (scan): 'The franchise was given to all who could furnish themselves with a military equipment.' (1891, 1895, 1912 and Oxford 1921 all have the same wording here.) The hedge stands: the 'Draconian constitution' is widely doubted (claim 84).
 34. [OK] **Van Wees argues the hoplite class was not a broad "middle class": the middle-class hoplite army is "a myth based on an isolated and ill-founded ancient generalisation"; he describes the early polis as "a republic of gentlemen" with full rights for "no more than 15 % or so" of the population.** — BMCR 2005.07.66 (Daly) and BMCR 2013.10.70 (Sears), quoting van Wees — high (that he argues it); Sears finds the point about the scarce yeoman farmer "inescapable".
     - **Verifier [OK]:** BMCR 2005.07.66 (K. Daly, re-opened): 'The middle-class hoplite army is, in short, a myth based on an isolated and ill-founded ancient generalisation' (van Wees p. 60). BMCR 2013.10.70 (Sears, re-opened): 'the early polis was really a republic of gentlemen', 'no more than 15 % or so of the total population'; 'seems to me inescapable'. Attribute in print: 'Hans van Wees argues…'.
 
@@ -530,76 +530,97 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ## 4. Popular errors
 
-1. **"Hoplites were named after the *hoplon* shield."** The shield was the *aspis*; *hopla* means gear/weapons. (Claims 1–3.)
-2. **"A hoplite carried 70 lb (32 kg) of armour."** A 19th-century figure; modern estimates c. 15–25 kg. (28–30.)
-3. **"Draco punished everything with death."** The surviving law (IG I³ 104) prescribes exile for unintentional homicide; "written in blood" is a joke by Demades told by Plutarch centuries later. (79–82.)
-4. **"A tyrant was a cruel dictator."** Originally a neutral loan word for a one-man ruler without hereditary title; many tyrants were popular builders. (59–62.)
-5. **"Harmodius and Aristogeiton freed Athens."** They killed Hipparchus, the younger brother; Hippias ruled four more years, harsher, until Sparta expelled him. Thucydides says this explicitly. (104–108.)
-6. **"Hipparchus was the tyrant."** Thucydides: Hippias was the eldest and ruler. (104.)
-7. **"Pheidon of Argos invented coins."** Chronologically impossible on any dating. (76, 137.)
-8. **"The tunnel was 1,100 ft long."** Godley's old footnote; it's 1,036 m ≈ 3,400 ft. (135.)
-9. **"Phye was six foot four."** That's the Perseus modernized text; Godley's printed text says "three fingers short of four cubits". (96.)
-10. **"Solon wrote 'Draconian' laws on blood" / "Draco wrote a constitution."** The Draconian constitution in Ath. Pol. 4 is generally considered a later invention. (84.)
-11. **"'Come back with your shield or on it' is in Tyrtaeus."** It is a later anecdote (Plutarch, *Sayings of Spartan Women*) — `UNVERIFIED` locus; belongs to Chapter 16 if used. (58.)
-12. **"The hoplite revolution created democracy."** Aristotle links heavy infantry to broader constitutions, but the timeline (hoplites c. 700–650, democracy 508) and evidence are disputed. (53–55.)
-13. **"Peisistratos had Homer written down."** Late tradition only (Cicero; [Plato] says Hipparchus brought the poems to the Panathenaia). Hedge. (103.)
+1. [OK] **"Hoplites were named after the *hoplon* shield."** The shield was the *aspis*; *hopla* means gear/weapons. (Claims 1–3.)
+    - **Verifier [OK]:** see claims 1–3 (Lazenby & Whitehead 1996 record; LSJ sense of ὅπλα).
+2. [FIXED] **"A hoplite carried 70 lb (32 kg) of armour."** A 19th-century figure; modern estimates c. 15–25 kg. (28–30.)
+    - **Verifier [FIXED]:** wording made exact: 'Older books said about 32 kg (70 lb), a figure going back to a German estimate of 1852 (Rüstow & Köchly's 72 pounds, passed on by Delbrück). Recent studies of surviving armor suggest about 15–25 kg.' American spelling 'armor' in print.
+3. [OK] **"Draco punished everything with death."** The surviving law (IG I³ 104) prescribes exile for unintentional homicide; "written in blood" is a joke by Demades told by Plutarch centuries later. (79–82.)
+    - **Verifier [OK]:** AIO (IG I³ 104) 'shall be exiled'; Perrin, *Solon* 17 (Demades) checked.
+4. [OK] **"A tyrant was a cruel dictator."** Originally a neutral loan word for a one-man ruler without hereditary title; many tyrants were popular builders. (59–62.)
+    - **Verifier [OK]:** neutral sense: Kenyon 1895 note; G. Anderson, *ClAnt* 24.2 (2005) (via a 2022 citation). Keep 'probably borrowed' for the word's origin (claim 59).
+5. [FIXED] **"Harmodius and Aristogeiton freed Athens."** They killed Hipparchus, the younger brother; Hippias ruled four more years, harsher, until Sparta expelled him. Thucydides says this explicitly. (104–108.)
+    - **Verifier [FIXED]:** **Was** 'four more years'. **Now** 'three or four more years': Crawley 6.59 'after reigning three years longer'; 514 to 511/10 BCE. 'Harsher': Kenyon 1895 19.1 ('the tyranny became much harsher').
+6. [OK] **"Hipparchus was the tyrant."** Thucydides: Hippias was the eldest and ruler. (104.)
+    - **Verifier [OK]:** Crawley 6.54–55 checked.
+7. [HEDGE] **"Pheidon of Argos invented coins."** Chronologically impossible on any dating. (76, 137.)
+    - **Verifier [HEDGE]:** 'impossible on any dating' is too strong: a 7th-century Pheidon would overlap the first Lydian electrum coins. Print: 'Later Greeks said Pheidon of Argos invented coins, but the first coins were made in Lydia and Ionia, and Greek mainland coins came later.'
+8. [OK] **"The tunnel was 1,100 ft long."** Godley's old footnote; it's 1,036 m ≈ 3,400 ft. (135.)
+    - **Verifier [OK]:** Godley vol. II footnote checked ('only 1100 feet long'). Not a popular error so much as an old-book error: use only in a 'books get things wrong too' box.
+9. [OK] **"Phye was six foot four."** That's the Perseus modernized text; Godley's printed text says "three fingers short of four cubits". (96.)
+    - **Verifier [OK]:** Godley vol. I scan, 1.60, confirmed.
+10. [FIXED] **"Solon wrote 'Draconian' laws on blood" / "Draco wrote a constitution."** The Draconian constitution in Ath. Pol. 4 is generally considered a later invention. (84.)
+    - **Verifier [FIXED]:** the first half was garbled. **Now:** '**"Draco wrote a constitution."** The "constitution of Draco" in Ath. Pol. 4 is generally thought to be a later invention; Draco's known law is about homicide.'
+11. [FIXED] **"'Come back with your shield or on it' is in Tyrtaeus."** It is a later anecdote (Plutarch, *Sayings of Spartan Women*) — `UNVERIFIED` locus; belongs to Chapter 16 if used. (58.)
+    - **Verifier [FIXED]:** locus now verified: Plutarch, *Moralia* 241F (*Sayings of Spartan Women*, Anonymous 16), Babbitt 1931 p. 465: 'Either this or upon this.' Consistent with Ch. 16 (claim 105, Q14). Leave to Ch. 16.
+12. [HEDGE] **"The hoplite revolution created democracy."** Aristotle links heavy infantry to broader constitutions, but the timeline (hoplites c. 700–650, democracy 508) and evidence are disputed. (53–55.)
+    - **Verifier [HEDGE]:** Ellis, *Politics* 1297b checked (claim 53); the scholarly split is reported via BMCR reviews. Print as an argument, not a fact.
+13. [HEDGE] **"Peisistratos had Homer written down."** Late tradition only (Cicero; [Plato] says Hipparchus brought the poems to the Panathenaia). Hedge. (103.)
+    - **Verifier [HEDGE]:** use exactly the wording already printed in Part II (p2-c08-s2): Cicero says Peisistratus was 'said to be the first' to arrange Homer's books. Spell **Peisistratus** (house form in printed spreads).
 
 ---
 
 ## 5. Striking details (for captions and boxes)
 
-- **Swinites, Assites and Porkites**: Cleisthenes of Sicyon renamed the Dorian tribes after pigs and donkeys; his own was "People-rulers" (Hdt 5.68). (69.)
-- **Hippocleides "cares nought for that!"** — danced on his head on a table and lost a bride (Hdt 6.129). (70.)
-- **Polycrates' ring**: thrown into the sea, found in a fish (Hdt 3.40–43). (73.)
-- **Phye**: a tall woman dressed as Athena rode a chariot into Athens to bring Peisistratos back (Hdt 1.60). (96.)
-- **The Chigi painter's slip**: on one figure group the painter drew nine shields but ten heads; in the front line four shields and four heads but ten legs (D'Acunto). (39.)
-- **The Tax-free Farm**: Peisistratos met a farmer on Hymettus who said a tenth went to Peisistratos — and freed him from tax (Ath. Pol. 16.6). (98.)
-- **Disarming trick**: Peisistratos held an assembly, spoke softly so the crowd moved close, while his men locked up their weapons (Ath. Pol. 15.4). (99.)
-- **Pylos shield**: bronze letters punched on it — "The Athenians from the Lacedaimonians at Pylos"; found in a well in 1936. (9–10.)
-- **The tunnel teams met in the dark**, 1 km of rock, missing by less than a metre. (129.)
-- **The Pythion altar**: Thucydides (6.54) quotes the faded inscription of the younger Peisistratos' altar; the stone survives (IG I³ 948). (101.)
-- **Cleisthenes was archon under the tyrants** in 525/4 — the archon list proves the Alcmaeonids cooperated with Hippias before becoming his enemies. (102.)
-- **Thrasybulus' silent advice**: he walked through a cornfield cutting off the tallest ears (Hdt 5.92ζ). (66.)
-- **Linen armour test**: Aldrete's team made glued-linen corslets and shot arrows at them. (21.)
-- **Draco's "salad or fruit"**: Plutarch says even stealing vegetables meant death — the later legend. (82.)
-- **Miltiades' helmet**: a real helmet with the name of the Marathon general scratched on it, found at Olympia. (16.)
+**Verifier tags per item in brackets.** Spell Peisistratus (house form) outside quotations.
+
+- [OK] **Swinites, Assites and Porkites**: Cleisthenes of Sicyon renamed the Dorian tribes after pigs and donkeys; his own was "People-rulers" (Hdt 5.68). (69.) Godley 5.68 checked (claim 69).
+- [FIXED] **Hippocleides "cares nought for that!"** — **was** 'danced on his head on a table'; **now** 'danced on a table, then rested his head on it and waved his legs in the air, and lost a bride' (Godley 6.129). Quote Godley's spelling 'Hippoclides' inside the quotation. (70.)
+- [OK] **Polycrates' ring**: thrown into the sea, found in a fish (Hdt 3.40–43). (73.)
+- [OK] **Phye**: a tall woman dressed as Athena rode a chariot into Athens to bring Peisistratus back (Hdt 1.60). (96.) Herodotus (Godley 1.60) calls the plan 'so exceeding foolish' (Godley spells her 'Phya'): a nice quote if wanted (claim 96).
+- [OK] **The Chigi painter's slip**: in one group the painter drew nine shields but ten heads; in a front line four shields and four heads but ten legs (D'Acunto). (39.)
+- [OK] **The tax-free farm**: Peisistratus met a farmer on Hymettus who said a tenth went to Peisistratus — and freed him from tax (Ath. Pol. 16.6). (98.)
+- [OK] **Disarming trick**: Peisistratus held an assembly, spoke softly so the crowd moved close, while his men locked up their weapons (Ath. Pol. 15.4). (99.)
+- [FIXED] **Pylos shield**: bronze letters punched on it — "The Athenians from the Lacedaimonians at Pylos"; **was** 'found in a well in 1936'; **now** 'found in 1936 in a filled-in cistern near the Agora' (Agora B 262). (9–10.)
+- [FIXED] **The tunnel teams met in the dark** — **was** 'missing by less than a metre'; **now** 'and at the meeting point the floors differed by only about 60 cm' (Apostol). Do not imply they met head-on: the north team turned sharply to find the south tunnel. (129.)
+- [OK] **The Pythion altar**: Thucydides (6.54) quotes the faded inscription of the younger Peisistratus' altar; the stone survives (IG I³ 948, c. 520–511?). (101.)
+- [HEDGE] **Cleisthenes was archon under the tyrants** in 525/4 — the archon list (IG I³ 1031) shows the Alcmaeonids cooperated with Hippias before becoming his enemies. The name is largely restored: say 'the list probably names Cleisthenes'. (102.)
+- [OK] **Thrasybulus' silent advice**: he walked through a cornfield cutting off the tallest ears (Hdt 5.92ζ). (66.) American 'wheat field' or 'field of grain' reads better for a US teen; Godley's 'corn' means grain.
+- [OK] **Linen armor test**: Aldrete's team made glued-linen corslets and shot arrows at them (rabbit-skin glue; arrows at 15 m, per reviews). (21.)
+- [OK] **Draco's "salad or fruit"**: Plutarch says even stealing vegetables meant death — the later legend. (82.)
+- [HEDGE] **Miltiades' helmet**: a real helmet inscribed with the name Miltiades, found at Olympia, about 490 BCE; probably the Marathon general's. (16.)
 
 ---
 
 ## 6. Quotable passages (verbatim from printed public-domain or soon-PD scans)
 
-**Copyright warning:** Edmonds' *Elegy and Iambus* (Loeb 1931) is still in copyright in the USA until 1 January 2027 (published 1931 + 95 years) and in the UK/EU until 1 January 2029 (Edmonds died 1958). Today (December 2026) it is **not yet** PD in the USA. If the book goes to print in 2027 or later, US PD is fine; for UK/EU distribution wait until 2029 or commission a fresh translation. Kenyon (d. 1952), Godley (d. 1925), Crawley (d. 1893), Perrin (d. 1920), Ellis (19th c.) are PD everywhere.
+**Verifier note (copyright, revised).** All Edmonds (Loeb 1931) quotations are **replaced** (Edmonds d. 1958: in copyright in the UK/EU to the end of 2028; US PD only from 1 Jan 2027). Replacements: John Banks, Bohn's Classical Library, 1853 (PD everywhere) for Tyrtaeus; F. C. Babbitt, Plutarch *Moralia* III (Loeb 1931) for Archilochus as quoted by Plutarch. Babbitt died 1935 (Ch. 16/18 verifier logs), so his translation is PD in life+70 countries; in the USA it is PD from 1 Jan 2027, which is before press. Kenyon (d. 1952), Godley (1856–1925), Crawley (d. 1893), Perrin (d. 1920), Frazer (d. 1941) are PD everywhere. Kenyon: **quote only the printed 1895 (2nd ed.) text** (the same wording as 1891 and the 1912 reprint), never the Oxford 1921 / Gutenberg #26095 revision; Ch. 26 must use the same edition.
 
-**Q1. Tyrtaeus fr. 10 (Edmonds 1931, vol. I, pp. 69–71; = West fr. 10), quoted by Lycurgus, *Against Leocrates* 107):**
-> For 'tis a fair thing for a good man to fall and die fighting in the van for his native land … Abide then, O young men, shoulder to shoulder and fight; begin not foul flight nor yet be afraid, but make the heart in your breasts both great and stout, and never shrink when you fight the foe.
+The researcher's original Q1–Q3 (Edmonds) are recorded in the Verification log and must not be printed.
 
-(Scan OCR reads "mm sooth" for "in sooth" and "lyke manner" for "like manner" in later lines; verify against page image before printing. The passage continues with the dead old man "with his privities all bloody in his hands" — see section 9.)
+**Q1. [FIXED] Tyrtaeus fr. 10 West (Banks 1853, *The War-Songs of Tyrtaeus* I, pp. 327–328; archive.org `idyllstheocritus00theoiala`):**
+> Now it is noble for a brave man to die, having fallen opposite the foremost ranks, whilst fighting for his father-land. … Fight then, young men, standing fast one by another, nor be beginners of cowardly flight, or fear. But rouse a great and valiant spirit in your breasts, and love not life, when ye contend with men.
 
-**Q2. Tyrtaeus fr. 11 (Edmonds 1931, vol. I, pp. 71–75; = West fr. 11):**
-> So let each man bite his lip and abide firm-set astride upon the ground, covering with the belly of his broad buckler thighs and legs below and breast and shoulders above; let him brandish the massy spear in his right hand, let him wave the dire crest upon his head … and setting foot beside foot, resting shield against shield, crest beside crest, helm beside helm, fight his man breast to breast with sword or long spear in hand. And ye also, ye light-armed, crouch ye on either hand beneath the shield and fling you great hurlstones and throw against them your smooth javelins, in your place beside the men of heavier armament.
+(Banks's later lines describe the old man who 'covers with his hands his gory loins': a milder wording than Edmonds; see section 9.)
 
-(OCR corrected: "flmg" → "fling", "agaist" → "against".) Useful: proves light-armed troops fought alongside hoplites in the 7th century.
+**Q2. [FIXED] Tyrtaeus fr. 11 West (Banks 1853, *War-Songs* II, p. 330):**
+> Rather let every one with firm stride await the enemy, having both feet fixed on the ground, biting his lip with his teeth, and having covered with the hollow of his broad shield thighs and shins below, and breast and shoulders. But in his right hand let him brandish a heavy lance, and shake above his head a threatening crest. … And having set foot beside foot, and having fixed shield against shield, and crest on crest, and helmet on helmet, and breast against breast, struggle in fight with his man, having seized either the hilt of his sword, or his long lance. But do ye, O light-armed soldiers, crouching under your shields, some from one quarter, some from another, make them fall with huge stones, and with polished spears, as ye dart at them, and stand near to the heavy-armed troops.
 
-**Q3. Archilochus fr. 6 Edmonds (= 5 West), Edmonds 1931 vol. II, p. 101:**
-> The shield I left because I must, poor blameless armament! beside a bush, gives joy now to some Saian, but myself I have saved. What care I for that shield? It shall go with a curse. I'll get me another e'en as good.
+Useful: shows light-armed troops fighting beside hoplites in the 600s BCE.
 
-**Q4. Solon, quoted in Ath. Pol. 12.1, Kenyon 1895 (2nd ed.), p. 19:**
+**Q3. [FIXED] Archilochus fr. 5 West, as quoted by Plutarch, *Ancient Customs of the Spartans* 34 (*Moralia* 239B), Babbitt (Loeb 1931), vol. III, p. 443:**
+> Shield that was mine, fair armour, now gladdens the heart of some Saian; / Sorry I left it behind tangled in brush in my path; / But for myself I escaped from the clutches of Death. Let perdition / Take the old shield, for no worse surely I'll get the next time.
+
+(Plutarch adds that the Spartans ordered Archilochus out of Sparta for writing that it is better to throw away one's arms than to be killed. Keep Babbitt's 'armour' inside the quotation.)
+
+**Q4. [OK] Solon, quoted in Ath. Pol. 12.1, Kenyon 1895 (2nd ed.), p. 19:**
 > I gave to the mass of the people such rank as befitted their need, / I took not away their honour, and I granted naught to their greed; / While those who were rich in power, who in wealth were glorious and great, / I bethought me that naught should befall them unworthy their splendour and state; / So I stood with my shield outstretched, and both were safe in its sight. / And I would not that either should triumph, when the triumph was not with right.
+- **Verifier [OK]:** matches the 1895 scan word for word (line 5 ends 'sight.' in 1895; the Oxford 1921 revision has 'sight,'). Page number as given by the researcher, not rechecked.
 
-**Q5. Solon, Ath. Pol. 12.4, Kenyon 1895, pp. 20–21 (the Seisachtheia poem):**
+**Q5. [OK] Solon, Ath. Pol. 12.4, Kenyon 1895, pp. 20–21 (the Seisachtheia poem):**
 > … O mighty mother of the Olympian gods, / Dark Earth, thou best canst witness, from whose breast / I swept the pillars broad-cast planted there, / And made thee free, who hadst been slave of yore. / And many a man whom fraud or law had sold / Far from his god-built land, an outcast slave, / I brought again to Athens; yea, and some, / Exiles from home through debt's oppressive load, / Speaking no more the dear Athenian tongue, / But wandering far and wide, I brought again; / And those that here in vilest slavery / Crouched 'neath a master's frown, I set them free. … Therefore I showed my might on every side, / Turning at bay like wolf among the hounds.
 
 (Kenyon's footnote: the "pillars" were stones "set up on mortgaged lands, to record the fact of the encumbrance". Do NOT use the Gutenberg revised text, which differs.)
+- **Verifier [OK]:** matches the 1895 scan ('broad-cast' with hyphen in 1895; 'broadcast' in 1921).
 
-**Q6. Plutarch, *Solon* 17, Perrin (Loeb 1914), vol. I** — see claim 82 for the exact wording (Demades: Draco's laws were written "not with ink, but blood").
+**Q6. [OK] Plutarch, *Solon* 17, Perrin (Loeb 1914), vol. I** — see claim 82 for the exact wording (Demades: Draco's laws were written "not with ink, but blood"). Verified in the Perrin scan.
 
-**Q7. Thucydides 5.71.1, Crawley (1874):** the drift to the right — see claim 45 for wording.
+**Q7. [OK] Thucydides 5.71.1, Crawley (1874):** the drift to the right — see claim 45 for wording. Verified in the Everyman 1910 scan of Crawley.
 
-**Q8. Herodotus 1.60, Godley (Loeb 1920), vol. I** — Phye, "three fingers short of four cubits" — see claim 96.
+**Q8. [OK] Herodotus 1.60, Godley (Loeb 1920), vol. I** — Phye, "three fingers short of four cubits" — see claim 96. Verified.
 
-**Q9. Herodotus 6.129, Godley vol. III:** "Hippocleides cares nought for that!" — claim 70.
+**Q9. [FIXED] Herodotus 6.129, Godley vol. III:** "Hippoclides cares nought for that!" (Godley's spelling) — claim 70.
 
-**Q10. Herodotus 5.78, Godley vol. III:** after the Athenians were freed of tyrants, "it is not in one way only but everywhere that equality is a good thing" (paraphrase; exact Godley wording `UNVERIFIED` this session — check the scan p. 87 before printing). Good spread-ending line.
+**Q10. [FIXED] Herodotus 5.78, Godley vol. III** — **was** a paraphrase ('it is not in one way only but everywhere that equality is a good thing'). **Now** Godley's printed wording (scan): 'it is proved not by one but by many instances that equality is a good thing'. The Greek word is *isegorie* ('equal right to speak'), not *isonomia*. Good spread-ending line.
 
 ---
 
@@ -607,44 +628,56 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 Licences are as shown on each Commons file page (checked via the Commons API, December 2026). "Public domain" photos of 3-D objects should be double-checked: a photo of a sculpture or vase carries the photographer's own rights, so a PD tag is only safe if the uploader is the photographer and released it. Greek state museums (Ephorate rules) may charge reproduction fees for commercial use of photos of antiquities, even when the photo is CC-licensed; the publisher should check Greek law 3028/2002 rules before print. Museum open-access images (Met, Cleveland) are CC0 with no restriction.
 
-| # | What it shows | Exact file / record | Author | Licence | Notes |
-|---|---|---|---|---|---|
-| 1 | Chigi vase, hoplite battle frieze (detail) | Commons: `File:Chigi vase detail.jpg` | Chigi Painter (photo uncredited) | Public domain (tag) | Villa Giulia 22679; 2250×1380; check photo source |
-| 2 | Chigi vase, piper (aulos player) | `File:Detail of piper from the Chigi Vase.png` | — | CC0 | 348×1150, small; caption: phalanx marching to music |
-| 3 | Chigi vase, whole jug | `File:Pittore chigi, olpe chigi (corinto), formello, tumulo di monte aguzzo, 640 ac ca. 01.jpg` | Sailko | CC BY-SA 4.0 | 2257×3613 |
-| 4 | Chigi vase, high-res frieze with painter's corrections | `File:Chigi Painter - CVPAP 32 A 3 - battle of phalanxes - chariots and riders - judgement of Paris - hunting scenes - Roma MNEVG 22679 - 07.jpg` | ArchaiOptix | CC BY-SA 4.0 | 3164×4821; best for the "nine shields, ten heads" box |
-| 5 | Argos panoply (Kegelhelm + bell cuirass) | `File:Hoplite Armour Argos.jpg` | AlMare | CC BY-SA 3.0 | Argos Museum; late 8th c. |
-| 6 | Early Corinthian helmet | Cleveland Museum of Art 2024.63 (open access) | — | CC0 | c. 625–550; dimensions in claim 12–13 |
-| 7 | Corinthian helmet | Met 20.51.2 (open access) | — | Public domain (CC0) | 650–600 BCE |
-| 8 | Corinthian helmet from Olympia | `File:Corinthian Helmet Olympia.jpg` | AlMare | CC BY-SA 3.0 | Olympia Museum, 700–600 |
-| 9 | Wall of dedicated helmets, Olympia Museum | `File:Corinthian bronze helmets.jpg` | Dottie Day | CC BY 2.0 | 720×540, small |
-| 10 | Miltiades' helmet with inscription | `File:Helmet of Miltiades 050911.jpg` | Oren Rozen | CC BY-SA 3.0 | 4752×3168; Olympia Museum |
-| 11 | Miltiades' helmet (alt., shows label with inscription text) | `File:The helmet of Miltiades at the National Archaeological Museum of Athens on October 6, 2021.jpg` | George E. Koronaios | CC BY-SA 4.0 | taken while on loan to Athens |
-| 12 | Miltiades' helmet (alt., freer licence) | `File:Helmet of Miltiades the Younger.jpg` | Ken Russell Salvador | CC BY 2.0 | 4000×3000 |
-| 13 | Pylos shield (captured Spartan shield) | `File:Bronze spartan shield-loot from the Battle of Pylos (425 BC). Ancient Agora Museum of Athens.jpg` | Dorieo | CC BY-SA 4.0 | 4000×4502 |
-| 14 | Pylos shield (alt.) | `File:3196 - Athens - Stoà of Attalus Museum - Spartan shield (425 BC) - Photo by Giovanni Dall'Orto, Nov 9 2009.jpg` | G. Dall'Orto | "Attribution" (credit required) | description wrongly says "around 510 BC"; ignore |
-| 15 | Bronze shield, Vatican (possibly the Bomarzo shield) | `File:Roman Gallery, Vatican Museum, Bronze Shield (48465852072).jpg` | Gary Todd | Public domain | Does NOT identify the shield; `UNVERIFIED` that it is Bomarzo |
-| 16 | Hoplite c. 510: Aristion stele | `File:Grave stele Hoplite NAMA29.jpg` | Jebulon | CC0 | NAM Athens 29, by Aristokles; shows corslet, greaves, spear — ideal reference for "c. 500" figure |
-| 17 | Aristion stele with painted colours (reconstruction) | `File:Rekonstruction Aristion warrior by Aristokles - Bunte Götter in Berlin.jpg` | Marcus Cyron | CC BY-SA 3.0 | modern reconstruction; label as such |
-| 18 | Greek hoplite statuettes, greaves etc. | Met 1992.180.2; 55.11.10; 1989.281.49/.50 (open access) | — | CC0 | check each object page for exact object type before use |
-| 19 | Tyrannicides group (Roman copy) | `File:National Archaeological Museum of Naples - Tyrannicide group - Harmodius and Aristogeiton.jpg` | Elliott Brown | CC BY 2.0 | 3216×4288; Naples 6009/6010 |
-| 20 | Tyrannicides (alt.) | `File:Harmodius and Aristogeiton group (Naples)-.jpg` | Yair Haklai | CC BY-SA 4.0 | full height |
-| 21 | Tyrannicides, 19th-c. photo | `File:Harmodius and Aristogeiton group (Naples).png` | Giorgio Sommer | Public domain | old photo (Sommer d. 1914) — clean PD |
-| 22 | Draco's homicide law stone | `File:Republication of Draco Law on homicide - 408-409 BC.jpg` | TimeTravelRome | CC BY 2.0 | EM 6602 = IG I³ 104 |
-| 23 | Gortyn code wall | `File:The Law Code of Gortyn dated to the early 5th century BC, Gortyn - 29906650124.jpg` | Carole Raddato | CC BY-SA 2.0 | title's "early 5th c." is the photographer's; text says c. 450 |
-| 24 | Gortyn code, boustrophedon close-up | `File:Crete - law of Gortyn - boustrophedon.JPG` | PRA | CC BY-SA 3.0 | |
-| 25 | Halbherr copying the Gortyn code | `File:Federico Halbherr Gortyn.jpg` | unknown | Public domain | archival photo; nice "discovery" box |
-| 26 | Eupalinos tunnel interior | `File:Tunnel of Eupalinos 07.jpg` | Tomisti | CC BY-SA 4.0 | 2304×1728 |
-| 27 | Eupalinos tunnel interior (alt., PD) | `File:Eupalinian aqueduct.JPG` | Moumouza | Public domain | 1632×1224 |
-| 28 | Eupalinos meeting-point diagrams (plan/section) | `File:Eupalinos horizontal.svg`, `File:Eupalinos vertical.svg` | FocalPoint, after Kienast | CC BY-SA 3.0 | use as reference for our own redrawn diagram |
-| 29 | Heraion of Samos | `File:Heraion of Samos.jpg` | Tomisti | CC BY-SA 4.0 | |
-| 30 | Diolkos paving | `File:Remains of the ancient diolkos of Corinth on 22 May 2019.jpg` | George E. Koronaios | CC0 | 6000×4000 |
-| 31 | Wappenmünzen didrachm (wheel) | `File:Athens 545-510 BC Didrachm.jpg` | CNG (uploaded by Odysses) | CC BY-SA 3.0 | small (325 px); CNG images often allowed CC |
-| 32 | Wappenmünzen gorgon obol | `File:Athens 515-510 BC gorgoneion O.png` | Odysses | CC BY-SA 4.0 | |
-| 33 | Early owl tetradrachm | `File:Greek Silver Tetradrachm of Athens (Attica).jpg` | Exekias | CC BY 2.0 | c. 520–510 per description |
-| 34 | Ostrakon of Themistocles (for Ch. 26 tie-in) | `File:Ostracon with the name of Themistocles.jpg` | Marsyas | CC BY 4.0 | Agora Museum |
-| 35 | Olympieion (begun by Peisistratids) | `File:From Temple of Olympian Zeus to Lycabetus Athens Greece.jpg` | Jebulon | CC0 | columns are Hadrianic; caption accordingly |
-| 36 | Draco "first axon" lettering | `File:Protos Axon (Draco).png` | unknown | Public domain | drawing of text from IG I³ 104 |
+| # | What it shows | Exact file / record | Author | Licence | Notes | Verifier |
+|---|---|---|---|---|---|---|
+| 1 | Chigi vase, hoplite battle frieze (detail) | Commons: `File:Chigi vase detail.jpg` | Chigi Painter (photo uncredited) | Public domain (tag) | Villa Giulia 22679; 2250×1380; check photo source | [HEDGE] File exists, PD tag; the photographer is not named, so the PD claim for a photo of a 3-D object is uncertain. Prefer #4. Italian state museum: see note below. |
+| 2 | Chigi vase, piper (aulos player) | `File:Detail of piper from the Chigi Vase.png` | — | CC0 | 348×1150, small; caption: phalanx marching to music | [HEDGE] Exists, CC0, but small (348×1150) and derived from another photo. Use only as a reference for artwork. |
+| 3 | Chigi vase, whole jug | `File:Pittore chigi, olpe chigi (corinto), formello, tumulo di monte aguzzo, 640 ac ca. 01.jpg` | Sailko | CC BY-SA 4.0 | 2257×3613 | [OK] Exists; CC BY-SA 4.0 (Sailko). Credit required. |
+| 4 | Chigi vase, high-res frieze with painter's corrections | `File:Chigi Painter - CVPAP 32 A 3 - battle of phalanxes - chariots and riders - judgement of Paris - hunting scenes - Roma MNEVG 22679 - 07.jpg` | ArchaiOptix | CC BY-SA 4.0 | 3164×4821; best for the "nine shields, ten heads" box | [OK] Exists; CC BY-SA 4.0. Best image for the slips box. |
+| 5 | Argos panoply (Kegelhelm + bell cuirass) | `File:Hoplite Armour Argos.jpg` | AlMare | CC BY-SA 3.0 | Argos Museum; late 8th c. | [OK] Exists; CC BY-SA 3.0. Greek state museum (Argos). Caption: 'helmet and bell cuirass from a grave at Argos, late 700s BCE'; do not say 'Kegelhelm'. |
+| 6 | Early Corinthian helmet | Cleveland Museum of Art 2024.63 (open access) | — | CC0 | c. 625–550; dimensions in claim 12–13 | [OK] Cleveland API re-opened: CC0, c. 625–550 BCE, 23.5 × 19.5 × 27 cm. Caption detail: a hole at the back 'may reflect a fatal blow'. |
+| 7 | Corinthian helmet | Met 20.51.2 (open access) | — | Public domain (CC0) | 650–600 BCE | [OK] Met API: public domain, ca. 650–600 BCE. |
+| 8 | Corinthian helmet from Olympia | `File:Corinthian Helmet Olympia.jpg` | AlMare | CC BY-SA 3.0 | Olympia Museum, 700–600 | [OK] Exists; CC BY-SA 3.0. Greek state museum (Olympia). |
+| 9 | Wall of dedicated helmets, Olympia Museum | `File:Corinthian bronze helmets.jpg` | Dottie Day | CC BY 2.0 | 720×540, small | [OK] Exists; CC BY 2.0; small (720×540): inset only. |
+| 10 | Miltiades' helmet with inscription | `File:Helmet of Miltiades 050911.jpg` | Oren Rozen | CC BY-SA 3.0 | 4752×3168; Olympia Museum | [OK] Exists; CC BY-SA 3.0. Olympia inventory **B 2600** (Wikidata; Ministry site). Greek state museum. |
+| 11 | Miltiades' helmet (alt., shows label with inscription text) | `File:The helmet of Miltiades at the National Archaeological Museum of Athens on October 6, 2021.jpg` | George E. Koronaios | CC BY-SA 4.0 | taken while on loan to Athens | [OK] Exists; CC BY-SA 4.0. Description: 'From the Stadium of Olympia. 500–490 B.C.' |
+| 12 | Miltiades' helmet (alt., freer licence) | `File:Helmet of Miltiades the Younger.jpg` | Ken Russell Salvador | CC BY 2.0 | 4000×3000 | [OK] Exists; CC BY 2.0. |
+| 13 | Pylos shield (captured Spartan shield) | `File:Bronze spartan shield-loot from the Battle of Pylos (425 BC). Ancient Agora Museum of Athens.jpg` | Dorieo | CC BY-SA 4.0 | 4000×4502 | [OK] Exists; CC BY-SA 4.0. Agora B 262; Greek state museum (Stoa of Attalos). |
+| 14 | Pylos shield (alt.) | `File:3196 - Athens - Stoà of Attalus Museum - Spartan shield (425 BC) - Photo by Giovanni Dall'Orto, Nov 9 2009.jpg` | G. Dall'Orto | "Attribution" (credit required) | description wrongly says "around 510 BC"; ignore | [OK] Exists; licence field reads 'Attribution' (credit 'Giovanni Dall'Orto'). Ignore the '510 BC' in the description. |
+| 15 | Bronze shield, Vatican (possibly the Bomarzo shield) | `File:Roman Gallery, Vatican Museum, Bronze Shield (48465852072).jpg` | Gary Todd | Public domain | Does NOT identify the shield; `UNVERIFIED` that it is Bomarzo | [HEDGE] Exists; PD (Gary Todd). The shield is **not identified**; do not caption it as the Bomarzo shield. The Bomarzo shield (Vatican inv. 12328 per a Vatican label seen only in a search summary; Blyth 1982) needs a Vatican Museums photo and permission. |
+| 16 | Hoplite c. 510: Aristion stele | `File:Grave stele Hoplite NAMA29.jpg` | Jebulon | CC0 | NAM Athens 29, by Aristokles; shows corslet, greaves, spear — ideal reference for "c. 500" figure | [OK] Exists; CC0 (Jebulon). NAM 29, 'about 510 BCE'. Greek state museum. |
+| 17 | Aristion stele with painted colours (reconstruction) | `File:Rekonstruction Aristion warrior by Aristokles - Bunte Götter in Berlin.jpg` | Marcus Cyron | CC BY-SA 3.0 | modern reconstruction; label as such | [OK] Exists; CC BY-SA 3.0. Painted cast lent by the Munich Glyptothek to the 'Bunte Götter' show: label 'modern painted reconstruction'. |
+| 18 | Greek hoplite statuettes, greaves etc. | Met 1992.180.2; 55.11.10; 1989.281.49/.50 (open access) | — | CC0 | check each object page for exact object type before use | [FIXED] Was 'statuettes, greaves etc.'. All four records are **helmets**: 1992.180.2 (late 6th c.), 55.11.10 (Corinthian, 600–575), 1989.281.49 and .50 (late 7th c.). All PD. Greaves and statuettes are now listed separately (#37–#44). |
+| 19 | Tyrannicides group (Roman copy) | `File:National Archaeological Museum of Naples - Tyrannicide group - Harmodius and Aristogeiton.jpg` | Elliott Brown | CC BY 2.0 | 3216×4288; Naples 6009/6010 | [OK] Exists; CC BY 2.0. Naples inv. 6009/6010 not checked: omit the numbers. Italian state museum. |
+| 20 | Tyrannicides (alt.) | `File:Harmodius and Aristogeiton group (Naples)-.jpg` | Yair Haklai | CC BY-SA 4.0 | full height | [OK] Exists; CC BY-SA 4.0. |
+| 21 | Tyrannicides, 19th-c. photo | `File:Harmodius and Aristogeiton group (Naples).png` | Giorgio Sommer | Public domain | old photo (Sommer d. 1914) — clean PD | [OK] Exists; PD (Sommer d. 1914). |
+| 22 | Draco's homicide law stone | `File:Republication of Draco Law on homicide - 408-409 BC.jpg` | TimeTravelRome | CC BY 2.0 | EM 6602 = IG I³ 104 | [OK] Exists; CC BY 2.0. EM 6602 = IG I³ 104 (AIO). Greek state museum (Epigraphical Museum). |
+| 23 | Gortyn code wall | `File:The Law Code of Gortyn dated to the early 5th century BC, Gortyn - 29906650124.jpg` | Carole Raddato | CC BY-SA 2.0 | title's "early 5th c." is the photographer's; text says c. 450 | [OK] Exists; CC BY-SA 2.0. Ignore the 'early 5th c.' in the title; caption 'about 450 BCE'. |
+| 24 | Gortyn code, boustrophedon close-up | `File:Crete - law of Gortyn - boustrophedon.JPG` | PRA | CC BY-SA 3.0 | | [OK] Exists; CC BY-SA 3.0. |
+| 25 | Halbherr copying the Gortyn code | `File:Federico Halbherr Gortyn.jpg` | unknown | Public domain | archival photo; nice "discovery" box | [OK] Exists; PD (archival photo). Photographer and date not stated: credit 'archival photo'. |
+| 26 | Eupalinos tunnel interior | `File:Tunnel of Eupalinos 07.jpg` | Tomisti | CC BY-SA 4.0 | 2304×1728 | [OK] Exists; CC BY-SA 4.0. |
+| 27 | Eupalinos tunnel interior (alt., PD) | `File:Eupalinian aqueduct.JPG` | Moumouza | Public domain | 1632×1224 | [OK] Exists; PD (uploader's own work). |
+| 28 | Eupalinos meeting-point diagrams (plan/section) | `File:Eupalinos horizontal.svg`, `File:Eupalinos vertical.svg` | FocalPoint, after Kienast | CC BY-SA 3.0 | use as reference for our own redrawn diagram | [OK] Both files exist; CC BY-SA 3.0. Use only as a reference; our redrawn diagram is labelled 'reconstruction, after Kienast and Tokmakidis'. |
+| 29 | Heraion of Samos | `File:Heraion of Samos.jpg` | Tomisti | CC BY-SA 4.0 | | [OK] Exists; CC BY-SA 4.0. |
+| 30 | Diolkos paving | `File:Remains of the ancient diolkos of Corinth on 22 May 2019.jpg` | George E. Koronaios | CC0 | 6000×4000 | [OK] Exists; CC0. |
+| 31 | Wappenmünzen didrachm (wheel) | `File:Athens 545-510 BC Didrachm.jpg` | CNG (uploaded by Odysses) | CC BY-SA 3.0 | small (325 px); CNG images often allowed CC | [HEDGE] Exists; CC BY-SA 3.0, but only 325 px wide: too small to print. Coins belong to Ch. 14 anyway. |
+| 32 | Wappenmünzen gorgon obol | `File:Athens 515-510 BC gorgoneion O.png` | Odysses | CC BY-SA 4.0 | | [OK] Exists; CC BY-SA 4.0. Ch. 14 only, if used. |
+| 33 | Early owl tetradrachm | `File:Greek Silver Tetradrachm of Athens (Attica).jpg` | Exekias | CC BY 2.0 | c. 520–510 per description | [OK] Exists; CC BY 2.0. Ch. 14 only, if used. |
+| 34 | Ostrakon of Themistocles (for Ch. 26 tie-in) | `File:Ostracon with the name of Themistocles.jpg` | Marsyas | CC BY 4.0 | Agora Museum | [OK] Exists; CC BY 4.0. For Ch. 26. |
+| 35 | Olympieion (begun by Peisistratids) | `File:From Temple of Olympian Zeus to Lycabetus Athens Greece.jpg` | Jebulon | CC0 | columns are Hadrianic; caption accordingly | [OK] Exists; CC0. Caption: the standing columns are Roman (finished under Hadrian). |
+| 36 | Draco "first axon" lettering | `File:Protos Axon (Draco).png` | unknown | Public domain | drawing of text from IG I³ 104 | [OK] Exists; PD (a drawing of the inscribed text). |
+| 37 | Bronze warrior statuette, c. 675–650 BCE (hoplite of the Chigi generation) | Met 1972.118.47 (open access) | — | Public domain | Met API: 'Bronze warrior', H. 10.6 cm | [OK] New, verifier. Met API checked: PD. |
+| 38 | Bronze warrior statuette, 750–700 BCE (pre-hoplite) | Met 36.11.8 | — | Public domain | H. 17.5 cm | [OK] New. Good 'before the hoplite' comparison. |
+| 39 | Bronze statuette of a warrior, 5th c. BCE | Met 1972.118.53 | — | Public domain | H. 25.9 cm | [OK] New. |
+| 40 | Bronze greave, 5th c. BCE | Met 06.1076 | — | Public domain | L. 41.6 cm | [OK] New. Real object for the c. 480 cutaway. |
+| 41 | Bronze greave, 4th c. BCE | Met 1991.171.45 | — | Public domain | L. 40 cm | [OK] New. Later; use only as shape reference. |
+| 42 | Chalcidian helmets | Met 04.27.3 (2nd half 6th c. BCE); 2003.407.2 (5th–4th c. BCE) | — | Public domain | open-faced type for c. 480 | [OK] New. Met API dates checked; 04.27.3 is the better match for c. 480. |
+| 43 | Illyrian helmets | Met 1992.180.1; 2006.221 | — | Public domain | another Archaic type | [OK] New. Optional. |
+| 44 | Bronze mitrai (belly guards), late 7th c. BCE | Met 1989.281.51–.53 | — | Public domain | not standard kit everywhere | [OK] New. Met API checked. Optional; findspot not checked, so do not caption a region. |
+| 45 | Departing warriors (Athenian black-figure neck-amphora, 520–510 BCE) | Cleveland 1926.241 | — | CC0 | hoplites with aspis and spears | [OK] New. Cleveland open access. |
+| 46 | Do NOT use: Corinthian helmet | Cleveland 1926.54 | — | CC0 | museum says '500–475 BCE or modern' | [CUT] Authenticity doubted by the museum itself. |
+
+**Verifier note on permissions (state museums).** Objects in **Greek state museums** (Argos, Olympia, Ancient Agora/Stoa of Attalos, Epigraphical Museum, National Archaeological Museum, Samos/Vathy, Heraklion) are covered by Greek law 3028/2002: commercial reproduction of a photo of the object may need permission from the Hellenic Organization of Cultural Resources Development (HOCRED/TAP) and a fee, whatever the photo's own licence. **Italian state museums** (Villa Giulia for the Chigi vase; Naples for the Tyrannicides) fall under the Italian Cultural Heritage Code (art. 107–108): commercial use of images may need museum permission and a fee. The **Vatican Museums** (Bomarzo shield) license their own images. Met, Cleveland: CC0/PD, no restriction. All 33 Commons files in this table were confirmed to exist with the licences shown (Commons API, December 2026); the Bomarzo search could not be run (API rate-limited).
 
 Not found on Commons in this session: a clear photo of the Bomarzo shield identified as such; the Pythion altar inscription (IG I³ 948); a photo of the Argos cuirass alone at high resolution (only #5); Tyrtaeus/Solon portraits (none authentic exist — any "bust of Solon" is a later idealized portrait; avoid or label).
 
@@ -653,12 +686,13 @@ Not found on Commons in this session: a clear photo of the Bomarzo shield identi
 ## 8. Connections
 
 ### EPIC / Odyssey threads (only where real)
-- **Homeric armour vs hoplite armour.** Homer's heroes carry body-covering shields (Ajax's "like a tower") and two spears, ride chariots to battle and fight duels; the Chigi vase still shows two spears and chariots in a lower frieze. Good link back to Ch. 6/7: the epics were taking final shape just as hoplite gear appeared, and scholars argue whether Homer's battles reflect massed fighting (van Wees reads the *Iliad* as showing mass combat with *promachoi*). — Medium; keep to "the poems mix old and new".
-- **Odysseus and the tyrant ideal (careful).** Odysseus is a *basileus*, not a tyrant; no direct link. Avoid inventing one.
-- **Peisistratos, Homer and the Panathenaia:** the tradition that the Peisistratids fixed the order of Homeric recitation at the Panathenaia (claim 103) links straight to the bards chapter (Ch. 6). Hedge.
-- **Archilochus' shield poem** is an anti-Homeric joke: in epic, losing your armour is shame; Archilochus doesn't care. Nice "voice of a real person" moment.
+- [HEDGE] **Homeric armor vs hoplite armor.** Homer's heroes carry body-covering shields (Ajax's "like a tower") and two spears, ride chariots to battle and fight duels; the Chigi vase still shows two spears and chariots in a lower frieze. Good link back to Ch. 6/7: the epics were taking final shape just as hoplite gear appeared, and scholars argue whether Homer's battles reflect massed fighting (van Wees reads the *Iliad* as showing mass combat with *promachoi*). — Medium; keep to "the poems mix old and new".
+- [OK] **Odysseus and the tyrant ideal (careful).** Odysseus is a *basileus*, not a tyrant; no direct link. Avoid inventing one.
+- [HEDGE] **Peisistratus, Homer and the Panathenaia:** (use the Part II wording, p2-c08-s2) the tradition that the Peisistratids fixed the order of Homeric recitation at the Panathenaia (claim 103) links straight to the bards chapter (Ch. 6). Hedge.
+- [OK] **Archilochus' shield poem** (now quoted from Babbitt, Q3) is an anti-Homeric joke: in epic, losing your armour is shame; Archilochus doesn't care. Nice "voice of a real person" moment.
 
 ### Meanwhile elsewhere (dates BCE)
+**Verifier [HEDGE]:** these are standard dates, not re-opened this session; check against the Ch. 13/14 timelines before printing. 'c. 625–585: … first electrum coins' conflicts mildly with Ch. 13 item 5 ('c. 660–630 first electrum coins', Meadows) and Ch. 14 ('later 600s'): print 'late 600s BCE'. 'Croesus … falls to Cyrus 546': the year of Sardis' fall is disputed (some say 547, or later); print 'about 546'. Rome 509 and Confucius are traditional dates: say so.
 - c. 650–600: Assyria at its height and collapse (Nineveh falls 612).
 - c. 625–585: Lydian kings (Alyattes) and first electrum coins in Lydia/Ionia.
 - 597/586: Babylon takes Jerusalem; the Exile (contemporary with Solon).
@@ -668,6 +702,7 @@ Not found on Commons in this session: a clear photo of the Bomarzo shield identi
 - c. 551–479: Confucius (traditional dates).
 
 ### Cross-references inside the book
+**Verifier [OK]:** coins: tell in Ch. 14 only (one sentence here at most, with Ch. 14's dates); 'shield or on it': Ch. 16 only; Kenyon edition: Ch. 26 must quote the same printed 1895 text.
 - Ch. 6 (bards and alphabet): written law needs writing; Peisistratid Homer.
 - Ch. 13/14 (colonies, if so planned): Zaleucus and Charondas in the west; Archilochus on Thasos.
 - Ch. 16 Sparta: Tyrtaeus, "with your shield or on it", Spartan role in expelling Hippias, Cleomenes.
@@ -678,6 +713,8 @@ Not found on Commons in this session: a clear photo of the Bomarzo shield identi
 ---
 
 ## 9. Sensitive topics
+
+**Verifier [OK] (section), with two fixes:** (3) Banks 1853 replaces Edmonds: the old man 'covers with his hands his gory loins'; the Edmonds wording quoted below must not be printed. (4) Godley 3.125 reads 'in some way not worth the telling', not 'not fit to be told'. (6) Thucydides 6.54–56 checked in Crawley; the suggested wording is fine.
 
 1. **Debt-slavery.** Before Solon, poor Athenians who borrowed "on the security of their persons" could be enslaved and even sold abroad (Ath. Pol. 2, 6; Solon's poem Q5). Tell it plainly: "If you could not pay, you and your family could be sold as slaves." Solon banned loans on the person; he did not abolish slavery itself — chattel slaves (mostly foreigners) remained, and Athenian prosperity relied on them. Avoid suggesting Solon was an abolitionist.
 2. **Slavery in the Gortyn code.** The fines show slaves and free people valued differently; rape is among the offences, with fines graded by the status of the victim and attacker. For a 15-year-old: "The law punished crimes, including sexual assault, with fines that depended on whether the victim and the attacker were free or slaves — the law protected status, not equality." No more detail needed.
@@ -694,6 +731,25 @@ Not found on Commons in this session: a clear photo of the Bomarzo shield identi
 ---
 
 ## 10. Open questions and UNVERIFIED items
+
+**Verifier status of each item (see claims and log):**
+- Bomarzo shield: still open; inv. 12328 only from a search summary of a Vatican label; Gary Todd photo unidentified. [HEDGE]
+- Miltiades' helmet: **resolved**, Olympia B 2600 (Wikidata; Arachne snippet: stadium south wall, April 1940, Kunze *OlBer* 5, 1956). Find details conflict between sites: do not print them. [HEDGE]
+- Spear length: still no printed source; print 'about 2–2.5 m (some say up to 3 m)'. [HEDGE]
+- Hoplite share: van Wees 15 % confirmed via Sears; 'a third' unattributed. [HEDGE]
+- Traditional tyrant dates: Godley's note 655 for Cypselus. [HEDGE]
+- Solon 594/3: label conflict with Ch. 13 (see dates table). [HEDGE]
+- Demes: 139 (Traill 1975) via summaries only. [HEDGE]; *isonomia*: Hdt. 3.80 and 5.37 found (claim 117). [HEDGE]
+- 'Shield or on it': **resolved**, *Moralia* 241F. [FIXED]
+- Arrian on the statues; 'first portrait statues': not checked. [HEDGE]
+- Kienast's early start: **Apostol does not say it**; secondary sites only. [HEDGE]
+- Tunnel meeting proportion: open. [HEDGE]
+- Gortyn 'longest': say 'one of the longest'. [HEDGE]
+- Aegina c. 550: Ch. 14 gives 560–540. [HEDGE]
+- Hdt. 5.78: **resolved** (Q10). [FIXED]
+- Edmonds OCR: **moot**, Edmonds quotations replaced. [FIXED]
+
+Researcher's original list:
 
 - Bomarzo shield inventory number (Vatican 12328?) and whether the Gary Todd Commons photo shows it — `UNVERIFIED` (claim 6).
 - Miltiades' helmet Olympia inventory (B 2600?) — `UNVERIFIED` (16).

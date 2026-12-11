@@ -3001,21 +3001,6 @@
       4787
     ]
   },
-  "c13s2-hydria-fountain": {
-    "file": "assets/img/c13s2-hydria-fountain.jpg",
-    "title": "Women at a fountain house, Attic black-figure hydria, c. 510–500 BCE, Met 06.1021.77",
-    "author": "Attributed to the Class of Hamburg 1917.477",
-    "license": "Public domain (CC0)",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://www.metmuseum.org/art/collection/search/247244",
-    "origin": "met",
-    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP102371.jpg",
-    "width": 2384,
-    "height": 2600,
-    "note": "",
-    "ref": "247244",
-    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1021.77)"
-  },
   "c13s2-kerameikos-sphinx": {
     "file": "assets/img/c13s2-kerameikos-sphinx.jpg",
     "title": "Sphinx crowning a grave stele, 560–550 BCE, from the Themistoclean wall by the Sacred Gate, Kerameikos",
@@ -3525,25 +3510,6 @@
     "sourceSize": [
       3240,
       4320
-    ]
-  },
-  "c19s2-gaffurio-1492": {
-    "file": "assets/img/c19s2-gaffurio-1492.jpg",
-    "title": "Pythagoras with bells, glasses, monochord and pipes; woodcut from Gaffurio, Theorica musicae, 1492",
-    "author": "Unknown author Unknown author",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Gaffurio_Pythagoras.png",
-    "origin": "commons",
-    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Gaffurio_Pythagoras.png",
-    "width": 2000,
-    "height": 2600,
-    "note": "",
-    "ref": "File:Gaffurio Pythagoras.png",
-    "credit": "This file comes from Gallica Digital Library and is available under the digital ID bpt6k58171q.f36",
-    "sourceSize": [
-      2000,
-      2600
     ]
   },
   "c19s2-porta-rosa-elea": {
