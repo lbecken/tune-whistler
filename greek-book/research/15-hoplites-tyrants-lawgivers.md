@@ -826,3 +826,166 @@ Researcher's original list:
 40. Pleiades gazetteer records (≈30 places, listed in 3a).
 41. Wikimedia Commons file pages (section 7).
 42. H. L. Lorimer, "The Hoplite Phalanx…", *BSA* 42 (1947) (record only).
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1–137) is tagged in place, with a **Verifier** note under it. Also tagged in place: the translations list in the header (plus Frazer and Strabo notes), the dates table, the numbers table, the map table, diagrams 3b–3d (3b rewritten as two specifications with each element marked attested or reconstructed), popular errors, striking details, quotable passages, the image wishlist (with ten entries added) and sections 8–10. Only this file was edited.
+
+**Tally.** Numbered claims: **71 OK, 23 FIXED, 43 HEDGE, 0 CUT** as whole claims. Sub-points cut inside claims: the 5,000 m³ excavated-rock figure (132), 'Ulf Jantzen' (134), 'still yields' for the spring (131), Cleveland helmet 1926.54 as evidence (14), the inventory number and 'leather lining' of the Bomarzo shield (6), and the 7.41 pomegranate detail (25, cut from the spread). Elsewhere:
+- header translations list: 4 OK (Perrin, Godley, Crawley, Ellis), 2 FIXED (Edmonds replaced; Kenyon edition identified), plus 2 verifier additions (Frazer for Pausanias; Strabo copyright note);
+- dates table: 14 OK, 2 FIXED, 8 HEDGE (24 rows);
+- numbers table: 22 OK, 2 FIXED, 8 HEDGE (32 rows);
+- map rows: 26 OK (all match Pleiades);
+- diagrams: 3b FIXED (rewritten), 3c HEDGE, 3d HEDGE (labelled reconstruction);
+- popular errors: 6 OK, 4 FIXED, 3 HEDGE;
+- striking details: 10 OK, 3 FIXED, 2 HEDGE;
+- quotations: 5 OK, 5 FIXED (Q1–Q3 replaced; Q9 spelling; Q10 exact wording);
+- images: 31 OK, 1 FIXED, 4 HEDGE on the original 36 entries; 10 entries added (9 OK, 1 CUT as a warning entry);
+- connections: 2 OK, 3 HEDGE, plus 2 section notes; sensitive topics: OK with 2 fixes; open questions: 4 resolved, 12 still hedged.
+
+**Sources opened by the verifier** (archive.org scans read as OCR text checked against page layout unless noted): Kenyon, *Aristotle on the Athenian Constitution*, 1891 (`aristotleonathen00arisrich`), 2nd ed. 1895 (`aristotleonathen00aris`), 1912 reprint, and the revised Oxford *Works of Aristotle* vol. X (1921) plus Gutenberg #26095 for comparison; Godley's Herodotus vols I–III (1920; 1921/1928; 1922/1938); Crawley's Thucydides, Everyman 1910 reprint (`pelocrawleyr00thucuoft`); Perrin, *Plutarch's Lives* I (1914); Babbitt, Plutarch *Moralia* III (1931); Banks, Bohn 1853 (Tyrtaeus); Edmonds, *Elegy and Iambus* I (1931; facts only); Frazer, *Pausanias* vol. I (1898); Ellis's *Politics* (Gutenberg #6762); Krentz, *GRBS* 26 (1985) PDF; Manning, *Book and Sword* (2019; Krentz's 2010 table); Devereaux 2023 and 2025 posts; D'Acunto's Chigi-olpe study (PDF); BMCR 2005.07.66, 2013.08.20, 2013.10.70; EXARC 2014/3; Aldrete project pages; Courbin, *BCH* 81 (1957), first page (Persée); Agora database B 262 and image 2008.19.0020; Cleveland API (2024.63, 1926.54, 1926.241, 2023.106); Met API (about 25 objects); AIO (IG I³ 104; IG I³ 1); IG I³ 948 and 1031 (telota.bbaw.de); Kagan, *Hesperia* 30 (1961) PDF; Roby, *LQR* 2 (1886) PDF; Apostol 2004 PDF; Tokmakidis & Tokmakidis (AUTH) PDF; Pettegrew 2011 abstract; Livius (Miltiades' helmet; 'tyrant'); Pleiades JSON for all 26 places; Commons API for all 34 file titles; Wikidata Q16330794 (page only).
+
+**Could not be reached** (and so nothing rests on them): Arachne (503); ambrosia.ascsa.net (blocked by the network policy); academia.edu and cyberleninka (403); eupalinos-tunnel.gr (404); Vatican Museums catalogue; Wikidata API (rate-limited); Strabo (H. L. Jones) and Fordham's Gortyn page (not re-opened); Kienast 1995, Traill 1975, Snodgrass 1967, Schwartz 2009, Blyth 1982, de Groote 2016, Gagarin, van Alfen 2021 (not found).
+
+### Corrections (before → after → source)
+
+1. **The '70 lb' figure (claim 28; numbers table; popular error 2).** 'Victor Davis Hanson favoured 70 lb' / '72 Pfund misread' → the figure goes back to Delbrück, who took Rüstow & Köchly's 72 (German) pounds of 1852 (c. 36 kg); English writers use about 70 lb (32–33 kg); Manning quotes Hanson on the 'incredible burden' but gives no Hanson figure. Source: Manning 2019, quoting Krentz 2010.
+2. **Shield weight 6.2 kg (claim 7).** credited to 'Manning's summary of Blyth' → a note in **Krentz's** table (poplar shield with 0.5 mm bronze in the Museo Gregoriano, '6.2 kg/13.5 lbs new'). Source: Manning 2019.
+3. **Panoply total (claim 30).** Schwartz's book is **2009** (Historia Einzelschriften 207), not 2013; Devereaux: typical 18 kg, range 13–23, narrowed to 15–25. Source: Devereaux 2025.
+4. **Spear length (claims 24; numbers table; 3b).** 'c. 2.5 m' → 'about 2–2.5 m (some say up to 3 m)': Devereaux's 2023 post gives both 2.5–3 m and 2–2.5 m; no printed source was opened. Source: Devereaux 2023/2025.
+5. **Persian pomegranate spears (claim 25).** 'golden pomegranates ("apples of gold")' as butt-spikes → 1,000 guards had golden pomegranates 'in place of the spike', 9,000 silver; the 'apples of gold' were a different group. Source: Godley 7.41 (vol. III scan). Cut from the spread.
+6. **Edmonds quotations (header; claims 49, 57; Q1–Q3).** Edmonds 1931 (in copyright: Edmonds d. 18 March 1958, GND) → **Banks 1853** for Tyrtaeus frs. 10 and 11; **Babbitt 1931**, *Moralia* 239B, p. 443, for Archilochus' shield poem. Old Q1 began 'For 'tis a fair thing for a good man to fall and die fighting in the van'; old Q2 'So let each man bite his lip and abide firm-set astride'; old Q3 'The shield I left because I must, poor blameless armament!' — none may be printed.
+7. **'With your shield or on it' (claim 58; popular error 11).** UNVERIFIED → Plutarch, *Moralia* 241F (*Sayings of Spartan Women*, Anonymous 16), Babbitt p. 465: 'Another, as she handed her son his shield, exhorted him, saying, "Either this or upon this."' Same locus and wording as Ch. 16 (claim 105, Q14).
+8. **Kenyon edition (header; claims 33, 83, 85, 87, 93, 109, 113, 114).** Quotations taken from Gutenberg #26095 (= Oxford 1921 revision) → printed **1895** wording: 6.1 'at the same time' (not 'in addition'); 7.1 'the statutes of Draco … relating to murder' (not 'ordinances'); 2.2 'at the rent of a sixth part of the produce … All loans were secured'; 13.1 'in the fifth year after Solon's government they were unable to elect an Archon'; 19.6 'about seventeen years … nine and forty years'; 20.1 'attracted the people to his side by giving the franchise to the masses' (not 'called in the people'); 21.4 'known by the names of their demes' (not 'officially described by'). Also: archive.org's '1912' label on `aristotleonathen00aris` is wrong; the title page reads 1895.
+9. **Herodotus wording (claims 70, 72, 74, 75; Q10).** 3.125 'not fit to be told' → 'in some way not worth the telling'; 3.60 'the greatest of all Greek works' → 'the three greatest works to be seen in any Greek land' (vol. II p. 77, not 71); 3.39 → 'An hundred fifty-oared ships he had, and a thousand archers'; 6.129 Hippocleides 'standing on his head' → 'rested his head on the table and made gestures with his legs in the air'; 5.78 paraphrase → 'it is proved not by one but by many instances that equality is a good thing' (Greek *isegorie*). Source: Godley scans.
+10. **Pausanias translator (claims 76, 110).** W. H. S. Jones → **Frazer 1898** (house rule): 6.22.2 'the Argive Phidon, the most high-handed of Greek tyrants'; 1.8.5 'These statues are by Critias; but the old ones were made by Antenor. Xerxes carried them off … but Antiochus afterwards sent them back'.
+11. **Pylos shield find (claim 9; striking details).** 'found in a well' → found in the **fill of a cistern system** on Kolonos Agoraios, 7 Feb 1936. Source: Agora database B 262.
+12. **Tunnel history (claim 134).** 'Fabricius 1884; cleared from 1971 by Ulf Jantzen, then Kienast' → found 1882 (a local monk or abbot), surveyed by Fabricius 1883/1884, excavated by the DAI from 1971 for over two years, published by Kienast 1995. Jantzen not named in either source. Sources: Apostol 2004; Tokmakidis.
+13. **Tunnel figures (claims 127–133; numbers table; 3d).** cross-section '1.8 × 1.8 m' → 'about 1.8–2 m' (Tokmakidis vs Apostol); trench 3–9 m; feeder 850–870 m; digging 8–15 years; '5,000 m³' cut; 'Kienast proposed a start before Polycrates (Apostol)' → Apostol does not say so; dates table 'c. 530 ± 10' → 'probably c. 550–530'.
+14. **Hippias' last years (popular error 5).** 'four more years' → 'three or four': Crawley 6.59 'after reigning three years longer'; Kenyon 19.1 'About three years after'.
+15. **Salamis decree date (dates table).** 'c. 510–500' → 'c. 508–500?' (AIO, IG I³ 1).
+16. **Image 18.** 'statuettes, greaves etc.' → all four Met records are helmets; real statuettes and greaves added as #37–#41.
+17. **Kegelhelm (claim 15; 3b; image 5).** the Argos helmet's type is not confirmed in Courbin: 'an early bronze helmet with a tall crest-holder'.
+18. **Greaves pair weight (numbers table).** 1.4–1.6 → 1.3–1.6 kg (Krentz 1.3; Devereaux c. 1.5).
+19. **Chigi vase 'first phalanx in depth' (claim 39).** → 'one of the earliest' (D'Acunto sets it beside the Kalapodi fresco).
+20. **Tunnel meeting (striking details).** 'missing by less than a metre' → 'the floors differed by about 60 cm' at the junction; the north team turned to find the south tunnel.
+21. **'Draconian laws' popular error (no. 10).** garbled first half removed; now 'Draco wrote a constitution'.
+
+### Cuts
+
+- 5,000 m³ of rock removed (claim 132): in neither tunnel source.
+- 'Ulf Jantzen' (134); 'still yields' (131).
+- Cleveland 1926.54 as evidence or picture (14; image 46 is a warning entry): the museum says '500–475 BCE or modern'.
+- Bomarzo shield inventory number and 'leather lining' from the printed text (6).
+- The 7.41 pomegranate butt-spikes from the spread (25); the 'lizard-killer' etymology of *sauroter*.
+- All three Edmonds quotations (Q1–Q3), and Edmonds as a quoted source anywhere.
+- Gortyn fine figures (125; numbers table): not re-checked, do not print.
+- Find year and findspot of Miltiades' helmet (sites disagree: stadium 1940 vs 'Temple of Zeus' or 1961).
+- 'Clay pipe c. 25 cm' and the '2/3' junction position in the tunnel diagram.
+
+### Residual risks the writers must hedge
+
+**Spread 1 (the hoplite):**
+- **All weights and sizes are modern estimates**: shield 'about 90 cm' and '6–7 kg'; helmet 1–2 kg; cuirass 3.5–4.5 kg; panoply 'about 15–25 kg'. Most rest on Krentz (via Manning) and Devereaux (an expert blog); the printed studies behind them (Krentz 2010, Schwartz 2009, Jarva 1995, de Groote 2016) were not opened.
+- **Spear length** has no printed source: 'about 2–2.5 m (some say up to 3 m)'; draw c. 2.4 m and label 'approx.'.
+- **Two specifications**: keep c. 650 and c. 480 apart (3b); the Argos bronze panoply is one rich, early grave; the Chigi warriors carry two throwing spears.
+- **How the phalanx fought** is an open debate: give both pictures with names (Hanson/Schwartz vs van Wees/Krentz); 'Historians still argue'.
+- **Hoplite share of citizens**: van Wees's 'no more than 15 % or so' is one view; the 'third' figure is unattributed.
+- **Hoplite revolution**: present as a theory.
+- **Krentz's casualty figures** are Classical (472–371 BCE), not Archaic.
+- **Bomarzo shield**: identification and inventory unconfirmed; no usable photo found.
+- **Miltiades' helmet**: 'probably' the Marathon general's.
+- **Tyrtaeus**: 'the 600s BCE'; quote Banks 1853 only.
+
+**Spread 2 (tyrants and lawgivers):**
+- **Dates before c. 550 are traditional**: Cypselus (c. 655), Cylon (c. 630), Draco (621/0), Solon (594/3). Ch. 13 calls 594/3 'firm': agree on '594 BCE' and don't argue the label.
+- **Kenyon 1895 only**: never mix with the 1921/Gutenberg wording; Ch. 26 must use the same.
+- **Draco's 'constitution'** (Ath. Pol. 4) is probably a later invention; the homicide law (IG I³ 104) may not reproduce Draco exactly.
+- **Peisistratus' chronology**: Ath. Pol.'s numbers don't add up (Kenyon); print 'three times, first in 561/0; securely from about 546 to 528/7'.
+- **Cleisthenes on the archon list (IG I³ 1031)**: the name is restored; 'probably'.
+- **Demes**: 'about 140' (Traill's 139 not opened).
+- ***isonomia***: not Cleisthenes' slogan; Hdt. 5.78 uses *isegorie*.
+- **Eupalinos tunnel**: give ranges; label the diagram 'reconstruction, after Kienast 1995 and Tokmakidis'; the start date is not fixed ('500s BCE, probably c. 550–530').
+- **Tyrannicide statues**: 477/6 rests on the Parian Marble, checked only through secondary citations.
+- **Coins**: tell in Ch. 14, not here (one sentence at most).
+- **Copyright**: Babbitt (d. 1935) is PD in the USA from 1 Jan 2027; AIO, Strabo (Jones) and all modern scholars are in copyright (short quotations or paraphrase).
+- **Greek and Italian state-museum objects** (Argos, Olympia, Agora, Epigraphical Museum, NAM, Samos; Villa Giulia, Naples) may need reproduction permission and fees for commercial print, whatever the photo licence; the Vatican licenses its own images.
+
+### Consistency with other dossiers
+
+- **Ch. 13 (read only), §12 timeline:** Chigi 'c. 650' (item 7) agrees; Draco 621/0 traditional (12) agrees; **Solon 594/3 'firm (archon year)' (13) vs 'traditional' here**: a label conflict, date the same; recommend both say '594 BCE'. Peisistratus 561/0 'firm-ish' (17), 528/7 (22), 511/10 (23), 508/7 'firm' (24) agree. First electrum coins 'c. 660–630' (Meadows, item 5) vs 'late 7th century' here: use Ch. 13/14's wording.
+- **Ch. 14 (read only), coins:** Lydian electrum later 600s; Aegina silver 560–540 (Art Institute labels say 650–600, flagged in Ch. 14); Athens' mint from c. 550, Wappenmünzen c. 550–525, owls from c. 520; Corinth from the first half of the 500s. This dossier's '540s–520s' and 'owls c. 510' (claim 136) differ slightly: **tell coins in Ch. 14 only**; here at most 'Athens began minting silver coins around 550 BCE, under the Peisistratids.'
+- **Ch. 16 (read only):** claim 105 and Q14 give Babbitt's 'Either this or upon this', 241F, Anonymous 16: identical to claim 58 here. Tyrtaeus' date ('600s') consistent. Leave the saying to Ch. 16.
+- **Part II spreads:** house forms already printed: **Peisistratus** (p2-c08-s2, p2-c09-s3), **Periander** (p2-c11-s1), Solon, Tyrtaeus, hoplite. This dossier's 'Peisistratos' must become 'Peisistratus' in print. The Ch. 8 spread's Cicero hedge on Homer must be reused word for word.
+- **Ch. 26 (democracy):** must quote Kenyon 1895, not the Gutenberg text; ostracism count is Kagan's 1961 figure ('fewer than twenty … only nine are certain'); first ostracism 488/7 (Kenyon 22.3–4).
+- **Ch. 12 log:** Hipparchus' murder in 514 BCE treated there as traditional; here it is counted back from the firm 511/10 (Crawley 6.59, 'three years longer'): compatible.
+
+### Verified coordinates (Pleiades JSON, 11 Dec 2026; representative points, rounded)
+
+| Place | Pleiades ID | Lat | Lon | Place | Pleiades ID | Lat | Lon |
+|---|---|---|---|---|---|---|---|
+| Athens (Athenae) | 579885 | 37.97 | 23.72 | Paros | 599868 | 37.06 | 25.20 |
+| Corinth | 570182 | 37.91 | 22.88 | Thasos | 501634 | 40.78 | 24.72 |
+| Diolkos | 570198 | 37.95 | 22.96 | Gortyn | 589796 | 35.06 | 24.95 |
+| Sicyon | 570668 | 37.98 | 22.71 | Katane | 462270 | 37.50 | 15.09 |
+| Megara | 570468 | 37.99 | 23.34 | Lokroi Epizephyrioi | 204528069 | 38.21 | 16.24 |
+| Argos | 570106 | 37.63 | 22.72 | Monte Aguzzo tumulus | 112932917 | 42.06 | 12.41 |
+| Sparta | 570685 | 37.08 | 22.42 | Pylos (Koryphasion) | 570640 | 36.95 | 21.66 |
+| Olympia | 570531 | 37.64 | 21.63 | Sphacteria | 570686 | 36.93 | 21.67 |
+| Samos town (Pythagoreion) | 629167850 | 37.69 | 26.94 | Marathon | 580021 | 38.15 | 23.97 |
+| Tunnel of Eupalinos | 640889631 | 37.69 | 26.93 | Pallene | 580051 | 38.02 | 23.85 |
+| Heraion of Samos | 599641 | 37.67 | 26.89 | Paiania | 580046 | 37.96 | 23.86 |
+| Miletus | 599799 | 37.53 | 27.28 | Eleusis | 579920 | 38.04 | 23.54 |
+| Sardis ('Sardis/Hyde?') | 550867 | 38.49 | 28.04 | Naucratis | 727169 | 30.90 | 30.59 |
+
+Note: Ch. 12 uses a different Pleiades record for the Samos Heraion (84509361, also 37.67, 26.89). Same point; the two chapters should pick one ID for the shared map.
+
+### Safe-to-print summary (final wording; BCE, American spelling)
+
+1. A hoplite was a heavy-armed Greek foot soldier. His name came from *hopla*, "gear" or "weapons" — not from his shield, which the Greeks called an *aspis*.
+2. The aspis was a big round shield, about 90 cm (3 ft) across, deeply dished, with a wooden core, often faced with a very thin sheet of bronze.
+3. The hoplite put his left forearm through a band at the shield's center and gripped a handle near the rim. That is why the shield could be so big.
+4. Modern estimates for the shield's weight are about 6–7 kg (the range is about 3 to 9 kg).
+5. A real captured shield survives: the Athenians punched the words "The Athenians from the Lacedaimonians at Pylos" into a Spartan shield taken in 425 BCE. It was found in 1936 in a filled-in cistern near the Athenian Agora.
+6. At Sphacteria in 425 BCE, 292 of the 420 Spartan-side hoplites surrendered, about 120 of them full Spartans. Thucydides says nothing in the war surprised the Greeks more.
+7. The Corinthian helmet was beaten from a single sheet of bronze, with a nose guard and cheek-pieces. It gave great protection but made it hard to see and hear.
+8. Early Corinthian helmets could weigh close to 2 kg; later ones about 1–1.5 kg (modern estimates).
+9. A bronze helmet found at Olympia, dated about 490 BCE, says "Miltiades dedicated [me] to Zeus." It probably belonged to the general who won at Marathon.
+10. One of the oldest sets of Greek bronze armor, a bell-shaped cuirass and a helmet, comes from a warrior's grave at Argos of the late 700s BCE.
+11. By about 500 BCE many hoplites wore a lighter corslet, probably of linen or leather; none survive, so modern teams have rebuilt them from ancient pictures and texts.
+12. Bronze greaves protected the shins; a pair weighed about 1.3–1.6 kg (modern estimates).
+13. The main weapon was a thrusting spear about 2–2.5 m long (some scholars say up to 3 m), with an iron head and a bronze butt-spike; a short sword was a backup.
+14. Older books said a hoplite carried about 32 kg (70 lb), a figure going back to a German estimate of 1852. Recent studies of surviving armor suggest about 15–25 kg — still the weight of a heavy suitcase.
+15. Hoplites bought their own armor, so they came from families with some property: a minority of citizens (estimates run from about one in seven to about one in three).
+16. The Chigi vase, a little jug only 26 cm tall painted at Corinth about 650–640 BCE, shows one of the earliest pictures of hoplites fighting in ranks, marching to the music of a piper.
+17. On the Chigi vase each warrior carries two spears with throwing loops — so at least one may have been thrown — and the painter slipped: one group has nine shields but ten heads.
+18. A phalanx was usually eight ranks deep, but the Thebans once formed 25 deep (Delium, 424 BCE) (Thucydides).
+19. Thucydides noticed that every phalanx drifted to the right, because each man edged into the shelter of his right-hand neighbor's shield.
+20. Historians still argue how a phalanx fought. Some picture a tight mass of men shoving shield against shield; others think hoplites fought in a looser, more open order.
+21. In Classical battles (472–371 BCE) the losers lost on average about 14 percent of their hoplites killed, the winners about 5 percent (Krentz).
+22. The Spartan poet Tyrtaeus, in the 600s BCE, urged young men: "Fight then, young men, standing fast one by another, nor be beginners of cowardly flight, or fear." (tr. Banks, 1853)
+23. Tyrtaeus also told the light-armed men to crouch under the hoplites' shields and hurl "huge stones" — so not everyone in battle was a hoplite.
+24. The poet Archilochus joked that he had thrown away his shield to save his life: "Let perdition / Take the old shield, for no worse surely I'll get the next time." (Plutarch, tr. Babbitt)
+25. "Tyrant" (*tyrannos*) at first simply meant a man who ruled alone without a hereditary right; the word was probably borrowed from a language of Anatolia (modern Turkey). Many tyrants were popular builders.
+26. Cypselus seized power at Corinth around 655 BCE (traditional date); his son Periander followed him.
+27. Cleisthenes, tyrant of Sicyon, renamed the other tribes "Swinites," "Assites" and "Porkites" (Herodotus).
+28. Hippocleides lost his chance to marry the tyrant's daughter by dancing on a table and waving his legs in the air; his reply became a proverb: "Hippoclides cares nought for that!" (Herodotus, tr. Godley)
+29. In Athens, Cylon tried to make himself tyrant around 630 BCE and failed; his supporters were killed at the altars, and the killers' family was said to be cursed.
+30. Draco wrote down Athens' laws in 621/0 BCE (traditional date). His homicide law was copied onto stone in 409/8 BCE, and that stone survives; it punishes unintentional killing with exile, not death.
+31. The saying that Draco's laws were written "not with ink, but blood" comes from a later Athenian speaker, Demades, as told by Plutarch.
+32. Before Solon, poor Athenians who could not repay loans could be enslaved, and some were sold abroad.
+33. Solon, archon in 594 BCE, cancelled debts and banned loans on the security of a person's body; this was called the *seisachtheia*, "shaking off of burdens."
+34. Solon sorted citizens into four classes by the yearly harvest of their land: 500 measures, 300, 200, and the rest (the *thetes*); office depended on class.
+35. Solon wrote: "So I stood with my shield outstretched, and both were safe in its sight." (*Athenian Constitution*, tr. Kenyon, 1895)
+36. Peisistratus seized power three times, the first in 561/0 BCE, and ruled securely from about 546 BCE until his death in 528/7. One return was staged with a tall woman, Phye, dressed as Athena.
+37. Peisistratus lent money to poor farmers and taxed produce (a tenth, says the *Athenian Constitution*; a twentieth, says Thucydides).
+38. In 514 BCE Harmodius and Aristogeiton killed Hipparchus, the younger brother of the ruler Hippias. Hippias ruled for about three more years, more harshly, until Sparta drove him out in 511/10 BCE.
+39. Athens later honored the two killers with bronze statues; when the Persians carried the first pair off, a new pair by Kritios and Nesiotes was set up in 477/6 BCE. Roman marble copies survive in Naples.
+40. Cleisthenes' reforms of 508/7 BCE made ten new tribes, a Council of 500 (50 from each tribe), and about 140 local demes; men were known by their deme.
+41. Ostracism let Athenians vote a leading man into exile; the first victim, in 488/7 BCE, was Hipparchus son of Charmus, a relative of the tyrants.
+42. At Gortyn on Crete a law code was carved on a wall about 450 BCE: 12 columns, about 9 m long — one of the longest Greek inscriptions. It treated free people and slaves differently.
+43. On Samos, the engineer Eupalinos of Megara cut a water tunnel 1,036 m long through a mountain in the 500s BCE, digging from both ends. Herodotus counted it among "the three greatest works to be seen in any Greek land."
+44. The two teams met in the middle of the mountain, with the floors only about 60 cm apart in height. The tunnel is about 1.8–2 m high and wide; a channel beneath it, about 3 to 9 m deep, carried the water pipes.
+45. Coins appeared in Lydia and Ionia in the late 600s BCE; Athens began minting silver coins around 550 BCE (see Chapter 14).

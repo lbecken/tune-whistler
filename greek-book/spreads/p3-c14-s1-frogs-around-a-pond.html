@@ -1,0 +1,129 @@
+<section class="spread p3c14s1" data-part="3" data-chapter="14" data-title="Greeks Overseas" data-from="-800" data-to="-500" data-dates="Greek colonies founded, c. 800–500 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 14, spread 1 (colonies map) */
+    .p3c14s1 .panel-paper { background: color-mix(in srgb, var(--paper) 95%, transparent); box-shadow: .4mm .4mm 3mm rgba(30,26,23,.2); }
+    .p3c14s1 .head-panel { padding: 13mm 6mm 5mm 12mm; display: flex; flex-direction: column; gap: 3.4mm; border-bottom: .6mm solid var(--accent); }
+    .p3c14s1 .head-panel .standfirst { font-size: 11pt; line-height: 14.6pt; }
+    .p3c14s1 .head-panel .source { padding-left: 0; }
+    /* colored dots shared by the key */
+    .p3c14s1 .dot { display: inline-block; width: 2.6mm; height: 2.6mm; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 .25mm var(--paper); vertical-align: -.35mm; margin-right: 1.6mm; }
+    /* shrink the colony discs drawn by the map tool (badge symbol) so close neighbors stay apart */
+    .p3c14s1 svg.wds-map g > circle[r="4.7"] { r: 3.5px; }
+    /* key */
+    .p3c14s1 .key { padding: 2.6mm 3.4mm 2.6mm; font: 400 7.2pt/9.4pt var(--f-sans); color: var(--ink); }
+    .p3c14s1 .key h4 { font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 1.8mm; }
+    .p3c14s1 .key ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 3mm; }
+    .p3c14s1 .key li { break-inside: avoid; margin: 0 0 .5mm; white-space: nowrap; }
+    .p3c14s1 .key .sym { display: inline-block; width: 2.6mm; margin-right: 1.6mm; text-align: center; color: var(--ink-soft); }
+    .p3c14s1 .key .star { color: var(--ink-soft); font-size: 8pt; line-height: 1; }
+    .p3c14s1 .key .ring { width: 2.1mm; height: 2.1mm; border-radius: 50%; border: .3mm solid var(--ink); background: radial-gradient(var(--ink) 0 26%, var(--paper) 30%); vertical-align: -.3mm; margin: 0 1.85mm 0 .25mm; }
+    .p3c14s1 .key .pdot { width: 1.3mm; height: 1.3mm; border-radius: 50%; background: var(--ink); vertical-align: .2mm; margin: 0 2.25mm 0 .65mm; }
+    .p3c14s1 .key .voy { width: 5mm; height: 0; border-top: .35mm solid #E07B26; vertical-align: .6mm; margin-right: 1.4mm; position: relative; }
+    .p3c14s1 .key .note { margin-top: 1.4mm; padding-top: 1.2mm; border-top: .25mm solid var(--rule); font: italic 400 7pt/9pt var(--f-serif); color: var(--ink-soft); }
+    /* detail inset */
+    .p3c14s1 .inset { padding: 2mm; display: flex; flex-direction: column; gap: 1.6mm; }
+    .p3c14s1 .inset h4 { font: 700 7.5pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: .6mm 0 0; }
+    .p3c14s1 .inset .mapwrap { position: relative; }
+    .p3c14s1 .inset .map { margin: 0; }
+    .p3c14s1 .inset .arrive { position: absolute; left: 2.6mm; top: 15mm; width: 37mm; font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink); background: color-mix(in srgb, var(--paper) 88%, transparent); padding: 1.6mm 2mm; }
+    .p3c14s1 .inset .foot { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); }
+    .p3c14s1 .inset .foot b, .p3c14s1 .inset .arrive b { color: var(--ink); }
+    /* subheads in the lower band */
+    .p3c14s1 .subhead { font: 700 7.5pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); padding-bottom: 1.6mm; border-bottom: .3mm solid var(--rule); margin: 0 0 2.6mm; }
+    .p3c14s1 ol.steps.two { display: block; columns: 2; column-gap: 4mm; font-size: 8pt; line-height: 10.6pt; }
+    .p3c14s1 ol.steps.two > li { break-inside: avoid; margin-bottom: 2.2mm; }
+    .p3c14s1 .src { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    .p3c14s1 .box.wds dl { margin: 0; display: grid; grid-template-columns: auto 1fr; column-gap: 2.4mm; row-gap: 1.2mm; }
+    .p3c14s1 .box.wds dt { font: italic 600 9pt/11.6pt var(--f-serif); color: var(--accent); }
+    .p3c14s1 .box.wds dd { margin: 0; }
+    .p3c14s1 .photo { padding: 1.8mm 1.8mm 2.2mm; }
+  </style>
+
+  <!-- ===== the map, full width under everything ===== -->
+  <figure class="map z-back" data-svg="assets/maps/colonies.svg" style="grid-column: bleed-l / bleed-r; grid-row: bleed-t / r8e"></figure>
+
+  <!-- ===== chapter head on a paper panel over the Bay of Biscay ===== -->
+  <div class="head-panel panel-paper" style="grid-column: bleed-l / c5e; grid-row: bleed-t / r4e; align-self: start">
+    <header class="chapter-head sm">
+      <div class="kicker">Chapter 14 · Greeks Overseas</div>
+      <h1>Like Frogs Around a Pond</h1>
+    </header>
+    <p class="standfirst">Plato has Socrates say that Greeks live around the sea “like ants or frogs about a pond,” from the Pillars of Heracles to the river Phasis. He meant the shape of the earth, not colonies. Yet from about 800 to 500 BCE, Greeks really did ring that pond with <b>new cities</b>.</p>
+    <p class="source">Plato, <i>Phaedo</i> 109b · trans. H. N. Fowler, 1914</p>
+  </div>
+
+  <!-- ===== Cyrene photo, on the empty Balkan interior ===== -->
+  <figure class="fig photo panel-paper" style="grid-column: c13 / c16e; grid-row: r1 / r3e">
+    <img data-img="c14s1-cyrene-apollo" style="--pos: 50% 55%" alt="Weathered stone columns of the temple of Apollo at Cyrene among trees, under a blue sky">
+    <figcaption><b>Cyrene today.</b> The sanctuary of Apollo at Shahhat, Libya. The founders’ oath stone first stood here. In 1922 it was found reused as a step in a Byzantine bath.</figcaption>
+  </figure>
+
+  <!-- ===== detail map: southern Italy and Sicily ===== -->
+  <div class="inset panel-paper" style="grid-column: c1 / c6e; grid-row: r7 / r12e; align-self: end">
+    <h4>Southern Italy and Sicily</h4>
+    <div class="mapwrap">
+      <figure class="map natural" data-svg="assets/maps/colonies-sicily.svg"></figure>
+      <p class="arrive"><b>Not empty land.</b> At Syracuse the Corinthian founder began “by driving out the Sicels” (Thucydides, trans. R. Crawley, 1874). At Megara Hyblaia a Sicel king, Hyblon, gave the Greeks the land. Its ruins open Part III.</p>
+    </div>
+    <p class="foot"><b>Pithekoussai</b> was settled by about 750 BCE; its excavator thought as early as about 775 (<span class="xref" data-chapter="6">Chapter 6</span>). Cumae is about 18 km away.</p>
+  </div>
+
+  <!-- ===== key, over the North African interior ===== -->
+  <div class="key panel-paper" style="grid-column: c7 / c12e; grid-row: r7 / r8e; align-self: end">
+    <h4>Colonies, colored by mother city</h4>
+    <ul>
+      <li><span class="dot" style="--c:#2F6CA3"></span>Euboeans (Chalcis, Eretria)</li>
+      <li><span class="dot" style="--c:#B5392F"></span>Corinth</li>
+      <li><span class="dot" style="--c:#7B4E9E"></span>Megara</li>
+      <li><span class="dot" style="--c:#5E8C31"></span>Achaeans</li>
+      <li><span class="dot" style="--c:#C99A1E"></span>Sparta</li>
+      <li><span class="dot" style="--c:#E07B26"></span>Phocaea</li>
+      <li><span class="dot" style="--c:#23887F"></span>Miletus</li>
+      <li><span class="dot" style="--c:#C9668F"></span>Thera</li>
+      <li><span class="dot" style="--c:#8A8178"></span>Other mother cities</li>
+      <li><span class="sym star">★</span>Mother city</li>
+      <li><span class="sym ring"></span>Trading post</li>
+      <li><span class="sym pdot"></span>Phoenician city</li>
+      <li><span class="sym voy"></span>Founding voyage</li>
+    </ul>
+    <p class="note">A colony’s own colonies share its color. Dates BCE; c. = about; trad. = traditional date. Modern coastlines.</p>
+  </div>
+
+  <!-- ===== main text ===== -->
+  <div class="text cols-2 dropcap" style="grid-column: c7 / c12e; grid-row: r9 / r12e">
+    <p>Between about 800 and 500 BCE, Greeks founded about 140 new cities overseas (one scholar counts 139). A handful of mother cities did most of it: Chalcis and Eretria on Euboea, Corinth, Megara, Miletus and Phocaea. Sparta founded only one overseas colony, Taras. Colonies founded colonies too: Gela founded Akragas, and Sybaris founded Poseidonia.</p>
+    <h3>Why go?</h3>
+    <p>Drought drove settlers from Thera; exiles beaten in a civil war at Syracuse helped found Himera. Trade and metals mattered from the start. Historians disagree about how far hunger for land pushed people out, and about how planned the first voyages were.</p>
+    <p>Trade, coins and the great temples of the west are on the next spread.</p>
+  </div>
+
+  <!-- ===== Cyrene: how a colony was founded ===== -->
+  <div style="grid-column: c13 / c19e; grid-row: r9 / r12e">
+    <h3 class="subhead">How a colony was founded: Cyrene</h3>
+    <ol class="steps two">
+      <li><b>Drought</b>Herodotus says seven years without rain drove the people of Thera to send settlers to Libya.</li>
+      <li><b>A stammer</b>Their leader, Battus, asked Delphi to cure his stammer. He was told to found a city in Libya instead (<span class="xref" data-chapter="12">Chapter 12</span>).</li>
+      <li><b>False starts</b>The settlers spent two years on an offshore island, then six on the mainland.</li>
+      <li><b>A hole in the sky</b>Libyans guided them to a site with “a hole in the sky”: plenty of rain. Cyrene was founded about 631 BCE.</li>
+      <li><b>The oath</b>A stone carved in the 300s BCE claims to copy the founders’ oath. They burned wax figures, praying that an oath-breaker would “melt and flow away like the figures.” Whether it is genuine is debated.</li>
+    </ol>
+    <p class="src">Herodotus 4.150–158, trans. A. D. Godley, 1921; oath translated for this book.</p>
+  </div>
+
+  <!-- ===== words ===== -->
+  <aside class="box wds" data-label="Words to know" style="grid-column: c20 / c24e; grid-row: r9 / r10e">
+    <dl>
+      <dt>apoikia</dt><dd>“a settlement far from home”: a colony</dd>
+      <dt>metropolis</dt><dd>“mother city”, which sent the settlers</dd>
+      <dt>oikistes</dt><dd>the founder, often honored as a hero after his death</dd>
+    </dl>
+  </aside>
+
+  <!-- ===== mythbuster ===== -->
+  <aside class="box myth" style="grid-column: c20 / c24e; grid-row: r11 / r12e">
+    <p class="claim">Greek colonies were like the colonies of modern empires.</p>
+    <p class="truth">Most were independent cities, though a few mother cities, such as Corinth, kept some control. Pliny called Miletus “the mother of more than ninety cities”; historians can name about 37.</p>
+  </aside>
+
+</section>
