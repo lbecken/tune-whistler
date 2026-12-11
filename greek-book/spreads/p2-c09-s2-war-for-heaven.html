@@ -30,7 +30,8 @@
     .c09w .races-head { display: flex; align-items: baseline; gap: 3mm; }
     .c09w .races-head .subhead { margin: 0; white-space: nowrap; }
     .c09w .races-head p { font: 400 7.8pt/10.2pt var(--f-sans); color: var(--ink-soft); }
-    .c09w .box.words blockquote { font-size: 9.6pt; line-height: 12.8pt; }
+    .c09w .box.words blockquote { font-size: 10.5pt; line-height: 14pt; }
+    .c09w .flood p { font: 400 9.4pt/13pt var(--f-serif); }
   </style>
 
   <!-- ===================== LEFT PAGE: the war ===================== -->
@@ -63,8 +64,9 @@
       <!-- earth and Olympus (shared) -->
       <path d="M0 32 L0 27 L14 26 L24 14 L29 19 L33 15 L44 25 L56 27 L56 32 Z" fill="#D8C9A6"/>
       <path d="M22.6 15.6 L24 14 L25.6 15.9 Z" fill="#fff"/>
-      <text class="lab" x="3" y="36.6" style="font-size:2.5px">Earth and Olympus</text>
-      <text class="ph" x="3" y="40" style="font-size:2.5px">“common to us all”</text>
+      <rect x="0" y="32" width="56" height="12" fill="#EAE0CB"/>
+      <text class="lab" x="4" y="37.2" style="font-size:2.5px">Earth and Olympus</text>
+      <text class="ph" x="4" y="40.8" style="font-size:2.5px">shared: “common to us all”</text>
       <!-- sea -->
       <rect x="56" y="27" width="57" height="17" fill="var(--aegean)" opacity=".85"/>
       <path d="M58 30.4 q2 -1.2 4 0 t4 0 t4 0 t4 0 t4 0 t4 0 t4 0 t4 0 t4 0 t4 0 t4 0 t4 0 t4 0" fill="none" stroke="#fff" stroke-width=".3" opacity=".6"/>
@@ -73,7 +75,6 @@
       <text class="ph w" x="69" y="40.2">“the grey sea”</text>
       <!-- underworld -->
       <rect x="0" y="44" width="113" height="14" fill="var(--black-glaze)"/>
-      <rect x="0" y="32" width="56" height="12" fill="#EAE0CB"/>
       <circle cx="7" cy="51" r="3.6" fill="var(--gold)"/><text class="tok" x="7" y="52.15">H</text>
       <text class="lab w" x="13" y="50.4">Underworld · Hades</text>
       <text class="ph w" x="13" y="54.2">“the murky darkness”</text>
@@ -82,12 +83,12 @@
   </figure>
 
   <!-- ===================== RIGHT PAGE: Prometheus, Pandora, the races ===================== -->
-  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r1 / r4e; --pos: 50% 50%">
+  <figure class="fig" style="grid-column: c13 / c18e; grid-row: r1 / r4e; --pos: 50% 50%">
     <img data-img="c09-war-atlas-prometheus" alt="Inside of a cup: on the left a bearded Titan holds up the sky, a snake behind him; on the right a bound man bleeds as a large bird tears at him, beside a column.">
     <figcaption><b>Two punishments.</b> Atlas holds up the sky; an eagle tears at Prometheus. Laconian (Spartan) cup, about 550 BCE; Vatican Museums. The sky, not a globe: the globe came later.</figcaption>
   </figure>
 
-  <div class="text cols-2" style="grid-column: c17 / c24e; grid-row: r1 / r4e">
+  <div class="text cols-2" style="grid-column: c19 / c24e; grid-row: r1 / r4e">
     <h3>Prometheus</h3>
     <p>His name means something like “Forethought”. When gods and mortals “were divided at Mecone”, he cut up an ox: the meat hidden in its stomach for humans, white bones in shining fat for Zeus. Zeus saw the trick and chose the bones anyway <span class="ln">(<i>Theogony</i> 535–557)</span>. That, Hesiod says, is why people burn bones for the gods. <span class="xref" data-chapter="12">Chapter 12</span></p>
     <p>Zeus hid fire; Prometheus stole it back in a hollow fennel stalk. Zeus chained him to a pillar and sent an eagle to eat his liver, which grew back each night <span class="ln">(521–569)</span>. The Caucasus, and Prometheus making humans, come from later writers.</p>
@@ -98,15 +99,17 @@
     <figcaption><b>Making the first woman.</b> Athena brings Pandora a wreath. Athenian mixing bowl by the Niobid Painter, c. 460–450 BCE; British Museum. Hesiod compares women to drones in a hive: one poet’s hostile opinion, around 700 BCE.</figcaption>
   </figure>
 
-  <aside class="box myth" style="grid-column: c20 / c24e; grid-row: r5 / r6e; align-self: start">
+  <div class="stack" style="grid-column: c20 / c24e; grid-row: r5 / r9e">
+  <aside class="box myth">
     <p class="claim">Curious Pandora opened a box.</p>
     <p class="truth">In <i>Works and Days</i> it is a great jar, a <i>pithos</i>, and Hesiod gives no motive <span class="ln">(90–99)</span>. The <i>Theogony</i> never even names her. The “box” (Latin <i>pyxis</i>) comes from the scholar Erasmus in the early 1500s, and in his version Epimetheus opens it.</p>
   </aside>
 
-  <aside class="box words" style="grid-column: c20 / c24e; grid-row: r7 / r9e; align-self: end">
+  <aside class="box words grow" style="display:flex; flex-direction:column; justify-content:center">
     <blockquote>Only Hope remained there in an unbreakable home within under the rim of the great jar, and did not fly out at the door; for ere that, the lid of the jar stopped her, by the will of Aegis-holding Zeus who gathers the clouds.</blockquote>
     <p class="source">Hesiod, <i>Works and Days</i> 96–99 · tr. H. G. Evelyn-White, 1914</p>
   </aside>
+  </div>
 
   <div class="stack tight" style="grid-column: c13 / c19e; grid-row: r10 / r12e">
     <div class="races-head">
@@ -114,15 +117,15 @@
       <p>Hesiod’s word is <i>genos</i>, “race”; Ovid made four “ages”.</p>
     </div>
     <div class="races">
-      <div><div class="bar" style="--h: 15mm; --m: var(--gold)"><span>Gold</span></div><b>Lived like gods</b>under Kronos; no old age. <span class="ln">109–126</span></div>
-      <div><div class="bar dk" style="--h: 12mm; --m: #C9C9C4"><span>Silver</span></div><b>Children for 100 years,</b>then short, foolish lives. <span class="ln">127–142</span></div>
-      <div><div class="bar" style="--h: 9mm; --m: #A0672F"><span>Bronze</span></div><b>Made from ash trees;</b>loved war and died out. <span class="ln">143–155</span></div>
-      <div><div class="bar" style="--h: 11mm; --m: var(--accent)"><span>Heroes</span></div><b>Better again:</b>fought at Thebes and Troy. <span class="ln">156–173</span></div>
-      <div><div class="bar" style="--h: 6mm; --m: #4A4642"><span>Iron</span></div><b>Hesiod’s own,</b>full of toil and sorrow. <span class="ln">174–201</span></div>
+      <div><div class="bar" style="--h: 30mm; --m: var(--gold)"><span>Gold</span></div><b>Lived like gods</b>under Kronos; no old age. <span class="ln">109–126</span></div>
+      <div><div class="bar dk" style="--h: 24mm; --m: #C9C9C4"><span>Silver</span></div><b>Children for 100 years,</b>then short, foolish lives. <span class="ln">127–142</span></div>
+      <div><div class="bar" style="--h: 14mm; --m: #A0672F"><span>Bronze</span></div><b>Made from ash trees;</b>loved war and died out. <span class="ln">143–155</span></div>
+      <div><div class="bar" style="--h: 19mm; --m: var(--accent)"><span>Heroes</span></div><b>Better again:</b>fought at Thebes and Troy. <span class="ln">156–173</span></div>
+      <div><div class="bar" style="--h: 9mm; --m: #4A4642"><span>Iron</span></div><b>Hesiod’s own,</b>full of toil and sorrow. <span class="ln">174–201</span></div>
     </div>
   </div>
 
-  <aside class="box" data-label="The flood" style="grid-column: c20 / c24e; grid-row: r10 / r12e">
+  <aside class="box flood" data-label="The flood" style="grid-column: c20 / c24e; grid-row: r10 / r12e; align-self: start">
     <p>Later writers tell it fullest. Zeus drowns the bronze race; Deucalion, Prometheus’ son, and Pyrrha, Pandora’s daughter, float nine days in a chest to Parnassus. The stones they throw become people <span class="ln">(Apollodorus 1.7.2)</span>. Many ancient peoples told flood stories.</p>
   </aside>
 

@@ -1699,6 +1699,20 @@
       8621
     ]
   },
+  "c09-gods-poseidon": {
+    "file": "assets/img/c09-gods-poseidon.jpg",
+    "title": "Poseidon with trident and fish, tondo of an Attic red-figure cup painted by Oltos, made by Chachrylos, c. 520–510 BCE, National Museum of Denmark, Copenhagen, inv. 13407",
+    "author": "Marie-Lan Nguyen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Poseidon_with_fish_Nationalmuseet_13407.jpg",
+    "origin": "url",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Poseidon_with_fish_Nationalmuseet_13407.jpg",
+    "width": 2600,
+    "height": 2599,
+    "note": "Commons file page: photo {{self|Cc-by-4.0}}, artwork PD-old-100; the API reports only the artwork's PD, so added by --url with the photo licence.",
+    "ref": "https://upload.wikimedia.org/wikipedia/commons/5/58/Poseidon_with_fish_Nationalmuseet_13407.jpg"
+  },
   "c09-gods-zeus": {
     "file": "assets/img/c09-gods-zeus.jpg",
     "title": "Zeus with thunderbolt and eagle, Attic red-figure amphora by the Berlin Painter, c. 480–470 BCE, Louvre G 204",
@@ -1758,15 +1772,15 @@
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Arkesilas_Painter_-_Atlas_and_Prometheus_-_Vaticano_MV-MGE_16592_-_01.jpg/3840px-Arkesilas_Painter_-_Atlas_and_Prometheus_-_Vaticano_MV-MGE_16592_-_01.jpg",
     "width": 2600,
-    "height": 2261,
+    "height": 2317,
     "note": "",
     "ref": "File:Arkesilas Painter - Atlas and Prometheus - Vaticano MV-MGE 16592 - 01.jpg",
     "credit": "Own work",
     "crop": [
       0.08,
-      0.08,
-      0.86,
-      0.86
+      0.09,
+      0.81,
+      0.83
     ],
     "sourceSize": [
       4980,
