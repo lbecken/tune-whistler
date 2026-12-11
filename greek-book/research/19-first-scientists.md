@@ -218,3 +218,263 @@ Almost nothing these thinkers wrote survives. What we have comes in two kinds, a
       - Egypt: Herodotus believed geometry began in Egyptian land-surveying (2.109: "I think that thus the art of geometry was found out and afterwards came into Hellas also", Macaulay). Thales and Pythagoras are said by late sources to have studied in Egypt (DL 1.27; Isocrates *Busiris* 28 for Pythagoras — not opened).
       - **But do not swing to the other extreme**: no evidence that the Milesians' cosmological theories (apeiron, the free-floating earth) were copied; Neugebauer's verdict on eclipse prediction (above) cuts against "Thales took it from Babylon". Heath (on I.47) notes that nothing in Egyptian mathematics shows knowledge of the 3–4–5 right triangle (citing Peet 1923) — high for Heath's statement.
 
+
+---
+
+## SPREAD 2 — NUMBER, FIRE AND THE PARADOX
+
+### 2A. Pythagoras of Samos (c. 570 – c. 490 BCE) — DK 14 (life), DK 58 (school)
+
+**The source problem first.** SEP *Pythagoras* (Huffman, rev. 2024): Pythagoras wrote nothing; there is no contemporary account beyond a few lines in Xenophanes, Heraclitus, Ion and Empedocles; the three big *Lives* (Diogenes Laertius, 3rd c. CE; Porphyry, 3rd c. CE; Iamblichus, c. 300 CE) are 800 years later and full of Neopythagorean and Platonist invention. Burkert's *Lore and Science in Ancient Pythagoreanism* (German 1962, English 1972) "revolutionized" the subject by showing how much of the "mathematical Pythagoras" is a back-projection by Plato's Academy. Burnet (1920, p. 84–85, §37) already said "It is not easy to give any account of Pythagoras that can claim to be regarded as historical." — **Rule for the writer: every Pythagoras sentence needs "the story goes", "later writers said" or a date of the source.**
+
+43. **Dates and moves.** Born on Samos c. 570; left at about 40 because Polycrates' tyranny (from c. 535) was unbearable (Aristoxenus, 4th c. BCE, via Porphyry *VP* 9); arrived at Croton in south Italy c. 530; after an uprising c. 510 moved to Metapontum, where he died c. 490 — SEP *Pythagoras* §1 (https://plato.stanford.edu/entries/pythagoras/), citing Porphyry *VP* 54–57, Iamblichus *VP* 248ff. — **medium** (Aristoxenus is the best of the late witnesses: he knew the last Pythagoreans; but the numbers are still reconstructions). Cross-ref Ch 15 (Polycrates).
+44. **What he was famous for in his own lifetime** was not mathematics: the fate of the soul after death, rituals and taboos, wonders (a golden thigh; being seen in two places at once), and a strict way of life followed by a community — SEP *Pythagoras* §§3–4 — **high** for the scholarly consensus (Burkert, Huffman, Zhmud disagree on how much science to add, not on this core).
+45. **Plato names him once**, as the founder of a "way of life" (*Republic* 600a–b; Greek checked in Perseus text: Πυθαγόρας … ὁδόν τινα … βίου) — **high**. **Aristotle may never attribute a single doctrine to Pythagoras himself**; he speaks of "the so-called Pythagoreans" (οἱ καλούμενοι Πυθαγόρειοι, *Met.* A 985b23, Greek checked; Taylor 1907 translates "the so-called Pythagoreans") and dates them "at the same time and even earlier" than the atomists, i.e. the 5th century — SEP *Pythagoras* §2 — **high**.
+46. **Reincarnation — the earliest evidence is a joke.** Xenophanes B7 (DK 21 B7), quoted by Diogenes Laertius 8.36 (3rd c. CE) from an elegy: Pythagoras sees a puppy being beaten and says "stop, it is the soul of a friend; I knew it when I heard it cry." Greek (DL 8.36, Perseus/Long text, checked): παῦσαι μηδὲ ῥάπιζ', ἐπεὶ ἦ φίλου ἀνέρος ἐστὶ / ψυχή, τὴν ἔγνων φθεγξαμένης ἀΐων. Translation: see §6 (Burnet 1920 p. 118, public domain). — **high** that Xenophanes wrote it (only DL quotes it, and DL names the poem, but nobody doubts it); the line is the only near-contemporary evidence that Pythagoras taught transmigration. **Dicaearchus** (4th c. BCE, via Porphyry *VP* 19) gives the doctrine as: "the soul is immortal; it changes into other kinds of animals" — SEP *Pythagoras* §3 — **medium-high**. Also Heraclitus B129 calls him the most learned of men but a fraud (Burnet fr. 17).
+47. **The bean taboo.** Earliest attestation is Aristotle's lost book on the Pythagoreans (4th c. BCE), via DL 8.34 — SEP *Pythagoras* §4. Explanations given in antiquity (DL 8.19, 8.24, 8.34; Greek checked for 8.19 and 8.24): beans resemble the genitals or "the gates of Hades"; they cause wind and so disturb the soul; they are used in voting by lot (oligarchic); they are "like the universe". Modern suggestion: favism, a dangerous anaemia some people suffer after eating broad beans (*Vicia faba*) — mentioned in SEP as a hypothesis — **low-medium** as an explanation; do not present as solved. **Counter-witness:** Aristoxenus said Pythagoras liked beans best of all vegetables "as being the most laxative" (Burnet p. 93, citing Aristoxenus via Gellius 4.11.5); Burnet thinks Aristoxenus was defending the relaxed later practice — **high** that the sources contradict each other. Other *akousmata* ("things heard", oral maxims) — e.g. "What is the oracle at Delphi? The tetractys, which is the harmony in which the Sirens sing" (Iamblichus *VP* 82, thought to derive from Aristotle) — SEP *Pythagoras* §4 — **medium**.
+48. **Women in the community.** Dicaearchus (via Porphyry *VP* 18–19) has Pythagoras address the women of Croton separately; Iamblichus' catalogue of Pythagoreans (*VP* 267, probably from Aristoxenus) lists 218 men and **17 women** — SEP *Pythagoreanism* (https://plato.stanford.edu/entries/pythagoreanism/) — **medium** (the list is late and partly invented, but the presence of women is early). **Theano**: wife (or pupil) of Pythagoras in some late sources, wife or daughter of Brontinus in others; DL 8.42–43 (3rd c. CE) gives Theano as wife, Damo as daughter, Telauges as son — **low** for any detail; letters and sayings under her name are Hellenistic or later pseudepigrapha (SEP *Pythagoreanism*). Say "a woman named Theano is the best-known of the Pythagorean women in later tradition".
+49. **"Pythagoras' theorem" — he probably did not prove it, and it was known about a thousand years earlier.**
+    - Old Babylonian scribes (c. 1800–1600 BCE) used the relation: YBC 7289 and Plimpton 322 (claim 42; §3G). SEP *Pythagoras* §5: they knew the rule and could generate triples, but **no Babylonian text states it as a general theorem or proves it** (citing Høyrup, Robson 2001) — **high**.
+    - Euclid *Elements* I.47 (c. 300 BCE) is the earliest surviving proof.
+    - Proclus (5th c. CE), *Commentary on Euclid I*, p. 426 Friedlein, in Heath's 2nd ed. 1925 translation: "If we listen to those who wish to recount ancient history, we may find some of them referring this theorem to Pythagoras, and saying that he sacrificed an ox in honour of his discovery. But for my part, while I admire those who first observed the truth of this theorem, I marvel more at the writer of the Elements…" — **high** for the text; Proclus himself is hedging.
+    - The ox story goes back to a couplet by "Apollodorus the calculator" (date unknown, before Cicero, *ND* 3.88) — SEP — and conflicts with the vegetarian tradition. Heath: "the literature of the first five centuries after Pythagoras" credits him with no specific geometrical discovery (Heath on I.47) — **high** for Heath's statement.
+    - The famous "summary of geometry" in Proclus that names Pythagoras was probably reworked by Iamblichus, not taken straight from Eudemus (Burkert); Eudemus' own attributions (Proclus pp. 379, 419) say only "the Pythagoreans" — SEP — **medium-high**.
+50. **Musical ratios — the best case for a real Pythagorean discovery, though the attribution is still late.** Octave 2:1, fifth 3:2, fourth 4:3 (on a string: halve the length = octave). Philolaus fr. 6a (DK 44 B6a, 5th c. BCE, genuine per Huffman) contains the ratios; the earliest source linking Pythagoras personally to them is Xenocrates (4th c. BCE) — SEP *Pythagoras* §5 — **medium**. Burnet (p. 106) thought "it can hardly be doubted that Pythagoras himself discovered these intervals" — older view; say "Pythagoreans" safely.
+51. **The blacksmith's hammers story is physically false.** Told by Nicomachus of Gerasa (2nd c. CE, *Harmonic Manual* 6; text not opened) and repeated by Iamblichus and Boethius: Pythagoras hears consonances from hammers of weights 12, 9, 8, 6 in a smithy. The pitch of a struck hammer is not proportional to its weight, and hanging those weights on strings would give the wrong intervals (tension goes with the square of frequency) — SEP *Pythagoras* §5 "clearly false", citing Burkert 1972, 375; Burnet p. 106: "impossible and absurd" — **high**. The **Hippasus bronze-disc experiment** (discs of equal diameter, thicknesses in the ratios; Aristoxenus fr. 90) *does* work — SEP *Pythagoreanism* — **medium**. Nice "try it yourself" alternative: glasses or a single string (monochord).
+52. **Monochord.** One string over a sound box with a movable bridge; tradition says Pythagoras invented it on his deathbed (DL 8.12 cites Apollodorus? — UNVERIFIED, not checked). Ptolemy (2nd c. CE) used the *kanōn*. Safe: "Greek music theorists used a one-string instrument to measure the ratios." — **medium**, attribution UNVERIFIED.
+53. **The tetractys**: 1+2+3+4 = 10 dots in a triangle; contains the ratios 2:1, 3:2, 4:3. The Pythagorean oath "by him who gave us the tetractys" is in late sources (Sextus, Iamblichus; not opened) — **medium** for the symbol, **low** for any date before the 4th c. BCE.
+54. **"All is number."** The slogan is not in any ancient text in that form. Aristotle *Met.* A 985b23–986a3 (Greek checked; Taylor 1907): "…they became convinced that the elements of numbers are the elements of everything, and that the whole 'Heaven' is harmony and number" — said of the 5th-c. "so-called Pythagoreans", not Pythagoras. Aristotle also says they invented a **counter-earth** so that the heavenly bodies would add up to ten, the perfect number (*Met.* 986a8–12) — **high** for Aristotle's report; Aristotle is hostile and schematic.
+55. **Harmony of the spheres** — a later development (Plato *Republic* 617b Sirens on the spindle; Aristotle *De Caelo* 290b12 reports and rejects the Pythagorean claim that the moving stars make a sound we do not notice because we hear it from birth); SEP: it is doubtful Pythagoras thought in terms of spheres at all — **medium**. (*De Caelo* 290b: checked in Greek text `cael.txt`? — I located the passage; quote not copied, so cite by locus only.)
+56. **Philolaus of Croton (c. 470 – c. 385 BCE, DK 44)** — the first Pythagorean to write a book (*On Nature*; about 11 genuine fragments). His cosmos: a **central fire** with ten bodies around it — fixed stars, five planets, sun, moon, earth and counter-earth. **The earth moves** — the first known Greek to take it out of the centre; Copernicus named Philolaus as a predecessor (*De revolutionibus*, preface) — SEP *Philolaus* (https://plato.stanford.edu/entries/philolaus/) — **high**. Cross-ref Ch 40 (Aristarchus).
+57. **Irrational numbers and the Hippasus legend — late and confused.** The story that a Pythagorean was drowned for revealing the "irrational" (ἄλογον) first appears in Plutarch (*Numa* 22, c. 100 CE) without the drowning; Pappus (commentary on Euclid X, 4th c. CE, Arabic) has drowning; Iamblichus (*VP* 88, 246–7) says Hippasus drowned for revealing the construction of the **dodecahedron**. **No ancient source links Hippasus by name to the irrational** (Burkert 1972, 459); Zhmud nevertheless credits him with the discovery — SEP *Pythagoreanism* §3 (Hippasus) — **high** that the drowning-for-√2 story is a modern conflation. The discovery of incommensurability itself belongs somewhere in the 5th c. BCE (Plato *Theaetetus* 147d has Theodorus proving √3 … √17 irrational; Greek not checked here).
+58. **The riots.** c. 510: unrest at Croton after its destruction of Sybaris; Pythagoras leaves for Metapontum. **c. 450**: the house of Milo (or a meeting-house) at Croton burnt with Pythagoreans inside; Lysis and Archippus escape (Aristoxenus via Iamblichus *VP* 250; Polybius 2.39 also mentions burnt meeting-houses — not opened). Late sources often merge the two events into one fire with Pythagoras in it — SEP *Pythagoras* §1, *Pythagoreanism* — **medium**. The split into *akousmatikoi* ("listeners", ritual) and *mathēmatikoi* ("learners", science) may date to around then (SEP *Pythagoreanism*) — **medium**.
+
+### 2B. Heraclitus of Ephesus (active c. 500 BCE) — DK 22
+
+59. **Life.** Apollodorus' *floruit* is Ol. 69 = 504–501 BCE (DL 9.1, 3rd c. CE; Hicks scan) — **medium** (a calculation). Ephesus was under Persian rule; he is said to have given up a hereditary "kingship" (an honorary priestly office) to his brother (DL 9.6, from Antisthenes of Rhodes) — **low-medium**. SEP *Heraclitus* (Graham, rev. 2023): "most of what has been handed down consists of stories apparently invented to illustrate his character as inferred from his writings (DL 9.1–17)" — **high** for that verdict.
+60. **The book.** One papyrus roll, deposited in the temple of Artemis (DL 9.6, Hicks: "This book he deposited in the temple of Artemis and, according to some, he deliberately made it the more obscure…") — **medium**; SEP calls the story "plausible enough", since temples were repositories and there were no libraries. Theophrastus (4th c. BCE) knew the book and said it seemed half-finished, which he put down to melancholy (DL 9.6) — **medium**. Divided (by someone) into cosmology, politics and theology (DL 9.5).
+61. **"The Obscure" (ὁ σκοτεινός)** — a nickname in later writers (attested e.g. in Ps.-Aristotle *De mundo* 396b20 and Strabo 14.1.25; neither checked here — UNVERIFIED locus). Aristotle complained that you cannot tell how to punctuate his first sentence (*Rhetoric* 1407b11–18; not opened — UNVERIFIED). Also "the weeping philosopher" is a Roman-era motif (Seneca, Lucian; not checked) — mark late.
+62. **How many fragments.** DK prints about 126 B-fragments (B1–B126) plus a few doubtful ones; SEP says "over one hundred" and that they "probably constitute a sizable fraction of the whole" — **high** for "over 100"; "about 130" in DK numbering including the doubtful ones is acceptable but say "more than a hundred short sayings".
+63. **The river fragments — which one is real?** (This is the spread's key correction.)
+    - **B12** (DK 22 B12), quoted by Arius Didymus (1st c. BCE) reporting Cleanthes (3rd c. BCE), preserved in Eusebius *Praeparatio Evangelica* 15.20.2 (4th c. CE). Greek checked in the First1KGreek text of Eusebius: **ποταμοῖσι τοῖσιν αὐτοῖσιν ἐμβαίνουσιν ἕτερα καὶ ἕτερα ὕδατα ἐπιρρεῖ** — literal, for this book: "On those who step into the same rivers, other and other waters flow." (Note: ἐμβαίνουσιν, "those stepping in", not "we step".) Eusebius' source continues "and souls too are exhaled from moist things", which may or may not be Heraclitus.
+    - **B49a** "Into the same rivers we step and do not step, we are and are not" — from the *Homeric Allegories* of "Heraclitus" (a different, 1st c. CE writer) — in Attic, not Heraclitus' Ionic.
+    - **B91** "It is not possible to step twice into the same river" — Plutarch (*On the E at Delphi* 392b, c. 100 CE), a paraphrase; Plutarch often quoted from memory.
+    - **Plato *Cratylus* 402a** (A6): "Heraclitus is supposed to say that all things are in motion and nothing at rest; he compares them to the stream of a river, and says that you cannot go into the same water twice" (Jowett 1892). Greek checked: πάντα χωρεῖ καὶ οὐδὲν μένει … δὶς ἐς τὸν αὐτὸν ποταμὸν οὐκ ἂν ἐμβαίης.
+    - **Verdict.** SEP (Graham): "only the first has the linguistic density characteristic of Heraclitus' words"; B49a and B91 are incompatible with it; Marcovich (1967) showed how a misreading of B12 could produce Plato's version; Graham suggests Cratylus (a later Heraclitean, Plato's teacher) may lie behind the "never twice" form. On B12 *the rivers stay the same* while the waters change — so the point may be **identity through change**, not that nothing stays (Kahn 1979 reads "the same" with the people). Barnes (1982) defends the Platonic flux reading. — **high** that B12 is the only verbatim river fragment; **contested** what it means. Burnet (1920, fr. 41–42) printed a conflation ("You cannot step twice into the same rivers; for fresh waters are ever flowing in upon you") — do **not** quote Burnet's version as Heraclitus' words; quote B12 in our literal translation and give Plato's as Plato.
+    - "Everything flows" (πάντα ῥεῖ) is **not** in any fragment; it is a later slogan (Simplicius, *in Phys.* 1313.11, uses it; not opened — UNVERIFIED locus). Plato's πάντα χωρεῖ is the earliest form.
+64. **B30 — fire.** Clement *Stromateis* 5.104 (c. 200 CE; Greek checked in Stählin text): κόσμον τὸν αὐτὸν ἁπάντων οὔτε τις θεῶν οὔτε ἀνθρώπων ἐποίησεν, ἀλλ' ἦν ἀεὶ καὶ ἔστιν καὶ ἔσται πῦρ ἀείζωον, ἁπτόμενον μέτρα καὶ ἀποσβεννύμενον μέτρα. (DK prints κόσμον τόνδε from Plutarch/Simplicius.) Burnet's translation §6. — **high**. This is one of the earliest uses of *kosmos* for "the world-order" (see §8 Words).
+65. **Logos.** B1 (Sextus *Adv. Math.* 7.132, 2nd c. CE; also Hippolytus 9.9 — checked in Hippolytus Greek: τοῦ δὲ λόγου τοῦδε ἐόντος ἀεὶ ἀξύνετοι γίνονται ἄνθρωποι…) and B50 (Hippolytus 9.9: "listening not to me but to the logos, it is wise to agree that all things are one"). *Logos* = "account, word, ratio, reckoning"; do not translate simply as "Reason" or "the Word" with a capital without a note — **high** for the Greek; meaning debated.
+66. **Unity of opposites.**
+    - **B60** ὁδὸς ἄνω κάτω μία καὶ ὡυτή, "the way up and down is one and the same" (Hippolytus *Refutation* 9.10.4, 3rd c. CE; Greek checked).
+    - **B51** (Hippolytus 9.9.2, Greek checked): οὐ ξυνίασιν ὅκως διαφερόμενον ἑωυτῷ ὁμολογέει· παλίντροπος ἁρμονίη ὅκως περ τόξου καὶ λύρης — "they do not understand how, differing, it agrees with itself: a back-turning harmony (fitting-together) as of a bow and a lyre" (literal, for this book). Plutarch gives παλίντονος ("back-stretched") — editors divide.
+    - **B53** (Hippolytus 9.9.4, Greek checked): Πόλεμος πάντων μὲν πατήρ ἐστι, πάντων δὲ βασιλεύς, καὶ τοὺς μὲν θεοὺς ἔδειξε τοὺς δὲ ἀνθρώπους, τοὺς μὲν δούλους ἐποίησε τοὺς δὲ ἐλευθέρους. "War" here is cosmic strife, not a praise of battles (Burnet p. 163 fr. 44; Hippolytus' context is theological) — **high** for text. Also B52 (Hippolytus 9.9.4): "Lifetime (Aiōn) is a child playing draughts; the kingship is a child's" — striking.
+    - **B119** ἦθος ἀνθρώπῳ δαίμων (Stobaeus, 5th c. CE; Greek not checked — standard), "a person's character is his fate/guardian spirit" — **high** for wording per Burnet fr. 121.
+67. **Insults.** DL 9.1 (Greek checked): **B40** πολυμαθίη νόον ἔχειν οὐ διδάσκει· Ἡσίοδον γὰρ ἂν ἐδίδαξε καὶ Πυθαγόρην αὖτίς τε Ξενοφάνεά τε καὶ Ἑκαταῖον — "Much learning does not teach understanding; otherwise it would have taught Hesiod and Pythagoras, and Xenophanes and Hecataeus too." **B42**: Homer "deserves to be thrown out of the contests and flogged, and Archilochus too" — **high**. These are the earliest surviving *naming* of Pythagoras and Xenophanes by another thinker: Heraclitus treats them as famous already c. 500 BCE.
+68. **Death legends worthless.** DL 9.3 (from Hermippus and others): dropsy, buried himself in cow-dung to dry out, died at 60 (or eaten by dogs) — SEP: invented to fit his sayings (e.g. B36 on souls and water) — **high** that they are fiction. Use only as a "story told later" aside, if at all.
+
+### 2C. Parmenides and Zeno of Elea — DK 28, DK 29
+
+69. **Parmenides' date.** Plato's *Parmenides* 127b makes him about 65 at a meeting with a young Socrates (c. 450), giving a birth c. 515 BCE; Apollodorus' Ol. 69 *floruit* is less trusted — SEP *Parmenides* (Palmer, rev. 2025) — **medium** (Plato's scene may be fiction, but its chronology is widely accepted). Speusippus said he gave Elea its laws (DL 9.23) — **low-medium**.
+70. **The poem.** Hexameter verse; a proem (fr. 1) in which daughters of the Sun drive him by chariot to a goddess who reveals "the Way of Truth" and "the Way of Opinion". About 150–160 lines survive (UNVERIFIED count; count DK B1–B19 lines before printing). **Fr. 8.1–52 is preserved whole thanks to Simplicius** (6th c. CE), who said he would transcribe the lines "because of the scarcity of Parmenides' treatise" (SEP's translation); Sextus Empiricus quotes 30 of fr. 1's 32 lines, from a Hellenistic digest — SEP *Parmenides* §1 — **high**. The cosmological part ("Opinion") survives at perhaps 10% (SEP) — **medium**.
+71. **The argument (for the box, one paragraph).** "It is" vs "it is not"; what is not cannot be thought or said; therefore what is is ungenerated, deathless, whole, unmoving, complete — so change and plurality are illusions. Burnet's translation of B2/B3 (p. 173): "For thou canst not know what is not — that is impossible — nor utter it; for it is the same thing that can be thought and that can be." — **high** for text; interpretation (strict monism vs other readings) debated (SEP §3). Parmenides was apparently also the first to say the moon gets its light from the sun (B14–15; not opened — UNVERIFIED in this session).
+72. **Zeno.** Born c. 490 (Plato: "nearly forty" at the same meeting) — SEP *Zeno of Elea* (Palmer) — **medium**. Wrote a book of arguments defending Parmenides by showing that belief in plurality and motion leads to absurdities. About **40 paradoxes of plurality** (Proclus' figure; SEP *Zeno's Paradoxes*, Huggett) of which only two survive definitely; **four arguments against motion** reported by Aristotle — **high**. Almost none in Zeno's own words (DK 29 B1–B3 only, via Simplicius).
+73. **The Achilles.** Aristotle *Physics* Z 9, 239b14–20 (Greek checked): "the slowest runner will never be overtaken by the quickest: the pursuer must first reach the point from which the pursued started, so the slower must always be ahead". **Aristotle does not mention a tortoise.** The tortoise (χελώνη) appears in Simplicius (*in Phys.* 1013.31ff Diels, 6th c. CE, checked). **But** a red-figure cup from Falerii, mid-5th c. BCE (Rome, Villa Giulia inv. 3591) shows a running hero ahead of a large tortoise, which SEP *Zeno of Elea* calls "the first known 'response' to the Achilles paradox" — **medium-high** (SEP's interpretation of the image). So: tortoise likely early, but the version we know is Aristotle's paraphrase. Burnet (1920, p. 318) gives a clear plain-English version (§6).
+74. **The Arrow.** Aristotle *Physics* 239b5–7, 30–33: if everything is at rest when it occupies a space equal to itself, and a moving thing is always "in a now", the flying arrow is motionless. DL 9.72 gives a one-line version: "What is in motion moves neither in the place it is nor in one in which it is not" — SEP *Zeno's Paradoxes* §3.3 — **high**.
+75. **Try it yourself (Achilles with Simplicius' numbers).** Simplicius' illustration: the tortoise starts half a stade ahead and Achilles runs ten times as fast. Achilles' catch-up stages: 1/2 + 1/20 + 1/200 + 1/2000 + … stade = 0.5555… = **5/9 stade** (about 100 m if a stade ≈ 180 m — stade length varied; say "about a hundred metres"). Infinitely many stages, finite total. — arithmetic **certain**; Simplicius' numbers from *in Phys.* 1014 — **high**.
+76. **How modern maths answers.** The "received view" (Russell 1929; Grünbaum 1967; Salmon) uses the 19th-c. theory of limits and convergent series (Cauchy) and the continuum (Cantor, Dedekind): an infinite series can have a finite sum (1/2 + 1/4 + … = 1); for the arrow, velocity is defined at an instant as a limit. SEP (Huggett) stresses some philosophers still find a residue (supertasks; whether the mathematical solution explains physical motion) — **high**. Don't say "Zeno was simply wrong"; say "it took about 2,300 years to give a mathematically exact answer".
+
+### 2D. Empedocles of Akragas (c. 495? – c. 435? BCE) — DK 31 (pointer to Ch 32)
+
+77. **Dates.** Grandfather won the Olympic horse-race in 496 BCE; Empedocles active at Akragas after 472 (death of the tyrant Theron); died after 444; Aristotle said he died at 60 (DL 8.52, 74) — Burnet pp. 197–198 §98; SEP *Empedocles* (Kingsley & Parry, rev. 2024) — **medium**. The Etna-leap is a hostile Hellenistic invention (DL 8.69, Hippobotus); Matthew Arnold's *Empedocles on Etna* (1852) keeps it alive — mark as legend.
+78. **Four roots and two forces.** B6, Burnet's translation (p. 205, fr. 6): "Hear first the four roots of all things: shining Zeus, life-bringing Hera, Aidoneus and Nestis whose tear-drops are a well-spring to mortals." (Ancient reporters: Aetius and Sextus among others — not checked.) Which god = which element was already disputed in antiquity — **high** for text. Love (*Philotēs*) mixes and Strife (*Neikos*) separates, in an endless cycle (SEP §2). The word "element" (*stoicheion*) is Plato's, not Empedocles' — "roots" (*rhizōmata*) is his.
+79. **The Strasbourg papyrus.** P. Strasb. gr. inv. 1665–1666, a papyrus roll copied in the late 1st (or 2nd) c. CE, bought in 1904, identified in the 1990s and published by Alain Martin and Oliver Primavesi in 1999 (*L'Empédocle de Strasbourg*); it contains about 74 lines (partly new) of *On Nature*, including lines formerly assigned to the *Purifications* — SEP *Empedocles* §1 ("first or second-century CE Strasbourg papyrus (Martin and Primavesi 1999)"); Commons file record for the inventory number — **high** for publication year and content; "bought 1904" and "74 lines" are **UNVERIFIED** (not on pages opened). Point: new Presocratic text can still turn up.
+80. **Pointer to Ch 32** (one paragraph in the book): Empedocles' four roots became, via Plato and Aristotle, the four elements of Western science and medicine for 2,000 years; the atomists Leucippus and Democritus (Abdera, DK 67–68) answered Parmenides differently (Ch 32). Air has body: Empedocles' *klepsydra* simile (B100) describes a water-lifter with the top hole stopped — a real observation (Aristotle *De Caelo* 294b; not opened) — **medium**.
+
+### 2E. "How do we know?" box — from lost book to modern page
+
+81. **The chain, illustrated with Anaximander B1 (DK 12 B1):**
+    1. Anaximander writes a prose book c. 550 BCE (lost).
+    2. Theophrastus, Aristotle's pupil, summarises it in *Opinions of the Natural Philosophers* (c. 320 BCE; lost) — the so-called **doxographical** tradition (Diels' term, *Doxographi Graeci*, 1879).
+    3. Simplicius (c. 530 CE) copies Theophrastus' sentence, with a few words of Anaximander inside, into his commentary on Aristotle's *Physics* (24.13–25 Diels).
+    4. Byzantine manuscripts of Simplicius (12th c. and later) preserve it.
+    5. Hermann Diels prints it (*CAG* IX, 1882) and numbers it in *Die Fragmente der Vorsokratiker* (1903; Walther Kranz revised the 5th–6th eds., 1934–1952) — numbering A (testimonia) and B (fragments).
+    6. Laks & Most (*Early Greek Philosophy*, Loeb, 2016, 9 vols) give a new numbering ("D" and "R") with concordance to DK.
+    — **high** for the chain (Burnet; SEP *Presocratics*; Simplicius text checked). Hippolytus' *Refutation* survived in a single 14th-c. manuscript found on Mount Athos in 1842 for books 4–10 (UNVERIFIED in this session; book 1 is in other manuscripts) — do not print without check.
+82. **Why reporters distort.** Aristotle fitted the Presocratics into his own four causes ("material principle"); Christian writers (Clement, Hippolytus) quoted them to prove points about heresy or Greek borrowing from Moses; Diogenes Laertius loves anecdotes. So: **a quotation is only as good as its quoter's purpose** — SEP *Presocratics* — **high**.
+
+### 2F. Table — the first scientists at a glance
+
+| Thinker | City | Active (BCE) | "Made of" / key idea | DK no. | What survives in his own words |
+|---|---|---|---|---|---|
+| Thales | Miletus | c. 585 | water | 11 | nothing (wrote nothing, or nothing survived) |
+| Anaximander | Miletus | c. 550 | the *apeiron* (boundless) | 12 | one sentence (B1), part paraphrase; c. 20–30 Greek words |
+| Anaximenes | Miletus | c. 545 | air (condensing/rarefying) | 13 | B1–B2, one or two short phrases, authenticity doubted |
+| Pythagoras | Samos → Croton | c. 530 | number, soul-transmigration | 14 | nothing |
+| Xenophanes | Colophon → Sicily | c. 540–478 | earth and water; one god | 21 | 45 DK fragments (SEP), c. 120 lines of verse (UNVERIFIED count) |
+| Heraclitus | Ephesus | c. 500 | fire; logos; opposites | 22 | c. 125 short sayings (DK B1–B126) |
+| Parmenides | Elea | c. 475 | "what is" — unchanging | 28 | c. 150–160 hexameter lines (UNVERIFIED count) |
+| Zeno | Elea | c. 450 | paradoxes of motion | 29 | B1–B3, a few sentences |
+| Empedocles | Akragas | c. 450 | four roots + Love/Strife | 31 | c. 450 lines in DK plus Strasbourg papyrus (UNVERIFIED count) |
+| Philolaus | Croton | c. 430 | limiters/unlimiteds; central fire | 44 | c. 11 genuine fragments (SEP) |
+
+For the "what survives" bar chart see §3H; label counts as approximate.
+
+
+---
+
+## 2. Numbers table
+
+| Number | What | Source | Confidence |
+|---|---|---|---|
+| 28 May 585 BCE (−584 Julian) | total solar eclipse; NASA catalogue no. 03379, Saros 57, magnitude 1.0798, greatest eclipse 38°N 45°W, path width 271 km, max duration 6 min 04 s; reaches Anatolia near sunset | NASA/Espenak *Five Millennium Canon*, SEcat5 −0599 to −0500 | high (path in Anatolia depends on ΔT, ±) |
+| "the year" | what Herodotus says Thales foretold (οὖρον … τὸν ἐνιαυτόν) | Hdt. 1.74 | high |
+| 64 | Anaximander's age in 547/6 BCE (Ol. 58.2) | DL 2.2 (Apollodorus) | medium |
+| 3 : 1 | Anaximander's earth: breadth to depth | Ps.-Plut. *Strom.* 2 | medium-high |
+| 27 (or 28), 19 (or 18) | sun ring and moon ring in earth-diameters | Hippolytus 1.6.5, Aetius 2.20–21 | medium (text corrupt) |
+| 9 | star ring | modern restoration (Tannery, Diels) | low as "ancient" |
+| 25 + 67 = 92 | Xenophanes' age when still writing (began wandering at 25, 67 years since) | Xenophanes B8 (DL 9.19) | high |
+| c. 530 BCE | Pythagoras arrives at Croton | Aristoxenus via Porphyry | medium |
+| 218 men, 17 women | Iamblichus' list of Pythagoreans | Iamblichus *VP* 267 | low-medium |
+| 2:1, 3:2, 4:3 | octave, fifth, fourth | Philolaus B6a | high |
+| 1 + 2 + 3 + 4 = 10 | tetractys | late sources | high (arithmetic) |
+| 1;24,51,10 = 1.41421296… | √2 on YBC 7289 (true 1.41421356…); error c. 6 × 10⁻⁷ | Yale tablet YPM BC 021354; Casselman | high |
+| 42;25,35 | 30 × √2 on YBC 7289 = 42.4263… | same | high |
+| c. 1800–1600 BCE | date of YBC 7289 and Plimpton 322 | ISAW *Before Pythagoras*; Yale | high |
+| 504–501 BCE | Heraclitus' *floruit* (Ol. 69) | DL 9.1 | medium |
+| B1–B126 | Heraclitus fragments in DK | DK; SEP "over one hundred" | high |
+| c. 65 / nearly 40 / c. 20 | ages of Parmenides / Zeno / Socrates in Plato's *Parmenides* | Plato *Parm.* 127b–c via SEP | medium |
+| 40 | Zeno's paradoxes of plurality (Proclus) | SEP *Zeno's Paradoxes* | medium |
+| 4 | Zeno's arguments against motion in Aristotle | *Physics* 239b | high |
+| 5/9 stade | where Achilles catches the tortoise in Simplicius' example | arithmetic from *in Phys.* 1014 | certain |
+| 52 lines | Parmenides fr. 8 preserved continuously by Simplicius | SEP | high |
+| 1999 | Strasbourg Empedocles published (Martin & Primavesi) | SEP | high |
+| 494 BCE | Miletus sacked by Persia | Hdt. 6.18–21 | high |
+| 1,000 drachmas | Phrynichus' fine for *The Capture of Miletus* | Hdt. 6.21 | high |
+
+## 3. Map and diagram data
+
+### 3A. Pleiades coordinates (representative points, decimal degrees, rounded to 2 places)
+
+All fetched from `https://pleiades.stoa.org/places/<ID>/json` (field `reprPoint`), this session. Licence: Pleiades data CC BY 3.0 ("Copyright © The Contributors").
+
+| Site | Pleiades ID | Lat N | Lon E | Note |
+|---|---|---|---|---|
+| Miletus | 599799 | 37.53 | 27.28 | |
+| Ephesus | 599612 | 37.94 | 27.34 | "Ephesus/Arsinoe(ia)" |
+| Colophon | 599577 | 38.11 | 27.15 | |
+| Samos (city) | 599925 | 37.69 | 26.94 | island = 599926 (37.73, 26.84) |
+| Clazomenae | 550650 | 38.36 | 26.77 | "Klazomenai (earlier)", mainland site; later island site = 550651 |
+| Croton | 452317 | 39.08 | 17.13 | |
+| Metapontum | 442658 | 40.38 | 16.82 | |
+| Elea (Velia) | 452488 | 40.16 | 15.16 | |
+| Akragas | 462086 | 37.29 | 13.59 | |
+| Abdera (Thrace) | 501323 | 40.93 | 24.97 | not 265762 (Abdera in Spain) |
+| Syracuse | 462503 | 37.07 | 15.28 | |
+| Paros (town) | 599867 | 37.09 | 25.15 | island = 599868 (37.06, 25.20) |
+| Sardis | 550867 | 38.49 | 28.04 | |
+| Babylon | 893951 | 32.54 | 44.42 | not 727082 (Babylon in Egypt / Old Cairo) |
+| Memphis | 736963 | 29.85 | 31.26 | |
+
+Suggested map: Aegean + south Italy + Sicily, with Babylon and Memphis as edge-of-map arrows; mark the Halys (not fetched) and the eclipse path from the NASA map as a band crossing Anatolia (label "approximate").
+
+### 3B. Anaximander's cosmos (LABEL: MODERN RECONSTRUCTION)
+- Earth: a drum/column section, breadth 3 × depth (Ps.-Plut.), we live on the upper flat face; it stays at the centre "because it is equally distant from everything" (Aristotle *De Caelo* 295b).
+- Rings of fire enclosed in mist, each with an opening (vent) through which we see a heavenly body: stars nearest (!), then moon, then sun — the order is reversed from ours (Hippolytus 1.6.5).
+- Sizes in earth-diameters: sun ring 27 or 28 (Hippolytus/Aetius); moon ring 19 (Aetius; 18 in Burnet's correction); stars 9 (modern guess). The sun's opening is the size of the earth (Aetius 2.21.1, via Burnet).
+- Couprie (IEP, and his 2011 book) reconstructs the rings as drawn to scale and discusses whether the numbers are inner or outer diameters. Draw with labels "ancient number" vs "modern guess". Caption must say: **no ancient diagram survives**.
+
+### 3C. Anaximander's map (LABEL: MODERN RECONSTRUCTION)
+- Ancient evidence: only that he "first published a geographical map" (Eratosthenes via Strabo 1.1.11) and drew "the outline of land and sea" (DL 2.2). Herodotus 4.36 laughs at maps that draw the earth "round as if by a compass", Ocean flowing round it, Asia and Europe equal (not opened this session — check before quoting).
+- All shapes (circle, Delphi at centre, three continents, Phasis and Nile as boundaries) are modern deductions, often blended with Hecataeus. The Commons image "Weltkarte hekataios.gif" is one such modern drawing.
+
+### 3D. Monochord
+- One string, fixed ends, movable bridge. Full length = note; 1/2 length → octave (2:1); 2/3 length → fifth (3:2); 3/4 length → fourth (4:3). Draw as a ruler with marks at 1/2, 2/3, 3/4.
+- Bonus: 12 : 9 : 8 : 6 contains all three ratios (12:6 octave, 12:8 = 9:6 fifth, 12:9 = 8:6 fourth; 9:8 = whole tone) — the numbers of the legendary hammers (Burnet p. 106 uses 12 : 8 : 6).
+
+### 3E. Tetractys
+- 10 dots in rows 1, 2, 3, 4 forming an equilateral triangle. Ratios between successive rows: 2:1, 3:2, 4:3.
+
+### 3F. Proof without words (Pythagoras' theorem)
+- Square of side (a+b) containing four copies of the right triangle (legs a, b, hypotenuse c) arranged round a tilted central square of area c²; rearranged, the same four triangles leave two squares a² and b². This rearrangement proof is **not** Euclid's (I.47 uses the "windmill" figure) and is not attested for Pythagoras; it matches the Chinese *Zhoubi suanjing* "xian tu" diagram (date debated; Commons "Chinese pythagoras.jpg"). Caption: "a modern way to see it".
+- Use triangle 3-4-5: (3+4)² = 49 = 4 × 6 + 25.
+
+### 3G. YBC 7289 (data checked against Yale/ISAW pages)
+- Object: Yale Peabody Museum **YPM BC 021354** (old number YBC 7289); round tablet c. 7–8 cm across; Old Babylonian, c. 1800–1600 BCE; came to Yale 1909 with the J. Pierpont Morgan collection (Yale News 2016); significance recognised by Neugebauer & Sachs, *Mathematical Cuneiform Texts* (1945).
+- Drawing: a square with both diagonals. Side marked **30**. Along the diagonal **1;24,51,10** (= 1 + 24/60 + 51/3600 + 10/216000 = 1.41421296). Below it **42;25,35** (= 42.42639), the diagonal length for side 30.
+- Standard study: Fowler & Robson, *Historia Mathematica* 25 (1998).
+
+### 3H. Zeno's series (Simplicius' numbers)
+- Track with Achilles at 0, tortoise at 1/2 stade. Steps: Achilles to 1/2 (tortoise now at 0.55), to 0.55 (tortoise 0.555), … Sum 5/9 stade = 0.555…
+- Or the simpler Dichotomy: 1/2 + 1/4 + 1/8 + … = 1 — draw as a bar cut in halves.
+
+### 3I. "What survives" bar chart (approximate; see 2F)
+Thales 0 · Anaximander c. 25 words · Anaximenes c. 20 words · Pythagoras 0 · Xenophanes c. 120 lines · Heraclitus c. 125 sayings (c. 2,000 words? — UNVERIFIED) · Parmenides c. 155 lines · Zeno a few sentences · Empedocles c. 450 lines + papyrus · Philolaus 11 fragments. Use two scales (words for prose, lines for verse) or show as "pages of this book" — **counts must be recounted from DK before printing**.
+
+## 4. Popular errors to avoid
+
+1. **"Thales predicted the eclipse to the day."** Herodotus says only "the year" (1.74). Most historians of astronomy (Neugebauer) say 6th-c. methods could not predict a solar eclipse at a place. Write: "Herodotus says Thales had foretold the year."
+2. **"The eclipse ended the battle of the Halys."** Herodotus does not name the battlefield. The Halys river was the frontier agreed in the peace (1.72, 1.74).
+3. **"Thales fell into a well."** The tale is in Plato (*Theaetetus* 174a) — a Thracian servant-girl laughs — a story 200 years after him; fine as a story, labelled.
+4. **"Anaximander's earth was a sphere."** DL 2.1 says so, but the better sources (Hippolytus, Ps.-Plutarch, Aristotle) give a drum/column. The first spherical earth is attributed to Pythagoras or Parmenides (late, disputed).
+5. **"Anaximander anticipated Darwin."** He said the first humans came from fish-like creatures in moisture; no natural selection, no common descent. IEP calls the Darwin comparison anachronistic.
+6. **"Anaximander invented the gnomon."** Herodotus 2.109: the Greeks learned the gnomon from Babylon. DL 2.1 says he "first introduced" it to Greece.
+7. **"Pythagoras discovered Pythagoras' theorem."** Known (as a rule) in Babylon c. 1800 BCE; no early Greek source credits him; first proof surviving is Euclid's.
+8. **"Pythagoras discovered musical ratios in a blacksmith's shop."** Physically impossible; late story (Nicomachus, 2nd c. CE).
+9. **"Hippasus was drowned for discovering √2."** Modern mash-up of late stories; no ancient source makes that link by name.
+10. **"Pythagoras said 'all is number'."** Aristotle says the 5th-c. "so-called Pythagoreans" thought things *are* numbers or are like numbers.
+11. **"Heraclitus said 'you cannot step into the same river twice'."** That is Plato's (and Plutarch's) paraphrase; Heraclitus' own words (B12) say the rivers stay the same while the waters change.
+12. **"Heraclitus said 'everything flows' (panta rhei)."** Not in the fragments.
+13. **"Zeno's Achilles and the tortoise — as told by Aristotle."** Aristotle has no tortoise (though a 5th-c. cup suggests the tortoise was in the story early).
+14. **"Zeno proved motion is impossible because he was stupid."** His arguments were serious and needed 19th-c. mathematics to answer exactly.
+15. **"Empedocles threw himself into Etna."** Hellenistic hostile legend.
+16. **Busts as portraits.** None of these men has an authentic portrait. The "Pythagoras" in the Capitoline Museums and the Velia "Parmenides" are later idealised or inscribed heads (see §7).
+17. **"Philosophy = love of wisdom, coined by Pythagoras."** The coinage story is late (Heraclides of Pontus, 4th c. BCE, via Cicero and DL 1.12); earliest secure uses of *philosophos* are in Heraclitus B35 (if genuine wording) and Herodotus 1.30 (*philosopheōn*, of Solon; not opened — check).
+18. **"Water, air, fire = the four elements of the Milesians."** The fourfold scheme is Empedocles' (c. 450 BCE).
+19. **"Greeks invented science out of nothing" / "Greeks just copied the East."** Both wrong; see §9.
+
+## 5. Striking details (for captions and asides)
+
+- Herodotus thought Thales' ancestry was "Phenician" (1.170) — the first scientist may have had a Phoenician family name.
+- Thales, mocked for being poor, cornered the olive presses one winter by reading the stars, and made a fortune — to show philosophers could be rich if they wanted (Aristotle *Politics* 1259a; Aristotle himself says "they say").
+- The moon of the eclipse year: the sky darkened at sunset on 28 May 585 BCE over central Anatolia — in Herodotus, "day was suddenly turned into night".
+- Anaximander's sun is a hole in a fiery wheel 27 times as wide as the earth; an eclipse is the hole getting blocked.
+- Anaximander has the stars *nearer* than the moon.
+- Xenophanes: "if oxen and horses and lions had hands … they would draw the forms of the gods like oxen and horses" (B15).
+- Xenophanes saw shells inland and impressions of fish in the quarries of Syracuse (A33) — but what he saw on Paros may have been "bay leaves", depending on a one-letter emendation.
+- Xenophanes was still travelling and writing poems at 92 (B8).
+- Pythagoras was said to have a golden thigh and to have been seen at Croton and Metapontum at the same hour (late, via Aristotle's lost book, SEP).
+- Heraclitus left his book in the temple of Artemis — one of the Seven Wonders, later burnt (356 BCE; not checked this session).
+- "War is the father of all" — and "Lifetime is a child playing draughts" (B52).
+- Zeno's Achilles race may appear on a drinking cup made within Zeno's lifetime.
+- Parmenides' poem opens with a chariot ride to the gates of Night and Day.
+- Empedocles called the elements by gods' names: Zeus, Hera, Aidoneus (Hades), Nestis.
+- A piece of Empedocles' lost poem turned up in a German–French university collection and was published only in 1999.
+- Philolaus put the earth in orbit round a central fire c. 430 BCE — Copernicus cited him.
+
+## 6. Quotable passages (public-domain translations only)
+
+Copyright notes: **Burnet**, *Early Greek Philosophy*, 3rd ed., London: A. & C. Black, 1920 (Burnet 1863–1928): public domain in the US (pre-1929) and in life+70 countries. **G. C. Macaulay**, *The History of Herodotus*, 1890 (Macaulay 1851–1915): PD. **A. E. Taylor**, *Aristotle on His Predecessors* (Metaphysics A), 1907 (Taylor 1869–1945): PD in US and life+70. **B. Jowett**, *Dialogues of Plato*, 3rd ed. 1892 (d. 1893): PD. **R. D. Hicks**, Diogenes Laertius, Loeb 1925 (Hicks 1850–1929): PD in US since 2021 and life+70. **T. L. Heath**, *Euclid's Elements*, 2nd ed. 1925/26 (Heath 1861–1940): PD in US and life+70. **W. Ellis**, Aristotle *Politics* (Everyman/Gutenberg): PD. All copied from the transcriptions/scans listed in §11; Burnet from the proofread Wikisource transcription of the 1920 scan.
+
+1. **Thales, Herodotus 1.74** (Macaulay 1890): "…as they still carried on the war with equally balanced fortune, in the sixth year a battle took place in which it happened, when the fight had begun, that suddenly the day became night. And this change of the day Thales the Milesian had foretold to the Ionians laying down as a limit this very year in which the change took place." (Macaulay's footnote number removed.)
+2. **Thales on water, Aristotle *Met.* 983b** (Taylor 1907) — see claim 7 for the full text in the dossier above.
+3. **Anaximander B1** (Burnet 1920, p. 52, translating Theophrastus via Simplicius): "And into that from which things take their rise they pass away once more, 'as is meet; for they make reparation and satisfaction to one another for their injustice according to the ordering of time,' as he says in these somewhat poetical terms." — and our literal version (claim 21).
+4. **Xenophanes B15** (Burnet 1920): "Yes, and if oxen and horses or lions had hands, and could paint with their hands, and produce works of art as men do, horses would paint the forms of the gods like horses, and oxen like oxen, and make their bodies in the image of their several kinds."
+5. **Xenophanes B16** (Burnet 1920): "The Ethiopians make their gods black and snub-nosed; the Thracians say theirs have blue eyes and red hair."
+6. **Xenophanes B34** (Burnet 1920): "There never was nor will be a man who has certain knowledge about the gods and about all the things I speak of. Even if he should chance to say the complete truth, yet he himself knows not that it is so. But all may have their fancy."
+7. **Xenophanes B7 on Pythagoras** (Burnet 1920, p. 118): "Once they say that he (Pythagoras) was passing by when a dog was being beaten and spoke this word: 'Stop! don't beat it! For it is the soul of a friend that I recognised when I heard its voice.'" (Verse alternative: Hicks 1925, DL 8.36.)
+8. **Proclus on the ox** (Heath 1925) — claim 49.
+9. **Aristotle on the Pythagoreans** (Taylor 1907) — claim 54.
+10. **Heraclitus B30** (Burnet 1920, fr. 20): "This world, which is the same for all, no one of gods or men has made; but it was ever, is now, and ever shall be an ever-living Fire, with measures of it kindling, and measures going out."
+11. **Heraclitus B53** (Burnet fr. 44): "War is the father of all and the king of all; and some he has made gods and some men, some bond and some free."
+12. **Heraclitus B51** (Burnet fr. 45): "Men do not know how what is at variance agrees with itself. It is an attunement of opposite tensions, like that of the bow and the lyre."
+13. **Heraclitus B60** (Burnet fr. 69): "The way up and the way down is one and the same."
+14. **Heraclitus B119** (Burnet fr. 121): "Man's character is his fate."
+15. **Heraclitus B40** (Burnet fr. 16): "The learning of many things teacheth not understanding, else would it have taught Hesiod and Pythagoras, and again Xenophanes and Hekataios."
+16. **Heraclitus B123** (Burnet fr. 10): "Nature loves to hide."
+17. **Heraclitus B12** — use **our literal translation** (claim 63), not Burnet's conflated fr. 41–42.
+18. **Plato on Heraclitus, *Cratylus* 402a** (Jowett 1892): "Heracleitus is supposed to say that all things are in motion and nothing at rest; he compares them to the stream of a river, and says that you cannot go into the same water twice."
+19. **Parmenides B2–B3** (Burnet 1920, p. 173): "For thou canst not know what is not—that is impossible—nor utter it; for it is the same thing that can be thought and that can be."
+20. **Zeno's Achilles** (Burnet 1920, p. 318, paraphrase): "Achilles will never overtake the tortoise. He must first reach the place from which the tortoise started. By that time the tortoise will have got some way ahead. Achilles must then make up that, and again the tortoise will be ahead. He is always coming nearer, but he never makes up to it."
+21. **Empedocles B6** (Burnet 1920, p. 205): "Hear first the four roots of all things: shining Zeus, life-bringing Hera, Aidoneus and Nestis whose tear-drops are a well-spring to mortals."
+22. **Heraclitus' book** (Hicks 1925, DL 9.6): "This book he deposited in the temple of Artemis and, according to some, he deliberately made it the more obscure in order that none but adepts should approach it, and lest familiarity should breed contempt." (checked against the Hicks 1925 scan text)
+

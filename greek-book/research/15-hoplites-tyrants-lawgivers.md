@@ -224,3 +224,52 @@ Format: **claim** — source (URL + locus) — confidence — note.
 124. **Date: around the middle of the 5th century BCE (modern consensus), though it probably incorporates older laws.** Roby (1886) reports 19th-century estimates of 450–350 BCE (outdated). Brouwers: "around the middle of the fifth century BC"; Gagarin: "it probably contains considerable material that had earlier been inscribed elsewhere". — J. Brouwers, "Set in stone: the law code of Gortyn", *Ancient World Magazine* (7 April 2020), https://www.ancientworldmagazine.com/articles/set-stone-law-code-gortyn/ (quoting M. Gagarin, *Early Greek Law*, 1989, p. 96) — medium — Note: so it is later than Solon; useful as a "Meanwhile" or comparison, not as an Archaic law.
 125. **Content: entirely private law — family and property (marriage, divorce, inheritance, heiresses, adoption), slaves, rape and adultery.** Fines scale by status: for rape, a free man pays 100 staters, (for the child of) an *apetairos* ("clubless" person) ten; a slave who commits it pays double. — Roby 1886 (summary); Fordham Ancient History Sourcebook (Arkenberg's modernized translation, copyright P. Halsall), https://sourcebooks.web.fordham.edu/ancient/450-gortyn.asp — high — Note: shows law protecting a hierarchy, not equality. Sensitive (see section 9).
 
+
+### 2I. Samos: the tunnel of Eupalinos
+
+126. **Herodotus names three Samian works as "the greatest of all Greek works": a tunnel through a 150-fathom hill "seven furlongs long, eight feet high and eight feet wide", with a channel "twenty cubits deep and three feet wide" carrying water in pipes to the city from a great spring; a harbour mole; and the biggest temple he had seen (the Heraion). The designer was "Eupalinus son of Naustrophus, a Megarian".** — Herodotus 3.60, Godley (Loeb 1921), vol. II — high (text) — Note: Herodotus credits "the Samians", not Polycrates by name; the link to Polycrates is a modern (strong) inference from the context of Hdt 3.39–60.
+127. **Real length: 1,036 m; cross-section about 1.8 × 1.8 m (Herodotus' "8 feet" is close); cut through limestone of Mt Kastro (ancient Ampelos), up to c. 180 m below the summit; floor at about 55.8 m above sea level.** — Tokmakidis & Tokmakidis, Aristotle University of Thessaloniki survey paper (Greek/English, PDF, opened this session); T. M. Apostol, "The Tunnel of Samos", *Engineering & Science* (Caltech) 2004 No. 1, pp. 30–40 — high — Note: Herodotus' "seven stades" (c. 1,250–1,300 m) is an overestimate.
+128. **It was dug by two teams working from both ends at once, with hand tools (picks, hammers, chisels), and the teams met inside the mountain.** — Apostol 2004; Tokmakidis — high.
+129. **The meeting: the north tunnel was deliberately zigzagged near the end to make sure of crossing the south one; at the junction the floors differ by about 60 cm and the side-to-side offset was a few metres; Tokmakidis estimate a direction error of 0.64° in the northern branch and that, without corrections, the two would have met within about 28 cm (horizontally).** — Apostol 2004; Tokmakidis — medium for the precise figures (figures differ between authors); high for "a small error, corrected by a planned zigzag" — Note: the engineering method (how they kept direction and level) is not recorded; theories vary (Herodotus says nothing; Hero of Alexandria's later method is one proposal).
+130. **The water did not flow along the tunnel floor: a separate trench below the floor (c. 3–3.5 m deep at the north end, 8.5–9 m at the south) held clay pipes laid on a slight slope (Tokmakidis: about 0.6 %), because the tunnel itself was dug level.** — Tokmakidis; Apostol — high — Note: perfect cutaway-diagram material: level walkway above, sloping pipe trench below.
+131. **The feeder aqueduct from the spring (at Agiades) to the north entrance was about 850–870 m long, buried; the spring still yields roughly 400 m³ a day.** — Apostol; Tokmakidis — medium.
+132. **Digging time: estimates of about 8–15 years (Tokmakidis c. 10); excavated rock about 5,000 m³ for the main tunnel.** — Tokmakidis; Apostol — medium (estimates).
+133. **Date: usually placed in Polycrates' time, c. 530s–520s BCE; H. J. Kienast, who excavated and published it for the German Archaeological Institute (1995), suggested work could have begun about a decade before Polycrates took power.** — Apostol 2004 (on Kienast, *Die Wasserleitung des Eupalinos auf Samos*, Bonn 1995, not opened); ToposText entry for the tunnel (Pleiades 640889631) — medium — Note: print "around 530 BCE" or "in the time of Polycrates".
+134. **Rediscovered in the 19th century (survey by Ernst Fabricius, 1884); fully cleared from 1971 (Ulf Jantzen, then Kienast).** — Apostol 2004; Tokmakidis — medium.
+135. **Popular-error trap: Godley's footnote to Hdt 3.60 says the tunnel is "only 1100 feet" long; the real figure is about 3,400 ft (1,036 m).** — Godley vol. II, note at 3.60 — high (checked in the scan) — Note: do not reuse old footnotes.
+
+### 2J. Coins and tyrants
+
+136. **Coinage began in Lydia/Ionia (electrum) around the late 7th century; Athens' first coins were the *Wappenmünzen* ("heraldic coins"), silver didrachms with changing badges (amphora, owl, horse, wheel, triskeles, astragal, gorgon head…), probably from about the 540s–520s; the owl tetradrachm with Athena's head came c. 510 or a little after (some, e.g. Kroll, argue under Hippias).** — P. van Alfen (American Numismatic Society), CoinWeek, 10 March 2021 — medium — Note: van Alfen stresses no dates are conclusive. Safe phrasing: "Athens began minting coins around the time of Peisistratos."
+137. **The old story that Pheidon of Argos invented coinage (Strabo 8.3.33, after Ephorus; the Parian Marble also) cannot be right if Pheidon belongs in the 7th century or earlier: the earliest Greek mainland coins (Aegina's turtles) date c. 550 or a little before.** — Strabo 8.3.33 (Jones); Aegina date `UNVERIFIED` this session (standard handbooks) — medium.
+
+### Dates table: traditional or firm?
+
+"Firm" = fixed by an inscription, archaeology, or a reliable chain of 5th-century evidence. "Traditional" = from later chronographers; quote as "about" or "traditionally".
+
+| Event | Date (BCE) | Status | Basis |
+|---|---|---|---|
+| Argos panoply buried with a warrior | late 8th c., c. 720 | firm (archaeology, ± a generation) | Courbin 1957 |
+| Pheidon of Argos | 8th or 7th c. | hopeless | Paus. 6.22.2 vs Hdt 6.127 |
+| Chigi vase painted | c. 650–640 | firm (style dating) | Villa Giulia 22679 |
+| Cypselus seizes Corinth | c. 657 | traditional | later chronographers (Hdt 5.92 gives only reign lengths) |
+| Orthagorid tyranny at Sicyon begins | c. 650? | traditional | Arist. Pol. 1315b (100 years) |
+| Cylon's attempt | c. 632 (an Olympic year) | traditional | Thuc 1.126; Kenyon's note |
+| Draco's laws | 621/0 | traditional (archon Aristaichmus) | Ath. Pol. 4.1 |
+| Solon's archonship | 594/3 | traditional, widely accepted; some argue later (c. 570s) | Ath. Pol. 5; Diog. Laert. 1.62 |
+| Peisistratos' first coup | 561/0 | traditional | Ath. Pol. 14.1 |
+| Battle of Pallene, third rule begins | 546 | fairly firm | Ath. Pol. 15; Hdt 1.62 |
+| Polycrates' rule on Samos | c. 535–522 | fairly firm (end linked to Persian chronology) | Hdt 3.39, 3.120–125 |
+| Eupalinos tunnel | c. 530 (± 10) | archaeology + Herodotus | Kienast; Hdt 3.60 |
+| Death of Peisistratos | 528/7 | fairly firm | Ath. Pol. 17.1 |
+| Cleisthenes archon under the tyrants | 525/4 | firm (inscription) | IG I³ 1031 archon list |
+| Hipparchus murdered (Panathenaia) | 514 | firm | Thuc 6.54–59; Ath. Pol. 18 |
+| Hippias expelled by Sparta | 511/10 | firm | Ath. Pol. 19.6; Hdt 5.64–65 |
+| Cleisthenes' reforms | 508/7 | firm | Ath. Pol. 21.1 |
+| Salamis decree (hoplite equipment at own cost) | c. 510–500 | firm (inscription, date approx.) | IG I³ 1 |
+| Miltiades' helmet dedicated at Olympia | c. 490 | firm-ish (letter forms, and Marathon link is an inference) | SEG 14.351 |
+| First ostracism (Hipparchus son of Charmus) | 488/7 | firm | Ath. Pol. 22.4 |
+| Kritios and Nesiotes' tyrannicide group set up | 477/6 | fairly firm (one ancient source) | Parian Marble |
+| Pylos shield captured | 425 | firm | Thuc 4.38; inscription |
+| Draco's homicide law re-inscribed | 409/8 | firm (inscription) | IG I³ 104 |
+| Gortyn code inscribed | c. 450 | approximate (letter forms) | Gagarin |

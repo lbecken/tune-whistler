@@ -2,146 +2,11 @@
 
 Researcher: first-pass deep research, 11 Dec 2026. Part III "The Rise of the Polis (c. 800–500 BCE)".
 
-(Work in progress: sections are saved as they are finished.)
+Status: first pass complete (no verifier tags yet). Order: Spread 1 (claims 1–67), Spread 2 (claims 68–109), then sections 2–11 as in research/README.md. Format for claims: **claim** — source (URL + locus) — confidence — note. Length note: about 16,000 words, above the 4,000–7,000 norm because of the 38-row settlement table, the coordinate tables and the image list; the claims themselves run to about 9,000 words.
 
 ---
 
-## 3. Map and diagram data (saved first; see full section below)
-
-### 3A. Pleiades coordinates (reprLat/reprLong from the Pleiades places dump `pleiades-places-latest.csv.gz`, downloaded from atlantides.org on 11 Dec 2026, file dated 11 Dec 2026; rounded to 2 decimals)
-
-| Place | Pleiades ID | Lat | Lon | Pleiades precision | Pleiades title |
-|---|---|---|---|---|---|
-| Pithekoussai | 433026 | 40.76 | 13.88 | precise | Pithekoussai (settlement) |
-| Cumae | 432808 | 40.85 | 14.06 | precise | Cumae/Kyme (Campanian) |
-| Naxos (Sicily) | 462386 | 37.82 | 15.27 | precise | Naxos (settlement), Naxos-Giardini |
-| Syracuse | 462503 | 37.07 | 15.28 | related (city-level point) | Syracusae/Syrakousai |
-| Megara Hyblaia | 462307 | 37.20 | 15.18 | precise | Megara Hyblaia |
-| Zancle (Messina) | 462538 | 38.19 | 15.56 | precise | Zancle/Messana |
-| Rhegion | 452416 | 38.11 | 15.64 | precise | Rhegion/Regium |
-| Sybaris | 452457 | 39.72 | 16.49 | precise | Sybaris/Thurii/Copia |
-| Croton | 452317 | 39.08 | 17.13 | precise | Croto(n) |
-| Taras | 442810 | 40.47 | 17.23 | related | Taras/Tarentum/Neptunia |
-| Metapontum | 442658 | 40.38 | 16.82 | precise | Metapontum |
-| Poseidonia (Paestum) | 442733 | 40.42 | 15.01 | precise | Poseidonia/Paestum |
-| Gela | 462214 | 37.06 | 14.26 | precise | Gela |
-| Akragas | 462086 | 37.29 | 13.59 | precise | Akragas/Agrigentum |
-| Selinus | 462489 | 37.59 | 12.82 | precise | Selinus |
-| Himera | 462244 | 37.97 | 13.82 | precise | Himera |
-| Leontini | 462279 | 37.29 | 15.00 | precise | Leontini |
-| Katane | 462270 | 37.50 | 15.09 | precise | Katane/Catina |
-| Lipara | 462283 | 38.47 | 14.95 | precise | Lipara (settlement) |
-| Massalia | 148127 | 43.30 | 5.38 | precise | Massalia/Massilia |
-| Emporion | 246382 | 42.13 | 3.11 | precise | Emporiae (Empúries) |
-| Nikaia (Nice) | 157894 | 43.70 | 7.27 | precise | Nicaea |
-| Alalia | 472048 | 42.10 | 9.51 | precise | Alalie/Aleria |
-| Cyrene | 373778 | 32.82 | 21.86 | precise | Cyrene |
-| Apollonia (port of Cyrene) | 373732 | 32.90 | 21.97 | related | Apollonia/Sozousa (Marsa Susa) |
-| Naucratis | 727169 | 30.90 | 30.59 | precise | Naucratis (Kom Gaief) |
-| Al Mina | 658535 | 36.06 | 35.97 | precise | al-Mina |
-| Byzantium | 520985 | 41.01 | 28.97 | precise | Byzantium |
-| Chalcedon | 520988 | 41.00 | 29.02 | precise | Chalcedon (Kadıköy) |
-| Cyzicus | 511218 | 40.39 | 27.88 | precise | Cyzicus |
-| Sinope | 857321 | 42.03 | 35.14 | precise | Sinope |
-| Trapezus | 857359 | 41.00 | 39.72 | precise | Trapezus |
-| Olbia (Pontic) | 226546 | 46.69 | 31.91 | precise | Borysthenes/Olbia (Parutino) |
-| Berezan island | 226545 | 46.59 | 31.41 | precise | Borysthenes (island) |
-| Istros (Histria) | 216839 | 44.55 | 28.78 | precise | Histria |
-| Pantikapaion | 854719 | 45.35 | 36.47 | precise | Pantikapaion/Bosp(h)orus (Kerch) |
-| Phasis | 857275 | 42.14 | 41.69 | precise | Phasis (settlement) |
-| Apollonia Pontica | 216706 | 42.42 | 27.69 | precise | Apollonia Pontica/Sozopolis |
-| Tanais | 825397 | 47.27 | 39.34 | precise | Tanais |
-| Thasos | 501634 | 40.78 | 24.72 | precise | Thasos (settlement) |
-| Abdera (Thrace) | 501323 | 40.93 | 24.97 | precise | Abdera (Avdira) — NB Pleiades also has a Phoenician Abdera in Spain (265762): do not confuse |
-| Potidaea | 491701 | 40.19 | 23.33 | precise | Poteidaia/Kassandreia |
-| Corcyra | 530834 | 39.61 | 19.91 | precise | Corcyra (settlement) |
-| Epidamnus | 481818 | 41.32 | 19.45 | precise | Dyrr(h)achium/Epidamnos (Durrës) |
-| Apollonia (Illyria) | 481728 | 40.72 | 19.47 | precise | Apollonia (Pojan, Albania) |
-
-Mother cities and other reference points:
-
-| Place | Pleiades ID | Lat | Lon | Precision |
-|---|---|---|---|---|
-| Chalcis (Euboea) | 540703 | 38.46 | 23.62 | precise |
-| Eretria (Euboea) | 579925 | 38.40 | 23.79 | precise |
-| Corinth | 570182 | 37.91 | 22.88 | precise |
-| Megara | 570468 | 37.99 | 23.34 | precise |
-| Miletus | 599799 | 37.53 | 27.28 | precise |
-| Phocaea | 550823 | 38.67 | 26.76 | precise |
-| Sparta | 570685 | 37.08 | 22.42 | precise |
-| Thera (ancient city, Santorini) | 599971 | 36.36 | 25.48 | precise |
-| Thera (island) | 599973 | 36.42 | 25.43 | precise |
-| Delphi | 540726 | 38.48 | 22.50 | precise |
-| Athens | 579885 | 37.97 | 23.72 | related |
-| Aegina (town) | 579853 | 37.75 | 23.42 | precise |
-| Samos (town) | 599925 | 37.69 | 26.94 | precise |
-| Rhodes (Lindos) | 589913 | 36.09 | 28.09 | precise |
-| Ephesus | 599612 | 37.94 | 27.34 | precise |
-| Sardis | 550867 | 38.49 | 28.04 | precise |
-| Carthage | 314921 | 36.85 | 10.32 | precise |
-| Tyre | 678437 | 33.27 | 35.20 | precise |
-| Caere (Cerveteri) | 422859 | 42.00 | 12.11 | precise |
-| Graviscae | 413157 | 42.21 | 11.71 | precise |
-| Mont Lassois (Vix) | 609933387 | 47.91 | 4.53 | precise |
-| Giglio island (Igilium) | 403221 | 42.35 | 10.90 | precise |
-| Memphis | 736963 | 29.85 | 31.26 | precise |
-| Abu Simbel | 721417202 | 22.34 | 31.63 | precise |
-
-### 3B. Master settlement table (for the map spread)
-
-Source key: **IACP** = M. H. Hansen & T. H. Nielsen (eds), *An Inventory of Archaic and Classical Poleis* (Oxford 2004), opened as a full PDF (https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Hansen&Nielsen2004-LexiquePoleis.pdf); "no." = the Inventory entry number, "p." = printed page (approximate, ±1, computed from PDF page minus 17). **Thuc.** = Thucydides 6.3–5 (Crawley 1874, Gutenberg #7142, opened). "Trad." = date from ancient literary tradition (often Eusebius, or computed from Thucydides' relative intervals); "Arch." = date the excavated evidence supports, as reported by IACP. Where IACP says the archaeology "confirms" the traditional date, the two columns agree. All coordinates: section 3A (Pleiades).
-
-| # | Settlement (book form) | Mother city (per IACP) | Trad. date BCE | Arch. date BCE (IACP) | Modern name, country | Pleiades | Source |
-|---|---|---|---|---|---|---|---|
-| 1 | Pithekoussai | Eretria and Chalcis (Strabo 5.4.9; Livy names only Chalcidians) | none survives | c. 750 ("c. 740" Neeft); 750–740 | Lacco Ameno, Ischia, Italy | 433026 | IACP no. 65, p. ~285 and Italia intro p. 252 n. 12 |
-| 2 | Cumae (Kyme) | Chalcis (Thuc. 6.4.5) [Euboean partners: see note] | — | c. 750–725 | Cuma, Italy | 432808 | IACP no. 57; Italia intro p. 251–52 |
-| 3 | Naxos (Sicily) | Chalcis; oikist Theokles (Thucles) | 734 (one year before Syracuse) | ceramic finds 740–730 confirm | Giardini-Naxos, Italy | 462386 | IACP no. 41, p. ~218; Thuc. 6.3.1 |
-| 4 | Syracuse | Corinth; oikist Archias | 733/2 (Eusebius; Thuc. "the year afterwards" after Naxos) | "C8s" (second half of 8th c.) confirmed | Siracusa, Italy | 462503 | IACP no. 47, p. ~225; Thuc. 6.3.2 |
-| 5 | Megara Hyblaia | Megara (Nisaia); oikist Lamis | 728 (Thuc.: 245 years before Gelon's expulsion of 483) | Greek presence from "C8m" (mid-8th c.), contemporary with Syracuse | Augusta area, Sicily, Italy | 462307 | IACP no. 36, p. ~213; Thuc. 6.4.1–2 |
-| 6 | Zancle (later Messana) | Cumae pirates, then Chalcis (Thuc.); or Naxos (other tradition) | c. 730 (with Katane) | archaeology said to confirm | Messina, Italy | 462538 | IACP no. 51, p. ~233; Thuc. 6.4.5 |
-| 7 | Rhegion | Chalcis (with Zanclaeans; Messenians per Antiochos) | C8s (second half 8th c.); c. 730 | C8l and C7 sherds; "730–720" | Reggio Calabria, Italy | 452416 | IACP no. 68, p. ~290 |
-| 8 | Sybaris | Achaea (Aristotle: Achaeans + Troizenians) | 721/20 (Ps.-Skymnos) or 709/8 (Eusebius) | earliest Greek material "C8l" | Sibari, Italy | 452457 | IACP no. 70, p. ~295 |
-| 9 | Croton | Achaea; oikist Myskellos of Rhypes | 709/8 (Dion. Hal.; Eusebius); Antiochos implies near 733 | (not specified) | Crotone, Italy | 452317 | IACP no. 56, p. ~266 |
-| 10 | Taras | Sparta (the Partheniai; oikist Phalanthos) | 706 (Eusebius) | "C8l", confirmed | Taranto, Italy | 442810 | IACP no. 71, p. ~299 |
-| 11 | Metapontum | Achaeans invited by Sybaris | 733/2 (Eusebius) | c. 630 (Achaean foundation); earlier mixed Greek/indigenous settlement C7e | Metaponto, Italy | 442658 | IACP no. 61, p. ~279 |
-| 12 | Poseidonia (Paestum) | Sybaris (secondary colony) | — | c. 600 | Paestum, Italy | 442733 | IACP no. 70 (Sybaris) and Italia intro p. 252 |
-| 13 | Gela | Rhodes (Lindos) and Crete; oikists Antiphemos, Entimos | 689/8 (Thuc.: 45 years after Syracuse) | C8l Greek finds = pre-colonial phase | Gela, Italy | 462214 | IACP no. 17, p. ~192; Thuc. 6.4.3 |
-| 14 | Akragas | Gela (secondary); oikists Aristonous, Pystilos | c. 580 (Thuc.: 108 years after Gela) | Montelusa cemetery agrees | Agrigento, Italy | 462086 | IACP no. 9, p. ~186; Thuc. 6.4.4 |
-| 15 | Selinus | Megara Hyblaia (oikist Pammilos, possibly from Megara Nisaia) | c. 628/7 (Thuc.: 100 years after Megara H.) or 651/50 (Diodorus 13.59.4, Eusebius) | cemeteries consistent with 651/50 | Selinunte, Italy | 462489 | IACP no. 44, p. ~220 |
-| 16 | Himera | Zancle + Syracusan exiles (Myletidai) | 648 (Diod. 13.62.4: 240 years before 409) | C7m settlement on coastal plain | Termini Imerese area, Italy | 462244 | IACP no. 24, p. ~198; Thuc. 6.5.1 |
-| 17 | Massalia | Phocaea | 600 (Timaeus) or 546 (Antiochos) | archaeology supports c. 600 | Marseille, France | 148127 | IACP no. 3, p. ~165 |
-| 18 | Emporion | Massalia and/or Phocaea (sources differ) | — | c. 600 | Empúries (L'Escala), Spain | 246382 | IACP no. 2, p. ~164 |
-| 19 | Alalia | Phocaea | c. 560 (Hdt. 1.165: 20 years before Phocaea's fall) | abandoned after the battle; later Etruscan city | Aléria, Corsica, France | 472048 | IACP no. 1, p. ~163 |
-| 20 | Nikaia | Massalia | **not Archaic**: probably founded after 260 BCE (absent from Ps.-Skymnos/Timaeus) | — | Nice, France | 157894 | IACP Massalia chapter, p. ~160 (Domínguez) |
-| 21 | Cyrene | Thera; oikist Battos | c. 631 | (Chamoux 1953, cited) | Shahhat, Libya | 373778 | IACP no. 1028, p. ~1243; Hdt. 4.150–159 |
-| 22 | Naucratis | many East Greek cities + Aegina (Hdt. 2.178); later tradition: Miletus | — | late 7th c. (see Spread 2 / BM) | Kom Ge'if, Egypt | 727169 | IACP no. 1023, p. ~1238 |
-| 23 | Al Mina | (trading post, not a colony; Euboean, Cypriot, Phoenician presence debated) | — | late 9th/early 8th c. (Buchner 1966, see Ch. 6) | Samandağ area, Hatay, Turkey | 658535 | Ch. 6 claim 58 |
-| 24 | Byzantium | Megara (some sources: Miletus, others) | 660/59–658/7 (Eusebius); 17 years after Chalcedon (Hdt. 4.144) | — | Istanbul, Turkey | 520985 | IACP no. 674, p. ~915 |
-| 25 | Chalcedon | Megara | 685 (Eusebius) | — | Kadıköy (Istanbul), Turkey | 520988 | IACP no. 743, p. ~979 |
-| 26 | Cyzicus | Miletus | 756 or 679 (Eusebius gives both) | only the later date: c. 680 | near Erdek, Turkey | 511218 | IACP no. 747, p. ~983 |
-| 27 | Sinope | Miletus (two foundations: Habron, then Koos and Kretines) | late C8 / C7e, then last quarter C7 | earliest pottery C7l–C6e | Sinop, Turkey | 857321 | IACP no. 729, p. ~960 |
-| 28 | Trapezus | Sinope (Xen. An. 4.8.22) | 757/6 (Eusebius, "precise but wrong") | no reliable date | Trabzon, Turkey | 857359 | IACP no. 734, p. ~964 |
-| 29 | Olbia (and Berezan) | Miletus | 647/6 (Eusebius) = Berezan | Berezan C7s; Olbia itself C6e | Parutino, Ukraine | 226546 (Berezan 226545) | IACP no. 690, p. ~936 |
-| 30 | Istros (Histria) | Miletus | 657 (Eusebius) | archaeology favours the early date | Istria, Romania | 216839 | IACP no. 685, p. ~932 |
-| 31 | Pantikapaion | Miletus | — | c. 575 | Kerch, Crimea (internationally recognised as Ukraine) | 854719 | IACP no. 705, p. ~949 |
-| 32 | Phasis | Miletus (oikist Themistagoras) | C6m or later (debated) | site not certainly located | near Poti, Georgia | 857275 | IACP no. 711, p. ~953 |
-| 33 | Thasos | Paros; oikist Telesikles | 710–680 (Thuc., Strabo); C7m (Graham 2001) | sanctuary at Aliki from C7m | Thasos (Limenas), Greece | 501634 | IACP no. 526, p. ~778 |
-| 34 | Abdera | Clazomenae (failed, c. 650), refounded by Teos | c. 650; refounded 544 | — | Avdira, Greece | 501323 | IACP no. 640, p. ~872 |
-| 35 | Potidaea | Corinth; oikist Euagoras son of Periander | c. 600 | — | Nea Poteidaia, Greece | 491701 | IACP no. 598, p. ~838 |
-| 36 | Corcyra | Corinth (Eretrians earlier, per Plutarch); oikist Chersikrates | 733 (Strabo) or 706 (Eusebius/Jerome) | 706 "better fits" | Corfu town, Greece | 530834 | IACP no. 123, p. ~361 |
-| 37 | Epidamnus | Corcyra with Corinthians; oikist Phalios of Corinth | 627 or 625 | c. 625 confirmed | Durrës, Albania | 481818 | IACP no. 79, p. ~330 |
-| 38 | Apollonia (Illyria) | Corinth (and Corcyra) | c. 600 (led by Periander per Plutarch) | no Protocorinthian pottery: c. 600 | Pojan, Albania | 481728 | IACP no. 77, p. ~328 |
-
-Notes on the table:
-- **Nikaia (Nice) does not belong on an Archaic map** (row 20). IACP's Massalia chapter (Domínguez) says Nikaia was one of the Massaliot "epiteichismata", is absent from Ps.-Skymnos 216, and "probably had not yet been founded by 260" BCE. IACP's colonies chapter (p. 153 n. 17) also says Nikaia "was refounded by Massalia c.260 rather than in C4". Suggest: omit, or show in grey as "later (3rd c. BCE)". Confidence high (that IACP says so).
-- **Tanais** (Don delta) is a 3rd-century BCE Hellenistic foundation (IACP p. 152 n. 15, citing Bredow 2002): do not put it on the Archaic map.
-- **Apollonia, the harbour of Cyrene**, became a polis only in the 1st c. BCE (IACP p. 152 n. 15); show only as Cyrene's port if at all.
-- **Al Mina** is not a colony (no polis entry in IACP); label it "trading post".
-- **Phasis** has not been securely located; Pleiades gives a point, but label it "approx." (IACP no. 711).
-
----
-
-## SPREAD 1 — "FROGS AROUND A POND": THE GREEK WORLD SPREADS OUT (c. 775–500 BCE)
+## SPREAD 1 — "FROGS AROUND A POND": THE GREEK WORLD SPREADS OUT (c. 750–500 BCE)
 
 Format: **claim** — source (URL + locus) — confidence — note.
 
@@ -384,3 +249,417 @@ Format: **claim** — source (URL + locus) — confidence — note.
     - **Salento** (Calimera, Castrignano dei Greci, Corigliano d'Otranto, Martano, Martignano, Sternatia, Zollino, with Melpignano and Soleto). The 1980s figure of 20,000 speakers is an overestimate.
     Calabrian Greek is called Bovese or Greko, and Salento Greek Griko. — V. Stalfieri, "The Italiot Greek enclaves" (PRIN 2017 report, supplementary material to Guardiano et al., *Languages* 7 (2022) 255), §§1–2 — medium-high.
 109. **Ancient or Byzantine?** Rohlfs (from the 1920s), followed by Greek scholars, argued for continuity from Magna Graecia. Most Italian scholars (Parlangèli 1953 and others) argued for a medieval, Byzantine-era origin. Stalfieri: a "sharp contrast between the ancient and the medieval origin ... has been almost totally rejected in the last two decades". — Stalfieri §4, §4.4 — medium-high — **Recommendation:** a short "Echo today" box: "In a handful of villages in Calabria and Apulia, people still speak a form of Greek. Linguists debate how much of it goes back to the ancient colonists and how much to Greek speakers of the Byzantine Middle Ages, and most now think both played a part." Do **not** print "direct descendants of the ancient colonists".
+
+---
+
+## 2. Numbers table (all figures sourced above; claim numbers in brackets)
+
+| Figure | Value | Source | Confidence |
+|---|---|---|---|
+| Poleis in the Copenhagen *Inventory* | 1,035 | BMCR 2005.02.29 [6] | high |
+| Colonies recorded (Archaic + Classical) | 279 | IACP p. 152 [7] | high |
+| Colonies founded 800–500 BCE (Graham) | 139 ("about 140") | IACP p. 152 [9] | high |
+| Colonies founded/refounded C5–C4e | at least 72 | IACP p. 152 [10] | high |
+| Miletus' colonies, ancient claim | "90" (Pliny *NH* 5.112) | Bostock & Riley 1855 [1C] | claim only; inflated |
+| Milesian colonies listable in IACP | c. 37 | IACP index count [1C] | medium |
+| Ships at Alalia | 60 Phocaean vs 60 Etruscan + 60 Carthaginian; 40 Phocaean lost, 20 crippled | Hdt. 1.166 [63–64] | as Herodotus |
+| Vix krater | 1.64 m high; 1,100 litres; 208.6 kg; sheet bronze 1.2 mm | Vix museum guide [57] | high |
+| Vix princess's torc | 480 g gold | Vix museum guide [60] | high |
+| Vix burial mound | 6 m high, 40 m across; chamber 9 m square | Vix museum guide [60] | high |
+| Pointe Lequin 1A cargo | c. 1,500 Attic and Ionian cups; c. 700 Attic black-figure vases; c. 100 amphorae; 10 pithoi | French Ministry of Culture [68] | high |
+| Gela 1 ship | originally 22–25 m; > 17 m preserved | Pomey & Boetto [70] | high |
+| Sewn boats known in the Mediterranean | 64 | Pomey & Boetto [71] | high |
+| Colaeus' tithe | 6 talents; bronze vessel on kneeling figures 7 cubits high | Hdt. 4.152 [73] | as Herodotus |
+| Naucratis inscribed pottery | c. 2,700 graffiti and dipinti; c. 1,800 amphora stamps | Johnston 2014 [80] | high |
+| Museums holding Naucratis finds | c. 70 | Johnston 2014 [80] | high |
+| Abu Simbel temple moved | 210 m (1960s) | Struffolino 2018 [84] | high |
+| Greek graffiti at Abu Simbel from the campaign | 7 | Struffolino 2018 [87] | high |
+| Earliest coin example (Artemision) | 1/12 stater, 1.1 g, before c. 575 BCE | Sardis catalogue [90] | high |
+| Croeseid gold staters (Sardis 1922 hoard of 30) | 8.06 g, 8.04 g | Sardis catalogue [92] | high |
+| Athens' first coins | c. 550–525 (Wappenmünzen); owls from c. 520 | IACP no. 361 [94] | high |
+| Aegina silver begins | 560–540 (IACP) vs 650–600 (AIC label) | [93] | conflict |
+| Oath of the Founders stele | c. 1.53 m high; lettering early 4th century BCE | IGCyr 011000 [42] | high |
+| Cyrene journey: years on Platea / at Aziris | 2 / 6 | Hdt. 4.157 [38] | as Herodotus |
+| Paestum "Basilica" | c. 54 × 24 m; 50 columns (9 × 18) | Baedeker 1912 [101] | medium |
+| Paestum "Temple of Neptune" | c. 60 × 24 m; 36 columns (6 × 14), c. 8.5 m tall | Baedeker 1912 [103] | medium |
+| Selinus Temple G | c. 110 × 50 m (without steps); 8 × 17 columns | Baedeker 1912 [104] | medium |
+| Akragas Olympieion | c. 101 × 44 m (without steps) | Baedeker 1912 [105] | medium |
+| Calabrian Greek native speakers | c. 500 (2001), from c. 3,000 (1970s) | Stalfieri [108] | medium-high |
+
+## 3. Map and diagram data
+
+### 3A. Pleiades coordinates (reprLat/reprLong from the Pleiades places dump `pleiades-places-latest.csv.gz`, downloaded from atlantides.org on 11 Dec 2026, file dated 11 Dec 2026; rounded to 2 decimals)
+
+| Place | Pleiades ID | Lat | Lon | Pleiades precision | Pleiades title |
+|---|---|---|---|---|---|
+| Pithekoussai | 433026 | 40.76 | 13.88 | precise | Pithekoussai (settlement) |
+| Cumae | 432808 | 40.85 | 14.06 | precise | Cumae/Kyme (Campanian) |
+| Naxos (Sicily) | 462386 | 37.82 | 15.27 | precise | Naxos (settlement), Naxos-Giardini |
+| Syracuse | 462503 | 37.07 | 15.28 | related (city-level point) | Syracusae/Syrakousai |
+| Megara Hyblaia | 462307 | 37.20 | 15.18 | precise | Megara Hyblaia |
+| Zancle (Messina) | 462538 | 38.19 | 15.56 | precise | Zancle/Messana |
+| Rhegion | 452416 | 38.11 | 15.64 | precise | Rhegion/Regium |
+| Sybaris | 452457 | 39.72 | 16.49 | precise | Sybaris/Thurii/Copia |
+| Croton | 452317 | 39.08 | 17.13 | precise | Croto(n) |
+| Taras | 442810 | 40.47 | 17.23 | related | Taras/Tarentum/Neptunia |
+| Metapontum | 442658 | 40.38 | 16.82 | precise | Metapontum |
+| Poseidonia (Paestum) | 442733 | 40.42 | 15.01 | precise | Poseidonia/Paestum |
+| Gela | 462214 | 37.06 | 14.26 | precise | Gela |
+| Akragas | 462086 | 37.29 | 13.59 | precise | Akragas/Agrigentum |
+| Selinus | 462489 | 37.59 | 12.82 | precise | Selinus |
+| Himera | 462244 | 37.97 | 13.82 | precise | Himera |
+| Leontini | 462279 | 37.29 | 15.00 | precise | Leontini |
+| Katane | 462270 | 37.50 | 15.09 | precise | Katane/Catina |
+| Lipara | 462283 | 38.47 | 14.95 | precise | Lipara (settlement) |
+| Massalia | 148127 | 43.30 | 5.38 | precise | Massalia/Massilia |
+| Emporion | 246382 | 42.13 | 3.11 | precise | Emporiae (Empúries) |
+| Nikaia (Nice) | 157894 | 43.70 | 7.27 | precise | Nicaea |
+| Alalia | 472048 | 42.10 | 9.51 | precise | Alalie/Aleria |
+| Cyrene | 373778 | 32.82 | 21.86 | precise | Cyrene |
+| Apollonia (port of Cyrene) | 373732 | 32.90 | 21.97 | related | Apollonia/Sozousa (Marsa Susa) |
+| Naucratis | 727169 | 30.90 | 30.59 | precise | Naucratis (Kom Gaief) |
+| Al Mina | 658535 | 36.06 | 35.97 | precise | al-Mina |
+| Byzantium | 520985 | 41.01 | 28.97 | precise | Byzantium |
+| Chalcedon | 520988 | 41.00 | 29.02 | precise | Chalcedon (Kadıköy) |
+| Cyzicus | 511218 | 40.39 | 27.88 | precise | Cyzicus |
+| Sinope | 857321 | 42.03 | 35.14 | precise | Sinope |
+| Trapezus | 857359 | 41.00 | 39.72 | precise | Trapezus |
+| Olbia (Pontic) | 226546 | 46.69 | 31.91 | precise | Borysthenes/Olbia (Parutino) |
+| Berezan island | 226545 | 46.59 | 31.41 | precise | Borysthenes (island) |
+| Istros (Histria) | 216839 | 44.55 | 28.78 | precise | Histria |
+| Pantikapaion | 854719 | 45.35 | 36.47 | precise | Pantikapaion/Bosp(h)orus (Kerch) |
+| Phasis | 857275 | 42.14 | 41.69 | precise | Phasis (settlement) |
+| Apollonia Pontica | 216706 | 42.42 | 27.69 | precise | Apollonia Pontica/Sozopolis |
+| Tanais | 825397 | 47.27 | 39.34 | precise | Tanais |
+| Thasos | 501634 | 40.78 | 24.72 | precise | Thasos (settlement) |
+| Abdera (Thrace) | 501323 | 40.93 | 24.97 | precise | Abdera (Avdira) — NB Pleiades also has a Phoenician Abdera in Spain (265762): do not confuse |
+| Potidaea | 491701 | 40.19 | 23.33 | precise | Poteidaia/Kassandreia |
+| Corcyra | 530834 | 39.61 | 19.91 | precise | Corcyra (settlement) |
+| Epidamnus | 481818 | 41.32 | 19.45 | precise | Dyrr(h)achium/Epidamnos (Durrës) |
+| Apollonia (Illyria) | 481728 | 40.72 | 19.47 | precise | Apollonia (Pojan, Albania) |
+
+Mother cities and other reference points:
+
+| Place | Pleiades ID | Lat | Lon | Precision |
+|---|---|---|---|---|
+| Chalcis (Euboea) | 540703 | 38.46 | 23.62 | precise |
+| Eretria (Euboea) | 579925 | 38.40 | 23.79 | precise |
+| Corinth | 570182 | 37.91 | 22.88 | precise |
+| Megara | 570468 | 37.99 | 23.34 | precise |
+| Miletus | 599799 | 37.53 | 27.28 | precise |
+| Phocaea | 550823 | 38.67 | 26.76 | precise |
+| Sparta | 570685 | 37.08 | 22.42 | precise |
+| Thera (ancient city, Santorini) | 599971 | 36.36 | 25.48 | precise |
+| Thera (island) | 599973 | 36.42 | 25.43 | precise |
+| Delphi | 540726 | 38.48 | 22.50 | precise |
+| Athens | 579885 | 37.97 | 23.72 | related |
+| Aegina (town) | 579853 | 37.75 | 23.42 | precise |
+| Samos (town) | 599925 | 37.69 | 26.94 | precise |
+| Rhodes (Lindos) | 589913 | 36.09 | 28.09 | precise |
+| Ephesus | 599612 | 37.94 | 27.34 | precise |
+| Sardis | 550867 | 38.49 | 28.04 | precise |
+| Carthage | 314921 | 36.85 | 10.32 | precise |
+| Tyre | 678437 | 33.27 | 35.20 | precise |
+| Caere (Cerveteri) | 422859 | 42.00 | 12.11 | precise |
+| Graviscae | 413157 | 42.21 | 11.71 | precise |
+| Mont Lassois (Vix) | 609933387 | 47.91 | 4.53 | precise |
+| Giglio island (Igilium) | 403221 | 42.35 | 10.90 | precise |
+| Memphis | 736963 | 29.85 | 31.26 | precise |
+| Abu Simbel | 721417202 | 22.34 | 31.63 | precise |
+
+### 3B. Master settlement table (for the map spread)
+
+Source key: **IACP** = M. H. Hansen & T. H. Nielsen (eds), *An Inventory of Archaic and Classical Poleis* (Oxford 2004), opened as a full PDF (https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Hansen&Nielsen2004-LexiquePoleis.pdf); "no." = the Inventory entry number, "p." = printed page (approximate, ±1, computed from PDF page minus 17). **Thuc.** = Thucydides 6.3–5 (Crawley 1874, Gutenberg #7142, opened). "Trad." = date from ancient literary tradition (often Eusebius, or computed from Thucydides' relative intervals); "Arch." = date the excavated evidence supports, as reported by IACP. Where IACP says the archaeology "confirms" the traditional date, the two columns agree. All coordinates: section 3A (Pleiades).
+
+| # | Settlement (book form) | Mother city (per IACP) | Trad. date BCE | Arch. date BCE (IACP) | Modern name, country | Pleiades | Source |
+|---|---|---|---|---|---|---|---|
+| 1 | Pithekoussai | Eretria and Chalcis (Strabo 5.4.9; Livy names only Chalcidians) | none survives | c. 750 ("c. 740" Neeft); 750–740 | Lacco Ameno, Ischia, Italy | 433026 | IACP no. 65, p. ~285 and Italia intro p. 252 n. 12 |
+| 2 | Cumae (Kyme) | Chalcis (Thuc. 6.4.5) [Euboean partners: see note] | — | c. 750–725 | Cuma, Italy | 432808 | IACP no. 57; Italia intro p. 251–52 |
+| 3 | Naxos (Sicily) | Chalcis; oikist Theokles (Thucles) | 734 (one year before Syracuse) | ceramic finds 740–730 confirm | Giardini-Naxos, Italy | 462386 | IACP no. 41, p. ~218; Thuc. 6.3.1 |
+| 4 | Syracuse | Corinth; oikist Archias | 733/2 (Eusebius; Thuc. "the year afterwards" after Naxos) | "C8s" (second half of 8th c.) confirmed | Siracusa, Italy | 462503 | IACP no. 47, p. ~225; Thuc. 6.3.2 |
+| 5 | Megara Hyblaia | Megara (Nisaia); oikist Lamis | 728 (Thuc.: 245 years before Gelon's expulsion of 483) | Greek presence from "C8m" (mid-8th c.), contemporary with Syracuse | Augusta area, Sicily, Italy | 462307 | IACP no. 36, p. ~213; Thuc. 6.4.1–2 |
+| 6 | Zancle (later Messana) | Cumae pirates, then Chalcis (Thuc.); or Naxos (other tradition) | c. 730 (with Katane) | archaeology said to confirm | Messina, Italy | 462538 | IACP no. 51, p. ~233; Thuc. 6.4.5 |
+| 7 | Rhegion | Chalcis (with Zanclaeans; Messenians per Antiochos) | C8s (second half 8th c.); c. 730 | C8l and C7 sherds; "730–720" | Reggio Calabria, Italy | 452416 | IACP no. 68, p. ~290 |
+| 8 | Sybaris | Achaea (Aristotle: Achaeans + Troizenians) | 721/20 (Ps.-Skymnos) or 709/8 (Eusebius) | earliest Greek material "C8l" | Sibari, Italy | 452457 | IACP no. 70, p. ~295 |
+| 9 | Croton | Achaea; oikist Myskellos of Rhypes | 709/8 (Dion. Hal.; Eusebius); Antiochos implies near 733 | (not specified) | Crotone, Italy | 452317 | IACP no. 56, p. ~266 |
+| 10 | Taras | Sparta (the Partheniai; oikist Phalanthos) | 706 (Eusebius) | "C8l", confirmed | Taranto, Italy | 442810 | IACP no. 71, p. ~299 |
+| 11 | Metapontum | Achaeans invited by Sybaris | 733/2 (Eusebius) | c. 630 (Achaean foundation); earlier mixed Greek/indigenous settlement C7e | Metaponto, Italy | 442658 | IACP no. 61, p. ~279 |
+| 12 | Poseidonia (Paestum) | Sybaris (secondary colony) | — | c. 600 | Paestum, Italy | 442733 | IACP no. 70 (Sybaris) and Italia intro p. 252 |
+| 13 | Gela | Rhodes (Lindos) and Crete; oikists Antiphemos, Entimos | 689/8 (Thuc.: 45 years after Syracuse) | C8l Greek finds = pre-colonial phase | Gela, Italy | 462214 | IACP no. 17, p. ~192; Thuc. 6.4.3 |
+| 14 | Akragas | Gela (secondary); oikists Aristonous, Pystilos | c. 580 (Thuc.: 108 years after Gela) | Montelusa cemetery agrees | Agrigento, Italy | 462086 | IACP no. 9, p. ~186; Thuc. 6.4.4 |
+| 15 | Selinus | Megara Hyblaia (oikist Pammilos, possibly from Megara Nisaia) | c. 628/7 (Thuc.: 100 years after Megara H.) or 651/50 (Diodorus 13.59.4, Eusebius) | cemeteries consistent with 651/50 | Selinunte, Italy | 462489 | IACP no. 44, p. ~220 |
+| 16 | Himera | Zancle + Syracusan exiles (Myletidai) | 648 (Diod. 13.62.4: 240 years before 409) | C7m settlement on coastal plain | Termini Imerese area, Italy | 462244 | IACP no. 24, p. ~198; Thuc. 6.5.1 |
+| 17 | Massalia | Phocaea | 600 (Timaeus) or 546 (Antiochos) | archaeology supports c. 600 | Marseille, France | 148127 | IACP no. 3, p. ~165 |
+| 18 | Emporion | Massalia and/or Phocaea (sources differ) | — | c. 600 | Empúries (L'Escala), Spain | 246382 | IACP no. 2, p. ~164 |
+| 19 | Alalia | Phocaea | c. 560 (Hdt. 1.165: 20 years before Phocaea's fall) | abandoned after the battle; later Etruscan city | Aléria, Corsica, France | 472048 | IACP no. 1, p. ~163 |
+| 20 | Nikaia | Massalia | **not Archaic**: probably founded after 260 BCE (absent from Ps.-Skymnos/Timaeus) | — | Nice, France | 157894 | IACP Massalia chapter, p. ~160 (Domínguez) |
+| 21 | Cyrene | Thera; oikist Battos | c. 631 | (Chamoux 1953, cited) | Shahhat, Libya | 373778 | IACP no. 1028, p. ~1243; Hdt. 4.150–159 |
+| 22 | Naucratis | many East Greek cities + Aegina (Hdt. 2.178); later tradition: Miletus | — | late 7th c. (see Spread 2 / BM) | Kom Ge'if, Egypt | 727169 | IACP no. 1023, p. ~1238 |
+| 23 | Al Mina | (trading post, not a colony; Euboean, Cypriot, Phoenician presence debated) | — | late 9th/early 8th c. (Buchner 1966, see Ch. 6) | Samandağ area, Hatay, Turkey | 658535 | Ch. 6 claim 58 |
+| 24 | Byzantium | Megara (some sources: Miletus, others) | 660/59–658/7 (Eusebius); 17 years after Chalcedon (Hdt. 4.144) | — | Istanbul, Turkey | 520985 | IACP no. 674, p. ~915 |
+| 25 | Chalcedon | Megara | 685 (Eusebius) | — | Kadıköy (Istanbul), Turkey | 520988 | IACP no. 743, p. ~979 |
+| 26 | Cyzicus | Miletus | 756 or 679 (Eusebius gives both) | only the later date: c. 680 | near Erdek, Turkey | 511218 | IACP no. 747, p. ~983 |
+| 27 | Sinope | Miletus (two foundations: Habron, then Koos and Kretines) | late C8 / C7e, then last quarter C7 | earliest pottery C7l–C6e | Sinop, Turkey | 857321 | IACP no. 729, p. ~960 |
+| 28 | Trapezus | Sinope (Xen. An. 4.8.22) | 757/6 (Eusebius, "precise but wrong") | no reliable date | Trabzon, Turkey | 857359 | IACP no. 734, p. ~964 |
+| 29 | Olbia (and Berezan) | Miletus | 647/6 (Eusebius) = Berezan | Berezan C7s; Olbia itself C6e | Parutino, Ukraine | 226546 (Berezan 226545) | IACP no. 690, p. ~936 |
+| 30 | Istros (Histria) | Miletus | 657 (Eusebius) | archaeology favours the early date | Istria, Romania | 216839 | IACP no. 685, p. ~932 |
+| 31 | Pantikapaion | Miletus | — | c. 575 | Kerch, Crimea (internationally recognised as Ukraine) | 854719 | IACP no. 705, p. ~949 |
+| 32 | Phasis | Miletus (oikist Themistagoras) | C6m or later (debated) | site not certainly located | near Poti, Georgia | 857275 | IACP no. 711, p. ~953 |
+| 33 | Thasos | Paros; oikist Telesikles | 710–680 (Thuc., Strabo); C7m (Graham 2001) | sanctuary at Aliki from C7m | Thasos (Limenas), Greece | 501634 | IACP no. 526, p. ~778 |
+| 34 | Abdera | Clazomenae (failed, c. 650), refounded by Teos | c. 650; refounded 544 | — | Avdira, Greece | 501323 | IACP no. 640, p. ~872 |
+| 35 | Potidaea | Corinth; oikist Euagoras son of Periander | c. 600 | — | Nea Poteidaia, Greece | 491701 | IACP no. 598, p. ~838 |
+| 36 | Corcyra | Corinth (Eretrians earlier, per Plutarch); oikist Chersikrates | 733 (Strabo) or 706 (Eusebius/Jerome) | 706 "better fits" | Corfu town, Greece | 530834 | IACP no. 123, p. ~361 |
+| 37 | Epidamnus | Corcyra with Corinthians; oikist Phalios of Corinth | 627 or 625 | c. 625 confirmed | Durrës, Albania | 481818 | IACP no. 79, p. ~330 |
+| 38 | Apollonia (Illyria) | Corinth (and Corcyra) | c. 600 (led by Periander per Plutarch) | no Protocorinthian pottery: c. 600 | Pojan, Albania | 481728 | IACP no. 77, p. ~328 |
+
+Notes on the table:
+- **Nikaia (Nice) does not belong on an Archaic map** (row 20). IACP's Massalia chapter (Domínguez) says Nikaia was one of the Massaliot "epiteichismata", is absent from Ps.-Skymnos 216, and "probably had not yet been founded by 260" BCE. IACP's colonies chapter (p. 153 n. 17) also says Nikaia "was refounded by Massalia c.260 rather than in C4". Suggest: omit, or show in grey as "later (3rd c. BCE)". Confidence high (that IACP says so).
+- **Tanais** (Don delta) is a 3rd-century BCE Hellenistic foundation (IACP p. 152 n. 15, citing Bredow 2002): do not put it on the Archaic map.
+- **Apollonia, the harbour of Cyrene**, became a polis only in the 1st c. BCE (IACP p. 152 n. 15); show only as Cyrene's port if at all.
+- **Al Mina** is not a colony (no polis entry in IACP); label it "trading post".
+- **Phasis** has not been securely located; Pleiades gives a point, but label it "approx." (IACP no. 711).
+
+### 3C. Map guidance (Spread 1 map; uses the coordinates in 3A and the dates in 3B)
+
+- **Extent:** west 10° W (to include Gibraltar and the Pillars, plus Tartessus/Huelva for Colaeus) to east 42° E (to include Phasis/Poti and the eastern Black Sea); south 22° N if the Abu Simbel inset is included, otherwise 29° N (Naucratis 30.90 N); north 48° N (Mont Lassois/Vix 47.91 N; Olbia 46.69 N). Suggested projection: Lambert conformal conic or equidistant conic centred near 38° N, 20° E. **Insets:** (a) Bay of Naples (Pithekoussai and Cumae, 6 km apart); (b) the Nile from the delta to the Second Cataract for Naucratis, Memphis, Elephantine and Abu Simbel; (c) optional: Sicily at larger scale (11 cities).
+- **Plato frame:** label the west edge "Pillars of Heracles" and the east edge "Phasis" in Plato's words [4].
+- **Colour-code by mother city**, not by date: Euboea (Chalcis/Eretria), Corinth, Megara, Achaea, Sparta, Rhodes/Crete, Thera, Phocaea, Miletus, other. Use a second colour or ring for **secondary colonies** (Akragas, Selinus, Poseidonia, Himera, Epidamnus, Trapezus) [11].
+- **Date labels:** use the traditional dates for Sicily (Thucydides gives a coherent system) with a footnote that archaeology broadly agrees there; for the Black Sea, label "archaeological date" (e.g., Olbia "c. 600–575", Berezan "c. 650–625"), since the Eusebian dates are often too early [3B].
+- **Drop from an Archaic map:** Nikaia (Nice; not before 260 BCE), Tanais (3rd century BCE), Apollonia-harbour of Cyrene (a polis only in the 1st century BCE). Do not draw Al Mina as a "colony"; label it "trading post". Mark Phasis with "approx." (site not located) [3B].
+- **Label-drop priority** if crowded (drop first → last): Leontini, Katane, Lipara, Megara Hyblaia, Rhegion, Chalcedon, Istros, Apollonia Pontica, Abdera, Potidaea, Apollonia (Illyria), Epidamnus, Metapontum, Croton, Sybaris, Himera, Gela. **Never drop:** Pithekoussai, Cumae, Syracuse, Taras, Poseidonia, Massalia, Emporion, Alalia, Cyrene, Naucratis, Byzantium, Sinope, Olbia, Pantikapaion, Phasis, Carthage, Miletus, Phocaea, Corinth, Chalcis, Eretria, Thera, Delphi.
+- **Non-Greek labels** (for context and the rivals story): Carthage, Tyre, Caere (Agylla), Tartessus (approx.), Mont Lassois/Vix, Sardis (Lydia), Memphis, Sais (add Pleiades ID if used; not looked up), Napata (not looked up).
+- **Route lines (all labelled "schematic"):**
+  1. Euboea → Pithekoussai: supported by IACP and Ch. 6; draw round the Peloponnese and via the Strait of Otranto/Corcyra, then the Strait of Messina.
+  2. Phocaea → Massalia/Emporion/Alalia: supported by Hdt. 1.163–167 and IACP.
+  3. Thera → Platea → Aziris → Cyrene: supported by Hdt. 4.151–158 (Platea and Aziris are not in 3A; mark approximately or omit).
+  4. Massalia → Rhône → Saône → Mont Lassois: **"probable route"** only; the museum does not name a route and an Alpine/Etruscan route is also proposed [61].
+  5. Pontus → Hellespont → Aegina/Peloponnese grain ships (480 BCE): supported by Hdt. 7.147 [74]; use a dashed line and the date.
+  6. Samos → Tartessus (Colaeus): Herodotus' story [73]; dashed, "legendary voyage".
+  Do **not** draw generic "trade routes" criss-crossing the sea; there is no evidence for fixed lanes.
+- **Spread 2 diagram ideas:**
+  - (a) "Coin family tree": Lydian electrum (later 600s) → Croeseid gold and silver (c. 560–546) → Aegina turtles (c. 560–540 start) → Athens Wappenmünzen (c. 550) → owls (c. 520) → Corinth Pegasus (first half of the 6th century) → colonies' coins (Cyrene c. 570–480; Croton incuse stater c. 500).
+  - (b) "One cargo" cut-away of Pointe Lequin 1A with counts [68].
+  - (c) A Nile strip map: Naucratis–Sais–Memphis–Elephantine–Abu Simbel.
+
+## 4. Popular errors to avoid
+
+1. **"Colonies" were not ruled by their mother cities.** An *apoikia* ("home away") was a new, independent polis [1D]. Avoid "Greek empire" language.
+2. **Plato's simile is "ants or frogs".** It describes the earth's hollows, not colonies [1, 5].
+3. **"Miletus founded 90 colonies"** is Pliny's figure, and IACP calls it much inflated. About 37 can be listed [1C].
+4. **Nice (Nikaia) was not an Archaic Phocaean colony.** It was founded by Massalia after c. 260 BCE [3B].
+5. **Pithekoussai "c. 775 BCE":** Ch. 6 used Buchner's early date. IACP gives c. 750 (750–740). See section 10 [3B].
+6. **"Amasis founded Naucratis"** and **"Miletus founded Naucratis"** are both wrong. Greeks were there in the late 7th century; Amasis regulated the port, and the Milesian claim is post-Classical [77–78].
+7. **Naucratis was not a purely Greek town** [79]. **Tell Dafana was not a Greek mercenary fort** [81].
+8. **The Abu Simbel graffiti cannot be dated to exactly 591 BCE.** The campaign began in 593 and the graffiti date to c. 592 [86].
+9. **The Greeks did not invent coins.** Lydia (with Ionia) did, and the first coins were electrum, not pure gold [89–90].
+10. **"Croesus' gold coins"**: the attribution to Croesus is debated [92].
+11. **The Kyrenia ship (c. 300 BCE) is not an Archaic colonists' ship** [72].
+12. **Most of Agrigento's famous temples and Paestum's "Temple of Neptune" are Classical (5th century), not Archaic.** "Temple of Neptune" and "Temple of Concord" are modern names [101–105].
+13. **Alalia was a "Cadmean" (Pyrrhic) victory for the Phocaeans, not a defeat.** But it ended Greek Corsica [63–66]. Do not merge it with the earlier Massalia sea-fight in Thuc. 1.13.6 [67].
+14. **"Magna Graecia" did not traditionally include Sicily**, and the name is first attested in Polybius [106].
+15. **Griko speakers are not simply "direct descendants of the ancient colonists"** [109].
+16. **"Every colony was ordered by Delphi"**: the stories are later and often *post eventum* [30].
+17. **Colonisation did not end in 500 BCE** [10].
+18. **The "Oath of the Founders" is not a 7th-century document as it stands.** It is a 4th-century inscription [41–46].
+19. **Vix figures:** use the museum's 1.64 m, 1,100 litres and 208.6 kg, not the rounded 1.63 m, 1,000 litres or 200 kg found elsewhere [57].
+
+## 5. Striking details (for captions and boxes)
+
+- Plato's world: "like ants or frogs about a pond", from Georgia to Gibraltar [2, 4].
+- Battus the stammerer asked Delphi for a cure for his voice and was told to found a city instead [37].
+- Libyan guides led the settlers past the best land by night so they would not see it [38].
+- A "hole in the sky": the Libyans' description of Cyrene's rainy site [38].
+- Wax dolls melted in a curse ceremony: whoever broke the oath would "melt away and flow down" like them [45].
+- The Oath stele was found reused as a step into a Byzantine bath's cold pool [42].
+- Gyptis chose the Greek stranger Protis as her husband by handing him water at a feast (legend) [51].
+- A Scythian king (Scyles) secretly changed into Greek clothes inside Olbia's walls, and was killed for it [53].
+- The Vix krater holds 1,100 litres, as much as about 1,500 wine bottles. (Arithmetic at 0.75 l a bottle; check the print figure.) It lay in a Celtic woman's grave 500 km from the sea (distance UNVERIFIED; measure on the map) [57].
+- One wreck, 1,500 cups: Pointe Lequin 1A [68].
+- Ships sewn together with cords [69–71].
+- "Wrote us": the Abu Simbel graffito talks about itself [85].
+- A Greek called Psammetichus, son of Theocles: a second-generation immigrant named after the pharaoh [87].
+- A Spartan cup showing a king of Cyrene, found in an Etruscan grave [76].
+- Alalia's "Cadmean victory": 40 of 60 ships lost, the survivors with rams "twisted awry" [64].
+- Herodotus' Xerxes let the enemy's grain ships pass: "are not we too sailing to the same places?" [74].
+- Athens' owls were nicknamed "Laureiotic owls" after the silver mines [94].
+- Agrigento's "Temple of Concord" survived because it became the church of "St Gregory of the Turnips" [105].
+- Selinus' Temple G was so big it was never finished; its columns are still unfluted [104].
+
+## 6. Quotable passages (printed public-domain editions; licence status noted)
+
+| # | Passage | Translator, edition | Locus | Licence |
+|---|---|---|---|---|
+| Q1 | "...we who dwell between the pillars of Hercules and the river Phasis live in a small part of it about the sea, like ants or frogs about a pond..." | H. N. Fowler, Loeb *Plato I* (1914) | Phaedo 109b | PD in USA; PD in life+70 countries from 1 Jan 2026 (Fowler d. 1955) |
+| Q1-alt | "...like ants or frogs about a marsh..." | B. Jowett, 3rd edn (1892) | Phaedo 109b | PD everywhere (Jowett d. 1893, recheck) |
+| Q2 | "Battus, thou askest a voice; but the King, ev'n Phoebus Apollo, / Sends thee to make thee a home in Libya, the country of sheepfolds" | A. D. Godley, Loeb vol. II (1921) | Hdt. 4.155 | PD everywhere (Godley d. 1925) |
+| Q3 | "Here, ye Greeks, it befits you to dwell; for here is a hole in the sky" | Godley (1921) | Hdt. 4.158 | PD |
+| Q4 | "About the city he had drawn a wall, he had built houses and made temples for the gods, and divided the ploughlands" | A. T. Murray, Loeb *Odyssey* (1919) | Od. 6.7–10 | PD in USA; PD in life+70 countries since 2011 (Murray d. 1940) |
+| Q5 | "...craftsmen, who would have made of this isle also a fair settlement. For the isle is nowise poor, but would bear all things in season. In it are meadows by the shores of the grey sea, well-watered meadows and soft, where vines would never fail, and in it level ploughland..." | Murray (1919) | Od. 9.130–135 (Murray page headed "IX. 132–160" begins at "all things in season") | as Q4 |
+| Q6 | "...yet it was but a Cadmean victory; for they lost forty of their ships, and the twenty that remained were useless, their rams being twisted awry" | Godley, Loeb vol. I (1920) | Hdt. 1.166 | PD |
+| Q7 | Archias "began by driving out the Sicels from the island upon which the inner city now stands" | R. Crawley (1874) | Thuc. 6.3.2 | PD everywhere (Crawley d. 1893) |
+| Q8 | "Hyblon, a Sicel king, having given up the place and inviting them thither" | Crawley | Thuc. 6.4.1 | PD |
+| Q9 | Gyptis, "turning to the Greeks, held out water to Protis" | J. S. Watson, Bohn (1853) | Justin 43.3 | PD (Watson d. 1884) |
+| Q10 | "They were the first men (known to us) who coined and used gold and silver currency; and they were the first to sell by retail." | Godley (1920) | Hdt. 1.94 | PD |
+| Q11 | Amasis "gave those who came to Egypt the city of Naucratis to dwell in" ... "Naucratis was in old time the only trading port in Egypt" | Godley (1920) | Hdt. 2.178–179 | PD |
+| Q12 | "...saw ships laden with corn sailing out of the Pontus through the Hellespont, voyaging to Aegina and the Peloponnese ... 'And are not we too sailing to the same places as they, with corn among all our other provisions?'" | Godley, Loeb vol. III (1922) | Hdt. 7.147 | PD |
+| Q13 | Abu Simbel graffito, full text [85] | Dossier's own translation from the Greek (Struffolino 2018 edition, CC BY 4.0) | ML 7a | free to use; credit Struffolino's edition |
+| Q14 | Oath: "should melt away and flow down like the figurines" | C. Dobias-Lalou, IGCyr (online) | IGCyr 011000 ll. 44–49 | **CC BY-NC 4.0: needs permission for a commercial book**, or retranslate from the Greek |
+| Q15 | Scyles would "doff his Scythian apparel and don a Greek dress" | Godley (1921) | Hdt. 4.78 | PD |
+
+Note (PLAN final-pass rule): all wording above was checked against archive.org scans or Gutenberg transcriptions of the printed editions, not Perseus. Godley vol. III (Q12) was checked in `herodotuswitheng03herouoft`.
+
+## 7. Image wishlist (28+ entries)
+
+Licences for Commons files were read from the file page in this session unless marked "check". Museum open-access records were read via the museums' APIs. "PD" = public domain.
+
+| # | Subject | Exact file / record | Author | Licence (as shown) | Restriction / note |
+|---|---|---|---|---|---|
+| 1 | Vix krater, full view | Commons "File:20120817 Vix krater.jpg" | Ivory | Public Domain Mark 1.0 (uploader's release) | Photo 2012; museum Châtillon-sur-Seine |
+| 2 | Vix krater, neck frieze of hoplites | Commons "File:Vix crater hoplite circa 500 BCE.jpg" | check | check | listed in Category:Vix krater |
+| 3 | Vix krater, lid statuette | Commons "File:20120817 Vix krater lid.jpg" | Ivory (probably) | check | |
+| 4 | Arkesilas cup, tondo | Commons "File:Arkesilas Painter - Arkesilas supervising the silphion trade - Paris BnF CabMed 189 - 01.jpg" | ArchaiOptix | CC BY-SA 4.0 | Laconian, c. 565–560 BCE, from Vulci; BnF 189 |
+| 5 | Paestum, "Basilica" (Hera I) | Commons "File:Temple of Hera (Paestum), East view.jpg" | PaestumPaestum | CC BY-SA 4.0 | Quality image, 2023 |
+| 6 | Paestum, "Temple of Neptune" (Hera II) | Commons "File:Paestum temple neptune.jpg" | Velvet | CC BY-SA 3.0 | panorama 3582 × 1100 |
+| 7 | Agrigento, "Temple of Concord" | Commons "File:Tempio della Concordia AG.jpg" | Badadaba / augurgo (page inconsistent) | CC BY-SA 4.0 | credit both or choose another file |
+| 8 | Selinunte, Temple E (Hera) | Commons "File:Sicily Selinunte Temple E (Hera).JPG" | AdiJapan | GFDL 1.2 / CC BY-SA 3.0 / CC BY 2.5 (choose) | use CC BY 2.5 |
+| 9 | Naucratis: Chian chalice, procession of men | Commons "File:Chian Wild Goat Style - chalice - Naukratis Painter - Lemos 737 - procession of men - London BM 1888-0601-513.jpg" | ArchaiOptix | CC BY-SA 4.0 | c. 580–570 BCE; BM 1888,0601.513 |
+| 10 | Naucratis: Chian chalice, bearded man | Commons "File:Chian Wild Goat Style - chalice - Naukratis Painter - Lemos 727 - bearded man - London BM 1888-0601-501.jpg" | ArchaiOptix (probably) | check | |
+| 11 | Naucratis: Chian kantharos with inscription | Commons "File:Chian Wild Goat Style - kantharos type B - inscription - London BM 1924-1201-841.jpg" | check | check | shows a dedication graffito, good for [80] |
+| 12 | Lydian electrum trite, lion head | Commons "File:Lydia - 600-530 BC - elektron trite - head of lion - incusum - London BM 1866-1201-3671.jpg" | ArchaiOptix | CC BY-SA 4.0 | 4.71 g; BM 1866,1201.3671 |
+| 13 | Croeseid gold stater | Commons "File:Gold stater. Lydia. ca. 560–546 B.C. The Metropolitan Museum of Art.jpg" | Met (probably) | check (Met OA files are normally CC0) | alt: "File:Lydia - king Kroisos - 561-546 BC - gold stater - ... - München SMS.jpg" |
+| 14 | Miletus electrum stater, crouching lion | Cleveland Museum of Art 2000.203 | — | CC0 | 600–550 BCE |
+| 15 | Phocaea electrum hecte | Cleveland 1917.982 | — | CC0 | 600–350 BCE (broad); Phocaea = mother of Massalia |
+| 16 | Aegina "turtle" stater | Art Institute of Chicago 1923.1124 (also 1923.1125, 1923.1127) | — | AIC public domain (CC0) | AIC date 650–600 conflicts with IACP; caption "6th century BCE" |
+| 17 | Athens owl tetradrachm | Cleveland 1920.267 | — | CC0 | 480–449 BCE (Classical; an Archaic owl c. 520–480 is preferable; search ANS) |
+| 18 | Corinth Pegasus stater | Cleveland 1916.984 | — | CC0 | c. 350–338 (late; an Archaic koppa-Pegasus stater is preferable) |
+| 19 | Croton tripod incuse stater | AIC 1923.1142 | — | CC0 | 500–480 BCE; colony coinage |
+| 20 | Metapontum ear-of-grain coin | AIC 1923.1155 | — | CC0 | 500–473 BCE; diobol |
+| 21 | Cyrene silphium coin | AIC 1923.1144 | — | CC0 | 480–435 BCE |
+| 22 | Syracuse tetradrachm | Cleveland 1917.987 | — | CC0 | 485–478 BCE |
+| 23 | Kouros torso | Cleveland 1953.125 | — | CC0 | c. 550 BCE; Egypt link [99] |
+| 24 | Protocorinthian aryballos | Cleveland 1915.532 | — | CC0 | c. 650–640 BCE; orientalizing animals |
+| 25 | Corinthian oinochoe | AIC 1892.255 | — | CC0 | 640–625 BCE; trade pottery |
+| 26 | Etruscan oinochoe | AIC 1889.19 | — | CC0 | 550–500 BCE; the rival culture |
+| 27 | Attic black-figure Nikosthenic amphora | Cleveland 1974.10 | — | CC0 | c. 530–510; "made for the Etruscan market" is UNVERIFIED |
+| 28 | Abu Simbel graffito (Archon & Pelekos) | Struffolino, *Axon* 2.1 (2018), image at virgo.unive.it/venicepigraphy/axon/public/upload/000197/immagini/Image.jpg | Venice epigraphy project | article CC BY 4.0; check image licence | no Commons photo found (two searches) |
+| 29 | Abu Simbel facade (context) | Commons search needed | — | — | many free photos exist; not checked |
+| 30 | Oath of the Founders stele | IGCyr 011000 photographs | IGCyr / Univ. Bologna | CC BY-NC 4.0 | **non-commercial**: needs permission |
+| 31 | Pointe Lequin 1A cups | French Ministry of Culture page images | DRASSM | check (probably © Ministry) | ask DRASSM |
+| 32 | Giglio wreck finds (helmet, amphorae) | none found on Commons | — | — | ask Soprintendenza / Museo Archeologico, Florence (location UNVERIFIED) |
+| 33 | Gela 1 ship | not searched | — | — | ask Museo dei Relitti Greci, Gela (UNVERIFIED name) |
+| 34 | Athens Wappenmünze | not found in Cleveland or AIC | — | — | try ANS/MANTIS or BM (blocked here) |
+| 35 | "Meanwhile": Persepolis palace fragment | Cleveland 1943.279 | — | CC0 | 486–465 BCE |
+| 36 | "Meanwhile": Zhou drum handle | Cleveland 1941.548 | — | CC0 | Spring and Autumn period, 770–475 BCE |
+| 37 | "Meanwhile": Napatan pendant (Kush) | Cleveland 1987.1 | — | CC0 | c. 700 BCE |
+| 38 | "Meanwhile": Saite baboon (Egypt Dyn. 26) | Cleveland 1958.96 | — | CC0 | 664–525 BCE |
+
+## 8. Connections
+
+### EPIC links (Odyssey)
+- **Odyssey 9.116–141, the Cyclops' goat island.** Odysseus looks at an empty island with a colonist's eye: good soil, vines, ploughland, a harbour, a spring, and the regret that the Cyclopes had no ships or shipwrights "who would have made of this isle also a fair settlement" (Q5). This is a classic text for the "colonial gaze" (interpretation; widely made in scholarship, e.g. Malkin, not opened here).
+- **Odyssey 6.4–10, Nausithous** founds Scheria: wall, houses, temples, land division (Q4) [34].
+- **The Cyclopes as the "uncivilised neighbours"** colonists feared; the Phaeacians moved away from them (Od. 6.4–6). Sensitivity note: the "savage natives" theme (section 9).
+- **Tartessus / the far west** (Colaeus, Hdt. 4.152) echoes the Odyssey's world beyond the known sea.
+
+### Meanwhile, elsewhere (c. 750–500 BCE)
+| Date (BCE) | Event | Source |
+|---|---|---|
+| 814/813 (tradition) | Tyrians found Carthage | Ch. 6 dossier (Livius, Carthage) |
+| 770–475 | Spring and Autumn period of the Zhou dynasty, China | Cleveland 1941.548 record |
+| c. 700 | Kingdom of Kush at Napata; Kushite (25th) dynasty ends 715–656 in Egypt (labels) | Cleveland 1987.1 record |
+| 664–525 | Saite (26th) Dynasty in Egypt (Psammetichus I, Amasis), the pharaohs who hired Greeks | Cleveland 1958.96 record; Hdt. 2.152–154 |
+| 593 | Psamtek II's Nubian campaign reaches deep into Kush (perhaps Napata) | Struffolino 2018 |
+| c. 560–546 | Croesus rules Lydia | IACP/Sardis catalogue (dates as "second quarter of 6th c") |
+| c. 546 | Persia (Cyrus) conquers Lydia and Ionia; Phocaeans flee to Alalia | Hdt. 1.164–165; IACP no. 1 |
+| 550–330 | Achaemenid Persian empire | Cleveland 1985.181 record |
+| 486–465 | Xerxes' palace at Persepolis | Cleveland 1943.279 |
+| c. 900–300 | Olmec culture, Mexico | Cleveland 1941.390 record |
+| 753 (tradition) | Rome founded | UNVERIFIED (Varro's reckoning; not opened) |
+| 587/586 | Nebuchadnezzar destroys Jerusalem | UNVERIFIED (not opened) |
+| c. 563–483 or later | the Buddha | UNVERIFIED; dates debated |
+
+### Cross-references
+- **Ch. 6 Bards and Alphabet:** Pithekoussai, Al Mina and the Euboeans; the alphabet to the Etruscans (Ch. 6 claims 58–63, 113–121). Conflicts: see section 10.
+- **Ch. 13 City-State:** colonies as new poleis; planned grids (Megara Hyblaia) [33].
+- **Ch. 15 (tyrants/lawgivers, per PLAN):** Cypselus' Corinth and the Corinthian colonies; Corcyra's quarrel with Corinth (Hicks & Hill no. 2 note, Hdt. 3.49, Thuc. 1.25).
+- **Ch. 16 Sparta:** Taras, the only Spartan colony [1C]; Laconian Arkesilas cup.
+- **Ch. 17 (Ionia/Persia per PLAN):** Phocaea's flight, Alalia, Persian conquest c. 546.
+- **Ch. 18 Sappho and kouroi:** Mytilene in the Hellenion; Sappho's brother Charaxus traded at Naucratis (Hdt. 2.135; not opened here, UNVERIFIED); kouroi and Egypt [99].
+- **Ch. 20 (Persian Wars):** Hdt. 7.147 grain ships [74]; Syracuse and Akragas vs Carthage at Himera in 480 (not covered here).
+- **Ch. 24:** Athenian colonies and cleruchies of the 5th century [10].
+- **Ch. 30 Other Greeks:** Scythians, Celts, Etruscans, Libyans and Griko today [53–55, 107–109].
+
+## 9. Sensitive topics
+
+- **Dispossession and violence.** Thucydides says outright that founders "drove out" the Sicels [48]. Libyans lost land at Cyrene and went to war [39, 54]. Present this plainly; avoid "empty land" framing. The Odyssey's "empty island" is a *Greek fantasy* [Q5].
+- **Mixed communities.** Balance the violence with intermarriage and local influence (IACP warns against "a too simplistic picture") [50–54].
+- **The Agylla stoning** of Phocaean prisoners [65]: state it briefly, without graphic detail.
+- **The death penalty in the Oath** for refusing to sail [44]: compulsion as well as adventure.
+- **Slavery.** Colonial trade included slaves (e.g., the Black Sea), but no source for this was opened here. Do not assert specifics without sourcing (UNVERIFIED).
+- **Mercenaries** [84–88]: Greeks fought for pay in Egyptian wars against Kush; avoid glamorising.
+- **Modern politics.** Griko origins were tangled with 1920s nationalism [109]. Greek "ownership" claims to southern Italy or the Black Sea (Ukraine and Russia today: Olbia, Pantikapaion/Kerch in Crimea) need neutral modern country labels. **Map labelling of Crimea:** follow the publisher's style policy (UN: Ukraine).
+- **"Celtic princess"**: "princess" is a modern label; the museum also uses "Lady of Vix". Prefer "the Lady of Vix".
+- **Silphium "extinction"** is a popular claim (it is often said the Romans ate the last one); not verified here. Avoid it or source it.
+
+## 10. Open questions and UNVERIFIED items
+
+1. **Conflict with Ch. 6 (Pithekoussai date):** Ch. 6 claims 58–63 print "c. 775" (Buchner 1966). IACP no. 65 gives "c. 750 (750–740)" for the first Greek settlement. Recommendation for both chapters: "**by about 750 BCE** (some archaeologists say a little earlier)".
+2. **Conflict with Ch. 6 (Al Mina coordinates):** Ch. 6 used 36.08, 35.99 (Wikidata); Pleiades 658535 gives **36.06, 35.97**. Use Pleiades in both chapters.
+3. **Giglio wreck** discovery year (1961 vs 1985) and cargo list: UNVERIFIED in a scholarly source; the 2026 re-dating to 580–570 BCE was not opened.
+4. **Taking sacred fire from the mother city's hearth** [32]: low/UNVERIFIED. Ancient sources not opened.
+5. **Osborne's critique** ("Early Greek colonization? The nature of Greek settlement in the West", 1998) was known only through Momrak 2007 and Moscati Castelnuovo 2009; the chapter itself was not opened.
+6. **Tsetskhladze, *Greek Colonisation* (2006–08)** was known only via Hodos's BMCR review.
+7. **British Museum pages** (Naucratis project, coins, Arkesilas-type objects) were blocked (403). Naucratis rests on Johnston 2014 and IACP.
+8. **Jowett's death date (1893)** is from memory; the Wikidata lookup failed.
+9. **Vix "Attic black-figure cup"** [60]: the museum guide mentions "two Greek cups" without saying Attic black-figure.
+10. **Artemision deposit date:** Fischer-Bossert's third-quarter-of-the-7th-century date is known only from a search snippet.
+11. **Croesus attribution** of the lion-and-bull coins (Price 1984 not opened).
+12. **Aegina's first coins:** IACP 560–540 vs AIC 650–600.
+13. **Corinthian "colts" nickname** and coin weights and values [95–96]: UNVERIFIED.
+14. **Kouroi/Egyptian canon** (Diodorus 1.98) [99]: not opened.
+15. **Temple sizes** are from Baedeker 1912 (approximate feet). Check against Mertens 2006 or site authority pages before printing exact metres. Temple E's re-erection date is UNVERIFIED.
+16. **Livy 31.7.11 "maior Graecia"** is from IACP's citation, not opened directly.
+17. **Images**: entries marked "check" need their licence confirmed on the file page. Commons API access was rate-limited in this session; the HTML pages worked for the entries marked as read.
+18. **Pliny's 90 Milesian colonies**: the count of c. 37 in IACP is my tally (medium).
+19. **Plato's simile and colonisation:** the book should present the borrowing as its own (see claim 5).
+20. **Abu Simbel** distance "about 1,200 km up the Nile" [88] is approximate (from the delta); measure on the map before printing.
+
+## 11. Bibliography (sources opened in this session)
+
+**Primary texts (printed editions checked as scans or transcriptions)**
+1. Plato, *Phaedo*, trans. H. N. Fowler, Loeb *Plato I* (1914): archive.org `30081001351083`, `plato01plat`.
+2. Plato, *Dialogues*, trans. B. Jowett, 3rd edn (Oxford 1892), vol. II: archive.org `b24750189_0002`; Project Gutenberg #1658.
+3. Herodotus, trans. A. D. Godley, Loeb, vol. I (1920): archive.org `in.ernet.dli.2015.30896`, `herodotus01hero`.
+4. Herodotus, trans. Godley, vol. II (1921): archive.org `herodotuswitheng02herouoft`.
+5. Herodotus, trans. Godley, vol. III (1922 imprint): archive.org `herodotuswitheng03herouoft`.
+6. Thucydides, trans. R. Crawley (1874): Project Gutenberg #7142.
+7. Homer, *Odyssey*, trans. A. T. Murray, Loeb (1919): archive.org `odysseymurray01homeuoft`.
+8. Justin, *Epitome*, trans. J. S. Watson (Bohn 1853): archive.org `justincorneliusn00watsuoft`.
+9. Pliny, *Natural History*, trans. J. Bostock & H. T. Riley (Bohn 1855), vol. I: archive.org `naturalhistoryof01plinuoft`.
+10. E. L. Hicks & G. F. Hill, *A Manual of Greek Historical Inscriptions*, new ed. (Oxford 1901), no. 3: archive.org `manualofgreekhis00hickuoft`.
+11. IGCyr 011000 (Oath of the Founders), ed. C. Dobias-Lalou, *Inscriptions of Greek Cyrenaica*, Univ. of Bologna, https://igcyr.unibo.it/igcyr011000 (EpiDoc XML; CC BY-NC 4.0).
+12. S. Struffolino, "Iscrizione dei mercenari greci ad Abu Simbel", *Axon* 2.1 (2018) 7–18 (CC BY 4.0), AIR Unimi PDF.
+
+**Reference works and scholarship**
+13. M. H. Hansen & T. H. Nielsen (eds), *An Inventory of Archaic and Classical Poleis* (Oxford 2004), full PDF (introductions; entries nos. 1, 9, 17, 36, 44, 65, 66, 227, 358, 361, 1023, 1025, 1026, 1028 and others listed in 3B).
+14. F. G. Naerebout, review of IACP, BMCR 2005.02.29.
+15. T. Hodos, review of Tsetskhladze, *Greek Colonisation*, BMCR 2007.08.38.
+16. K. Momrak, *Electronic Antiquity* (2007) (colonisation debate).
+17. L. Moscati Castelnuovo, *Rivista Storica dell'Antichità* (2009) (Delphi and colonisation; Malkin vs Osborne).
+18. C. A. Faraone, "Molten wax, spilt wine and mutilated animals", *JHS* 113 (1993) 60–80 (Cambridge Core first page and notes).
+19. P. Jacobsthal, "The date of the Ephesian foundation-deposit", *JHS* 71 (1951) 85–95 (Cambridge Core abstract page).
+20. A. Johnston, "The Naukratis Project", *Archaeology International* 17 (2014), doi 10.5334/ai.1706 (CC BY 3.0).
+21. P. Pomey & G. Boetto, "Ancient Mediterranean sewn-boat traditions", *IJNA* 48.1 (2019) 5–51, HAL halshs-02059329.
+22. French Ministry of Culture, "Lequin 1 (Porquerolles, Var)", archeologie.culture.gouv.fr.
+23. Archaeological Exploration of Sardis, *Lydia and the Ancient World* online catalogue nos. 19 and 28.1–2.
+24. Musée du Pays Châtillonnais, English visitor guide (Vix) PDF.
+25. Cambridge "Greek Colonization" project page; Britannica "prytaneum" (search-level only).
+26. V. Stalfieri, "The Italiot Greek enclaves", PRIN 2017 report (supplement to Guardiano et al., *Languages* 7, 2022, 255).
+27. Legge 15 dicembre 1999, n. 482, text PDF (istitutoladino.opencontent.it).
+28. K. Baedeker, *Southern Italy and Sicily*, 16th ed. (Leipzig 1912): archive.org `southernitalysi00karl`.
+29. abc.se (hobbyist wreck list; low confidence).
+30. Pleiades places dump (pleiades-places-latest.csv.gz, 11 Dec 2026).
+31. Wikidata (translator death dates only: Fowler, Crawley, Godley, Riley, Watson, Murray).
+32. Wikimedia Commons file pages: Vix krater (20120817), Arkesilas cup (01), Temple of Hera Paestum East view, Paestum temple neptune, Tempio della Concordia AG, Sicily Selinunte Temple E, Chian chalice BM 1888,0601.513, Lydia electrum trite BM 1866,1201.3671; Commons search pages for further titles.
+33. Cleveland Museum of Art Open Access API and Art Institute of Chicago API (object records listed in section 7).
+34. Ch. 6 dossier, `research/06-bards-and-alphabet.md` (cross-checks).
