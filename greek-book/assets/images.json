@@ -698,6 +698,88 @@
       4000
     ]
   },
+  "c04-war-oxhide-ingot": {
+    "file": "assets/img/c04-war-oxhide-ingot.jpg",
+    "title": "Copper oxhide ingot from the Uluburun wreck, c. 1300 BCE, Bodrum Museum",
+    "author": "Zunkir",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Uluburun_copper_ingot_oxhide_shaped.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Uluburun_copper_ingot_oxhide_shaped.jpg/3840px-Uluburun_copper_ingot_oxhide_shaped.jpg",
+    "width": 2600,
+    "height": 1483,
+    "note": "",
+    "ref": "File:Uluburun copper ingot oxhide shaped.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5564,
+      3173
+    ]
+  },
+  "c04-war-tiepolo-horse": {
+    "file": "assets/img/c04-war-tiepolo-horse.jpg",
+    "title": "G. D. Tiepolo, The Procession of the Trojan Horse into Troy, c. 1760, National Gallery, London",
+    "author": "Giovanni Domenico Tiepolo",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg/3840px-Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg",
+    "width": 2600,
+    "height": 1515,
+    "note": "",
+    "ref": "File:Giovanni Domenico Tiepolo - The Procession of the Trojan Horse in Troy - WGA22382.jpg",
+    "credit": "Web Gallery of Art: Image Info about artwork wga QS:P11807,\"t/tiepolo/giandome/1/trojan_ho\"",
+    "sourceSize": [
+      7101,
+      4138
+    ]
+  },
+  "c04-war-treaty-tablet": {
+    "file": "assets/img/c04-war-treaty-tablet.jpg",
+    "title": "Egyptian–Hittite peace treaty (1259 BCE), Akkadian tablet from Hattusa, Istanbul",
+    "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kadesh_Treaty,_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y,_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient,_Istanbul,_Turkey.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kadesh_Treaty%2C_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y%2C_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient%2C_Istanbul%2C_Turkey.jpg/1920px-Kadesh_Treaty%2C_written_in_Akkadian._1269_BCE._From_Bo%C4%9Fazk%C3%B6y%2C_Turkey._Clay_tablet._Museum_of_the_Ancient_Orient%2C_Istanbul%2C_Turkey.jpg",
+    "width": 1440,
+    "height": 1208,
+    "note": "",
+    "ref": "File:Kadesh Treaty, written in Akkadian. 1269 BCE. From Boğazköy, Turkey. Clay tablet. Museum of the Ancient Orient, Istanbul, Turkey.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.03,
+      0.05,
+      0.75,
+      0.42
+    ],
+    "sourceSize": [
+      4016,
+      6016
+    ]
+  },
+  "c04-war-uluburun-replica": {
+    "file": "assets/img/c04-war-uluburun-replica.jpg",
+    "title": "Full-size replica of the Uluburun ship, Bodrum Museum of Underwater Archaeology",
+    "author": "Georges Jansoone (Jojan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkey.Bodrum091.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Turkey.Bodrum091.jpg",
+    "width": 1280,
+    "height": 960,
+    "note": "",
+    "ref": "File:Turkey.Bodrum091.jpg",
+    "credit": "Self-photographed",
+    "sourceSize": [
+      1280,
+      960
+    ]
+  },
   "c05-hattusa-lion-gate": {
     "file": "assets/img/c05-hattusa-lion-gate.jpg",
     "title": "The Lion Gate of Hattusa, Hittite capital, Boğazkale, Turkey",
