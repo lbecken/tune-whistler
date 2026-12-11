@@ -8,7 +8,10 @@
     .tr1 .key b { color: var(--ink); }
     .tr1 .story { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: 1fr 1fr; column-gap: 4mm; row-gap: 4mm; min-height: 0; }
     .tr1 .story > li { display: flex; flex-direction: column; gap: 1.3mm; min-height: 0; font: 400 7.8pt/10.3pt var(--f-sans); color: var(--ink); border-top: .6mm solid var(--accent); padding-top: 2mm; }
-    .tr1 .story > li.plain { background: var(--paper-deep); padding: 2.4mm 2.6mm 2.6mm; }
+    .tr1 .story > li.plain { background: var(--paper-deep); padding: 2.4mm 2.6mm 2.6mm; position: relative; overflow: hidden; gap: 2.2mm; }
+    .tr1 .story > li.plain::after { content: attr(data-n); position: absolute; right: 1.5mm; bottom: 4mm; font: 600 64pt/1 var(--f-display); color: var(--accent); opacity: .13; pointer-events: none; }
+    .tr1 .story > li.plain > p:not(.src):not(.obj) { font: 400 10pt/13.6pt var(--f-serif); position: relative; z-index: 1; }
+    .tr1 .story > li.plain > p.small { font: 400 7.8pt/10.3pt var(--f-sans) !important; color: var(--ink-soft); }
     .tr1 .story > li > img { width: 100%; height: 41mm; object-fit: cover; object-position: var(--pos, 50% 50%); display: block; margin-bottom: .6mm; }
     .tr1 .story h4 { font: 600 12.5pt/13pt var(--f-display); margin: 0; display: flex; align-items: baseline; gap: 1.6mm; }
     .tr1 .story h4 .n { font: 700 7.4pt/1 var(--f-sans); color: var(--paper); background: var(--accent); border-radius: 50%; width: 4.2mm; height: 4.2mm; display: inline-flex; align-items: center; justify-content: center; flex: none; transform: translateY(-.4mm); }
@@ -27,12 +30,12 @@
   <header class="chapter-head" style="grid-column: c1 / c8e; grid-row: r1 / r4e; align-self: start">
     <div class="kicker">Chapter 4 · Troy</div>
     <h1>The War Behind the Song</h1>
-    <p class="standfirst">No ancient poem tells the whole Trojan War. The <i>Iliad</i> covers a few weeks; most of the rest survives only in <b>later summaries of lost poems</b>. The Greeks treated it as history, and in the 1860s men began digging for Troy.</p>
+    <p class="standfirst">No ancient poem tells the whole Trojan War. The <i>Iliad</i> covers a few weeks; the rest survives mostly in <b>later summaries of lost poems</b>. In the 1860s, men went digging for Troy.</p>
   </header>
 
   <aside class="box epic" style="grid-column: c9 / c12e; grid-row: r1 / r4e; align-self: start">
     <h3>Where EPIC begins</h3>
-    <p><i>The Troy Saga</i> opens with <span class="song">The Horse and the Infant</span>, as the Horse plan succeeds and Troy falls: steps 6 and 7 below. The rest it leaves to Homer. <span class="xref" data-chapter="7">Chapter 7</span></p>
+    <p><i>The Troy Saga</i> opens with <span class="song">The Horse and the Infant</span>, as the Horse plan succeeds and Troy falls: steps 6 and 7 below. <span class="xref" data-chapter="7">Chapter 7</span></p>
   </aside>
 
   <ol class="story" style="grid-column: c1 / c12e; grid-row: r4 / r12e; margin-top: 9mm">
@@ -43,12 +46,12 @@
       <p class="obj"><b>Paris on his rock,</b> box, Athens, c. 465–460 BCE. The Met.</p>
       <p class="src">Cypria (lost)</p>
     </li>
-    <li class="plain">
+    <li class="plain" data-n="2">
       <h4><span class="n">2</span>Helen</h4>
       <p>Paris visits Menelaus, king of Sparta. While his host is away, Paris sails off by night with Helen and “very great treasures”. Herodotus believed she spent the war in Egypt.</p>
       <p class="src">Cypria; Herodotus</p>
     </li>
-    <li class="plain">
+    <li class="plain" data-n="3">
       <h4><span class="n">3</span>The thousand ships</h4>
       <p>Homer’s Catalogue of Ships lists 1,186 ships in 29 contingents. “A thousand” is an old round number: Aeschylus calls the fleet “thousand-ship”.</p>
       <p class="src">Iliad, book 2</p>
@@ -67,10 +70,10 @@
       <p class="obj"><b>Priam at Achilles’ door,</b> cup, c. 480 BCE. British Museum.</p>
       <p class="src">Iliad; Aethiopis (lost)</p>
     </li>
-    <li class="plain">
+    <li class="plain" data-n="6">
       <h4><span class="n">6</span>The Horse</h4>
       <p>“Epeius, by Athena’s instruction, builds the wooden horse.” The best Greeks hide inside; the Trojans break their own wall to drag it in.</p>
-      <p>The <i>Iliad</i> never mentions it; the <i>Odyssey</i> recalls it three times.</p>
+      <p class="small">The <i>Iliad</i> never mentions it; the <i>Odyssey</i> recalls it three times.</p>
       <p class="src">Little Iliad (lost); Odyssey</p>
     </li>
     <li>
@@ -80,7 +83,7 @@
       <p class="obj"><b>Menelaus reclaims Helen,</b> jar, c. 540 BCE. The Met.</p>
       <p class="src">Sack of Ilium (lost)</p>
     </li>
-    <li class="plain">
+    <li class="plain" data-n="8">
       <h4><span class="n">8</span>The returns</h4>
       <p>A Greek drags the princess Cassandra from Athena’s statue, and the goddess plans to wreck the fleet. The <i>Odyssey</i> tells one hero’s voyage home. <span class="xref" data-chapter="8">Chapter 8</span></p>
       <p class="src">Returns (lost); Odyssey</p>
@@ -100,20 +103,19 @@
 
   <figure class="fig" style="grid-column: c13 / c17e; grid-row: r3 / r8e">
     <img data-img="c04-story-sophia" style="--pos: 50% 40%" alt="Studio photograph of a young woman wearing a gold headdress with long hanging chains and many strands of gold beads">
-    <figcaption><b>Dressed in “Priam’s Treasure”.</b> Sophia Schliemann wears its gold, c. 1873. The gold is now in Moscow’s Pushkin Museum; the silver and pottery are still in Berlin.</figcaption>
+    <figcaption><b>Dressed in “Priam’s Treasure”.</b> Sophia Schliemann wears its gold, c. 1873. The gold is now in Moscow’s Pushkin Museum.</figcaption>
   </figure>
 
   <div class="text cols-2 dropcap" style="grid-column: c18 / c24e; grid-row: r3 / r8e">
     <p>Heinrich Schliemann dug at Hisarlik on and off from 1870 until his death in 1890. On 31 May 1873 he found a hoard of gold, silver and bronze and named it “Priam’s Treasure”. It dates from about 2400–2300 BCE, a thousand years and more before any possible Trojan War. He smuggled it out of the Ottoman Empire, breaking his permit.</p>
     <h3>After Schliemann</h3>
-    <p>Wilhelm Dörpfeld (1893–94) found that Troy VI had great walls and Mycenaean pottery. Carl Blegen of Cincinnati (1932–38) argued for Troy VIIa. Manfred Korfmann led digs from 1988 to 2005, and Rüstem Aslan since 2013. Which city was Homer’s Troy? The next pages dig in.</p>
+    <p>Wilhelm Dörpfeld (1893–94) found that Troy VI had great walls and Mycenaean pottery. Carl Blegen (1932–38) argued for Troy VIIa. Manfred Korfmann (1988–2005) and Rüstem Aslan (since 2013) followed. Which city was Homer’s? Read on.</p>
   </div>
 
   <div class="stack tight" style="grid-column: c13 / c24e; grid-row: r9 / r10e">
     <h3 class="subhead">The treasure’s travels</h3>
     <ol class="timeline">
       <li class="key"><time>1881</time><div><b>Berlin</b>Schliemann gives it to the city’s museums.</div></li>
-      <li><time>1941</time><div><b>Hidden</b>In a bank vault, then a flak tower.</div></li>
       <li class="key"><time>1945</time><div><b>Moscow</b>The Red Army takes it as war booty.</div></li>
       <li><time>1993</time><div><b>Revealed</b>Boris Yeltsin says it is in Moscow.</div></li>
       <li><time>1994</time><div><b>Seen</b>Foreign experts may examine it.</div></li>

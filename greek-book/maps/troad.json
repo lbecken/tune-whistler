@@ -23,11 +23,11 @@
   },
   "legend": {
     "position": [
-      72,
+      66,
       50
     ],
     "title": null,
-    "width": 34,
+    "width": 41,
     "items": [
       {
         "symbol": "ring",
