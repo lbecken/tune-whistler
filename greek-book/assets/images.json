@@ -20,22 +20,21 @@
   },
   "c01-land-barley-ears": {
     "file": "assets/img/c01-land-barley-ears.jpg",
-    "title": "Ears of four-row barley",
-    "author": "Lucash",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg",
+    "title": "Ripe ears of barley",
+    "author": "Philip Halling",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barley_ears_-_geograph.org.uk_-_7518422.jpg",
     "origin": "commons",
-    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Barley_in_Slovenia.jpg",
-    "width": 1374,
-    "height": 1996,
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Barley_ears_-_geograph.org.uk_-_7518422.jpg",
+    "width": 1600,
+    "height": 1069,
     "note": "",
-    "ref": "File:Barley in Slovenia.jpg",
-    "credit": "Own work",
-    "assessment": "QI",
+    "ref": "File:Barley ears - geograph.org.uk - 7518422.jpg",
+    "credit": "Geograph Britain and Ireland",
     "sourceSize": [
-      1374,
-      1996
+      1600,
+      1069
     ]
   },
   "c01-land-grapes-crete": {
