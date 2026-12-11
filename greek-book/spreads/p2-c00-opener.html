@@ -1,32 +1,55 @@
-<section class="spread opener" data-part="2" data-title="Songs and Gods" data-from="-1100" data-to="-700" data-furniture="none">
+<section class="spread opener p2-opener" data-part="2" data-title="Songs and Gods" data-from="-1100" data-to="-700" data-furniture="none">
+
+  <style>
+    /* scoped to the Part II opener; same structure as the Part I opener */
+    .p2-opener { --accent-light: color-mix(in srgb, var(--accent) 36%, #fff); }
+    .p2-opener .part-num { font-size: 175pt; }
+    .p2-opener .part-title { font-size: 58pt; white-space: nowrap; }
+    .p2-opener .col { display: flex; flex-direction: column; gap: 4.5mm; }
+    .p2-opener .col .part-label { margin-bottom: -1.5mm; }
+    .p2-opener .col .strip { margin-top: auto; }
+    .p2-opener .in-part { display: grid; grid-template-columns: 6mm 50mm 1fr; column-gap: 3mm; row-gap: 2.6mm;
+      padding-top: 3.2mm; border-top: .35mm solid rgba(245,239,226,.55); align-items: baseline; }
+    .p2-opener .in-part h4 { grid-column: 1 / -1; font: 700 7pt/1.3 var(--f-sans); letter-spacing: .18em;
+      text-transform: uppercase; color: var(--paper); margin-bottom: .6mm; }
+    .p2-opener .in-part .n { font: 600 italic 13pt/1 var(--f-display); color: var(--accent-light); }
+    .p2-opener .in-part .t { font: 600 10.5pt/1.2 var(--f-display); color: var(--paper); }
+    .p2-opener .in-part .d { font: 400 7.8pt/10.4pt var(--f-sans); color: rgba(245,239,226,.86); }
+  </style>
 
   <!-- the painting fills the right page and bleeds across the gutter -->
   <figure class="hero fade-left z-back" style="grid-column: c9 / bleed-r; grid-row: bleed-t / bleed-b; --pos: 38% 50%">
-    <img data-img="demo-sirens-draper">
-    <figcaption><b>Ulysses and the Sirens</b> by Herbert James Draper, 1909. Odysseus has himself tied to the mast so that he can hear the Sirens' song and live.</figcaption>
+    <img data-img="demo-sirens-draper" alt="Odysseus tied to the mast of his ship as fish-tailed Sirens climb over the side">
+    <figcaption><b>Ulysses and the Sirens</b> by Herbert James Draper, 1909, Ferens Art Gallery, Hull. A modern painter’s vision: Homer never says what the Sirens look like, and Greek art shows them as bird-women, not mermaids.</figcaption>
   </figure>
 
-  <div class="stack tight" style="grid-column: c1 / c9e; grid-row: r1 / r5e">
+  <div class="col" style="grid-column: c1 / c9e; grid-row: r1 / r12e">
     <div class="part-label">Part</div>
     <div class="part-num">II</div>
-  </div>
-
-  <div class="stack" style="grid-column: c1 / c9e; grid-row: r5 / r7e; justify-content: flex-end">
     <h1 class="part-title">Songs and Gods</h1>
     <div class="part-dates">c. 1100 – 700 BCE</div>
-  </div>
 
-  <div class="scene" style="grid-column: c1 / c8e; grid-row: r8 / r10e">
-    <p>Around 1200 BCE the palaces of Mycenaean Greece burned, and with them went writing, long-distance trade and the scribes who kept the palace accounts. For four centuries Greece was poorer, smaller and quieter. But it was not silent.</p>
-    <p>In the halls of local chiefs, singers performed stories about a lost age of heroes: the war at Troy, the rage of Achilles, the long voyage home of Odysseus. Every performance was new, built from stock phrases the bards carried in their heads. Then, in the 700s BCE, Greeks borrowed an alphabet from Phoenician traders, and someone began to write the songs down.</p>
-  </div>
+    <div class="scene" style="max-width: 136mm">
+      <p>Imagine Pithekoussai, an island town off the coast of Italy, around 730 BCE. Greeks from Euboea live here beside Phoenician and Italian neighbors. In a workshop, iron ore shipped from Elba is smelted. Tonight there is a feast. Wine waits in a big painted mixing bowl from Euboea. A singer takes his seat with his lyre, as singers do in Homer’s poems. He has not learned his song by heart: he builds it as he goes, line after line, from phrases every singer knows. Someone passes round a little clay cup with new letters scratched on it, running right to left: “Nestor’s cup, good to drink from…”</p>
+    </div>
 
-  <div class="strip" style="grid-column: c1 / c12e; grid-row: r11 / r12e; --n: 4">
-    <h4>Meanwhile, elsewhere in the world</h4>
-    <div><time>c. 1046 BCE</time><b>China</b>The Zhou overthrow the Shang dynasty, claiming the Mandate of Heaven.</div>
-    <div><time>c. 900 BCE</time><b>Mexico</b>The Olmec build La Venta, with its earthen pyramid and colossal stone heads.</div>
-    <div><time>814 BCE</time><b>North Africa</b>Phoenicians from Tyre found Carthage, by tradition in this year.</div>
-    <div><time>753 BCE</time><b>Italy</b>The legendary founding of Rome, then a cluster of hilltop villages.</div>
+    <div class="in-part">
+      <h4>In this part</h4>
+      <span class="n">6</span><span class="t">Out of the Dark: Bards and the Alphabet</span><span class="d">A 50-meter building at Lefkandi, singers who composed as they sang, and the Greeks’ new letters for vowels.</span>
+      <span class="n">7</span><span class="t">The Iliad: The Rage of Achilles</span><span class="d">About fifty days in the tenth year of the war, from Achilles’ anger to Hector’s funeral.</span>
+      <span class="n">8</span><span class="t">The Odyssey: The Long Way Home</span><span class="d">Seven years with Calypso, 108 suitors in his house, and home in the twentieth year.</span>
+      <span class="n">9</span><span class="t">From Chaos to Olympus</span><span class="d">Where did the world and its gods come from, as the Greeks told it?</span>
+      <span class="n">10</span><span class="t">Heroes and Monsters</span><span class="d">What made someone a hero, and what were monsters for?</span>
+      <span class="n">11</span><span class="t">The Underworld</span><span class="d">What did the Greeks expect to find after death?</span>
+      <span class="n">12</span><span class="t">Living with the Gods</span><span class="d">How did ordinary Greeks deal with their gods, and did they really believe in them?</span>
+    </div>
+
+    <div class="strip" style="--n: 3">
+      <h4>Meanwhile, elsewhere in the world</h4>
+      <div><time>1046–771 BCE</time><b>China</b>The Western Zhou dynasty rules.</div>
+      <div><time>814/813 BCE</time><b>North Africa</b>Tyrians found Carthage, by tradition in this year.</div>
+      <div><time>701 BCE</time><b>Assyria and Judah</b>Sennacherib attacks Lachish and threatens Jerusalem.</div>
+    </div>
   </div>
 
 </section>

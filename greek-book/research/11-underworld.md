@@ -530,3 +530,68 @@ Kerameikos (Athens) → Daphni → shrine of Aphrodite (Haidari) → the Rheitoi
 19. **Lucian on the obol.** "…how much better it would be for the departed one if the fare were not forthcoming,—because then the ferryman would decline to take him, and he would be sent back into the living world." — Lucian, *Of Mourning* 10, tr. H. W. and F. G. Fowler (1905).
 20. **Hades' only temple.** "The reason why they are wont to open it only once each year is, I suppose, because men too go down only once to Hades." — Pausanias 6.25.3, Jones 1918.
 
+---
+
+## CONNECTIONS
+
+**EPIC: The Musical / the Odyssey (real links only)**
+- EPIC's Underworld Saga (The Underworld; No Longer You; Monster; 26 Apr 2024) is based on Odyssey 11 (00-epic B5). The Homeric order of the dead, Tiresias' conditional warning, and Achilles' "hireling" line are given in claims 110, 124–126. EPIC's Tiresias delivers a different message (00-epic claim 63).
+- Elpenor's request for burial (Od. 11.51–83) is a direct case of the Greek fear for the unburied (claim 112).
+- Book 24's second Underworld scene (Hermes leading the suitors' souls, claim 9) has no EPIC counterpart (00-epic popular error 15).
+- Persephone appears in Odyssey 11 as the queen who sends the heroines and might send the Gorgon's head (11.225–227, 11.633–635).
+
+**Cross-references in PLAN.md**
+- Ch. 8 (Odyssey): the Nekyia in the voyage; Lake Avernus as a candidate site (08-odyssey map table).
+- Ch. 9 (From Chaos to Olympus): Hesiod's Tartarus and the Titans; the three-way lot (Il. 15.187–193); Styx's oath.
+- Ch. 10 (Heroes and Monsters): Heracles and Cerberus (Apollodorus 2.5.12), Theseus and Pirithous in Hades.
+- Ch. 12 (Living with the Gods): Eleusis as a sanctuary; curse tablets and necromancy; festivals (Anthesteria).
+- Ch. 18 (Sappho's Lyre / Pindar): Pindar's *Olympian* 2 Isles of the Blessed (UNVERIFIED here).
+- Ch. 19 (First Scientists): Pythagoras and reincarnation (Hdt. 2.123 says Greeks borrowed the doctrine of transmigration from Egypt, "I know their names, but do not record them" — Godley facts).
+- Ch. 23 (Salamis): the ghostly Eleusinian procession of 480 BCE (Hdt. 8.65).
+- Ch. 28 (Theatre): Aristophanes' *Frogs* (405 BCE) — Dionysus' trip to Hades, Charon, the chorus of initiates; Euripides' *Alcestis* (438 BCE); Sophocles' *Antigone* (burial).
+- Ch. 29 (A Day in Athens) / 30 (The Other Greeks): funerals, the role of women in mourning, Solon's limits.
+- Ch. 33 (Peloponnesian War): the profanation of the Mysteries and Alcibiades' recall in 415 BCE (Plut. Alc. 19–22; Andocides 1).
+- Ch. 34 (Socrates, Plato, Aristotle): Apology 40c–41c, Phaedo, Gorgias, Myth of Er.
+
+**Meanwhile, elsewhere in the world** (dates only from sources opened this session where possible)
+- c. 600 BCE, when the Hymn to Demeter was composed: Periander rules Corinth and consults the oracle of the dead on the Acheron (Hdt. 5.92η). Further "meanwhile" items (Egyptian Book of the Dead, Mesopotamian *Descent of Ishtar*, Chinese "Yellow Springs") are worth a box but were **not researched this session** — UNVERIFIED.
+- 392 CE, when Eleusis closed (efada.gr): the Roman Empire is officially Christian under Theodosius I.
+
+---
+
+## SENSITIVE TOPICS
+
+1. **Death and grief for a teenage reader.** Many readers will have lost someone. The evidence supports a calm, humane tone: Greek sources themselves are full of grief and comfort — Odysseus weeping for his mother (Od. 11.204–214), Plutarch's letter to his wife after their two-year-old daughter died (claim 121), the child on the Met lekythos waving to his mother (claim 115). Avoid gore and jokes about the dead person; humour belongs with Lucian's satire and Aristophanes' comedy, which mocked beliefs, not mourners. Keep the "what really happens after death?" question open: ancient Greeks disagreed among themselves (Homer's gloom, the initiates' hope, Socrates' "sleep or journey", Apology 40c–41c).
+2. **The abduction of Persephone.** The Hymn is clear that she was taken by force and against her will, with Zeus's consent and without her mother's (claims 72, 78). Tell it honestly and soberly: use "seized", "carried off", "abducted", not "fell in love" or "eloped". Don't sexualise; the Hymn itself does not describe the marriage. Note the Hymn's later twist (Persephone becomes a powerful queen, claim 77) without implying that this excuses the abduction. The word "rape" in titles such as "The Rape of Proserpina" (Bernini) means "abduction" (Latin *rapere*, to seize) — explain this if those artworks are used.
+3. **Abducted girl and enslaved women in the Hymn's frame story.** Demeter's disguise story is that pirates kidnapped her to sell her (Hymn 122–132) — a real ancient danger; mention plainly if used.
+4. **Necrophilia in Herodotus' Melissa story.** Hdt. 5.92η says Periander had "intercourse with the dead body" of his wife. **Leave this detail out** for this age group; the "cold and naked" ghost is enough.
+5. **Infants and children in the Underworld.** Virgil's crying infants (Aen. 6.426–429) and the lekythos of the dead boy are moving but sad; caption gently.
+6. **Suicide.** Virgil places suicides near the entrance (Aen. 6, after the infants; not quoted). Ajax's story (Od. 11.543–567; his death over the arms of Achilles) involves suicide in later tradition. If mentioned, follow safe-messaging guidance (no method, no romanticising).
+7. **Human remains.** Gold tablets were found with skeletons (near the hand or skull). Photos of the tablets are fine; avoid grave photos with bones.
+8. **Religious sensitivity.** Hades is not Satan; Tartarus is not the Christian Hell; Elysium is not Heaven. Draw comparisons carefully and avoid ranking religions. The closure of Eleusis by a Christian emperor (392 CE) should be stated factually.
+9. **Drugs.** The "psychedelic kykeon" theory is speculation; do not present it as fact (claim 96).
+
+---
+
+## OPEN QUESTIONS AND UNVERIFIED ITEMS
+
+- Pindar, *Olympian* 2.56–80 (Isles of the Blessed) and *Pythian* 2.21–48 (Ixion): not opened; need a PD translation (Sandys, Loeb 1915) or Perseus.
+- Pindar fr. 137 and Sophocles fr. 837 (the "blessed are those who have seen these rites" sayings), Aristotle fr. 15 (initiates "experience" rather than "learn"), Clement's *Protrepticus* 2.21.2 (the kykeon formula): not opened.
+- Danaids as the water-carriers: earliest source not established.
+- Date of the lost *Minyas* epic: not established.
+- Earliest Charon in art: Beazley/CARC search results suggest c. 500–450 BCE white-ground lekythoi; Oakley 2004 not opened.
+- Charon's obol statistics (Stevens 1991): only via a CAMWS abstract and Wikipedia; the 17% figure at Apollonia Pontica is Wikipedia-only.
+- Petelia tablet BM registration number (1843,0724.3 per Wikipedia) and BM page: British Museum site refused access (HTTP 403).
+- The Met essay "Death, Burial, and the Afterlife in Ancient Greece" and the Met lekythos pages: HTTP 429; object data obtained from the Met Open Access API only.
+- Who could be initiated: slaves (from Eleusinian accounts) — not verified.
+- Destruction of Eleusis by Alaric (395/396 CE) — not verified.
+- Telesterion capacity ("about 5,000" or more) — not verified.
+- Earliest name "Eurydice" in Greek literature; Ibycus fr. 306 on Orpheus; the Orpheus label on the Sicyonian metope — not verified.
+- Elis and Pelinna coordinates; Hermione chasm (Paus. 2.35.10); real Styx waterfall (Paus. 8.17.6–18.6) — not opened.
+- 2023 study defending the Nekromanteion identification (*Arys*) — seen in search results only.
+- The season debate (summer vs winter) — Burkert 1985 p. 160 not opened; only Wikipedia's summary.
+- "Tantalise" and "sop to Cerberus" etymologies — not checked.
+- Hesiod's *Shield* 226–227 (Perseus wearing the cap of Hades) — not opened.
+- Iliad 8.368 ("hound of Hades") — not opened.
+- Plato *Gorgias* 497c (Lesser before Greater Mysteries) — not opened.
+

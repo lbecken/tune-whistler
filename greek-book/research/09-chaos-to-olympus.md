@@ -673,7 +673,7 @@ Theoi is a specialist compendium (rank 1–2 per README), but its sacred-animal 
 162. [FIXED] **Linear B:** ✗ (Palaima) — high.
      - **In Homer: she does not exist as a goddess.** ἱστίη appears only as the common word "hearth", in Odysseus' oath "by the hearth of noble Odysseus" (Od. 14.158–159; 17.155–156; 19.303–304; 20.230–231, Greek checked). — high.
      - She often drops out of the Twelve in favour of Dionysus (no ancient source opened that says she "gave up her seat"). **The "Hestia gave her throne to Dionysus" story is a modern invention or embellishment: UNVERIFIED**, and do not print it as ancient.
-     - **Verifier [FIXED]:** Od. 14.158–159, 17.155–156, 19.303–304, 20.230–231 Greek checked (ἱστίη as 'hearth'). **Origin of the 'Hestia gave her seat to Dionysus' story found:** Robert Graves, *The Greek Myths* (1955), §27.k: 'The self-effacing goddess Hestia resigned her seat at the high table in his favour'; and §27 n. 5: Dionysus 'ousted Hestia from her position as one of the Twelve Olympians at the close of the fifth century BC'. No ancient source; Graves' book is notorious for unsourced reconstructions. Print it only as 'a modern story, invented by the poet Robert Graves'.
+     - **Verifier [FIXED]:** Od. 14.158–159, 17.155–156, 19.303–304, 20.230–231 Greek checked (ἱστίη as 'hearth'). **Origin of the 'Hestia gave her seat to Dionysus' story found:** Robert Graves, *The Greek Myths* (1955), §27.k: 'The self-effacing goddess Hestia resigned her seat at the high table in his favour'; and §27 n. 5: Dionysus 'ousted Hestia from her position as one of the Twelve Olympians at the close of the fifth century BC'. No ancient source; Graves' book is notorious for unsourced reconstructions. Print it only as 'a modern story: the earliest version found is in the poet Robert Graves' *The Greek Myths* (1955)'.
 
 #### Hades — ᾍδης / Ἀΐδης (Hā́idēs / Aḯdēs), also Aidoneus, Plouton — Roman Pluto, Dis
 163. [HEDGE] **Domains:** ruler of the underworld and the dead; wealth beneath the earth (as Plouton, "the Wealthy"). **Attributes:** sceptre (bird-tipped), helmet of invisibility (Apd. 1.2.1); cornucopia as Plouton. **Plants:** asphodel, mint, white poplar (theoi). — theoi HaidesGod — medium.
@@ -931,13 +931,14 @@ Format: PARENT(S) → CHILD(REN) — source — note. "H" = Hesiod's Theogony; "
 | Hattusa | Kumarbi tablets | 40.02, 34.62 | **[FIXED]** 40.01, 34.62 (Pleiades 283602441) |
 
 **Diagrams worth drawing.**
-1. **Family tree** (data in 4A), with Homer-vs-Hesiod "switches" marked in a different colour (4B).
-2. **Vertical cosmos cross-section** (Th. 720–725; Il. 8.13–16): heaven, then 9 days of falling to earth, then 9 days to Tartarus, with bronze gates and Hundred-Handers on guard. Homer's version: Tartarus is "as far beneath Hades as heaven is above earth".
-3. **Succession comic strip:** Ouranos → Kronos → Zeus, with the Kumarbi line underneath (Anu → Kumarbi → Storm-god) to show the parallel (Rutherford; van Dongen).
-4. **The five races** as a descending staircase of metals (W&D 109–201), with Ovid's four ages beside it.
-5. **The world by lot:** three-part disc (sky, sea, underworld), with earth and Olympus shared (Il. 15.187–193).
-6. **Gallery grid** of 12 + Hades + Persephone, with a "Linear B ✓/?/✗" badge for each (3B).
-7. **Mekone diagram:** two piles, meat in the ox stomach vs bones in shiny fat (Th. 538–541).
+1. [OK] **Family tree** (data in 4A; use the verifier-corrected lines), with Homer-vs-Hesiod "switches" marked in a different colour (4B).
+2. [HEDGE] **Vertical cosmos cross-section** (Th. 720–725; Il. 8.13–16): heaven, then 9 days of falling to earth, then 9 days to Tartarus, with bronze gates and Hundred-Handers on guard. Homer's version: Tartarus is "as far beneath Hades as heaven is above earth".
+   - *Verifier [HEDGE]:* Greek checked. Hesiod: a bronze anvil would fall nine nights and days and reach earth **on the tenth**, and the same again to Tartarus (722–725); bronze doors set by Poseidon (732–733); Gyes, Cottus and Obriareus live there as 'trusty warders of Zeus' (734–735). Homer (Il. 8.15–16) gives Tartarus **iron gates and a bronze threshold**, as far below Hades as heaven is above earth.
+3. [OK] **Succession comic strip:** Ouranos → Kronos → Zeus, with the Kumarbi line underneath (Anu → Kumarbi → Storm-god) to show the parallel (Rutherford; van Dongen).
+4. [OK] **The five races** as a descending staircase of metals (W&D 109–201), with Ovid's four ages beside it (*Verifier:* the heroes break the staircase: they are better than the bronze race, W&D 158).
+5. [OK] **The world by lot:** three-part disc (sky, sea, underworld), with earth and Olympus shared (Il. 15.187–193).
+6. [OK] **Gallery grid** of 12 + Hades + Persephone, with a "Linear B ✓/?/✗" badge for each (3B).
+7. [OK] **Mekone diagram:** two piles, meat in the ox stomach vs bones in shiny fat (Th. 538–541).
 
 ## POPULAR ERRORS TO AVOID
 
@@ -1018,10 +1019,8 @@ Evelyn-White 1914 is copied from Gutenberg #348, which was checked against the 1
     > "So saying, Argeiphontes gave me the herb, drawing it from the ground, and showed me its nature. At the root it was black, but its flower was like milk. Moly the gods call it, and it is hard for mortal men to dig; but with the gods all things are possible."
 15. [FIXED] **Hestia's vow** — *Homeric Hymn to Aphrodite* 21–24, tr. Evelyn-White (1914), opening only:
     > "Nor yet does the pure maiden Hestia love Aphrodite's works. She was the first-born child of wily Cronos and youngest too, by will of Zeus who holds the aegis,—a queenly maid whom both Poseidon and Apollo sought to wed."
-16. [ADDED by verifier] **Even Zeus fears Night** — *Iliad* 14.258–261 (Sleep speaking), tr. Murray (1925), vol. 2 scan, end of the passage only:
+16. [ADDED by verifier] **Even Zeus fears Night** — *Iliad* 14.258–261 (Sleep speaking), tr. Murray (Loeb, 1925), checked against the Perseus transcription of Murray; end of Sleep's speech only:
     > "Night that bends to her sway both gods and men. To her I came in my flight, and besought her, and Zeus refrained him, albeit he was wroth, for he had awe lest he do aught displeasing to swift Night."
-17. [ADDED by verifier] **The Kronos stone at Delphi, 2nd century CE** — Pausanias 10.24.6, tr. W. H. S. Jones (Loeb, 1935; checked in the Perseus transcription only, not in a scan; check public-domain status in your country before printing, or paraphrase):
-    > "Ascending from the tomb you come to a stone of no large size. Over it every day they pour olive oil, and at each feast they place on it unworked wool."
 
 
 ## IMAGE WISHLIST (licences as shown by the Met API, the Cleveland Open Access API and the Commons API this session)
@@ -1029,112 +1028,176 @@ Evelyn-White 1914 is copied from Gutenberg #348, which was checked against the 1
 **Licence key:** Met = isPublicDomain true (CC0). CMA = Cleveland Open Access, CC0. Commons = licence shown in the file's metadata (checked). **N** = shows nudity (check before layout).
 
 **Cosmos, Titans, Prometheus, Pandora**
-1. **Rhea hands Kronos the swaddled stone**, Attic red-figure pelike attr. Nausicaä Painter, c. 460–450 BCE. Met 06.1021.144. Commons "File:Rhea handing a swaddled stone to Cronus, Attic terracotta pelike, c. 460–450 BC, Met 06.1021.144.jpg" — CC0. **Top pick for Spread 1.**
-2. **Atlas and Prometheus**, Laconian kylix, Arkesilas Painter, c. 560–550 BCE, Vatican 16592. Commons "File:Arkesilas Painter - Atlas and Prometheus - Vaticano MV-MGE 16592 - 01.jpg" — CC BY-SA 4.0 (ArchaiOptix). N (Prometheus nude).
-3. **Creation of Pandora**, Niobid Painter calyx-krater (British Museum, number UNVERIFIED). Commons "File:Niobid Painter ARV 601 23 creation of Pandora - chorus of women - Pans - satyrs and maenad (03).jpg" — CC BY-SA 4.0.
-4. **Zeus vs Typhon**, Chalcidian hydria, Munich Staatliche Antikensammlungen 596. Commons "File:Zeus Typhon Staatliche Antikensammlungen 596.jpg" — public domain.
-5. **Birth of Aphrodite, "Ludovisi Throne"**, Palazzo Altemps Inv. 8570. Commons "File:Ludovisi throne Altemps Inv8570.jpg" — public domain. Thin drapery; partial nudity.
-6. **Birth of Athena**, black-figure amphora, Boston MFA 00.330. Commons "File:Black-figure amphora Birth of Athena (Boston MFA 00.330) 01.jpg" — CC BY 4.0.
-7. **Athena slaying a Giant** (Gigantomachy), lekythos — CMA 1978.59, CC0.
-8. **Birth of Erichthonios** (Gaia, Athena, Hephaestus), squat lekythos — CMA 1982.142, CC0.
-9. **Altar of the Twelve Gods, Agora** (site photo). Commons "File:Altar of the Twelve Gods.jpg" — CC BY-SA 4.0 (Tomisti).
-10. **Cylindrical altar of the Twelve Gods**, NAMA (number UNVERIFIED). Commons "File:Ancient Greece Marble Cylindrical altar of the Twelve Gods, found near the Agora, 350-340 BC.jpg" — CC0.
+1. [OK] **Rhea hands Kronos the swaddled stone**, Attic red-figure pelike attr. Nausicaä Painter, c. 460–450 BCE. Met 06.1021.144. Commons "File:Rhea handing a swaddled stone to Cronus, Attic terracotta pelike, c. 460–450 BC, Met 06.1021.144.jpg" — CC0. **Top pick for Spread 1.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+2. [HEDGE] **Atlas and Prometheus**, Laconian kylix, Arkesilas Painter, c. 560–550 BCE, Vatican 16592. Commons "File:Arkesilas Painter - Atlas and Prometheus - Vaticano MV-MGE 16592 - 01.jpg" — CC BY-SA 4.0 (ArchaiOptix). N (Prometheus nude).
+    - **Verifier [HEDGE]:** Licence confirmed. Date: write 'c. 550 BCE' (the 560–550 bracket is not confirmed by a museum record opened).
+3. [FIXED] **Creation of Pandora**, Niobid Painter calyx-krater (British Museum, number UNVERIFIED). Commons "File:Niobid Painter ARV 601 23 creation of Pandora - chorus of women - Pans - satyrs and maenad (03).jpg" — CC BY-SA 4.0.
+    - **Verifier [FIXED]:** Number found: British Museum 1856,1213.1 (Cat. Vases E 467), from Altamura; Commons file metadata. Licence confirmed.
+4. [OK] **Zeus vs Typhon**, Chalcidian hydria, Munich Staatliche Antikensammlungen 596. Commons "File:Zeus Typhon Staatliche Antikensammlungen 596.jpg" — public domain.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+5. [OK] **Birth of Aphrodite, "Ludovisi Throne"**, Palazzo Altemps Inv. 8570. Commons "File:Ludovisi throne Altemps Inv8570.jpg" — public domain. Thin drapery; partial nudity.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+6. [OK] **Birth of Athena**, black-figure amphora, Boston MFA 00.330. Commons "File:Black-figure amphora Birth of Athena (Boston MFA 00.330) 01.jpg" — CC BY 4.0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+7. [OK] **Athena slaying a Giant** (Gigantomachy), lekythos — CMA 1978.59, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+8. [OK] **Birth of Erichthonios** (Gaia, Athena, Hephaestus), squat lekythos — CMA 1982.142, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+9. [OK] **Altar of the Twelve Gods, Agora** (site photo). Commons "File:Altar of the Twelve Gods.jpg" — CC BY-SA 4.0 (Tomisti).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+10. [HEDGE] **Cylindrical altar of the Twelve Gods**, NAMA (number UNVERIFIED). Commons "File:Ancient Greece Marble Cylindrical altar of the Twelve Gods, found near the Agora, 350-340 BC.jpg" — CC0.
+    - **Verifier [HEDGE]:** Licence (CC0, Gary Todd) confirmed; the NAMA inventory number is still unverified: caption without a number.
 
 **Zeus**
-11. **Artemision bronze** (Zeus or Poseidon), NAMA X 15161. Commons "File:Bronze Zeus or Poseidon NAMA X 15161 Athens Greece.jpg" — CC0 (Jebulon). **N.**
-12. **Zeus of Otricoli**, Vatican Pio-Clementino Inv. 257. Commons "File:Zeus Otricoli Pio-Clementino Inv257.jpg" — public domain.
-13. **Bronze statuette of Zeus or Poseidon**, early 5th c. BCE — Met 21.88.52, CC0. **N** (probably).
-14. **Zeus and Hera**, Sarpedon Painter bell-krater — Met 16.140, CC0.
-15. **Europa on the bull**, oinochoe — CMA 1929.978, CC0.
-16. **Tinia (Etruscan Zeus) statuette**, c. 500 BCE — CMA 1928.196, CC0.
+11. [OK] **Artemision bronze** (Zeus or Poseidon), NAMA X 15161. Commons "File:Bronze Zeus or Poseidon NAMA X 15161 Athens Greece.jpg" — CC0 (Jebulon). **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+12. [OK] **Zeus of Otricoli**, Vatican Pio-Clementino Inv. 257. Commons "File:Zeus Otricoli Pio-Clementino Inv257.jpg" — public domain.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+13. [HEDGE] **Bronze statuette of Zeus or Poseidon**, early 5th c. BCE — Met 21.88.52, CC0. **N** (probably).
+    - **Verifier [HEDGE]:** Met isPublicDomain true; the 'Zeus or Poseidon' title is the Met's own.
+14. [OK] **Zeus and Hera**, Sarpedon Painter bell-krater — Met 16.140, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+15. [OK] **Europa on the bull**, oinochoe — CMA 1929.978, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+16. [HEDGE] **Tinia (Etruscan Zeus) statuette**, c. 500 BCE — CMA 1928.196, CC0.
+    - **Verifier [HEDGE]:** CMA CC0 confirmed. Label it Etruscan, not Greek.
 
 **Hera**
-17. **Hera Barberini**, Vatican Pio-Clementino Inv. 254. Commons "File:Hera Barberini Pio-Clementino Inv254.jpg" — public domain.
-18. Zeus and Hera bell-krater — Met 16.140 (as 14).
+17. [OK] **Hera Barberini**, Vatican Pio-Clementino Inv. 254. Commons "File:Hera Barberini Pio-Clementino Inv254.jpg" — public domain.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+18. [OK] Zeus and Hera bell-krater — Met 16.140 (as 14).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Poseidon**
-19. **Poseidon of Melos**, NAMA (Parian marble, 125–100 BCE). Commons "File:Marble statue of Poseidon from Melos. 125-100 B.C.jpg" — CC0 (George E. Koronaios). **N** (partial).
-20. **Poseidon with dolphins**, Berlin Painter Nolan neck-amphora, c. 470–465 — Met 41.162.17, CC0.
-21. **Tetradrachm with Poseidon** — CMA 1929.911, CC0. (Also Met bronze Neptune 07.286.93, CC0.)
+19. [OK] **Poseidon of Melos**, NAMA (Parian marble, 125–100 BCE). Commons "File:Marble statue of Poseidon from Melos. 125-100 B.C.jpg" — CC0 (George E. Koronaios). **N** (partial).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+20. [OK] **Poseidon with dolphins**, Berlin Painter Nolan neck-amphora, c. 470–465 — Met 41.162.17, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+21. [OK] **Tetradrachm with Poseidon** — CMA 1929.911, CC0. (Also Met bronze Neptune 07.286.93, CC0.)
+    - **Verifier [OK]:** CMA and Met records both public domain/CC0.
 
 **Demeter and Persephone**
-22. **Demeter of Knidos**, British Museum. Commons "File:Marble statue of Demeter, Sanctuary of Demeter, Knidos, 350-330 BC - British Museum.jpg" — CC BY 2.0 (Andres Rueda).
-23. **Great Eleusinian Relief** (Demeter, Persephone, Triptolemos), NAMA 126. Commons "File:Great Eleusinian relief (NAMA 126).jpg" — CC BY-SA 4.0. **N** (boy). Met has a Roman copy in fragments: 14.130.9, CC0.
-24. **Return of Persephone**, Persephone Painter bell-krater, c. 440 — Met 28.57.23, CC0.
-25. **Figurine of Demeter with pig** — CMA 1926.521, CC0.
-26. **Hades and Persephone enthroned**, Locri pinax. Commons "File:Pinax con Ade e Persefone, da Locri - MARC.jpg" — CC BY-SA 4.0 (Fabien Bièvre-Perrin).
-27. **Persephone making her bridal bed**, Locri pinax — CMA 2023.103, CC0.
+22. [OK] **Demeter of Knidos**, British Museum. Commons "File:Marble statue of Demeter, Sanctuary of Demeter, Knidos, 350-330 BC - British Museum.jpg" — CC BY 2.0 (Andres Rueda).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+23. [OK] **Great Eleusinian Relief** (Demeter, Persephone, Triptolemos), NAMA 126. Commons "File:Great Eleusinian relief (NAMA 126).jpg" — CC BY-SA 4.0. **N** (boy). Met has a Roman copy in fragments: 14.130.9, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+24. [OK] **Return of Persephone**, Persephone Painter bell-krater, c. 440 — Met 28.57.23, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+25. [OK] **Figurine of Demeter with pig** — CMA 1926.521, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+26. [OK] **Hades and Persephone enthroned**, Locri pinax. Commons "File:Pinax con Ade e Persefone, da Locri - MARC.jpg" — CC BY-SA 4.0 (Fabien Bièvre-Perrin).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+27. [OK] **Persephone making her bridal bed**, Locri pinax — CMA 2023.103, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Athena**
-28. **"Mourning Athena" relief**, Acropolis Museum. Commons "File:Relief of the Mourning Athena, 460 B.C..jpg" — CC BY-SA 2.5 it; or "File:Pensive Athena in Acropolis Museum 2024.jpg" — CC BY 4.0 (Nikos Kitsakis).
-29. **Varvakeion Athena** (small copy of the Athena Parthenos), NAMA. Commons "File:Varvakeion Athena.jpg" — CC BY 4.0.
-30. **Athena Medici head** — Met 2007.293, CC0.
-31. **Owl tetradrachm** — CMA 1941.296, CC0.
+28. [OK] **"Mourning Athena" relief**, Acropolis Museum. Commons "File:Relief of the Mourning Athena, 460 B.C..jpg" — CC BY-SA 2.5 it; or "File:Pensive Athena in Acropolis Museum 2024.jpg" — CC BY 4.0 (Nikos Kitsakis).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+29. [OK] **Varvakeion Athena** (small copy of the Athena Parthenos), NAMA. Commons "File:Varvakeion Athena.jpg" — CC BY 4.0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+30. [OK] **Athena Medici head** — Met 2007.293, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+31. [OK] **Owl tetradrachm** — CMA 1941.296, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Apollo**
-32. **Apollo Belvedere**, Vatican. Commons "File:Apollo of the Belvedere.jpg" — CC BY-SA 4.0. **N.**
-33. **Cleveland Apollo** (Sauroktonos type) — CMA 2004.30, CC0. **N.**
-34. **Relief of Apollo with Nike** — CMA 1930.522, CC0.
-35. **Bronze statuette of Apollo**, c. 500 BCE — Met 07.286.91, CC0. **N** (probably).
+32. [OK] **Apollo Belvedere**, Vatican. Commons "File:Apollo of the Belvedere.jpg" — CC BY-SA 4.0. **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+33. [OK] **Cleveland Apollo** (Sauroktonos type) — CMA 2004.30, CC0. **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+34. [OK] **Relief of Apollo with Nike** — CMA 1930.522, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+35. [OK] **Bronze statuette of Apollo**, c. 500 BCE — Met 07.286.91, CC0. **N** (probably).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Artemis**
-36. **Diana of Versailles** (Louvre). Commons "File:Diane de Versailles Leochares 2.jpg" — CC BY-SA 2.5.
-37. **Red-figure kylix, Artemis and a stag** — CMA 1989.72, CC0.
-38. **Bronze statuette of Artemis** — Met 1980.303.3, CC0. (Also CMA head of Artemis 1929.976.)
+36. [OK] **Diana of Versailles** (Louvre). Commons "File:Diane de Versailles Leochares 2.jpg" — CC BY-SA 2.5.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+37. [HEDGE] **Red-figure kylix, Artemis and a stag** — CMA 1989.72, CC0.
+    - **Verifier [HEDGE]:** CMA CC0 confirmed, but CMA labels the cup Etruscan/Faliscan, not Attic: caption accordingly.
+38. [OK] **Bronze statuette of Artemis** — Met 1980.303.3, CC0. (Also CMA head of Artemis 1929.976.)
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Ares**
-39. **Ares Borghese**, Louvre Ma 866. Commons "File:Ares Borghese Louvre Ma 866 n01.jpg" — CC BY 2.5 (Marie-Lan Nguyen). **N.**
-40. **Ares Ludovisi**, Palazzo Altemps Inv. 8602. Commons "File:Ares Ludovisi Altemps Inv8602.jpg" — public domain. **N.**
-41. "Statuette of Ares?" — Met 96.9.429, CC0 (identification uncertain per Met title).
+39. [OK] **Ares Borghese**, Louvre Ma 866. Commons "File:Ares Borghese Louvre Ma 866 n01.jpg" — CC BY 2.5 (Marie-Lan Nguyen). **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+40. [OK] **Ares Ludovisi**, Palazzo Altemps Inv. 8602. Commons "File:Ares Ludovisi Altemps Inv8602.jpg" — public domain. **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+41. [HEDGE] "Statuette of Ares?" — Met 96.9.429, CC0 (identification uncertain per Met title).
+    - **Verifier [HEDGE]:** Met CC0 confirmed; keep the question mark.
 
 **Aphrodite**
-42. **Venus de Milo**, Louvre Ma 399. Commons "File:Venus de Milo Louvre Ma399 n4.jpg" — public domain. **N** (partial).
-43. **Bell-krater, Aphrodite and Eros** — CMA 1924.534, CC0.
-44. **Marble statue of Aphrodite** — Met 52.11.5, CC0 (Met tags "Female Nudes"). **N.**
-45. **Head of Aphrodite** — CMA 1926.53, CC0 (safe option without nudity).
+42. [OK] **Venus de Milo**, Louvre Ma 399. Commons "File:Venus de Milo Louvre Ma399 n4.jpg" — public domain. **N** (partial).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+43. [OK] **Bell-krater, Aphrodite and Eros** — CMA 1924.534, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+44. [OK] **Marble statue of Aphrodite** — Met 52.11.5, CC0 (Met tags "Female Nudes"). **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+45. [OK] **Head of Aphrodite** — CMA 1926.53, CC0 (safe option without nudity).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Hephaestus**
-46. **Return of Hephaestus** (on a donkey, led by Dionysus), Eretria Painter chous — Met 08.258.22, CC0.
-47. **Hephaestus gives Thetis Achilles' armour**, Foundry Painter cup (Berlin, number UNVERIFIED). Commons "File:Foundry Painter ARV 400 1 Hephaistos and Thetis - foundry (01).jpg" — CC BY-SA 4.0 (ArchaiOptix).
-48. **Return of Hephaestus**, Leningrad Painter column-krater. Commons "File:Leningrad Painter ARV 568 35extra return of Hephaistos.jpg" — CC BY-SA 4.0 (ArchaiOptix). Satyrs may be nude: check.
+46. [OK] **Return of Hephaestus** (on a donkey, led by Dionysus), Eretria Painter chous — Met 08.258.22, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+47. [FIXED] **Hephaestus gives Thetis Achilles' armour**, Foundry Painter cup (Berlin, number UNVERIFIED). Commons "File:Foundry Painter ARV 400 1 Hephaistos and Thetis - foundry (01).jpg" — CC BY-SA 4.0 (ArchaiOptix).
+    - **Verifier [FIXED]:** Number found: Berlin, Antikensammlung F 2294 (Commons metadata). Licence confirmed.
+48. [OK] **Return of Hephaestus**, Leningrad Painter column-krater. Commons "File:Leningrad Painter ARV 568 35extra return of Hephaistos.jpg" — CC BY-SA 4.0 (ArchaiOptix). Satyrs may be nude: check.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Hermes**
-49. **Hermes Ingenui**, Vatican Pio-Clementino Inv. 544. Commons "File:Hermes Ingenui Pio-Clementino Inv544.jpg" — public domain. **N.**
-50. **Hermes and the infant Dionysus** (Olympia). Commons "File:Hermes and the Infant Dionysus 10 04 2005.jpg" — CC BY-SA 2.0 (Dennis Jarvis). **N.**
-51. **Altar with Hermes and Pallas Athena** — CMA 1915.559, CC0.
-52. **Marble relief with Hermes** — Met 1991.11.8, CC0.
+49. [OK] **Hermes Ingenui**, Vatican Pio-Clementino Inv. 544. Commons "File:Hermes Ingenui Pio-Clementino Inv544.jpg" — public domain. **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+50. [OK] **Hermes and the infant Dionysus** (Olympia). Commons "File:Hermes and the Infant Dionysus 10 04 2005.jpg" — CC BY-SA 2.0 (Dennis Jarvis). **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+51. [OK] **Altar with Hermes and Pallas Athena** — CMA 1915.559, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+52. [OK] **Marble relief with Hermes** — Met 1991.11.8, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Dionysus**
-53. **Exekias' Dionysus cup** (ship, vines, dolphins), Munich 2044. Commons "File:Exekias Dionysos Staatliche Antikensammlungen 2044.jpg" — CC BY 2.5. **Perfect for HH7.**
-54. **Lydos column-krater**, Dionysus with satyrs and maenads, c. 550 — Met 31.11.11, CC0. **N** (satyrs).
-55. **Tetradrachm, Dionysus on a donkey** — CMA 1929.912, CC0.
-56. **"Hope Dionysos"** — Met 1990.247, CC0. **N.**
+53. [OK] **Exekias' Dionysus cup** (ship, vines, dolphins), Munich 2044. Commons "File:Exekias Dionysos Staatliche Antikensammlungen 2044.jpg" — CC BY 2.5. **Perfect for HH7.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+54. [OK] **Lydos column-krater**, Dionysus with satyrs and maenads, c. 550 — Met 31.11.11, CC0. **N** (satyrs).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+55. [OK] **Tetradrachm, Dionysus on a donkey** — CMA 1929.912, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+56. [OK] **"Hope Dionysos"** — Met 1990.247, CC0. **N.**
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
 **Hestia (thin evidence in art)**
-57. **Hestia Giustiniani** (Roman copy of a c. 470–460 BCE original). Commons "File:Hestia Giustiniani.jpg" — public domain.
-58. Second option: a **Hekataion** (Met 1987.11.2, CC0) or the **Parthenon east frieze** cast (Cambridge MOA) where she may *not* appear. A good second Hestia image was **not found**: OPEN.
+57. [OK] **Hestia Giustiniani** (Roman copy of a c. 470–460 BCE original). Commons "File:Hestia Giustiniani.jpg" — public domain.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+58. [FIXED] Second option: a **Hekataion** (Met 1987.11.2, CC0) or the **Parthenon east frieze** cast (Cambridge MOA) where she may *not* appear. A good second Hestia image was **not found**: OPEN.
+    - **Verifier [FIXED]:** Replace with the **Sosias cup**, Berlin F 2278, c. 500 BCE: the gods receiving Herakles on Olympus include Hestia (Beazley Archive 200108, seen at search-result level). Commons "File:Sosias Painter ARV 21 1 Achilles tending Patroklos - Herakles entering Olympus (01).jpg" and its siblings (02)–(11), CC BY-SA 4.0 (ArchaiOptix). The writer must pick the frame in which Hestia's name label is visible. 'File:Hestia Tapestry.jpg' does not exist on Commons.
 
 **Lesser powers**
-59. **Sleep and Death carrying a body**, cista handle — CMA 1945.13, CC0. N (body).
-60. **Hekate statuette** — Met 61.18, CC0.
-61. **Muses and Sirens contest sarcophagus** — Met 10.104, CC0.
-62. **Nike terracotta** — Met 07.286.23, CC0.
-63. **Selene and Endymion sarcophagus** — Met 47.100.4a, b, CC0. N (Endymion).
-64. **Apotheosis of Herakles**, phiale — CMA 1926.515, CC0.
+59. [HEDGE] **Sleep and Death carrying a body**, cista handle — CMA 1945.13, CC0. N (body).
+    - **Verifier [HEDGE]:** CMA CC0 confirmed. CMA dates it 400–375 BCE and calls it Etruscan: caption it as Etruscan.
+60. [OK] **Hekate statuette** — Met 61.18, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+61. [OK] **Muses and Sirens contest sarcophagus** — Met 10.104, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+62. [OK] **Nike terracotta** — Met 07.286.23, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+63. [OK] **Selene and Endymion sarcophagus** — Met 47.100.4a, b, CC0. N (Endymion).
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
+64. [OK] **Apotheosis of Herakles**, phiale — CMA 1926.515, CC0.
+    - **Verifier [OK]:** Licence/public-domain status re-confirmed via the Met API, the CMA API or Commons file metadata.
 
-**UNVERIFIED / not found:** Siphnian Treasury frieze image (no clear CC file found in the search); Hesiod portrait (the "pseudo-Seneca" bust is *not* Hesiod, and no file was confirmed); Artemis of Ephesus (search returned nothing).
+**UNVERIFIED / not found** (verifier: still not found; do not use any of these without a checked file): Siphnian Treasury frieze image (no clear CC file found in the search); Hesiod portrait (the "pseudo-Seneca" bust is *not* Hesiod, and no file was confirmed); Artemis of Ephesus (search returned nothing).
 
 ## CONNECTIONS
 
 **To EPIC / the Odyssey (real links only):** see the EPIC section above.
-- Circe is the Sun's daughter (Od. 10.138; Th. 956–957).
-- Calypso is a Titan's granddaughter: daughter of Atlas, son of Iapetus.
-- Helios' cattle and Zeus' thunderbolt (Od. 12).
-- Hermes and moly (Od. 10).
-- Poseidon and his son Polyphemus (Od. 1.68–75).
-- Athena's birth and her avoidance of Poseidon.
-- Thetis, a Nereid (Th. 244), later Achilles' mother.
-- Typhoeus is father of the winds that wreck ships (Th. 869–880): a nice line to the storm chapters.
+- [OK] Circe is the Sun's daughter (Od. 10.138; Th. 956–957). Her mother is Perse, daughter of Ocean (Od. 10.139).
+- [HEDGE] Calypso is a Titan's granddaughter: in the *Odyssey* (1.52) she is daughter of Atlas, son of Iapetus. Hesiod names a different Calypso among the Oceanids (Th. 359); say "in the *Odyssey*".
+- [OK] Helios' cattle and Zeus' thunderbolt (Od. 12).
+- [OK] Hermes and moly (Od. 10.302–306).
+- [OK] Poseidon and his son Polyphemus (Od. 1.68–75).
+- [OK] Athena's birth and her avoidance of Poseidon (Od. 6.329–331; 13.341–343, consistent with research/00 and research/08).
+- [OK] Thetis, a Nereid (Th. 244), later Achilles' mother (Th. 1006–1007).
+- [HEDGE] Typhoeus is father of the *harmful, gusty* winds that wreck ships (Th. 869–880); Hesiod excepts Notus, Boreas and Zephyr: "These are a god-sent kind, and a great blessing to men" (1914 wording). Aeolus, keeper of the winds in Od. 10, is a different tradition.
 
 **Cross-references in PLAN.md:**
 - Ch 3 Mycenaeans: Linear B gods (keep the names consistent).
@@ -1149,50 +1212,50 @@ Evelyn-White 1914 is copied from Gutenberg #348, which was checked against the 1
 - Ch 28 Theatre: Dionysus.
 
 **Meanwhile, elsewhere:**
-- The Hittite Kumarbi tablets were copied in the 13th c. BCE at Hattusa (Rutherford).
-- *Enuma Elish* is known from 1st-millennium BCE copies (van Dongen).
-- Hesiod, c. 700 BCE, is roughly contemporary with the Assyrian empire at its height; no source opened, so UNVERIFIED.
+- [HEDGE] The Hittite Kumarbi tablets were found at Hattusa; Rutherford 2018 (opened) does not give the copying date. Write "found at the Hittite capital, Hattusa (modern Boğazkale, Turkey), and written down before about 1200 BCE" only if Chapter 2/3 sources support it; otherwise "found at Hattusa".
+- [OK] *Enuma Elish* is known from 1st-millennium BCE copies (van Dongen).
+- [UNVERIFIED] Hesiod, c. 700 BCE, is roughly contemporary with the Assyrian empire at its height; no source opened. Cut or verify in another chapter's dossier.
 
 ## SENSITIVE TOPICS
 
-1. **Castration of Ouranos** (Th. 176–182).
+1. [OK] **Castration of Ouranos** (Th. 176–182; Greek checked).
    - It is central to the myth and cannot be cut without losing the "Sky separated from Earth" logic and the birth of Aphrodite.
    - Recommend plain, non-graphic wording ("castrated", "cut off his father's genitals"). Do not illustrate it; use the Rhea/stone vase instead.
    - It also has a Hittite parallel (Kumarbi bites them off), which is useful for showing that ancient myths were frank and shared, not shock for its own sake.
-2. **Rape and abduction.** Persephone is seized by Hades with Zeus' permission (HH2 1–20; Th. 913–914). Zeus' many unions include Europa, Semele and Leto.
-   - The Greek texts often describe these as violent or non-consensual. Name it plainly ("abducted", "seized against her will"). HH2 19–21 (Greek checked) says Hades seized her "unwilling" (ἀέκουσαν) in his golden chariot as she cried out to her father Zeus.
+2. [OK] **Rape and abduction.** Persephone is seized by Hades with Zeus' permission (HH2 1–20; Th. 913–914). Zeus' many unions include Europa, Semele and Leto.
+   - The Greek texts often describe these as violent or non-consensual. Name it plainly ("abducted", "seized against her will"). HH2 19–20 (Greek checked) says Hades seized her "unwilling" (ἀέκουσαν, l. 19) in his golden chariot as she cried out to her father Zeus.
    - Avoid romantic euphemisms like "fell in love with" where the text describes force.
    - Many images (e.g. Met Boreas Painter krater 96.19.1, Zeus pursuing a woman) show pursuit scenes; caption them honestly.
-3. **Misogyny.** Pandora and the "race of women" as drones (Th. 590–612; W&D 54–105).
+3. [OK] **Misogyny.** Pandora and the "race of women" as drones (Th. 590–612; W&D 54–105).
    - Present this as Hesiod's view, a farmer-poet's world-view c. 700 BCE, and invite readers to question it.
-4. **Child-swallowing and violence in the family:** a cartoon-friendly but dark motif. Fine with plain wording.
-5. **Nudity in sculpture:** marked **N** in the wishlist. Many ideal male god statues are nude. Offer clothed alternatives (coins, vases, heads) for each god; done above.
-6. **Possible human offerings on Pylos tablet Tn 316:** contested (Palaima). Present it as a debate, not a fact.
-7. **Religion as living belief:** some readers practise modern Hellenic polytheism. Use respectful wording ("the Greeks believed" rather than "silly myths").
+4. [OK] **Child-swallowing and violence in the family:** a cartoon-friendly but dark motif. Fine with plain wording.
+5. [OK] **Nudity in sculpture:** marked **N** in the wishlist. Many ideal male god statues are nude. Offer clothed alternatives (coins, vases, heads) for each god; done above.
+6. [OK] **Possible human offerings on Pylos tablet Tn 316:** contested (Palaima). Present it as a debate, not a fact.
+7. [OK] **Religion as living belief:** some readers practise modern Hellenic polytheism. Use respectful wording ("the Greeks believed" rather than "silly myths").
 
 ## OPEN QUESTIONS AND UNVERIFIED ITEMS
 
-1. All map coordinates (except Athens): check in Pleiades.
-2. Gadbery's *Hesperia* volume and year (probably 61, 1992).
-3. Excavations at the Altar of the Twelve Gods after 2011 (Wikipedia only).
-4. Erasmus' 1508 Aldine first edition wording (only 1520-type and 1558 editions were opened). The Panofsky and West citations on the Psyche confusion came via Wikipedia.
-5. Derveni papyrus details (find date 1962, date c. 340 BCE, location Thessaloniki): from news/Wikipedia only.
-6. Orphic theogony (Phanes, Zagreus): no source opened.
-7. Aeschylus' *Prometheus Bound*: not opened.
-8. Mekone = Sicyon identification.
-9. Catalogue of Women fragment numbers (Deucalion as son of Prometheus) differ between editions.
-10. Persephone in Linear B (proposed readings); Hades in Linear B.
-11. Sanctuary lists marked (M) or UNVERIFIED in the gallery: check against the Oxford Classical Dictionary.
-12. Sacred animals and plants are from theoi (which mixes late sources). The peacock for Hera and the wolf for Apollo especially need checking against an ancient locus.
-13. The full roster of gods on the Parthenon east frieze (the slab-by-slab identifications) and whether Hestia is there.
-14. British Museum numbers for the Niobid Painter Pandora krater and the Foundry Painter cup's Berlin number.
-15. A second Hestia image.
-16. The "Hestia gave her seat to Dionysus" story: probably modern; find the earliest source.
-17. The "six pomegranate seeds" version: which late source?
-18. Whether Hesiod's Hecate passage reflects a family cult: scholars' views not opened.
-19. The majority view on when the Kumarbi myth reached Greece (Late Bronze Age vs Iron Age).
-20. The date of Aristophanes' *Birds* (414 BCE): not checked this session.
-21. Murray's English for Il. 5.339–342 (ichor): Greek checked, English not checked in scan.
+1. [RESOLVED] All map coordinates checked against the Pleiades dump: see the map table notes and the Verified coordinates table in the Verification log. Sicyon (as Mekone) removed from the map.
+2. [RESOLVED] *Hesperia* 61.4 (1992) 447ff. (Crossref, DOI 10.2307/148235).
+3. [OPEN] Excavations at the Altar of the Twelve Gods after 2011 (Wikipedia only). Verifier: leave out of the book.
+4. [PARTLY RESOLVED] The scan cited as 1520-type is the 1520 Aldine edition (Venice), and it has the pyxis passage with Epimetheus opening it. The 1508 first edition is still not opened: write 'in his *Adages* (first published 1508)' and avoid quoting the 1508 wording. Erasmus' 1508 Aldine first edition wording (only 1520-type and 1558 editions were opened). The Panofsky and West citations on the Psyche confusion came via Wikipedia.
+5. [PARTLY RESOLVED] BMCR 2006.10.29 confirms: found near Thessaloniki in January 1962; a commentary on an Orphic poem by an author of the late 5th c. BCE. The copying date (c. 340–320 BCE) is still at search-result level: say 'more than 2,300 years old'. Derveni papyrus details (find date 1962, date c. 340 BCE, location Thessaloniki): from news/Wikipedia only.
+6. [OPEN, CUT] Orphic theogony (Phanes, Zagreus): no source opened. Verifier cut these details from claim 46.
+7. [RESOLVED] Aeschylus' *Prometheus Bound* (Smyth, Perseus) opened: the play is set in 'the Scythian land', not the Caucasus; line 506 'every art possessed by man comes from Prometheus'. Authorship by Aeschylus is disputed: say 'the play *Prometheus Bound*, traditionally by Aeschylus'.
+8. [OPEN] Mekone = Sicyon identification: not confirmed in an ancient source opened. Removed from the map; at most 'later Greeks placed it near Sicyon'.
+9. [RESOLVED] Evelyn-White fr. 1 (Deucalion son of Prometheus and Pronoea) and fr. 82 checked in the 1914 scan; cite 'Hesiodic *Catalogue of Women*' without a fragment number in the book. Catalogue of Women fragment numbers (Deucalion as son of Prometheus) differ between editions.
+10. [OPEN] Persephone in Linear B (proposed readings); Hades in Linear B.
+11. [PARTLY RESOLVED] Pausanias and Herodotus sanctuaries checked (see claims); items still marked (M) remain unverified. Sanctuary lists marked (M) or UNVERIFIED in the gallery: check against the Oxford Classical Dictionary.
+12. [RESOLVED BY CUT] Attributes with no ancient locus opened were cut (see Cuts in the Verification log). Sacred animals and plants are from theoi (which mixes late sources). The peacock for Hera and the wolf for Apollo especially need checking against an ancient locus.
+13. [OPEN] The full roster of gods on the Parthenon east frieze (the slab-by-slab identifications) and whether Hestia is there.
+14. [RESOLVED] BM 1856,1213.1 (Cat. Vases E 467) and Berlin F 2294 (Commons metadata). British Museum numbers for the Niobid Painter Pandora krater and the Foundry Painter cup's Berlin number.
+15. [RESOLVED] Sosias cup, Berlin F 2278 (Hestia among the gods receiving Herakles), CC BY-SA 4.0 on Commons.
+16. [RESOLVED] Modern: Robert Graves, *The Greek Myths* (1955), §27.k ('The self-effacing goddess Hestia resigned her seat at the high table in his favour'). No ancient source. Present it, if at all, as a 20th-century retelling.
+17. [OPEN] The HH2 text has a single seed (κόκκον, HH2 372, 412). The "six pomegranate seeds" version: which late source?
+18. [PARTLY RESOLVED] Clay & Vergados mention the family-devotion theory as one view among several; do not present it as fact.
+19. [RESOLVED AS 'NO CONSENSUS'] Clay & Vergados: on the route of transmission 'consensus has not yet been reached'. Present both options.
+20. [OPEN] The date of Aristophanes' *Birds* (414 BCE): still not confirmed in a source opened (standard date; low risk).
+21. [RESOLVED] Murray's English checked in the scan: 'for they eat not bread neither drink flaming wine' (no comma; 'wine' falls after a page break).
 
 ## BIBLIOGRAPHY (sources actually opened this session)
 
@@ -1242,3 +1305,162 @@ Evelyn-White 1914 is copied from Gutenberg #348, which was checked against the 1
 **Pointers only (not used as sources):** Wikipedia "Pandora's box", "Altar of the Twelve Gods", "Derveni papyrus".
 
 **Blocked / not opened:** Britannica, British Museum collection pages, Acropolis Museum, Heidelberg digital library (for theoi Prometheus and Twelve Olympians pages, which returned empty).
+
+## Verification log
+
+Verifier: independent fact-check, 11 Dec 2026. Every numbered claim (1–191, plus 103a) is tagged in place, and every tag has a **Verifier** note under its claim. The header, the genealogy (4A/4B), the numbers table, map table, diagrams, popular errors, striking details, quotations, image wishlist, connections, sensitive topics, open questions and three bibliography entries are annotated in place too. Every Evelyn-White quotation was re-checked against the **1914 first printing** scan, not Gutenberg; every Murray quotation against the Loeb scans or the Perseus Murray transcription; every line number against the Perseus Greek.
+
+**Tally.** Numbered claims: 192 checked. **120 OK, 23 FIXED, 49 HEDGE, 0 CUT** as whole claims; sub-points were cut inside 46, 70, 98 and the gallery "Domains" claims (theoi-only attributes). Elsewhere:
+- genealogy (Spread 4) lines: 53 OK, 3 FIXED, 11 HEDGE;
+- numbers table: 29 OK, 1 FIXED, 5 HEDGE;
+- map rows: 9 OK, 11 FIXED, 1 HEDGE, 1 CUT;
+- diagrams: 6 OK, 1 HEDGE;
+- popular errors: 16 OK, 1 FIXED, 3 HEDGE;
+- striking details: 12 OK, 1 FIXED, 4 HEDGE;
+- quotations: 10 OK, 5 FIXED, 1 added;
+- images: 54 OK, 3 FIXED, 7 HEDGE;
+- connections: 7 OK, 3 HEDGE, 1 UNVERIFIED;
+- sensitive topics: 7 OK;
+- open questions: 7 resolved, 6 partly resolved, 8 still open.
+
+About 70 sources were opened (listed below).
+
+### Corrections (before → after → source)
+
+1. **Base text of the Hesiod quotations (header; Quotations 1, 5).** Before: "Gutenberg #348 = Evelyn-White 1914". After: Gutenberg #348 follows the 1936 revised text. Th. 117 "foundations" → **"foundation"**; Th. 535 "had a dispute at Mecone" → **"were divided at Mecone"**; Th. 159–160 Gutenberg drops "and she thought a crafty and an evil wile. Forthwith"; W&D 100 "But the rest, countless plagues" → **"But the other countless plagues"**; "Argos-Slayer" → **"Argus-Slayer"**. Source: archive.org `hesiodhomerichym00hesi_0` (MCMXIV); `hesiodhomerichym1914hesi` is a 1943 reprint of the 1936 revision.
+2. **Line numbers of quotations.** Th. 497–500 → **498–500**; W&D 174–176 → **174–178**; HH5 21–25 → **21–24**. Source: Perseus Greek TEI.
+3. **Exact 1914 wording inside claims.** Claim 12 → "After them was born Cronos the wily, youngest and most terrible of her children, and he hated his lusty sire."; claim 35 "relying on these he rules" → "In them he trusts and rules over mortals and immortals"; claim 73 → "For from her is the race of women and female kind". Source: 1914 scan.
+4. **Murray wording.** Il. 14.258–261 → "Night that bends to her sway both gods and men… for he had awe lest he do aught displeasing to swift Night"; Il. 5.860 → "loud as nine thousand warriors or ten thousand cry in battle"; Od. 5.127 "fallow field" → **"fallow land"**; Il. 14.325 "a joy to mortals" → **"the joy of mortals"**; Il. 16.672 → **"the twin brethren, Sleep and Death"**; Il. 5.341 → "for they eat not bread neither drink flaming wine". Source: Murray Loeb scans.
+5. **Gaia's children (claim 11).** Before: she also bore "the Nymphs". After: she bore Ouranos, the Mountains ("graceful haunts of the goddess-Nymphs") and Pontus, "without sweet union of love". Source: Th. 126–132.
+6. **Who was disgorged last (claim 31).** Before: Hestia "disgorged last" (Apd. 1.1.5; 1.2.1). After: Apollodorus says only that Hestia was swallowed first, and that Kronos brought up "first the stone and then the children". The "disgorged last" idea is Evelyn-White's 1914 footnote to HH5. Source: Frazer, Apd.; 1914 scan.
+7. **Van Dongen citation (claims 34, 38; bibliography 22).** Before: "The Hittite *Song of Going Forth* (CTH 344): A Reconsideration of the Narrative". After: the GRBS 51 (2011) 180–201 article at the cited URL is **"The 'Kingship in Heaven'-Theme of the Hesiodic Theogony: Origin, Function, Composition"**. Content confirmed (pp. 183–189, 196). Source: GRBS PDF.
+8. **Mekone (claim 67; map).** Quotation fixed as in no. 1. Mekone = Sicyon is not in any ancient source opened, so Sicyon is cut from the map.
+9. **Erasmus (claim 78; bibliography 19; numbers table).** Before: "1520 Froben-type edition". After: archive.org `bub_gb_IALU3tjjWoEC` is the **1520 Aldine edition (Venice)**; the *pyxis* passage, with Epimetheus opening it, is in its text. The 1508 first edition was not opened. Source: scan title page and OCR.
+10. **Niobid Painter Pandora krater (claim 80; image 3).** Number UNVERIFIED → **British Museum 1856,1213.1 (Cat. Vases E 467)**, from Altamura. Source: Commons file description (ArchaiOptix).
+11. **Deucalion (claim 88).** "*Catalogue* fr. 2–4" → **Evelyn-White fr. 1**: Deucalion son of Prometheus and **Pronoea**. Source: 1914 scan.
+12. **Thucydides on the altar (claim 94).** Before: "who as archon dedicated". After, Crawley: "who dedicated during his term of office the altar to the twelve gods in the market-place". Thuc. 6.54.7 adds that the inscription was later obliterated. Source: Gutenberg #7142.
+13. **Gadbery (claim 95; bibliography 25).** *Hesperia* without volume → ***Hesperia* 61.4 (1992) 447ff.**, DOI 10.2307/148235. Source: Crossref; PDF.
+14. **Hera's sanctuaries (claim 115).** "(M)" and "loci not rechecked" → Hdt. 1.31.2 (Argos), Hdt. 3.60.4 (Samos), Paus. 5.16.1 (Olympia).
+15. **Troy's walls (claim 120).** Before: "with Apollo he built Troy's walls". After: in Il. 21.446–449 Poseidon built the wall **while Apollo herded Laomedon's cattle**; at Il. 7.452–453 the two built it together. Print "Poseidon (with Apollo's help, in one version)".
+16. **Ares' sanctuary (claim 139).** "Few major ones; temple in the Agora (theoi, UNVERIFIED)" → Paus. 1.8.4: a sanctuary of Ares in the Agora, with a statue by Alcamenes.
+17. **"Hestia gave her seat to Dionysus" (claim 162; popular errors).** UNVERIFIED → its origin is found: Robert Graves, *The Greek Myths* (1955), §27.k. No ancient source.
+18. **Nereus' parentage (4A).** "Gaia + Pontus → Nereus" → **Pontus → Nereus (Th. 233)**; Pontus + Gaia → Thaumas, Phorcys, Ceto, Eurybia (237–239).
+19. **Coordinates (map table).** Askra (old point about 9 km off), Helicon, Chalcis, Parnassus, Lyktos, Palaipaphos, Othrys, Nestor's Palace, Lemnos, Etna, the Corycian cave (Cilicia) and Hattusa adjusted to Pleiades.
+20. **Foundry Painter cup (image 47).** Berlin number UNVERIFIED → **Berlin F 2294**. Source: Commons metadata.
+21. **Second Hestia image (image 58).** "Not found" → the **Sosias cup, Berlin F 2278** (CC BY-SA 4.0 on Commons).
+
+### Cuts
+
+- "The oldest surviving European book" for the Derveni papyrus (journalistic; not in a scholarly source opened).
+- Orphic Phanes, the cosmic egg and Zagreus (claim 46): no source opened.
+- Sicyon as Mekone, from the map.
+- Sacred animals and plants found only on theoi.com, with no ancient locus opened: the olive for Zeus; the cuckoo, lion and pomegranate for Hera; the swan, raven, wolf and cypress for Apollo; the serpent, dog and vulture for Ares; the pig and chaste-tree for Hestia; and similar items marked "Drop" in the gallery notes. The owl for Athena (coins), the eagle for Zeus (Il. 24.310–311), the dolphin and trident for Poseidon, and the vine and ivy for Dionysus (HH7) stay.
+- Work at the Altar of the Twelve Gods in 2011 and later (Wikipedia only).
+- West's and Panofsky's "Psyche's box" explanation (reached only via Wikipedia).
+- The Jones (1935) translation of Pausanias as a quotation: it may still be in copyright, so paraphrase it.
+- "Hesiod contemporary with the Assyrian empire at its height" (no source opened).
+
+### Residual risks the writer must hedge
+
+- **Hesiod's date.** Print "around 700 BCE". Scholars' ranges run from 730 to 660, and most think he came after Homer.
+- **Authorship of the Theogony's ending** (from line 963 or 1020) is not checked in a scholarly source: write "probably added later".
+- **The Hittite Kumarbi myth.** Rutherford 2018 confirms the story but gives neither the tablets' date nor the route to Greece. Clay & Vergados say "consensus has not yet been reached". Print "Hittite tablets from Hattusa, centuries older than Hesiod" and "no one knows exactly how the story travelled".
+- **Linear B gods.** Hermes is "probably" there; Ares and Apollo are "possible early forms"; Athena is "maybe"; Hades and Persephone are "not certainly attested". Pylos Tn 316 "human offerings" is a debate, not a fact.
+- **The Twelve.** There was no fixed list. Hestia's absence from the Parthenon frieze is "usually identified", not certain. Hermes' "twelve portions" in HH4 is only "perhaps" the Twelve Gods.
+- **The Derveni papyrus copy date** (c. 340–320 BCE) is at search-result level only: print "copied in the 300s BCE".
+- **Erasmus 1508.** Say "Erasmus, in his *Adages* (first published 1508; the 1520 edition has the box)". Do not quote the 1508 text.
+- **Aristophanes' *Birds* in 414 BCE** is standard but was not confirmed in a source opened.
+- **The "six pomegranate seeds"** version: the source is not identified. Say "later retellings".
+- **Calypso.** Hesiod's Oceanid Calypso may be a different figure from Homer's daughter of Atlas.
+- **Images.** Image 10 (NAMA cylindrical altar) has no inventory number. Images 16, 37 and 59 are Etruscan (or Faliscan), not Greek: caption them that way. For the Sosias cup, choose a frame in which Hestia's painted name is visible. All CC BY / CC BY-SA images need attribution.
+- **Murray Iliad vol. 2 scan** (`iliad0002home_j4s0`) may be a reprint. Its wording matches Perseus' Murray.
+
+### Verified coordinates (map-ready; Pleiades places dump, 11 Dec 2026)
+
+| Site | Lat | Lon | Site | Lat | Lon |
+|---|---|---|---|---|---|
+| Askra | 38.33 | 23.08 | Lemnos (island centre) | 39.91 | 25.23 |
+| Mt Helicon | 38.35 | 22.82 | Mt Etna | 37.76 | 14.98 |
+| Chalcis | 38.46 | 23.62 | Corycian cave (Cilicia) | 36.45 | 34.11 |
+| Aulis | 38.43 | 23.59 | Mt Kasios / Jebel Aqra | 35.95 | 35.97 |
+| Delphi | 38.48 | 22.50 | Hattusa | 40.01 | 34.62 |
+| Mt Parnassus | 38.54 | 22.62 | Dodona | 39.55 | 20.79 |
+| Lyktos (Crete) | 35.21 | 25.37 | Isthmia | 37.92 | 22.99 |
+| Kythera (ancient town) | 36.23 | 23.03 | Cape Sounion | 37.65 | 24.03 |
+| Palaipaphos (Cyprus) | 34.71 | 32.58 | Brauron | 37.93 | 23.99 |
+| Mt Olympus | 40.09 | 22.36 | Ephesus | 37.94 | 27.34 |
+| Mt Othrys (range) | 39.02 | 22.71 | Argive Heraion | 37.69 | 22.77 |
+| Altar of the Twelve Gods | 37.98 | 23.72 | Samos Heraion | 37.67 | 26.89 |
+| Athens | 37.97 | 23.72 | Mt Kyllene | 37.94 | 22.40 |
+| Eleusis | 38.04 | 23.54 | Delos | 37.40 | 25.27 |
+| Olympia | 37.64 | 21.63 | Cyme (Aeolis) | 38.76 | 26.94 |
+| Chania (Kydonia) | 35.52 | 24.02 | Thespiai | 38.29 | 23.15 |
+| Pylos (Nestor's Palace) | 37.03 | 21.69 | Derveni tombs | 40.72 | 22.97 |
+| Knossos | 35.30 | 25.16 | Locri | 38.23 | 16.24 |
+| Idaean Cave | 35.21 | 24.83 | Sicyon (not for the map as Mekone) | 37.98 | 22.71 |
+
+Knossos, Kydonia and the Idaean Cave match `research/02`. Do not use Pleiades' "Casius Mons" in Egypt, or the Corycian cave on Parnassus (38.52, 22.52), for the Typhon story.
+
+### Safe-to-print summary (final wording)
+
+1. Hesiod is the first Greek poet who tells us about himself. He names himself in the *Theogony* and says the Muses taught him song while he herded lambs under Mount Helicon.
+2. His father had sailed from Cyme, in Aeolis on the coast of Asia Minor, "lacking a good livelihood", and settled at Ascra in Boeotia, a village Hesiod called "bad in winter, sultry in summer, and good at no time".
+3. Hesiod lived around 700 BCE. Ancient writers argued over whether he or Homer came first; most modern scholars think Hesiod came a little after Homer.
+4. Hesiod's one sea voyage was the short crossing from Aulis to Chalcis, where he won a tripod with a song at funeral games and gave it to the Muses of Helicon.
+5. The *Theogony* ("birth of the gods") has about 1,020 lines; the *Works and Days* has 828.
+6. "Verily at the first Chaos came to be" (Hesiod, tr. Evelyn-White, 1914). Chaos means a gap or empty space, not a mess. Next came Earth (Gaia), Tartarus and Eros.
+7. Night, born from Chaos, bore Aether (the bright upper air) and Day; on her own she bore Doom, Death, Sleep, Dreams, Strife and other dark powers.
+8. Earth bore Ouranos (Sky) "equal to herself, to cover her on every side", then the Mountains and the Sea (Pontus), without a partner.
+9. Earth and Sky had twelve Titans, then three one-eyed Cyclopes and three Hundred-Handers, each with fifty heads.
+10. Ouranos hid his children inside Earth. She made a great sickle, and only the youngest Titan, Kronos, dared to use it: he castrated his father.
+11. Aphrodite was born from the sea foam around Ouranos' severed parts, came first to Cythera and then to Cyprus.
+12. Kronos swallowed each of his children by Rhea: Hestia, Demeter, Hera, Hades and Poseidon. Rhea hid the last, Zeus, in a cave on Crete and gave Kronos a stone wrapped in swaddling clothes instead.
+13. Kronos brought the children up again, "first the stone which he had swallowed last". Zeus set the stone up at Delphi, "to be a sign thenceforth and a marvel to mortal men".
+14. Pausanias, a 2nd-century-CE travel writer, was shown a stone at Delphi that was oiled every day and wrapped in raw wool at festivals; this was not the famous *omphalos*.
+15. The Cyclopes gave Zeus thunder, lightning and the thunderbolt: "In them he trusts and rules over mortals and immortals."
+16. The war between Titans and Olympians lasted "ten full years". The Hundred-Handers hurled three hundred rocks from their strong hands, and the Titans were locked in Tartarus.
+17. An anvil dropped from the sky would fall nine days and nights and reach earth on the tenth; dropped from earth, it would take as long again to reach Tartarus.
+18. Zeus' last enemy was Typhoeus, a monster with a hundred snake heads, the youngest child of Earth and Tartarus. Zeus blasted him and threw him into Tartarus.
+19. A much older Hittite story from Hattusa, in what is now Turkey, has the same pattern: Sky is overthrown by Kumarbi, who bites off his genitals, and Kumarbi is overthrown by the Storm-god; Kumarbi is even given a stone to eat. No one knows exactly how the story reached Greece.
+20. In the *Iliad* Zeus, Poseidon and Hades divide the world by lot: sky, sea and the underworld; earth and Olympus are shared.
+21. Homer makes Zeus the eldest of the brothers; Hesiod makes him the youngest.
+22. Zeus swallowed his first wife, Metis (Wisdom), and Athena was later born from his head, in full armour.
+23. At Mekone, Prometheus tricked Zeus into choosing the bones wrapped in shining fat, leaving the meat for humans. That is why, Hesiod says, people burn bones for the gods.
+24. Zeus hid fire, and Prometheus stole it back in a hollow fennel stalk. Zeus chained him to a pillar and sent an eagle to eat his liver, which grew back each night.
+25. The Caucasus mountains and Prometheus making humans out of clay come from later writers, not Hesiod.
+26. As punishment for the fire, the gods made the first woman. Hesiod calls her Pandora, "All-gifts", because all the gods gave her gifts.
+27. Pandora's container was a large storage jar (*pithos*), not a box. Only Hope stayed inside, under its lip. The "box" comes from the Dutch scholar Erasmus' *Adages* in the 1500s.
+28. Hesiod's view of women is openly hostile: he compares them to drones in a beehive. This is one poet's opinion around 700 BCE.
+29. Hesiod tells of five "races" of humans (gold, silver, bronze, heroes and iron), and says he lives in the iron race. The Roman poet Ovid later turned this into four "ages".
+30. Deucalion and Pyrrha survived Zeus' flood in a chest and repopulated the world by throwing stones over their shoulders. In Hesiod's lost *Catalogue of Women*, Deucalion is Prometheus' son.
+31. The Greeks spoke of "the Twelve Gods", but who the twelve were varied from place to place.
+32. The Altar of the Twelve Gods in the Athenian Agora was dedicated around 522 BCE by the tyrant Peisistratus' grandson. Athenians measured road distances from it, and most of it now lies under the Athens–Piraeus railway.
+33. Herodotus thought the Greeks got the idea of twelve gods from Egypt.
+34. Clay tablets in Linear B from about 1400–1200 BCE already name Zeus, Hera, Poseidon, Artemis and Dionysus, and probably Hermes. Athena may be the "Mistress of Atana".
+35. Demeter, Aphrodite, Hephaestus and Hestia are not found on the Linear B tablets.
+36. At Pylos, Poseidon seems to have been the most important god.
+37. Hestia, goddess of the hearth, swore to stay a virgin, and receives a share of every sacrifice. In Homer she is not a goddess at all: *histiē* is just the word for "hearth".
+38. The story that Hestia gave up her Olympian seat to Dionysus is modern; the earliest version found is in Robert Graves' *The Greek Myths* (1955).
+39. Dionysus is the only one of the usual twelve with a mortal mother, Semele.
+40. In the Homeric Hymn, pirates kidnapped Dionysus. Wine flowed over the ship, a vine and ivy grew up the mast, he became a lion, and the sailors leapt overboard and became dolphins.
+41. Hermes, on the day he was born, invented the lyre from a tortoise shell and stole Apollo's cattle.
+42. Hephaestus had handmaidens made of gold, "in the semblance of living maids", who could think and speak (*Iliad* 18, tr. Murray).
+43. In the *Iliad*, Ares, wounded by a mortal, bellows as loud as nine or ten thousand warriors, and Zeus calls him the most hateful of the gods.
+44. Persephone was seized by Hades with Zeus' consent. Because she ate a pomegranate seed, she spends a third of the year below.
+45. Hades rules the dead; he is not Death himself, and not a devil. Death (Thanatos) and Sleep (Hypnos) are twin brothers.
+46. The nine Muses are daughters of Zeus and Memory. Giving each Muse her own art is a later idea.
+47. Even Zeus feared Night: he held back his anger "for he had awe lest he do aught displeasing to swift Night" (*Iliad* 14).
+48. The gods' blood is ichor, "for they eat not bread neither drink flaming wine"; they eat ambrosia and drink nectar.
+
+### Sources opened by the verifier (c. 70)
+
+- **Primary texts, Perseus TEI (Greek, Latin, English):** Hesiod *Theogony*, *Works and Days*; Homer *Iliad*, *Odyssey* (Greek and Murray); Homeric Hymns 2, 3, 4, 5, 7, 28 and 29; Apollodorus (Greek and Frazer); Pausanias (Jones; books 1, 2, 5, 9 and 10); Herodotus (Godley); Thucydides (Hobbes, Perseus eng4); Aeschylus *Prometheus Bound* (Smyth); Plato *Phaedrus* (Fowler); Aristophanes *Birds* (Greek); Pindar *Olympian* 9; Ovid *Metamorphoses* 1 (Latin and More).
+- **Scans, archive.org:** Evelyn-White 1914 (`hesiodhomerichym00hesi_0`) and the 1936 revision reprint (`hesiodhomerichym1914hesi`); Murray *Odyssey* vol. 1 (`odysseymurray01homeuoft`); Murray *Iliad* vols. 1–2 (`iliadmurray01homeuoft`, `iliadmurray02homeuoft`, `iliad0002home_j4s0`); Erasmus *Adagia* 1520 Aldine (`bub_gb_IALU3tjjWoEC`) and 1558.
+- **Project Gutenberg:** #348 (Evelyn-White, revised text) and #7142 (Thucydides, Crawley).
+- **Scholarship:** Clay & Vergados, introduction excerpt (Cambridge); Rutherford 2018 (CentAUR, published version); van Dongen, GRBS 51 (2011); Palaima 1998 and 2004 (UT Austin PDFs); Gadbery, *Hesperia* 61 (1992) PDF and Crossref record; BMCR 2006.10.29 (Derveni papyrus); Robert Graves, *The Greek Myths*, §27 (text check).
+- **Gazetteer:** Pleiades places dump (CSV), for about 40 places.
+- **Museum and image APIs:** Met Collection API (22 objects, all `isPublicDomain` true); Cleveland Museum of Art Open Access API (18 objects, all CC0); Wikimedia Commons API (about 35 files' licences and descriptions).
+- **Consistency checks:** `research/00-epic-and-homer.md`, `research/02-minoans.md`, `research/03` (Linear B gods), `research/08`.
+- **Search-result level only:** Beazley Archive 200108 (the Sosias cup); the Derveni copying date; Panofsky, *Pandora's Box* (1956).
+
+Not opened, and treated as such: the 1508 Erasmus first edition; British Museum and Berlin collection pages; the UNESCO Derveni page (not re-opened); the Oxford Classical Dictionary; Wikidata (rate-limited; Pleiades used instead).

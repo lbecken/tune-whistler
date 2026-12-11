@@ -1,0 +1,171 @@
+<section class="spread c07s1" data-part="2" data-chapter="7" data-title="The Iliad" data-from="-800" data-to="-600" data-dates="The Iliad takes shape, 8th–7th century BCE">
+
+  <style>
+    /* scoped to this spread */
+    .c07s1 .xref { font: 700 7.6pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .c07s1 .xref::before { content: "\2192\2009"; }
+    .c07s1 .ref { font: 600 7pt/1 var(--f-sans); color: var(--ink-soft); white-space: nowrap; font-style: normal; }
+
+    /* --- the 24-book strip --- */
+    .c07s1 .books { margin: 0; align-self: end; }
+    .c07s1 .books svg { display: block; overflow: visible; }
+    .c07s1 .books text { font-family: var(--f-sans); fill: var(--ink); }
+    .c07s1 .books .trk { font-size: 2.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; fill: var(--accent); }
+    .c07s1 .books .sm { font-size: 2.5px; fill: var(--ink-soft); }
+    .c07s1 .books .r { text-anchor: end; }
+    .c07s1 .books .sc { stroke: var(--ink-soft); stroke-width: .25; }
+    .c07s1 .books .bl { font-size: 2.5px; font-weight: 700; fill: var(--ink-soft); text-anchor: middle; }
+    .c07s1 .books .bn { font-size: 4.2px; font-weight: 700; fill: var(--accent); }
+    .c07s1 .books .kt { font-size: 2.5px; letter-spacing: -.01em; font-weight: 700; fill: #fff; }
+    .c07s1 .books .lb { font-size: 2.5px; fill: var(--ink-soft); }
+    .c07s1 .books .w { fill: #fff; }
+    .c07s1 .books .lb.w { fill: #EADDEB; }
+    .c07s1 .books .dl { font-size: 2.5px; font-weight: 600; text-anchor: middle; fill: var(--ink); }
+    .c07s1 .books .dl.w { fill: #fff; }
+    .c07s1 .books .ft { font-size: 2.6px; fill: var(--ink-soft); }
+    .c07s1 .books .ft .b { font-weight: 700; fill: var(--ink); }
+
+    /* --- the first line --- */
+    .c07s1 .first { display: grid; grid-template-columns: 50mm 1fr; padding: 0; color: #EFE6D8; border-top: none;
+      background: linear-gradient(100deg, #2B1230 0%, #46204C 45%, #5E2B63 100%); }
+    .c07s1 .first::before { content: none; }
+    .c07s1 .first .word-side { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 1.2mm; padding: 3.6mm 3mm 3.6mm 4mm; border-right: .25mm solid rgba(239,230,216,.28); }
+    .c07s1 .first .glabel { font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: #E7B7CF; }
+    .c07s1 .first .word { font: 400 27pt/1.05 var(--f-greek); color: #FBEFE3; }
+    .c07s1 .first .tl { font: italic 400 10.5pt/1.2 var(--f-serif); color: #EFE6D8; }
+    .c07s1 .first .note { font: 400 7.6pt/9.8pt var(--f-sans); color: #D9CBD6; }
+    .c07s1 .first .line-side { display: flex; flex-direction: column; justify-content: center; gap: 1.5mm; padding: 3.6mm 5mm 3.6mm 5mm; }
+    .c07s1 .first .gline { font: 400 17.5pt/1.15 var(--f-greek); color: #FBEFE3; }
+    .c07s1 .first .gline b { font-weight: 400; color: #F2C66B; }
+    .c07s1 .first .gtl { font: italic 400 10pt/1.2 var(--f-serif); color: #EFE6D8; }
+    .c07s1 .first .lit { font: 600 8.4pt/11pt var(--f-sans); color: #EFE6D8; }
+    .c07s1 .first .murray { font: italic 400 9pt/12pt var(--f-serif); color: #E4D9CC; border-top: .25mm solid rgba(239,230,216,.28); padding-top: 1.6mm; }
+    .c07s1 .first .ref { color: #C9B3C2; }
+
+    /* --- who fights for whom --- */
+    .c07s1 .cast { display: grid; grid-template-columns: 1fr 44mm 1fr; grid-template-rows: auto auto 1fr auto; column-gap: 3mm; row-gap: 2.2mm; }
+    .c07s1 .cast > .subhead { grid-column: 1 / -1; margin: 0; }
+    .c07s1 .cast .side-h { font: 600 15pt/1 var(--f-display); color: var(--ink); border-bottom: .6mm solid var(--accent); padding-bottom: 1.2mm; display: flex; justify-content: space-between; align-items: baseline; }
+    .c07s1 .cast .side-h small { font: 400 7.4pt/1 var(--f-sans); color: var(--ink-soft); }
+    .c07s1 .cast .tro .side-h { flex-direction: row-reverse; text-align: right; }
+    .c07s1 .cast .gods { background: var(--paper-deep); padding: 2.4mm 2.6mm; font: 400 8pt/10.6pt var(--f-sans); }
+    .c07s1 .cast .gods .lab, .c07s1 .cast .men .lab { display: block; font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 1mm; }
+    .c07s1 .cast .gods b { font-weight: 700; }
+    .c07s1 .cast .men { font: 400 8.2pt/11pt var(--f-sans); }
+    .c07s1 .cast .men ul { list-style: none; margin: 0; padding: 0; }
+    .c07s1 .cast .men li { padding: 1.25mm 0; border-bottom: .25mm solid var(--rule); }
+    .c07s1 .cast .men li b { font-weight: 700; }
+    .c07s1 .cast .men li span { color: var(--ink-soft); }
+    .c07s1 .cast .tro { text-align: right; }
+    .c07s1 .cast .zeus { grid-column: 2; grid-row: 2 / 4; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1.4mm; padding-top: 1mm; font: 400 8pt/10.6pt var(--f-sans); }
+    .c07s1 .cast .zeus svg { display: block; }
+    .c07s1 .cast .zeus h4 { font: 600 15pt/1 var(--f-display); margin: 0; }
+    .c07s1 .cast .chain { grid-column: 1 / -1; display: flex; align-items: center; gap: 2mm; background: var(--paper-deep); padding: 1.8mm 2.6mm; font: 400 7.8pt/10pt var(--f-sans); }
+    .c07s1 .cast .chain .lab { font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+    .c07s1 .cast .chain .ar { color: var(--accent); font-weight: 700; }
+    .c07s1 .nums { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 0 3mm; border-top: .6mm solid var(--accent); }
+    .c07s1 .nums > div { font: 400 7.4pt/9.4pt var(--f-sans); color: var(--ink-soft); padding-top: 1.6mm; }
+    .c07s1 .nums > div:nth-child(n+3) { border-top: .25mm solid var(--rule); }
+    .c07s1 .nums b { display: block; font: 600 19pt/1 var(--f-display); color: var(--accent); margin-bottom: .6mm; }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c12e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 7 · The Iliad</div>
+    <h1>The Rage of Achilles</h1>
+    <p class="standfirst">In the tenth year of the war for Troy, the Greeks’ greatest fighter quarrels with their king. The <i>Iliad</i> follows <b>the rage of Achilles</b> for about fifty days, and ends at a funeral.</p>
+  </header>
+
+  <figure class="fig" style="grid-column: c1 / c7e; grid-row: r3 / r7e">
+    <img data-img="c07-poem-achilles-tent-cup" style="--pos: 22% 50%" alt="Red-figure painting on the outside of a cup: a man sits on a stool inside a tent, wrapped from head to foot in a cloak; a bearded man with a staff stands at the right">
+    <figcaption><b>Achilles sulks.</b> Wrapped in his cloak, he sits in his tent while, further round the cup, a herald leads Briseis away. Athenian cup by the Briseis Painter, c. 485–480 BCE; British Museum, London. Briseis was a war captive, an enslaved woman given to Achilles as his prize.</figcaption>
+  </figure>
+
+  <div class="text" style="grid-column: c8 / c12e; grid-row: r3 / r7e">
+      <h3>What the Iliad leaves out</h3>
+      <p>This is not the story of the Trojan War. Scholars count between 50 and 54 days, depending on how they count. The Wooden Horse, the death of Achilles and the fall of Troy are not in it. Dying, Hector only foretells that Paris and Apollo will kill Achilles at the Scaean gate <span class="ref">22.359–360</span>. <span class="xref" data-chapter="4">Chapter 4</span></p>
+      <p>The spark: Agamemnon refuses to give back a priest’s daughter, Apollo sends a plague, and when Agamemnon gives her up he takes Achilles’ prize, Briseis. Thetis asks Zeus to let the Trojans win until the Greeks honor her son. Zeus nods, and Olympus shakes.</p>
+  </div>
+
+  <aside class="box first" style="grid-column: c1 / c12e; grid-row: r8 / r9e">
+    <div class="word-side">
+      <div class="glabel">The first word</div>
+      <div class="word" lang="el">μῆνιν</div>
+      <div class="tl">mēnin, from mēnis</div>
+      <p class="note">Wrath. Homer uses it mostly for the anger of gods; Achilles is the only human who has it.</p>
+    </div>
+    <div class="line-side">
+      <div class="gline" lang="el"><b>μῆνιν</b> ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος</div>
+      <div class="gtl">mēnin aeide, thea, Pēlēïadeō Achilēos</div>
+      <div class="lit">Word for word: “Wrath sing, goddess, of Peleus’ son Achilles.” <span class="ref">1.1</span></div>
+      <p class="murray">“The wrath do thou sing, O goddess, of Peleus’ son, Achilles, that baneful wrath which brought countless woes upon the Achaeans.” <span class="ref">1.1–2, trans. A. T. Murray, 1924</span></p>
+    </div>
+  </aside>
+
+  <figure class="books" style="grid-column: c1 / c24e; grid-row: r10 / r12e">
+<svg viewBox="0 0 408 60" width="408mm" height="60mm" role="img" aria-label="Diagram: the 24 books of the Iliad as a strip of cells with bars for their length, the eight key scenes shaded, and the days of the story under them. Book 1 covers 21 days; Books 2 to 22 cover six days; Book 24 covers 21 days.">
+<defs><pattern id="c07hatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="1.6" fill="var(--paper-deep)"/><line x1="0" y1="0" x2="0" y2="1.6" stroke="#B8AC98" stroke-width=".45"/></pattern></defs>
+<text class="trk" x="0" y="3">The Iliad in 24 books</text><text class="sm" x="0" y="6.6">Bar height = length of each book · the eight key scenes are shaded</text><text class="trk" x="218" y="3">Books 13–24</text><line class="sc" x1="407.80" y1="21.50" x2="407.80" y2="14.62"/><line class="sc" x1="406.60" y1="14.62" x2="407.80" y2="14.62"/><text class="sm r" x="405.80" y="15.52">500 lines</text><rect x="0.00" y="13.10" width="15.10" height="8.40" fill="#86608C"/><rect x="0.00" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="1.00" y="27.6">1</text><text class="kt" x="1.00" y="31.40">The</text><text class="kt" x="1.00" y="34.35">quarrel</text><text class="lb w" x="1.00" y="37.80">Agamemnon</text><text class="lb w" x="1.00" y="40.75">takes</text><text class="lb w" x="1.00" y="43.70">Briseis</text><rect x="15.90" y="9.44" width="15.10" height="12.06" fill="#CDBFD0"/><rect x="15.90" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="16.90" y="27.6">2</text><text class="lb" x="16.90" y="31.40">Catalogue</text><text class="lb" x="16.90" y="34.35">of Ships</text><rect x="31.80" y="15.16" width="15.10" height="6.34" fill="#CDBFD0"/><rect x="31.80" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="32.80" y="27.6">3</text><text class="lb" x="32.80" y="31.40">Paris duels</text><text class="lb" x="32.80" y="34.35">Menelaus</text><rect x="47.70" y="14.02" width="15.10" height="7.48" fill="#CDBFD0"/><rect x="47.70" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="48.70" y="27.6">4</text><text class="lb" x="48.70" y="31.40">The truce</text><text class="lb" x="48.70" y="34.35">is broken</text><rect x="63.60" y="9.00" width="15.10" height="12.50" fill="#CDBFD0"/><text class="bl" x="71.15" y="8.10">909</text><rect x="63.60" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="64.60" y="27.6">5</text><text class="lb" x="64.60" y="31.40">Diomedes</text><text class="lb" x="64.60" y="34.35">wounds two</text><text class="lb" x="64.60" y="37.30">gods</text><rect x="79.50" y="14.23" width="15.10" height="7.27" fill="#86608C"/><rect x="79.50" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="80.50" y="27.6">6</text><text class="kt" x="80.50" y="31.40">Hector and</text><text class="kt" x="80.50" y="34.35">Andromache</text><text class="lb w" x="80.50" y="37.80">A last</text><text class="lb w" x="80.50" y="40.75">goodbye</text><rect x="95.40" y="14.87" width="15.10" height="6.63" fill="#CDBFD0"/><rect x="95.40" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="96.40" y="27.6">7</text><text class="lb" x="96.40" y="31.40">Hector duels</text><text class="lb" x="96.40" y="34.35">Ajax; the</text><text class="lb" x="96.40" y="37.30">Greeks build</text><text class="lb" x="96.40" y="40.25">a wall</text><rect x="111.30" y="13.73" width="15.10" height="7.77" fill="#CDBFD0"/><rect x="111.30" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="112.30" y="27.6">8</text><text class="lb" x="112.30" y="31.40">Trojans</text><text class="lb" x="112.30" y="34.35">camp on</text><text class="lb" x="112.30" y="37.30">the plain</text><rect x="127.20" y="11.75" width="15.10" height="9.75" fill="#86608C"/><rect x="127.20" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="128.20" y="27.6">9</text><text class="kt" x="128.20" y="31.40">The</text><text class="kt" x="128.20" y="34.35">embassy</text><text class="lb w" x="128.20" y="37.80">Achilles</text><text class="lb w" x="128.20" y="40.75">refuses</text><text class="lb w" x="128.20" y="43.70">the gifts</text><rect x="143.10" y="13.54" width="15.10" height="7.96" fill="#CDBFD0"/><rect x="143.10" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="144.10" y="27.6">10</text><text class="lb" x="144.10" y="31.40">A night</text><text class="lb" x="144.10" y="34.35">raid</text><rect x="159.00" y="9.85" width="15.10" height="11.65" fill="#CDBFD0"/><rect x="159.00" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="160.00" y="27.6">11</text><text class="lb" x="160.00" y="31.40">Greek</text><text class="lb" x="160.00" y="34.35">leaders</text><text class="lb" x="160.00" y="37.30">wounded</text><rect x="174.90" y="15.02" width="15.10" height="6.48" fill="#CDBFD0"/><rect x="174.90" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="175.90" y="27.6">12</text><text class="lb" x="175.90" y="31.40">Hector</text><text class="lb" x="175.90" y="34.35">smashes</text><text class="lb" x="175.90" y="37.30">the gate</text><rect x="218.00" y="9.99" width="15.10" height="11.51" fill="#CDBFD0"/><rect x="218.00" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="219.00" y="27.6">13</text><text class="lb" x="219.00" y="31.40">Poseidon</text><text class="lb" x="219.00" y="34.35">helps the</text><text class="lb" x="219.00" y="37.30">Greeks</text><rect x="233.90" y="14.34" width="15.10" height="7.16" fill="#CDBFD0"/><rect x="233.90" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="234.90" y="27.6">14</text><text class="lb" x="234.90" y="31.40">Hera</text><text class="lb" x="234.90" y="34.35">distracts</text><text class="lb" x="234.90" y="37.30">Zeus</text><rect x="249.80" y="11.24" width="15.10" height="10.26" fill="#CDBFD0"/><rect x="249.80" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="250.80" y="27.6">15</text><text class="lb" x="250.80" y="31.40">Trojans</text><text class="lb" x="250.80" y="34.35">reach the</text><text class="lb" x="250.80" y="37.30">ships</text><rect x="265.70" y="9.58" width="15.10" height="11.92" fill="#86608C"/><rect x="265.70" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="266.70" y="27.6">16</text><text class="kt" x="266.70" y="31.40">Patroclus</text><text class="lb w" x="266.70" y="34.85">Dies in</text><text class="lb w" x="266.70" y="37.80">Achilles’</text><text class="lb w" x="266.70" y="40.75">armor</text><rect x="281.60" y="11.04" width="15.10" height="10.46" fill="#CDBFD0"/><rect x="281.60" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="282.60" y="27.6">17</text><text class="lb" x="282.60" y="31.40">The fight</text><text class="lb" x="282.60" y="34.35">for his</text><text class="lb" x="282.60" y="37.30">body</text><rect x="297.50" y="13.02" width="15.10" height="8.48" fill="#86608C"/><rect x="297.50" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="298.50" y="27.6">18</text><text class="kt" x="298.50" y="31.40">The shield</text><text class="lb w" x="298.50" y="34.85">A god</text><text class="lb w" x="298.50" y="37.80">makes new</text><text class="lb w" x="298.50" y="40.75">armor</text><rect x="313.40" y="15.67" width="15.10" height="5.83" fill="#CDBFD0"/><text class="bl" x="320.95" y="14.77">424</text><rect x="313.40" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="314.40" y="27.6">19</text><text class="lb" x="314.40" y="31.40">Achilles</text><text class="lb" x="314.40" y="34.35">ends the</text><text class="lb" x="314.40" y="37.30">quarrel</text><rect x="329.30" y="14.58" width="15.10" height="6.92" fill="#CDBFD0"/><rect x="329.30" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="330.30" y="27.6">20</text><text class="lb" x="330.30" y="31.40">The gods</text><text class="lb" x="330.30" y="34.35">join the</text><text class="lb" x="330.30" y="37.30">battle</text><rect x="345.20" y="13.10" width="15.10" height="8.40" fill="#CDBFD0"/><rect x="345.20" y="23" width="15.10" height="25.5" fill="var(--paper-deep)"/><text class="bn" x="346.20" y="27.6">21</text><text class="lb" x="346.20" y="31.40">Achilles</text><text class="lb" x="346.20" y="34.35">fights a</text><text class="lb" x="346.20" y="37.30">river</text><rect x="361.10" y="14.42" width="15.10" height="7.08" fill="#86608C"/><rect x="361.10" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="362.10" y="27.6">22</text><text class="kt" x="362.10" y="31.40">Achilles</text><text class="kt" x="362.10" y="34.35">and Hector</text><text class="lb w" x="362.10" y="37.80">Hector</text><text class="lb w" x="362.10" y="40.75">dies</text><rect x="377.00" y="9.17" width="15.10" height="12.33" fill="#86608C"/><rect x="377.00" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="378.00" y="27.6">23</text><text class="kt" x="378.00" y="31.40">The games</text><text class="lb w" x="378.00" y="34.85">Funeral</text><text class="lb w" x="378.00" y="37.80">for</text><text class="lb w" x="378.00" y="40.75">Patroclus</text><rect x="392.90" y="10.44" width="15.10" height="11.06" fill="#86608C"/><rect x="392.90" y="23" width="15.10" height="25.5" fill="var(--accent)"/><text class="bn w" x="393.90" y="27.6">24</text><text class="kt" x="393.90" y="31.40">Priam and</text><text class="kt" x="393.90" y="34.35">Achilles</text><text class="lb w" x="393.90" y="37.80">Hector’s</text><text class="lb w" x="393.90" y="40.75">body is</text><text class="lb w" x="393.90" y="43.70">returned</text><rect x="0.00" y="49.70" width="15.10" height="5.2" fill="url(#c07hatch)"/><rect x="0.80" y="50.70" width="13.50" height="3.20" fill="var(--paper)"/><text class="dl" x="7.55" y="53.20">Days 1–21</text><rect x="15.90" y="49.70" width="94.60" height="5.2" fill="#3F1C43"/><text class="dl w" x="63.20" y="53.20">Day 22: battle day 1 (to 7.380) · days 23–24</text><rect x="111.30" y="49.70" width="46.90" height="5.2" fill="#3F1C43"/><text class="dl w" x="134.75" y="53.20">Day 25: battle day 2, then night</text><rect x="159.00" y="49.70" width="31.00" height="5.2" fill="#3F1C43"/><text class="dl w" x="174.50" y="53.20">Day 26: battle day 3 →</text><rect x="218.00" y="49.70" width="94.60" height="5.2" fill="#3F1C43"/><text class="dl w" x="265.30" y="53.20">← day 26 continues, into the night</text><rect x="313.40" y="49.70" width="62.80" height="5.2" fill="#3F1C43"/><text class="dl w" x="344.80" y="53.20">Day 27: battle day 4</text><rect x="377.00" y="49.70" width="15.10" height="5.2" fill="url(#c07hatch)"/><rect x="377.80" y="50.70" width="13.50" height="3.20" fill="var(--paper)"/><text class="dl" x="384.55" y="53.20">Days 27–29</text><rect x="392.90" y="49.70" width="15.10" height="5.2" fill="url(#c07hatch)"/><rect x="393.70" y="50.70" width="13.50" height="3.20" fill="var(--paper)"/><text class="dl" x="400.45" y="53.20">Days 29–49</text><text class="ft" x="0" y="58.50"><tspan class="b">Days of the poem,</tspan> counted one way: 49 in all. Published counts run from 50 to 54.</text><text class="ft" x="218" y="58.50"><tspan class="b">Four days of battle,</tspan> with the nights between them, fill more than four-fifths of the poem.</text>
+</svg>
+  </figure>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <div class="cast" style="grid-column: c13 / c24e; grid-row: r1 / r4e">
+    <h3 class="subhead">Who fights for whom</h3>
+    <div class="side-h gre" style="grid-column: 1; grid-row: 2">Achaeans <small>the Greeks</small></div>
+    <div class="side-h tro" style="grid-column: 3; grid-row: 2">Trojans <small>and allies</small></div>
+    <div class="zeus">
+      <svg viewBox="0 0 30 16" width="30mm" height="16mm" aria-hidden="true"><g fill="none" stroke="var(--accent)" stroke-width=".7" stroke-linecap="round"><path d="M15 1.5V14M9 14H21M4 4H26"/><path d="M4 4L1 10M4 4L7 10M26 4L23 10M26 4L29 10"/></g><path d="M.6 10H7.4A3.4 2.6 0 0 1 .6 10Z M22.6 10H29.4A3.4 2.6 0 0 1 22.6 10Z" fill="var(--accent)"/><circle cx="15" cy="1.6" r="1.2" fill="var(--accent)"/></svg>
+      <h4>Zeus</h4>
+      <p>Weighs the fates on golden scales. He keeps his promise to Thetis, but grieves for Hector and for his own son Sarpedon.</p>
+    </div>
+    <div class="gre" style="grid-column: 1; grid-row: 3; display: flex; flex-direction: column; gap: 2mm">
+      <div class="gods"><span class="lab">Gods on their side</span><b>Hera, Athena, Poseidon, Hermes, Hephaestus</b>; and Thetis, Achilles’ mother <span class="ref">20.33–40</span></div>
+      <div class="men"><ul>
+        <li><b>Achilles</b> <span>son of Peleus and the sea-goddess Thetis; 50 ships</span></li>
+        <li><b>Patroclus</b> <span>his older friend</span></li>
+        <li><b>Agamemnon, Menelaus</b> <span>the sons of Atreus</span></li>
+        <li><b>Odysseus, Diomedes, Nestor, the two Ajaxes</b></li>
+        <li><b>Phoenix, Idomeneus, Antilochus, Teucer</b></li>
+      </ul></div>
+    </div>
+    <div class="tro" style="grid-column: 3; grid-row: 3; display: flex; flex-direction: column; gap: 2mm">
+      <div class="gods"><span class="lab">Gods on their side</span><b>Ares, Apollo, Artemis, Leto, Aphrodite</b>, and Xanthus, the river Scamander</div>
+      <div class="men"><ul>
+        <li><b>Priam, Hecuba</b> <span>king and queen</span></li>
+        <li><b>Hector, Andromache, Astyanax</b> <span>their son and his family</span></li>
+        <li><b>Paris</b> <span>(also called Alexander)</span> <b>and Helen</b></li>
+        <li><b>Aeneas, Polydamas, Deiphobus</b></li>
+        <li><b>Sarpedon, Glaucus</b> <span>allies from Lycia</span></li>
+      </ul></div>
+    </div>
+    <div class="chain">
+      <span class="lab">A chain of deaths</span>
+      <span>Patroclus kills Sarpedon <span class="ar">›</span> Apollo, Euphorbus and Hector kill Patroclus <span class="ar">›</span> Achilles kills Hector <span class="ar">›</span> Paris and Apollo will kill Achilles (foretold)</span>
+    </div>
+  </div>
+
+  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r5 / r9e">
+    <img data-img="c07-poem-hector-astyanax-krater" style="--pos: 45% 50%" alt="Red-figure vase painting: a seated woman holds a small child, who reaches out to touch the crested helmet held by a young warrior with a shield">
+    <figcaption><b>Hector says goodbye</b> <span class="ref">Book 6</span>. Vase from Apulia, southern Italy, c. 370–360 BCE; Museo Jatta, Ruvo di Puglia. Here the baby reaches for the helmet. In Homer he screams at its horsehair crest; both parents laugh, and Hector takes it off.</figcaption>
+  </figure>
+
+  <figure class="fig" style="grid-column: c17 / c20e; grid-row: r5 / r9e">
+    <img data-img="c07-poem-thetis-armor-cup" style="--pos: 50% 45%" alt="Red-figure painting inside a cup: a bearded god seated with a hammer hands a crested helmet to a woman holding a spear and a large round shield">
+    <figcaption><b>Armor from a god</b> <span class="ref">Book 18</span>. Hephaestus gives Thetis a helmet for her son. Athenian cup by the Foundry Painter, c. 490–480 BCE; Antikensammlung, Berlin. Its outside shows men casting bronze statues in a workshop.</figcaption>
+  </figure>
+
+  <aside class="box epic" style="grid-column: c21 / c24e; grid-row: r5 / r7e">
+    <h3>After the last line</h3>
+    <p><i>The Troy Saga</i> opens with Troy falling, which the Iliad never reaches. The poem only foretells the fate of Hector’s baby: Andromache fears a Greek will “seize thee by the arm and hurl thee from the wall” <span class="ref" style="color:#C9B98F">24.734–737</span>.</p>
+    <p>The killing itself was told in later, now lost poems, which disagree on who did it. <span class="xref" data-chapter="8" style="color:#F2C66B">Chapter 8</span></p>
+  </aside>
+
+  <div class="nums" style="grid-column: c21 / c24e; grid-row: r8 / r9e">
+    <div><b>24</b>books</div>
+    <div><b>15,693</b>lines, by the standard numbering</div>
+    <div><b>c.&#8202;50</b>days of story</div>
+    <div><b>8th–7th</b>century BCE: probably composed</div>
+  </div>
+
+</section>

@@ -119,3 +119,270 @@ Apollodorus 2.5.1–2.5.12 [APOL-E], with Diodorus 4.11–4.26 [DIOD] for compar
 
 29. **Heracles as "the most-worshipped hero" — evidence.** (Add from sources opened below: see 1F continued.)
 
+29. **Hero cult and god cult were different rituals.** Gregory Nagy (Harvard, course notes) explains that sacrifice to a hero had its own Greek verb, *enagizein*; the offering was "directed toward the earth", often into "a depression in the earth", whereas sacrifice to an Olympian "was visualized as happening above earth-level"; the hero's marker (*sêma*) "ordinarily took the physical shape of a 'tomb'", and "hero cult was a fundamentally local practice". — G. Nagy, "Relevant facts about ancient Greek hero cults", https://www.uh.edu/~cldue/3307/herocults.html — **medium** (teaching page by a leading specialist; undated) — This is why Heracles, with no tomb (his body vanished from the pyre, Diodorus 4.38.5), could be worshipped everywhere.
+
+30. **Heracles as "the most widely worshipped hero" — evidence status.** I did not open a scholarly source (e.g. the OCD entry or Stafford, *Herakles*, Routledge 2012) that states this in so many words — UNVERIFIED as a superlative. What is verified: Herodotus knew temples of Heracles at Tyre and on Thasos as well as in Greece and approved of a double cult (2.44); Diodorus describes hero-offerings at Oeta, Opus and Thebes and divine sacrifices at Athens, spreading "throughout the inhabited world" (4.39.1). Safe wording: "Heracles was worshipped all over the Greek world, both as a hero and as a god."
+
+---
+
+## SPREAD 2 — THE OTHER HEROES, AND WHAT HEROES WERE FOR
+
+### 2A. Perseus — Medusa and Andromeda (home: Argos; later Tiryns/Mycenae)
+
+31. **Birth and exile.** An oracle warned Acrisius of Argos that his daughter's son would kill him; he shut Danae in "a brazen chamber under ground"; Zeus came to her "in the shape of a stream of gold"; Acrisius put mother and baby in a chest and cast it into the sea; it washed up on Seriphos, where the fisherman Dictys raised the boy. — Apollodorus 2.4.1 [APOL-E] — **high**.
+
+32. **The quest for the Gorgon's head.** King Polydectes, wanting Danae, tricked Perseus into promising the Gorgon's head. Guided by Hermes and Athena, Perseus took the one eye and one tooth shared by the three Graeae (Phorcides) until they showed him the way to the nymphs, who gave him winged sandals, the *kibisis* (bag) and the cap of Hades (invisibility); Hermes gave an adamantine sickle. Medusa "alone was mortal". He beheaded her looking "on a brazen shield, in which he beheld the image of the Gorgon", with Athena guiding his hand. — Apollodorus 2.4.2 — **high** — Note: the sandals belong to the nymphs, not Hermes' own; Pegasus is NOT Perseus' mount in the early sources (see 33, Popular errors).
+
+33. **Pegasus and Chrysaor spring from Medusa's neck.** Hesiod: "when Perseus cut off her head, there sprang forth great Chrysaor and the horse Pegasus", children of Poseidon ("the Dark-haired One"), and Pegasus "flew away … and came to the deathless gods: and he dwells in the house of Zeus and brings to wise Zeus the thunder and lightning". — Theogony 278–286 [HES-TH] — **high** — Perseus escapes by flying on winged sandals, invisible in the cap (Apollodorus 2.4.3); Steiner (2021) calls the Eleusis amphora "our earliest visual representation of Perseus' flight" (see 37).
+
+34. **Andromeda.** In Ethiopia (king Cepheus), queen Cassiepea boasted she was more beautiful than the Nereids; Poseidon sent a flood and a sea-monster; the oracle of Ammon demanded Andromeda; she was bound to a rock; Perseus killed the monster and married her, then turned her former fiancé Phineus to stone with the head, and later Polydectes and his friends on Seriphos, "each in the attitude which he happened to have struck". The head went to Athena, who put it "in the middle of her shield". — Apollodorus 2.4.3 — **high**.
+
+35. **The oracle comes true by accident.** At funeral games in Larissa Perseus threw a discus that "struck Acrisius on the foot and killed him instantly". Ashamed to inherit Argos, he swapped kingdoms and ruled Tiryns, fortifying Midea and Mycenae. — Apollodorus 2.4.4 — **high** — Map link: Argos, Tiryns, Mycenae (see Chapter 3, Mycenaeans).
+
+36. **Main sources**: Hesiod *Theogony* 270–286 and *Shield* 216–237 (Perseus with the *kibisis*, quoted by Apollodorus 2.4.2); Pindar *Pythian* 12 (for a piper's victory; date UNVERIFIED in this session); Apollodorus 2.4.1–5; Ovid *Metamorphoses* 4.604–5.249 (UNVERIFIED as exact range; the Medusa explanation is at the end of Book 4, see 101). Homer only mentions "Danae … who bare Perseus, pre-eminent above all warriors" (Il. 14.319–320). — [IL]; [HES-TH]; Pindar Greek (Perseus `tlg0033.tlg002.perseus-grc2`) — **high** for the loci opened.
+
+37. **Earliest images of Perseus.**
+   - **Boeotian relief pithos, Louvre CA 795 (c. 660 BCE)**: Perseus "averts his gaze as he kills Medusa, figured here as a female centaur". — Wikimedia Commons file description, `File:Perseus Medusa Louvre CA795.jpg` (public domain photo) — **medium** (Commons description; Louvre page not reachable from this session).
+   - **Eleusis amphora (Protoattic, Polyphemus Painter, c. 670–650 BCE; Eleusis Archaeological Museum)**: two Gorgons chase Perseus away from "the headless body of their sister", and it "features our earliest visual representation of Perseus' flight". — D. T. Steiner, *Choral Constructions in Greek Culture* (Cambridge UP 2021), ch. 2 abstract: https://cambridge.org/core/product/identifier/9781316275436%23CN-BP-2/type/BOOK_PART — **high**. The neck shows the blinding of Polyphemus (link to Chapter 8). The vase was reused as a child's burial urn (Wikipedia/Greek Reporter, pointer only — UNVERIFIED).
+
+### 2B. Theseus — the road to Athens, the Minotaur, Ariadne (home: Troezen → Athens)
+
+38. **The road from Troezen to Athens: a "labours" set of his own.** On the way he kills Periphetes the Club-bearer at Epidauros (and keeps his club, "just as Heracles did with the lion's skin"), Sinis the Pine-bender on the Isthmus, the Crommyonian sow Phaea, Sciron at the Megarian border (kicked travellers into the sea), Cercyon at Eleusis (wrestling), and Damastes "surnamed Procrustes" at Erineus, "by compelling him to make his own body fit his bed". — Plutarch, *Theseus* 8–11 [PLUT-THES] (Perrin 1914) — **high** — Plutarch says outright Theseus did this "in imitation of Heracles" (11.1): Athens wanted its own Heracles.
+
+39. **The Minotaur tribute.** Athens sent "every nine years a tribute of seven youths and as many maidens" to Minos (Plutarch, *Thes.* 15.1); Theseus went with the third tribute, perhaps volunteering (Apollodorus, *Epitome* 1.7). Ariadne gave him the thread ("clue") on Daedalus' advice; he "killed him by smiting him with his fists" in "the last part of the labyrinth" (*Epit.* 1.8–9). — [APOL-Epit] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0548/tlg002/tlg0548.tlg002.perseus-eng2.xml ; [PLUT-THES] 15, 19 — **high** — Consistent with Chapter 2 safe-to-print 31–32: the Minotaur story is from much later Greek writers; Homer has Minos, Ariadne and Daedalus but no Minotaur.
+
+40. **Ancient rationalists already doubted the monster.** Plutarch reports Philochorus' Cretan version that "the Labyrinth was a dungeon" and that "Taurus", a general of Minos, was the real opponent, whom Theseus beat at wrestling (*Thes.* 16.1, 19.2–3). — **high** — Nice "how do we know?" box.
+
+41. **Ariadne abandoned, Aegeus' death.** Dionysus took Ariadne on Naxos (Apollodorus, *Epit.* 1.9); Homer has a darker version: Artemis killed her "in sea-girt Dia because of the witness of Dionysus" before Theseus could bring her to Athens (Od. 11.321–325). Theseus forgot to change the black sail; Aegeus saw it "from the acropolis … so he cast himself down and died" (*Epit.* 1.10). — **high**.
+
+42. **Homer's Theseus**: Nestor names "Theseus, son of Aegeus, a man like the immortals" among the heroes who fought "the mountain-dwelling centaurs" (Il. 1.262–268); Odysseus would have liked to see Theseus and Pirithous in the Underworld but fled for fear Persephone would send "the head of the Gorgon" (Od. 11.630–635). — [IL]; [OD] — **high**.
+
+43. **Earliest images**: Theseus and the Minotaur is one of the commonest scenes in 6th-century Athenian vase-painting (Met has e.g. 56.171.12, c. 540 BCE; 09.221.39, c. 530 BCE; 21.88.92, c. 500 BCE — tags "Theseus", "Minotaurs" in the Met Open Access API). The earliest examples (7th century, e.g. relief pithoi) were not opened — UNVERIFIED. — Met API object records (URLs in Image wishlist) — **high** for the Met objects.
+
+### 2C. Jason, the Argonauts and Medea (home: Iolcos in Thessaly; Colchis on the river Phasis)
+
+44. **The man with one sandal.** Pelias of Iolcos was warned "to beware of the man with a single sandal"; Jason lost a sandal crossing the river Anaurus; asked what he would do with a man destined to kill him, he said he would send him for the Golden Fleece — so Pelias sent him. — Apollodorus 1.9.16 [APOL-E] — **high** — Pindar has the same oracle: τὸν μονοκρήπιδα, "the one-sandalled man" (Pythian 4.75, Greek). Pindar *Pythian* 4 is the earliest full surviving telling (date UNVERIFIED — usually 462 BCE).
+
+45. **The fleece and the ship.** The fleece hung "at Colchis in a grove of Ares, … on an oak and guarded by a sleepless dragon"; the *Argo*, "a ship of fifty oars", had a "speaking timber from the oak of Dodona" fitted in its prow by Athena. — Apollodorus 1.9.16 — **high**.
+
+46. **The crew** included Orpheus, the Dioscuri, Zetes and Calais (sons of the North Wind), Heracles (who left the voyage), Peleus and others (Apollodorus 1.9.16–19). Pindar names "Orpheus, father of songs" sent by Apollo (Pyth. 4.176–177). — **high**.
+
+47. **Colchis.** Aeetes demanded that Jason yoke two fire-breathing, bronze-footed bulls (a gift of Hephaestus) and sow dragon's teeth; Medea, "a witch, daughter of Aeetes", helped him in return for marriage. — Apollodorus 1.9.23 — **high** — Medea is the granddaughter of the Sun (Hesiod, Th. 956–962) and Circe's niece (Circe and Aeetes are siblings, Th. 956–957): a good link to the Odyssey chapter.
+
+48. **Homer already knows the Argo**: the Wandering Rocks have been passed by "One seafaring ship alone … that Argo famed of all, on her voyage from Aeetes", saved by Hera "for that Jason was dear to her". — Od. 12.69–72 [OD] — **high** — The Argonaut story is therefore older than the Odyssey as we have it.
+
+49. **Apollonius of Rhodes, *Argonautica* (Hellenistic epic, 4 books).** Striking episodes, checked in Seaton's 1912 translation (Project Gutenberg #830) and the Greek (Mooney 1912, Perseus `tlg0001.tlg001.perseus-grc2`):
+   - The Harpies snatch the blind prophet Phineus' food (2.187–193); the sons of the North Wind drive them off (2.262–300; approximate).
+   - The Sirens of Anthemoessa, "daughters of Achelous", were "fashioned in part like birds and in part like maidens"; Orpheus drowns their song with his lyre; only Butes jumps in (4.891–921).
+   - **Talos**, "the man of bronze", guards Crete, striding round it "thrice a day", invulnerable except for "a blood-red vein" at the ankle under thin skin; Medea's evil eye brings him down (4.1638–1688).
+   - — https://www.gutenberg.org/cache/epub/830/pg830.txt — **high** for content; line ranges from the Greek file (start lines checked: 2.188, 4.892, 4.899, 4.1638). Date of Apollonius (3rd c. BCE): UNVERIFIED in this session.
+
+50. **Medea at Corinth (Euripides, *Medea*).** After ten years in Corinth Jason married the king's daughter (Glauce in Apollodorus); Medea killed the bride and her father with a poisoned robe, then killed her own two sons and fled in the Sun's chariot drawn by winged dragons. Apollodorus also records "another tradition" in which **the Corinthians** killed the children. — Apollodorus 1.9.28; Euripides, *Medea* 1236–1250, 1317–1328, 1378–1388 (Coleridge 1906, Perseus) — **high** — Euripides' date (431 BCE) is UNVERIFIED in this session. How to tell it: see Sensitive topics.
+
+51. **Earliest images**: Douris' cup in the Vatican (c. 480–470 BCE) shows Jason being disgorged by the snake that guards the fleece, while Athena looks on — a version found in no surviving text. — Commons `File:Douris cup Jason Vatican 16545.jpg` (description) — **medium**. Met column-krater by the Orchard Painter, 34.11.7 (c. 470–460 BCE; tags "Jason", "Athena") — Met API — **high**. Earlier images (e.g. the Sicyonian treasury at Delphi) — UNVERIFIED in this session.
+
+### 2D. Bellerophon and Pegasus (home: Corinth / Ephyra; adventures in Lycia)
+
+52. **Homer's Bellerophon has no Pegasus.** Glaucus tells it in the Iliad: Anteia, wife of Proetus, falsely accused Bellerophon; Proetus sent him to Lycia with "baneful tokens, graving in a folded tablet many signs and deadly"; the Lycian king ordered him to kill "the raging Chimaera … in the fore part a lion, in the hinder a serpent, and in the midst a goat, breathing forth in terrible wise the might of blazing fire. And Bellerophon slew her, trusting in the signs of the gods." Then the Solymi, then the Amazons, then an ambush, then marriage and half the kingdom. — Il. 6.155–195 [IL] — **high** — The "folded tablet" is Homer's only reference to writing. (That last point is a commonplace; I did not open a source that states it — UNVERIFIED as phrased.)
+
+53. **Pegasus enters the story by Hesiod's time**: "Her [the Chimera] did Pegasus and noble Bellerophon slay" (Th. 325). **Pindar tells how Bellerophon tamed Pegasus**: he struggled by the spring (Peirene) until Athena brought him in a dream a golden bridle (χρυσάμπυκα … χαλινόν); with it he caught the winged horse, and from the air killed the Amazons, the fire-breathing Chimera and the Solymi. Pindar says "I shall keep silent about his death" — Pegasus lives on in "the ancient stalls of Zeus on Olympus". — Pindar, *Olympian* 13.63–92 (Greek, Sandys text, Perseus `tlg0033.tlg001.perseus-grc2`) — **high** — Translation here is mine (literal); Perseus' English (Svarlien 1990) is not public domain.
+
+54. **Apollodorus' version**: Bellerophon "mounted his winged steed Pegasus, offspring of Medusa and Poseidon, and soaring on high shot down the Chimera from the height". — Apollodorus 2.3.2 — **high**.
+
+55. **The fall.** The Getty exhibition text says that "Later in life, Bellerophon dared to fly Pegasus to the home of the gods on Mount Olympus, but was cast down for his arrogance." — Getty Villa, *The Chimaera of Arezzo* (2009–10): https://www.getty.edu/art/exhibitions/chimaera/english.html — **medium** — ancient locus not opened (Pindar *Isthmian* 7.44–47 is the usual source — UNVERIFIED in this session). Pindar's "I shall keep silent" (Ol. 13.91) hints at it.
+
+56. **Earliest images**: "More certain depictions of Bellerophon and the Chimaera began to appear on Greek vessels in the early 600s B.C." (Getty). A Corinthian aryballos in Boston, "about 650 B.C.; probably found in Thebes", attributed to the Chigi Group, shows him attacking the Chimaera, "whose lion head snorts flames". A Faliscan olla of 700–650 BCE (Florence) has "one of the earliest known representations of a Chimaera", but without Pegasus. — Getty pages https://www.getty.edu/art/exhibitions/chimaera/english.html and …/aryballos.html — **high**.
+
+### 2E. Atalanta — the Calydonian boar hunt and the footrace (home: Arcadia; Boeotia in some versions)
+
+57. **Exposed as a baby, suckled by a bear.** Her father "desired male children" and exposed her; "a she bear came often and gave her suck, till hunters found her". She stayed a virgin huntress and shot two centaurs, Rhoecus and Hylaeus, who "tried to force her". — Apollodorus 3.9.2 [APOL-E] — **high**.
+
+58. **The Calydonian boar.** Artemis sent the boar because King Oeneus forgot her sacrifice (already in Homer, Il. 9.529–549, where Atalanta is not named). In Apollodorus' list of hunters, which includes Theseus, Jason, Peleus, the Dioscuri and Iphicles, is "Atalanta, daughter of Schoeneus, from Arcadia"; some hunters "disdained to go hunting with a woman"; "Atalanta was the first to shoot the boar in the back with an arrow"; Meleager killed it and gave her the skin, which led to his death. — Apollodorus 1.8.2–3 — **high** — Note the inconsistency inside Apollodorus: daughter of Schoeneus (1.8.2) vs daughter of Iasus (3.9.2). He himself notes the variants (3.9.2).
+
+59. **She wrestled Peleus (Achilles' father) "and won"** at the funeral games of Pelias. — Apollodorus 3.9.2 — **high** — Shown on a Chalcidian hydria in Munich (see Image wishlist; to be confirmed).
+
+60. **The footrace.** She raced her suitors while armed; the loser died, the winner married her. Melanion (Hippomenes in Euripides and others) dropped golden apples from Aphrodite and won. Later the pair made love in a sanctuary of Zeus and "were changed into lions". — Apollodorus 3.9.2 — **high**.
+
+### 2F. Orpheus (briefly — the Underworld chapter covers him)
+
+61. **Orpheus "practised minstrelsy and by his songs moved stones and trees"; he went down to Hades for Eurydice, looked back, and lost her; he was torn apart by Maenads and buried in Pieria.** — Apollodorus 1.3.2 [APOL-E] — **high**. He sailed with the Argonauts and out-sang the Sirens (Apollodorus 1.9.25; Ap. Rh. 4.891–911). Pindar calls him "father of songs" (Pyth. 4.176–177). Earliest image: a metope of the Sicyonian treasury at Delphi with a lyre-player labelled ΟΡΦΑΣ — UNVERIFIED in this session.
+
+### 2G. What heroes were for
+
+62. **A hero is a dead mortal with power, worshipped at a tomb; a god is immortal.** See claim 29 (Nagy) for the ritual difference (offerings "toward the earth" vs "above earth-level"); Herodotus 2.44.5 for the double cult of Heracles. — **medium/high**.
+
+63. **Bones of heroes as political weapons: Orestes at Tegea.** Losing wars against Tegea, Sparta was told by Delphi to bring home the bones of Orestes; Lichas found in a smith's yard a coffin "seven cubits" long (Greek ἑπταπήχεϊ; Godley's revised Perseus text says "twelve feet") with a corpse "just as long as the coffin", stole the bones by renting the yard, and Sparta then prevailed. — Herodotus 1.67–68 [HDT]/[HDT-G] — **high** — Seven cubits ≈ 3.1 m.
+
+64. **The "bones of Theseus" brought to Athens by Cimon.** After the Persian Wars "in the Archonship of Phaedo" the Pythia told the Athenians to fetch Theseus' bones; Cimon took Scyros, saw an eagle "pecking … and tearing up the ground", dug there and found "a coffin of a man of extraordinary size, a bronze spear lying by its side, and a sword"; the bones came home on his trireme and the Athenians received them "as though Theseus himself were returning"; his tomb "near the present gymnasium" became "a sanctuary and place of refuge for runaway slaves and all men of low estate". — Plutarch, *Theseus* 36.1–2 [PLUT-THES] — **high**. Plutarch's *Cimon* 8.5–6 adds that he brought them back "after an absence of about four hundred years" (Perrin, https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0007/tlg035/tlg0007.tlg035.perseus-eng2.xml). Pausanias 1.17.6 places it "after the Persians landed at Marathon". Many Athenians at Marathon "thought they saw an apparition of Theseus in arms" (*Thes.* 35.5).
+
+65. **Date of the bones' return: c. 476/5 BCE, but disputed.** Plutarch's archon Phaedo (Phaidon) = 476/5 BCE; A. J. Podlecki notes (following Busolt) that this dates only the oracle; Diodorus puts the Scyros campaign in 470/69, Busolt allowed 474/3 or 473/2, and J. D. Smart proposed 469/8. — Podlecki, "Cimon, Skyros and 'Theseus' Bones", *JHS* 91 (1971) 141–143: https://cambridge.org/core/journals/journal-of-hellenic-studies/article/cimon-skyros-and-theseus-bones1/F8B667BA4BC91028D5BFE576F4CBB653 — **high** — Safe wording: "in the 470s BCE".
+
+66. **Bronze Age tombs receiving offerings in the 8th century BCE.** Greeks of the late 8th century began leaving offerings in Mycenaean tombs. J. N. Coldstream (1976) argued that "Much hero-cult was directly engendered by the powerful influence of Homeric and other epics"; I. Morris (1988) argued that "Tomb cults go back at least to 950 BC, but after 750 they were redefined and used as a source of power in new ways"; J. Whitley (1988) and C. Antonaccio (1995) separate tomb offerings from cults of named heroes. — Coldstream, "Hero-cults in the age of Homer", *JHS* 96 (1976) 8–17 (extract): https://cambridge.org/core/journals/journal-of-hellenic-studies/article/herocults-in-the-age-of-homer/C30CCE481B6FDA308006D2DD0B50DA67 ; Morris, *Antiquity* 62 (1988) 750–761 (extract): https://www.cambridge.org/core/journals/antiquity/article/abs/tomb-cult-and-the-greek-renaissance-the-past-in-the-present-in-the-8th-century-bc/64BD1F33F8846C5C23EF87EAC9A2744B — **high** for what each says; the scholarly debate is real and unresolved.
+
+67. **A worked example: Prosymna and the Argive Heraion; the Menelaion at Sparta.** Carla Antonaccio's study of the Argive Heraion re-examines Blegen's "Post-Mycenaean deposits in chamber tombs" at Prosymna (pottery and bronze bowls, Geometric period), denies continuous cult from the Bronze Age, and warns "There is no way to identify a recipient from votives alone". At the Menelaion near Sparta, votives "(perhaps offered to Helen before Menelaos) begin in the late 8th century". — C. M. Antonaccio, "Terraces, Tombs, and the Early Argive Heraion", *Hesperia* (ASCSA) PDF: https://www.ascsa.edu.gr/uploads/media/hesperia/148184.pdf (pp. 85–105; volume 61, 1992 — volume/year UNVERIFIED from the PDF pages I read; author identified from her footnote on her 1987 Princeton dissertation "The Archaeology of Early Greek 'Hero Cult'") — **medium**.
+
+68. **Heroes as founders and ancestors.** Examples in sources opened: Heracles "founded a city Abdera beside the grave of Abderus" (Apollodorus 2.5.8); Perseus fortified Midea and Mycenae (2.4.4) and his son Perses was said to be ancestor of the kings of Persia (2.4.5); Heracles' descendants, the Heraclidae, were the old royal line of Lydia (Herodotus 1.7, 1.13 — 1.13 opened). Theseus united Athens (Plutarch *Thes.* 24 — UNVERIFIED, not opened). — **high** for the opened loci.
+
+69. **Fossils and hero bones.** Adrienne Mayor argues that some "giant" heroes' bones, such as those of Orestes, Theseus and Pelops, were probably the fossil bones of large extinct mammals kept in shrines — "the first paleontological museums" in reviewer Norman MacLeod's summary; MacLeod calls many of her examples "admittedly speculative". — N. MacLeod, review of Mayor, *The First Fossil Hunters* (Princeton 2000), *Palaeontologia Electronica* 2000: https://palaeontologia-electronica.earthsci.carleton.ca/2000_2/pdf/hunter.pdf — **medium** — Pairs nicely with Herodotus' 3-metre coffin and Plutarch's "man of extraordinary size".
+
+---
+
+## SPREAD 3 — A BESTIARY
+
+### 3A. The family tree of monsters: Typhon and Echidna (Hesiod)
+
+70. **Echidna** is "half a nymph with glancing eyes and fair cheeks, and half again a huge snake, great and awful, with speckled skin, eating raw flesh", living in a cave "in Arima beneath the earth", "a nymph who dies not nor grows old". — Hesiod, *Theogony* 295–305 [HES-TH] (Evelyn-White) — **high** — Who her mother is ("she", 295) is ambiguous in the Greek: Ceto or Callirrhoe. Say "Hesiod's Echidna".
+
+71. **Typhon (Typhaon / Typhoeus) + Echidna = the mothers and fathers of monsters.** Hesiod lists their children: **Orthus** (Geryon's hound, 309), **Cerberus** "who eats raw flesh, the brazen-voiced hound of Hades, fifty-headed" (310–312), the **Hydra** of Lerna, raised by Hera to spite Heracles (313–318), and the **Chimera** (319–325). Then "Echidna was subject in love to Orthus and brought forth the deadly Sphinx … and the Nemean lion" (326–332). — Th. 306–332 [HES-TH] — **high** — Ambiguity worth a footnote: the Greek "she" at 319 and 326 could refer to the Hydra or the Chimera rather than Echidna; Evelyn-White's translation reads Echidna. The snake guarding the golden apples is a child of Ceto and Phorcys (333–336).
+
+72. **Later authors simplify: everything is Typhon's and Echidna's.** Apollodorus makes the Nemean lion "begotten by Typhon" (2.5.1), the two-headed Orthus "begotten by Typhon on Echidna" (2.5.10), the Hesperides' hundred-headed dragon and Prometheus' eagle "offspring of Typhon and Echidna" (2.5.11), the Sphinx's "mother was Echidna and her father Typhon" (3.5.8), and the Chimera "begotten by Typhon on Echidna, as Hesiod relates" (2.3.1). — [APOL-E] — **high**.
+
+73. **Typhoeus himself (Hesiod)**: Earth's youngest child by Tartarus; "From his shoulders grew a hundred heads of a snake, a fearful dragon, with dark, flickering tongues", fire flashing from the eyes, and voices that sounded like gods, a bull, a lion, puppies, and hissing; Zeus burned all his heads with thunderbolts and "cast him into wide Tartarus"; from him come the destructive storm-winds. — Th. 820–880 [HES-TH] — **high**. Pindar puts him, "hundred-headed Typhos", under Mount Etna and the land above Cumae (*Pythian* 1.15–20, Greek) — **high**; Homer's Iliad mentions "the couch of Typhoeus" "in the country of the Arimi" (Il. 2.781–783).
+
+### 3B. Medusa and the Gorgons
+
+74. **Hesiod's Gorgons**: Sthenno, Euryale and Medusa, daughters of Phorcys and Ceto, living "beyond glorious Ocean"; "Medusa who suffered a woeful fate: she was mortal, but the two were undying"; Poseidon lay with her "in a soft meadow amid spring flowers". — Th. 274–279 [HES-TH] — **high** — No snakes in Hesiod's *Theogony*.
+
+75. **The earliest descriptions are monstrous.** *Shield of Heracles*: the Gorgons rush after Perseus; "Two serpents hung down at their girdles … their tongues were flickering, and their teeth gnashing with fury" (Shield 229–237). Aeschylus, *Prometheus Bound*: "the snake-haired Gorgons, loathed of mankind, whom no one of mortal kind shall look upon and still draw breath" (PV 798–800, Smyth 1922). Apollodorus: "heads twined about with the scales of dragons, and great tusks like swine's, and brazen hands, and golden wings" (2.4.2). — [HES Shield] https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0020/tlg003/tlg0020.tlg003.perseus-eng2.xml ; [PV] …/tlg0085/tlg003/tlg0085.tlg003.perseus-eng2.xml ; [APOL-E] — **high**.
+
+76. **But "beautiful Medusa" is older than Ovid.** Pindar (*Pythian* 12.16) already calls her εὐπαράου … Μεδοίσας, "fair-cheeked Medusa", and says Athena invented the music of the pipes (aulos) to imitate the Gorgons' wailing over her (12.6–8, 18–23). Apollodorus records the variant that Medusa "was fain to match herself with the goddess even in beauty" (2.4.3). — Pindar Greek (Perseus `tlg0033.tlg002.perseus-grc2`); [APOL-E] 2.4.3 — **high** — A neat "myth-buster": Medusa's beauty is not a modern invention.
+
+77. **In art the change comes in the mid-5th century BCE.** The Met's pelike attributed to Polygnotos (45.11.1, c. 450–440 BCE) shows Perseus beheading Medusa as she sleeps; Met material describes it as one of the earliest images in which Medusa has the face of a beautiful young woman, whereas earlier versions showed her "ferocious". — Met Open Access record 45.11.1 (tags "Medusa", "Perseus", "Athena"; PD) via API; Met teaching/essay text seen only as search-result summary (Met website blocked from this session) — **medium** — Verifier should open https://www.metmuseum.org/essays/medusa-in-ancient-greek-art and https://www.metmuseum.org/art/collection/search/254523.
+
+78. **Ovid's version (Rome, early 1st century CE) makes Medusa a victim.** Perseus explains why only Medusa has snakes: she was "famed for beauty", especially her hair; "the Sovereign of the Sea" (Neptune) violated her in Minerva's temple (Latin *vitiasse*, "defiled/raped"); Minerva hid her face behind her aegis and, "to punish that great crime", "changed the Gorgon's splendid hair to serpents horrible". — Ovid, *Metamorphoses*, end of Book 4 (Magnus' Latin text on Perseus numbers these lines 4.793–801; Brookes More's 1922 verse translation, lines 1178–1194 of his Book 4); Latin `phi0959.phi006.perseus-lat2`, English `perseus-eng3` — **high** — More's 1922 wording "attained her love" softens the Latin; the Latin says she was violated. See Sensitive topics. Ovid's date (Metamorphoses complete c. 8 CE) UNVERIFIED in this session.
+
+79. **The gorgoneion — a protective face.** Homer already puts "the head of the dread monster, the Gorgon, dread and awful" on Athena's aegis (Il. 5.738–742); Athena set the real head "in the middle of her shield" (Apollodorus 2.4.3). Gorgon faces guarded buildings and objects: the Met has a terracotta gorgoneion antefix (roof-tile end) of c. 580–570 BCE (10.210.44, tag "Gorgons") and the western pediment of the temple of Artemis on Corfu (c. 580 BCE) is dominated by a huge Gorgon. — [IL]; Met API record 10.210.44; Commons `File:Close up of Gorgon at the pediment of Artemis temple in Corfu.jpg` ("around 580 BC") — **high** for the objects; "apotropaic" (averting evil) is the standard scholarly explanation — UNVERIFIED in a scholarly source opened this session (Met essay not reachable).
+
+80. **Striking fact**: Hesiod says Medusa's children Pegasus and Chrysaor sprang from her neck, and Pindar says the first pipe-tune, the "many-headed tune" (κεφαλᾶν πολλᾶν νόμον, Pyth. 12.23), imitated the Gorgons' cries. — **high**.
+
+### 3C. The Hydra
+
+81. **Appearance**: Hesiod gives no head count (Th. 313–318). Apollodorus: "nine heads, eight mortal, but the middle one immortal" (2.5.2). Diodorus: "a hundred necks, each bearing the head of a serpent" (4.11.5). **Pausanias thought it had one head**, and blamed the poet Peisander of Camirus for adding more "in order that the beast might appear more frightful and his poetry might be more remarkable" (2.37.4). — **high** — A great "how many heads?" graphic: 1 / 9 / 100.
+82. **Who defeated it**: Heracles with Iolaus (Hesiod Th. 316–318; Apollodorus 2.5.2). Hera sent a giant crab to bite Heracles' foot (Apollodorus 2.5.2). Pausanias was shown the plane tree at the spring of Amymone "beneath which, they say, the hydra … grew" (2.37.4). — **high**.
+83. **Earliest image**: not established in this session (UNVERIFIED). Good images: Getty Caeretan hydria 83.AE.346 by the Eagle Painter (c. 525 BCE; CC0 on Commons), Met neck-amphora 56.171.23 (c. 510 BCE). Olympia metope (west).
+
+### 3D. The Chimera
+
+84. **Appearance**: "in the fore part a lion, in the hinder a serpent, and in the midst a goat, breathing forth … blazing fire" (Il. 6.181–182); Hesiod gives her three heads — lion, goat, snake (Th. 319–324). — **high**.
+85. **Defeated by**: Bellerophon (Homer); "Pegasus and noble Bellerophon" (Hesiod Th. 325). — **high**.
+86. **Earliest image**: a Faliscan olla of 700–650 BCE has "one of the earliest known representations of a Chimaera"; the Boston aryballos of c. 650 BCE (Chigi Group) has a certain Bellerophon scene. — Getty, *The Chimaera of Arezzo* — **high**.
+87. **Striking fact: the Chimaera of Arezzo.** Etruscan bronze, c. 400 BCE, 78.5 × 129 cm; found on **15 November 1553** by workers building fortifications at Arezzo; inscribed TINSCVIL ("for Tinia", the Etruscan Zeus) on the right foreleg; first mistaken for a lion; claimed by Cosimo I de' Medici, who cleaned bronzes from the find with Benvenuto Cellini; in Florence's National Archaeological Museum since 1870. It was probably part of a group with Bellerophon and Pegasus. — Getty English text and inscription page: https://www.getty.edu/art/exhibitions/chimaera/english.html ; …/chimaera_inscription.html — **high**.
+
+### 3E. Cerberus
+
+88. **Appearance varies**: Hesiod — "fifty-headed", "brazen-voiced", eats raw flesh (Th. 311–312); he "fawns with his tail and both his ears" on those who enter Hades but "devours whomever he catches going out" (Th. 769–774). Apollodorus — "three heads of dogs, the tail of a dragon, and on his back the heads of all sorts of snakes" (2.5.12). Euripides calls him the "hound with three bodies" (*Heracles* 24–25, Coleridge). Homer never names him ("the hound of loathed Hades", Il. 8.368; Od. 11.623). — **high**.
+89. **Who defeated him**: Heracles, barehanded, by Pluto's condition, wearing his lion skin; up through Taenarum (Tainaron) in Apollodorus, out through Troezen; shown to Eurystheus and returned (2.5.12). Hecataeus explained the "hound of Hades" as a deadly snake on Taenarum (Pausanias 3.25.5). — **high**.
+90. **Striking image**: on the Caeretan hydria Louvre E 701 (c. 525 BCE) Eurystheus dives into a storage jar as Heracles brings Cerberus — compare Apollodorus 2.5.1: "in his fear he had a bronze jar made for himself to hide in under the earth"; Diodorus 4.12.2 has him hide "in a bronze vessel" from the boar. — Commons `File:Herakles Kerberos Eurystheus Louvre E701.jpg` ("circa 525 BC", Eagle Painter) — **medium** (Commons description).
+
+### 3F. The Sphinx (and her Egyptian and Near Eastern relatives)
+
+91. **Greek Sphinx (Hesiod calls her "Phix")**: daughter of Echidna and Orthus, "which destroyed the Cadmeans" (Thebes) (Th. 326; Greek Φῖκ᾽). Apollodorus: Hera sent her; "she had the face of a woman, the breast and feet and tail of a lion, and the wings of a bird"; she sat on Mount Phicium asking a riddle learned from the Muses and ate those who failed, including Creon's son Haemon; Oedipus answered "man", and she "threw herself from the citadel". — Th. 326–327; Apollodorus 3.5.8 [APOL-E] — **high**.
+92. **The riddle (Apollodorus' wording)**: "What is that which has one voice and yet becomes four-footed and two-footed and three-footed?" — Apollodorus 3.5.8 (Frazer 1921) — **high**.
+93. **Egyptian relatives are mostly male kings.** Example: the Met's "Senwosret III as a Sphinx", ca. 1878–1840 BCE (17.9.2, public domain) — a pharaoh with a lion's body. Greek sphinxes are winged and female. — Met API record 17.9.2 — **high** for the object; the general contrast (Egyptian = male, wingless; Near Eastern = winged; Greek = winged female) is widely stated in popular sources (TheCollector, World History Encyclopedia, Britannica summary seen only in search results) — **medium**, scholarly source UNVERIFIED.
+94. **Earliest Greek images**: sphinxes are common on Corinthian vases of the 7th century (Met olpe by the Sphinx Painter 96.18.38, c. 630–610 BCE) and as grave-markers (Met limestone sphinx 26.13, early 6th century BCE, Attic). — Met API — **high**.
+
+### 3G. The Minotaur (summary — Chapter 2 settles the archaeology)
+
+95. "Asterius, who was called the Minotaur. He had the face of a bull, but the rest of him was human" — son of Pasiphae and Poseidon's bull, shut in Daedalus' Labyrinth. — Apollodorus 3.1.4 [APOL-E] — **high**. Plutarch quotes Euripides calling him "a mingled form and hybrid birth of monstrous shape" (*Thes.* 15.2). Killed by Theseus with his fists (Apollodorus, *Epit.* 1.9). Use Chapter 2's wording: the Minotaur is from later Greek writers, not Homer.
+
+### 3H. Centaurs and Chiron
+
+96. **Origin**: Pindar says Ixion, who tried to seduce Hera, embraced a cloud made in her likeness; the child, Kentauros, mated with the mares of Magnesia under Mount Pelion, and their offspring were "like both parents, the mother's side below, the father's above" (*Pythian* 2.42–48, Greek; literal rendering mine). Diodorus also calls Nephele ("Cloud") the centaurs' mother (4.12.6). — **high**.
+97. **In Homer they are "beasts"**: Nestor's heroes fought "the mountain-dwelling centaurs" (Il. 1.268; Greek φηρσίν, "beasts"). **Chiron is the exception**: "Cheiron … the most righteous of the Centaurs" taught Achilles medicine (Il. 11.831–832); Pindar calls him a son of Cronus and Philyra, "a wild beast with a mind friendly to men", who raised Asclepius (Pyth. 3.1–7). — **high**.
+98. **Chiron's death**: wounded by accident by Heracles' Hydra-poisoned arrow during the fight at Pholus' cave; immortal, he could not die until Prometheus took his immortality (Apollodorus 2.5.4). — **high**.
+99. **Earliest image**: the Met's bronze "man and centaur", ca. 750 BCE (17.190.2072, public domain) — one of the earliest Greek figurative bronzes of a centaur; identity of the man (Heracles?) UNVERIFIED. The terracotta "Lefkandi centaur" (c. 900 BCE) — UNVERIFIED in this session (not opened).
+
+### 3I. Cyclopes — Hesiod's vs Homer's
+
+100. **Hesiod's Cyclopes are three craftsmen-gods**: Brontes ("Thunder"), Steropes ("Lightning") and Arges ("Bright"), sons of Earth and Heaven, "who gave Zeus the thunder and made the thunderbolt"; "one eye only was set in the midst of their foreheads", hence the name "Orb-eyed". — Th. 139–146 [HES-TH] — **high**. **Homer's Cyclopes are lawless shepherds** with no assemblies or laws (Od. 9.106–115) and Polyphemus is Poseidon's son (Od. 1.68–73) — follow the verified Chapter 8 dossier (Odyssey items 5–6; safe-to-print 5–6). Apollodorus also has them make the thunderbolt and Hades' cap and Poseidon's trident (1.1.2, 1.2.1 — 1.2.1 UNVERIFIED, not printed).
+
+### 3J. Sirens — bird-women, not mermaids (consistent with Chapter 8)
+
+101. Homer never describes their bodies, and his grammar makes them two (Od. 12.52, 12.167) — Chapter 8 safe-to-print 10 and 00-EPIC safe-to-print 23. Apollonius gives the first explicit description in a text opened here: the Sirens of Anthemoessa, daughters of the river Achelous and the Muse Terpsichore, "were fashioned in part like birds and in part like maidens to behold" (*Argonautica* 4.891–899, Seaton 1912). In Greek art they are bird-bodied women (Chapter 8 item 65; NatGeo/Beaulieu). — **high**. Orpheus out-sang them (Ap. Rh. 4.905–911; Apollodorus 1.9.25).
+
+### 3K. Scylla and Charybdis
+
+102. **Scylla** (Homer): "twelve feet, all misshapen, and six necks, exceeding long, and on each one an awful head, and therein three rows of teeth"; her voice is like "a new-born whelp"; she fishes for dolphins and sea-dogs and takes one man per head (Od. 12.85–100). **Charybdis**: under a fig tree, "Thrice a day she belches it forth, and thrice she sucks it down terribly" (12.104–106). Scylla took six men (12.245–246). — [OD] (Murray 1919) — **high** — Consistent with Chapter 8.
+103. **Earliest image**: Met bell-krater 06.1021.232 by the "Group of the Würzburg Scylla" (Boeotian, late 5th century BCE; tags "Women", "Monsters") — Met API — **medium** (subject inferred from group name and tags).
+
+### 3L. Harpies
+
+104. **Hesiod**: daughters of Thaumas and Electra, "the long-haired Harpies, Aello (Storm-swift) and Ocypetes (Swift-flier) who on their swift wings keep pace with the blasts of the winds and the birds". — Th. 265–269 [HES-TH] — **high** — Not yet ugly hags.
+105. **Homer**: "harpies" (ἅρπυιαι, "snatchers") carry people off (Od. 1.241, 14.371, 20.77 — Murray translates "the spirits of the storm"); the Harpy Podarge is mother of Achilles' horses by the West Wind (Il. 16.150). — Greek grc2 files — **high**.
+106. **Apollonius**: they torment the blind seer Phineus, "with their crooked beaks incessantly" snatching his food and leaving "a loathsome stench" until Zetes and Calais chase them off (Arg. 2.187–193 ff., Seaton). — **high**.
+
+### 3M. Griffins
+
+107. **Written sources**: Aristeas (in Herodotus) put "the griffins that guard gold" beyond the one-eyed Arimaspians (Hdt. 4.13.1, 4.27.1; Herodotus says "arima" is Scythian for "one" and "spou" for "eye"); Herodotus doubts it: "it is said that one-eyed men called Arimaspians steal it from griffins. But I do not believe this" (3.116.1–2). Aeschylus: "the sharp-beaked hounds of Zeus that do not bark, the gryphons" (PV 803–804, Smyth 1922). — [HDT]; [PV] — **high**.
+108. **In art much older than Greece**: griffins first appear "in Egyptian and Middle Eastern art during the 4th millennium BC" and "became popular in ancient Greece in the 8th century BC" (University of Portsmouth press release, 21 June 2024; medievalists.net); Witton cites "one of their best early appearances dating to 4th millennium BCE Susa". Greek bronze griffin-head protomes decorated 7th-century cauldrons (Met 59.11.18, mid-7th century BCE; Met 2025.320). — https://www.port.ac.uk/news-events-and-blogs/news/new-study-finds-dinosaur-fossils-did-not-inspire-the-mythological-griffin ; https://markwitton-com.blogspot.com/2016/04/why-protoceratops-almost-certainly.html ; Met API — **high**.
+
+109. **The fossil theory, fairly stated.**
+   - **For (Adrienne Mayor, folklorist and historian of science, Stanford)**: in a 1989 paper and *The First Fossil Hunters* (Princeton UP 2000; new edition 2023) she argued that "The legend of the gold-guarding griffin … sprang from tales first told by Scythian gold-miners" who "encountered the skeletons of Protoceratops and other dinosaurs" in Central Asia (Princeton UP description). More broadly, "many of the giants and monsters of myth did have a basis in fact—in the enormous bones of long-extinct species." — https://press.princeton.edu/isbn/9780691245607 — **high** for what she argues.
+   - **Against (Mark Witton and Richard Hing, palaeontologists, University of Portsmouth)**: "Did the horned dinosaur *Protoceratops* inspire the griffin?", *Interdisciplinary Science Reviews* (June 2024), https://journals.sagepub.com/doi/10.1177/03080188241255543 (abstract via search; full text not opened). Their points (press release and Witton's 2016 blog): Protoceratops fossils "occur hundreds of kilometres away from ancient gold sites"; griffin art is far older (4th millennium BCE) than Greek–Scythian contact; griffins look like lion–bird hybrids, while Protoceratops has a frill, no raptor claws and blunt feet; "There are no unambiguous references to Protoceratops fossils in ancient literature"; "Everything about griffin origins is consistent with their traditional interpretation as imaginary beasts." — **high** for what they argue.
+   - **Mayor's reply (Guardian, Nicola Davis, 21 June 2024, via Yahoo UK)**: she stood by her research, welcomed other interpretations, and said "I still await a counter-hypothesis that fully accounts for the Greco-Roman literary and artistic evidence." — https://uk.style.yahoo.com/rewriting-myth-experts-doubt-griffin-040006646.html — **high**.
+   - **Where the field stands**: the idea that the Greeks found and puzzled over big fossil bones (giants, heroes) is widely accepted as plausible; the specific Protoceratops–griffin link is rejected by the palaeontologists who have tested it, and Witton says it is rarely adopted by archaeologists. Safe wording: "a famous theory, now strongly challenged". — **medium** (synthesis).
+
+### 3N. Pegasus
+
+110. **Born from Medusa's neck** with Chrysaor (Hesiod Th. 280–286), "so called because he was born near the springs (*pēgai*) of Ocean"; carries Zeus' thunder and lightning (285–286). **Tamed by Bellerophon** with Athena's golden bridle (Pindar Ol. 13.63–86). **Not Heracles' horse and not Perseus' horse** in ancient myth (see Popular errors). — **high**.
+111. **Emblem of Corinth**: Pegasus appears on Corinthian silver staters (UNVERIFIED in this session — Commons search pending; do not print without a coin record).
+
+---
+
+## EPIC CONNECTION — the musical's monsters (no lyrics quoted)
+
+Song and saga names are from the verified `00-epic-and-homer.md` (A3 song list; B2, B6, B8).
+
+112. **Cyclops.** EPIC's *Cyclops Saga* ("Polyphemus", "Survive", "Remember Them", "My Goodbye") is Homer's one-eyed shepherd, son of Poseidon (Od. 1.68–73; 9.105–566). For the bestiary box: Homer's Cyclopes are a lawless people of shepherds; Hesiod's three Cyclopes (Brontes, Steropes, Arges) are smiths who made Zeus' thunderbolt (Th. 139–146). EPIC follows Homer's kind. The Nobody trick and the boast are Homer's; the lotus in the wine and Polites' death in the cave are EPIC's (00-EPIC 49–53). — **high**.
+
+113. **Sirens.** EPIC's Sirens (in "Different Beast", *Thunder Saga*) disguise themselves and are killed — both inventions (00-EPIC 65). The ancient picture: Homer gives no body and only two Sirens; Apollonius and Greek art give women with birds' bodies; mermaid Sirens are medieval (Chapter 8 item 65). If the musical's staging or fan art shows mermaids, the book can say: "the Greeks imagined bird-women". — **high** (consistent with Ch. 8 and 00-EPIC).
+
+114. **Scylla.** EPIC's song "Scylla" (*Thunder Saga*) keeps Homer's hard choice of six men (Od. 12.109–110, 12.223–225, 12.245–250; 00-EPIC 66). Homer's monster has twelve feet, six necks and heads with three rows of teeth, and a voice like a newborn puppy (Od. 12.85–92). — **high**.
+
+115. **Charybdis.** EPIC's "Charybdis" (*Vengeance Saga*) places the whirlpool later than Homer, where Odysseus drifts back to it on the wreckage before Ogygia (Od. 12.426–450; 00-EPIC 75). Homer: under a fig tree, it sucks the sea down and belches it up three times a day (12.104–106). Thucydides already located it in the Strait of Messina (4.24.5; Ch. 8). — **high**.
+
+116. **Not in EPIC but in the same family.** Apollonius' Argonauts meet the same Sirens and the same Scylla and Charybdis (Apollodorus 1.9.25), and Homer himself says the *Argo* was the only ship to pass the Wandering Rocks before (Od. 12.69–72): the Odyssey's sea-monsters belong to an older sailors' world of stories. — **high**.
+
+---
+
+## NUMBERS TABLE
+
+| Figure | Value | Source |
+|---|---|---|
+| Labours originally set by Delphi (Apollodorus) | 10, over 12 years | Apollod. 2.4.12 (Greek ἔτη δώδεκα … ἄθλους δέκα) |
+| Labours not counted by Eurystheus | 2 (Hydra, Augean stables) | Apollod. 2.5.2, 2.5.5, 2.5.11 |
+| Time for the first ten labours | 8 years and 1 month | Apollod. 2.5.11 (ἐν μηνὶ καὶ ἔτεσιν ὀκτώ) |
+| Labours in Diodorus | 12 from the start | Diod. 4.9.5, 4.10.7 |
+| Olympia metopes | 12 (6 over each porch) | Cambridge MOCA cast records; FHW |
+| Temple of Zeus at Olympia built | 470–456 BCE | Cambridge MOCA |
+| Metope (cast) size | c. 1.60 × 1.50 m | Cambridge MOCA node/3561 |
+| Labours Pausanias lists at Olympia | 11 (Cerberus missing) | Paus. 5.10.9 |
+| Hydra's heads | 1 (Pausanias) / 9, one immortal (Apollodorus) / 100 (Diodorus) | Paus. 2.37.4; Apollod. 2.5.2; Diod. 4.11.5 |
+| Cerberus' heads | 50 (Hesiod) / 3 (Apollodorus) | Th. 312; Apollod. 2.5.12 |
+| Typhoeus' heads | 100 snake heads | Th. 824–825; Pindar Pyth. 1.16 ("hundred-headed") |
+| Scylla | 12 feet, 6 necks/heads, 3 rows of teeth; took 6 men | Od. 12.89–91, 12.245–246 |
+| Charybdis | swallows and spews the sea 3 times a day | Od. 12.105 |
+| Heracles' height | 4 cubits (≈1.8 m) | Apollod. 2.4.9 |
+| Days Heracles stayed with Thespius / daughters | 50 / 50 | Apollod. 2.4.10 |
+| Hind hunted | 1 year | Apollod. 2.5.3 |
+| Augean stables cleaned in | 1 day | Apollod. 2.5.5; Diod. 4.13.3 |
+| Molorchus' wait | 30 days | Apollod. 2.5.1 |
+| Theseus' tribute | 7 youths + 7 maidens every 9 years | Plut. *Thes.* 15.1 |
+| Argo | 50 oars | Apollod. 1.9.16 |
+| Medea and Jason at Corinth | 10 years | Apollod. 1.9.28 |
+| Atalanta's racecourse stake | 3 cubits high | Apollod. 3.9.2 |
+| "Orestes'" coffin at Tegea | 7 cubits (≈3.1 m) | Hdt. 1.68.3 (Greek ἑπταπήχεϊ) |
+| Theseus' bones' absence from Athens | "about 400 years" | Plut. *Cimon* 8.6 |
+| Return of Theseus' bones | oracle 476/5 BCE; capture of Scyros 476/5–469/8 BCE (debated) | Plut. *Thes.* 36.1; Podlecki *JHS* 91 (1971) |
+| Tomb cult in Mycenaean tombs | from late 8th c. BCE (Morris: tomb cults from at least 950 BCE, redefined after 750) | Morris 1988; Antonaccio *Hesperia*; Coldstream 1976 |
+| Eleusis amphora | c. 670–650 BCE | Steiner 2021 |
+| Louvre CA 795 relief pithos (Medusa as centaur) | c. 660 BCE | Commons file description |
+| Boston Bellerophon aryballos | c. 650 BCE | Getty Chimaera pages |
+| Corfu Gorgon pediment | c. 580 BCE | Commons file description |
+| Polygnotos pelike, beautiful Medusa (Met 45.11.1) | c. 450–440 BCE | Met API |
+| Chimaera of Arezzo | c. 400 BCE; 78.5 × 129 cm; found 15 Nov 1553; Florence since 1870 | Getty |
+| Protoceratops | c. 2 m long; 75–71 million years ago | medievalists.net summary of Witton & Hing 2024 |
+| Griffins in art | from 4th millennium BCE (Egypt, Near East; Susa); popular in Greece from the 8th c. BCE | Portsmouth release 2024; Witton 2016 |
+| Mayor's griffin hypothesis | 1989 paper; book 2000 (new ed. 2023) | Portsmouth release; Princeton UP |
+| Witton & Hing paper | June 2024, *Interdisciplinary Science Reviews* | Portsmouth release (21 June 2024) |
+

@@ -1,0 +1,286 @@
+{
+ "title": "The Aegean in the Early Iron Age, c. 1000–750 BCE",
+ "description": "The Aegean with Lefkandi and its neighbours Chalcis and Eretria on Euboea, Athens, the sanctuary of Olympia, Knossos on Crete and the Ionian coast (Miletus, Ephesus). Schematic sea routes lead east toward Al Mina, Sidon and Tyre, and west toward Pithekoussai and Cumae in Italy. Coordinates from Pleiades as verified in the Chapter 6 dossier; Eretria checked against Pleiades 189946519.",
+ "size": [
+  190,
+  123
+ ],
+ "bbox": [
+  21.3,
+  35.05,
+  28.1,
+  40.1
+ ],
+ "fit": "contain",
+ "accent": "#5E2B63",
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "The Aegean Reopens",
+  "subtitle": "c. 1000–750 BCE",
+  "position": "top-left"
+ },
+ "legend": {
+  "position": "top-right",
+  "title": "Key",
+  "width": 44,
+  "items": [
+   {
+    "symbol": "star",
+    "text": "Lefkandi"
+   },
+   {
+    "symbol": "dot",
+    "text": "Town or city"
+   },
+   {
+    "symbol": "ring",
+    "text": "Sanctuary"
+   },
+   {
+    "route": 0
+   }
+  ],
+  "note": "Routes are schematic. Modern coastline."
+ },
+ "scalebar": {
+  "position": "bottom-left",
+  "miles": true
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     23.74,
+     38.36
+    ],
+    {
+     "via": [
+      24.05,
+      38.17
+     ]
+    },
+    {
+     "via": [
+      24.45,
+      37.98
+     ]
+    },
+    {
+     "via": [
+      24.62,
+      38.05
+     ]
+    },
+    {
+     "via": [
+      25.2,
+      37.75
+     ]
+    },
+    {
+     "via": [
+      26.1,
+      37.0
+     ]
+    },
+    {
+     "via": [
+      27.0,
+      36.3
+     ]
+    },
+    {
+     "via": [
+      27.6,
+      35.72
+     ]
+    },
+    [
+     29.3,
+     35.75
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.9,
+   "arrows": "both",
+   "legend": "Euboean and Phoenician sea lanes",
+   "atSea": true
+  },
+  {
+   "points": [
+    [
+     23.74,
+     38.36
+    ],
+    {
+     "via": [
+      24.05,
+      38.17
+     ]
+    },
+    {
+     "via": [
+      24.15,
+      37.75
+     ]
+    },
+    {
+     "via": [
+      23.75,
+      37.35
+     ]
+    },
+    {
+     "via": [
+      23.3,
+      36.6
+     ]
+    },
+    {
+     "via": [
+      23.15,
+      36.05
+     ]
+    },
+    {
+     "via": [
+      22.4,
+      36.2
+     ]
+    },
+    {
+     "via": [
+      21.55,
+      36.6
+     ]
+    },
+    {
+     "via": [
+      20.9,
+      37.5
+     ]
+    },
+    [
+     19.85,
+     38.3
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.9,
+   "arrows": "end",
+   "atSea": true
+  }
+ ],
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 25.35,
+   "lat": 38.75
+  },
+  {
+   "text": "IONIAN\nSEA",
+   "kind": "sea",
+   "lon": 20.5,
+   "lat": 36.45
+  },
+  {
+   "text": "IONIA",
+   "kind": "region",
+   "lon": 27.75,
+   "lat": 38.35
+  },
+  {
+   "text": "EUBOEA",
+   "kind": "region",
+   "lon": 23.9,
+   "lat": 38.62,
+   "size": 7,
+   "rotate": -38
+  },
+  {
+   "text": "CRETE",
+   "kind": "region",
+   "lon": 24.6,
+   "lat": 35.22,
+   "size": 7.4
+  },
+  {
+   "text": "Lefkandi",
+   "kind": "capital",
+   "lon": 23.68,
+   "lat": 38.41,
+   "pos": "SW",
+   "sub": "Toumba building"
+  },
+  {
+   "text": "Chalcis",
+   "kind": "city",
+   "lon": 23.62,
+   "lat": 38.46,
+   "pos": "NW"
+  },
+  {
+   "text": "Eretria",
+   "kind": "city",
+   "lon": 23.8,
+   "lat": 38.4,
+   "pos": "E"
+  },
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "W",
+   "sub": "Dipylon vases"
+  },
+  {
+   "text": "Olympia",
+   "kind": "site",
+   "lon": 21.63,
+   "lat": 37.64,
+   "pos": "E",
+   "sub": "offerings from the 10th century"
+  },
+  {
+   "text": "Knossos",
+   "kind": "city",
+   "lon": 25.16,
+   "lat": 35.3,
+   "pos": "N"
+  },
+  {
+   "text": "Ephesus",
+   "kind": "city",
+   "lon": 27.34,
+   "lat": 37.94,
+   "pos": "E"
+  },
+  {
+   "text": "Miletus",
+   "kind": "city",
+   "lon": 27.28,
+   "lat": 37.53,
+   "pos": "E"
+  },
+  {
+   "text": "to Pithekoussai and\nCumae, in Italy",
+   "kind": "note",
+   "lon": 20.3,
+   "lat": 38.85,
+   "size": 7
+  },
+  {
+   "text": "to Al Mina,\nSidon and Tyre",
+   "kind": "note",
+   "lon": 28.75,
+   "lat": 36.2,
+   "size": 7
+  }
+ ]
+}

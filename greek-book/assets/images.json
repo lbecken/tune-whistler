@@ -1053,6 +1053,147 @@
       2432
     ]
   },
+  "c06-dark-dipylon-amphora": {
+    "file": "assets/img/c06-dark-dipylon-amphora.jpg",
+    "title": "The Dipylon amphora (NAM 804), Attic Late Geometric grave marker, National Archaeological Museum, Athens",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dipylon_Amphora_(National_Archaeological_Museum_of_Athens,_1-31-2023).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/The_Dipylon_Amphora_%28National_Archaeological_Museum_of_Athens%2C_1-31-2023%29.jpg/1920px-The_Dipylon_Amphora_%28National_Archaeological_Museum_of_Athens%2C_1-31-2023%29.jpg",
+    "width": 1475,
+    "height": 2600,
+    "note": "",
+    "ref": "File:The Dipylon Amphora (National Archaeological Museum of Athens, 1-31-2023).jpg",
+    "credit": "Own work",
+    "crop": [
+      0.1,
+      0,
+      0.8,
+      0.94
+    ],
+    "sourceSize": [
+      4000,
+      6000
+    ]
+  },
+  "c06-dark-lefkandi-centaur": {
+    "file": "assets/img/c06-dark-lefkandi-centaur.jpg",
+    "title": "The Lefkandi centaur, clay, Archaeological Museum of Eretria",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Centaur_Chiron_of_Lefkandi,_Archaeological_museum_of_Eretria,_Greece.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Centaur_Chiron_of_Lefkandi%2C_Archaeological_museum_of_Eretria%2C_Greece.jpg/1920px-Centaur_Chiron_of_Lefkandi%2C_Archaeological_museum_of_Eretria%2C_Greece.jpg",
+    "width": 1476,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Centaur Chiron of Lefkandi, Archaeological museum of Eretria, Greece.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2836,
+      4996
+    ]
+  },
+  "c06-dark-protogeometric-oinochoe": {
+    "file": "assets/img/c06-dark-protogeometric-oinochoe.jpg",
+    "title": "Attic Protogeometric oinochoe (jug), late 10th–early 9th century BCE, Metropolitan Museum of Art 30.118.1",
+    "author": "Greek, Attic, Protogeometric",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253136",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP132634.jpg",
+    "width": 2599,
+    "height": 2600,
+    "note": "",
+    "ref": "253136",
+    "credit": "The Metropolitan Museum of Art, Gift of the Greek Government, 1930 (30.118.1)"
+  },
+  "c06-song-dipylon-jug": {
+    "file": "assets/img/c06-song-dipylon-jug.jpg",
+    "title": "The Dipylon oinochoe (wine jug) with its scratched inscription, c. 740–730 BCE, National Archaeological Museum, Athens (A 192)",
+    "author": "Durutomo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dipylon_Inscription.JPG",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Dipylon_Inscription.JPG/3840px-Dipylon_Inscription.JPG",
+    "width": 2600,
+    "height": 1741,
+    "note": "",
+    "ref": "File:Dipylon Inscription.JPG",
+    "credit": "Durutomo",
+    "sourceSize": [
+      3872,
+      2592
+    ]
+  },
+  "c06-song-guslar-1931": {
+    "file": "assets/img/c06-song-guslar-1931.jpg",
+    "title": "The singer Arif Hajdarović with his gusle and listeners, Dobrun near Višegrad, 11 August 1931",
+    "author": "Stanko Murko",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Arif_Hajdarovi%C4%87_1931.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Arif_Hajdarovi%C4%87_1931.jpg",
+    "width": 1080,
+    "height": 1104,
+    "note": "",
+    "ref": "File:Arif Hajdarović 1931.jpg",
+    "credit": "Slovenski Etnografski Muzej",
+    "crop": [
+      0,
+      0,
+      1,
+      0.84
+    ],
+    "sourceSize": [
+      1080,
+      1314
+    ]
+  },
+  "c06-song-nestor-cup": {
+    "file": "assets/img/c06-song-nestor-cup.jpg",
+    "title": "Nestor's Cup, Rhodian kotyle from Tomb 168, Pithekoussai, second half of the 8th century BCE, Museo Archeologico di Pithecusae",
+    "author": "Shonagon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Coupe_de_Nestor_-_mus%C3%A9e_Arch%C3%A9ologique_de_Pithecusae.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Coupe_de_Nestor_-_mus%C3%A9e_Arch%C3%A9ologique_de_Pithecusae.jpg",
+    "width": 1745,
+    "height": 1112,
+    "note": "",
+    "ref": "File:Coupe de Nestor - musée Archéologique de Pithecusae.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      1745,
+      1112
+    ]
+  },
+  "c06-song-nestor-drawing": {
+    "file": "assets/img/c06-song-nestor-drawing.png",
+    "title": "Drawing of the inscription on Nestor's Cup, Pithekoussai, in the Euboean alphabet",
+    "author": "Future Perfect at Sunrise",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Nestor_Cup_Pithekoussai.svg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Nestor_Cup_Pithekoussai.svg/3840px-Nestor_Cup_Pithekoussai.svg.png",
+    "width": 2600,
+    "height": 506,
+    "note": "",
+    "ref": "File:Nestor Cup Pithekoussai.svg",
+    "credit": "Own work",
+    "sourceSize": [
+      695,
+      135
+    ]
+  },
   "c07-glory-hector-andromache": {
     "file": "assets/img/c07-glory-hector-andromache.jpg",
     "title": "Hector, Andromache and Astyanax, Apulian red-figure column-krater, c. 370–360 BCE (Museo Jatta, Ruvo di Puglia)",
