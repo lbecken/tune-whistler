@@ -911,3 +911,161 @@ Total distinct sources opened: about 70 (counting each ancient text file, each m
 
 ### Tried but blocked or not opened (so NOT used as evidence)
 Oxford Classical Dictionary online (Cloudflare check — "Heracles" and "hero-cult" entries), Britannica (403), metmuseum.org web pages and Heilbrunn essays (Vercel checkpoint/429), Louvre collections (429), British Museum collection online (403), MFA Boston, Heidelberg digital library, Beazley Archive/CARC (bot check), Histos, APGRD, Smarthistory (403), Wikidata (429). Anything that would have come only from these is marked UNVERIFIED above.
+
+---
+
+## Verification log
+
+Verifier: independent fact-check, December 2026. Every numbered claim (1–118) is tagged in place, with a *Verifier* note saying what was opened. The non-numbered sections (Numbers table, Popular errors, Striking details, Quotable passages, Sensitive topics, Connections, Open questions, Maps, Diagrams, Image wishlist, Bibliography) carry verifier notes too.
+
+### Counts (claims 1–118)
+| Tag | Count |
+|---|---|
+| [OK] | 80 |
+| [FIXED] | 16 |
+| [HEDGE] | 21 |
+| [CUT] | 1 |
+| **Total** | **118** |
+
+Outside the numbered claims: 9 quotations fixed or replaced (Q1, Q2, Q3, Q9, Q10, Q11, Q13, plus copyright notes), 4 striking details fixed (3, 4, 8, 13), Diagram F re-sourced, 1 image cut (wishlist 49), and 5 image credits or licences corrected (7, 10, 18, 20, 47).
+
+### Corrections (before → after → source)
+1. Olympia west metope order "lion, Hydra, **bull, birds**, hind, belt" (FHW) → "lion, Hydra, **birds, bull**, hind, belt" → Ashmole & Yalouris 1967 pp. 24–25, and Commons/Louvre labels ("fourth metope over the West porch" = bull). (Claim 15, Diagram F)
+2. "Atlas/apples metope (Louvre 716 with Olympia 79)" → the apples metope is in Olympia; Louvre Ma 716 is the **bull** → Commons; A&Y plate list. (Claim 16)
+3. Cleveland 1993.1 "a candidate for the earliest Heracles in art" → "possibly the earliest image of the **hind** labour; made in **Etruria** (likely Vulci), c. 700 BCE" → Cleveland Open Access record. (Claim 117, image 7)
+4. "Heracles = glory of Hera — unsourced" → the ancient explanation is in Diodorus 4.10.1 (formerly called Alcaeus) → Oldfather/LacusCurtius. (Claim 1)
+5. Herodotus 3.116 "it is said … But I do not believe this" → "some will have it … But this too I hold incredible, that there can be men in all else like other men, yet having but one eye" → Godley Loeb scan (the Perseus text is modernized). (Claim 107, Q9)
+6. Pausanias quotations from Jones (copyright risk) → Frazer 1898 wording → archive.org scan. (Claims 14, 81; Q11)
+7. Hesiod quotations: "goldshod … unaging" → "gold-shod … unageing"; "whomever" → "whomsoever"; "swift footed" → "swift-footed"; "a hundred heads … puppies" → "an hundred heads … whelps" → 1914 Evelyn-White scan. (Claims 73, 88; Q1–3; Striking 8)
+8. PV "that do not bark" → "that bark not" → Smyth 1922 scan. (Claim 107, Q10)
+9. Pegasus "from Medusa's neck" → "sprang forth when Perseus cut off her head" (Hesiod); "from her blood" is Ovid (Met. 4.786) → 1914 scan; Magnus Latin. (Claims 33, 80, 110; Striking 13)
+10. Coldstream "argued that 'Much hero-cult was directly engendered…'" → the words are **Farnell's (1921, p. 340)**, quoted by Coldstream → Coldstream JHS 96 extract; Farnell scan. (Claim 66)
+11. "the fisherman Dictys" → "Dictys" (Apollodorus does not say fisherman) → Frazer 2.4.1. (Claim 31)
+12. Euripides' *Heracles* ode list → add the descent to Hades (425–429) → Greek text. (Claim 18)
+13. Atlas "just for a moment" → "till he should put a pad on his head"; "giant golden cup" → "golden goblet" → Frazer 2.5.10–11. (Striking 3–4)
+14. Apollonius Sirens line reference 4.896–898 → 4.898–899 → Greek/Seaton. (Q13)
+15. Scylla's voice "newborn puppy" → "new-born whelp" → Murray 1919 scan. (Claim 114)
+16. Image credits: "Nicholas Hartmann" → "Nhartmannphotos"; Jean Housen "Public domain" → CC BY-SA 4.0; "Davide Mauro" → User:Codas (CC BY 3.0); "Herakles Augean Stables.jpg" licence unclear → replace. → Commons file pages.
+17. Antonaccio "Hesperia vol. 61, 1992?" → confirmed Hesperia 61 (1992) 85–105 → Crossref. (Claim 67)
+18. Met 96.18.38 as a sphinx example → no confirmed sphinx; use Cleveland 1928.858 → Met API; Cleveland API. (Claim 94)
+
+### Cuts
+- **Claim 103 and image 49 (Scylla, Met 06.1021.232a,b)**: the object shows a woman at a basin and a hippocamp, not Scylla. No earliest Scylla image has been established.
+- **Superlative "most widely worshipped hero" (claim 30)**: cut. Use Farnell's "almost Panhellenic".
+- **"No ancient source shows him as a deliberate murderer"** narrowed to "no source checked here" (claim 11).
+- **Not to print without a new source:** the Eleusis amphora's reuse as a child's burial urn (37); the Sicyonian treasury ΟΡΦΑΣ metope as the earliest Orpheus (61); the Lefkandi centaur and the identity of the Met bronze's man (99); the Princeton UP quotation of Mayor (109); the Met essay claim that Polygnotos' Medusa is "one of the earliest" beautiful Medusas (77).
+
+### Residual risks
+- **Dates not verified:** Euripides' *Heracles* (print "about 420–415 BCE"); Sophocles' *Women of Trachis*; Pindar *Pythian* 4 (462?) and *Pythian* 12 (490?); Ovid's *Metamorphoses* (say "early 1st century CE"). Confirmed: *Medea* 431 BCE, third prize (ancient hypothesis); Apollonius 3rd century BCE (Seaton).
+- **Medea's child-killing as Euripides' invention:** still debated (Corinthian version in Apollodorus 1.9.28 and Pausanias 2.3.6–7; Neophron). No modern discussion was opened, so present it as debated.
+- **Mayor vs Witton & Hing:** both sides are verified from the abstract, the press release and Mayor's quoted reply; the full paper and Mayor's book were not read. The abstract says the idea was "first proposed in the 1990s"; the Portsmouth release dates it to Mayor's 1989 paper. Use "about 1990".
+- **Cyclops and the dwarf elephant (not in the dossier, but writers often use it):** first proposed in print by **Othenio Abel, *Die vorzeitlichen Säugetiere* (Jena 1914)**, about p. 209. He says the legend "most probably" goes back to the find of a dwarf-elephant skull in a Sicilian cave. The attribution is verified from the scan. Witton (Portsmouth release, 2024) calls fossil explanations for cyclopes "entirely speculative". Print it only as an idea.
+- **Louvre inventory numbers** (Ma 716, 717, 718) come from Commons and MOCA; the Louvre site was blocked.
+- **More's 1922 Ovid** was checked only on Perseus, with no scan.
+- **Translator death dates** (except Jones, 1963) were not re-checked.
+- **EPIC claims** rest on 00-epic-and-homer.md, where the plot points are rated "medium" (Wikipedia synopsis and Science Survey). No lyrics are quoted.
+- **Image permissions:** Italian state museums (Florence, Naples, Taranto), Greek state museums (Olympia, Corfu, Eleusis) and the Vatican may require permission or fees for commercial reproduction, whatever the photo licence. Gruesome images: Cleveland 1991.1 (the dead children), the Medea child-killing, Nessus, and severed Medusa heads. Nudity is common on vases (e.g. Cleveland 2000.6). Avoid the Munich stater with the swastika symbol.
+- **Map coordinates** for Oenoe (PL 570518) are a grid approximation.
+
+### Conflicts with other dossiers
+None found. The Minotaur and Labyrinth claims agree with 02-minoans safe-to-print 31–32. The Cyclopes, Sirens and Scylla claims agree with 08-odyssey safe-to-print 5–6 and 10–11, and with 00-epic-and-homer safe-to-print 15–16 and 23–24 and items 49–53, 65–66 and 75. The coordinates for Olympia, Athens, Delphi, Eleusis and Etna agree with 09-chaos-to-olympus.
+
+### Verified coordinates (Pleiades places dump, Dec 2026; decimal degrees)
+| Place | Pleiades ID | Lat | Lon | Note |
+|---|---|---|---|---|
+| Nemea (sanctuary) | 570504 | 37.81 | 22.71 | |
+| Kleonai | 570361 | 37.82 | 22.78 | |
+| Lerna | 570424 | 37.55 | 22.72 | Amymone spring 573086 at the same point |
+| Oinoa (Oenoe, Argolid) | 570518 | 37.75 | 22.75 | approximate (Barrington grid point) |
+| Keryneia | 570354 | 38.16 | 22.15 | |
+| Mount Erymanthos | 570238 | 37.97 | 21.83 | |
+| Psophis | 570638 | 37.87 | 21.89 | |
+| Pholoe (mountain) | 570607 | 37.73 | 21.75 | |
+| Elis (city) | 570220 | 37.89 | 21.37 | |
+| Stymphalos | 570696 | 37.86 | 22.46 | |
+| Knossos (palace) | 238779098 | 35.30 | 25.16 | |
+| Abdera (Thrace) | 501323 | 40.93 | 24.97 | |
+| Themiskyra | 857350 | 41.22 | 36.97 | |
+| Gadeira (Cádiz) | 256177 | 36.53 | -6.29 | ancient identification of mythical Erytheia |
+| Erythea (island) | 255978 | 36.51 | -6.49 | **Erytheia is mythical** |
+| Calpe (Gibraltar) | 256045 | 36.13 | -5.34 | Pillar of Heracles |
+| Abila Mons | 275577 | 35.90 | -5.28 | Pillar of Heracles |
+| Lixus | 275666 | 35.20 | -6.11 | one ancient site for the **mythical** Hesperides |
+| Euesperides (Benghazi) | 373786 | 32.15 | 20.10 | another; Apollodorus puts the garden "on Atlas among the Hyperboreans" |
+| Tainaron (cape) | 570703 | 36.39 | 22.48 | the entrance to Hades is **mythical** |
+| Tiryns | 570740 | 37.60 | 22.80 | |
+| Mycenae | 570491 | 37.73 | 22.75 | |
+| Midea | 570485 | 37.65 | 22.84 | |
+| Mount Oeta | 540968 | 38.80 | 22.27 | |
+| Olympia | 570531 | 37.64 | 21.63 | |
+| Thebes | 541138 | 38.32 | 23.32 | |
+| Argos | 570106 | 37.63 | 22.72 | |
+| Seriphos (island) | 590044 | 37.16 | 24.48 | |
+| Troizen | 570756 | 37.50 | 23.35 | |
+| Athens | 579885 | 37.97 | 23.72 | |
+| Skyros (settlement) | 541108 | 38.90 | 24.57 | |
+| Iolkos | 540837 | 39.37 | 22.97 | |
+| Mount Pelion | 541021 | 39.41 | 23.07 | |
+| Phasis (Poti) | 857275 | 42.14 | 41.69 | Colchis of the Fleece is **mythical geography** |
+| Akrokorinthos | 570059 | 37.89 | 22.87 | |
+| Xanthos (Lycia) | 639166 | 36.36 | 29.32 | |
+| Calydon | 540699 | 38.37 | 21.53 | |
+| Tegea | 570707 | 37.46 | 22.42 | |
+| Delphi | 540726 | 38.48 | 22.50 | |
+| Eleusis | 579920 | 38.04 | 23.54 | |
+| Mount Etna | 462077 | 37.76 | 14.98 | Typhon beneath it is myth |
+| Arretium (Arezzo) | 413032 | 43.47 | 11.86 | |
+
+### Safe-to-print summary (final wording)
+1. Heracles (Greek Herakles) is the hero's Greek name; "Hercules" is the Roman form. Ancient writers explained the name as "glory of Hera" (Diodorus 4.10.1).
+2. He was the son of Zeus and the mortal Alcmena of Thebes, and a great-grandson of Perseus. His rival Eurystheus also came from Perseus' line.
+3. In the *Iliad*, Hera tricks Zeus so that Eurystheus is born first, as a seven-month child, and becomes lord over Heracles (Il. 19.95–125).
+4. In Apollodorus, the Delphic oracle first called him Heracles. It told him to serve Eurystheus for twelve years and do ten labours; then he would be immortal (2.4.12).
+5. Eurystheus refused to count two of them, the Hydra (Heracles had help) and the Augean stables (Heracles asked for pay), so two more were added (2.5.2, 2.5.5, 2.5.11).
+6. In Apollodorus and Diodorus, Hera drives him mad, he kills his children, and the labours follow as penance. In Euripides' play *Heracles* (about 420–415 BCE), the madness comes after the labours.
+7. In every ancient account checked, the killing is madness sent by Hera, followed by horror and grief.
+8. The two main written lists agree on the twelve subjects but not on their order (Apollodorus; Diodorus).
+9. The temple of Zeus at Olympia (about 470–456 BCE) shows all twelve labours together, six over each porch. Scholars debate whether the list was already fixed by then.
+10. The travel writer Pausanias, writing in the 170s CE, described the Olympia metopes but listed only eleven, leaving out Cerberus.
+11. Heracles wore the Nemean lion's skin and carried a club; his arrows were poisoned with the Hydra's venom (Apollodorus).
+12. Eurystheus was so afraid of Heracles that he had a bronze jar made to hide in underground, and gave his orders through a herald (Apollodorus 2.5.1).
+13. Homer already knows that Heracles fetched the hound of Hades, but not the number twelve (Il. 8.362–369; Od. 11.617–626).
+14. Heracles died in agony from a robe poisoned with the centaur Nessus' blood. On a pyre on Mount Oeta, a cloud carried him up to heaven (Apollodorus 2.7.7).
+15. He became a god and married Hebe, "Youth" (Hesiod, *Theogony* 950–955). Yet Homer's Odysseus meets his ghost in the Underworld while "he himself" feasts with the gods (Od. 11.601–604).
+16. Herodotus says the Greeks who worship two Heracleses, one immortal god and one dead hero, do right (2.44.5). The Greeks also identified the Phoenician god Melqart of Tyre with Heracles.
+17. Heracles was worshipped almost everywhere Greeks lived, both as a hero and as a god.
+18. An oracle warned King Acrisius that his grandson would kill him. Perseus, son of Zeus and Danae, later killed him by accident with a discus (Apollodorus 2.4.4).
+19. Perseus cut off Medusa's head while looking at her reflection in a bronze shield. Out sprang the winged horse Pegasus and Chrysaor (Hesiod; Apollodorus). Perseus flew on winged sandals, not on Pegasus.
+20. The oldest surviving picture of Perseus' flight is on a huge amphora from Eleusis, about 670–650 BCE (Steiner 2021).
+21. Theseus cleared the road from Troezen to Athens of bandits such as Procrustes, consciously "in imitation of Heracles" (Plutarch, *Theseus* 11).
+22. Athens had to send seven youths and seven maidens to Crete every nine years. In Apollodorus, Theseus kills the Minotaur with his fists. Homer has Minos, Ariadne and Daedalus, but no Minotaur.
+23. Already in ancient times Philochorus explained the Labyrinth as a prison and the "Minotaur" as a general called Taurus (Plutarch, *Theseus* 16).
+24. An oracle warned King Pelias to beware the man with one sandal. Jason arrived with one sandal and was sent for the Golden Fleece (Apollodorus 1.9.16; Pindar, *Pythian* 4).
+25. Homer already knows the Argo: it was the one ship that had passed the Wandering Rocks (Od. 12.69–72).
+26. Euripides' *Medea* was first staged in Athens in 431 BCE and won third prize. In another tradition the Corinthians, not Medea, killed her children. Scholars still argue about whether Euripides invented her killing them.
+27. Homer's Bellerophon kills the Chimaera with no Pegasus. In Pindar, Athena gives him a golden bridle to tame the winged horse, and Pegasus later throws him when he tries to fly to heaven (Il. 6; Pindar, *Olympian* 13 and *Isthmian* 7).
+28. Atalanta was exposed as a baby and nursed by a she-bear. She drew first blood in the Calydonian boar hunt, out-wrestled Peleus, and lost a race only by stopping for golden apples (Apollodorus).
+29. In one version Atalanta sailed with the Argonauts; in another, Jason left her behind (Apollodorus 1.9.16; Apollonius 1.769–773).
+30. Greek cities used heroes' bones as political weapons. Sparta stole "Orestes'" bones, from a coffin seven cubits (about 3 m) long (Herodotus 1.67–68). In the 470s BCE Cimon brought "Theseus'" bones from Skyros to Athens (Plutarch; Podlecki 1971).
+31. From the late 8th century BCE, Greeks began leaving offerings in much older Bronze Age tombs. Scholars disagree about why.
+32. In Hesiod, many monsters belong to one family: Typhon and Echidna are parents of Orthus, Cerberus, the Hydra and (probably) the Chimera, and the Sphinx and the Nemean lion follow (*Theogony* 306–332).
+33. Hesiod's Typhoeus had a hundred snake heads that could sound like a bull, a lion and whelps. Pindar buried him under Mount Etna.
+34. Hesiod names three Gorgons: Sthenno, Euryale and Medusa. Only Medusa was mortal.
+35. Medusa was not always a monster. Pindar already calls her "fair-cheeked", and by about 450–440 BCE painters could show her as a sleeping young woman (Met 45.11.1).
+36. In the Roman poet Ovid's version, Neptune assaulted Medusa in Minerva's temple, and the goddess punished Medusa by turning her hair to snakes (*Metamorphoses* 4).
+37. Gorgon faces guarded temples and roofs, for example the huge Gorgon on the temple of Artemis at Corfu, about 580 BCE.
+38. Ancient writers disagree about the Hydra's heads: nine with one immortal (Apollodorus), a hundred (Diodorus), or just one, according to Pausanias, who blamed a poet for adding the rest.
+39. Hesiod's Cerberus has fifty heads and fawns on those who enter Hades but devours anyone who tries to leave. Apollodorus gives him three heads.
+40. The bronze Chimaera of Arezzo, about 400 BCE, was dug up on 15 November 1553 and has been in Florence's Archaeological Museum since 1870 (Getty).
+41. Apollodorus' Sphinx riddle reads: "What is that which has one voice and yet becomes four-footed and two-footed and three-footed?" The answer was "man".
+42. Egyptian sphinxes were usually male, often kings; Greek sphinxes were winged and female.
+43. Hesiod's three Cyclopes are smiths who made Zeus' thunderbolt; Homer's Cyclopes are lawless shepherds.
+44. Homer never describes the Sirens' bodies and seems to count two. Apollonius and Greek art show them as part bird, part woman, not as mermaids.
+45. Homer's Scylla has twelve feet and six heads, each with three rows of teeth; Charybdis swallows and spews the sea three times a day (Od. 12).
+46. Herodotus reports griffins guarding gold beyond the one-eyed Arimaspians, but doubts there are one-eyed men. Griffins appear in Egyptian and Near Eastern art from the 4th millennium BCE.
+47. The historian Adrienne Mayor argued (from 1989) that fossils of the dinosaur *Protoceratops* inspired the griffin. In 2024 the palaeontologists Mark Witton and Richard Hing found the idea "uncompelling", partly because those fossils lie hundreds of kilometres from ancient gold sites. Mayor stands by her research. Present it as a famous theory, now strongly challenged.
+48. In 1914 the palaeontologist Othenio Abel suggested that dwarf-elephant skulls found in Sicilian caves lay behind the one-eyed Cyclops. It is an attractive idea, but it is speculation.
+49. Corinth put Pegasus on its silver coins.
+50. EPIC: The Musical's Cyclops, Sirens, Scylla and Charybdis come from Homer. Its own inventions include the lotus in the Cyclops' wine, Polites dying in the cave, and the Sirens being killed (see 00-epic-and-homer.md). Quote no lyrics.
+
+**Do not print:** Jones's Pausanias outside the US (use Frazer 1898); any Perseus "modernized" English as if it were the printed translation; "the most widely worshipped hero"; "the earliest picture of Heracles" for Cleveland 1993.1; the Met 06.1021.232 vessel as Scylla; the Protoceratops theory as fact; Pegasus as Perseus' or Heracles' horse; "from Medusa's neck"; the unverified dates listed under Residual risks; EPIC lyrics.

@@ -1,0 +1,183 @@
+{
+ "title": "Where Greeks asked the gods",
+ "description": "Greece and the Aegean with the oracles of Delphi and Dodona and other great sanctuaries: Olympia, Delos, Epidauros, Eleusis, Lebadeia (Trophonius), Oropos (Amphiaraus), Didyma and Klaros. An inset shows the oasis of Siwa (Ammon) in Egypt. Coordinates from the Pleiades gazetteer as verified in the Chapter 12 dossier.",
+ "size": [
+  190,
+  102
+ ],
+ "bbox": [
+  20.3,
+  36.85,
+  27.75,
+  40.25
+ ],
+ "fit": "contain",
+ "accent": "#5E2B63",
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "Where Greeks Asked the Gods",
+  "subtitle": "Oracles and great sanctuaries",
+  "position": "top-right"
+ },
+ "legend": {
+  "position": [
+   142,
+   25
+  ],
+  "title": null,
+  "width": 44,
+  "items": [
+   {
+    "symbol": "star",
+    "text": "Oracle on this spread"
+   },
+   {
+    "symbol": "ring",
+    "text": "Other sanctuary"
+   }
+  ]
+ },
+ "scalebar": {
+  "position": "bottom-left",
+  "miles": true
+ },
+ "inset": {
+  "bbox": [
+   19.0,
+   28.2,
+   29.5,
+   41.0
+  ],
+  "size": [
+   30,
+   44
+  ],
+  "position": [
+   3,
+   39
+  ],
+  "labels": [
+   {
+    "text": "EGYPT",
+    "lon": 26.3,
+    "lat": 30.9,
+    "kind": "region",
+    "size": 5
+   },
+   {
+    "text": "●",
+    "lon": 25.54,
+    "lat": 29.21,
+    "kind": "city",
+    "size": 4.6
+   },
+   {
+    "text": "Siwa (Ammon)",
+    "lon": 25.54,
+    "lat": 30.0,
+    "kind": "city",
+    "size": 6.4
+   }
+  ]
+ },
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 25.2,
+   "lat": 38.9
+  },
+  {
+   "text": "Delphi",
+   "kind": "site",
+   "symbol": "star",
+   "lon": 22.5,
+   "lat": 38.48,
+   "pos": "N",
+   "weight": 700,
+   "size": 8.4,
+   "sub": "Apollo"
+  },
+  {
+   "text": "Dodona",
+   "kind": "site",
+   "symbol": "star",
+   "lon": 20.79,
+   "lat": 39.55,
+   "pos": "E",
+   "weight": 700,
+   "size": 8.4,
+   "sub": "Zeus"
+  },
+  {
+   "text": "Olympia",
+   "kind": "site",
+   "lon": 21.63,
+   "lat": 37.64,
+   "pos": "E"
+  },
+  {
+   "text": "Lebadeia",
+   "kind": "site",
+   "lon": 22.87,
+   "lat": 38.43,
+   "pos": "E",
+   "sub": "Trophonius"
+  },
+  {
+   "text": "Oropos",
+   "kind": "site",
+   "lon": 23.85,
+   "lat": 38.29,
+   "pos": "E",
+   "sub": "Amphiaraus"
+  },
+  {
+   "text": "Eleusis",
+   "kind": "site",
+   "lon": 23.54,
+   "lat": 38.04,
+   "pos": "W"
+  },
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "SE"
+  },
+  {
+   "text": "Epidauros",
+   "kind": "site",
+   "lon": 23.07,
+   "lat": 37.6,
+   "pos": "S",
+   "sub": "Asklepios"
+  },
+  {
+   "text": "Delos",
+   "kind": "site",
+   "lon": 25.27,
+   "lat": 37.4,
+   "pos": "E",
+   "sub": "Apollo"
+  },
+  {
+   "text": "Didyma",
+   "kind": "site",
+   "lon": 27.26,
+   "lat": 37.38,
+   "pos": "W",
+   "sub": "Apollo"
+  },
+  {
+   "text": "Klaros",
+   "kind": "site",
+   "lon": 27.19,
+   "lat": 38.0,
+   "pos": "W"
+  }
+ ]
+}
