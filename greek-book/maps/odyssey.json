@@ -59,7 +59,7 @@
         "text": "Mountain"
       }
     ],
-    "note": "Homer's geography cannot really be mapped. Troy, Ismarus, Cape Malea and Ithaca are real places he names. Every stop in between is a guess made centuries later by the ancient writer named under it."
+    "note": "Homer's geography cannot really be mapped. Troy, Ismarus, Cape Malea and Ithaca are real places he names. Every stop in between is a later ancient guess, credited under its name."
   },
   "scalebar": {
     "position": [
@@ -511,8 +511,8 @@
     {
       "text": "ADRIATIC SEA",
       "kind": "sea",
-      "lon": 16.6,
-      "lat": 41.95,
+      "lon": 15.9,
+      "lat": 41.75,
       "size": 7.5,
       "rotate": 30
     },

@@ -3,11 +3,11 @@
   "description": "Ithaki, Kefalonia with the Paliki peninsula, Lefkada and Zakynthos, with the mainland coasts of Acarnania and Elis. A marks Ithaki, where ancient Ithacans worshipped Odysseus; B marks Lefkada, Wilhelm Dorpfeld's candidate (1900); C marks the Paliki peninsula, Robert Bittlestone's candidate (2005).",
   "size": [
     93,
-    112
+    92
   ],
   "bbox": [
     20.22,
-    37.63,
+    37.6,
     21.45,
     38.88
   ],
@@ -19,7 +19,7 @@
   "legend": {
     "position": [
       47,
-      51
+      41
     ],
     "title": "Key",
     "width": 43,
@@ -57,8 +57,8 @@
     {
       "text": "IONIAN SEA",
       "kind": "sea",
-      "lon": 20.42,
-      "lat": 37.92,
+      "lon": 20.4,
+      "lat": 37.85,
       "rotate": -62,
       "size": 8
     },
@@ -66,14 +66,14 @@
       "text": "ACARNANIA",
       "kind": "region",
       "lon": 21.2,
-      "lat": 38.66,
+      "lat": 38.68,
       "size": 7
     },
     {
       "text": "ELIS",
       "kind": "region",
-      "lon": 21.36,
-      "lat": 37.86,
+      "lon": 21.42,
+      "lat": 37.88,
       "size": 7
     },
     {
