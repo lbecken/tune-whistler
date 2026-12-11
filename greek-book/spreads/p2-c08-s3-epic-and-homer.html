@@ -1,0 +1,243 @@
+<section class="spread sbs" data-part="2" data-chapter="8" data-title="The Odyssey" data-from="-800" data-to="-601" data-dates="Odyssey composed, 8th or 7th century BCE">
+
+  <style>
+    /* scoped to this spread: the saga-by-saga comparison table */
+    .sbs .table { display: grid; grid-template-columns: subgrid; row-gap: 0; }
+    .sbs .table-head { display: flex; align-items: baseline; gap: 3mm; padding-bottom: 2mm; border-bottom: .6mm solid var(--accent); }
+    .sbs .act { font: italic 600 16pt/1 var(--f-display); color: var(--accent); }
+    .sbs .key { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 1.2mm 3.4mm; font: 400 7.2pt/1.3 var(--f-sans); color: var(--ink-soft); margin-left: auto; }
+    .sbs .key > span { display: inline-flex; align-items: center; gap: 1.2mm; }
+    .sbs .saga { display: grid; grid-template-columns: subgrid; min-height: 0;
+                 padding: 2.6mm 0; border-bottom: .25mm solid var(--rule); }
+    .sbs .saga.last { border-bottom: none; padding-bottom: 0; }
+
+    /* left-hand label: number, saga name, sources */
+    .sbs .lbl { display: flex; flex-direction: column; gap: 1.1mm; border-left: 1.3mm solid var(--accent); padding-left: 2.2mm; }
+    .sbs .lbl::before { content: "Saga " attr(data-n); font: 700 7pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
+    .sbs .lbl h3 { font: 600 17pt/15pt var(--f-display); color: var(--accent); }
+    .sbs .lbl .src { font: 700 7pt/9pt var(--f-sans); color: var(--ink); }
+    .sbs .see { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); margin-top: auto; }
+    .sbs .xref { font: 700 7pt/9pt var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .sbs .xref::before { content: "\2192\2009"; }
+
+    /* Keeps / Changes / Invents / Borrows / Leaves out: a colored tag hanging in the margin */
+    .sbs .body { display: flex; flex-direction: column; gap: 1.6mm; font: 400 8.2pt/10.9pt var(--f-serif); color: var(--ink); text-wrap: pretty; }
+    .sbs .body p { position: relative; padding-left: 17mm; }
+    .sbs .body p::before, .sbs .tag {
+      width: 15mm; padding: .8mm 0 .6mm; border-radius: .6mm;
+      font: 700 7pt/1 var(--f-sans); font-style: normal; letter-spacing: .08em; text-transform: uppercase; text-align: center; color: #fff;
+    }
+    .sbs .body p::before { position: absolute; left: 0; top: .3mm; }
+    .sbs .tag { display: inline-block; }
+    .sbs .k::before { content: "Keeps"; }    .sbs .k::before, .sbs .tag.k { background: var(--p8); }
+    .sbs .c::before { content: "Changes"; }  .sbs .c::before, .sbs .tag.c { background: var(--terracotta); }
+    .sbs .i::before { content: "Invents"; }  .sbs .i::before, .sbs .tag.i { background: var(--gold); }
+    .sbs .b::before { content: "Borrows"; }  .sbs .b::before, .sbs .tag.b { background: var(--aegean); }
+    .sbs .o::before { content: "Omits"; } .sbs .o::before, .sbs .tag.o { background: var(--ink-soft); }
+    .sbs .key .tag::before { content: none; }
+    .sbs .ref { font: 600 7pt/1 var(--f-sans); font-style: normal; color: var(--ink-soft); white-space: nowrap; }
+
+    /* Did you know? cards */
+    .sbs .dyk { background: var(--paper-deep); padding: 2.8mm 3.2mm; display: flex; flex-direction: column; justify-content: center; gap: 1.4mm;
+                font: 400 7.9pt/10.6pt var(--f-sans); color: var(--ink); margin: .6mm 0; }
+    .sbs .dyk::before { content: "Did you know?"; font: 700 7pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+    .sbs .fig figcaption .ref { font-size: 7pt; }
+
+    .sbs .box.epic p { font: 400 8.8pt/12pt var(--f-serif); }
+    .sbs .box.epic i { color: #F2D9A0; }
+    .sbs .box.epic .ref { color: #C9B998; }
+    .sbs .box.greek .descendants i { font-style: italic; }
+  </style>
+
+  <!-- ===================== LEFT PAGE: header ===================== -->
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 8 · The Odyssey</div>
+    <h1>The Song and the Scroll, Saga by Saga</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Some of EPIC’s best moments are <b>pure Homer</b>, some come from <b>other ancient poems</b>, and some are <b>new</b>. That is not cheating: the Greeks never agreed on the details either.</p>
+
+  <!-- ===================== LEFT PAGE: Act I ===================== -->
+  <div class="table sub" style="grid-column: c1 / c12e; grid-row: r3 / r12e; grid-template-rows: auto repeat(5, 1fr)">
+    <div class="table-head" style="grid-column: c1 / c12e; grid-row: 1">
+      <span class="act">Act I</span>
+      <span class="key">
+        <span><i class="tag k">Keeps</i>from Homer</span>
+        <span><i class="tag c">Changes</i>Homer’s version</span>
+        <span><i class="tag i">Invents</i>new in EPIC</span>
+        <span><i class="tag b">Borrows</i>other ancient sources</span>
+      </span>
+    </div>
+
+    <!-- 1 Troy -->
+    <div class="saga" style="grid-column: c1 / c12e; grid-row: 2">
+      <div class="lbl" data-n="1" style="grid-column: c1 / c2e">
+        <h3>Troy</h3>
+        <div class="src">Od. 4, 8, 11 · Epic Cycle · Euripides</div>
+        <div class="see">Troy: <span class="xref" data-chapter="4">Chapter 4</span></div>
+      </div>
+      <div class="body" style="grid-column: c3 / c8e">
+        <p class="k">Odysseus leads the ambush inside the Wooden Horse <span class="ref">Od. 11.523–525</span></p>
+        <p class="c">Homer’s Athena was “kind” to him at Troy <span class="ref">13.314–315</span>; EPIC makes her his mentor.</p>
+        <p class="b">Astyanax’s death: the <i>Sack of Ilium</i> blamed Odysseus, the <i>Little Iliad</i> Achilles’ son.</p>
+        <p class="i">Zeus giving the order.</p>
+      </div>
+      <div class="dyk" style="grid-column: c9 / c12e">
+        <p>Homer tells the Horse only in Odyssey flashbacks. In one, a blind bard sings it to Odysseus, who weeps <span class="ref">Od. 8.492–531</span></p>
+      </div>
+    </div>
+
+    <!-- 2 Cyclops -->
+    <div class="saga" style="grid-column: c1 / c8e; grid-row: 3">
+      <div class="lbl" data-n="2" style="grid-column: c1 / c2e">
+        <h3>Cyclops</h3>
+        <div class="src">Od. 9</div>
+      </div>
+      <div class="body" style="grid-column: c3 / c8e">
+        <p class="k">The “Nobody” trick, the shouted name, and a curse the rest of the poem fulfills <span class="ref">Od. 9.366–535</span></p>
+        <p class="c">Polites dies here. Homer’s Cyclops eats six men, all unnamed <span class="ref">9.289–344</span></p>
+        <p class="i">Athena demands the kill. In Homer that would trap them: only the giant can move the boulder <span class="ref">9.299–305</span></p>
+      </div>
+    </div>
+
+    <figure class="fig" style="grid-column: c9 / c12e; grid-row: 3 / span 2; padding: 2.6mm 0; --pos: 50% 50%">
+      <img data-img="c08-polyphemus-laconian-cup" style="border-radius: 50%; aspect-ratio: 1; width: 100%; height: auto; flex: 0 0 auto; --pos: 47% 47%" alt="Black-figure cup interior: four men drive a stake into the eye of a seated giant">
+      <figcaption><b>Blinding the giant</b>, Spartan cup, c. 565–560 BCE, Paris. As the stake goes in, Polyphemus still clutches the legs of a man he is eating.</figcaption>
+    </figure>
+
+    <!-- 3 Ocean -->
+    <div class="saga" style="grid-column: c1 / c8e; grid-row: 4">
+      <div class="lbl" data-n="3" style="grid-column: c1 / c2e">
+        <h3>Ocean</h3>
+        <div class="src">Od. 10.1–132</div>
+      </div>
+      <div class="body" style="grid-column: c3 / c8e">
+        <p class="k">Aeolus’ bag of winds, opened by an envious crew who think it holds gold <span class="ref">Od. 10.28–45</span></p>
+        <p class="c">Cannibal giants, the Laestrygonians, destroy eleven of twelve ships, not Poseidon <span class="ref">10.118–132</span></p>
+        <p class="i">Poseidon in person, and 600 men. Homer gives no total.</p>
+      </div>
+    </div>
+
+    <!-- 4 Circe -->
+    <div class="saga" style="grid-column: c1 / c12e; grid-row: 5">
+      <div class="lbl" data-n="4" style="grid-column: c1 / c2e">
+        <h3>Circe</h3>
+        <div class="src">Od. 10.133–574</div>
+      </div>
+      <div class="body" style="grid-column: c3 / c8e">
+        <p class="k">Men turned into pigs, and Hermes’ gift of moly: black root, milk-white flower <span class="ref">Od. 10.302–306</span></p>
+        <p class="c">Hermes tells Odysseus not to refuse Circe’s bed, and he stays a year <span class="ref">10.296–301, 467–470</span>. EPIC’s hero refuses.</p>
+      </div>
+      <div class="dyk" style="grid-column: c9 / c12e">
+        <p>Polites is in Homer just once, here: Odysseus’ “dearest and most trusted” companion <span class="ref">Od. 10.224–225</span>. Homer never says how he dies.</p>
+      </div>
+    </div>
+
+    <!-- 5 Underworld -->
+    <div class="saga last" style="grid-column: c1 / c12e; grid-row: 6">
+      <div class="lbl" data-n="5" style="grid-column: c1 / c2e">
+        <h3 style="font-size: 14.5pt">Underworld</h3>
+        <div class="src">Od. 11</div>
+        <div class="see">Hades: <span class="xref" data-chapter="11">Chapter 11</span></div>
+      </div>
+      <div class="body" style="grid-column: c3 / c8e">
+        <p class="k">Tiresias, and his mother Anticlea, dead of longing for him <span class="ref">Od. 11.202–203</span></p>
+        <p class="c">Tiresias warns rather than judges: spare the Sun-god’s cattle and you can all get home <span class="ref">11.104–117</span></p>
+      </div>
+      <div class="dyk" style="grid-column: c9 / c12e">
+        <p>Achilles, greatest of heroes, would rather be a poor man’s hired hand on earth than king of all the dead <span class="ref">Od. 11.489–491</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== RIGHT PAGE: Act II ===================== -->
+  <div class="table sub" style="grid-column: c13 / c24e; grid-row: r1 / r9e; grid-template-rows: auto 1fr 1fr 1fr 1.25fr">
+    <div class="table-head" style="grid-column: c13 / c24e; grid-row: 1">
+      <span class="act">Act II</span>
+      <span class="key"><span><i class="tag o">Omits</i>in Homer, not in EPIC</span></span>
+    </div>
+
+    <!-- 6 Thunder -->
+    <div class="saga" style="grid-column: c13 / c20e; grid-row: 2">
+      <div class="lbl" data-n="6" style="grid-column: c13 / c14e">
+        <h3>Thunder</h3>
+        <div class="src">Od. 12</div>
+      </div>
+      <div class="body" style="grid-column: c15 / c20e">
+        <p class="k">Scylla’s bargain: better to lose six men than all of them <span class="ref">Od. 12.109–110</span></p>
+        <p class="c">In Homer the crew die for eating the Sun-god’s cattle <span class="ref">12.339–419</span>, and nobody kills the Sirens.</p>
+        <p class="i">Zeus’ choice: Odysseus’ life or his crew’s.</p>
+      </div>
+    </div>
+
+    <figure class="fig" style="grid-column: c21 / c24e; grid-row: 2 / span 2; padding: 2.6mm 0; --pos: 50% 45%">
+      <img data-img="c08-sirens-stamnos" alt="Red-figure jar: Odysseus tied to the mast of a ship, bird-bodied Sirens around it">
+      <figcaption><b>Tied to the mast</b>, Athenian jar, c. 480–470 BCE, British Museum. Homer never describes the Sirens, and his grammar suggests only two <span class="ref">12.52</span></figcaption>
+    </figure>
+
+    <!-- 7 Wisdom -->
+    <div class="saga" style="grid-column: c13 / c20e; grid-row: 3">
+      <div class="lbl" data-n="7" style="grid-column: c13 / c14e">
+        <h3>Wisdom</h3>
+        <div class="src">Od. 1–5, 7</div>
+        <div class="see">Gods: <span class="xref" data-chapter="9">Chapter 9</span></div>
+      </div>
+      <div class="body" style="grid-column: c15 / c20e">
+        <p class="k">Seven years with Calypso <span class="ref">Od. 7.259</span></p>
+        <p class="c">Telemachus sails abroad for news while the suitors plot to ambush him <span class="ref">4.663–672</span>. In EPIC he confronts Antinous at home.</p>
+        <p class="i"><i>God Games</i>. Homer’s Zeus agrees with Athena at once <span class="ref">1.76–87</span></p>
+      </div>
+    </div>
+
+    <!-- 8 Vengeance -->
+    <div class="saga" style="grid-column: c13 / c24e; grid-row: 4">
+      <div class="lbl" data-n="8" style="grid-column: c13 / c14e">
+        <h3>Vengeance</h3>
+        <div class="src">Od. 5; 12.426–450</div>
+      </div>
+      <div class="body" style="grid-column: c15 / c20e">
+        <p class="k">Poseidon’s grudge: even after the gods relent, he wants Odysseus to suffer <span class="ref">Od. 5.286–290</span></p>
+        <p class="c">In Homer they never meet. Poseidon wrecks his raft from afar; the sea-goddess Ino saves him <span class="ref">5.282–353</span></p>
+        <p class="i">The duel. Homer offers peace: carry an oar inland and sacrifice to Poseidon <span class="ref">11.119–137</span></p>
+      </div>
+      <div class="dyk" style="grid-column: c21 / c24e">
+        <p>Hermes, not Athena, carries Zeus’ order to Calypso <span class="ref">Od. 5.28–31</span>. She obeys, but calls the gods jealous of goddesses who love mortals <span class="ref">5.118–129</span></p>
+      </div>
+    </div>
+
+    <!-- 9 Ithaca -->
+    <div class="saga last" style="grid-column: c13 / c24e; grid-row: 5">
+      <div class="lbl" data-n="9" style="grid-column: c13 / c14e">
+        <h3>Ithaca</h3>
+        <div class="src">Od. 13–24</div>
+        <div class="see">Women, slaves: <span class="xref" data-chapter="30">Chapter 30</span></div>
+      </div>
+      <div class="body" style="grid-column: c15 / c20e">
+        <p class="k">The bow contest and the bed built around a living olive tree <span class="ref">Od. 19.572–581; 23.183–204</span></p>
+        <p class="c">Athena stayed away to avoid fighting her uncle Poseidon <span class="ref">13.339–343</span>. Odysseus spares a bard and a herald <span class="ref">22.354–374</span></p>
+        <p class="o">A last battle with the suitors’ families, halted by Athena <span class="ref">24.528–548</span></p>
+      </div>
+      <div class="dyk" style="grid-column: c21 / c24e">
+        <p>Homer counts 108 suitors <span class="ref">Od. 16.245–253</span>. After the fight, twelve enslaved women of the household are hanged <span class="ref">22.424–473</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== RIGHT PAGE: theme, image, Greek word ===================== -->
+  <aside class="box epic" style="grid-column: c13 / c17e; grid-row: r10 / r12e">
+    <h3>Two stories, two questions</h3>
+    <p>EPIC turns on a moral question: mercy or ruthlessness, and what each choice makes of Odysseus. Homer asks other questions: how people treat guests (<i>xenia</i>), and how a hero wins fame (<i>kleos</i>) and homecoming (<i>nostos</i>). His poem blames the crew for their own deaths <span class="ref">Od. 1.7–9</span>. Putting that weight on Odysseus is EPIC’s biggest change.</p>
+  </aside>
+
+  <figure class="fig" style="grid-column: c18 / c20e; grid-row: r10 / r12e; --pos: 43% 50%">
+    <img data-img="c08-penelope-loom-skyphos" alt="Red-figure cup: Penelope sits at her loom, head bowed">
+    <figcaption><b>Penelope at her loom</b>, Athenian cup, c. 440 BCE, Chiusi. For three years she wove by day and unpicked by night <span class="ref">Od. 2.89–107</span></figcaption>
+  </figure>
+
+  <aside class="box greek" style="grid-column: c21 / c24e; grid-row: r10 / r12e">
+    <div class="word" lang="el">μῆτις</div>
+    <div class="translit">mētis</div>
+    <p class="meaning">Cunning intelligence: the gift Athena loves in Odysseus.</p>
+    <p class="descendants">Athena to Odysseus: “always the same mind in your breast; that is why I cannot abandon you” (<i>Od.</i> 13.330–332, our translation).</p>
+  </aside>
+
+</section>

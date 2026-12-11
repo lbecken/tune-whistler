@@ -18,6 +18,82 @@
       1933
     ]
   },
+  "c08-penelope-loom-skyphos": {
+    "file": "assets/img/c08-penelope-loom-skyphos.jpg",
+    "title": "Penelope at her loom with Telemachus, Attic red-figure skyphos by the Penelope Painter, c. 440 BCE, Chiusi, Museo Archeologico Nazionale 1831",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_08.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_08.jpg/3840px-Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_08.jpg",
+    "width": 2600,
+    "height": 1909,
+    "note": "",
+    "ref": "File:Penelope Painter - ARV 1300 2 - Telemachos leaving Penelope - Odysseus recognized by his nurse - Chiusi MAN 1831 - 08.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4872,
+      3576
+    ]
+  },
+  "c08-polyphemus-laconian-cup": {
+    "file": "assets/img/c08-polyphemus-laconian-cup.jpg",
+    "title": "Odysseus and his men blinding Polyphemus, Laconian black-figure cup by the Rider Painter, c. 565–560 BCE, Cabinet des Médailles, Paris",
+    "author": "Rider Painter",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Odysseus_Polyphemos_Cdm_Paris_190.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Odysseus_Polyphemos_Cdm_Paris_190.jpg",
+    "width": 1840,
+    "height": 1828,
+    "note": "",
+    "ref": "File:Odysseus Polyphemos Cdm Paris 190.jpg",
+    "credit": "User:Bibi Saint-Pol, own work, 2007-05-31",
+    "sourceSize": [
+      1840,
+      1828
+    ]
+  },
+  "c08-sirens-stamnos": {
+    "file": "assets/img/c08-sirens-stamnos.jpg",
+    "title": "Odysseus and the Sirens, Attic red-figure stamnos by the Siren Painter, c. 480–470 BCE, British Museum E440",
+    "author": "Siren Painter (eponymous vase)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Odysseus_Sirens_BM_E440.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Odysseus_Sirens_BM_E440.jpg",
+    "width": 2000,
+    "height": 2100,
+    "note": "",
+    "ref": "File:Odysseus Sirens BM E440.jpg",
+    "credit": "Jastrow (2006)",
+    "sourceSize": [
+      2000,
+      2100
+    ]
+  },
+  "c08-suitors-skyphos": {
+    "file": "assets/img/c08-suitors-skyphos.jpg",
+    "title": "Odysseus shoots the suitors, Attic red-figure skyphos by the Penelope Painter, c. 440 BCE, Altes Museum, Berlin F 2588",
+    "author": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Attic_Red-figure_Skyphos_depicting_the_slaughter_of_the_suitors_of_Penelope_by_Odysseus,_by_the_Penelope_Painter,_c._440_BC_(28123411913).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Attic_Red-figure_Skyphos_depicting_the_slaughter_of_the_suitors_of_Penelope_by_Odysseus%2C_by_the_Penelope_Painter%2C_c._440_BC_%2828123411913%29.jpg/3840px-Attic_Red-figure_Skyphos_depicting_the_slaughter_of_the_suitors_of_Penelope_by_Odysseus%2C_by_the_Penelope_Painter%2C_c._440_BC_%2828123411913%29.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Attic Red-figure Skyphos depicting the slaughter of the suitors of Penelope by Odysseus, by the Penelope Painter, c. 440 BC (28123411913).jpg",
+    "credit": "Ancient Greece Ceramic Skyphos",
+    "sourceSize": [
+      5184,
+      3456
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
@@ -353,6 +429,250 @@
     "sourceSize": [
       9504,
       6336
+    ]
+  },
+  "prologue-bocklin-calypso": {
+    "file": "assets/img/prologue-bocklin-calypso.jpg",
+    "title": "Odysseus and Calypso, Arnold Böcklin, 1882, Kunstmuseum Basel",
+    "author": "Arnold Böcklin",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_008.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Arnold_B%C3%B6cklin_008.jpg/3840px-Arnold_B%C3%B6cklin_008.jpg",
+    "width": 2600,
+    "height": 1804,
+    "note": "",
+    "ref": "File:Arnold Böcklin 008.jpg",
+    "credit": "1. The Yorck Project (2002) 10.000 Meisterwerke der Malerei (DVD-ROM), distributed by DIRECTMEDIA Publishing GmbH. ISBN: 3936122202. 2. Kunstmuseum Basel, online collection",
+    "sourceSize": [
+      6576,
+      4562
+    ]
+  },
+  "prologue-circe-kylix": {
+    "file": "assets/img/prologue-circe-kylix.jpg",
+    "title": "Circe and Odysseus' transformed men, Attic black-figure kylix, c. 560–550 BCE, Museum of Fine Arts, Boston 99.518",
+    "author": "Painter of the Boston Polyphemos; photograph by Lucas (ancientartpodcast)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Odysseus_men_turned_into_animals_by_Circe_receive_antidote_photo_by_Lucas_ancientartpodcast_flickr_cca2.0_8706785112_f6a311cafa_o.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Odysseus_men_turned_into_animals_by_Circe_receive_antidote_photo_by_Lucas_ancientartpodcast_flickr_cca2.0_8706785112_f6a311cafa_o.jpg",
+    "width": 1218,
+    "height": 526,
+    "note": "",
+    "ref": "File:Odysseus men turned into animals by Circe receive antidote photo by Lucas ancientartpodcast flickr cca2.0 8706785112 f6a311cafa o.jpg",
+    "credit": "https://www.flickr.com/photos/ancientartpodcast/8706785112/in/photostream/",
+    "crop": [
+      0.12,
+      0.12,
+      0.76,
+      0.52
+    ],
+    "sourceSize": [
+      1602,
+      1012
+    ]
+  },
+  "prologue-homer-bust": {
+    "file": "assets/img/prologue-homer-bust.jpg",
+    "title": "Marble bust of Homer, Roman copy of a Hellenistic original, British Museum 1805,0703.85",
+    "author": "Unknown Roman sculptor; photograph by Marie-Lan Nguyen (Jastrow)",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Bust_Homer_BM_1825_n2.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bust_Homer_BM_1825_n2.jpg/1920px-Bust_Homer_BM_1825_n2.jpg",
+    "width": 1733,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Bust Homer BM 1825 n2.jpg",
+    "credit": "Marie-Lan Nguyen (2011)",
+    "sourceSize": [
+      2600,
+      3900
+    ]
+  },
+  "prologue-mykonos-horse": {
+    "file": "assets/img/prologue-mykonos-horse.jpg",
+    "title": "The Trojan Horse on the Mykonos relief pithos, c. 675 BCE, Archaeological Museum of Mykonos 2240",
+    "author": "Travelling Runes",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mykonos_vase.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mykonos_vase.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Mykonos vase.jpg",
+    "credit": "https://www.flickr.com/photos/travellingrunes/2949254926/",
+    "sourceSize": [
+      3264,
+      2448
+    ]
+  },
+  "prologue-odyssey-papyrus": {
+    "file": "assets/img/prologue-odyssey-papyrus.jpg",
+    "title": "Papyrus fragment with lines from Homer's Odyssey, Ptolemaic Egypt, c. 285–250 BCE, Metropolitan Museum of Art 09.182.50",
+    "author": "Greek, Ptolemaic, Early Hellenistic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248134",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP137336.jpg",
+    "width": 1213,
+    "height": 2600,
+    "note": "",
+    "ref": "248134",
+    "credit": "The Metropolitan Museum of Art, Gift of Egypt Exploration Fund, 1909 (09.182.50)",
+    "crop": [
+      0.3,
+      0.06,
+      0.42,
+      0.9
+    ]
+  },
+  "prologue-penelope-skyphos": {
+    "file": "assets/img/prologue-penelope-skyphos.jpg",
+    "title": "Penelope at her loom with Telemachus, Attic red-figure skyphos by the Penelope Painter, c. 440 BCE, Chiusi, Museo Archeologico Nazionale 1831",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_02_detail.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_02_detail.jpg",
+    "width": 2454,
+    "height": 1814,
+    "note": "",
+    "ref": "File:Penelope Painter - ARV 1300 2 - Telemachos leaving Penelope - Odysseus recognized by his nurse - Chiusi MAN 1831 - 02 detail.jpg",
+    "credit": "File:Penelope Painter - ARV 1300 2 - Telemachos leaving Penelope - Odysseus recognized by his nurse - Chiusi MAN 1831 - 02.jpg",
+    "sourceSize": [
+      2454,
+      1814
+    ]
+  },
+  "prologue-pensive-athena": {
+    "file": "assets/img/prologue-pensive-athena.jpg",
+    "title": "The 'Mourning' or 'Pensive' Athena relief, c. 460 BCE, Acropolis Museum 695",
+    "author": "Nikos Kitsakis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pensive_Athena_in_Acropolis_Museum_2024.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pensive_Athena_in_Acropolis_Museum_2024.jpg/1920px-Pensive_Athena_in_Acropolis_Museum_2024.jpg",
+    "width": 1625,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Pensive Athena in Acropolis Museum 2024.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4808,
+      7692
+    ]
+  },
+  "prologue-polyphemus-cup": {
+    "file": "assets/img/prologue-polyphemus-cup.jpg",
+    "title": "Odysseus and his men blind Polyphemus, Laconian black-figure cup, 565–560 BCE, Cabinet des Médailles, Paris 190",
+    "author": "Rider Painter; photograph by Bibi Saint-Pol",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Odysseus_Polyphemos_Cdm_Paris_190.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Odysseus_Polyphemos_Cdm_Paris_190.jpg",
+    "width": 1840,
+    "height": 1828,
+    "note": "",
+    "ref": "File:Odysseus Polyphemos Cdm Paris 190.jpg",
+    "credit": "User:Bibi Saint-Pol, own work, 2007-05-31",
+    "sourceSize": [
+      1840,
+      1828
+    ]
+  },
+  "prologue-poseidon-amphora": {
+    "file": "assets/img/prologue-poseidon-amphora.jpg",
+    "title": "Poseidon with his trident, Attic red-figure Nolan amphora by the Berlin Painter, c. 470–465 BCE, Metropolitan Museum of Art 41.162.17",
+    "author": "Attributed to the Berlin Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/254184",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP114822.jpg",
+    "width": 1840,
+    "height": 1920,
+    "note": "",
+    "ref": "254184",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1941 (41.162.17)",
+    "crop": [
+      0.28,
+      0.3,
+      0.46,
+      0.48
+    ]
+  },
+  "prologue-rhapsode-amphora": {
+    "file": "assets/img/prologue-rhapsode-amphora.jpg",
+    "title": "A rhapsode (reciting poet) on an Attic red-figure neck-amphora by the Kleophrades Painter, c. 490–480 BCE, British Museum E 270",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleophrades_Painter_ARV_183_15_flute-player_and_rhapsode_(02).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Kleophrades_Painter_ARV_183_15_flute-player_and_rhapsode_%2802%29.jpg/1920px-Kleophrades_Painter_ARV_183_15_flute-player_and_rhapsode_%2802%29.jpg",
+    "width": 1733,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Kleophrades Painter ARV 183 15 flute-player and rhapsode (02).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3648,
+      5472
+    ]
+  },
+  "prologue-scylla-krater": {
+    "file": "assets/img/prologue-scylla-krater.jpg",
+    "title": "Scylla on a Boeotian red-figure bell-krater, 450–425 BCE, Louvre CA 1341",
+    "author": "Unknown artist Unknown artist",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Scylla_Louvre_CA1341.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Scylla_Louvre_CA1341.jpg",
+    "width": 1350,
+    "height": 1120,
+    "note": "",
+    "ref": "File:Scylla Louvre CA1341.jpg",
+    "credit": "Jastrow (2006)",
+    "sourceSize": [
+      1350,
+      1120
+    ]
+  },
+  "prologue-tiresias-krater": {
+    "file": "assets/img/prologue-tiresias-krater.jpg",
+    "title": "Odysseus consults the shade of Tiresias, Lucanian red-figure calyx-krater by the Dolon Painter, c. 380 BCE, Cabinet des Médailles, Paris 422",
+    "author": "Dolon Painter; photograph by Marie-Lan Nguyen",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Calyx-krater_BnF_De_Ridder422_side_A_n01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Calyx-krater_BnF_De_Ridder422_side_A_n01.jpg/3840px-Calyx-krater_BnF_De_Ridder422_side_A_n01.jpg",
+    "width": 2534,
+    "height": 2458,
+    "note": "",
+    "ref": "File:Calyx-krater BnF De Ridder422 side A n01.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.18,
+      0.02,
+      0.66,
+      0.96
+    ],
+    "sourceSize": [
+      7990,
+      5327
     ]
   }
 }
