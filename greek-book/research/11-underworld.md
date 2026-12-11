@@ -356,3 +356,177 @@ EPIC's Underworld Saga (released 26 April 2024) has three songs: "The Underworld
 
 126. **Things in Homer's Book 11 an EPIC fan may not know** (all from claims above): Odysseus never crosses a river or meets Charon; there is no Cerberus in the scene; the ghosts must drink sheep's blood to speak; he tries three times to hug his mother and cannot; Achilles would rather be a poor man's farmhand than king of the dead; Ajax gives him the silent treatment; he leaves because he fears Persephone will send up the Gorgon's head. — high.
 
+---
+
+## NUMBERS TABLE
+
+| Figure | Value | Source |
+|---|---|---|
+| Rivers named by Homer | 4: Acheron, Pyriphlegethon, Cocytus, Styx (Od. 10.513–514) | Perseus Greek/Murray |
+| Rivers in the modern "standard" list | 5 (adds Lethe, as a river first in Virgil, Aen. 6.705, 714; Plato's "River of Forgetfulness", Rep. 621a) | Perseus |
+| Pit dug by Odysseus | "a cubit's length this way and that" (about 45 cm square) | Od. 10.517, 11.25; cubit ≈ 44–46 cm is standard, medium |
+| Libations | 3: milk-and-honey, wine, water, plus barley meal | Od. 10.519–520 |
+| Times Odysseus tries to hug his mother | 3 | Od. 11.206–207 |
+| Heroines in Odysseus' catalogue | 14 named (Tyro to Eriphyle) | Od. 11.235–327 |
+| Tityos' size | "nine roods" (ἐννέα … πέλεθρα; a plethron ≈ 30 m, so ~270 m) | Od. 11.577; plethron value standard, medium |
+| Fall to Tartarus | bronze anvil falls 9 days and nights, lands on the 10th (same from sky to earth) | Hesiod, Theog. 722–725 |
+| Tartarus' gulf | a man inside the gates would fall a whole year before reaching the floor | Theog. 740–741 |
+| Cerberus' heads | Hesiod 50 (Theog. 312); Apollodorus 3 + snake heads on his back + dragon tail (2.5.12) | Perseus |
+| Styx share of Ocean | one tenth (Ocean's other nine streams circle earth) | Theog. 789–791 |
+| Penalty for a god's false oath on Styx | 1 year breathless + 9 years banned = back in the 10th year | Theog. 793–804 |
+| Fruit harvests on the Isles of the Blessed | 3 a year | Hesiod, WD 172–173 |
+| Charon's fare | 2 obols (Aristophanes, *Frogs* 140, 405 BCE); later 1 obol | Perseus Greek |
+| Wait for the unburied in Virgil | 100 years | Aen. 6.329 |
+| Cycle before rebirth in Virgil | 1,000 years | Aen. 6.748 |
+| Er revives | on the 12th day, on his pyre | Plato, Rep. 614b |
+| Plato's judges | 3: Minos (final appeal), Rhadamanthys (Asia), Aeacus (Europe); Apology adds Triptolemus (4) | Gorg. 524a; Apol. 41a |
+| Hymn to Demeter length | 495 lines | Perseus Greek |
+| Hymn date | late 7th–early 6th c. BCE ("shortly before 610 BC" or early 6th c.) | greek-language.gr |
+| Demeter's search | 9 days; news on the 10th | Hymn 47–51 |
+| Persephone's time below | one third of the year (Hymn 399, 446, 464; Apollodorus 1.5.3); half the year in Ovid (Met. 5.567) | Perseus |
+| Pomegranate seeds | 1 in the Hymn (372, 412) and Apollodorus; 7 in Ovid (Met. 5.537) | Perseus |
+| Greater Mysteries length | 9 days, in autumn ("each September") | Ephorate of West Attica |
+| Procession Athens–Eleusis | "about 22 km" (Ephorate); "twelve miles" (Fitzwilliam caryatid text quoted there) | efada.gr |
+| Telesterion side | about 51.50 m, almost square | efada.gr |
+| Telesterion roof columns | 42; 8 rows of seating steps on all four sides | efada.gr |
+| Ploutonion temple | about 5.12 × 6.80 m | efada.gr |
+| Upper Court (Roman) | 70 m × 11.45 m | efada.gr |
+| Roman Court | 65 × 40 m | efada.gr |
+| Telesterion burnt | 170 CE (Costoboci) | efada.gr |
+| Sanctuary closed | 392 CE (Theodosius I) | efada.gr |
+| First cult evidence | Late Geometric, 8th c. BCE | efada.gr |
+| Ghost army at Eleusis, 480 BCE | dust "as if raised by the feet of about thirty thousand men" | Hdt. 8.65.1 |
+| Andocides' first informer's list | 10 accused; 9 fled and were condemned to death, 1 executed | Andoc. 1.12–13 |
+| Hipponion tablet | 5 × 3 cm; 16 hexameters; c. 400 BCE; found 1969, published 1974 | Cole 1980 |
+| Pelinna leaves | 2 ivy-shaped; late 4th c. BCE; published 1987 | Segal 1990 |
+| Heracles' descent at Heraclea | marks "more than two stadia" deep (≈ 350–400 m) | Xen. Anab. 6.2.2 |
+| Heracleots' gift to the Ten Thousand | 3,000 medimni barley, 2,000 jars wine, 20 cattle, 100 sheep | Xen. Anab. 6.2.3 |
+| Orpheus weeps (Virgil) | 7 months | Geo. 4.507 |
+| Timoxena's age at death | 2 | Plutarch, Cons. ad ux. (Loeb intro, 610E) |
+| Anthesteria dates | 11–13 Anthesterion | Harrison 1903, citing Harpocration |
+| Hades' temple at Elis | opened once a year; only the priest enters | Paus. 6.25.2 |
+| Nekromanteion central building | 72 ft (≈ 22 m) square, walls about 11 ft (≈ 3.3 m) thick; late 4th/early 3rd c. BCE | Wiseman, *Archaeology* 51.3 (1998) |
+
+---
+
+## MAP AND DIAGRAM DATA
+
+### Real places Greeks linked to the Underworld (WGS84, 2 decimals)
+
+| Place | Lat, Lon | Ancient link | Coordinate source |
+|---|---|---|---|
+| Nekromanteion (Oracle of the Dead), Mesopotamo, near the Acheron, Epirus | 39.24, 20.53 | Hdt. 5.92η (oracle of the dead on the Acheron); identification of the excavated building debated | Wikipedia API (39.236, 20.535); OSM Nominatim (39.236, 20.534) |
+| Acheron river (lower course / Acherusian plain) | 39.24, 20.48 | Paus. 1.17.5: Homer named Hades' rivers after these | Wikipedia API |
+| Acheron gorge at Gliki (springs side) | 39.34, 20.62 | modern "Gates of Hades" tourism — tradition only | OSM (Γλυκή) |
+| Cape Tainaron (Matapan), Mani | 36.39, 22.48 | Paus. 3.25.4–5; Apollodorus 2.5.12 | Wikipedia API (36.389, 22.483); OSM (36.385, 22.483) |
+| Lake Avernus, Campania | 40.84, 14.08 | Virgil Aen. 6.237–242; Strabo 5.4.5 | Wikipedia API (40.838, 14.075); OSM (40.839, 14.076) |
+| Cumae (Sibyl) | 40.85, 14.05 | Aen. 6 | Wikipedia API |
+| Heraclea Pontica (Karadeniz Ereğli, Turkey) | 41.28, 31.42 | Xen. Anab. 6.2.2 (Acherusian Chersonese) | OSM |
+| Cehennemağzı ("Hell's Mouth") caves, Ereğli | 41.29, 31.41 | local identification with Heracles' descent — modern tradition, UNVERIFIED link | OSM (street name; approximate) |
+| Eleusis sanctuary | 38.04, 23.54 | Mysteries | OSM |
+| Kerameikos, Athens (start of Sacred Way; cemetery) | 37.98, 23.72 | funerary rites; procession route | Wikipedia API / OSM |
+| Delphi (Lesche of the Cnidians, Polygnotus' Underworld) | 38.48, 22.50 | Paus. 10.25–31 | Wikipedia API / OSM |
+| Hermione (Ermioni), Argolid | 37.39, 23.25 | chasm of Heracles and Cerberus — Paus. 2.35.10 UNVERIFIED | OSM |
+| Elis (temple of Hades) | UNVERIFIED (OSM returned Olympia in error) | Paus. 6.25.2 | — |
+| Lake Pergusa near Enna, Sicily | 37.51, 14.31 | Ovid Met. 5.385–386 (abduction) | OSM |
+| Hipponion (Vibo Valentia) | 38.63, 16.10 | earliest gold tablet | OSM |
+| Petelia (Strongoli) | 39.27, 17.05 | Petelia tablet | Wikipedia API |
+| Thurii / Sybaris (Sibari) | 39.75, 16.45 | Thurii tablets | OSM (modern Sibari; ancient site nearby) |
+| Locri | 38.24, 16.27 | Persephone sanctuary, pinakes | OSM (modern town) |
+| Pelinna, Thessaly | UNVERIFIED | Pelinna tablets | — |
+
+### Diagram 1: "The Underworld, layer by layer of sources"
+Draw as a stacked timeline of the *same* picture getting fuller:
+1. **Homer (c. 700 BCE):** Ocean → Persephone's grove (poplars, willows) → house of Hades; rivers Acheron, Pyriphlegethon, Cocytus (branch of Styx) meet at a rock; asphodel meadow; Minos settling disputes; three sinners; Elysium *outside* Hades at the ends of the earth; Tartarus far below Hades. Guide: Hermes. No ferryman, no judgment of souls. (Od. 10.508–515, 11, 24.1–14, 4.561–569; Il. 8.13–16.)
+2. **Hesiod (c. 700 BCE):** Tartarus as a walled bronze prison 9+1 days' fall below earth; halls of Hades and Persephone guarded by a 50-headed dog who lets you in but not out; Styx as an oath-goddess; Isles of the Blessed for some heroes. (Theog. 311–312, 720–806; WD 167–173.)
+3. **6th–5th c. BCE:** Charon the old ferryman (*Minyas*, via Paus. 10.28.2); Polygnotus' painting at Delphi; Charon on Athenian white-ground lekythoi; Aristophanes' two-obol fare; Eleusinian and Bacchic hopes of a better lot; gold tablets' two springs and the lake of Memory (Hipponion c. 400).
+4. **Plato (4th c. BCE):** judgment at a crossroads in a meadow by Minos, Rhadamanthys, Aeacus; Isles of the Blest vs Tartarus; curable vs incurable sinners; underground river system; reincarnation and the River of Forgetfulness.
+5. **Virgil (29–19 BCE):** the full tour: Avernus cave → Charon on Acheron/Cocytus → Cerberus drugged → infants, suicides, Fields of Mourning → fork: Tartarus (left, Rhadamanthus, Phlegethon) / Elysium (right) → Lethe and rebirth → gates of horn and ivory.
+6. **Lucian (2nd c. CE):** the joking "standard" summary everyone knew.
+
+### Diagram 2: Hesiod's cosmos cross-section
+Sky — (9 days' fall) — Earth/Hades — (9 days' fall) — Tartarus with bronze wall, triple ring of Night, gates by Poseidon, the Hundred-Handers on guard; Atlas at the threshold of Night's house. Source: Theog. 720–819.
+
+### Diagram 3: The Telesterion plan
+Square ≈ 51.5 m a side; 42 columns in rows; 8 tiers of steps on all four sides; Anaktoron near the centre; entrances (pairs) on E, N, S; Portico of Philo on the east (12 Doric columns on the façade). Source: efada.gr "Telesterion".
+
+### Route: the Sacred Way
+Kerameikos (Athens) → Daphni → shrine of Aphrodite (Haidari) → the Rheitoi lakes → Eleusis; about 20–22 km. Source: efada.gr (Ephorate). Coordinates of Kerameikos and Eleusis above.
+
+---
+
+## POPULAR ERRORS TO AVOID
+
+1. **"Hades is the Greek devil."** Hades rules the dead; he does not tempt or punish sinners for evil's sake, and Greek "sinners" are mostly offenders against gods (claims 16, 19, 51, 67). Hesiod and Homer present him as grim and "most hated", not evil.
+2. **"Hades is the god of death."** Death is Thanatos, brother of Sleep (Il. 16.671–683; Theog. 211–212, 758–766). Hades receives the dead.
+3. **"Hades" always means the place.** In Homer it is usually the god; the place is "the house of Hades" (claim 66).
+4. **"Odysseus went down and walked through the Underworld past Charon."** In Odyssey 11 he digs a pit at the edge of Ocean and the dead come to him; there is no Charon in Homer (claims 4, 7, 34).
+5. **"Everyone paid Charon a coin."** The coin is mainly late and literary; coins appear in only a small share of graves and not always in the mouth (claim 117). The earliest fare in literature is two obols, in a comedy (claim 38).
+6. **"Cerberus has three heads" — always.** Hesiod gives fifty; Homer gives none and no name (claims 27, 41, 43).
+7. **"Persephone ate six seeds, so she stays six months."** The Hymn has one seed and a third of the year; Ovid has seven seeds and six months (claim 73).
+8. **"The myth explains winter."** The Hymn's famine happens once; which season she spends below is debated (claims 75–76).
+9. **"Minos, Rhadamanthys and Aeacus judge the dead in Homer."** Homer's Minos settles quarrels among the dead; the three-judge court is Plato's (claims 10, 54).
+10. **"Elysium is the good part of Hades" in early Greek thought.** In Homer it is a separate paradise at the ends of the earth for a few favoured people (claim 11).
+11. **"The Danaids carry water in Homer."** Homer has only Tityos, Tantalus and Sisyphus; the leaky-jar water-carriers first appear as "the uninitiated" (Polygnotus via Pausanias; Plato) (claims 36–37, 52).
+12. **"Lethe is one of Homer's rivers."** It is not (claims 2, 32).
+13. **"The Eleusinian Mysteries were only for Athenians/only for men."** Any Greek-speaker who wished could be initiated; women took part; non-Greeks were formally excluded (claim 84).
+14. **"Orpheus always loses Eurydice."** Earlier Greek writers imply or state that he succeeded; the look-back tragedy is told fully by Virgil and Ovid (claims 99–101).
+15. **"The Nekromanteion is a proven oracle of the dead."** The excavated building may be a fortified farmhouse; the debate is open (claim 127 below).
+16. **"Achilles in the Underworld is a happy hero."** He says he would rather be a poor man's hired hand alive (claim 110).
+17. **"The gold tablets are passports to Elysium written by Orpheus."** They are anonymous ritual texts tied to Dionysiac mysteries; "Orphic" is a modern label (claim 109).
+18. **"Pomegranate = marriage, so she consented."** The Hymn repeatedly says she was taken and fed the seed against her will (claim 78). (The Ephorate site calls the pomegranate "a symbol of marriage" — that is interpretation.)
+
+127. **The Nekromanteion debate (the claim referred to above).** Sotirios Dakaris excavated a building complex on the hill of St John Prodromos above the Acheron and identified it as the Nekyomanteion; its central structure is about 72 ft square with walls about 11 ft thick and an underground chamber; it dates to the late 4th or early 3rd century BCE. In 1979 Dietwulf Baatz showed that "the many flanged bronze rings and ratchet wheels found by Dakaris all belonged to third-century B.C. catapults", probably from the Roman capture in 167 BCE; L. Haselberger (1980) compared the building to fortified farmsteads; James Wiseman adds that the tools, grinding stones and pottery suit a large farm household. Wiseman's conclusion: "the matter remains unresolved in the minds of many scholars." — James Wiseman, "Insight: Rethinking the 'Halls of Hades'", *Archaeology* 51.3 (May/June 1998), https://archive.archaeology.org/9805/abstracts/insight.html — high. Herodotus' oracle on the Acheron (claim 61) certainly existed somewhere nearby; whether *this* building is it is uncertain. A 2023 study defending the identification (Arys journal, search result) — UNVERIFIED.
+
+---
+
+## STRIKING DETAILS FOR A TEENAGER
+
+1. Homer's ghosts are like **bats in a cave**, "gibbering" as Hermes leads them down (Od. 24.5–9).
+2. **No hugs in Hades:** Odysseus tries three times to embrace his dead mother; she slips away "like a shadow or a dream" (Od. 11.206–208).
+3. The dead must **drink blood** before they can speak or recognise you (Od. 11.50, 11.153, 11.390).
+4. **The anvil test:** drop a bronze anvil from the sky and it takes nine days to hit Earth; drop it from Earth and it takes nine more to hit Tartarus (Theog. 722–725).
+5. **Cerberus is a reverse bouncer:** he wags his tail at newcomers and eats anyone who tries to leave (Theog. 769–773).
+6. Hesiod's Cerberus has **fifty heads** (Theog. 312).
+7. **The gods' lie-detector:** a god who lies under oath on the water of Styx is knocked out for a year and banned from Olympus for nine more (Theog. 793–804).
+8. **Hades is scared of earthquakes**: he leaps from his throne in case Poseidon cracks the roof and lets in daylight (Il. 20.61–65).
+9. **Charon's price started as a joke**: two obols, in Aristophanes' comedy *Frogs*; a corpse in the same play haggles for nine (Frogs 140, 177).
+10. **Lucian's loophole:** if you don't pay the ferryman, he won't take you, and you'd be sent back to life (Of Mourning 10).
+11. **One god, one temple, one day a year:** the Eleans' temple of Hades opened once a year, and only the priest could go in, "because men too go down only once to Hades" (Paus. 6.25.2–3).
+12. **Our best ancient tour guide refuses to describe the inside of Eleusis**: his dream forbade it (Paus. 1.38.7).
+13. **Spoiler = death sentence:** Alcibiades, Athens' star general, was condemned to death in his absence for mimicking the Mysteries at a party (Plutarch, Alc. 22).
+14. **A ghost army at Eleusis** in 480 BCE: a dust cloud as from 30,000 marching feet and the Mysteries' cry, with no one there (Hdt. 8.65).
+15. **A dead queen's text from the grave:** Periander's dead wife told his messengers she was "cold and naked" because the clothes buried with her had not been burnt (Hdt. 5.92η).
+16. **Gold cheat-sheets for the afterlife:** a tablet 5 × 3 cm folded in a woman's grave at Hipponion tells her which spring to avoid and what to say to the guards (Cole 1980).
+17. **"A kid I have fallen into milk"** — the strange password on the Thurii tablets (Murray 1903).
+18. **Ghost day in Athens:** people chewed buckthorn and painted their doors with pitch to keep the wandering dead out, then shouted them out of town at the festival's end (Harrison 1903 quoting Photius and the Suda).
+19. **Heracles' footprints:** at Heraclea Pontica, locals showed Xenophon's army the marks of Heracles' descent "more than two stadia" deep (Anab. 6.2.2).
+20. **Pausanias the sceptic:** at Taenarum "there is no road that leads underground through the cave" (Paus. 3.25.5).
+21. **Socrates wanted to cross-examine Odysseus and Sisyphus in the afterlife** — "the folk there do not kill people for it" (Apology 41c).
+22. **Elpenor gets the first speaking part in the Underworld** — the young crewman nobody missed, who fell off Circe's roof drunk (Od. 11.51–83).
+
+---
+
+## QUOTABLE PASSAGES (public-domain translations, copied from the Perseus TEI files or the editions named)
+
+1. **Achilles' verdict.** "I should choose, so I might live on earth, to serve as the hireling of another, of some portionless man whose livelihood was but small, rather than to be lord over all the dead that have perished." — Homer, *Odyssey* 11.489–491, tr. A. T. Murray (Loeb, 1919).
+2. **The mother he cannot hold.** "Thrice I sprang towards her, and my heart bade me clasp her, and thrice she flitted from my arms like a shadow or a dream, and pain grew ever sharper at my heart." — *Odyssey* 11.206–208, Murray 1919.
+3. **The suitors' souls.** "And as in the innermost recess of a wondrous cave bats flit about gibbering, when one has fallen from off the rock from the chain in which they cling to one another, so these went with him gibbering". — *Odyssey* 24.6–9, Murray 1919.
+4. **Elysium.** "No snow is there, nor heavy storm, nor ever rain, but ever does Ocean send up blasts of the shrill-blowing West Wind that they may give cooling to men". — *Odyssey* 4.566–568, Murray 1919.
+5. **Patroclus' ghost.** "Bury me with all speed, that I pass within the gates of Hades." — *Iliad* 23.71, tr. A. T. Murray (Loeb, 1924).
+6. **The anvil.** "For a brazen anvil falling down from heaven nine nights and days would reach the earth upon the tenth: and again, a brazen anvil falling from earth nine nights and days would reach Tartarus upon the tenth." — Hesiod, *Theogony* 722–725, tr. H. G. Evelyn-White (Loeb, 1914).
+7. **Cerberus' trick.** "On those who go in he fawns with his tail and both his ears, but suffers them not to go out back again, but keeps watch and devours whomever he catches going out of the gates of strong Hades and awful Persephone." — *Theogony* 770–773, Evelyn-White 1914.
+8. **The flower trap.** "It was a thing of awe whether for deathless gods or mortal men to see: from its root grew a hundred blooms and it smelled most sweetly". — *Homeric Hymn to Demeter* 10–12, Evelyn-White 1914.
+9. **The bargain.** "But when the earth shall bloom with the fragrant flowers of spring in every kind, then from the realm of darkness and gloom thou shalt come up once more to be a wonder for gods and mortal men." — *Hymn to Demeter* 401–403, Evelyn-White 1914.
+10. **The promise of the Mysteries.** "Happy is he among men upon earth who has seen these mysteries; but he who is uninitiate and who has no part in them, never has lot of like good things once he is dead, down in the darkness and gloom." — *Hymn to Demeter* 480–482, Evelyn-White 1914.
+11. **Isocrates.** "…the holy rite which inspires in those who partake of it sweeter hopes regarding both the end of life and all eternity". — *Panegyricus* 28, tr. G. Norlin (Loeb, 1928).
+12. **Cicero.** "…not only the art of living agreeably, but of dying with a better hope." — *De Legibus* 2.36, tr. F. Barham (1841–42).
+13. **Pausanias at the gate.** "My dream forbade the description of the things within the wall of the sanctuary". — Pausanias 1.38.7, tr. W. H. S. Jones (Loeb, 1918).
+14. **The gold tablet.** "Say: 'I am a child of Earth and of Starry Heaven; / But my race is of Heaven (alone).'" — Petelia tablet, tr. Gilbert Murray, in J. E. Harrison, *Prolegomena* (1903).
+15. **Plato's judges.** "…two from Asia, Minos and Rhadamanthus, and one from Europe, Aeacus. These, when their life is ended, shall give judgement in the meadow at the dividing of the road". — Plato, *Gorgias* 524a, tr. W. R. M. Lamb (Loeb, 1925).
+16. **Orpheus (Virgil).** "For at the very threshold of the day, / Heedless, alas! and vanquished of resolve, / He stopped, turned, looked upon Eurydice / His own once more." — Virgil, *Georgics* 4.490–491, tr. James Rhoades (1881).
+17. **Eurydice (Ovid).** "Dying the second time, she could not say / a word of censure of her husband's fault; / what had she to complain of — his great love?" — Ovid, *Metamorphoses* 10.60–61 (Latin), tr. Brookes More (1922), lines 102–104 of his version.
+18. **Charon (Virgil).** "A ferryman of gruesome guise keeps ward / Upon these waters,—Charon, foully garbed, / With unkempt, thick gray beard upon his chin, / And staring eyes of flame". — Virgil, *Aeneid* 6.298–300, tr. T. C. Williams (1910).
+19. **Lucian on the obol.** "…how much better it would be for the departed one if the fare were not forthcoming,—because then the ferryman would decline to take him, and he would be sent back into the living world." — Lucian, *Of Mourning* 10, tr. H. W. and F. G. Fowler (1905).
+20. **Hades' only temple.** "The reason why they are wont to open it only once each year is, I suppose, because men too go down only once to Hades." — Pausanias 6.25.3, Jones 1918.
+

@@ -1053,6 +1053,63 @@
       2432
     ]
   },
+  "c07-glory-hector-andromache": {
+    "file": "assets/img/c07-glory-hector-andromache.jpg",
+    "title": "Hector, Andromache and Astyanax, Apulian red-figure column-krater, c. 370–360 BCE (Museo Jatta, Ruvo di Puglia)",
+    "author": "Jastrow",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hector_Astyanax_MN_Jatta.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hector_Astyanax_MN_Jatta.jpg",
+    "width": 1700,
+    "height": 1700,
+    "note": "",
+    "ref": "File:Hector Astyanax MN Jatta.jpg",
+    "credit": "own work, from the Iliade exhibition at the Colosseum, September 2006–February 2007",
+    "sourceSize": [
+      1700,
+      1700
+    ]
+  },
+  "c07-glory-sarpedon-krater": {
+    "file": "assets/img/c07-glory-sarpedon-krater.jpg",
+    "title": "Sleep and Death carry the body of Sarpedon, Attic red-figure calyx-krater painted by Euphronios and potted by Euxitheos, c. 515 BCE (Museo Nazionale Archeologico Cerite, Cerveteri)",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euphronios_-_ARV_14_extra_-_Hypnos_and_Thanatos_carrying_the_body_of_Sarpedon_-_warriors_arming_-_Cerveteri_MAN_-_13.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Euphronios_-_ARV_14_extra_-_Hypnos_and_Thanatos_carrying_the_body_of_Sarpedon_-_warriors_arming_-_Cerveteri_MAN_-_13.jpg/3840px-Euphronios_-_ARV_14_extra_-_Hypnos_and_Thanatos_carrying_the_body_of_Sarpedon_-_warriors_arming_-_Cerveteri_MAN_-_13.jpg",
+    "width": 2600,
+    "height": 1734,
+    "note": "",
+    "ref": "File:Euphronios - ARV 14 extra - Hypnos and Thanatos carrying the body of Sarpedon - warriors arming - Cerveteri MAN - 13.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      8192,
+      5464
+    ]
+  },
+  "c07-glory-venetus-a": {
+    "file": "assets/img/c07-glory-venetus-a.jpg",
+    "title": "Venetus A (Venice, Biblioteca Nazionale Marciana, gr. Z. 454), folio 37v: Iliad 2.681–685, late 10th century",
+    "author": "Homer",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Iliad_Venetus_A_folio_37v_Book_II_681_685.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Iliad_Venetus_A_folio_37v_Book_II_681_685.jpg",
+    "width": 1037,
+    "height": 343,
+    "note": "",
+    "ref": "File:Iliad Venetus A folio 37v Book II 681 685.jpg",
+    "credit": "https://www.internetculturale.it/jmms/iccuviewer/iccu.jsp?id=oai%3A193.206.197.121%3A18%3AVE0049%3ACSTOR.240.10164",
+    "sourceSize": [
+      1037,
+      343
+    ]
+  },
   "c08-bronze-lyre-player": {
     "file": "assets/img/c08-bronze-lyre-player.jpg",
     "title": "Statuette of a lyre player, bronze, Greek, 3rd quarter of the 6th century BCE (Met 08.258.5)",

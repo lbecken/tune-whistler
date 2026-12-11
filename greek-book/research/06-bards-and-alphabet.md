@@ -944,3 +944,223 @@ Sourcing notes:
 - Wikipedia: Dipylon amphora, Euclidean alphabet reform, Oral-formulaic composition, Dactylic hexameter.
 
 Sources opened and cited: about 60 (counting each Lord chapter, each Herodotus passage and each Oxford page separately).
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1–123) carries a status tag with a verifier note. Tags were also added to the letter table (rewritten), the numbers table (problem rows), the map tables, popular errors, striking details, quotable passages, the image wishlist, the opener and the timeline. Untagged rows in the numbers and map tables were re-checked and pass.
+
+### Sources the verifier opened (34 substantive, plus 4 data services)
+1. Gesenius' *Hebrew Grammar*, ed. Kautzsch, tr. Cowley (Oxford 1898), §5e–f, archive.org `hebrewgrammar00cowlgoog` (letter-name meanings).
+2. Smyth, *Greek Grammar* (1920), §§1–3, archive.org `smyth-greek-grammar-for-colleges-1920`.
+3. W. M. Lindsay, *The Latin Language* (1894), ch. 1 §1, archive.org `latinlanguagehis00linduoft`.
+4. J. E. Sandys, *Latin Epigraphy* (1919), ch. 3, archive.org `cu31924029785759`.
+5. Boyes & Steele (eds), *Understanding Relations Between Scripts II* (2020), OAPEN PDF: introduction; Haring ch. 4; ch. 5 (Ahiram date); Woodard ch. 6; Waal ch. 7; Steele ch. 8; Bourogiannis ch. 9.
+6. Crossref record of D'Angour, *BICS* 43 (1999) 109–30 (article paywalled).
+7. Kotsonas, *AJA* 120 (2016), full PDF.
+8. Oxford Lefkandi project: home, Toumba.html, cemeteries.html; Oxford Faculty of Classics Lefkandi page.
+9. National Archaeological Museum: Lefkandi Textile Study Program; Geometric collection page.
+10. Lemos, "Homeric Reflections in Early Iron Age Elite Burials" (ORA PDF).
+11. Ancient World Magazine, "The Centaur of Lefkandi".
+12. FHW gallery pages gph2 and pph19.
+13. Greek Ministry of Culture, EAM A192 page.
+14. Cardin, *Axon* 1.1 (2017), Dipylon oinochoe PDF.
+15. Cullhed, *CQ* 71.1 (2021), Cambridge core reader.
+16. Valerio, *Axon* 1.1 (2017), Nestor's Cup PDF.
+17. Gigante et al., *PLOS ONE* 16(10) (2021), full text via Europe PMC.
+18. Buchner, *Expedition* 8.4 (1966), Penn Museum.
+19. Benelli, Studi Etruschi PDF.
+20. Leiden University, "From Aleph to Alpha" project page.
+21. To Vima, 14 Oct 2026.
+22. *Archaeology* magazine, 4 Mar 2025.
+23. Milman Parry Collection, "An Introduction to the Collection".
+24. Lord, *The Singer of Tales* (CHS online), chs. 1, 2, 3, 7.
+25. Murray, *Odyssey* (1919), archive.org OCR `odysseymurray01homeuoft` (Bks 1 and 8).
+26. Perseus: Odyssey 22 (Murray), Iliad 11 (Murray), Herodotus 1.146 and 5.58 (Godley).
+27. Theoi: Hesiod, *Theogony* (Evelyn-White).
+28. LacusCurtius: Strabo 5.4.9 (Jones).
+29. LSJ via Logeion: ἀοιδός, ῥαψῳδός, ᾠδή.
+30. Erb-Satullo, *J. Archaeol. Res.* 27 (2019), PDF.
+31. Vaessen, PhD thesis (Sheffield 2014), PDF.
+32. *Classical Review* 1925, "Editorial notes and news" (Godley 1856–1925).
+33. Livius.org: Carthage, Tyre, Samaria, Romulus.
+34. Web search results only (not opened as sources): NAM 804 height; Rome 753.
+
+Data services: Python `unicodedata` (Unicode Character Database, Phoenician and Greek code points); Metropolitan Museum Collection API (18 objects); Wikimedia Commons API (30 files, extmetadata); Pleiades JSON (19 places).
+
+Blocked or failed: Britannica (403), Poinikastas/LSAG (no response), Beazley/CARC (bot wall), OUP *BICS* (403), Perseus Smyth (cookie wall), Commons thumbnails and Wikidata (429 rate limit).
+
+### Corrections (before → after, source)
+1. **Letter table (2G), whole table.** Before: 20 meanings and the Latin column UNVERIFIED; Unicode labels (ALF, GAML...) shown as letter names. After: every cell sourced. Meanings from Gesenius 1898 §5 (15 printable; he, zayin, heth, teth, samekh, tsade, qoph = "uncertain"); Latin column from Lindsay 1894 and Sandys 1919 (C from gamma, G made from C in the 3rd c. BCE; F from digamma; Q from koppa; X = ks from the western Greek alphabet; Y and Z added in the 1st c. BCE for Greek words); Greek code points from the Unicode Character Database. Familiar names (aleph, beth...) are known from Hebrew; the Phoenician forms are not recorded (Haring n. 5).
+2. **Snodgrass and the "guru" (claim 6).** Before: Desborough was "the guru of the Greek Dark Ages"; Snodgrass regretted the title by 1987. After: the "guru" was Snodgrass; he dropped the term by 1987 and later said he regretted it (pers. comm. 2014, Kotsonas n. 153).
+3. ***Lefkandi I* (claim 8).** Before: "first stand-alone excavation report with '(Early) Iron Age' in its title". After: the first book title on central Greece with that term (Kotsonas).
+4. **Toumba woman's blade (claim 24).** Before: "iron knife with an ivory handle". After: "dagger with an ivory handle" (Lemos).
+5. **"Warrior-traders" (claim 32).** Before: Lemos's label for the Toumba dead. After: Lemos speaks of one "so-called warrior-trader"; the "women richer than men" sentence is cut.
+6. **"Our Yugoslav Homer" (claim 76, quotations).** Before: Parry's phrase. After: Albert Lord's, in his 1937 draft quoted by the MPC.
+7. **Powell critique (claim 95).** Before: Steele ch. 8, "has given way". After: Boyes & Steele introduction: Powell's thesis "certainly stretches the available evidence too far".
+8. **Nestor's Cup date (claim 108, numbers table).** Before: cup "end of the 8th century"; "c. 730–700". After: cup second half of the 8th century (LG II; Buchner "around about 730"); the tomb is end of the 8th century (Valerio).
+9. **Map coordinates.** Chalcis 23.60 → 23.62; Sidon 35.38 → 35.37; Cumae 14.05 → 14.06 (Pleiades).
+10. **Homeric date (claim 87).** Before: "fixed between about 800 and 600 BC" (attributed to Ch. 0). After: Ch. 0 says composition "about the 8th or 7th century BCE".
+11. **Striking details.** Linen was folded inside the urn, not wrapped round the ashes (NAM); horses were in a second shaft; centaur "3 m apart" cut.
+12. **Opener scene and timeline:** rewritten (below).
+
+### Cuts
+- Centaur graves "about 3 m apart" and "found in 1969" (not in AWM).
+- "Rich women's burials were often richer than the men's (T.14, T.55)" (not found in Lemos).
+- The note that Strabo's "gold mines" were really goldsmiths' workshops (not in Buchner 1966).
+- "Bijelo Polje" as Avdo's coffee-house town (not in the MPC intro).
+- Rhodes College student page; archaeology.wiki necklace (not re-opened).
+- Commons caption "earliest depiction of a horse in Attic vase-painting" (claim 45).
+- Image #19 (licence "Attribution", not on the allowed list).
+- Meanings for he, zayin, heth, teth, samekh, tsade, qoph in any printed table.
+- "Lamps flicker in a smoky hall" (opener).
+- Timeline: Ephesus Artemision deposit; "9th c. iron in everyday use"; Hiram of Tyre.
+
+### Residual risks the writer must hedge
+- **Date of the Greek alphabet.** Print three views fairly: (1) the majority: in or shortly before the 8th century BCE, "c. 800 BCE" (Waal calls it the *communis opinio*, after Carpenter 1933); (2) many Semitists: 11th–9th century; Waal: c. 1050 BCE or earlier, on perishable materials, with a shared ancestor for the western alphabets; (3) the Leiden radiocarbon argument: Late Geometric may begin at least a century earlier than c. 760, which would put the first Greek inscriptions in the 9th century. Views 2–3 are a live challenge, not consensus.
+- **"Oldest Greek inscription".** Several candidates: Osteria dell'Osa (language uncertain), Eretria MG II sherd (first half of the 8th c.), the Dipylon jug and Nestor's Cup (both second half of the 8th c.). Say "among the oldest".
+- **Nestor's Cup Greek text.** Valerio's edition uses special glyphs; the restored "I am" is uncertain. Use a photo or the CC0 drawing and the book's own translation; do not typeset the edited Greek.
+- **Tomb 168.** "Probably at least three people, apparently none a child" (Gigante et al. 2021); many books still say a boy of 10–14.
+- **Lefkandi foundation (cross-chapter).** `05-collapse.md` fact 87 says Lefkandi was "newly founded in LH IIIC Early". Oxford says Xeropolis was occupied "without break" from c. 2100 BCE and grew after 1200. Ch. 6 must say "inhabited since about 2100 BCE". The editor should re-check Ch. 5's wording.
+- **Lefkandi urn.** Krater (NAM) or amphora (Oxford): say "bronze vessel from Cyprus". Its age (≥100 years) rests on NAM alone.
+- **Toumba building.** House, ruler's hall or monument to the dead: present as a question. Possible sacrifice of the woman: Lemos's view, debated.
+- **NAM 804 height.** No museum source opened: "about 1.5 m" at most.
+- **Latin route.** "Largely through the Etruscans" (modern view); Lindsay and Sandys (1890s–1910s) derive it directly from Cumae.
+- **Kirchhoff's "1887".** Do not print the year.
+- **776 and 753 BCE.** Print as traditional dates ("by later reckoning"; Rome's 753 is Varro's date). Ch. 17 must source 776.
+- **Copyright.** Murray (1919, 1924), Godley (d. 1925), Jones (1923), Evelyn-White (1914), Lindsay, Sandys, Smyth, Gesenius 1898: public domain. Lord (1960/2000), Kotsonas, Muhly, Cullhed, the Greek Ministry wording and Valerio's Italian: modern, quote briefly with credit. Cardin and Valerio articles are CC BY 4.0.
+- **Wikidata-only coordinates** (Eretria, Old Smyrna, Al Mina, Lacco Ameno): not re-checked.
+- **Image #20** must be confirmed to show the inscribed jug, inv. A 192.
+
+### Verified coordinates (WGS84; Pleiades reprPoint, re-checked)
+
+| Place | Lat | Lon | Why on map |
+|---|---|---|---|
+| Lefkandi | 38.41 | 23.68 | Toumba building, cemeteries |
+| Chalcis (FIXED) | 38.46 | 23.62 | Euboean city |
+| Athens | 37.97 | 23.72 | Dipylon vases |
+| Kerameikos | 37.98 | 23.72 | find-spot of jug and amphorae |
+| Olympia | 37.64 | 21.63 | early offerings |
+| Delphi | 38.48 | 22.50 | early sanctuary |
+| Nichoria | 37.00 | 21.91 | Early Iron Age village |
+| Knossos | 35.30 | 25.16 | Crete |
+| Kommos | 35.01 | 24.76 | Phoenician letter ḥet |
+| Miletus | 37.53 | 27.28 | Ionia |
+| Ephesus | 37.94 | 27.34 | Ionia |
+| Samos, Heraion | 37.67 | 26.89 | Samos abecedarium |
+| Tyre | 33.27 | 35.20 | Phoenician city |
+| Sidon (FIXED) | 33.56 | 35.37 | Phoenician city |
+| Byblos | 34.12 | 35.65 | Ahiram inscription |
+| Carthage | 36.85 | 10.32 | Tyrian colony |
+| Pithekoussai (Ischia) | 40.76 | 13.88 | Nestor's Cup |
+| Cumae (FIXED) | 40.85 | 14.06 | Euboean colony |
+| Gabii (for Osteria dell'Osa) | 41.89 | 12.72 | early letters |
+
+Not re-checked (Wikidata, researcher's values): Eretria 38.40, 23.80; Old Smyrna 38.46, 27.17; Al Mina 36.08, 35.99; Lacco Ameno 40.75, 13.88.
+
+### Verified opener scene (final wording, c. 105 words)
+> Imagine Pithekoussai, an island town off the coast of Italy, around 730 BCE. Greeks from Euboea live here beside Phoenician and Italian neighbours. In a workshop, iron ore shipped from Elba is smelted. Tonight there is a feast. Wine waits in a big painted mixing bowl from Euboea. A singer takes his seat with his lyre, as singers do in Homer's poems. He has not learned his song by heart: he builds it as he goes, line after line, from phrases every singer knows. Someone passes round a little clay cup with new letters scratched on it, running right to left: "Nestor's cup, good to drink from…"
+
+Sources by element: c. 730 BCE and the cup (Buchner 1966; Valerio 2017, claims 108–110); Euboean, Phoenician and Italian residents (Strabo 5.4.9; *Archaeology* 2025, claims 59, 63); iron smelting, ore from Elba or Tuscany (Buchner 1966, claim 61); painted Euboean kraters (mixing bowls) in Tomb 168 (Valerio: four kraters, two Euboean); feast and drinking-cup verse (Valerio: symposium poetry); the singer's seat and lyre (Od. 8.62–70, labelled as Homer's); composing in performance from formulas (Lord chs. 2–3, by analogy); right-to-left letters (Valerio: "retrogrado"). Caption it "Imagine…": that a singer performed at Pithekoussai is an inference.
+
+### Final Part II timeline (34 events, final wording)
+All dates "c." unless a year is given. Aegean dates follow the conventional pottery chronology; a radiocarbon project argues that 8th-century dates may be too late (claim 93).
+
+**Lane 1: Greece and the Greek world**
+
+| Date | Event | Source |
+|---|---|---|
+| c. 1070 BCE | Mycenaean age ends; the Early Iron Age begins | Ch. 5 final timeline |
+| c. 1050–900 BCE | Only about 90 known settlement sites in Greece, down from 296 in the 13th century | Ch. 5 fact 40 |
+| c. 1050 BCE | Protogeometric pottery begins | NAM Geometric page |
+| c. 1050 BCE | First burials in Lefkandi's Early Iron Age cemeteries | Oxford Lefkandi |
+| 10th century BCE | Earliest offerings at the sanctuary of Olympia | Graells & Schmid (hedged) |
+| c. 950 BCE | Lefkandi: a man, a woman and four horses are buried in a 50-metre building | Oxford Toumba.html; NAM |
+| c. 925–875 BCE | The Lefkandi centaur is broken and buried in two graves | AWM (after Desborough) |
+| c. 825 BCE | Lefkandi's cemeteries stop being used | Oxford Lefkandi |
+| c. 800 BCE (some say much earlier) | Greeks adapt the Phoenician alphabet and add vowels | Waal; Leiden; Woodard |
+| c. 800 BCE | Euboean Greeks trade at Al Mina in Syria | Buchner 1966 |
+| first half of 8th century BCE or earlier | Letters scratched on a flask at Osteria dell'Osa, near Rome (reading disputed) | Benelli; Waal |
+| first half of 8th century BCE | Oldest securely dated Greek writing on a pot in the Aegean, at Eretria | Bourogiannis |
+| c. 775 BCE | Euboeans settle Pithekoussai on Ischia | Buchner 1966 |
+| 776 BCE (traditional) | First Olympic Games, by later Greek reckoning | Ch. 17 to source |
+| c. 760–750 BCE | The Dipylon Master paints giant grave amphorae in Athens | NAM; FHW |
+| c. 750 BCE | Cumae founded on the Italian coast | Buchner 1966 |
+| c. 740–730 BCE | The Dipylon jug: the oldest Greek sentence found in Athens is about dancing | Greek Ministry; Cardin |
+| c. 730 BCE | Nestor's Cup is inscribed at Pithekoussai | Buchner; Valerio |
+| c. 720 BCE | A Pithekoussai krater has the earliest X used for "ks" | Bourogiannis |
+| late 8th century BCE | Scenes of funerals, chariots, dances and shipwrecks fill Geometric vases | NAM |
+| 8th or 7th century BCE | The *Iliad* and *Odyssey* are composed | Ch. 0 |
+| c. 700 BCE | Lefkandi's hilltop town is abandoned | Oxford Faculty page |
+
+**Lane 2: Meanwhile, elsewhere**
+
+| Date | Event | Source |
+|---|---|---|
+| c. 1200–900 BCE | Olmec culture in Mexico | Met 2014.244.7 |
+| 1046–771 BCE | Western Zhou dynasty in China | Met 24.72.13 |
+| c. 1000 BCE (debated) | King Ahiram's sarcophagus inscription at Byblos | Boyes & Steele ch. 5 |
+| 883–859 BCE | Ashurnasirpal II rules Assyria | Met 32.143.4 |
+| 814/813 BCE (tradition) | Tyrians found Carthage (another ancient date: 825) | Livius, Carthage |
+| c. 789–766 BCE | Argishti I rules Urartu | Met 1977.186 |
+| 753 BCE (tradition) | Rome founded, by the Roman scholar Varro's reckoning | traditional (Varro) |
+| 745–727 BCE | Tiglath-pileser III of Assyria | Livius, Tyre |
+| 720–715 BCE | Pharaoh Bocchoris; his scarab reaches a child's grave at Pithekoussai | Buchner 1966 |
+| c. 724 BCE | Israel becomes an Assyrian province | Livius, Samaria |
+| c. 705–690 BCE | Kushite pharaoh Shabaqo rules Egypt | Met 55.144.6 |
+| 701 BCE | Sennacherib attacks Lachish and threatens Jerusalem | Livius, Tyre |
+
+(22 + 12 = 34 events.)
+
+### Safe-to-print summary (final wording)
+1. Historians once called Greece c. 1100–800 BCE the "Dark Age". The name is modern: it goes back to the scholar Gilbert Murray in 1907. The ancient Greeks had no such idea.
+2. Anthony Snodgrass's *The Dark Age of Greece* (1971) made the term famous. By 1987 he had dropped it for "Early Iron Age", and he has since said he regrets the old title.
+3. Greece had far fewer people than before: only about 90 known settlement sites for c. 1050–900 BCE, against 296 in the 13th century.
+4. Lefkandi, on the island of Euboea between Chalcis and Eretria, was inhabited from about 2100 to about 700 BCE.
+5. In 1981 a landowner illegally bulldozed a mound at Lefkandi. The archaeologists called in found a building 50 metres long and 13.8 metres wide, built in the mid-10th century BCE.
+6. It was longer than any of the early temples at Eretria or Samos built about 250 years later. A veranda of wooden posts ran round it: the earliest known example in Greece of the colonnade that later surrounded temples.
+7. In its central room were two shafts. One held the cremated bones of a man with his iron sword, spearhead and whetstone, and the body of a woman with gold jewellery. The other held four horses.
+8. The man's ashes were placed in a bronze vessel from Cyprus that was already at least a century old. Folded inside it was a linen cloth, which survives.
+9. The building was then destroyed and buried under a mound, and for more than a century afterwards the town's leading families were buried in front of it.
+10. Lefkandi's cemeteries, used from about 1050 to 825 BCE, held gold, weapons and imports from the Near East and Egypt.
+11. A clay centaur 36 cm tall, one of the earliest known, was found at Lefkandi with its head and body in two different graves.
+12. Whether the Toumba building was a house, a hall or a monument for the dead, and whether the woman was sacrificed, are still debated.
+13. Iron came into use in Early Iron Age Greece, at first as a prestige metal: the Lefkandi woman wore iron pins covered in gold. The old theory that Greeks switched to iron because bronze supplies ran out is now doubted.
+14. Geometric pottery is named after its patterns drawn with instruments. By the late 8th century BCE, painted scenes of funerals, chariot races, dances and shipwrecks filled the vases.
+15. The Dipylon Master painted giant grave-marker amphorae in Athens around 760–750 BCE. One marked the grave of a wealthy Athenian woman.
+16. The ancient Greeks told of an "Ionian migration" from Athens to Asia Minor, but they told several different versions. Archaeologists find a more gradual, mixed picture.
+17. Herodotus says the Phoenicians who came with Cadmus brought the alphabet to Greece, and that the Greeks called their letters "Phoenician".
+18. Most scholars think the Greeks adapted the Phoenician alphabet around 800 BCE. Some argue for much earlier, around 1050 BCE, with writing first done on materials that have rotted away.
+19. A new radiocarbon study suggests that the conventional dates of 8th-century Greek pottery may be too late by a century or more, which would make the first Greek inscriptions older too.
+20. The Phoenician alphabet had 22 letters, all consonants, written right to left.
+21. The letter names began as ordinary words, chosen because they started with the letter's sound: aleph means "ox", beth "house", gimel "camel", daleth "door".
+22. The Greeks' great new idea was letters for vowels. They reused Phoenician letters for sounds Greek did not have: aleph became alpha (A), he became epsilon (E), ayin became omicron (O), yod became iota (I) and waw became upsilon (Υ).
+23. Phoenician heth became Greek H. Some Greeks used it for "h", but the Ionians, who had lost the h-sound, used it for a long "e" (eta).
+24. The Greeks added new letters at the end of the alphabet: phi, chi and psi, and later omega.
+25. The alphabet's order is very old: letter lists in almost the same order, beginning a-b-g, were already written at Ugarit in Syria before 1200 BCE.
+26. Early Greece had dozens of local alphabets; scholars count 33. Euboea used X for "ks"; Athens used X for "kh".
+27. Early Greek could be written right to left, left to right, or turning back and forth like an ox ploughing. Left to right became normal only around 500 BCE.
+28. Athens officially adopted the 24-letter Ionic alphabet, the one Greek still uses, in 403/2 BCE, the year of the archon Eucleides.
+29. Most early Greek inscriptions are on pots: names of owners, gifts to gods, and playful verses for drinking parties.
+30. The Dipylon jug (c. 740–730 BCE) is the oldest Greek inscription from Athens. Its first line, a perfect hexameter, offers the jug as a prize to whichever dancer dances most playfully.
+31. Nestor's Cup, a small clay cup from Rhodes, was inscribed at Pithekoussai on the Bay of Naples around 730 BCE. Its three lines of verse joke that whoever drinks from it will be seized by desire for Aphrodite.
+32. In the *Iliad*, old Nestor's cup is so huge and heavy that other men can barely lift it, so the little clay cup may be a joke.
+33. For decades books said Nestor's Cup was buried with a boy. A 2021 study of the burnt bones found probably at least three people, apparently none of them a child, plus animal bones.
+34. Pithekoussai was a mixed town of Greeks, Phoenicians and Italians, women as well as men. Its smiths worked iron ore probably brought from Elba.
+35. A scarab naming the pharaoh Bocchoris (720–715 BCE) was found in a toddler's grave at Pithekoussai.
+36. A few letters on a flask from a grave near Rome, from the first half of the 8th century BCE or earlier, may be the oldest writing in a Greek-type alphabet found anywhere, but no one agrees what they say.
+37. Our Latin alphabet comes from the Greek alphabet of the Euboean settlers in Italy, largely by way of the Etruscans. That is why X means "ks" in English.
+38. In Homer's *Odyssey* the blind singer Demodocus sings at a feast with his lyre hanging on a peg above his head, and makes Odysseus weep with the story of the Wooden Horse.
+39. Between 1933 and 1935 Milman Parry recorded singers in Yugoslavia to find out how poems like Homer's were made.
+40. Parry used two turntables, so that no part of a song was lost when a disc ran out. His team collected more than 12,500 texts and over 3,500 aluminium discs.
+41. The singers did not memorise their songs. They composed as they sang, at ten to twenty lines a minute, using ready-made phrases called formulas.
+42. Avdo Međedović could not read or write, yet some of his songs ran to 15,000–16,000 lines, longer than the *Odyssey*. Albert Lord called him "our Yugoslav Homer".
+43. Lord found that blind singers "were not important carriers of the tradition", unlike the blind bards of legend.
+44. Albert Lord published *The Singer of Tales* in 1960. He argued that the *Iliad* and *Odyssey*, about 27,000 lines, were dictated by an oral poet.
+45. The *Iliad* and *Odyssey* were probably composed in the 8th or 7th century BCE.
+
+### Tally
+- Numbered claims 1–123: 90 OK, 7 FIXED, 25 HEDGE, 1 CUT.
+- Other items tagged (letter table, numbers table, map, popular errors, striking details, quotations, images, opener, timeline): about 75 OK, 15 FIXED, 20 HEDGE, 3 CUT.
+- Cuts listed above: 10 specific statements or items removed.

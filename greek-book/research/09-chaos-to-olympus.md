@@ -11,6 +11,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 - **Hesiod (English). WARNING.** The Perseus English file of Evelyn-White (`perseus-eng2`) is a **modernised** text: "In truth at first Chaos came to be…", "you", "bore". The 1914 print reads "Verily at the first Chaos came to be…", "ye", "bare".
   - Every Hesiod and Homeric Hymn quotation below is therefore copied from **Project Gutenberg eBook #348**, *Hesiod, the Homeric Hymns, and Homerica*, tr. H. G. Evelyn-White (https://www.gutenberg.org/ebooks/348).
   - I compared that text with the archive.org scan of the 1914 Loeb (https://archive.org/details/hesiodhomerichym00hesi_0; preface dated 9 Sept 1914), and it matches.
+  - **Verifier [FIXED]:** it does **not** match everywhere. The scan hesiodhomerichym00hesi_0 is the MCMXIV first printing; the other scan (hesiodhomerichym1914hesi) is a 1943 reprint of the **1936 revised edition** ('Revised and reprinted 1920… New and revised edition 1936' on its verso), and Gutenberg #348 follows the revised text. Differences found in quoted passages: Th. 117 'foundation' (1914) vs 'foundations' (Gutenberg); Th. 535 'were divided at Mecone' (1914) vs 'had a dispute at Mecone'; Th. 159–160 the 1914 text has 'and she thought a crafty and an evil wile. Forthwith she made…', which Gutenberg drops; W&D 100 'But the other countless plagues' (1914) vs 'But the rest, countless plagues'; W&D 'Argus-Slayer' (1914) vs 'Argos-Slayer'. Every Evelyn-White quotation in this dossier has now been checked against the MCMXIV scan and corrected where needed.
   - Gutenberg prints footnote numbers inside the text (e.g. "Pandora 1302"). I removed them from quotations; they are not part of the translation.
   - Gutenberg gives line ranges in sections such as "(ll. 116-138)".
 - **Homer.** Line numbers were checked in the Greek (`tlg0012.tlg001.perseus-grc2` Iliad, Monro–Allen; `tlg0012.tlg002.perseus-grc2` Odyssey, Murray).
@@ -770,7 +771,7 @@ Format: PARENT(S) → CHILD(REN) — source — note. "H" = Hesiod's Theogony; "
      5. Zeus: youngest (Hesiod) vs eldest (Homer).
      6. Calypso: daughter of Ocean (Th. 359) vs of Atlas (Od. 1.52).
      7. The Moirai: Night's daughters and Zeus' daughters, both in Hesiod (217 vs 904).
-     - **Verifier [HEDGE]:** All seven checked against the Greek (see 4A notes). For no. 3 say 'Homer seems to make him the son of Zeus and Hera' (Frazer's caveat). Possible 8th: Deucalion's mother is Pronoea in the *Catalogue* (fr. 1).
+     - **Verifier [HEDGE]:** All seven checked against the Greek (see 4A notes). For no. 3 say 'Homer seems to make him the son of Zeus and Hera' (Frazer's caveat). Calypso: Hesiod's Oceanid may simply be a different figure of the same name; say 'Hesiod names a Calypso among Ocean's daughters'.
 
 ### 4C. The lesser powers
 
@@ -864,70 +865,70 @@ Format: PARENT(S) → CHILD(REN) — source — note. "H" = Hesiod's Theogony; "
 
 | Figure | What | Source |
 |---|---|---|
-| c. 700 BCE (West 730–700 → 680–660; Janko 700–665) | Date of Hesiod | Clay & Vergados excerpt |
-| 1022 | Lines in the Theogony (Greek) | Perseus tlg0020.tlg001 |
-| 828 | Lines in Works and Days | Perseus tlg0020.tlg002 |
-| 4 | First beings: Chaos, Gaia, Tartarus, Eros | Th. 116–120 |
-| 12 | Titans | Th. 133–138 |
-| 3 | Cyclopes (Hesiod's) | Th. 139–146 |
-| 3 × (100 arms, 50 heads) | Hundred-Handers | Th. 147–153 |
-| 6 | Children of Kronos and Rhea | Th. 453–458 |
-| 10 years | Length of Titan war | Th. 636 |
-| 300 | Rocks thrown by the Hundred-Handers (τριηκοσίας πέτρας) | Th. 715 |
-| 9 + 9 days | Anvil's fall: heaven→earth, earth→Tartarus (lands on the 10th) | Th. 722–725 |
-| 100 | Snake heads of Typhoeus | Th. 824–825 |
-| 1 year + 9 years | Penalty for a god who breaks a Styx oath | Th. 793–804 |
-| 3,000 | Oceanids | Th. 364 |
-| 50 | Nereids | Th. 264 |
-| 9 | Muses (Hesiod; Od. 24.60) | Th. 76–79 |
-| 3 | Fates; Graces; Horae; Furies (Apd. names 3) | Th. 217, 901–911; Apd. 1.1.4 |
-| 5 | Races of humans in Hesiod (Ovid: 4 ages) | W&D 109–201; *Met.* 1.89–150 |
-| 100 years | Childhood of the silver race | W&D 130–131 |
-| 9 days and nights | Deucalion's chest afloat | Apd. 1.7.2 |
-| 1/3 of the year | Persephone's time below | HH2 399, 445–447 |
-| 495 / 580 | Lines in HH2 to Demeter / HH4 to Hermes | Perseus Greek |
-| 12 | Portions cut by baby Hermes | HH4 128–129 |
-| 20 | Hephaestus' self-moving tripods | Il. 18.373–377 |
-| 9 years | Hephaestus hidden by Thetis and Eurynome | Il. 18.400 |
-| 9,000 or 10,000 | Warriors' shout equal to wounded Ares' bellow | Il. 5.859–861 |
-| 522/1 BCE | Altar of the Twelve Gods dedicated (archonship of Peisistratus the Younger) | Gadbery; Thuc. 6.54.6 |
-| 9.35 m × 9.85 m | Altar enclosure (parapet sills) | Gadbery |
-| 1934 | Leagros base found | Gadbery |
-| c. 1250 BCE | Khania tablet KH Gq 5 naming Dionysos | Palaima 1998 |
-| 1 : 2 | Honey amphoras for Zeus : Dionysos on KH Gq 5 | Palaima 1998 |
-| 1936 | Forrer first notes Hittite–Hesiod parallels | Rutherford 2018 |
-| 1508 / 1520 | Erasmus' Adagia (Aldine first edition, UNVERIFIED / Froben-type edition scanned) | archive.org scans |
-| 2015 | Derveni papyrus in UNESCO Memory of the World | UNESCO page |
-| c. 560–550 BCE | Laconian Atlas–Prometheus cup | Commons/Vatican file description |
+| c. 700 BCE (West 730–700 → 680–660; Janko 700–665) | Date of Hesiod | Clay & Vergados excerpt — [OK] |
+| 1022 | Lines in the Theogony (Greek) | Perseus tlg0020.tlg001 — [HEDGE] (+20 lettered variant lines 929a–t) |
+| 828 | Lines in Works and Days | Perseus tlg0020.tlg002 — [OK] |
+| 4 | First beings: Chaos, Gaia, Tartarus, Eros | Th. 116–120 — [HEDGE] (no parents named; see 4A) |
+| 12 | Titans | Th. 133–138 — [OK] |
+| 3 | Cyclopes (Hesiod's) | Th. 139–146 — [OK] |
+| 3 × (100 arms, 50 heads) | Hundred-Handers | Th. 147–153 — [OK] |
+| 6 | Children of Kronos and Rhea | Th. 453–458 — [OK] |
+| 10 years | Length of Titan war | Th. 636 — [OK] |
+| 300 | Rocks thrown by the Hundred-Handers (τριηκοσίας πέτρας) | Th. 715 — [OK] |
+| 9 + 9 days | Anvil's fall: heaven→earth, earth→Tartarus (lands on the 10th) | Th. 722–725 — [OK] |
+| 100 | Snake heads of Typhoeus | Th. 824–825 — [OK] |
+| 1 year + 9 years | Penalty for a god who breaks a Styx oath | Th. 793–804 — [OK] |
+| 3,000 | Oceanids | Th. 364 — [OK] |
+| 50 | Nereids | Th. 264 — [OK] |
+| 9 | Muses (Hesiod; Od. 24.60) | Th. 76–79 — [OK] |
+| 3 | Fates; Graces; Horae; Furies (Apd. names 3) | Th. 217, 901–911; Apd. 1.1.4 — [OK] (Apd. 1.1.4 names checked) |
+| 5 | Races of humans in Hesiod (Ovid: 4 ages) | W&D 109–201; *Met.* 1.89–150 — [OK] |
+| 100 years | Childhood of the silver race | W&D 130–131 — [OK] |
+| 9 days and nights | Deucalion's chest afloat | Apd. 1.7.2 — [OK] |
+| 1/3 of the year | Persephone's time below | HH2 399, 445–447 — [OK] (HH2 399 and 445–447 checked) |
+| 495 / 580 | Lines in HH2 to Demeter / HH4 to Hermes | Perseus Greek — [OK] |
+| 12 | Portions cut by baby Hermes | HH4 128–129 — [HEDGE] (twelve portions; the Twelve Gods reading is interpretation) |
+| 20 | Hephaestus' self-moving tripods | Il. 18.373–377 — [OK] |
+| 9 years | Hephaestus hidden by Thetis and Eurynome | Il. 18.400 — [OK] |
+| 9,000 or 10,000 | Warriors' shout equal to wounded Ares' bellow | Il. 5.859–861 — [OK] (Murray: 'loud as nine thousand warriors or ten thousand') |
+| 522/1 BCE | Altar of the Twelve Gods dedicated (archonship of Peisistratus the Younger) | Gadbery; Thuc. 6.54.6 — [OK] |
+| 9.35 m × 9.85 m | Altar enclosure (parapet sills) | Gadbery — [OK] |
+| 1934 | Leagros base found | Gadbery — [OK] |
+| c. 1250 BCE | Khania tablet KH Gq 5 naming Dionysos | Palaima 1998 — [OK] |
+| 1 : 2 | Honey amphoras for Zeus : Dionysos on KH Gq 5 | Palaima 1998 — [OK] |
+| 1936 | Forrer first notes Hittite–Hesiod parallels | Rutherford 2018 — [OK] |
+| 1508 / 1520 | Erasmus' Adagia (Aldine first edition, UNVERIFIED / Froben-type edition scanned) | archive.org scans — [FIXED] 1520 scan is the Aldine (Venice) edition, not Froben; 1508 still UNVERIFIED for the Pandora passage |
+| 2015 | Derveni papyrus in UNESCO Memory of the World | UNESCO page — [HEDGE] UNESCO page not re-opened by verifier |
+| c. 560–550 BCE | Laconian Atlas–Prometheus cup | Commons/Vatican file description — [HEDGE] date not in metadata fetched; say 'about 550 BCE' |
 
 ## MAP AND DIAGRAM DATA
 
-**Coordinates.** I did not open a gazetteer (Pleiades) for these. All are UNVERIFIED and must be checked against Pleiades (https://pleiades.stoa.org) before drawing. The one exception is Athens: Perseus' Herodotus place index gives 37.97, 23.73.
+**Coordinates.** *Verifier: every row below now checked against the Pleiades places dump (pleiades-places-latest.csv, downloaded 11 Dec 2026); see the Verified coordinates table in the log.* I did not open a gazetteer (Pleiades) for these. All are UNVERIFIED and must be checked against Pleiades (https://pleiades.stoa.org) before drawing. The one exception is Athens: Perseus' Herodotus place index gives 37.97, 23.73.
 
 | Place | Why | Approx. lat, lon | Status |
 |---|---|---|---|
-| Ascra / Mt Helicon (Boeotia) | Hesiod's village; Muses | 38.35, 22.98 (Ascra) / 38.36, 22.83 (Helicon) | UNVERIFIED |
-| Chalcis (Euboea) | Hesiod's song contest | 38.46, 23.60 | UNVERIFIED |
-| Aulis | Hesiod's departure point | 38.43, 23.59 | UNVERIFIED |
-| Delphi (Pytho) | Kronos' stone; omphalos | 38.48, 22.50 | UNVERIFIED |
-| Mt Parnassus | Deucalion's landing | 38.53, 22.62 | UNVERIFIED |
-| Lyktos (Crete) | Hesiod's Zeus birthplace | 35.20, 25.37 | UNVERIFIED |
-| Cythera | Aphrodite's first landfall | 36.25, 22.99 | UNVERIFIED |
-| Paphos (Cyprus) | Aphrodite's sanctuary | 34.71, 32.57 (Palaepaphos/Kouklia) | UNVERIFIED |
-| Mt Olympus | Home of the gods | 40.09, 22.36 | UNVERIFIED |
-| Mt Othrys | Titans' base | 39.03, 22.62 | UNVERIFIED |
-| Sicyon (Mekone?) | Prometheus' trick (identification UNVERIFIED) | 37.98, 22.71 | UNVERIFIED |
-| Athens, Agora (Altar of 12 Gods) | Zero-mile marker | 37.98, 23.72 | Athens city 37.97/23.73 from Perseus; altar spot UNVERIFIED |
-| Eleusis | Demeter's sanctuary | 38.04, 23.54 | UNVERIFIED |
-| Olympia | Zeus' sanctuary | 37.64, 21.63 | UNVERIFIED |
-| Chania (Khania) | KH Gq 5, Dionysos | 35.52, 24.02 | UNVERIFIED |
-| Pylos (Palace of Nestor) | Poseidon tablets | 37.03, 21.70 | UNVERIFIED |
-| Knossos | Di-wo, a-ta-na-po-ti-ni-ja | 35.30, 25.16 | UNVERIFIED (check against research/03) |
-| Lemnos | Hephaestus' fall | 39.90, 25.25 | UNVERIFIED |
-| Mt Etna | Typhon buried (Apd.) | 37.75, 14.99 | UNVERIFIED |
-| Corycian cave (Cilicia) | Zeus' sinews hidden | 36.46, 34.11 | UNVERIFIED |
-| Mt Kasios (Jebel Aqra) | Typhon / Hittite storm-god battle | 35.95, 35.97 | UNVERIFIED |
-| Hattusa | Kumarbi tablets | 40.02, 34.62 | UNVERIFIED |
+| Ascra / Mt Helicon (Boeotia) | Hesiod's village; Muses | 38.35, 22.98 (Ascra) / 38.36, 22.83 (Helicon) | **[FIXED]** Ascra 38.33, 23.08 (Pleiades 540670 Askra; old point c. 9 km off); Helicon 38.35, 22.82 (Pleiades 540808) |
+| Chalcis (Euboea) | Hesiod's song contest | 38.46, 23.60 | **[FIXED]** 38.46, 23.62 (Pleiades 540703) |
+| Aulis | Hesiod's departure point | 38.43, 23.59 | **[OK]** Pleiades 579889 (38.43, 23.59) |
+| Delphi (Pytho) | Kronos' stone; omphalos | 38.48, 22.50 | **[OK]** Pleiades 540726 |
+| Mt Parnassus | Deucalion's landing | 38.53, 22.62 | **[FIXED]** 38.54, 22.62 (Pleiades 541012) |
+| Lyktos (Crete) | Hesiod's Zeus birthplace | 35.20, 25.37 | **[FIXED]** 35.21, 25.37 (Pleiades 589918) |
+| Cythera | Aphrodite's first landfall | 36.25, 22.99 | **[HEDGE]** a point on the island; ancient Kythera town is 36.23, 23.03 (Pleiades 570400). Use the island label. |
+| Paphos (Cyprus) | Aphrodite's sanctuary | 34.71, 32.57 (Palaepaphos/Kouklia) | **[FIXED]** 34.71, 32.58 (Pleiades 707596, (Palai)Paphos) |
+| Mt Olympus | Home of the gods | 40.09, 22.36 | **[OK]** Pleiades 491677 (40.09, 22.36) |
+| Mt Othrys | Titans' base | 39.03, 22.62 | **[FIXED]** 39.02, 22.71 (Pleiades 540994; a range, so label it loosely) |
+| Sicyon (Mekone?) | Prometheus' trick (identification UNVERIFIED) | 37.98, 22.71 | **[CUT from map]** coordinates OK (Pleiades 570668) but the Mekone = Sicyon identification is unverified |
+| Athens, Agora (Altar of 12 Gods) | Zero-mile marker | 37.98, 23.72 | **[OK]** Pleiades 676120270 Altar of the Twelve Gods 37.98, 23.72; Athens 37.97, 23.72 (Pleiades 579885) |
+| Eleusis | Demeter's sanctuary | 38.04, 23.54 | **[OK]** Pleiades 579920 |
+| Olympia | Zeus' sanctuary | 37.64, 21.63 | **[OK]** Pleiades 570531 |
+| Chania (Khania) | KH Gq 5, Dionysos | 35.52, 24.02 | **[OK]** Pleiades 589886 Kydonia; matches research/02 |
+| Pylos (Palace of Nestor) | Poseidon tablets | 37.03, 21.70 | **[FIXED]** 37.03, 21.69 (Pleiades 156116232 Nestor's Palace) |
+| Knossos | Di-wo, a-ta-na-po-ti-ni-ja | 35.30, 25.16 | **[OK]** Pleiades 589872 (35.30, 25.16); matches research/02 |
+| Lemnos | Hephaestus' fall | 39.90, 25.25 | **[FIXED]** 39.91, 25.23 (Pleiades 550693, island centre) |
+| Mt Etna | Typhon buried (Apd.) | 37.75, 14.99 | **[FIXED]** 37.76, 14.98 (Pleiades 462077) |
+| Corycian cave (Cilicia) | Zeus' sinews hidden | 36.46, 34.11 | **[FIXED]** 36.45, 34.11 (Pleiades 44420465). Do not confuse with the Corycian cave on Parnassus (38.52, 22.52). |
+| Mt Kasios (Jebel Aqra) | Typhon / Hittite storm-god battle | 35.95, 35.97 | **[OK]** Pleiades 668224 Jebel al-Aqra (35.95, 35.97). Pleiades' 'Casius Mons' 687872 is a different Mt Kasion in Egypt: do not use it. |
+| Hattusa | Kumarbi tablets | 40.02, 34.62 | **[FIXED]** 40.01, 34.62 (Pleiades 283602441) |
 
 **Diagrams worth drawing.**
 1. **Family tree** (data in 4A), with Homer-vs-Hesiod "switches" marked in a different colour (4B).
@@ -940,81 +941,88 @@ Format: PARENT(S) → CHILD(REN) — source — note. "H" = Hesiod's Theogony; "
 
 ## POPULAR ERRORS TO AVOID
 
-1. **"Pandora's box."** It was a jar (pithos) — W&D 94. The box (*pyxis*) comes from Erasmus' *Adagia*, where it is Epimetheus who opens it (Erasmus I.i.31, scans opened).
-2. **"Pandora opened it out of curiosity."** Hesiod gives no motive at all (W&D 90–95).
-3. **"Pandora appears in the Theogony."** The woman there is unnamed and there is no jar (Th. 570–612).
-4. **"Chaos means disorder."** In Hesiod it is a gap or void (Χάος); see claim 9 (medium on the lexicon point).
-5. **"Hades is the god of death / the Devil."** He rules the dead. Death is Thanatos (Th. 211–212, 758–766). Hades is grim but not evil (Il. 9.158–159).
-6. **"The Titans and the Giants are the same."** The Titans are the 12 children of Gaia and Ouranos (Th. 133–138). The Giants spring from Ouranos' blood (Th. 185) and fight the gods in a separate war (Apd. 1.6.1–2).
-7. **"Zeus was always the youngest."** In Homer he is the eldest (Il. 13.355; 15.182).
-8. **"Prometheus made humans and was chained to the Caucasus" — in Hesiod.** Both details are later (Apd. 1.7.1; Ovid *Met.* 1.78–83). Hesiod has a pillar and an eagle (Th. 521–525).
-9. **"Atlas holds up the earth/globe."** He holds up the sky (Th. 517–520, 746–748).
-10. **"The Five Ages."** Hesiod has races (γένος). Ovid has four ages.
-11. **"Cupid / baby Eros is Aphrodite's son, from the beginning."** In Hesiod Eros is one of the first powers (Th. 120). The baby Cupid is later (theoi Eros).
-12. **"Each Muse always had one art."** That is a late idea; Plato gives Calliope and Urania philosophy (*Phaedrus* 259d).
-13. **"Aeolus is a wind god."** In Homer he is a mortal king (Od. 10.1–2, 21).
-14. **"Hestia gave her seat on Olympus to Dionysus."** No ancient source was found: UNVERIFIED and probably modern. In Homer, Hestia is not even a goddess.
-15. **"Dionysus was a late foreign god."** He is on Linear B tablets c. 1250 BCE (Palaima 1998).
-16. **"The omphalos is the stone Kronos swallowed."** They are two different stones (Pausanias 10.16.3, 10.24.6; van Dongen 2011).
-17. **"Hephaestus married Aphrodite" as the only story.** Also Charis (Il. 18.382) or Aglaea (Th. 945).
-18. **"The Twelve Olympians were a fixed list."** It varied (Hestia or Dionysus); Plato counts Hestia as staying home (*Phaedrus* 247a).
-19. **"Poseidon got the sea because he was strongest."** Homer says the brothers shook lots (Il. 15.189–192).
-20. **"Persephone's seeds = six months."** HH2 says a third of the year (HH2 399, 445–447). The "six seeds, six months" story is later (UNVERIFIED which source).
+1. [OK] **"Pandora's box."** It was a jar (pithos) — W&D 94. The box (*pyxis*) comes from Erasmus' *Adagia*, where it is Epimetheus who opens it (Erasmus I.i.31, scans opened). *Verifier:* W&D 94 πίθου; Erasmus 1520 Aldine scan checked.
+2. [OK] **"Pandora opened it out of curiosity."** Hesiod gives no motive at all (W&D 90–95).
+3. [OK] **"Pandora appears in the Theogony."** The woman there is unnamed and there is no jar (Th. 570–612).
+4. [HEDGE] **"Chaos means disorder."** In Hesiod it is a gap or void (Χάος); see claim 9 (medium on the lexicon point). *Verifier:* print 'a gap', without claiming a dictionary definition.
+5. [OK] **"Hades is the god of death / the Devil."** He rules the dead. Death is Thanatos (Th. 211–212, 758–766). Hades is grim but not evil (Il. 9.158–159).
+6. [OK] **"The Titans and the Giants are the same."** The Titans are the 12 children of Gaia and Ouranos (Th. 133–138). The Giants spring from Ouranos' blood (Th. 185) and fight the gods in a separate war (Apd. 1.6.1–2).
+7. [OK] **"Zeus was always the youngest."** In Homer he is the eldest (Il. 13.355; 15.182).
+8. [OK] **"Prometheus made humans and was chained to the Caucasus" — in Hesiod.** Both details are later (Apd. 1.7.1; Ovid *Met.* 1.78–83). Hesiod has a pillar and an eagle (Th. 521–525). *Verifier:* Hesiod: pillar (Th. 522) and eagle; Aeschylus' play sets the binding in 'the Scythian land' (PB 2).
+9. [OK] **"Atlas holds up the earth/globe."** He holds up the sky (Th. 517–520, 746–748).
+10. [HEDGE] **"The Five Ages."** Hesiod has races (γένος). Ovid has four ages. *Verifier:* Ovid's Golden Age is *aetas*, his silver and bronze are *proles* ('breed').
+11. [OK] **"Cupid / baby Eros is Aphrodite's son, from the beginning."** In Hesiod Eros is one of the first powers (Th. 120). The baby Cupid is later (theoi Eros).
+12. [OK] **"Each Muse always had one art."** That is a late idea; Plato gives Calliope and Urania philosophy (*Phaedrus* 259d). *Verifier:* Fowler: Calliope and Urania receive reports of 'those who pass their lives in philosophy'.
+13. [OK] **"Aeolus is a wind god."** In Homer he is a mortal king (Od. 10.1–2, 21).
+14. [FIXED] **"Hestia gave her seat on Olympus to Dionysus."** No ancient source was found: UNVERIFIED and probably modern. In Homer, Hestia is not even a goddess. *Verifier:* origin found: Robert Graves, *The Greek Myths* (1955) §27.k. Modern, not ancient.
+15. [OK] **"Dionysus was a late foreign god."** He is on Linear B tablets c. 1250 BCE (Palaima 1998).
+16. [OK] **"The omphalos is the stone Kronos swallowed."** They are two different stones (Pausanias 10.16.3, 10.24.6; van Dongen 2011).
+17. [OK] **"Hephaestus married Aphrodite" as the only story.** Also Charis (Il. 18.382) or Aglaea (Th. 945).
+18. [OK] **"The Twelve Olympians were a fixed list."** It varied (Hestia or Dionysus); Plato counts Hestia as staying home (*Phaedrus* 247a).
+19. [OK] **"Poseidon got the sea because he was strongest."** Homer says the brothers shook lots (Il. 15.189–192). *Verifier:* Il. 15.190–192 ἔλαχον, 'won by lot'; Apd. 1.2.1.
+20. [HEDGE] **"Persephone's seeds = six months."** HH2 says a third of the year (HH2 399, 445–447). The "six seeds, six months" story is later (UNVERIFIED which source). *Verifier:* HH2 says 'a pomegranate seed' (singular, κόκκον) and a third of the year. The six-seeds version: source still UNVERIFIED; say only 'later retellings changed this'.
 
 ## STRIKING DETAILS (for boxes and captions)
 
-1. **Light born from darkness:** Night and Erebus produce Day and the bright Aether (Th. 123–125).
-2. **The anvil test:** 9 days falling from heaven to earth, 9 more to Tartarus (Th. 722–725).
-3. **Stone baby:** Kronos swallowed a stone in a nappy, and centuries later Pausanias watched Delphians oil a stone said to be it every day (Th. 485–500; Paus. 10.24.6).
-4. **Robots in Homer:** self-moving tripods and golden thinking handmaidens (Il. 18.373–377, 417–420).
-5. **Baby Hermes:** born at dawn, playing the lyre by noon, a cattle thief by evening (HH4 17–19).
-6. **Typhoeus' voices:** bull, lion, puppies, hissing, and sometimes speech the gods understand (Th. 829–835).
-7. **Dionysus' pirates turned into dolphins** (HH7).
-8. **Ares wounded by a mortal** bellows like 9,000–10,000 soldiers (Il. 5.859–861).
-9. **Hera boxes Artemis' ears** with her own bow (Il. 21.489–492).
-10. **Even Zeus is afraid of Night** (Il. 14.258–261).
-11. **Zeus knew the Mekone trick** and chose the bones anyway (Th. 551).
-12. **A 3,300-year-old honey receipt:** two jars of honey for Dionysus, one for Zeus (KH Gq 5).
-13. **The world's oldest "you are here" marker:** Athenians measured road distances from the Altar of the Twelve Gods (Hdt. 2.7).
-14. **One Latin word changed the story for 500 years:** Erasmus wrote *pyxis* ("box") instead of Hesiod's *pithos* ("jar"), in his *Adagia* of the early 1500s, and in his version Epimetheus opens it.
-15. **Hesiod's family tree includes Odysseus' sons** by Circe and Calypso (Th. 1011–1018).
-16. **"A mortal woman an immortal son. And now they both are gods"** — Semele is deified with Dionysus (Th. 940–942).
-17. **Stones into people** and the pun *laos/laas* (Apd. 1.7.2; Ovid *Met.* 1.383–415).
+1. [OK] **Light born from darkness:** Night and Erebus produce Day and the bright Aether (Th. 123–125).
+2. [OK] **The anvil test:** 9 days falling from heaven to earth, 9 more to Tartarus (Th. 722–725).
+3. [HEDGE] **Stone baby:** Kronos swallowed a stone in a nappy, and centuries later Pausanias watched Delphians oil a stone said to be it every day (Th. 485–500; Paus. 10.24.6). *Verifier:* Paus. 10.24.6: the stone 'was given to Cronus instead of his child'; Pausanias *reports* the daily oiling ('Over it every day they pour olive oil'); he does not say he watched it. Write 'Pausanias was told / reports'.
+4. [OK] **Robots in Homer:** self-moving tripods and golden thinking handmaidens (Il. 18.373–377, 417–420).
+5. [OK] **Baby Hermes:** born at dawn, playing the lyre by noon, a cattle thief by evening (HH4 17–19).
+6. [OK] **Typhoeus' voices:** bull, lion, puppies, hissing, and sometimes speech the gods understand (Th. 829–835).
+7. [OK] **Dionysus' pirates turned into dolphins** (HH7). *Verifier:* also a bear (HH7).
+8. [FIXED] **Ares wounded by a mortal** bellows like 9,000–10,000 soldiers (Il. 5.859–861). *Verifier:* Murray: 'loud as nine thousand warriors or ten thousand cry in battle' (Il. 5.859–861).
+9. [OK] **Hera boxes Artemis' ears** with her own bow (Il. 21.489–492).
+10. [OK] **Even Zeus is afraid of Night** (Il. 14.258–261). *Verifier:* Il. 14.258–261.
+11. [OK] **Zeus knew the Mekone trick** and chose the bones anyway (Th. 551).
+12. [HEDGE] **A 3,300-year-old honey receipt:** two jars of honey for Dionysus, one for Zeus (KH Gq 5). *Verifier:* '3,300-year-old' is fine for c. 1250 BCE; call it an offering record, not a 'receipt'.
+13. [HEDGE] **The world's oldest "you are here" marker:** Athenians measured road distances from the Altar of the Twelve Gods (Hdt. 2.7). *Verifier:* 'world's oldest' is unprovable; say 'Athens' own "you are here" marker'.
+14. [HEDGE] **One Latin word changed the story for 500 years:** Erasmus wrote *pyxis* ("box") instead of Hesiod's *pithos* ("jar"), in his *Adagia* of the early 1500s, and in his version Epimetheus opens it. *Verifier:* 'for 500 years' is the writer's rhetoric; Erasmus' box is in the 1520 Aldine edition (checked) and probably from 1508.
+15. [OK] **Hesiod's family tree includes Odysseus' sons** by Circe and Calypso (Th. 1011–1018). *Verifier:* with 'probably added after Hesiod'.
+16. [OK] **"A mortal woman an immortal son. And now they both are gods"** — Semele is deified with Dionysus (Th. 940–942). *Verifier:* 1914 wording confirmed.
+17. [OK] **Stones into people** and the pun *laos/laas* (Apd. 1.7.2; Ovid *Met.* 1.383–415).
 
 ## QUOTABLE PASSAGES (public domain; exact wording checked)
 
 Evelyn-White 1914 is copied from Gutenberg #348, which was checked against the 1914 scan; footnote numerals removed. Murray is copied from the archive.org scans named in the header.
 
-1. **Creation** — Hesiod, *Theogony* 116–122, tr. Evelyn-White (1914):
-   > "Verily at the first Chaos came to be, but next wide-bosomed Earth, the ever-sure foundations of all the deathless ones who hold the peaks of snowy Olympus, and dim Tartarus in the depth of the wide-pathed Earth, and Eros (Love), fairest among the deathless gods, who unnerves the limbs and overcomes the mind and wise counsels of all gods and all men within them."
-2. **Aphrodite's birth** — *Theogony* 188–195, tr. Evelyn-White (1914):
+*Verifier:* every passage below re-checked word for word against the MCMXIV first printing (archive.org hesiodhomerichym00hesi_0) or the Murray scans (odysseymurray01homeuoft; iliadmurray01homeuoft; iliad0002home_j4s0), and the line numbers against the Perseus Greek. Gutenberg #348 follows the 1936 revision in places: do not re-copy from it.
+
+1. [FIXED] **Creation** — Hesiod, *Theogony* 116–122, tr. Evelyn-White (1914):
+   > "Verily at the first Chaos came to be, but next wide-bosomed Earth, the ever-sure foundation of all the deathless ones who hold the peaks of snowy Olympus, and dim Tartarus in the depth of the wide-pathed Earth, and Eros (Love), fairest among the deathless gods, who unnerves the limbs and overcomes the mind and wise counsels of all gods and all men within them."
+2. [OK] **Aphrodite's birth** — *Theogony* 188–195, tr. Evelyn-White (1914):
    > "And so soon as he had cut off the members with flint and cast them from the land into the surging sea, they were swept away over the main a long time: and a white foam spread around them from the immortal flesh, and in it there grew a maiden. First she drew near holy Cythera, and from there, afterwards, she came to sea-girt Cyprus, and came forth an awful and lovely goddess, and grass grew up about her beneath her shapely feet."
-3. **The stone at Delphi** — *Theogony* 497–500, tr. Evelyn-White (1914):
+3. [FIXED] **The stone at Delphi** — *Theogony* 498–500, tr. Evelyn-White (1914):
    > "And Zeus set it fast in the wide-pathed earth at goodly Pytho under the glens of Parnassus, to be a sign thenceforth and a marvel to mortal men."
-4. **Fire in a fennel stalk** — *Theogony* 565–567, tr. Evelyn-White (1914):
+4. [OK] **Fire in a fennel stalk** — *Theogony* 565–567, tr. Evelyn-White (1914):
    > "But the noble son of Iapetus outwitted him and stole the far-seen gleam of unwearying fire in a hollow fennel stalk."
-5. **Mekone** — *Theogony* 535–541, tr. Evelyn-White (1914):
-   > "For when the gods and mortal men had a dispute at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus. Before the rest he set flesh and inner parts thick with fat upon the hide, covering them with an ox paunch; but for Zeus he put the white bones dressed up with cunning art and covered with shining fat."
-6. **Pandora named** — *Works and Days* 80–82, tr. Evelyn-White (1914):
+5. [FIXED] **Mekone** — *Theogony* 535–541, tr. Evelyn-White (1914):
+   > "For when the gods and mortal men were divided at Mecone, even then Prometheus was forward to cut up a great ox and set portions before them, trying to befool the mind of Zeus. Before the rest he set flesh and inner parts thick with fat upon the hide, covering them with an ox paunch; but for Zeus he put the white bones dressed up with cunning art and covered with shining fat."
+6. [OK] **Pandora named** — *Works and Days* 80–82, tr. Evelyn-White (1914):
    > "And he called this woman Pandora, because all they who dwelt on Olympus gave each a gift, a plague to men who eat bread."
-7. **The jar** — *Works and Days* 94–99, tr. Evelyn-White (1914):
+7. [OK] **The jar** — *Works and Days* 94–99, tr. Evelyn-White (1914):
    > "But the woman took off the great lid of the jar with her hands and scattered all these and her thought caused sorrow and mischief to men. Only Hope remained there in an unbreakable home within under the rim of the great jar, and did not fly out at the door; for ere that, the lid of the jar stopped her, by the will of Aegis-holding Zeus who gathers the clouds."
-8. **The iron race** — *Works and Days* 174–176, tr. Evelyn-White (1914):
+8. [FIXED] **The iron race** — *Works and Days* 174–178, tr. Evelyn-White (1914):
    > "Thereafter, would that I were not among the men of the fifth generation, but either had died before or been born afterwards. For now truly is a race of iron, and men never rest from labour and sorrow by day, and from perishing by night".
-9. **Dionysus and Semele** — *Theogony* 940–942, tr. Evelyn-White (1914):
+9. [OK] **Dionysus and Semele** — *Theogony* 940–942, tr. Evelyn-White (1914):
    > "And Semele, daughter of Cadmus was joined with him in love and bare him a splendid son, joyous Dionysus,—a mortal woman an immortal son. And now they both are gods."
-10. **Hermes' first day** — *Homeric Hymn to Hermes* 17–19, tr. Evelyn-White (1914):
+10. [OK] **Hermes' first day** — *Homeric Hymn to Hermes* 17–19, tr. Evelyn-White (1914):
     > "Born with the dawning, at mid-day he played on the lyre, and in the evening he stole the cattle of far-shooting Apollo on the fourth day of the month".
-11. **The division of the world** — *Iliad* 15.187–193, tr. A. T. Murray (1925), vol. 2 scan:
+11. [OK] **The division of the world** — *Iliad* 15.187–193, tr. A. T. Murray (1925), vol. 2 scan:
     > "For three brethren are we, begotten of Cronos, and born of Rhea,—Zeus, and myself, and the third is Hades, that is lord of the dead below. And in three-fold wise are all things divided, and unto each hath been apportioned his own domain. I verily, when the lots were shaken, won for my portion the grey sea to be my habitation for ever, and Hades won the murky darkness, while Zeus won the broad heaven amid the air and the clouds; but the earth and high Olympus remain yet common to us all."
-12. **Hades** — *Iliad* 9.158–159, tr. Murray (1924):
+12. [OK] **Hades** — *Iliad* 9.158–159, tr. Murray (1924):
     > "Hades, I ween, is not to be soothed, neither overcome, wherefore he is most hated by mortals of all gods."
-13. **Golden handmaidens** — *Iliad* 18.417–420, tr. Murray (1925):
+13. [OK] **Golden handmaidens** — *Iliad* 18.417–420, tr. Murray (1925):
     > "handmaidens wrought of gold in the semblance of living maids. In them is understanding in their hearts, and in them speech and strength, and they know cunning handiwork by gift of the immortal gods."
-14. **Moly** — *Odyssey* 10.302–306, tr. Murray (1919):
+14. [OK] **Moly** — *Odyssey* 10.302–306, tr. Murray (1919):
     > "So saying, Argeiphontes gave me the herb, drawing it from the ground, and showed me its nature. At the root it was black, but its flower was like milk. Moly the gods call it, and it is hard for mortal men to dig; but with the gods all things are possible."
-15. **Hestia's vow** — *Homeric Hymn to Aphrodite* 21–25, tr. Evelyn-White (1914), opening only:
+15. [FIXED] **Hestia's vow** — *Homeric Hymn to Aphrodite* 21–24, tr. Evelyn-White (1914), opening only:
     > "Nor yet does the pure maiden Hestia love Aphrodite's works. She was the first-born child of wily Cronos and youngest too, by will of Zeus who holds the aegis,—a queenly maid whom both Poseidon and Apollo sought to wed."
+16. [ADDED by verifier] **Even Zeus fears Night** — *Iliad* 14.258–261 (Sleep speaking), tr. Murray (1925), vol. 2 scan, end of the passage only:
+    > "Night that bends to her sway both gods and men. To her I came in my flight, and besought her, and Zeus refrained him, albeit he was wroth, for he had awe lest he do aught displeasing to swift Night."
+17. [ADDED by verifier] **The Kronos stone at Delphi, 2nd century CE** — Pausanias 10.24.6, tr. W. H. S. Jones (Loeb, 1935; checked in the Perseus transcription only, not in a scan; check public-domain status in your country before printing, or paraphrase):
+    > "Ascending from the tomb you come to a stone of no large size. Over it every day they pour olive oil, and at each feast they place on it unworked wool."
+
 
 ## IMAGE WISHLIST (licences as shown by the Met API, the Cleveland Open Access API and the Commons API this session)
 
@@ -1209,15 +1217,15 @@ Evelyn-White 1914 is copied from Gutenberg #348, which was checked against the 1
 16. A. T. Murray, *The Odyssey* vol. 1 (Loeb, 1919): https://archive.org/details/odysseymurray01homeuoft.
 17. A. T. Murray, *The Iliad* vol. 1 (Loeb, 1924): https://archive.org/details/iliadmurray01homeuoft.
 18. A. T. Murray, *The Iliad* vol. 2 (Loeb, 1925): https://archive.org/details/iliad0002home_j4s0 (also iliadmurray02homeuoft and homeriliad0002atmu checked).
-19. Erasmus, *Adagiorum chiliades*: archive.org (Google Books) scans bub_gb_IALU3tjjWoEC (c. 1520 Froben-type), bub_gb_q9o5RQWC6M8C (1558), bub_gb_4j96rd3OOEMC.
+19. Erasmus, *Adagiorum chiliades*: archive.org (Google Books) scans bub_gb_IALU3tjjWoEC (1520, Venice, Aldine press; verifier corrected), bub_gb_q9o5RQWC6M8C (1558), bub_gb_4j96rd3OOEMC.
 
 **Scholarship**
 20. J. S. Clay & A. Vergados, *Hesiod: Theogony* (Cambridge), introduction excerpt, https://assets.cambridge.org/97811074/83484/excerpt/9781107483484_excerpt.pdf.
 21. I. Rutherford, "Kingship in heaven in Anatolia, Syria and Greece", in *Wandering Myths* (De Gruyter, 2018), 3–22; https://centaur.reading.ac.uk/79653/.
-22. E. van Dongen, "The Hittite Song of Going Forth (CTH 344): A Reconsideration of the Narrative", *GRBS* 51 (2011) 180–201, https://grbs.library.duke.edu/index.php/grbs/article/download/12791/1881/0.
+22. [FIXED title] E. van Dongen, "The 'Kingship in Heaven'-Theme of the Hesiodic Theogony: Origin, Function, Composition", *GRBS* 51 (2011) 180–201, https://grbs.library.duke.edu/index.php/grbs/article/download/12791/1881/0.
 23. T. G. Palaima, "Linear B and the Origins of Greek Religion: di-wo-nu-so" (1998), https://sites.utexas.edu/scripts/wp-content/uploads/sites/3428/2020/05/1998-TGP-LinearBandtheOriginsofGreekReligion.pdf.
 24. T. G. Palaima, "Linear B Sources" (2004), https://sites.utexas.edu/scripts/wp-content/uploads/sites/3428/2020/06/2004-TGP-LinearBSources.pdf.
-25. L. M. Gadbery, "The Sanctuary of the Twelve Gods in the Athenian Agora: A Revised View", *Hesperia*, https://www.ascsa.edu.gr/uploads/media/hesperia/148235.pdf.
+25. L. M. Gadbery, "The Sanctuary of the Twelve Gods in the Athenian Agora: A Revised View", *Hesperia* 61.4 (1992) 447ff. (verifier: Crossref), https://www.ascsa.edu.gr/uploads/media/hesperia/148235.pdf.
 26. J. Rutter, Aegean Prehistoric Archaeology, Lesson 26 (Dartmouth), as used in research/03.
 27. UNESCO Memory of the World, "Derveni Papyrus" register page.
 28. Museum of Classical Archaeology, Cambridge: Parthenon East Frieze cast page.
