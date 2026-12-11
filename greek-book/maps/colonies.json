@@ -290,18 +290,11 @@
   },
   {
    "text": "IONIAN SEA",
-   "lon": 19.2,
-   "lat": 37.4,
+   "lon": 20.45,
+   "lat": 36.75,
    "kind": "sea",
    "size": 7.6,
    "rotate": -62
-  },
-  {
-   "text": "ATLANTIC\nOCEAN",
-   "lon": -9.3,
-   "lat": 37.2,
-   "kind": "sea",
-   "size": 8
   },
   {
    "text": "Propontis",
@@ -327,8 +320,8 @@
   },
   {
    "text": "IBERIA",
-   "lon": -3.6,
-   "lat": 39.9,
+   "lon": -3.4,
+   "lat": 37.75,
    "kind": "region",
    "size": 8.2,
    "spacing": 0.3,
@@ -363,8 +356,8 @@
   },
   {
    "text": "SCYTHIANS",
-   "lon": 34.2,
-   "lat": 46.75,
+   "lon": 35.4,
+   "lat": 46.85,
    "kind": "region",
    "size": 7.6,
    "spacing": 0.22,
@@ -665,7 +658,8 @@
    "kind": "city",
    "badge": "",
    "badgeColor": "#23887F",
-   "pos": "W"
+   "pos": "W",
+   "dy": 1.0
   },
   {
    "text": "Istros (Histria)",

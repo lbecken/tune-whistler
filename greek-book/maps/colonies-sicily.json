@@ -6,7 +6,7 @@
   97
  ],
  "bbox": [
-  12.3,
+  12.2,
   36.55,
   17.7,
   41.12
@@ -26,7 +26,7 @@
  "scalebar": {
   "position": [
    3,
-   70
+   86
   ],
   "km": 50,
   "miles": true
@@ -34,17 +34,17 @@
  "labels": [
   {
    "text": "TYRRHENIAN SEA",
-   "lon": 14.2,
-   "lat": 39.05,
+   "lon": 15.0,
+   "lat": 39.25,
    "kind": "sea",
-   "size": 8
+   "size": 7.6
   },
   {
    "text": "IONIAN SEA",
-   "lon": 16.85,
+   "lon": 16.9,
    "lat": 37.55,
    "kind": "sea",
-   "size": 8.5
+   "size": 7.6
   },
   {
    "text": "SICELS",
@@ -57,17 +57,17 @@
   },
   {
    "text": "SICANS",
-   "lon": 13.45,
-   "lat": 37.74,
+   "lon": 13.3,
+   "lat": 37.66,
    "kind": "region",
-   "size": 7.6,
+   "size": 7.2,
    "spacing": 0.22,
    "color": "#6B5640"
   },
   {
    "text": "ELYMIANS",
-   "lon": 12.95,
-   "lat": 37.97,
+   "lon": 12.85,
+   "lat": 37.98,
    "kind": "region",
    "size": 7,
    "spacing": 0.22,
@@ -75,8 +75,8 @@
   },
   {
    "text": "PHOENICIANS",
-   "lon": 12.98,
-   "lat": 38.33,
+   "lon": 12.85,
+   "lat": 38.42,
    "kind": "region",
    "size": 7,
    "spacing": 0.22,
@@ -160,7 +160,7 @@
    "kind": "city",
    "badge": "",
    "badgeColor": "#2F6CA3",
-   "sub": "from Zancle, trad. 648",
+   "sub": "trad. 648",
    "subSize": 7,
    "pos": "N"
   },
@@ -193,7 +193,7 @@
    "kind": "city",
    "badge": "",
    "badgeColor": "#7B4E9E",
-   "sub": "mid-600s, from\nMegara Hyblaia",
+   "sub": "mid-600s",
    "subSize": 7,
    "pos": "S"
   },
@@ -239,7 +239,7 @@
    "badgeColor": "#5E8C31",
    "sub": "from Sybaris, c. 600",
    "subSize": 7,
-   "pos": "W"
+   "pos": "E"
   },
   {
    "text": "Taras (Taranto)",
@@ -272,7 +272,7 @@
    "badgeColor": "#8A8178",
    "sub": "from Gela, trad. 580",
    "subSize": 7,
-   "pos": "N"
+   "pos": "SW"
   },
   {
    "text": "Lipara",

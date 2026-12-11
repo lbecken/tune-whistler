@@ -3466,6 +3466,69 @@
       4000
     ]
   },
+  "c17s3-zanes-bases": {
+    "file": "assets/img/c17s3-zanes-bases.jpg",
+    "title": "Bases of the Zanes outside the stadium entrance tunnel, Olympia, seen from the southwest (1993)",
+    "author": "Mark Landon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olympia_Bases_of_the_Zanes_from_SW_(1993).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Olympia_Bases_of_the_Zanes_from_SW_%281993%29.jpg/3840px-Olympia_Bases_of_the_Zanes_from_SW_%281993%29.jpg",
+    "width": 2600,
+    "height": 1165,
+    "note": "",
+    "ref": "File:Olympia Bases of the Zanes from SW (1993).jpg",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0.2,
+      1,
+      0.72
+    ],
+    "sourceSize": [
+      4644,
+      2891
+    ]
+  },
+  "c18s1-alcaeus-sappho-kalathos": {
+    "file": "assets/img/c18s1-alcaeus-sappho-kalathos.jpg",
+    "title": "Alcaeus and Sappho with lyres, red-figure kalathos by the Brygos Painter, c. 480–470 BCE, Munich 2416",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brygos_Painter_ARV_385_228_Alkaios_and_Sappho_-_Dionysos_and_maenad_(05).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Brygos_Painter_ARV_385_228_Alkaios_and_Sappho_-_Dionysos_and_maenad_%2805%29.jpg/1920px-Brygos_Painter_ARV_385_228_Alkaios_and_Sappho_-_Dionysos_and_maenad_%2805%29.jpg",
+    "width": 1791,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Brygos Painter ARV 385 228 Alkaios and Sappho - Dionysos and maenad (05).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3648,
+      5296
+    ]
+  },
+  "c18s1-sappho-papyrus-poxy7": {
+    "file": "assets/img/c18s1-sappho-papyrus-poxy7.jpg",
+    "title": "P. Oxy. I 7: the first Sappho papyrus from Oxyrhynchus, published 1898 (Plate II)",
+    "author": "The Egypt Exploration Fund",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:P.Oxy._I_7.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/P.Oxy._I_7.jpg",
+    "width": 1667,
+    "height": 2030,
+    "note": "",
+    "ref": "File:P.Oxy. I 7.jpg",
+    "credit": "B.P. Grenfell & A.S. Hunt, The Oxyrhynchus Papyri: Part I (London, The Egypt Exploration Fund, 1898)",
+    "sourceSize": [
+      1667,
+      2030
+    ]
+  },
   "c19s1-didyma-temple": {
     "file": "assets/img/c19s1-didyma-temple.jpg",
     "title": "Temple of Apollo at Didyma, near Miletus",

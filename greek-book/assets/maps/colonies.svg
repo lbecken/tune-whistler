@@ -41,14 +41,13 @@
 <text class="map-colonies-t4 map-colonies-hs" x="785.8" y="248.9" text-anchor="middle">AEGEAN</text><text class="map-colonies-t4 map-colonies-hs" x="785.8" y="258.5" text-anchor="middle">SEA</text>
 <text class="map-colonies-t5 map-colonies-hs" x="536" y="117.4" text-anchor="middle" transform="rotate(-38 534.8 115.5)">ADRIATIC SEA</text>
 <text class="map-colonies-t6 map-colonies-hs" x="456.2" y="252.1" text-anchor="middle">TYRRHENIAN</text><text class="map-colonies-t6 map-colonies-hs" x="456.2" y="261" text-anchor="middle">SEA</text>
-<text class="map-colonies-t5 map-colonies-hs" x="666.9" y="311" text-anchor="middle" transform="rotate(-62 665.8 309.1)">IONIAN SEA</text>
-<text class="map-colonies-t6 map-colonies-hs" x="-10.9" y="312.4" text-anchor="middle">ATLANTIC</text><text class="map-colonies-t6 map-colonies-hs" x="-10.9" y="321.4" text-anchor="middle">OCEAN</text>
+<text class="map-colonies-t5 map-colonies-hs" x="677" y="329.8" text-anchor="middle" transform="rotate(-62 675.9 327.9)">IONIAN SEA</text>
 <text class="map-colonies-t7 map-colonies-hs" x="847.2" y="213.2" text-anchor="middle">Propontis</text>
-<text class="map-colonies-t8 map-colonies-hl" x="121" y="237.1" text-anchor="middle">IBERIA</text>
+<text class="map-colonies-t8 map-colonies-hl" x="125.6" y="300.9" text-anchor="middle">IBERIA</text>
 <text class="map-colonies-t10 map-colonies-hl" x="340.2" y="32.3" text-anchor="middle">CELTS</text>
 <text class="map-colonies-t10 map-colonies-hs" x="402.7" y="98.1" text-anchor="middle">LIGURIANS</text>
 <text class="map-colonies-t10 map-colonies-hl" x="470.9" y="136.5" text-anchor="middle">ETRUSCANS</text>
-<text class="map-colonies-t10 map-colonies-hl" x="994.7" y="18.9" text-anchor="middle">SCYTHIANS</text>
+<text class="map-colonies-t10 map-colonies-hl" x="1022.4" y="15.5" text-anchor="middle">SCYTHIANS</text>
 <text class="map-colonies-t10 map-colonies-hl" x="758.8" y="490.1" text-anchor="middle">LIBYANS</text>
 <text class="map-colonies-t10 map-colonies-hl" x="865.2" y="503.6" text-anchor="middle">EGYPTIANS</text>
 <text class="map-colonies-t10 map-colonies-hl" x="895.2" y="263.6" text-anchor="middle">LYDIANS</text><text class="map-colonies-t11 map-colonies-hl" x="894.4" y="271.4" text-anchor="middle">ruled by Persia</text><text class="map-colonies-t11 map-colonies-hl" x="894.4" y="279.2" text-anchor="middle">from c. 546 BCE</text>
@@ -79,7 +78,7 @@
 <text class="map-colonies-t16 map-colonies-hl" x="847.7" y="231.8" text-anchor="middle">Cyzicus</text>
 <text class="map-colonies-t16 map-colonies-hl" x="866.9" y="186.5" text-anchor="end">Byzantium (Istanbul)</text><text class="map-colonies-t13 map-colonies-hl" x="866.9" y="194.4" text-anchor="end">c. 660</text>
 <text class="map-colonies-t16 map-colonies-hl" x="882.1" y="205.6">Chalcedon</text>
-<text class="map-colonies-t16 map-colonies-hl" x="837.2" y="160.2" text-anchor="end">Apollonia Pontica</text>
+<text class="map-colonies-t16 map-colonies-hl" x="837.2" y="163" text-anchor="end">Apollonia Pontica</text>
 <text class="map-colonies-t16 map-colonies-hs" x="874.6" y="92.3">Istros (Histria)</text>
 <text class="map-colonies-t16 map-colonies-hl" x="925.1" y="32.1" text-anchor="end">Berezan</text>
 <text class="map-colonies-t16 map-colonies-hl" x="947" y="17">Olbia</text><text class="map-colonies-t13 map-colonies-hl" x="947" y="24.9">c. 600–575</text>
