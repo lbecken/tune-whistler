@@ -231,7 +231,7 @@ Dates below are from the official Ministry leaflet (TAP 2019) unless stated; Pau
 | 71 | 496 | mares' race with dismount (kalpe) — abolished 444 | Pataecus of Dyme | 5.9.1–2 |
 | 93 | 408 | two-horse chariot (synoris) | Evagoras of Elis | 5.8.10 |
 | 99 | 384 | four-foal chariot | Sybariades of Sparta | 5.8.10 |
-| 128 | 268 | two-foal chariot | Belistiche of Macedonia (a woman) | 5.8.11 |
+| 129 | 264 | two-foal chariot — [FIXED] was "128 / 268"; Eusebius: introduced Ol. 129 | Belistiche/Bilistiche of Macedonia (a woman) | 5.8.11; Eusebius |
 | 131 | 256 | ridden foal race | Tlepolemus of Lycia | 5.8.11 |
 | 145 | 200 | boys' pankration | Phaedimus of Troas | 5.8.11 |
 
@@ -519,63 +519,63 @@ Dates below are from the official Ministry leaflet (TAP 2019) unless stated; Pau
 
 | Figure | Value | Source | Confidence |
 |---|---|---|---|
-| Traditional first Olympics | 776 BCE | Paus. 5.8.6; Eusebius; Kyle 2004 | high (as tradition) |
-| Victor list compiled | c. 400 BCE, Hippias of Elis | Christesen via Brunet BMCR 2009 | high |
-| Real major games begin | c. 700 or 680 BCE (archaeology) | Kyle 2004 (Mallwitz) | medium |
-| Offerings at Olympia begin | 10th c. BCE | TAP 2019; Ch. 6 | high |
-| Temple of Hera | c. 600 BCE | TAP 2019; Ephorate | high |
-| Temple of Zeus | 470–456 BCE; 6 × 13 columns; architect Libon of Elis | TAP 2019 | high |
-| Temple of Zeus (Pausanias' figures) | 68 ft high to gable, 95 broad, 230 long (Greek feet) | Paus. 5.10.3 | high (as text) |
-| Statue of Zeus | c. 430 BCE; c. 12–13 m (estimate) | Brown/Holloway; NatGeo; BM model label "over 13 metres" | medium |
-| Ash altar | base circumference 125 ft, upper 32 ft, height 22 ft (Greek ft; c. 7 m) | Paus. 5.13.9 | high (as text) |
-| Stadium race length | 192.27 m | Ephorate (arxaiaolympia.gov.gr) | high |
-| Stadium floor | 212.54 × 28.50 m | TAP 2019 | high |
-| Stadium capacity | 45,000 (estimate) | TAP 2019; Ephorate | high (official estimate) |
-| Delphi stade | 177.5 m | Lee 2004 | high |
-| Dolichos | 7–24 stades (c. 1,400–4,800 m) | Lee 2004 | high |
-| Heraia track | 5/6 stade ≈ 160 m | Paus. 5.16.3 + arithmetic | high |
-| Hippodrome (reconstruction) | c. 1,052 × 64 m (Ebert 1989) | Mainz 2008 | low–medium |
-| 2008 survey | geomagnetics 10.5 ha; radar 3.6 ha; April–May 2008 | Mainz 2008 | high |
-| Hippodrome start gate sides | "more than four hundred feet long" | Paus. 6.20.10 | high (as text) |
-| Echo Stoa | c. 350 BCE | TAP | high |
-| Leonidaion | 330 BCE | TAP | high |
-| Philippeion | begun after 338 BCE | TAP | high |
-| Palaestra | 3rd c. BCE | TAP; Ephorate | high |
-| Vaulted tunnel | end of 3rd c. BCE | TAP (Ephorate: Roman) | medium |
-| Gymnasium | 2nd c. BCE | TAP | high |
-| Nymphaion of Herodes | AD 160 | TAP | high |
-| Nike of Paionios | after 421 BCE (victory commemorated) | TAP | high |
-| Zanes | first 6 in 388 BCE; 6 more 332 BCE; 16 bases survive | Paus. 5.21; TAP | high |
-| Judges | 1 → 2 (580) → … → 10 (from 348 BCE) | Paus. 5.9.4–6 | high (text problem noted) |
-| Training | 10 months (oath); 30 days at Elis | Paus. 5.24.9; Philostr. VA 5.43 | high |
-| Spartan fine 420 BCE | 2,000 minae (2 per hoplite) | Thuc. 5.49 | high |
-| Solon's reward | 500 drachmas (Olympic), 100 (Isthmian) | Plut. Sol. 23.3 | high |
-| Arrhachion | died winning, Ol. 54 = 564 BCE | Paus. 8.40.2 | high |
-| Milo | 6 Olympic (1 boys), 6 Pythian (+1 boys); first men's win 532 (Eusebius) | Paus. 6.14.5; Eusebius | high / medium for 540–516 |
-| Leonidas of Rhodes | 12 crowns, 4 Olympiads, 164–152 BCE | Paus. 6.13.4; Eusebius | high |
-| Phelps | 13th individual title, 11 Aug 2016 | Global News | medium |
-| Theagenes | 1,400 crowns; Olympic boxing 480, pankration 476 | Paus. 6.11.5; Kyle | high |
-| Diagoras | Olympic boxing 464 BCE | Myers' headnote | medium |
-| Polydamas | pankration 408 BCE | Eusebius | high |
-| Chionis | stadion 664/660/656; jump 22 ft (Armenian Eusebius) or 52 ft (Africanus, unchecked) | Eusebius (Attalus) | medium |
-| Alcibiades | 7 chariots, 1st, 2nd, 4th (416 BCE) | Thuc. 6.16.2 | high |
-| Cynisca | four-horse chariot, 396 and 392 BCE | Kyle 2004 | high |
-| Belistiche | two-foal chariot, 264 BCE | Paus. 5.8.11 | high |
-| Akmatidas' halter | 4.629 kg (Olympia Mus. A 189) | Commons file description | medium |
-| Asklepiades' discus (replica) | 5.707 kg, 34 cm diam., 241 CE | Commons description of Munich replica | medium |
-| Panathenaic sprint prize | 100 amphoras of oil | Kyle 2004 | high (as Kyle) |
-| Panathenaic amphora | c. 1 metretes (c. 39 L) | Met (via search) | medium |
-| Pythian athletics | 586 BCE; crowns from 582 | Paus. 10.7.4–5 | high |
-| Nemean Games | 573 BCE (trad.) | Rose 2004 | high (as trad.) |
-| Isthmian Games | c. 582 BCE (trad.) | — | UNVERIFIED |
-| End of ancient games | early 5th c. CE (Theodosius II, 408–450); not 393 | Remijsen via Kennell BMCR 2016 | high |
-| Rediscovery | 1766 Chandler; 1829 French; 1875 German | Pateraki; TAP | high |
-| Hippodrome traces | 2008 | Mainz | medium |
-| Torch relay invented | 1936 (Berlin) | USHMM; Young; OpenLearn | high |
-| Rings | 1913 (Coubertin) | Young 2004 | high |
-| Zappas Games | 1859, 1870, 1875 | FHW | high |
-| Athens 1896 | 6–15 Apr; IOC 241 athletes/14 nations/43 events; Olympedia 176/13 | olympics.com (snippet); Olympedia | medium / high |
-| 2004 shot put at Olympia | 15,000–18,000 spectators | World Athletics | high |
+| Traditional first Olympics | 776 BCE | Paus. 5.8.6; Eusebius; Kyle 2004 | high (as tradition) — [OK] high (as tradition) |
+| Victor list compiled | c. 400 BCE, Hippias of Elis | Christesen via Brunet BMCR 2009 | high — [OK] high (Brunet BMCR; Plutarch *Numa* 1.4) |
+| Real major games begin | c. 700 or 680 BCE (archaeology) | Kyle 2004 (Mallwitz) | medium — [HEDGE] medium (Kyle: "ca. 700 or even 680") |
+| Offerings at Olympia begin | 10th c. BCE | TAP 2019; Ch. 6 | high — [OK] high (TAP; matches printed Ch. 6) |
+| Temple of Hera | c. 600 BCE | TAP 2019; Ephorate | high — [OK] c. 600 BCE; 6 × 16 columns; stylobate 18.75 × 50.01 m (Ministry Odysseus; Perseus) |
+| Temple of Zeus | 470–456 BCE; 6 × 13 columns; architect Libon of Elis | TAP 2019 | high — [OK] add stylobate 27.68 × 64.12 m; columns 10.43 m high (Perseus; Ministry Odysseus); printed Ch. 10: "about 470–456 BCE" |
+| Temple of Zeus (Pausanias' figures) | 68 ft high to gable, 95 broad, 230 long (Greek feet) | Paus. 5.10.3 | high (as text) — [OK] high (as text; Frazer p. 250) |
+| Statue of Zeus | c. 430 BCE; c. 12–13 m (estimate) | Brown/Holloway; NatGeo; BM model label "over 13 metres" | medium — [FIXED] "over 12 m" (Ministry Odysseus); made c. 430 BCE, workshop 430–420 (Ministry); NatGeo/BM figures dropped |
+| Ash altar | base circumference 125 ft, upper 32 ft, height 22 ft (Greek ft; c. 7 m) | Paus. 5.13.9 | high (as text) — [OK] high (as text); no remains |
+| Stadium race length | 192.27 m | Ephorate (arxaiaolympia.gov.gr) | high — [HEDGE] 192.27 m (Ministry Odysseus) / 192.28 (Lee; IOA) / 191.78 (Perseus): print "about 192 m (600 Olympic feet)" |
+| Stadium floor | 212.54 × 28.50 m | TAP 2019 | high — [HEDGE] 212.54 m long; width 28.50 (TAP) or 30–34 m (Ministry Odysseus) |
+| Stadium capacity | 45,000 (estimate) | TAP 2019; Ephorate | high (official estimate) — [HEDGE] 45,000 (Ministry) or 40,000 (Perseus): "40,000–45,000, a modern estimate" |
+| Delphi stade | 177.5 m | Lee 2004 | high — [OK] (Lee 2004) |
+| Dolichos | 7–24 stades (c. 1,400–4,800 m) | Lee 2004 | high — [HEDGE] Lee's range; print "up to about 4.8 km" |
+| Heraia track | 5/6 stade ≈ 160 m | Paus. 5.16.3 + arithmetic | high — [OK] 160.2 m by arithmetic |
+| Hippodrome (reconstruction) | c. 1,052 × 64 m (Ebert 1989) | Mainz 2008 | low–medium — [HEDGE] Ebert 1989 from an 11th-c. text; not excavated |
+| 2008 survey | geomagnetics 10.5 ha; radar 3.6 ha; April–May 2008 | Mainz 2008 | high — [OK] (Mainz release re-read; note its 1,200 m / 200 m inconsistency) |
+| Hippodrome start gate sides | "more than four hundred feet long" | Paus. 6.20.10 | high (as text) — [OK] (Frazer) |
+| Echo Stoa | c. 350 BCE | TAP | high — [OK] c. 350 BCE, 98 m long (Ministry Odysseus) |
+| Leonidaion | 330 BCE | TAP | high — [OK] c. 330 BCE (Ministry; Perseus 74.82 × 81.08 m) |
+| Philippeion | begun after 338 BCE | TAP | high — [OK] begun after 338, finished after 336; diam. 15.24 m (Perseus) |
+| Palaestra | 3rd c. BCE | TAP; Ephorate | high — [OK] 3rd c. BCE (TAP; Ministry) — Perseus "400–300": later than plan date |
+| Vaulted tunnel | end of 3rd c. BCE | TAP (Ephorate: Roman) | medium — [FIXED] late 3rd c. BCE, 32 m long, Roman porch (Ministry Odysseus; TAP); the "Roman" date is the municipality site's error |
+| Gymnasium | 2nd c. BCE | TAP | high — [OK] early–later 2nd c. BCE (Ministry; Perseus c. 250) |
+| Nymphaion of Herodes | AD 160 | TAP | high — [OK] AD 160 (TAP; Ministry Odysseus) |
+| Nike of Paionios | after 421 BCE (victory commemorated) | TAP | high — [OK] |
+| Zanes | first 6 in 388 BCE; 6 more 332 BCE; 16 bases survive | Paus. 5.21; TAP | high — [FIXED] 6 (388) + 6 (332) = 12 by 300 BCE; 16 bases survive (later fines added) |
+| Judges | 1 → 2 (580) → … → 10 (from 348 BCE) | Paus. 5.9.4–6 | high (text problem noted) — [FIXED] 1 → 2 (580) → 9 (400 in Spiro's text; 480 per FHW; "25th Ol." in MSS/Frazer) → 10 → 12 (368) → 8 (364) → 10 from 348 |
+| Training | 10 months (oath); 30 days at Elis | Paus. 5.24.9; Philostr. VA 5.43 | high — [OK] |
+| Spartan fine 420 BCE | 2,000 minae (2 per hoplite) | Thuc. 5.49 | high — [OK] |
+| Solon's reward | 500 drachmas (Olympic), 100 (Isthmian) | Plut. Sol. 23.3 | high — [OK] |
+| Arrhachion | died winning, Ol. 54 = 564 BCE | Paus. 8.40.2 | high — [OK] |
+| Milo | 6 Olympic (1 boys), 6 Pythian (+1 boys); first men's win 532 (Eusebius) | Paus. 6.14.5; Eusebius | high / medium for 540–516 — [HEDGE] Eusebius: 6 Olympic, 6 Pythian, 10 Isthmian, 9 Nemean; 532 BCE; 540/516 unverified |
+| Leonidas of Rhodes | 12 crowns, 4 Olympiads, 164–152 BCE | Paus. 6.13.4; Eusebius | high — [OK] |
+| Phelps | 13th individual title, 11 Aug 2016 | Global News | medium — [HEDGE] 13th individual title, 11 Aug 2016 (NBC and others; IOC unreachable) |
+| Theagenes | 1,400 crowns; Olympic boxing 480, pankration 476 | Paus. 6.11.5; Kyle | high — [OK] 1,400 (Pausanias; Kyle "some 1,400"); 1,300 variant not found |
+| Diagoras | Olympic boxing 464 BCE | Myers' headnote | medium — [HEDGE] 464 BCE (Myers; usual date) |
+| Polydamas | pankration 408 BCE | Eusebius | high — [OK] |
+| Chionis | stadion 664/660/656; jump 22 ft (Armenian Eusebius) or 52 ft (Africanus, unchecked) | Eusebius (Attalus) | medium — [HEDGE] 22 ft (Eusebius, Armenian; Greek numeral κβ´ = 22) vs 52 ft (reported for Africanus) |
+| Alcibiades | 7 chariots, 1st, 2nd, 4th (416 BCE) | Thuc. 6.16.2 | high — [OK] |
+| Cynisca | four-horse chariot, 396 and 392 BCE | Kyle 2004 | high — [HEDGE] 396 (and 392) BCE — Kyle; ancient basis unopened |
+| Belistiche | two-foal chariot, 264 BCE | Paus. 5.8.11 | high — [OK] 264 BCE (Pausanias; Eusebius: event introduced that year) |
+| Akmatidas' halter | 4.629 kg (Olympia Mus. A 189) | Commons file description | medium — [CUT] Commons caption only — do not print |
+| Asklepiades' discus (replica) | 5.707 kg, 34 cm diam., 241 CE | Commons description of Munich replica | medium — [CUT] Commons caption of a replica — do not print |
+| Panathenaic sprint prize | 100 amphoras of oil | Kyle 2004 | high (as Kyle) — [HEDGE] Kyle 100; Harvard label: boxers 60 — "dozens, up to about 100" |
+| Panathenaic amphora | c. 1 metretes (c. 39 L) | Met (via search) | medium — [HEDGE] about 39 L (Met, Harvard via search summaries) |
+| Pythian athletics | 586 BCE; crowns from 582 | Paus. 10.7.4–5 | high — [OK] |
+| Nemean Games | 573 BCE (trad.) | Rose 2004 | high (as trad.) — [OK] (Rose; FHW) |
+| Isthmian Games | c. 582 BCE (trad.) | — | UNVERIFIED — [HEDGE] c. 582 (581) BCE trad.; biennial, spring (FHW) |
+| End of ancient games | early 5th c. CE (Theodosius II, 408–450); not 393 | Remijsen via Kennell BMCR 2016 | high — [OK] wording: "probably early 400s CE; 393 has no good evidence" |
+| Rediscovery | 1766 Chandler; 1829 French; 1875 German | Pateraki; TAP | high — [OK] (Ministry Odysseus for 1829; Mainz/TAP for 1875) |
+| Hippodrome traces | 2008 | Mainz | medium — [HEDGE] "possible traces" (Ministry still: location unknown) |
+| Torch relay invented | 1936 (Berlin) | USHMM; Young; OpenLearn | high — [OK] |
+| Rings | 1913 (Coubertin) | Young 2004 | high — [HEDGE] designed 1913; flag first flown at the Games 1920 (IOC via search summary) |
+| Zappas Games | 1859, 1870, 1875 | FHW | high — [OK] |
+| Athens 1896 | 6–15 Apr; IOC 241 athletes/14 nations/43 events; Olympedia 176/13 | olympics.com (snippet); Olympedia | medium / high — [HEDGE] Olympedia: 6–13 April, 176 / 13 countries / 43 events; IOC 241 / 14 (unreachable) |
+| 2004 shot put at Olympia | 15,000–18,000 spectators | World Athletics | high — [OK] |
 
 ---
 

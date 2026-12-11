@@ -214,3 +214,4 @@ Several research items were only verified at headline level. Every chapter gets 
 - Translations in copyright outside the US (Murray, Lamb, Gilbert Murray 1903, Jones) and photos carrying museum non-commercial notes: list in the credits page.
 - Part III opener hero (Megara Hyblaia aerial, Commons, Davide Mauro, CC BY-SA 4.0): the file may be a photograph of a printed aerial photo (glare top left). Confirm the uploader is the photographer before print, or replace.
 - Pithekoussai: one wording across the book — "by about 750 BCE; its excavator thought as early as about 775" (Ch. 6 text already says "in the excavator's view"; Part II timeline now "c. 775–750 BCE").
+- House style sweep: quotation punctuation (commas/periods outside the closing quote unless part of the quotation) and "grey" — align every spread (several Part III spreads put commas inside).

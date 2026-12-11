@@ -20,7 +20,9 @@ You are writing and laying out one or more double-page spreads of an illustrated
 ## Voice
 A knowledgeable older friend: direct, concrete, curious, lightly witty. Short paragraphs. Every sentence carries a fact or an idea. No gushing, no talking down, no exclamation marks, no rhetorical-question chains, no "imagine…" openers, no strings of dashes. American spelling.
 
-- Names: use the familiar English form consistently across the book: Heracles (not Herakles or Hercules), Hephaestus, Asclepius, Achilles, Ajax, Oedipus, Aeschylus, Alcmene, Mycenae, Delphi. Keep the forms already printed in earlier chapters: Kronos, Ouranos, Knossos, Mecone, Klaros. Buildings keep their usual names (the Hephaisteion). Before printing a name, grep the finished spreads for how it was spelled.
+- Punctuation with quotation marks: as printed since Part I, commas and periods go outside the closing quotation mark unless they belong to the quoted sentence (“blood and speech”, shrines…). Spell "grey" as already printed throughout Parts I–II.
+
+Names: use the familiar English form consistently across the book: Heracles (not Herakles or Hercules), Hephaestus, Asclepius, Achilles, Ajax, Oedipus, Aeschylus, Alcmene, Mycenae, Delphi. Keep the forms already printed in earlier chapters: Kronos, Ouranos, Knossos, Mecone, Klaros. Buildings keep their usual names (the Hephaisteion). Before printing a name, grep the finished spreads for how it was spelled.
 
 ## The spread
 - 350–600 words including captions and boxes (lint counts them; map labels and reference numbers inflate its count slightly).
