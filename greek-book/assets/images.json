@@ -128,6 +128,25 @@
     "width": 3840,
     "height": 2553
   },
+  "demo-parthenon-gods": {
+    "file": "assets/img/demo-parthenon-gods.jpg",
+    "title": "Poseidon, Apollo and Artemis on the east frieze of the Parthenon, c. 440 BCE, Acropolis Museum",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Frieze_of_the_Parthenon_-_East_Block_VI.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Frieze_of_the_Parthenon_-_East_Block_VI.jpg",
+    "width": 2584,
+    "height": 1241,
+    "note": "",
+    "ref": "File:Frieze of the Parthenon - East Block VI.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2584,
+      1241
+    ]
+  },
   "demo-polyphemus-amphora": {
     "file": "assets/img/demo-polyphemus-amphora.jpg",
     "title": "The blinding of Polyphemus on the Eleusis Amphora, c. 670 BCE",

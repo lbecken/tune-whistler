@@ -377,9 +377,47 @@ async function renderPNGs(browser, htmlPath, spreads) {
   return out;
 }
 
+// Replace oversized images by copies resampled to ~300 ppi at their printed size (keeps PDFs small).
+const PRINT_PPI = 300;
+async function downsampleForPrint(page, htmlPath) {
+  const { default: sharp } = await import('sharp');
+  const list = await page.evaluate(() => [...document.querySelectorAll('img[src]')].map((img, i) => {
+    img.dataset.pi = i;
+    const r = img.getBoundingClientRect(), fit = getComputedStyle(img).objectFit;
+    const sx = r.width / img.naturalWidth, sy = r.height / img.naturalHeight;
+    const s = fit === 'cover' ? Math.max(sx, sy) : fit === 'contain' || fit === 'scale-down' ? Math.min(sx, sy) : Math.max(sx, sy);
+    return { i, src: img.getAttribute('src'), nw: img.naturalWidth, s };
+  }));
+  const dir = path.join(DIST, 'print-img');
+  fs.mkdirSync(dir, { recursive: true });
+  const swaps = [];
+  for (const it of list) {
+    if (!it.nw || !it.s) continue;
+    const want = Math.ceil(it.nw * it.s * PRINT_PPI / 96);
+    if (want >= it.nw * 0.85) continue;
+    const srcFile = path.resolve(path.dirname(htmlPath), it.src);
+    if (!fs.existsSync(srcFile)) continue;
+    const ext = path.extname(srcFile).toLowerCase() === '.png' ? '.png' : '.jpg';
+    const w = Math.ceil(want / 100) * 100;
+    const out = path.join(dir, `${path.basename(srcFile, path.extname(srcFile))}-${w}${ext}`);
+    if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < fs.statSync(srcFile).mtimeMs) {
+      const img = sharp(srcFile).resize({ width: w });
+      await (ext === '.png' ? img.png({ compressionLevel: 9 }) : img.jpeg({ quality: 86, mozjpeg: true })).toFile(out);
+    }
+    swaps.push({ i: it.i, src: path.relative(path.dirname(htmlPath), out).split(path.sep).join('/') });
+  }
+  await page.evaluate(async swaps => {
+    await Promise.all(swaps.map(({ i, src }) => new Promise(res => {
+      const img = document.querySelector(`img[data-pi="${i}"]`);
+      img.onload = img.onerror = res; img.src = src;
+    })));
+  }, swaps);
+}
+
 async function printPDFs(browser, htmlPath, spreads, base) {
   const page = await openBook(browser, htmlPath);
   await page.emulateMedia({ media: 'print' });
+  await downsampleForPrint(page, htmlPath);
   const raw = await page.pdf({ width: '432mm', height: '280mm', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: false, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
   await page.close();
   const W = 432 * MM, H = 280 * MM, half = W / 2;

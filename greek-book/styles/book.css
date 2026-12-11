@@ -253,7 +253,7 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
   font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); text-wrap: pretty;
 }
 .fig figcaption b, .caption b { color: var(--ink); font-weight: 700; }
-.fig figcaption .credit, .caption .credit { font-size: 6.6pt; opacity: .8; }
+.fig figcaption .credit, .caption .credit { font-size: 7pt; opacity: .8; }
 /* fixed-ratio images instead of filling the grid cell */
 .fig.ratio > img { flex: 0 0 auto; height: auto; aspect-ratio: var(--ratio, 4 / 3); }
 /* caption beside the image */
@@ -264,6 +264,7 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .fig.framed > img { border: 2.2mm solid var(--paper-deep); outline: .25mm solid color-mix(in srgb, var(--ink) 25%, transparent); outline-offset: -2.2mm; }
 /* round portrait */
 .fig.round { align-items: center; text-align: center; }
+.fig.round.cap-side { text-align: left; }
 .fig.round > img { flex: 0 0 auto; width: var(--d, 34mm); height: var(--d, 34mm); border-radius: 50%; box-shadow: 0 0 0 .7mm var(--paper), 0 0 0 1.1mm var(--accent); }
 /* cut-out museum object (transparent PNG, or white-background photo) */
 .fig.cutout > img { object-fit: contain; background: none; filter: drop-shadow(0 1.6mm 2.2mm rgba(40,25,10,.28)); }
@@ -359,7 +360,7 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .box.myth .claim, .box.myth .truth { padding-left: 11mm; position: relative; }
 .box.myth .claim { font-style: italic; color: var(--ink-soft); }
 .box.myth .claim::before, .box.myth .truth::before {
-  position: absolute; left: 0; top: .5mm; font: 800 6.4pt/1 var(--f-sans); letter-spacing: .12em;
+  position: absolute; left: 0; top: .5mm; font: 800 7pt/1 var(--f-sans); letter-spacing: .1em;
 }
 .box.myth .claim::before { content: "MYTH"; color: var(--ink-soft); }
 .box.myth .truth::before { content: "TRUTH"; color: var(--terracotta); }
@@ -383,7 +384,8 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
   background: linear-gradient(var(--accent), var(--accent)) top / 100% 2.6mm no-repeat;
   -webkit-mask: none;
 }
-.box.greek .word { font: 400 30pt/1.05 var(--f-greek); color: var(--accent); }
+.box.greek .word { font: 400 30pt/1.05 var(--f-greek); color: var(--accent); margin-top: auto; }
+.box.greek > :last-child { margin-bottom: auto; }
 .box.greek .translit { font: italic 400 11pt/1.2 var(--f-serif); color: var(--ink); }
 .box.greek .translit::after { content: ""; }
 .box.greek .meaning { font: 600 8.6pt/11.6pt var(--f-sans); }
@@ -459,7 +461,7 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .card .card-body { flex: 1 1 auto; padding: 2.4mm 3mm 3mm; font: 400 7.8pt/10.4pt var(--f-sans); }
 .card h4 { display: flex; align-items: baseline; justify-content: space-between; gap: 2mm; font: 600 15pt/1 var(--f-display); color: var(--ink); margin-bottom: 1mm; }
 .card h4 .gr { font-size: 9.5pt; color: var(--accent); font-weight: 400; }
-.card .role { font: 700 6.8pt/1.25 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2mm; }
+.card .role { font: 700 7pt/1.25 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2mm; }
 .card .attr { margin-top: 1.2mm; font-size: 7.2pt; line-height: 9.6pt; color: var(--ink-soft); }
 .card .attr::before { content: "Look for: "; font-weight: 700; color: var(--ink); }
 
@@ -538,12 +540,12 @@ ol.steps.across > li::before { grid-row: auto; }
 .spread.opener { background: var(--black-glaze); color: var(--paper); }
 .opener .part-label { font: 700 9pt/1 var(--f-sans); letter-spacing: .4em; text-transform: uppercase; color: var(--paper); }
 .opener .part-num {
-  font: 700 230pt/0.78 var(--f-display); color: transparent;
+  font: 700 300pt/0.78 var(--f-display); color: transparent;
   -webkit-text-stroke: .5mm rgba(245,239,226,.85);
   letter-spacing: -.02em;
 }
 .opener .part-num.solid { color: var(--paper); -webkit-text-stroke: 0; }
-.opener .part-title { font: 600 66pt/0.9 var(--f-display); color: var(--paper); text-wrap: balance; letter-spacing: -.01em; text-shadow: 0 .4mm 4mm rgba(0,0,0,.35); }
+.opener .part-title { font: 600 84pt/0.86 var(--f-display); color: var(--paper); text-wrap: balance; letter-spacing: -.01em; text-shadow: 0 .4mm 4mm rgba(0,0,0,.35); }
 .opener .part-dates { font: 600 9.5pt/1 var(--f-sans); letter-spacing: .24em; text-transform: uppercase; color: var(--paper); display: flex; align-items: center; gap: 3mm; }
 .opener .part-dates::before { content: ""; width: 12mm; height: .5mm; background: var(--accent-light, var(--paper)); }
 .opener .scene { font: 400 11pt/15.5pt var(--f-serif); color: rgba(245,239,226,.94); text-wrap: pretty; }

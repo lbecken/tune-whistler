@@ -41,6 +41,7 @@ const PALETTE = {
   battle: '#9E2A22',
   blue: '#1D5C85',
   paper: '#F7F2E5',        // legend / cartouche / halo
+  haloLand: '#F6F0E1',     // label halo over shaded relief
   frame: '#5A4632',
 };
 const FONT = {
@@ -413,6 +414,161 @@ function arrowHead(x, y, ang, c, size = 1) {
 }
 
 // ---------------------------------------------------------------------------
+// Shaded relief from elevation tiles (Terrain Tiles on AWS Open Data, terrarium
+// encoding: elevation = R*256 + G + B/256 - 32768 metres). The DEM is resampled
+// onto the map's own projection, hill-shaded here and written as JPEG.
+// ---------------------------------------------------------------------------
+const TERRAIN_URL = 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/';
+const RELIEF_VERSION = 3;
+async function fetchBinary(url, file) {
+  if (fs.existsSync(file)) return fs.readFileSync(file);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  try {
+    const res = await fetch(url);
+    if (res.ok) { const b = Buffer.from(await res.arrayBuffer()); fs.writeFileSync(file, b); return b; }
+  } catch { /* fall through to curl */ }
+  execFileSync('curl', ['-sSfL', '-o', file, url]);
+  return fs.readFileSync(file);
+}
+const lon2tx = (lon, z) => ((lon + 180) / 360) * 2 ** z;
+const lat2ty = (lat, z) => { const r = lat * deg; return ((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2) * 2 ** z; };
+function boxBlur(src, w, h, r) {
+  if (r < 1) return src;
+  const tmp = new Float32Array(w * h), out = new Float32Array(w * h);
+  const n = 2 * r + 1;
+  for (let y = 0; y < h; y++) {
+    let acc = 0; const row = y * w;
+    for (let i = -r; i <= r; i++) acc += src[row + Math.min(w - 1, Math.max(0, i))];
+    for (let x = 0; x < w; x++) {
+      tmp[row + x] = acc / n;
+      acc += src[row + Math.min(w - 1, x + r + 1)] - src[row + Math.max(0, x - r)];
+    }
+  }
+  for (let x = 0; x < w; x++) {
+    let acc = 0;
+    for (let i = -r; i <= r; i++) acc += tmp[Math.min(h - 1, Math.max(0, i)) * w + x];
+    for (let y = 0; y < h; y++) {
+      out[y * w + x] = acc / n;
+      acc += tmp[Math.min(h - 1, y + r + 1) * w + x] - tmp[Math.max(0, y - r) * w + x];
+    }
+  }
+  return out;
+}
+const hex2rgb = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+async function buildRelief({ proj, W, H, gb, kmPt, pal, ro, key }) {
+  const { default: sharp } = await import('sharp');
+  const dpi = ro.dpi ?? 200;
+  const s = dpi / 72;
+  const w = Math.round(W * s), h = Math.round(H * s);
+  const mPerPx = (kmPt * 1000) / s;
+  const opts = {
+    exaggeration: ro.exaggeration ?? Math.min(14, Math.max(2, 1.4 * Math.sqrt(mPerPx / 30))),
+    shadow: ro.shadow ?? 0.62, highlight: ro.highlight ?? 0.55, tint: ro.tint ?? 0.3,
+    blur: ro.blur ?? 1, quality: ro.quality ?? 72, sea: ro.sea ?? true, seaDpi: ro.seaDpi ?? 72,
+    shadowColor: ro.shadowColor ?? '#6B563F', highlightColor: ro.highlightColor ?? '#FBF7EC', highColor: ro.highColor ?? '#DCC9A3',
+    seaShallow: ro.seaShallow ?? '#DCE8EB', seaDeep: ro.seaDeep ?? '#C4D7DD',
+  };
+  const latC = (gb[1] + gb[3]) / 2;
+  let z = ro.zoom ?? Math.round(Math.log2((156543 * Math.cos(latC * deg)) / mPerPx));
+  z = Math.max(2, Math.min(11, z));
+  let tx0, tx1, ty0, ty1;
+  for (;;) {
+    tx0 = Math.floor(lon2tx(gb[0], z)); tx1 = Math.floor(lon2tx(gb[2], z));
+    ty0 = Math.floor(lat2ty(Math.min(84, gb[3]), z)); ty1 = Math.floor(lat2ty(Math.max(-84, gb[1]), z));
+    if ((tx1 - tx0 + 1) * (ty1 - ty0 + 1) <= (ro.maxTiles ?? 360) || z <= 2) break;
+    z--;
+  }
+  const hash = (await import('node:crypto')).createHash('sha1').update(JSON.stringify({ RELIEF_VERSION, key, opts, dpi, z, pal: [pal.land, pal.sea] })).digest('hex').slice(0, 12);
+  const cdir = path.join(CACHE, 'relief');
+  const fLand = path.join(cdir, hash + '-land.jpg'), fSea = path.join(cdir, hash + '-sea.jpg');
+  if (fs.existsSync(fLand) && (!opts.sea || fs.existsSync(fSea))) {
+    return { land: fs.readFileSync(fLand).toString('base64'), sea: opts.sea ? fs.readFileSync(fSea).toString('base64') : null };
+  }
+  // ---- mosaic of DEM tiles
+  const nx = tx1 - tx0 + 1, ny = ty1 - ty0 + 1, MW = nx * 256, MH = ny * 256;
+  process.stderr.write(`map: relief z${z}, ${nx * ny} terrain tiles, ${w}×${h} px, exaggeration ${opts.exaggeration.toFixed(1)}\n`);
+  const dem = new Float32Array(MW * MH);
+  const jobs = [];
+  for (let ty = ty0; ty <= ty1; ty++) for (let tx = tx0; tx <= tx1; tx++) jobs.push([tx, ty]);
+  for (let i = 0; i < jobs.length; i += 12) {
+    await Promise.all(jobs.slice(i, i + 12).map(async ([tx, ty]) => {
+      const buf = await fetchBinary(`${TERRAIN_URL}${z}/${tx}/${ty}.png`, path.join(CACHE, 'terrarium', String(z), String(tx), ty + '.png'));
+      const { data, info } = await sharp(buf).raw().toBuffer({ resolveWithObject: true });
+      const ch = info.channels, ox = (tx - tx0) * 256, oy = (ty - ty0) * 256;
+      for (let y = 0; y < 256; y++) for (let x = 0; x < 256; x++) {
+        const k = (y * 256 + x) * ch;
+        dem[(oy + y) * MW + ox + x] = data[k] * 256 + data[k + 1] + data[k + 2] / 256 - 32768;
+      }
+    }));
+  }
+  // ---- resample onto the map grid
+  const E = new Float32Array(w * h);
+  const sc = 2 ** z * 256;
+  for (let py = 0; py < h; py++) for (let px = 0; px < w; px++) {
+    const c = proj.invert([(px + 0.5) / s, (py + 0.5) / s]);
+    if (!c) continue;
+    const mx = ((c[0] + 180) / 360) * sc - tx0 * 256 - 0.5;
+    const r = c[1] * deg;
+    const my = ((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2) * sc - ty0 * 256 - 0.5;
+    const x0 = Math.max(0, Math.min(MW - 2, Math.floor(mx))), y0 = Math.max(0, Math.min(MH - 2, Math.floor(my)));
+    const fx = Math.max(0, Math.min(1, mx - x0)), fy = Math.max(0, Math.min(1, my - y0));
+    const i0 = y0 * MW + x0;
+    E[py * w + px] = (dem[i0] * (1 - fx) + dem[i0 + 1] * fx) * (1 - fy) + (dem[i0 + MW] * (1 - fx) + dem[i0 + MW + 1] * fx) * fy;
+  }
+  // ---- hillshade (Horn gradient, multidirectional light from the north-west)
+  const land = new Float32Array(w * h);
+  for (let i = 0; i < w * h; i++) land[i] = Math.max(0, E[i]);
+  const Z = boxBlur(boxBlur(land, w, h, opts.blur), w, h, opts.blur);
+  const lights = [[315, 0.55], [270, 0.2], [0, 0.15], [225, 0.1]].map(([az, wt]) => {
+    const a = az * deg, alt = 45 * deg;
+    return [Math.sin(a) * Math.cos(alt), Math.cos(a) * Math.cos(alt), Math.sin(alt), wt];
+  });
+  const flat = Math.sin(45 * deg);
+  const k = opts.exaggeration / (8 * mPerPx);
+  const out = Buffer.alloc(w * h * 3);
+  const L = hex2rgb(pal.land), S = hex2rgb(opts.shadowColor), Hh = hex2rgb(opts.highlightColor), Hi = hex2rgb(opts.highColor);
+  for (let y = 0; y < h; y++) {
+    const ym = Math.max(0, y - 1), yp = Math.min(h - 1, y + 1);
+    for (let x = 0; x < w; x++) {
+      const xm = Math.max(0, x - 1), xp = Math.min(w - 1, x + 1);
+      const a = Z[ym * w + xm], b = Z[ym * w + x], c = Z[ym * w + xp], d = Z[y * w + xm], f = Z[y * w + xp], g = Z[yp * w + xm], hh = Z[yp * w + x], ii = Z[yp * w + xp];
+      const dzdx = ((c + 2 * f + ii) - (a + 2 * d + g)) * k;      // east
+      const dzdn = ((a + 2 * b + c) - (g + 2 * hh + ii)) * k;     // north (rows run south)
+      const nl = Math.hypot(dzdx, dzdn, 1);
+      let shade = 0;
+      for (const [lx, ly, lz, wt] of lights) shade += wt * Math.max(0, (-dzdx * lx - dzdn * ly + lz) / nl);
+      const dv = shade - flat;
+      const el = Z[y * w + x];
+      let col = L.slice();
+      const ht = Math.min(1, Math.pow(el / 2600, 0.8)) * opts.tint; // gentle tone for high ground
+      col = col.map((v, j) => v + (Hi[j] - v) * ht);
+      if (dv < 0) { const t = Math.min(1, -dv / flat) * opts.shadow; col = col.map((v, j) => v + (S[j] - v) * t); }
+      else { const t = Math.min(1, dv / (1 - flat)) * opts.highlight; col = col.map((v, j) => v + (Hh[j] - v) * t); }
+      const o = (y * w + x) * 3;
+      out[o] = col[0]; out[o + 1] = col[1]; out[o + 2] = col[2];
+    }
+  }
+  fs.mkdirSync(cdir, { recursive: true });
+  const landJpg = await sharp(out, { raw: { width: w, height: h, channels: 3 } }).jpeg({ quality: opts.quality, mozjpeg: true, chromaSubsampling: '4:2:0' }).toBuffer();
+  fs.writeFileSync(fLand, landJpg);
+  let seaJpg = null;
+  if (opts.sea) {
+    const A = hex2rgb(opts.seaShallow), B = hex2rgb(opts.seaDeep);
+    const D = boxBlur(E, w, h, Math.max(2, Math.round(s * 2)));
+    const sb = Buffer.alloc(w * h * 3);
+    for (let i = 0; i < w * h; i++) {
+      const depth = Math.max(0, -D[i]);
+      const t = Math.min(1, Math.log1p(depth / 60) / Math.log1p(3500 / 60));
+      sb[i * 3] = A[0] + (B[0] - A[0]) * t; sb[i * 3 + 1] = A[1] + (B[1] - A[1]) * t; sb[i * 3 + 2] = A[2] + (B[2] - A[2]) * t;
+    }
+    const sw = Math.round(W * opts.seaDpi / 72), sh = Math.round(H * opts.seaDpi / 72);
+    seaJpg = await sharp(sb, { raw: { width: w, height: h, channels: 3 } }).resize(sw, sh).jpeg({ quality: 80, mozjpeg: true }).toBuffer();
+    fs.writeFileSync(fSea, seaJpg);
+  }
+  return { land: landJpg.toString('base64'), sea: seaJpg ? seaJpg.toString('base64') : null };
+}
+
+// ---------------------------------------------------------------------------
 // Layout helpers
 // ---------------------------------------------------------------------------
 function placeBox(position, w, h, W, H, margin) {
@@ -466,7 +622,16 @@ async function renderMap(spec, name, opt = {}) {
   const landD = geoToPath(proj, landGeo, tol);
   const isLand = (xy) => { const c = proj.invert(xy); return !!c && landGeo.geometries.some((g, i) => boundsHit(landPolys[i].bounds, [c[0], c[1], c[0], c[1]]) && d3.geoContains(g, c)); };
   defs.push(`<path id="${cls('land')}" d="${landD}"/>`);
+  defs.push(`<clipPath id="${cls('landclip')}"><use href="#${cls('land')}"/></clipPath>`);
   body.push(`<rect width="${r1(W)}" height="${r1(H)}" fill="${pal.sea}"/>`);
+
+  // ---- shaded relief & sea-depth tint (raster) -------------------------------
+  let relief = null;
+  if (layers.relief) {
+    const ro = typeof layers.relief === 'object' ? layers.relief : {};
+    relief = await buildRelief({ proj, W, H, gb, kmPt, pal, ro, key: { size, bbox: spec.bbox, projection: spec.projection, fit: spec.fit, detail } });
+    if (relief.sea) body.push(`<image href="data:image/jpeg;base64,${relief.sea}" width="${r2(W)}" height="${r2(H)}" preserveAspectRatio="none"/>`);
+  }
 
   if (layers.graticule) {
     const step = layers.graticule === true ? (kmPerMm < 8 ? 2 : 5) : layers.graticule;
@@ -474,12 +639,16 @@ async function renderMap(spec, name, opt = {}) {
     body.push(`<path d="${gd}" fill="none" stroke="${pal.graticule}" stroke-width=".35" opacity=".7"/>`);
   }
   if (layers.coast === 'halo') {
-    body.push(`<use href="#${cls('land')}" fill="none" stroke="${pal.seaHalo}" stroke-width="7" stroke-linejoin="round" opacity=".45"/>`);
-    body.push(`<use href="#${cls('land')}" fill="none" stroke="${pal.seaHalo}" stroke-width="3.4" stroke-linejoin="round" opacity=".85"/>`);
+    body.push(`<use href="#${cls('land')}" fill="none" stroke="${pal.seaHalo}" stroke-width="7" stroke-linejoin="round" opacity="${relief?.sea ? 0.35 : 0.45}"/>`);
+    body.push(`<use href="#${cls('land')}" fill="none" stroke="${pal.seaHalo}" stroke-width="3.4" stroke-linejoin="round" opacity="${relief?.sea ? 0.7 : 0.85}"/>`);
   } else if (layers.coast === 'lines') {
     for (const [w, c] of [[8.4, pal.seaLine], [7.6, pal.sea], [4.6, pal.seaLine], [3.9, pal.sea]]) body.push(`<use href="#${cls('land')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`);
   }
-  body.push(`<use href="#${cls('land')}" fill="${pal.land}" stroke="${pal.coast}" stroke-width=".45" stroke-linejoin="round"/>`);
+  if (relief?.land) {
+    body.push(`<use href="#${cls('land')}" fill="${pal.land}"/>`);
+    body.push(`<image href="data:image/jpeg;base64,${relief.land}" width="${r2(W)}" height="${r2(H)}" preserveAspectRatio="none" clip-path="url(#${cls('landclip')})"/>`);
+    body.push(`<use href="#${cls('land')}" fill="none" stroke="${pal.coast}" stroke-width=".45" stroke-linejoin="round"/>`);
+  } else body.push(`<use href="#${cls('land')}" fill="${pal.land}" stroke="${pal.coast}" stroke-width=".45" stroke-linejoin="round"/>`);
 
   // ---- lakes & rivers -------------------------------------------------------
   if (layers.lakes) {
@@ -512,7 +681,7 @@ async function renderMap(spec, name, opt = {}) {
   const shapeD = (item) => {
     if (item.smooth) {
       const pts = item.coords.map((c) => proj(c)).filter(Boolean);
-      return bezPath(catmullBeziers(pts, 0.5, true), true);
+      return bezPath(catmullBeziers(pts, typeof item.smooth === 'number' ? item.smooth : 0.5, true), true);
     }
     return geoToPath(proj, geoRing(item.coords), 0.1);
   };
@@ -524,7 +693,6 @@ async function renderMap(spec, name, opt = {}) {
 
   // ---- areas ------------------------------------------------------------------
   const areaSwatch = [];
-  if ((spec.areas || []).length) defs.push(`<clipPath id="${cls('landclip')}"><use href="#${cls('land')}"/></clipPath>`);
   (spec.areas || []).forEach((a, i) => {
     const c = color(pal, a.color || a.fill || 'accent', pal.accent);
     const d = shapeD(a);
@@ -535,14 +703,24 @@ async function renderMap(spec, name, opt = {}) {
       defs.push(`<pattern id="${pid}" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(${ang})"><path d="M0 0V3.4" stroke="${c}" stroke-width="${a.hatchWidth ?? 0.8}" opacity="${a.opacity ?? 0.7}"/></pattern>`);
       fill = `fill="url(#${pid})"`;
     } else fill = `fill="${c}" fill-opacity="${a.opacity ?? 0.22}"`;
-    const clip = a.clip === 'none' ? '' : ` clip-path="url(#${cls('landclip')})"`;
-    body.push(`<path d="${d}" ${fill}${clip}/>`);
-    if (a.stroke !== false) {
-      const sc = color(pal, a.stroke || a.color || 'accent', c);
-      const dash = a.dash === false ? '' : ` stroke-dasharray="${a.dash || '3 1.6'}"`;
-      body.push(`<path d="${d}" fill="none" stroke="${sc}" stroke-width="${a.strokeWidth ?? 0.8}" stroke-opacity=".85"${dash}${clip}/>`);
+    const toLand = a.clipToLand ?? (a.clip !== 'none');
+    const clip = toLand ? ` clip-path="url(#${cls('landclip')})"` : '';
+    const edge = a.edge ?? 'line'; // "line" | "band" | "both" | "none"
+    let g = `<path d="${d}" ${fill}/>`;
+    if (edge === 'band' || edge === 'both') {
+      // soft inner band: wide strokes clipped to the inside of the area
+      const aid = cls('area' + i);
+      defs.push(`<clipPath id="${aid}"><path d="${d}"/></clipPath>`);
+      const bw = a.band ?? 7;
+      g += `<g clip-path="url(#${aid})" fill="none" stroke="${c}" stroke-linejoin="round"><path d="${d}" stroke-width="${r2(bw * 2)}" stroke-opacity=".16"/><path d="${d}" stroke-width="${r2(bw)}" stroke-opacity=".22"/><path d="${d}" stroke-width="${r2(bw * 0.4)}" stroke-opacity=".3"/></g>`;
     }
-    areaSwatch[i] = { fill, stroke: a.stroke === false ? null : color(pal, a.stroke || a.color || 'accent', c), dash: a.dash === false ? null : (a.dash || '3 1.6') };
+    if (a.stroke !== false && edge !== 'none' && edge !== 'band') {
+      const sc = color(pal, a.stroke || a.color || 'accent', c);
+      const dash = a.dash === false ? '' : ` stroke-dasharray="${a.dash || (edge === 'both' ? '1.6 1.4' : '3 1.6')}"`;
+      g += `<path d="${d}" fill="none" stroke="${sc}" stroke-width="${a.strokeWidth ?? (edge === 'both' ? 0.5 : 0.8)}" stroke-opacity=".85"${dash}/>`;
+    }
+    body.push(`<g${clip}>${g}</g>`);
+    areaSwatch[i] = { fill, stroke: a.stroke === false || edge === 'none' ? null : color(pal, a.stroke || a.color || 'accent', c), dash: edge === 'band' ? null : a.dash === false ? null : (a.dash || '3 1.6'), band: edge === 'band' || edge === 'both' ? c : null };
   });
 
   // ---- obstacles for label placement ----------------------------------------
@@ -631,8 +809,9 @@ async function renderMap(spec, name, opt = {}) {
   }
   function haloClass(where) {
     const k = cls(where === 'sea' ? 'hs' : where === 'paper' ? 'hp' : 'hl');
-    const c = where === 'sea' ? pal.sea : where === 'paper' ? pal.paper : pal.land;
-    if (!css.has(k)) css.set(k, { k, rule: `paint-order:stroke;stroke:${c};stroke-width:${where === 'sea' ? 2.6 : 2.4}px;stroke-linejoin:round;stroke-opacity:.92` });
+    const c = where === 'sea' ? pal.sea : where === 'paper' ? pal.paper : relief ? pal.haloLand : pal.land;
+    const soft = !!relief; // over shaded relief a full-strength flat halo shows as a patch
+    if (!css.has(k)) css.set(k, { k, rule: `paint-order:stroke;stroke:${c};stroke-width:${where === 'sea' ? 2.6 : soft ? 2.2 : 2.4}px;stroke-linejoin:round;stroke-opacity:${soft ? (where === 'sea' ? 0.75 : 0.62) : 0.92}` });
     return k;
   }
 
