@@ -1110,6 +1110,63 @@
       343
     ]
   },
+  "c07-poem-achilles-tent-cup": {
+    "file": "assets/img/c07-poem-achilles-tent-cup.jpg",
+    "title": "Achilles sits in his tent while Briseis is led away, red-figure cup by the Briseis Painter, c. 485–480 BCE, British Museum E 76",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Briseis_Painter_ARV_406_1_seated_old_man_an_man_-_Briseis_led_away_from_and_back_to_Achilles_(03).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Briseis_Painter_ARV_406_1_seated_old_man_an_man_-_Briseis_led_away_from_and_back_to_Achilles_%2803%29.jpg/3840px-Briseis_Painter_ARV_406_1_seated_old_man_an_man_-_Briseis_led_away_from_and_back_to_Achilles_%2803%29.jpg",
+    "width": 2600,
+    "height": 1934,
+    "note": "",
+    "ref": "File:Briseis Painter ARV 406 1 seated old man an man - Briseis led away from and back to Achilles (03).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4236,
+      3152
+    ]
+  },
+  "c07-poem-hector-astyanax-krater": {
+    "file": "assets/img/c07-poem-hector-astyanax-krater.jpg",
+    "title": "Hector, Andromache and Astyanax, Apulian red-figure column-krater, c. 370–360 BCE, Museo Jatta, Ruvo di Puglia",
+    "author": "Jastrow",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hector_Astyanax_MN_Jatta.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hector_Astyanax_MN_Jatta.jpg",
+    "width": 1700,
+    "height": 1700,
+    "note": "",
+    "ref": "File:Hector Astyanax MN Jatta.jpg",
+    "credit": "own work, from the Iliade exhibition at the Colosseum, September 2006–February 2007",
+    "sourceSize": [
+      1700,
+      1700
+    ]
+  },
+  "c07-poem-thetis-armor-cup": {
+    "file": "assets/img/c07-poem-thetis-armor-cup.jpg",
+    "title": "Hephaestus gives Thetis the new armor of Achilles, red-figure cup by the Foundry Painter, c. 490–480 BCE, Berlin F 2294",
+    "author": "Foundry Painter (name vase)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg",
+    "width": 1806,
+    "height": 1800,
+    "note": "",
+    "ref": "File:Hephaistos Thetis at Kylix by the Foundry Painter Antikensammlung Berlin F2294.jpg",
+    "credit": "User:Bibi Saint-Pol, own work",
+    "sourceSize": [
+      1806,
+      1800
+    ]
+  },
   "c08-bronze-lyre-player": {
     "file": "assets/img/c08-bronze-lyre-player.jpg",
     "title": "Statuette of a lyre player, bronze, Greek, 3rd quarter of the 6th century BCE (Met 08.258.5)",
