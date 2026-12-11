@@ -806,17 +806,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/247916",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT11948.jpg",
-    "width": 1771,
-    "height": 1228,
+    "width": 1535,
+    "height": 1340,
     "note": "",
     "ref": "247916",
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.36a, b)",
     "assessment": "highlight",
     "crop": [
-      0.2,
-      0.38,
-      0.6,
-      0.33
+      0.24,
+      0.36,
+      0.52,
+      0.36
     ]
   },
   "c04-story-priam-ransom": {
