@@ -763,3 +763,165 @@ That leaves 23 usable images. The Commons rate limit meant some licences were co
 
 ### Pointers only (not cited as authority)
 - Wikipedia: Lion Gate, Arkadiko Bridge, Boar's tusk helmet, Combat Agate, Battle of Kadesh, Ramesses II, Shang dynasty, Fu Hao; Structurae (Arkadiko bridge).
+
+---
+
+## Verification log
+
+Independent verifier, 11 Dec 2026. All 82 numbered claims were re-checked, along with the numbers table, all coordinates, the Linear B sample, the seven quotations and the 25 wishlist images. **Claim tally: 38 OK, 15 FIXED, 27 HEDGE, 2 CUT.** Some figures, details and anecdotes inside otherwise-passed claims were also cut; they are listed below.
+
+### Sources opened by the verifier (about 53, plus about 25 Pleiades records and 24 Commons file pages)
+
+**Primary texts**
+- Schliemann, *Mycenae* (Gutenberg #56940, full text).
+- Murray *Iliad* 1924 (archive.org `iliadmurray01homeuoft` djvu text).
+- Perseus Greek *Iliad* and *Odyssey* (grc2 XML).
+- Pausanias, Jones 1918 (Perseus eng2 XML).
+- Ventris & Chadwick, *Documents in Mycenaean Greek* (1956; archive.org scan).
+
+**Excavation and scholarly sources**
+- Dickinson, *Hesperia* 74 (2005) (full PDF).
+- *Archaeology* 52.4 (1999): mask, calder, traill, dema and lapatin pages.
+- Hellenic Ministry of Culture pages: 819 (Greek and English), 13401, 13361, 13321, 13301, and 2573 (description and site pages).
+- Rutter, Lessons 16, 19, 20, 21, 22, 25 and 26.
+- Cambridge "The Decipherment Process" PDF and Cambridge Ventris pages (2).
+- LiBER home page.
+- Skourtanioti et al. 2023 (full text); Lazaridis et al. 2017 (abstract and figures).
+- *Hesperia* 85.4 and 86.4 abstracts.
+- Flouris et al., *PLOS ONE* 2024 (full text); Ancient World Magazine on the Dendra panoply.
+- Beckman, Bryce & Cline 2011 (PDF); Cline & Stannish, *JAEI* 2011 (PDF).
+- Aravantinos & Vasilogamvrou 2012 (PDF); FWF P28023.
+- Blackwell, *AJA* 2014 (abstract).
+- Unicode `UnicodeData.txt`.
+
+**Universities and museums**
+- UC: EurekAlert release of 6 Nov 2017; UC Magazine 2015, 2017 and 2018; UC/ScienceDaily 2016; UC News 2019 and 2022.
+- Getty: exhibition page, 2025 press release, sealstones article.
+
+### Corrections (before → after, source)
+1. **Claim 50 / mask debate.** Before: Dickinson says Calder's claim 'has not been accepted'. After: that phrase refers to Traill's Priam's Treasure suggestions. Dickinson calls the forgery theory 'untenable'. The majority view stands: the mask is genuine Bronze Age work, with an outside chance of 19th-century 'improvement' (Lapatin), which is unproven. Sources: Dickinson 2005; *Archaeology* 1999.
+2. **Claim 6 / cousin marriage.** Before: 'the Mycenaean evidence is one family'. After: the c. 50% figure (of 27 people) is Minoan (Hagios Charalambos, Early–Middle Minoan). But about 30% of 61 other Aegean individuals, Neolithic to Late Bronze Age, also show close-kin parentage, and the authors say it 'seemed common throughout the Aegean'. Mygdalia shows an infant family burial (six children and grandchildren of one couple, plus a probable cousin), not a cousin marriage. Source: Skourtanioti 2023.
+3. **Claim 5.** The 19 individuals were Minoans, Mycenaeans and SW Anatolians, not 19 Mycenaeans (Lazaridis 2017).
+4. **Claim 29 / Treasury of Atreus.** The Ministry's English page gives 14.20 × 13.20 m; its Greek page gives 14.60 × 13.40 m, a 2.40 m door width and a 6.50 × 6 m side chamber. Print 'about 14.5 m across, 13.3 m high'. The Pantheon comparison is cut. The date is 14th–13th century, often c. 1250.
+5. **Claim 13.** Blackwell reconstructs the lions' heads turned *backward*, not outward. The Lion Gate dimensions are cut (the '3.10 × 2.95' figure is a relief size, not the opening).
+6. **Claim 14.** Lionesses/sphinx: cut.
+7. **Claim 78 / Combat Agate.** Length 3.6 cm; 3.4 cm is wrong. Made in Late Minoan I (Getty: 1630–1440 BCE); buried c. 1450. Found near the right arm/wrist.
+8. **Claim 77.** Six ivory combs, not five. The griffin is on carved ivory: UC says a plaque, the Getty a container.
+9. **Claim 66.** ti-ri-po-de = 'two tripods' (dual).
+10. **Claim 70.** Locus Il. 10.260–265 (history to 271). Tusk and boar counts are cut.
+11. **Claim 72.** 'One of the oldest' (not 'the oldest') complete suits of armour in Europe; c. 1400 BCE; about 15 pieces (hedged).
+12. **Claim 36.** Tn 316: the majority reading is consecration to service; human sacrifice is a minority reading (Rutter L26).
+13. **Claim 33.** The ethnic labels of the Pylos women are now sourced: Knidos, Miletus, Kythera, Lemnos?, Chios? (Ventris & Chadwick 1956, pp. 155–156).
+14. **Claim 4.** Cut 'Thebaid' and 'Lyktos'. Mycenae is 'almost certainly' on the list; Nauplion and Kythera are 'generally agreed'; Messenia 'may be' (Cline & Stannish 2011).
+15. **Claim 51.** The same-artist attribution is Vermeule's, reported by Demakopoulou.
+16. **Claim 56.** Circle B was excavated in the early 1950s (from 1952) by Mylonas and Papadimitriou.
+17. **Gla longitude** 23.19 → 23.18 (Pleiades 540789).
+18. **Claim 57.** The 'tells very strongly' quotation is Dickinson's, quoted by Rutter. The mercenary theory is confirmed in Rutter L16.
+
+### Cuts
+- Claims 14 and 74.
+- Lion Gate dimensions; Arkadiko bridge dimensions and 'still in use'.
+- Pantheon comparison.
+- Boar-tusk and boar counts.
+- Kober's cigarette-carton cards.
+- '5½ months' and 'Tsakonas field'.
+- Thebaid and Lyktos.
+- Image #22.
+- The 'heads made separately' wording.
+
+### Residual risks the writer must hedge
+- Mask authenticity: no published scientific test. Recheck for post-2005 work before press.
+- The day-by-day sequence of 28–30 Nov 1876.
+- NM 623 vs NM 624 as Schliemann's 'Agamemnon' (Dickinson's argument).
+- Knossos tablet date.
+- Griffin Warrior date (UC uses both 1500 and 1450).
+- Athens exhibition dates (two Getty statements conflict).
+- The 'Meanwhile elsewhere' dates are unverified.
+- Copyright: Jones (UK/EU), the Ventris broadcast (BBC ©) and the Calder/Traill translation.
+- The 'captives' interpretation of the ethnic women's groups.
+- The kingdom 'of Pylos' area figure is the Getty's.
+
+### Verified coordinates (Pleiades reprPoint, 2 d.p.)
+
+| Place | Lat | Lon |
+|---|---|---|
+| Mycenae, Grave Circle A | 37.73 | 22.76 |
+| Treasury of Atreus | 37.73 | 22.75 |
+| Tiryns | 37.60 | 22.80 |
+| Midea | 37.65 | 22.84 |
+| Dendra | 37.66 | 22.83 |
+| Arkadiko bridge | 37.60 | 22.94 |
+| Palace of Nestor | 37.03 | 21.70 |
+| Iklaina | 37.00 | 21.71 |
+| Pylos/Koryphasion | 36.95 | 21.66 |
+| Thebes | 38.32 | 23.32 |
+| Athens | 37.97 | 23.72 |
+| Iolkos | 39.37 | 22.97 |
+| Dimini, Lamiospito tholos | 39.36 | 22.89 |
+| Lake Copais | 38.45 | 23.07 |
+| Orchomenos | 38.49 | 22.98 |
+| Gla | 38.48 | 23.18 |
+| Ayios Vasileios | 36.98 | 22.48 |
+| Menelaion | 37.07 | 22.45 |
+| Vapheio | 37.02 | 22.47 |
+| Eutresis | 38.27 | 23.21 |
+| Lefkandi | 38.41 | 23.68 |
+| Knossos | 35.30 | 25.16 |
+| Troy | 39.96 | 26.24 |
+| Hattusa (Büyükkale) | 40.02 | 34.62 |
+| Kom el-Hetan (Colossi of Memnon) | 25.72 | 32.61 |
+
+### Safe-to-print summary (final wording)
+
+**Names and origins**
+1. "Mycenaean" is a modern name taken from Mycenae; Homer calls the Greeks Achaeans, Danaans and Argives.
+2. Hittite texts of the 15th–13th centuries BCE mention a western power, Ahhiyawa. Most scholars now think it meant some or all of the Mycenaean world.
+3. An Egyptian list from Amenhotep III's temple (14th century BCE) names Tanaja (mainland Greece) and Keftiu (Crete). It probably includes the earliest written mention of Mycenae.
+4. Ancient DNA shows Mycenaeans and Minoans were closely related. Both had at least three-quarters of their ancestry from the Aegean's first farmers; Mycenaeans also had some ancestry from the north-east (steppe or Armenia). Modern Greeks resemble them.
+5. Marriage between cousins seems to have been unusually common in the Bronze Age Aegean. The clearest case is a Minoan community on Crete, where about half the people tested were children of close relatives.
+
+**Citadels and engineering**
+6. Most of what visitors see at Mycenae was built c. 1350–1200 BCE.
+7. Mycenae's walls run about 900 m round the citadel and are up to 6 m thick (8 m in places). They were built in three phases, from c. 1350 to the late 13th century BCE.
+8. Later Greeks thought only giant Cyclopes could have lifted such stones. Pausanias said a pair of mules could not shift the smallest stone at Tiryns.
+9. The Lion Gate (c. 1250 BCE) is often called the first monumental sculpture in Europe. The animals' heads are missing.
+10. A secret stairway of about 90 steps leads some 18 m down to an underground cistern, fed by a spring 360 m away.
+11. The Palace of Nestor at Pylos had about 105 ground-floor rooms in four buildings, a throne room with a great round hearth, and a bathroom with a clay tub. It had no walls in its last phase.
+12. The Mycenaeans drained Lake Copais with dykes up to 66 m thick. The lake flooded again after the system failed.
+13. Mycenaean roads had stone bridges and culverts, and the Arkadiko bridge still stands.
+
+**Tholos tombs**
+14. Mycenae has nine tholos tombs. The "Treasury of Atreus" was a tomb, built in the 14th or 13th century BCE (often dated c. 1250). Its chamber is about 14.5 m across and 13 m high, in 33 rings of stone. Its inner lintel is estimated at about 120 tonnes.
+
+**Linear B society**
+15. Linear B tablets were unbaked clay. They survive because the fires that destroyed the palaces baked them.
+16. The tablets are accounts: people, land, rations, livestock, metals, textiles and offerings. They contain no stories or poems.
+17. The king was the *wanax* (wa-na-ka). Other titles include the *lawagetas*, the *qasireu* (a local chief, whose title later became *basileus*, "king"), and the *damos* (a landholding community).
+18. Pylos tablets list enslaved or bonded people (do-e-ro, do-e-ra). Some groups of women were named after places in the eastern Aegean such as Miletus, Knidos and probably Lemnos.
+19. The gods in the tablets include Zeus, Hera, Poseidon (the most often named at Pylos), Artemis, and a "Lady of Atana", perhaps Athena.
+
+**The shaft graves and Schliemann**
+20. Schliemann dug at Mycenae from August to early December 1876 under Greek supervision (Panagiotis Stamatakis).
+21. Grave Circle A had six shaft graves (Schliemann found five), dated c. 1600–1500 BCE. They held more than 15 kg of gold, 28 gold and 42 silver vessels, and five gold face masks.
+22. Grave Circle B, excavated by Greek archaeologists in the early 1950s, held 26 graves and an electrum mask.
+23. Schliemann's real telegram to King George I (dated 28 November 1876) said he had found the tombs that tradition, "echoed by Pausanias", gave to Agamemnon and his companions. The famous "I have gazed upon the face of Agamemnon" is not documented.
+24. The "Mask of Agamemnon" (Athens NM 624, Grave V) dates from the 16th century BCE, centuries before any Trojan War. Schliemann never wrote that it was Agamemnon's.
+25. Two scholars argued in 1999 that the mask was faked or altered. Most specialists reject this, and no test has been allowed or published.
+26. Schliemann gave all the finds to Greece, and wrote that nothing was his "except the glory".
+
+**Cracking the code**
+27. Linear B was decoded by Michael Ventris, an architect, in 1952. He built on Alice Kober's proof that the language had changing word endings and on Emmett Bennett's sign list.
+28. In early 1952 Ventris tested place-names: a-mi-ni-so (Amnisos) and ko-no-so (Knossos). On 1 July 1952 he announced on BBC radio that the language was Greek.
+29. John Chadwick joined Ventris; they published in 1953 and *Documents in Mycenaean Greek* followed in 1956. Ventris died in a car accident on 6 September 1956.
+30. In 1953 a Pylos tablet (PY Ta 641) showed ti-ri-po-de ("two tripods") beside a drawing of a tripod and the number 2. It was proof the decipherment worked.
+31. About 6,000 Linear B inscriptions are known, mostly from the 14th–13th centuries BCE. Pylos's archive was found on the first day of Carl Blegen's dig in 1939, and the palace burned c. 1200 BCE.
+
+**Warfare**
+32. Homer's Iliad (10.260–271) describes Odysseus wearing a borrowed helmet covered with boars' tusks, an heirloom. Real ones have been found in Mycenaean tombs.
+33. The Dendra armour (c. 1400 BCE) is one of the oldest complete suits of armour in Europe. In tests, Greek Marines fought in a replica for 11 hours.
+
+**The Griffin Warrior**
+34. In May 2015 a University of Cincinnati team found the unlooted grave of the "Griffin Warrior" near the Palace of Nestor. He was a man aged 30–35, buried c. 1500–1450 BCE. DNA shows he was local.
+35. His grave held more than 3,000 objects, including four gold signet rings with Minoan scenes, more than 50 sealstones, a sword with a gold-covered ivory hilt, a bronze mirror and six ivory combs.
+36. The Pylos Combat Agate, a sealstone only 3.6 cm long with details about half a millimetre wide, took more than a year to clean. It was probably carved on Crete.
+37. Two family tholos tombs (VI and VII) found nearby in 2018 still had flakes of gold leaf. They held Baltic amber, Egyptian amethyst and a gold pendant of the Egyptian goddess Hathor.
