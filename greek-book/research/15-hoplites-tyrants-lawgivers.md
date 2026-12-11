@@ -273,3 +273,183 @@ Format: **claim** — source (URL + locus) — confidence — note.
 | Pylos shield captured | 425 | firm | Thuc 4.38; inscription |
 | Draco's homicide law re-inscribed | 409/8 | firm (inscription) | IG I³ 104 |
 | Gortyn code inscribed | c. 450 | approximate (letter forms) | Gagarin |
+
+---
+
+## 2. Numbers table
+
+| Quantity | Value | Confidence | Source (claim no.) |
+|---|---|---|---|
+| Aspis diameter | c. 80–100 cm, typically c. 90 cm | high | 4–5 |
+| Aspis weight (reconstructions) | 3.2–9 kg; most estimates 6–7 kg | medium | 7 |
+| Bronze facing thickness | c. 0.25–0.5 mm | medium | 5 |
+| Pylos shield (Agora B 262) | oval, preserved width 0.97 m | high | 9–10 |
+| Spartans captured at Sphacteria | 292 of 420 (c. 120 Spartiates) | high | 11 |
+| Corinthian helmet weight | c. 2 kg early; 1–1.5 kg later | medium | 14 |
+| Cleveland helmet 2024.63 | 23.5 × 19.5 × 27 cm | high | 12–13 |
+| Bronze bell cuirass | up to c. 4.5 kg | medium | 17–18 |
+| Linen corslet (reconstruction) | c. 3.5–4 kg | medium | 19–22 |
+| Greaves | 450–1,100 g each; pair c. 1.4–1.6 kg | medium | 23 |
+| Spear | haft c. 2–2.5 m (up to 3 m claimed), c. 1.5 kg; head 20–35 cm | medium | 24–26 |
+| Whole panoply (modern) | c. 13–25 kg (Krentz 13–21; Schwartz 15–30) | medium | 29–30 |
+| Old textbook figure | "70 lb" (≈32 kg) — from a 19th-c. German 72 Pfund misread | high (as error) | 28 |
+| Hoplite class share of citizens | perhaps 15 % or so (van Wees) to a third (others) | low–medium | 33–34 |
+| Chigi olpe height | 26 cm | high | 35 |
+| Phalanx depth | usually 8; Thebans 25 at Delium | high | 44 |
+| Battle deaths (Krentz 1985) | losers c. 14 %, winners c. 5 % | high (as Krentz's figures) | 50–51 |
+| Draco's homicide court | 51 *ephetai* | high | 81 |
+| Solon's classes | 500 / 300 / 200 measures + thetes | high (text) | 89 |
+| Peisistratos' tax | a tenth (Ath. Pol.) or a twentieth (Thuc.) | high (conflict is real) | 97 |
+| Peisistratid rule | 33 years from first coup; 19 in power (Ath. Pol.); tyranny ended 49 years after 561/0 | high (text) | 95, 109 |
+| Families expelled by Cleomenes | 700 | high (text) | 113 |
+| Cleisthenes' tribes / trittyes / Council | 10 / 30 / 500 | high | 114 |
+| Demes | c. 139–140 | `UNVERIFIED` this session | 115 |
+| Known ostracisms | under 20; 9 certain (Kagan 1961) | medium | 120 |
+| Gortyn code | 12 columns; c. 9 m long × 1.72 m high | high | 123 |
+| Gortyn rape fines | 100 staters (free) / 10 / double for a slave | high | 125 |
+| Eupalinos tunnel | 1,036 m; c. 1.8 × 1.8 m; up to c. 180 m below summit | high | 127 |
+| Tunnel meeting error | c. 60 cm vertical at junction; small horizontal offset | medium | 129 |
+| Pipe trench depth | c. 3–3.5 m (north) to 8.5–9 m (south) | medium | 130 |
+| Digging time | c. 8–15 years | low–medium | 132 |
+| Polycrates' fleet | 100 penteconters, 1,000 archers | high (text; Herodotus' figure) | 72 |
+
+---
+
+## 3. Map and diagram data
+
+### 3a. Map points (Pleiades; lat, long to 2 decimals)
+
+| Place | Pleiades ID | Lat | Long | Why on the map |
+|---|---|---|---|---|
+| Athens (Athenae) | 579885 | 37.97 | 23.72 | Cylon, Draco, Solon, Peisistratids, Cleisthenes |
+| Corinth (Corinthus) | 570182 | 37.91 | 22.88 | Cypselus, Periander |
+| Diolkos | 570198 | 37.95 | 22.96 | Ship-haulway across the Isthmus |
+| Sicyon | 570668 | 37.98 | 22.71 | Orthagorids, Cleisthenes of Sicyon |
+| Megara | 570468 | 37.99 | 23.34 | Theagenes (Cylon's father-in-law); Eupalinos' home |
+| Argos | 570106 | 37.63 | 22.72 | Pheidon; Argos panoply |
+| Sparta | 570685 | 37.08 | 22.42 | Tyrtaeus; expelled Hippias |
+| Olympia | 570531 | 37.64 | 21.63 | Helmet dedications; Cylon's Olympic victory |
+| Samos town (Pythagoreion) | 629167850 | 37.69 | 26.94 | Polycrates |
+| Tunnel of Eupalinos | 640889631 | 37.69 | 26.93 | Tunnel |
+| Heraion of Samos | 599641 | 37.67 | 26.89 | Great temple |
+| Miletus | 599799 | 37.53 | 27.28 | Thrasybulus |
+| Paros (island) | 599868 | 37.06 | 25.20 | Archilochus' home |
+| Thasos (town) | 501634 | 40.78 | 24.72 | Archilochus' colony fighting |
+| Gortyn | 589796 | 35.06 | 24.95 | Law code |
+| Katane (Catania) | 462270 | 37.50 | 15.09 | Charondas |
+| Lokroi Epizephyrioi (Centocamere) | 204528069 | 38.21 | 16.24 | Zaleucus |
+| Monte Aguzzo tumulus (Veii area) | 112932917 | 42.06 | 12.41 | Where the Chigi vase was found |
+| Pylos (Koryphasion) | 570640 | 36.95 | 21.66 | Pylos shield |
+| Sphacteria | 570686 | 36.93 | 21.67 | Spartan surrender 425 |
+| Marathon | 580021 | 38.15 | 23.97 | Peisistratos landed 546 |
+| Pallene | 580051 | 38.02 | 23.85 | Battle of Pallene 546 |
+| Paiania (Hypenerthen) | 580046 | 37.96 | 23.86 | Phye's deme |
+| Eleusis | 579920 | 38.04 | 23.54 | Attica's western edge |
+| Sardis | 550867 | 38.49 | 28.04 | Lydia; "tyrannos" word origin, early coins |
+| Naucratis | 727169 | 30.90 | 30.59 | Optional: Greeks in Egypt (Meanwhile) |
+
+### 3b. Hoplite cutaway — two periods, do not mix
+
+**Hoplite c. 650 BCE (the Chigi-vase generation)**
+- Helmet: early Corinthian (raised from one sheet of bronze, nose-guard, cheek-pieces, no separate ear openings; holes along edges for a lining); tall crest on a stilt-like holder. Alternative for the late 8th c.: Argos "Kegelhelm" (conical, crest holder). Weight c. 1.5–2 kg.
+- Body: bronze bell cuirass (front and back plates, flared at the waist like a bell), like Argos — worn over a tunic. Up to c. 4.5 kg.
+- Legs: bronze greaves, sprung on (no straps), shaped to the calf.
+- Shield: aspis c. 90 cm, deeply dished, wooden core, bronze rim (some fully faced); left forearm through the central armband (*porpax*), left hand gripping the cord/handle near the rim (*antilabe*). Bold blazon (Chigi: gorgon, bird, lion, bull).
+- Weapons: on the Chigi vase, TWO spears each, with throwing loops (ankyle) — at least one probably thrown. No sword visible there, though swords exist.
+- Formation hint: Chigi shows lines in step with a piper (aulos player).
+
+**Hoplite c. 480 BCE (Marathon/Thermopylae generation)**
+- Helmet: later Corinthian (more shaped, lighter, 1–1.5 kg) or the open-faced Chalcidian/Attic types; crests lower or transverse for officers.
+- Body: tube-and-yoke corslet (linen and/or leather, sometimes with scales) with shoulder-yoke tied down at front and flaps (*pteruges*) at the hips. Rich men might still wear bronze ("muscle" cuirass).
+- Legs: greaves (fewer thigh/arm guards than in the 6th c.).
+- Shield: same aspis, ~90 cm.
+- Weapons: single thrusting spear c. 2–2.5 m with leaf-shaped iron head and bronze butt-spike (*sauroter*); short straight sword (*xiphos*) or curved chopper (*kopis*) on a baldric.
+- Total load c. 15–25 kg, NOT 30+.
+- Caution: the Argos panoply is a single, rich, early find; avoid showing every hoplite in bronze from head to toe.
+
+### 3c. Phalanx diagram
+- Rows (files) eight deep, normally (Thuc 5.68.3); front about one metre per man (shield c. 90 cm) — `UNVERIFIED` exact spacing; modern estimates c. 0.9–1.8 m per man depending on "close" or "open" order.
+- Each man's shield covers his own left side and part of the right side of the man to his left; so each man leans toward his right-hand neighbour's shield. Result: the whole line drifts to the right (Thuc 5.71). Show arrows.
+- Right wing = place of honour (generals, best troops, Spartans at Plataea/Mantinea).
+- Light-armed troops (Tyrtaeus fr. 11) on the flanks or behind; show a few stone-throwers.
+- Two views: (a) revisionist — looser order, spear duels, men moving in and out; (b) orthodox — tight pushing (*othismos*), rear ranks shoving. Label it "Historians still argue which picture is right".
+
+### 3d. Eupalinos tunnel plan and section
+- Plan: north entrance (near spring side) and south entrance (city side), 1,036 m apart along the line; south branch nearly straight; north branch with a deliberate bend (zigzag) in its last part before the junction; junction roughly in the middle-north (show ~2/3 from the south entrance per Apostol — `UNVERIFIED` exact proportion; check Apostol fig. 3 or Kienast plan).
+- Section: mountain profile, peak c. 225 m asl (`UNVERIFIED`; Tokmakidis gives 180 m above the tunnel at c. 55.8 m asl, so summit c. 235 m), level tunnel c. 1.8 × 1.8 m at c. 55–56 m asl, pipe trench below sloping from c. 3 m deep (north) to c. 8.5–9 m deep (south), with vertical shafts linking trench to tunnel; feeder aqueduct (c. 850 m) from the spring to the north entrance; city conduit beyond the south entrance.
+- Inset: cross-section of the tunnel (1.8 m square) with the trench and clay pipe (c. 25 cm diameter; `UNVERIFIED`).
+
+---
+
+## 4. Popular errors
+
+1. **"Hoplites were named after the *hoplon* shield."** The shield was the *aspis*; *hopla* means gear/weapons. (Claims 1–3.)
+2. **"A hoplite carried 70 lb (32 kg) of armour."** A 19th-century figure; modern estimates c. 15–25 kg. (28–30.)
+3. **"Draco punished everything with death."** The surviving law (IG I³ 104) prescribes exile for unintentional homicide; "written in blood" is a joke by Demades told by Plutarch centuries later. (79–82.)
+4. **"A tyrant was a cruel dictator."** Originally a neutral loan word for a one-man ruler without hereditary title; many tyrants were popular builders. (59–62.)
+5. **"Harmodius and Aristogeiton freed Athens."** They killed Hipparchus, the younger brother; Hippias ruled four more years, harsher, until Sparta expelled him. Thucydides says this explicitly. (104–108.)
+6. **"Hipparchus was the tyrant."** Thucydides: Hippias was the eldest and ruler. (104.)
+7. **"Pheidon of Argos invented coins."** Chronologically impossible on any dating. (76, 137.)
+8. **"The tunnel was 1,100 ft long."** Godley's old footnote; it's 1,036 m ≈ 3,400 ft. (135.)
+9. **"Phye was six foot four."** That's the Perseus modernized text; Godley's printed text says "three fingers short of four cubits". (96.)
+10. **"Solon wrote 'Draconian' laws on blood" / "Draco wrote a constitution."** The Draconian constitution in Ath. Pol. 4 is generally considered a later invention. (84.)
+11. **"'Come back with your shield or on it' is in Tyrtaeus."** It is a later anecdote (Plutarch, *Sayings of Spartan Women*) — `UNVERIFIED` locus; belongs to Chapter 16 if used. (58.)
+12. **"The hoplite revolution created democracy."** Aristotle links heavy infantry to broader constitutions, but the timeline (hoplites c. 700–650, democracy 508) and evidence are disputed. (53–55.)
+13. **"Peisistratos had Homer written down."** Late tradition only (Cicero; [Plato] says Hipparchus brought the poems to the Panathenaia). Hedge. (103.)
+
+---
+
+## 5. Striking details (for captions and boxes)
+
+- **Swinites, Assites and Porkites**: Cleisthenes of Sicyon renamed the Dorian tribes after pigs and donkeys; his own was "People-rulers" (Hdt 5.68). (69.)
+- **Hippocleides "cares nought for that!"** — danced on his head on a table and lost a bride (Hdt 6.129). (70.)
+- **Polycrates' ring**: thrown into the sea, found in a fish (Hdt 3.40–43). (73.)
+- **Phye**: a tall woman dressed as Athena rode a chariot into Athens to bring Peisistratos back (Hdt 1.60). (96.)
+- **The Chigi painter's slip**: on one figure group the painter drew nine shields but ten heads; elsewhere four shields and ten legs (D'Acunto). (39.)
+- **The Tax-free Farm**: Peisistratos met a farmer on Hymettus who said a tenth went to Peisistratos — and freed him from tax (Ath. Pol. 16.6). (98.)
+- **Disarming trick**: Peisistratos held an assembly, spoke softly so the crowd moved close, while his men locked up their weapons (Ath. Pol. 15.4). (99.)
+- **Pylos shield**: bronze letters punched on it — "The Athenians from the Lacedaimonians at Pylos"; found in a well in 1936. (9–10.)
+- **The tunnel teams met in the dark**, 1 km of rock, missing by less than a metre. (129.)
+- **The Pythion altar**: Thucydides (6.54) quotes the faded inscription of the younger Peisistratos' altar; the stone survives (IG I³ 948). (101.)
+- **Cleisthenes was archon under the tyrants** in 525/4 — the archon list proves the Alcmaeonids cooperated with Hippias before becoming his enemies. (102.)
+- **Thrasybulus' silent advice**: he walked through a cornfield cutting off the tallest ears (Hdt 5.92ζ). (66.)
+- **Linen armour test**: Aldrete's team made glued-linen corslets and shot arrows at them. (21.)
+- **Draco's "salad or fruit"**: Plutarch says even stealing vegetables meant death — the later legend. (82.)
+- **Miltiades' helmet**: a real helmet with the name of the Marathon general scratched on it, found at Olympia. (16.)
+
+---
+
+## 6. Quotable passages (verbatim from printed public-domain or soon-PD scans)
+
+**Copyright warning:** Edmonds' *Elegy and Iambus* (Loeb 1931) is still in copyright in the USA until 1 January 2027 (published 1931 + 95 years) and in the UK/EU until 1 January 2029 (Edmonds died 1958). Today (December 2026) it is **not yet** PD in the USA. If the book goes to print in 2027 or later, US PD is fine; for UK/EU distribution wait until 2029 or commission a fresh translation. Kenyon (d. 1952), Godley (d. 1925), Crawley (d. 1893), Perrin (d. 1920), Ellis (19th c.) are PD everywhere.
+
+**Q1. Tyrtaeus fr. 10 (Edmonds 1931, vol. I, pp. 69–71; = West fr. 10), quoted by Lycurgus, *Against Leocrates* 107):**
+> For 'tis a fair thing for a good man to fall and die fighting in the van for his native land … Abide then, O young men, shoulder to shoulder and fight; begin not foul flight nor yet be afraid, but make the heart in your breasts both great and stout, and never shrink when you fight the foe.
+
+(Scan OCR reads "mm sooth" for "in sooth" and "lyke manner" for "like manner" in later lines; verify against page image before printing. The passage continues with the dead old man "with his privities all bloody in his hands" — see section 9.)
+
+**Q2. Tyrtaeus fr. 11 (Edmonds 1931, vol. I, pp. 71–75; = West fr. 11):**
+> So let each man bite his lip and abide firm-set astride upon the ground, covering with the belly of his broad buckler thighs and legs below and breast and shoulders above; let him brandish the massy spear in his right hand, let him wave the dire crest upon his head … and setting foot beside foot, resting shield against shield, crest beside crest, helm beside helm, fight his man breast to breast with sword or long spear in hand. And ye also, ye light-armed, crouch ye on either hand beneath the shield and fling you great hurlstones and throw against them your smooth javelins, in your place beside the men of heavier armament.
+
+(OCR corrected: "flmg" → "fling", "agaist" → "against".) Useful: proves light-armed troops fought alongside hoplites in the 7th century.
+
+**Q3. Archilochus fr. 6 Edmonds (= 5 West), Edmonds 1931 vol. II, p. 101:**
+> The shield I left because I must, poor blameless armament! beside a bush, gives joy now to some Saian, but myself I have saved. What care I for that shield? It shall go with a curse. I'll get me another e'en as good.
+
+**Q4. Solon, quoted in Ath. Pol. 12.1, Kenyon 1895 (2nd ed.), p. 19:**
+> I gave to the mass of the people such rank as befitted their need, / I took not away their honour, and I granted naught to their greed; / While those who were rich in power, who in wealth were glorious and great, / I bethought me that naught should befall them unworthy their splendour and state; / So I stood with my shield outstretched, and both were safe in its sight. / And I would not that either should triumph, when the triumph was not with right.
+
+**Q5. Solon, Ath. Pol. 12.4, Kenyon 1895, pp. 20–21 (the Seisachtheia poem):**
+> … O mighty mother of the Olympian gods, / Dark Earth, thou best canst witness, from whose breast / I swept the pillars broad-cast planted there, / And made thee free, who hadst been slave of yore. / And many a man whom fraud or law had sold / Far from his god-built land, an outcast slave, / I brought again to Athens; yea, and some, / Exiles from home through debt's oppressive load, / Speaking no more the dear Athenian tongue, / But wandering far and wide, I brought again; / And those that here in vilest slavery / Crouched 'neath a master's frown, I set them free. … Therefore I showed my might on every side, / Turning at bay like wolf among the hounds.
+
+(Kenyon's footnote: the "pillars" were stones "set up on mortgaged lands, to record the fact of the encumbrance". Do NOT use the Gutenberg revised text, which differs.)
+
+**Q6. Plutarch, *Solon* 17, Perrin (Loeb 1914), vol. I** — see claim 82 for the exact wording (Demades: Draco's laws were written "not with ink, but blood").
+
+**Q7. Thucydides 5.71.1, Crawley (1874):** the drift to the right — see claim 45 for wording.
+
+**Q8. Herodotus 1.60, Godley (Loeb 1920), vol. I** — Phye, "three fingers short of four cubits" — see claim 96.
+
+**Q9. Herodotus 6.129, Godley vol. III:** "Hippocleides cares nought for that!" — claim 70.
+
+**Q10. Herodotus 5.78, Godley vol. III:** after the Athenians were freed of tyrants, "it is not in one way only but everywhere that equality is a good thing" (paraphrase; exact Godley wording `UNVERIFIED` this session — check the scan p. 87 before printing). Good spread-ending line.

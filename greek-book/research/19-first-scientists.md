@@ -457,7 +457,7 @@ Copyright notes: **Burnet**, *Early Greek Philosophy*, 3rd ed., London: A. & C. 
 
 1. **Thales, Herodotus 1.74** (Macaulay 1890): "…as they still carried on the war with equally balanced fortune, in the sixth year a battle took place in which it happened, when the fight had begun, that suddenly the day became night. And this change of the day Thales the Milesian had foretold to the Ionians laying down as a limit this very year in which the change took place." (Macaulay's footnote number removed.)
 2. **Thales on water, Aristotle *Met.* 983b** (Taylor 1907) — see claim 7 for the full text in the dossier above.
-3. **Anaximander B1** (Burnet 1920, p. 52, translating Theophrastus via Simplicius): "And into that from which things take their rise they pass away once more, 'as is meet; for they make reparation and satisfaction to one another for their injustice according to the ordering of time,' as he says in these somewhat poetical terms." — and our literal version (claim 21).
+3. **Anaximander B1** (Burnet 1920, p. 52, translating Theophrastus via Simplicius): "And into that from which things take their rise they pass away once more, 'as is meet; for they make reparation and satisfaction to one another for their injustice according to the ordering of time,' as he says in these somewhat poetical terms." — and our literal version (claim 22).
 4. **Xenophanes B15** (Burnet 1920): "Yes, and if oxen and horses or lions had hands, and could paint with their hands, and produce works of art as men do, horses would paint the forms of the gods like horses, and oxen like oxen, and make their bodies in the image of their several kinds."
 5. **Xenophanes B16** (Burnet 1920): "The Ethiopians make their gods black and snub-nosed; the Thracians say theirs have blue eyes and red hair."
 6. **Xenophanes B34** (Burnet 1920): "There never was nor will be a man who has certain knowledge about the gods and about all the things I speak of. Even if he should chance to say the complete truth, yet he himself knows not that it is so. But all may have their fancy."
@@ -478,3 +478,163 @@ Copyright notes: **Burnet**, *Early Greek Philosophy*, 3rd ed., London: A. & C. 
 21. **Empedocles B6** (Burnet 1920, p. 205): "Hear first the four roots of all things: shining Zeus, life-bringing Hera, Aidoneus and Nestis whose tear-drops are a well-spring to mortals."
 22. **Heraclitus' book** (Hicks 1925, DL 9.6): "This book he deposited in the temple of Artemis and, according to some, he deliberately made it the more obscure in order that none but adepts should approach it, and lest familiarity should breed contempt." (checked against the Hicks 1925 scan text)
 
+
+## 7. Image wishlist
+
+**General warning — portraits.** No authentic likeness of any Presocratic exists. Every "bust" is either a Roman-period idealised type, a head identified by a later inscription, or a Renaissance/modern invention. Every caption for a face must say so (e.g. "a Roman idea of what Pythagoras looked like, made centuries after his death").
+
+All Commons file pages below were opened this session (raw wikitext, licence template read). "Attribution" = the author string to credit. Re-check before licensing; do not rely on the Commons licence for the underlying object where a museum claims rights (Italy: Codice dei beni culturali requires permission/fees for commercial reproduction of state cultural property — flag for all Italian-museum and Italian-site photos, marked **IT**).
+
+| # | Commons file title / record | Shows | Licence / attribution | Restrictions & notes |
+|---|---|---|---|---|
+| 1 | File:Miletus - Ancient Greek theatre 01.jpg | Hellenistic–Roman theatre of Miletus | GFDL + CC BY-SA 3.0/2.5/2.0/1.0; Bernard Gagnon, 2014 | Theatre is c. 300–133 BCE and later (Pleiades 265498964) — not 6th-c. Miletus; caption accordingly |
+| 2 | File:Market Gate of Miletus-Pergamon Museum.jpg | Roman Market Gate (c. 100 CE) rebuilt in Berlin | CC BY-SA 4.0; Yair Haklai, 2019 | Roman; shows Miletus' later wealth |
+| 3 | File:Miletus Harbour Monument in 2007 4544.jpg | Lion Harbour monument area, Miletus | CC BY-SA 4.0; Dosseman, 2007 | Harbour monuments 1st c. BCE/CE |
+| 4 | File:Temple of Apollo, Didyma 01.jpg | Temple of Apollo at Didyma (Hellenistic rebuild of the shrine Persia burnt in 494) | GFDL + CC BY-SA 3.0…; Bernard Gagnon, 2014 | Link to Hdt. 6.19 |
+| 5 | File:Ionia, birthplace of Greek philosophy.png | map of Ionian cities | CC BY 3.0; Pelagios Project, 2017 | Good base; check spellings |
+| 6 | File:YBC-7289-OBV-REV.jpg | YBC 7289, obverse and reverse | CC0; photo A. Urcia, Yale Peabody Museum (YPM BC 021354) | Best choice; Yale releases open-access images |
+| 7 | File:Ybc7289-bw.jpg | YBC 7289 with clear contrast | GFDL / CC BY-SA 3.0 / CC BY 2.5; Bill Casselman | Alternative |
+| 8 | File:Plimpton 322.jpg | Plimpton 322 | tagged PD-Art-100-1923; photo author unknown, copied from Casselman's UBC page | **Risky**: a photo of a 3-D object; request an image from Columbia RBML instead |
+| 9 | File:Babylonian Map of the World, 700-500 BC.jpg | Babylonian World Map (British Museum) | CC0; Gary Todd, 2017 | Shows Mesopotamian world-picture for comparison with Anaximander's map; BM object number to check (BM 92687) |
+| 10 | File:Weltkarte hekataios.gif | modern reconstruction of the "Milesian" world map | tagged PD-Art; unknown author, from a website | **Risky** (modern drawing, not PD-Art); better to commission our own reconstruction. Alternatives: File:Hecataeus world map.svg (licence not checked) |
+| 11 | File:Thales of Miletus. Line engraving. Wellcome V0005773.jpg | imaginary portrait of Thales | CC BY 4.0; Wellcome Collection | Invented likeness — say so |
+| 12 | File:Mene rhombea, Middle Eocene, Monte Bolca, Verona, Italy - Houston Museum of Natural Science - DSC01966.JPG | fossil fish in limestone | CC0; Daderot, 2012 | For Xenophanes' fossils: "the kind of thing he saw" — not from Syracuse; Bolca is Eocene |
+| 13 | File:Xenophanes in Thomas Stanley History of Philosophy.jpg | 1655 engraved "Xenophanes" | PD-Art; unknown engraver | Invented |
+| 14 | File:Horloge solaire de Méton.jpg | site of Meton's gnomon in Athens (5th c. BCE) | CC0; Wisi eu, 2019 | For gnomon/sundial; better: a photo of a real Greek sundial (not found yet) |
+| 15 | File:Bust of Pythagoras at the Capitoline Museum.jpg | Capitoline "Pythagoras" herm | CC BY-SA 4.0; Cmick25, 2025 | **IT**; Roman copy of an idealised type; **not a portrait** |
+| 16 | File:Kapitolinischer Pythagoras adjusted.jpg | same herm, frontal | tagged GFDL / PD-Art / PD-1923 (confused tags); orig. uploader Galilea | Licence tags inconsistent — prefer #15 |
+| 17 | File:Samos - Münzkabinett, Berlin - 5471353.jpg | Roman coin of Samos (Valerian, 253–260 CE), reverse with seated Pythagoras? | PD-old-100-expired; Staatliche Museen zu Berlin 2353492 | Check reverse type in SMB record before captioning as Pythagoras |
+| 18 | File:Tunnel of Eupalinos.jpg | Eupalinos' tunnel, Samos (Polycrates' era) | CC BY-SA 2.0 (Flickr) | Context for Samos under Polycrates (Ch 15) |
+| 19 | File:Capo Colonna - Colonna.jpg | last standing column of the temple of Hera Lacinia, Croton | GFDL + CC BY-SA 4.0…; Benjamin Smith, 2026 | **IT** |
+| 20 | File:Tavole Palatine (Metaponto).jpg | Temple of Hera ("Tavole Palatine"), Metapontum | CC BY-SA 2.0; Carole Mage (Flickr), 2019 | **IT**; Pythagoras died at Metapontum |
+| 21 | File:Gaffurio Pythagoras.png | 1492 woodcut: Pythagoras with bells, glasses, monochord, pipes (Gaffurio, *Theorica musicae*) | PD-old-100; Gallica bpt6k58171q | Shows the false hammer/bell legend — caption as "Renaissance version of a late legend" |
+| 22 | File:Monochord2.jpg | a demonstration monochord | CC BY-SA 2.5; Heinz Schmitz, 2006 | Diagram reference |
+| 23 | File:Tetractys.svg | tetractys | PD-self; Jossifresco, 2006 | Easier to redraw |
+| 24 | File:Chinese pythagoras.jpg | *Zhoubi suanjing* diagram (proof by rearrangement) | PD-old | Date of the figure disputed — caption carefully |
+| 25 | File:Bronnikov gimnpifagoreizev.jpg | F. Bronnikov, *Hymn of the Pythagoreans to the Rising Sun*, 1869 | PD-Art; Bronnikov | 19th-c. romantic image — label as such |
+| 26 | File:Ephesus, a column of the Temple of Artemis.jpg | the single re-erected column of the Artemision | GFDL + CC BY 3.0; Dguendel, 2004 | Where Heraclitus left his book (story) |
+| 27 | File:Column drum from the temple of Artemis at Ephesus (British Museum).jpg | sculpted drum of the 4th-c. temple | CC BY-SA 4.0; Yair Haklai, 2009 | 4th-c. rebuild, not Heraclitus' temple |
+| 28 | File:Heraclitus in the form of Michelangelo, detail from Raphael's The School of Athens (1510–1511), fresco in the Stanza della Segnatura, Vatican.jpg | Raphael's "Heraclitus" (modelled on Michelangelo) | PD-old-70; Raphael | Vatican images: check Vatican Museums' terms for commercial use |
+| 29 | File:"The School of Athens" by Raffaello Sanzio da Urbino.jpg | whole fresco (Pythagoras with a slate/tablet bottom left, traditional identification) | PD-Art-two-auto | Identifications of figures are traditional, not Raphael's labels |
+| 30 | File:Johannes Moreelse - Heraclitus - Google Art Project.jpg | the "weeping philosopher", c. 1630 | PD-Art; Johannes Moreelse | Late motif |
+| 31 | File:Velia - Porta Rosa.jpg | Porta Rosa, Elea/Velia (4th c. BCE arch) | CC BY-SA 4.0; Ol le, 2016 | **IT**; later than Parmenides |
+| 32 | File:Busto di Parmenide.jpg | inscribed herm "Parmenides" from Velia (1st c. CE) | CC BY-SA 4.0; Sergio Spolti, 2016 | **IT**; Roman-period, inscribed — not a portrait |
+| 33 | File:Zeno of Elea Tibaldi or Carducci Escorial.jpg | Zeno showing the doors of Truth and Falsehood, Escorial, 1588–95 | PD-Art | Renaissance invention |
+| 34 | File:Tempio della Concordia AG.jpg | Temple of "Concordia", Akragas (c. 440–430 BCE) | CC BY-SA 4.0; Badadaba, 2023 | **IT**; Empedocles' city |
+| 35 | File:Empedocles. Line engraving, 1580. Wellcome V0001766.jpg | imaginary Empedocles | CC BY 4.0; Wellcome Collection | Invented |
+| 36 | File:Empedokles fragment Physika I 262–300.jpg | Strasbourg papyrus P. Strasb. gr. inv. 1665–1666 | tagged PD-old (ancient text; "2D copy of a scan") | Photograph rights may belong to the Bibliothèque nationale et universitaire de Strasbourg — **ask BNU** |
+| 37 | File:Anaximander and the Origins of Greek Cosmology (1960) frontispiece.jpg | frontispiece photo in Kahn 1960 (likely the Roman relief of Anaximander) | tagged PD-scan (Internet Archive) | **Risky**: 1960 book photo; check renewal and identify the object (relief in Rome, Museo Nazionale Romano?) — UNVERIFIED |
+| 38 | Museum record: red-figure cup, Rome, Villa Giulia inv. 3591 (from Falerii), mid-5th c. BCE | hero running ahead of a tortoise (possible Zeno reference) | no Commons file found | **IT**; request from Museo Nazionale Etrusco di Villa Giulia — high-value find |
+| 39 | Museum record: Yale YPM BC 021354 | YBC 7289 | Yale open access | see #6 |
+| 40 | NASA map: https://eclipse.gsfc.nasa.gov/5MCSEmap/-0599--0500/-584-05-28.gif | path of the 585 BCE eclipse | NASA (US government work; "Eclipse Predictions by Fred Espenak, NASA's GSFC" credit requested) | Redraw path over our map, credit Espenak |
+
+## 8. Connections
+
+### 8A. Within the book
+- **Ch 9 (Hesiod, Chaos to Olympus):** Hesiod's *Theogony* tells how the world came to be through gods born from Chaos; the Milesians ask the same question but answer with stuff and processes. Heraclitus names Hesiod as a man of much learning but no understanding (B40); Xenophanes attacks Homer and Hesiod for immoral gods (B11). Aristotle (*Met.* 983b27–984a2) compares Thales' water with the old poets who made Ocean and Tethys the parents of creation — a link the book can show explicitly.
+- **Ch 10:** Xenophanes' fossils (A33) as the first reasoning from fossils.
+- **Ch 14 (colonies):** Miletus' Black Sea colonies; Elea (Phocaean, c. 540), Croton (Achaean, 710 per Pleiades), Metapontum, Akragas, Abdera — the philosophers lived in a colonial world.
+- **Ch 15 (tyrants):** Polycrates of Samos — Pythagoras' departure.
+- **Ch 21 (Ionian Revolt):** fall of Miletus 494.
+- **Ch 32:** atomists and Empedocles; the four elements.
+- **Ch 34, 39–40:** Socrates/Plato/Aristotle inherit Parmenides and the Pythagoreans; Hellenistic science (Euclid's I.47; Aristarchus and the moving earth, after Philolaus).
+- **Egypt and Babylon** (wherever covered): gnomon and twelve hours (Hdt. 2.109), Babylonian mathematics (YBC 7289, Plimpton 322), Egyptian geometry tradition.
+
+### 8B. EPIC links (only where real)
+- Achilles in Zeno's paradox is Homer's "swift-footed" Achilles (*podas ōkus*): the joke depends on the *Iliad*. Real link.
+- Xenophanes B11 attacks Homer and Hesiod by name; Heraclitus B42 wants Homer flogged. Real links.
+- The "Ocean" encircling the earth in the Milesian map comes from Homer's Shield of Achilles (*Iliad* 18.607–608: Ocean round the rim) — the image is real; any direct influence on Anaximander is a modern suggestion.
+- Do **not** link Thales' water to the Odyssey's sea, etc., without source.
+
+### 8C. Words
+- **cosmos** (κόσμος): "order, ornament" (cf. cosmetics); first securely used of the world-order in Heraclitus B30 (Clement's text: "this cosmos, the same for all"); late tradition credits Pythagoras with the usage (DL 8.48 — not checked).
+- **philosophy** (φιλοσοφία): the story that Pythagoras coined *philosophos* ("I am not wise, only a lover of wisdom") comes from Heraclides of Pontus (4th c. BCE) via Cicero *Tusc.* 5.8–9 and DL 1.12 (Hicks scan checked for DL) — **late**; label as story.
+- **mathematics** (μάθημα, "what is learnt"): the *mathēmatikoi* were "the learners"; Aristotle's τὰ μαθήματα in *Met.* 985b24 (Greek checked) — "the mathematical sciences".
+- **theory** (θεωρία): "watching, seeing a spectacle" (theatre has the same root); the Heraclides story compares life to a festival where the best people come only to watch (DL 8.8, Cicero) — late.
+- **harmony** (ἁρμονία): carpenter's "fitting-together, joint", then musical "tuning" (Heraclitus B51).
+- **apeiron**: "without limit/boundary"; gives no modern word but is the ancestor of "the infinite" debate.
+- **paradox** (παρά + δόξα, "against opinion") — Zeno's arguments are the type case.
+
+### 8D. "Meanwhile, elsewhere" (c. 600–450 BCE)
+- **India — the Buddha:** traditionally c. 560–480 BCE, "but many scholars now hold that he must have died around 405 BCE" (SEP *Buddha*, Siderits, rev. 2023; quote checked; SEP gives "fl. circa 450 BCE") — so the Buddha is probably a younger contemporary of Parmenides and Empedocles, not of Thales. **high** for SEP's statement.
+- **India — Mahavira** (Jain teacher, traditionally d. 527 BCE; modern dates later): **UNVERIFIED** (SEP Jainism page did not load).
+- **India — the early Upanishads** (Brihadaranyaka, Chandogya, usually put c. 7th–6th c. BCE): **UNVERIFIED** this session.
+- **China — Confucius:** trad. 551–479 BCE (SEP *Confucius*, quote checked; birth date from the Gongyang commentary) — **high** for traditional date.
+- **China — Laozi:** Chinese sources put him in the 6th c. BCE, "according to some modern scholars, however, Laozi is entirely legendary"; the *Laozi* text reached a stable form by the mid-3rd c. BCE (SEP *Laozi*) — **high** for SEP's statement.
+- **Persia — Zoroaster:** dates disputed by many centuries (c. 1500–1000 BCE vs 6th c. BCE); **UNVERIFIED** this session (Encyclopaedia Iranica page did not load). Relevant because Persia conquered Ionia (546) and Heraclitus' Ephesus was Persian.
+- **Judah — the exilic prophets:** Babylonian exile 597/587–539 BCE; "Second Isaiah" (Isa. 40–55) c. 540 — standard dates, **UNVERIFIED** this session. Note: Babylon, Miletus' trading partner, is the same city.
+- **"The Axial Age":** term from Karl Jaspers, *Vom Ursprung und Ziel der Geschichte* (1949) — the book and date confirmed in SEP *Karl Jaspers*; the label (c. 800–200 BCE, simultaneous breakthroughs in China, India, Iran, Israel, Greece) is **debated** — critics say it lumps unrelated developments and rests on old dates (e.g. the Buddha's). Present as a question ("coincidence or connection?"), not as fact.
+
+## 9. Sensitive topics
+
+1. **Religion vs natural explanation.** Do not stage "reason defeats myth". The Milesians kept the divine (Thales' "full of gods", Anaximenes' gods from air, Anaximander's apeiron "immortal and indestructible"); Xenophanes criticised *human-shaped* gods in favour of "one god"; Pythagoras founded a religious community; Empedocles claimed to be a god. Phrase: "they looked for explanations inside nature, and often called nature itself divine."
+2. **Credit to Babylon and Egypt — without exaggeration.** Babylonian mathematics and astronomy were far ahead in calculation (√2 to 6 decimal places c. 1800 BCE; centuries of eclipse records). Greek novelty lies in general argument, proof and rival theories in public. Avoid both "Greek miracle" and "Greeks stole everything". Egyptian influence is stated by Herodotus and late biographers; concrete Egyptian mathematical debts are harder to show (Heath/Peet).
+3. **Women.** Except for the Pythagorean women (Theano, the 17 names in Iamblichus), women are absent from the record. Say so plainly; do not invent female philosophers, and note that the "letters of Theano" are later. Also mention Plato's Thracian servant-girl as the voice of common sense in the well story — a woman, enslaved, and anonymous.
+4. **Slavery.** Heraclitus B53 (war makes some slaves, some free) — treat as his observation of his world, not endorsement or critique by the book.
+5. **Ethnicity of Thales** ("Phoenician" in Hdt. 1.170): present neutrally; it is a family-origin note, not a claim about "race" (Macaulay's "Phenician race" is Victorian wording — paraphrase rather than quote).
+6. **Mocking the ancients.** Avoid "they were wrong, silly"; show what they got right in method.
+7. **Burning of the Pythagoreans** (c. 450) — violence against a political-religious group; avoid lurid "massacre" detail beyond the sources.
+
+## 10. Open questions and UNVERIFIED items
+
+1. Pliny's "90 colonies" of Miletus (NH 5.112) — not opened.
+2. Agathemerus on Anaximander's map; Herodotus 4.36 on round maps — not opened.
+3. Plutarch's text of Anaximenes B1 (breath experiment; *De primo frigido* 947f) — taken via Burnet only.
+4. Couprie 2004/2011 on the eclipse and the rings — cited via IEP; books not opened.
+5. Location of the Miletus statue base with ΑΝ]ΑΞΙΜΑΝΔΡΟ (Miletus museum? Istanbul?) — UNVERIFIED.
+6. Monochord on Pythagoras' deathbed (DL 8.12?) — UNVERIFIED.
+7. "Ho skoteinos" loci (*De mundo* 396b20, Strabo 14.1.25) and Aristotle *Rhet.* 1407b on punctuating B1 — UNVERIFIED.
+8. *Panta rhei* in Simplicius *in Phys.* 1313 — UNVERIFIED.
+9. Line counts: Parmenides (c. 155?), Xenophanes (c. 120?), Empedocles (c. 450 + papyrus); Heraclitus word count — must be counted from DK.
+10. Strasbourg papyrus: purchase year (1904?) and line count (c. 74?) — UNVERIFIED.
+11. Hippolytus *Refutatio* manuscript tradition (Athos discovery 1842) — UNVERIFIED.
+12. Empedocles B6 and B100 ancient reporters; Parmenides B2/B3/B14–15 reporters — not opened.
+13. Theodorus' irrationals (*Theaetetus* 147d) — Greek not checked.
+14. Polybius 2.39 on burning of Pythagorean meeting-houses — not opened.
+15. Meanwhile box: Mahavira, Upanishads, Zoroaster, exilic prophets — no source opened (Britannica blocked by Cloudflare; Iranica failed).
+16. Jaspers' coinage "Achsenzeit" — book confirmed, term not seen in SEP text.
+17. Which coin type in SMB 2353492 (Samos, Valerian) — is Pythagoras on the reverse?
+18. The object in Kahn 1960's frontispiece (Anaximander relief?).
+19. Battle site for the 585 eclipse — unknown; any modern "Halys battle" claim is a guess.
+20. **Scholarly disagreements to flag in text:** whether Thales predicted anything (Neugebauer vs Panchenko/Couprie); where B1's quotation begins (Diels vs Burnet vs Kahn); how much mathematics to give early Pythagoreans (Burkert/Huffman minimal; Zhmud more); flux in Heraclitus (Barnes vs Graham/Kahn); strict monism in Parmenides (SEP §3); one poem or two for Empedocles (Strasbourg).
+
+## 11. Bibliography — sources actually opened this session
+
+**Ancient texts (Greek, from PerseusDL canonical-greekLit and OpenGreekAndLatin First1KGreek, via raw.githubusercontent.com):**
+1. Herodotus, *Histories* (Hude/Perseus Greek) — 1.74–75, 1.170, 2.109, 5.28, 6.18–21.
+2. Aristotle, *Metaphysics* A (Ross Greek, Perseus) — 983b, 985b–986a.
+3. Aristotle, *De Caelo* — 294a, 295b.
+4. Aristotle, *De Anima* — 405a, 411a.
+5. Aristotle, *Physics* — 239b.
+6. Aristotle, *Politics* — 1259a.
+7. Plato, *Theaetetus* 174a; *Cratylus* 402a; *Republic* 600a–b (Burnet OCT, Perseus).
+8. Diogenes Laertius, *Lives* (Long/Perseus Greek) — 1.12–13, 1.22–27, 2.1–2, 8.19, 8.24, 8.36, 8.42–43, 9.1–6.
+9. Simplicius, *In Aristotelis Physicorum* (Diels, CAG IX–X, First1KGreek) — 23–25, 1013–1015.
+10. Hippolytus, *Refutatio omnium haeresium* (First1KGreek) — 1.6–7, 1.14, 9.9–10.
+11. Clement of Alexandria, *Stromateis* (Stählin, First1KGreek) — 1.64–65, 5.104, 5.109, 7.22.
+12. Eusebius, *Praeparatio Evangelica* (First1KGreek) — 15.20.2 (Heraclitus B12).
+13. Strabo, *Geography* 1.1.11 (Perseus Greek).
+
+**Translations (public domain, scans/transcriptions):**
+14. J. Burnet, *Early Greek Philosophy*, 3rd ed., 1920 — Wikisource proofread transcription of the djvu scan, pp. 38–201, 205, 306–331.
+15. G. C. Macaulay, *The History of Herodotus*, 1890 — Project Gutenberg #2707, #2456.
+16. A. E. Taylor, *Aristotle on His Predecessors* (Met. A), 1907 — archive.org aristotlemetaphy00arisuoft.
+17. B. Jowett, *Dialogues of Plato* (Theaetetus, Cratylus) — Gutenberg.
+18. W. Ellis (trans.), Aristotle *Politics* — Gutenberg.
+19. R. D. Hicks, Diogenes Laertius, Loeb 1925, 2 vols — archive.org livesofeminentph01diog, 02diog.
+20. T. L. Heath, *The Thirteen Books of Euclid's Elements*, 2nd ed. 1925 — transcription (I.47, I.5, I.15, I.26 notes).
+
+**Reference works and studies:**
+21. SEP: *Pythagoras* (Huffman, rev. 2024); *Pythagoreanism* (Huffman); *Philolaus* (Huffman); *Heraclitus* (Graham, rev. 2023); *Parmenides* (Palmer, rev. 2025); *Zeno of Elea* (Palmer); *Zeno's Paradoxes* (Huggett); *Empedocles* (Kingsley & Parry, rev. 2024); *Xenophanes* (Lesher); *Presocratic Philosophy*; *Buddha* (Siderits); *Confucius*; *Laozi*; *Karl Jaspers*.
+22. IEP: *Anaximander* (Couprie); *Thales*; *Anaximenes*; *Xenophanes*.
+23. Wikisource author pages for Burnet, Ross, Taylor (life dates).
+24. NASA GSFC eclipse site: SEcat5 catalogue −0599 to −0500; 5MCSE map −584-05-28; SEhistory page.
+25. Kerkenes Eclipse project page (quoting Neugebauer 1975).
+26. ISAW (NYU) *Before Pythagoras* exhibition pages for YBC 7289 and Plimpton 322.
+27. Yale News 2016 article on YBC 7289; Yale Peabody record YPM BC 021354.
+28. B. Casselman (UBC) pages on YBC 7289 and Plimpton 322.
+29. BEA = *Biographical Encyclopedia of Astronomers* (Springer, 2007), entry "Thales of Miletus" (text opened this session).
+30. Pleiades gazetteer JSON records (15 places, IDs in §3A).
+31. Wikimedia Commons file pages (40 rows in §7, raw wikitext opened for each listed file except #38–40).
+
+**Cited at second hand only (not opened):** KRS; Graham 2010; Laks–Most 2016; Barnes 1982; Burkert 1972; Huffman 1993/2014; Kahn 1960/1979; Couprie 2011; Panchenko 1994; Mosshammer 1981; Stephenson & Fatoohi 1997; Worthen 1997; Neugebauer 1975; Fowler & Robson 1998; Robson 2001; Martin & Primavesi 1999; Marcovich 1967; Zhmud 2012; Grünbaum 1967.
