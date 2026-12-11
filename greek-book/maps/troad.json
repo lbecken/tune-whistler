@@ -1,0 +1,159 @@
+{
+  "title": "The Troad: Troy, Beşik Bay and the mouth of the Dardanelles",
+  "description": "The north-west corner of Anatolia with the mound of Hisarlik (Troy), Beşik Bay, the island of Tenedos (Bozcaada), Mount Ida, and the Dardanelles strait with Çanakkale and Gallipoli (Gelibolu). An arrow shows the current running out of the strait. Coordinates from the verified Chapter 4 dossier (Pleiades, Nominatim). Modern coastline; the bay north of Troy has silted up since the Bronze Age.",
+  "size": [
+    109,
+    102
+  ],
+  "bbox": [
+    25.92,
+    39.6,
+    26.9,
+    40.46
+  ],
+  "fit": "contain",
+  "accent": "#A9772A",
+  "layers": {
+    "relief": true
+  },
+  "cartouche": {
+    "title": "The Troad",
+    "subtitle": "modern coastline",
+    "position": "top-left"
+  },
+  "legend": {
+    "position": [
+      72,
+      50
+    ],
+    "title": null,
+    "width": 34,
+    "items": [
+      {
+        "symbol": "ring",
+        "text": "Ancient site"
+      },
+      {
+        "symbol": "dot",
+        "text": "Modern town"
+      },
+      {
+        "route": 0
+      }
+    ]
+  },
+  "scalebar": {
+    "position": "bottom-left",
+    "miles": true
+  },
+  "routes": [
+    {
+      "points": [
+        [
+          26.64,
+          40.36
+        ],
+        {
+          "via": [
+            26.53,
+            40.265
+          ]
+        },
+        [
+          26.44,
+          40.2
+        ]
+      ],
+      "color": "blue",
+      "style": "solid",
+      "arrows": "end",
+      "legend": "Current out of the strait",
+      "atSea": true
+    }
+  ],
+  "labels": [
+    {
+      "text": "AEGEAN\nSEA",
+      "kind": "sea",
+      "lon": 26.0,
+      "lat": 40.05
+    },
+    {
+      "text": "THE TROAD",
+      "kind": "region",
+      "lon": 26.5,
+      "lat": 39.88
+    },
+    {
+      "text": "Dardanelles",
+      "kind": "sea",
+      "lon": 26.29,
+      "lat": 40.07,
+      "path": [
+        [
+          26.17,
+          40.015
+        ],
+        [
+          26.375,
+          40.15
+        ]
+      ],
+      "size": 7.2
+    },
+    {
+      "text": "Troy",
+      "sub": "Hisarlik",
+      "kind": "capital",
+      "lon": 26.24,
+      "lat": 39.96,
+      "pos": "SE"
+    },
+    {
+      "text": "Ancient bay,\nnow silted plain",
+      "kind": "note",
+      "lon": 26.3,
+      "lat": 39.985,
+      "pos": "E",
+      "dx": 0.0,
+      "dy": 1.0
+    },
+    {
+      "text": "Beşik Bay",
+      "kind": "site",
+      "lon": 26.15,
+      "lat": 39.82,
+      "pos": "E"
+    },
+    {
+      "text": "Tenedos",
+      "sub": "Bozcaada",
+      "kind": "island",
+      "lon": 26.05,
+      "lat": 39.83
+    },
+    {
+      "text": "Çanakkale",
+      "kind": "town",
+      "lon": 26.41,
+      "lat": 40.15,
+      "pos": "SE"
+    },
+    {
+      "text": "Gallipoli",
+      "sub": "Gelibolu",
+      "kind": "town",
+      "lon": 26.67,
+      "lat": 40.41,
+      "pos": "E"
+    },
+    {
+      "text": "Mount Ida",
+      "sub": "Kaz Dağı",
+      "kind": "mountain",
+      "lon": 26.83,
+      "lat": 39.7,
+      "pos": "N"
+    }
+  ]
+}

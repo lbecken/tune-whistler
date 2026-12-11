@@ -698,23 +698,151 @@
       4000
     ]
   },
-  "c04-war-oxhide-ingot": {
-    "file": "assets/img/c04-war-oxhide-ingot.jpg",
-    "title": "Copper oxhide ingot from the Uluburun wreck, c. 1300 BCE, Bodrum Museum",
-    "author": "Zunkir",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Uluburun_copper_ingot_oxhide_shaped.jpg",
+  "c04-city-troy2-ramp": {
+    "file": "assets/img/c04-city-troy2-ramp.jpg",
+    "title": "Troy II: the paved ramp to the southwest gate, from the west, 1991",
+    "author": "Mark Landon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Troy_II_southwest_gate_and_ramp_from_W_(1991).jpg",
     "origin": "commons",
-    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Uluburun_copper_ingot_oxhide_shaped.jpg/3840px-Uluburun_copper_ingot_oxhide_shaped.jpg",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Troy_II_southwest_gate_and_ramp_from_W_%281991%29.jpg/3840px-Troy_II_southwest_gate_and_ramp_from_W_%281991%29.jpg",
     "width": 2600,
-    "height": 1483,
+    "height": 1770,
     "note": "",
-    "ref": "File:Uluburun copper ingot oxhide shaped.jpg",
+    "ref": "File:Troy II southwest gate and ramp from W (1991).jpg",
     "credit": "Own work",
     "sourceSize": [
-      5564,
-      3173
+      4548,
+      3096
+    ]
+  },
+  "c04-city-troy6-east-gate": {
+    "file": "assets/img/c04-city-troy6-east-gate.jpg",
+    "title": "Troy VI: the citadel wall at the east gate (VI S), from the south, 1991",
+    "author": "Mark Landon",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Troy_VI_east_gate_(VI_S)_from_S_(1991).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Troy_VI_east_gate_%28VI_S%29_from_S_%281991%29.jpg/3840px-Troy_VI_east_gate_%28VI_S%29_from_S_%281991%29.jpg",
+    "width": 2600,
+    "height": 1713,
+    "note": "",
+    "ref": "File:Troy VI east gate (VI S) from S (1991).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4643,
+      3059
+    ]
+  },
+  "c04-story-achilles-ajax-game": {
+    "file": "assets/img/c04-story-achilles-ajax-game.jpg",
+    "title": "Achilles and Ajax playing a game, red-figure hydria attributed to the Berlin Painter, c. 490 BCE (Met 65.11.12)",
+    "author": "Attributed to the Berlin Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/255193",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP260689.jpg",
+    "width": 2600,
+    "height": 2555,
+    "note": "",
+    "ref": "255193",
+    "credit": "The Metropolitan Museum of Art, Purchase, Mr. and Mrs. Arnold Whitridge Gift, 1965 (65.11.12)"
+  },
+  "c04-story-calvert": {
+    "file": "assets/img/c04-story-calvert.jpg",
+    "title": "Frank Calvert, detail of a family photograph, 1866",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Frank_Calvert_1866.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Frank_Calvert_1866.jpg",
+    "width": 496,
+    "height": 831,
+    "note": "",
+    "ref": "File:Frank Calvert 1866.jpg",
+    "credit": "Allen, S. (1998). A Personal Sacrifice in the Interest of Science: Calvert, Schliemann, and the Troy Treasures. The Classical World, 91(5), 345-354. doi:10.2307/4352103",
+    "sourceSize": [
+      496,
+      831
+    ]
+  },
+  "c04-story-helen-amphora": {
+    "file": "assets/img/c04-story-helen-amphora.jpg",
+    "title": "Menelaus takes back Helen, black-figure neck-amphora, Group E, Athens, c. 540 BCE (Met 56.171.18)",
+    "author": "Attributed to Group E",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/254876",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/GR1058.jpg",
+    "width": 2054,
+    "height": 2600,
+    "note": "",
+    "ref": "254876",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1956 (56.171.18)"
+  },
+  "c04-story-paris-pyxis": {
+    "file": "assets/img/c04-story-paris-pyxis.jpg",
+    "title": "Judgment of Paris, white-ground pyxis attributed to the Penthesilea Painter, Athens, c. 465–460 BCE (Met 07.286.36a, b)",
+    "author": "Attributed to the Penthesilea Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247916",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT11948.jpg",
+    "width": 2061,
+    "height": 2600,
+    "note": "",
+    "ref": "247916",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.36a, b)",
+    "assessment": "highlight"
+  },
+  "c04-story-priam-ransom": {
+    "file": "assets/img/c04-story-priam-ransom.jpg",
+    "title": "Priam comes to Achilles' hut to ransom Hector's body, red-figure kylix by the Briseis Painter, c. 480 BCE (British Museum E75)",
+    "author": "Briseis Painter",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hektor_ransom_BM_E75.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Hektor_ransom_BM_E75.jpg",
+    "width": 2070,
+    "height": 2050,
+    "note": "",
+    "ref": "File:Hektor ransom BM E75.jpg",
+    "credit": "Marie-Lan Nguyen (2006)",
+    "sourceSize": [
+      2070,
+      2050
+    ]
+  },
+  "c04-story-sophia": {
+    "file": "assets/img/c04-story-sophia.jpg",
+    "title": "Sophia Schliemann wearing gold jewelry from 'Priam's Treasure', c. 1873",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Sophia_Schliemann_wearing_gold_jewelry.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Sophia_Schliemann_wearing_gold_jewelry.jpg",
+    "width": 634,
+    "height": 891,
+    "note": "",
+    "ref": "File:Sophia Schliemann wearing gold jewelry.jpg",
+    "credit": "https://the-past.com/review/museum/on-show-exhibitions-from-around-the-world-in-2022-and-2023/",
+    "crop": [
+      0.205,
+      0.135,
+      0.58,
+      0.7
+    ],
+    "sourceSize": [
+      1093,
+      1273
     ]
   },
   "c04-war-tiepolo-horse": {

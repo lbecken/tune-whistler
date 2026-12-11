@@ -1,0 +1,169 @@
+{
+ "title": "The Hittite world and the Aegean, c. 1300–1200 BCE",
+ "size": [
+  190,
+  123
+ ],
+ "bbox": [
+  21.5,
+  34.6,
+  35.4,
+  41.9
+ ],
+ "fit": "cover",
+ "accent": "#A9772A",
+ "layers": {
+  "relief": true
+ },
+ "labels": [
+  {
+   "text": "AEGEAN\nSEA",
+   "kind": "sea",
+   "lon": 25.0,
+   "lat": 38.6,
+   "size": 8.5
+  },
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 28.2,
+   "lat": 35.25,
+   "size": 8.5
+  },
+  {
+   "text": "HATTI",
+   "kind": "region",
+   "lon": 33.6,
+   "lat": 39.2,
+   "size": 9
+  },
+  {
+   "text": "AHHIYAWA?",
+   "kind": "region",
+   "lon": 24.0,
+   "lat": 37.05,
+   "size": 8.5,
+   "color": "#A9772A"
+  },
+  {
+   "text": "SEHA\nRIVER LAND",
+   "kind": "region",
+   "lon": 28.4,
+   "lat": 38.75,
+   "size": 7
+  },
+  {
+   "text": "MIRA",
+   "kind": "region",
+   "lon": 29.1,
+   "lat": 37.85,
+   "size": 7
+  },
+  {
+   "text": "CRETE",
+   "kind": "island",
+   "lon": 24.9,
+   "lat": 35.25
+  },
+  {
+   "text": "CYPRUS",
+   "kind": "island",
+   "lon": 33.2,
+   "lat": 35.1
+  },
+  {
+   "text": "Lesbos",
+   "kind": "island",
+   "lon": 26.28,
+   "lat": 39.21,
+   "sub": "Lazpa"
+  },
+  {
+   "text": "Hattusa",
+   "kind": "capital",
+   "lon": 34.62,
+   "lat": 40.02,
+   "sub": "Hittite capital",
+   "pos": "S"
+  },
+  {
+   "text": "Troy",
+   "kind": "major",
+   "lon": 26.24,
+   "lat": 39.96,
+   "sub": "Wilusa?",
+   "pos": "E"
+  },
+  {
+   "text": "Miletus",
+   "kind": "city",
+   "lon": 27.28,
+   "lat": 37.53,
+   "sub": "Millawanda",
+   "pos": "SW"
+  },
+  {
+   "text": "Ephesus",
+   "kind": "city",
+   "lon": 27.35,
+   "lat": 37.94,
+   "sub": "Apasa",
+   "pos": "W"
+  },
+  {
+   "text": "Mycenae",
+   "kind": "major",
+   "lon": 22.75,
+   "lat": 37.73,
+   "sub": "Ahhiyawa’s capital?",
+   "pos": "S"
+  },
+  {
+   "text": "Thebes",
+   "kind": "city",
+   "lon": 23.32,
+   "lat": 38.32,
+   "pos": "E"
+  },
+  {
+   "text": "Uluburun wreck",
+   "kind": "site",
+   "lon": 29.69,
+   "lat": 36.13,
+   "symbol": "ship",
+   "color": "#9E2A22",
+   "sub": "sank c. 1300 BCE",
+   "pos": "S"
+  }
+ ],
+ "legend": {
+  "position": "top-left",
+  "title": "Key",
+  "width": 52,
+  "items": [
+   {
+    "symbol": "star",
+    "text": "Hittite capital"
+   },
+   {
+    "symbol": "dot",
+    "text": "City"
+   },
+   {
+    "symbol": "ship",
+    "text": "Shipwreck"
+   }
+  ],
+  "note": "Hittite names in italics. Matches probable, not proven; regions approximate. Modern coastline."
+ },
+ "scalebar": {
+  "position": "bottom-left",
+  "km": 200,
+  "miles": true
+ },
+ "cartouche": {
+  "title": "Hittites and Achaeans",
+  "subtitle": "c. 1300–1200 BCE",
+  "position": "top-right"
+ }
+}
