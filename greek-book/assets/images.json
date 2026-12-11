@@ -37,6 +37,77 @@
       2304
     ]
   },
+  "c01-pre-cycladic-figure": {
+    "file": "assets/img/c01-pre-cycladic-figure.jpg",
+    "title": "Marble female figure, Early Cycladic II, 2700–2500 BCE (Met 34.11.3)",
+    "author": "Cycladic, Early Cycladic II",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253423",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP278357.jpg",
+    "width": 996,
+    "height": 2600,
+    "note": "",
+    "ref": "253423",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1934 (34.11.3)",
+    "crop": [
+      0.27,
+      0.06,
+      0.46,
+      0.9
+    ]
+  },
+  "c01-pre-frying-pan-ship": {
+    "file": "assets/img/c01-pre-frying-pan-ship.jpg",
+    "title": "Clay \"frying pan\" with a longboat, from Chalandriani, Syros; NAM Athens 4974",
+    "author": "Phso2",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cycladic_%22frying_pan%22_with_ship.JPG",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Cycladic_%22frying_pan%22_with_ship.JPG",
+    "width": 1139,
+    "height": 1452,
+    "note": "",
+    "ref": "File:Cycladic \"frying pan\" with ship.JPG",
+    "credit": "Own work",
+    "crop": [
+      0.06,
+      0.06,
+      0.88,
+      0.84
+    ],
+    "sourceSize": [
+      1294,
+      1728
+    ]
+  },
+  "c01-pre-obsidian-cores": {
+    "file": "assets/img/c01-pre-obsidian-cores.jpg",
+    "title": "Obsidian cores from Nychia, Milos Mining Museum",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Obsidian_from_Nychia,_Milos_Mining_Museum,_153025.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Obsidian_from_Nychia%2C_Milos_Mining_Museum%2C_153025.jpg/3840px-Obsidian_from_Nychia%2C_Milos_Mining_Museum%2C_153025.jpg",
+    "width": 2304,
+    "height": 1894,
+    "note": "",
+    "ref": "File:Obsidian from Nychia, Milos Mining Museum, 153025.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.13,
+      0.22,
+      0.6,
+      0.74
+    ],
+    "sourceSize": [
+      3947,
+      2631
+    ]
+  },
   "c02-art-bull-leaping-fresco": {
     "file": "assets/img/c02-art-bull-leaping-fresco.jpg",
     "title": "The Bull-Leaping Fresco from Knossos, c. 1450–1400 BCE, Heraklion Archaeological Museum",
@@ -223,6 +294,102 @@
     "sourceSize": [
       4557,
       3394
+    ]
+  },
+  "c02-thera-akrotiri-bed-cast": {
+    "file": "assets/img/c02-thera-akrotiri-bed-cast.jpg",
+    "title": "Plaster cast of a bed in the ash, Akrotiri, Santorini",
+    "author": "Ad Meskens You are free to use this picture for any purpose as long as you credit its author, Ad Meskens. Example: © Ad Meskens / Wikimedia Commons If you use this work outside of the Wikimedia proje…",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Akrotiri_Archeological_Excavation_09.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Akrotiri_Archeological_Excavation_09.jpg/3840px-Akrotiri_Archeological_Excavation_09.jpg",
+    "width": 2600,
+    "height": 1452,
+    "note": "",
+    "ref": "File:Akrotiri Archeological Excavation 09.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.03,
+      0.27,
+      0.94,
+      0.7
+    ],
+    "sourceSize": [
+      5184,
+      3888
+    ]
+  },
+  "c02-thera-boxing-boys": {
+    "file": "assets/img/c02-thera-boxing-boys.jpg",
+    "title": "Boxing Boys wall painting, Akrotiri (Building Beta, Room 1), National Archaeological Museum, Athens",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wall_painting_of_boxing_boys_and_anthelopes_from_Akrotiri_(room_B_1)_%E2%80%93_Athen_NAM_-_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Wall_painting_of_boxing_boys_and_anthelopes_from_Akrotiri_%28room_B_1%29_%E2%80%93_Athen_NAM_-_01.jpg/1920px-Wall_painting_of_boxing_boys_and_anthelopes_from_Akrotiri_%28room_B_1%29_%E2%80%93_Athen_NAM_-_01.jpg",
+    "width": 960,
+    "height": 1670,
+    "note": "",
+    "ref": "File:Wall painting of boxing boys and anthelopes from Akrotiri (room B 1) – Athen NAM - 01.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.27,
+      0.21,
+      0.5,
+      0.6
+    ],
+    "sourceSize": [
+      3648,
+      5290
+    ]
+  },
+  "c02-thera-caldera-panorama": {
+    "file": "assets/img/c02-thera-caldera-panorama.jpg",
+    "title": "The caldera of Santorini (Thera), seen from the crater rim above Athinios",
+    "author": "Norbert Nagel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Santorini_panoramic_from_the_crater_rim_above_Athinios_port_-_02.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Santorini_panoramic_from_the_crater_rim_above_Athinios_port_-_02.jpg/3840px-Santorini_panoramic_from_the_crater_rim_above_Athinios_port_-_02.jpg",
+    "width": 3840,
+    "height": 1391,
+    "note": "",
+    "ref": "File:Santorini panoramic from the crater rim above Athinios port - 02.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "max": 5200,
+    "sourceSize": [
+      11780,
+      4268
+    ]
+  },
+  "c02-thera-spring-fresco": {
+    "file": "assets/img/c02-thera-spring-fresco.jpg",
+    "title": "Spring Fresco (lilies and swallows), Akrotiri, National Archaeological Museum, Athens",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wall_painting_of_spring_landscape_from_Akrotiri_(shrine_D_2)_%E2%80%93_Athen_NAM_-_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Wall_painting_of_spring_landscape_from_Akrotiri_%28shrine_D_2%29_%E2%80%93_Athen_NAM_-_01.jpg/3840px-Wall_painting_of_spring_landscape_from_Akrotiri_%28shrine_D_2%29_%E2%80%93_Athen_NAM_-_01.jpg",
+    "width": 2600,
+    "height": 1624,
+    "note": "",
+    "ref": "File:Wall painting of spring landscape from Akrotiri (shrine D 2) – Athen NAM - 01.jpg",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0.02,
+      1,
+      0.76
+    ],
+    "sourceSize": [
+      4342,
+      3567
     ]
   },
   "c03-atreus-dome": {
