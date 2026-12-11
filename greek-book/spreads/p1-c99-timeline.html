@@ -1,0 +1,202 @@
+<section class="spread ptl" data-part="1" data-title="The Age of Heroes at a Glance" data-runfoot="Part I · The Age of Heroes at a Glance" data-from="-3300" data-to="-1050" data-dates="Part I, c. 3300–1050 BCE">
+
+  <style>
+    /* scoped to this spread: the Part I closing timeline */
+    .ptl > .ev, .ptl > .bar, .ptl > .tick, .ptl > .band, .ptl > .lane, .ptl > .dot, .ptl > .brk, .ptl > .lnk, .ptl > .note, .ptl > .lead, .ptl > .scl, .ptl > .brkt { position: absolute; z-index: 3; }
+    .ptl .xref { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .ptl .xref::before { content: "\2192\2009"; }
+    .ptl .fwd { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .ptl .fwd::before { content: "\2192\2009"; }
+
+    /* event cards: the pole is the card's own border */
+    .ptl .ev { box-sizing: border-box; display: flex; flex-direction: column; gap: .9mm;
+      padding: 0 0 0 1.9mm; border-left: .3mm solid var(--accent);
+      font: 400 8pt/10.2pt var(--f-serif); color: var(--ink); }
+    .ptl .ev.r { border-left: 0; border-right: .3mm solid var(--accent); padding: 0 1.9mm 0 0; text-align: right; align-items: flex-end; }
+    .ptl .ev time { display: block; font: 700 7.2pt/1 var(--f-sans); letter-spacing: .03em; color: var(--accent); }
+    .ptl .ev p { margin: 0; }
+    .ptl .ev .thumb { display: block; width: 100%; height: var(--h); object-fit: cover; object-position: var(--pos, 50% 50%); margin-bottom: .6mm; }
+    .ptl .ev .thumb.cut { object-fit: contain; object-position: 100% 50%; filter: drop-shadow(.3mm .5mm .8mm rgba(30,26,23,.3)); }
+    .ptl .ev .it { display: flex; flex-direction: column; gap: .5mm; }
+    .ptl .ev.grp { gap: 1.6mm; }
+    .ptl .ev .trad { border-top: .25mm dashed var(--rule); padding-top: 1.3mm; font-style: italic; color: var(--ink-soft); }
+    .ptl .ev .trad time { color: var(--ink-soft); font-style: normal; text-transform: uppercase; letter-spacing: .12em; }
+    .ptl .ev .fn { font: italic 400 7pt/8.6pt var(--f-sans); color: var(--ink-soft); }
+    .ptl .ev.up::after, .ptl .ev.lo::after { content: ""; position: absolute; width: 1.9mm; height: 1.9mm; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); left: -1.1mm; }
+    .ptl .ev.up::after { bottom: -1mm; }
+    .ptl .ev.up.r::after { left: auto; right: -1.1mm; }
+    .ptl .ev.lo { justify-content: flex-start; border-color: var(--ink-soft); }
+    .ptl .ev.lo.r { border-color: var(--ink-soft); }
+    .ptl .ev.lo::after { top: -1mm; background: var(--ink-soft); }
+    .ptl .ev.lo.r::after { left: auto; right: -1.1mm; }
+    .ptl .ev.lo time { color: var(--ink); }
+    .ptl .dot { width: 1.9mm; height: 1.9mm; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); transform: translate(-50%, -50%); }
+    .ptl .dot.lo { background: var(--ink-soft); }
+    .ptl .dot.trad { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--ink-soft); }
+
+    /* the axis */
+    .ptl .bar { background: var(--black-glaze); }
+    .ptl .bar.go { background: var(--accent); }
+    .ptl .lnk { border-top: .35mm dashed var(--ink-soft); }
+    .ptl .tick { font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .03em; transform: translateX(-50%); white-space: nowrap; }
+    .ptl .tick.go { transform: none; }
+    .ptl .brk { width: 2.2mm; }
+    .ptl .scl { font: italic 400 7pt/1 var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+    .ptl .brkt { border: .3mm solid var(--ink-soft); border-top: 0; height: 1.4mm; }
+    .ptl .brkt.up { border-color: var(--accent); border-top: .3mm solid var(--accent); border-bottom: 0; }
+
+    /* chapter bands */
+    .ptl .band { box-sizing: border-box; padding: 0 1.6mm; display: flex; align-items: center; gap: 1.4mm;
+      font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
+    .ptl .band .xref { color: var(--paper); opacity: .9; font-weight: 600; }
+    .ptl .band.c1 { background: #7A7F4A; } .ptl .band.c2 { background: var(--aegean); }
+    .ptl .band.c3 { background: #9A6B1F; } .ptl .band.c5 { background: #8E2F2A; }
+
+    /* lane labels, lead-in, notes */
+    .ptl .lane { font: 700 7pt/8.6pt var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+    .ptl .lane.lo { color: var(--ink-soft); }
+    .ptl .lead { box-sizing: border-box; text-align: left; background: var(--paper-deep); padding: 2.2mm 2.4mm 2.4mm; display: flex; flex-direction: column; gap: 1mm;
+      font: 400 8pt/10.2pt var(--f-serif); }
+    .ptl .lead .label { margin-bottom: .6mm; }
+    .ptl .lead time { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); }
+    .ptl .note { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink); }
+    .ptl .note h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; }
+    .ptl .note.hand p { font: italic 400 9pt/12pt var(--f-serif); }
+    .ptl .note.hand p b { font-style: normal; color: var(--accent); }
+  </style>
+
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Part I · The Age of Heroes</div>
+    <h1>The Age of Heroes at a Glance</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end; font-size: 11.5pt; line-height: 15pt">More than 2,000 years of the Aegean Bronze Age, from the first bronze to the burning of the palaces, on one line. Above it, <b>the Aegean</b>; below it, what Egypt, Babylon and the Hittites were doing at the same time.</p>
+
+  <div class="lane" style="left: 12mm; top: 128.5mm; width: 25mm">In the<br>Aegean ▲</div>
+  <div class="lane lo" style="left: 12mm; top: 153.5mm; width: 34mm">▼ Meanwhile,<br>elsewhere</div>
+  <div class="ev up r" style="left: 12mm; width: 29mm; top: 60mm; height: 88mm; padding-right: 0">
+    <div class="lead">
+      <span class="label">Before</span>
+      <time>c. 7000–6500 BCE</time>
+      <p><b>Farming reaches Greece:</b> sheep, goats, wheat and barley, brought by newcomers from Anatolia and the Near East. <span class="xref" data-chapter="1">Chapter 1</span></p>
+    </div>
+  </div>
+  <div class="lnk" style="left: 12mm; width: 31mm; top: 147.83mm"></div>
+  <div class="bar" style="left: 46mm; width: 52mm; top: 145.5mm; height: 5mm"></div>
+  <div class="bar" style="left: 101mm; width: 100mm; top: 145.5mm; height: 5mm"></div>
+  <div class="bar" style="left: 231mm; width: 50mm; top: 145.5mm; height: 5mm"></div>
+  <div class="bar" style="left: 284mm; width: 100mm; top: 145.5mm; height: 5mm"></div>
+  <div class="lnk" style="left: 201mm; width: 30mm; top: 147.83mm"></div>
+  <div class="bar go" style="left: 384mm; width: 30mm; top: 145.5mm; height: 5mm"></div>
+  <svg class="brk" style="position: absolute; z-index: 3; left: 414mm; top: 144mm; width: 6mm; height: 8mm" viewBox="0 0 6 8"><path d="M0 0 L6 4 L0 8 Z" fill="var(--accent)"/></svg>
+  <div class="tick go" style="left: 389mm; top: 146.75mm">To Part II</div>
+  <svg class="brk" style="position: absolute; z-index: 4; left: 42.9mm; top: 144.3mm; width: 3.2mm; height: 7.4mm" viewBox="0 0 3.2 7.4"><path d="M0.6 7.4 L1.4 0 M1.8 7.4 L2.6 0" stroke="var(--ink-soft)" stroke-width=".35" fill="none"/></svg>
+  <svg class="brk" style="position: absolute; z-index: 4; left: 97.9mm; top: 144.3mm; width: 3.2mm; height: 7.4mm" viewBox="0 0 3.2 7.4"><path d="M0.6 7.4 L1.4 0 M1.8 7.4 L2.6 0" stroke="var(--ink-soft)" stroke-width=".35" fill="none"/></svg>
+  <svg class="brk" style="position: absolute; z-index: 4; left: 280.9mm; top: 144.3mm; width: 3.2mm; height: 7.4mm" viewBox="0 0 3.2 7.4"><path d="M0.6 7.4 L1.4 0 M1.8 7.4 L2.6 0" stroke="var(--ink-soft)" stroke-width=".35" fill="none"/></svg>
+  <div class="tick" style="left: 47.4mm; transform: none; top: 146.75mm">3300 BCE</div>
+  <div class="tick" style="left: 78mm; top: 146.75mm">2500</div>
+  <div class="tick" style="left: 96.8mm; transform: translateX(-100%); top: 146.75mm">2000</div>
+  <div class="tick" style="left: 121mm; top: 146.75mm">1900</div>
+  <div class="tick" style="left: 141mm; top: 146.75mm">1800</div>
+  <div class="tick" style="left: 161mm; top: 146.75mm">1700</div>
+  <div class="tick" style="left: 181mm; top: 146.75mm">1600</div>
+  <div class="tick" style="left: 232.4mm; transform: none; top: 146.75mm">1500</div>
+  <div class="tick" style="left: 251mm; top: 146.75mm">1400</div>
+  <div class="tick" style="left: 271mm; top: 146.75mm">1300</div>
+  <div class="tick" style="left: 285.4mm; transform: none; top: 146.75mm">1250</div>
+  <div class="tick" style="left: 309mm; top: 146.75mm">1200</div>
+  <div class="tick" style="left: 334mm; top: 146.75mm">1150</div>
+  <div class="tick" style="left: 359mm; top: 146.75mm">1100</div>
+  <div class="tick" style="left: 382.8mm; transform: translateX(-100%); top: 146.75mm">1050</div>
+  <div class="scl" style="left: 79mm; top: 152.2mm">1 cm = 250 years</div>
+  <div class="scl" style="left: 120mm; top: 152.2mm">1 cm = 50 years</div>
+  <div class="scl" style="left: 234mm; top: 152.2mm">1 cm = 50 years</div>
+  <div class="scl" style="left: 342mm; top: 152.2mm">1 cm = 20 years</div>
+  <div class="band c1" style="left: 46mm; width: 75mm; top: 140.8mm; height: 4mm; padding-left: 24mm">Before the palaces <span class="xref" data-chapter="1">Chapter 1</span></div>
+  <div class="band c2" style="left: 121mm; width: 80mm; top: 140.8mm; height: 4mm; padding-left: 2.5mm">Minoan palaces on Crete <span class="xref" data-chapter="2">Chapter 2</span></div>
+  <div class="band c2" style="left: 231mm; width: 10mm; top: 140.8mm; height: 4mm; padding-left: 1.6mm"></div>
+  <div class="band c3" style="left: 181mm; width: 20mm; top: 136.2mm; height: 4mm; padding-left: 1.6mm"></div>
+  <div class="band c3" style="left: 231mm; width: 83mm; top: 136.2mm; height: 4mm; padding-left: 18mm">Mycenaeans <span class="xref" data-chapter="3">Chapter 3</span></div>
+  <div class="band c5" style="left: 314mm; width: 70mm; top: 136.2mm; height: 4mm; padding-left: 22mm">Collapse <span class="xref" data-chapter="5">Chapter 5</span></div>
+  <div class="ev up" style="left: 46mm; width: 34mm; top: 60mm; height: 80.8mm">
+    <time>c. 3300 BCE</time><p><b>Bronze Age begins</b> in northern Greece, a little later in the south and the Cyclades.</p>
+  </div>
+  <div class="ev up" style="left: 68mm; width: 31mm; top: 85mm; height: 55.8mm">
+    <img data-img="c01-pre-cycladic-figure" class="thumb" style="--h: 25mm; --pos: 50% 18%" alt="White marble figure of a woman with folded arms"><time>c. 2750–2300 BCE</time><p><b>Keros,</b> possibly the oldest sea sanctuary in the world. Marble figurines, broken elsewhere, are brought there.</p>
+  </div>
+  <div class="ev up" style="left: 121mm; width: 28mm; top: 92mm; height: 48.8mm">
+    <time>c. 1900 BCE</time><p><b>First palaces</b> on Crete, at Knossos, Phaistos and Malia.</p>
+  </div>
+  <div class="ev up r" style="left: 151mm; width: 30mm; top: 112mm; height: 24.2mm">
+    <time>c. 1600 BCE (debated)</time><p><b>Thera erupts</b> and buries the town of Akrotiri.</p>
+  </div>
+  <div class="ev up r" style="left: 147mm; width: 44mm; top: 58mm; height: 78.2mm">
+    <img data-img="c03-mask-of-agamemnon-cut" class="thumb cut" style="--h: 22mm" alt="Gold face mask with a beard and closed eyes"><time>c. 1600–1500 BCE</time><p><b>Grave Circle A</b> at Mycenae: shaft graves with five gold face masks. The Mycenaeans rise.</p>
+  </div>
+  <div class="ev up" style="left: 241mm; width: 41mm; top: 13mm; height: 123.2mm">
+    <time>c. 1450–1350 BCE</time><p><b>Mycenaeans take over Knossos.</b> Linear B, an early form of Greek, is written there.</p>
+  </div>
+  <div class="ev up" style="left: 246mm; width: 34mm; top: 74mm; height: 62.2mm">
+    <img data-img="c02-art-bull-leaping-fresco" class="thumb" style="--h: 17mm; --pos: 50% 50%" alt="Fresco of a charging bull with a figure somersaulting over its back"><time>c. 1450–1400 BCE</time><p><b>Bull-Leaping Fresco</b> painted at Knossos.</p>
+  </div>
+  <div class="ev up" style="left: 284mm; width: 28mm; top: 52mm; height: 84.2mm">
+    <img data-img="lion-gate-mycenae" class="thumb" style="--h: 19mm; --pos: 50% 40%" alt="Two carved stone lions above a gateway of huge blocks"><time>13th century BCE</time><p><b>Lion Gate</b> built; Mycenae’s walls extended; a stairway down to hidden water.</p>
+  </div>
+  <div class="ev up grp" style="left: 314mm; width: 54mm; top: 13mm; height: 123.2mm">
+    <img data-img="c03-pylos-tablet-fired" class="thumb" style="--h: 17mm; --pos: 50% 50%" alt="Fragment of a clay tablet with rows of incised signs">
+      <div class="it"><time>c. 1190 BCE</time><p><b>Mycenae, Tiryns, Midea and Thebes destroyed.</b> No palace is ever rebuilt.</p></div>
+      <div class="it"><time>c. 1180 BCE</time><p><b>Pylos burns;</b> the fire bakes its clay tablets.</p></div>
+      <div class="it"><time>c. 1180 BCE</time><p><b>Troy VIIa</b> destroyed by fire. <span class="xref" data-chapter="4">Chapter 4</span></p></div>
+      <div class="it trad"><time>Later Greek tradition</time><p>Ancient Greeks dated the fall of Troy to 1184/3 BCE, 1209/8 or about 1250. A story, not a record.</p></div>
+  </div>
+  <div class="ev up" style="left: 334mm; width: 38mm; top: 86mm; height: 50.2mm">
+    <img data-img="c05-warrior-vase" class="thumb" style="--h: 19mm; --pos: 50% 55%" alt="Pottery fragment painted with a line of marching soldiers"><time>12th century BCE</time><p><b>Warrior Vase</b> painted at Mycenae. Potters and bronzesmiths carry on.</p>
+  </div>
+  <div class="ev up" style="left: 374mm; width: 46mm; top: 13mm; height: 123.2mm">
+    <time>c. 1070 BCE</time><p><b>The Mycenaean age ends;</b> so does Egypt’s 20th Dynasty. The Early Iron Age begins.</p>
+  </div>
+  <div class="dot" style="left: 319mm; top: 136.2mm"></div>
+  <div class="dot trad" style="left: 317mm; top: 136.2mm"></div>
+  <div class="ev lo" style="left: 54mm; width: 32mm; top: 150.5mm; padding-top: 39.5mm">
+    <time>c. 3100 BCE</time><p><b>Egypt</b> is united.</p>
+  </div>
+  <div class="ev lo" style="left: 76mm; width: 36mm; top: 150.5mm; padding-top: 7.5mm">
+    <time>c. 2550 BCE</time><p><b>Egypt:</b> the Great Pyramid is built.</p>
+  </div>
+  <div class="ev lo" style="left: 142.6mm; width: 34mm; top: 150.5mm; padding-top: 7.5mm">
+    <time>1792–1750 BCE</time><p><b>Babylon:</b> Hammurabi rules.</p>
+  </div>
+  <div class="ev lo r" style="left: 151mm; width: 40mm; top: 150.5mm; padding-top: 35.5mm">
+    <time>c. 1550 BCE</time><p><b>Egypt:</b> the Hyksos are driven out; the New Kingdom begins.</p>
+  </div>
+  <div class="ev lo" style="left: 260.4mm; width: 44mm; top: 150.5mm; padding-top: 59.5mm">
+    <time>1353–1334 BCE</time><p><b>Egypt:</b> Akhenaten rules; the Amarna letters.</p>
+  </div>
+  <div class="ev lo" style="left: 271mm; width: 33mm; top: 150.5mm; padding-top: 29.5mm">
+    <time>c. 1300 BCE</time><p><b>Uluburun ship</b> sinks off southern Turkey with about 10 tons of copper and nearly 1 ton of tin. <span class="xref" data-chapter="4">Chapter 4</span></p>
+  </div>
+  <div class="ev lo" style="left: 276.2mm; width: 28mm; top: 150.5mm; padding-top: 7.5mm">
+    <time>1274 BCE</time><p><b>Qadesh:</b> Ramesses II fights the Hittites.</p>
+  </div>
+  <div class="ev lo grp" style="left: 305.5mm; width: 66mm; top: 150.5mm; padding-top: 7.5mm">
+    <img data-img="c05-medinet-habu-sea-battle-drawing" class="thumb" style="--h: 24mm; --pos: 50% 45%" alt="Line drawing of a sea battle between Egyptian ships and enemy ships">
+      <div class="it"><time>c. 1207 BCE</time><p><b>Egypt:</b> Merneptah defeats Libyans and “Northerners”.</p></div>
+      <div class="it"><time>Soon after 1200 BCE</time><p><b>Hattusa,</b> the Hittite capital, abandoned, later burned.</p></div>
+      <div class="it"><time>1198–1196 BCE (±3)</time><p><b>Anatolia:</b> three-year drought recorded in tree rings.</p></div>
+      <div class="it"><time>c. 1190–1185 BCE</time><p><b>Ugarit,</b> a rich port in Syria, destroyed.</p></div>
+      <div class="it"><time>c. 1177 BCE*</time><p><b>Egypt:</b> Ramesses III fights the Peleset, Tjeker, Shekelesh, Denyen and Weshesh. <span class="xref" data-chapter="5">Chapter 5</span></p></div>
+      <p class="fn">*Some date it c. 1186–1188 BCE.</p>
+  </div>
+  <div class="dot lo" style="left: 309mm; top: 150.5mm"></div>
+  <div class="dot lo" style="left: 310.5mm; top: 150.5mm"></div>
+  <div class="dot lo" style="left: 315mm; top: 150.5mm"></div>
+  <div class="dot lo" style="left: 320.5mm; top: 150.5mm"></div>
+  <div class="note" style="left: 12mm; top: 222mm; width: 86mm">
+    <h3>Reading the line</h3>
+    <p>The line is not drawn to one scale. Early centuries are squeezed; the crowded last ones are stretched. A zigzag marks each change of scale. Dates with “c.” are approximate. Aegean dates come from pottery styles and are especially fluid; Egyptian ones follow the conventional chronology.</p>
+  </div>
+  <div class="note hand" style="left: 376mm; top: 196mm; width: 44mm">
+    <h3>What came next</h3>
+    <p>Writing was lost in Greece for centuries. But a 12th-century sherd from Tiryns shows a <b>lyre player</b>, a hint that song carried memories forward towards Homer. <span class="fwd">Part II</span></p>
+  </div>
+</section>

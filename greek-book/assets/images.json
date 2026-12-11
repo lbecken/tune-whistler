@@ -745,11 +745,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/255193",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP260689.jpg",
-    "width": 2600,
-    "height": 2555,
+    "width": 1954,
+    "height": 1228,
     "note": "",
     "ref": "255193",
-    "credit": "The Metropolitan Museum of Art, Purchase, Mr. and Mrs. Arnold Whitridge Gift, 1965 (65.11.12)"
+    "credit": "The Metropolitan Museum of Art, Purchase, Mr. and Mrs. Arnold Whitridge Gift, 1965 (65.11.12)",
+    "crop": [
+      0.26,
+      0.18,
+      0.5,
+      0.32
+    ]
   },
   "c04-story-calvert": {
     "file": "assets/img/c04-story-calvert.jpg",
@@ -779,11 +785,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/254876",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/GR1058.jpg",
-    "width": 2054,
-    "height": 2600,
+    "width": 1414,
+    "height": 924,
     "note": "",
     "ref": "254876",
-    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1956 (56.171.18)"
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1956 (56.171.18)",
+    "crop": [
+      0.19,
+      0.36,
+      0.62,
+      0.32
+    ]
   },
   "c04-story-paris-pyxis": {
     "file": "assets/img/c04-story-paris-pyxis.jpg",
@@ -794,12 +806,18 @@
     "source": "https://www.metmuseum.org/art/collection/search/247916",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT11948.jpg",
-    "width": 2061,
-    "height": 2600,
+    "width": 1771,
+    "height": 1228,
     "note": "",
     "ref": "247916",
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.36a, b)",
-    "assessment": "highlight"
+    "assessment": "highlight",
+    "crop": [
+      0.2,
+      0.38,
+      0.6,
+      0.33
+    ]
   },
   "c04-story-priam-ransom": {
     "file": "assets/img/c04-story-priam-ransom.jpg",
