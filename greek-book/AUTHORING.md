@@ -377,7 +377,8 @@ Do
 Don't
 - Don't put text within 12 mm of the spine or in the bottom 17 mm; don't let a text block cross the spine.
 - Don't shrink type, line spacing or margins to make text fit: cut words or give the block more rows.
-- Don't add `<style>` blocks, new classes or fixed pixel sizes; ask for a new component instead.
+- Prefer the components. If a spread truly needs its own `<style>` block (a custom diagram or gallery), every selector, including rules inside an inline SVG's own `<style>`, must start with a class that only this spread uses, named after the file (`.p2c10s3 …`). Never scope with a generic name (`.tree`, `.lnb`, `.map`): the book PDF combines all spreads into one document, so such rules restyle other spreads. Run `python3 tools/scopecheck.py` before handing in; it must report 0 leaks.
+- Don't use fixed pixel sizes.
 - Don't use images not in the manifest, hot-linked URLs, or images without an open licence.
 - Don't use more than two boxes of the same kind on a spread, or more than five boxes in all.
 - Don't quote EPIC lyrics (titles only); don't quote modern copyrighted translations — use public-domain
