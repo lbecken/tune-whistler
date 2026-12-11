@@ -1,23 +1,95 @@
 {
  "title": "Poleis named in Chapter 13, spread 1",
  "description": "The Aegean with the poleis named on this spread: Athens, Sparta, Thasos, Dreros on Crete, and Miletus and Priene in Ionia. A note points west to Syracuse in Sicily. Coordinates from the Pleiades gazetteer as verified in the Chapter 13 dossier.",
- "size": [60.7, 81],
- "bbox": [21.9, 34.9, 27.7, 41.0],
+ "size": [
+  60.7,
+  81
+ ],
+ "bbox": [
+  21.3,
+  34.75,
+  27.6,
+  41.0
+ ],
  "fit": "contain",
  "accent": "#B9502B",
- "layers": { "relief": true },
- "cartouche": { "title": "Some Poleis", "position": "bottom-left" },
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "Some Poleis",
+  "position": "top-left",
+  "size": 12
+ },
  "legend": false,
- "scalebar": { "position": "top-right", "miles": false },
+ "scalebar": {
+  "position": "bottom-left",
+  "miles": false,
+  "km": 100
+ },
  "labels": [
-  { "text": "AEGEAN\nSEA", "kind": "sea", "lon": 25.1, "lat": 38.9, "size": 7.4 },
-  { "text": "CRETE", "kind": "region", "lon": 24.4, "lat": 35.25, "size": 6.8 },
-  { "text": "Athens", "kind": "city", "lon": 23.72, "lat": 37.97, "pos": "NE" },
-  { "text": "Sparta", "kind": "city", "lon": 22.42, "lat": 37.08, "pos": "E" },
-  { "text": "Thasos", "kind": "city", "lon": 24.72, "lat": 40.78, "pos": "E" },
-  { "text": "Dreros", "kind": "capital", "lon": 25.63, "lat": 35.26, "pos": "N" },
-  { "text": "Priene", "kind": "city", "lon": 27.30, "lat": 37.66, "pos": "NW" },
-  { "text": "Miletus", "kind": "city", "lon": 27.28, "lat": 37.53, "pos": "SW" },
-  { "text": "to Syracuse,\nSicily", "kind": "note", "lon": 22.55, "lat": 38.75, "size": 7 }
+  {
+   "text": "AEGEAN\nSEA",
+   "kind": "sea",
+   "lon": 25.1,
+   "lat": 38.9,
+   "size": 7.4
+  },
+  {
+   "text": "CRETE",
+   "kind": "region",
+   "lon": 24.85,
+   "lat": 35.02,
+   "size": 6.8
+  },
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "NE"
+  },
+  {
+   "text": "Sparta",
+   "kind": "city",
+   "lon": 22.42,
+   "lat": 37.08,
+   "pos": "E"
+  },
+  {
+   "text": "Thasos",
+   "kind": "city",
+   "lon": 24.72,
+   "lat": 40.78,
+   "pos": "E"
+  },
+  {
+   "text": "Dreros",
+   "kind": "capital",
+   "lon": 25.63,
+   "lat": 35.26,
+   "pos": "N"
+  },
+  {
+   "text": "Priene",
+   "kind": "city",
+   "lon": 27.3,
+   "lat": 37.66,
+   "pos": "NW"
+  },
+  {
+   "text": "Miletus",
+   "kind": "city",
+   "lon": 27.28,
+   "lat": 37.53,
+   "pos": "SW"
+  },
+  {
+   "text": "to Syracuse,\nSicily",
+   "kind": "note",
+   "lon": 22.05,
+   "lat": 36.05,
+   "size": 7
+  }
  ]
 }

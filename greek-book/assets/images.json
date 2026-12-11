@@ -2963,6 +2963,25 @@
       2535
     ]
   },
+  "c13s1-dreros-site": {
+    "file": "assets/img/c13s1-dreros-site.jpg",
+    "title": "Dreros-elisa atene-3588",
+    "author": "Elisa Triolo",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dreros-elisa_atene-3588.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Dreros-elisa_atene-3588.jpg/3840px-Dreros-elisa_atene-3588.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Dreros-elisa atene-3588.jpg",
+    "credit": "Flickr: DSCN3588.JPG",
+    "sourceSize": [
+      4000,
+      3000
+    ]
+  },
   "c13s2-agora-horos-i7039": {
     "file": "assets/img/c13s2-agora-horos-i7039.jpg",
     "title": "Boundary stone (horos) of the Athenian Agora, I 7039, in situ, 1991",
@@ -3051,10 +3070,16 @@
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/SF50117b.jpg",
     "width": 2600,
-    "height": 2306,
+    "height": 2085,
     "note": "",
     "ref": "254652",
-    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1950 (50.11.7)"
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1950 (50.11.7)",
+    "crop": [
+      0.03,
+      0.1,
+      0.94,
+      0.85
+    ]
   },
   "c16s1-lead-warrior": {
     "file": "assets/img/c16s1-lead-warrior.jpg",

@@ -12,7 +12,11 @@
     .p3c16s2 .main h3 .who { margin-left: 1.2mm; letter-spacing: .04em; }
     .p3c16s2 .lead .standfirst { margin: 0; }
     .p3c16s2 .lead .main { column-fill: balance; }
-    .p3c16s2 .plan > img { object-fit: contain; object-position: 0 0; background: none; }
+    .p3c16s2 .plan > img { object-fit: cover; background: none; }
+    .p3c16s2 .lead .ww { margin-top: auto; display: grid; grid-template-columns: 38mm 1fr; column-gap: 5mm; align-items: start; }
+    .p3c16s2 .lead .ww::before { grid-column: 1 / -1; margin-bottom: 1.4mm; }
+    .p3c16s2 .lead .ww h3 { grid-column: 1; }
+    .p3c16s2 .lead .ww p { grid-column: 2; margin: 0; font-size: 9pt; line-height: 12.4pt; }
     .p3c16s2 .orthia { gap: 1.8mm; }
     .p3c16s2 .orthia .who { display: block; margin-bottom: .4mm; }
     .p3c16s2 .orthia .fig { flex: 1 1 auto; min-height: 0; margin-top: 1.4mm; }
@@ -25,27 +29,28 @@
     .p3c16s2 .stages .legend i { display: inline-block; width: 3mm; height: 3mm; border-radius: 50%; margin-right: 1.2mm; vertical-align: -.4mm; }
     .p3c16s2 .stages .legend .lp i { background: var(--accent); }
     .p3c16s2 .stages .legend .lx i { background: var(--aegean); }
-    .p3c16s2 .chart { position: relative; flex: 1 1 auto; margin: 0 2mm; }
-    .p3c16s2 .chart .axis { position: absolute; left: 0; right: 0; top: 47%; height: 0; border-top: .5mm solid var(--ink); }
-    .p3c16s2 .chart .age { position: absolute; top: 47%; transform: translate(-50%, -50%); width: 6.4mm; height: 6.4mm; border-radius: 50%; background: var(--accent); color: var(--paper); font: 700 7.6pt/6.4mm var(--f-sans); text-align: center; }
-    .p3c16s2 .chart .age.end { background: var(--paper); color: var(--accent); border: .4mm solid var(--accent); line-height: 5.6mm; }
-    .p3c16s2 .chart .pl { position: absolute; width: 31mm; font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink); padding-left: 2mm; border-left: .3mm solid var(--accent); }
-    .p3c16s2 .chart .pl b { display: block; font-weight: 700; color: var(--accent); }
+    .p3c16s2 .chart { position: relative; flex: 1 1 auto; margin: 0 4mm; }
+    .p3c16s2 .chart .axis { position: absolute; left: 0; right: 0; top: 34mm; height: 0; border-top: .5mm solid var(--ink); }
+    .p3c16s2 .chart .age { position: absolute; top: 34mm; transform: translate(-50%, -50%); width: 8mm; height: 8mm; border-radius: 50%; background: var(--accent); color: var(--paper); font: 700 8.6pt/8mm var(--f-sans); text-align: center; }
+    .p3c16s2 .chart .age.end { background: var(--paper); color: var(--accent); border: .4mm solid var(--accent); line-height: 7.2mm; }
+    .p3c16s2 .chart .pl { position: absolute; width: 40mm; font: 400 8.6pt/11pt var(--f-sans); color: var(--ink); padding-left: 2mm; border-left: .3mm solid var(--accent); }
+    .p3c16s2 .chart .pl b { display: block; font: 700 9pt/11.4pt var(--f-sans); color: var(--accent); }
     .p3c16s2 .chart .pl.r { padding-left: 0; padding-right: 2mm; border-left: 0; border-right: .3mm solid var(--accent); text-align: right; }
-    .p3c16s2 .chart .t1 { bottom: 53%; padding-bottom: 4.6mm; }
-    .p3c16s2 .chart .t2 { bottom: 53%; padding-bottom: 17mm; }
-    .p3c16s2 .chart .band { position: absolute; top: calc(47% + 5mm); height: 6.4mm; font: 700 7.4pt/6.4mm var(--f-sans); letter-spacing: .03em; color: var(--paper); text-align: center; white-space: nowrap; background: var(--aegean); }
+    .p3c16s2 .chart .t1 { bottom: calc(100% - 34mm); padding-bottom: 6mm; }
+    .p3c16s2 .chart .t2 { bottom: calc(100% - 34mm); padding-bottom: 19mm; }
+    .p3c16s2 .chart .band { position: absolute; top: 40mm; height: 8mm; font: 700 8.6pt/8mm var(--f-sans); letter-spacing: .03em; color: var(--paper); text-align: center; white-space: nowrap; background: var(--aegean); }
     .p3c16s2 .chart .band.fz { background: linear-gradient(to right, transparent, var(--aegean) 18%, var(--aegean) 82%, transparent); }
     .p3c16s2 .chart .band.fz-r { background: linear-gradient(to right, var(--aegean) 80%, transparent); }
-    .p3c16s2 .chart .xn { position: absolute; top: calc(47% + 13.4mm); font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink); }
+    .p3c16s2 .chart .xn { position: absolute; top: 50.5mm; font: 400 8.6pt/11pt var(--f-sans); color: var(--ink); }
     .p3c16s2 .chart .xn em { font-style: italic; color: var(--ink-soft); }
 
     /* mythbuster */
-    .p3c16s2 .box.myth { display: grid; grid-template-columns: 1fr 39mm; grid-template-rows: auto auto auto 1fr; column-gap: 4.5mm; row-gap: 1.8mm; }
+    .p3c16s2 .box.myth { display: grid; grid-template-columns: 1fr 50mm; grid-template-rows: auto auto auto 1fr; column-gap: 4.5mm; row-gap: 1.8mm; }
     .p3c16s2 .box.myth::before { grid-column: 1 / -1; }
     .p3c16s2 .box.myth .claim, .p3c16s2 .box.myth .truth { grid-column: 1; }
-    .p3c16s2 .box.myth .claim { font-size: 10pt; line-height: 13pt; }
-    .p3c16s2 .box.myth .evid { grid-column: 1; display: flex; flex-direction: column; gap: 2.4mm; padding-top: 2.6mm; border-top: .25mm solid var(--rule); }
+    .p3c16s2 .box.myth { font-size: 9.4pt; line-height: 13pt; }
+    .p3c16s2 .box.myth .claim { font-size: 12pt; line-height: 15pt; }
+    .p3c16s2 .box.myth .evid { grid-column: 1; display: flex; flex-direction: column; gap: 3.6mm; padding-top: 2.6mm; border-top: .25mm solid var(--rule); }
     .p3c16s2 .box.myth .evid p { margin: 0; }
     .p3c16s2 .box.myth .evid b { display: block; font: 700 7.2pt/10pt var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--terracotta); }
     .p3c16s2 .box.myth .cave { grid-column: 2; grid-row: 2 / 5; margin: 0; display: flex; flex-direction: column; gap: 1.6mm; }
@@ -55,9 +60,9 @@
 
     /* right-hand column blocks */
     .p3c16s2 .blk { display: flex; flex-direction: column; gap: 1.2mm; }
-    .p3c16s2 .blk p { font: 400 8.6pt/11.8pt var(--f-sans); color: var(--ink); margin: 0; }
+    .p3c16s2 .blk p { font: 400 9pt/12.6pt var(--f-sans); color: var(--ink); margin: 0; }
     .p3c16s2 .blk .subhead { margin: 0; }
-    .p3c16s2 .box.words blockquote { font-size: 12pt; line-height: 15pt; }
+    .p3c16s2 .box.words blockquote { font-size: 14pt; line-height: 17pt; }
     .p3c16s2 .box.words .note { margin: 0; }
     .p3c16s2 .box.words blockquote + .source { margin-top: .6mm; }
     .p3c16s2 .box.words .note + blockquote { margin-top: 2.4mm; }
@@ -66,7 +71,7 @@
   <!-- ===================== LEFT PAGE ===================== -->
   <figure class="hero" style="grid-column: bleed-l / c5e; grid-row: bleed-t / r8e; --pos: 55% 40%">
     <img data-img="c16s2-leonidas-head" alt="Marble head and shoulders of a smiling, bearded warrior in a helmet with a tall crest.">
-    <figcaption class="left"><b>Known as “Leonidas”.</b> Marble warrior, 480–470 BCE, Sparta Museum. Nobody knows whom it shows.</figcaption>
+    <figcaption class="left"><b>Known as “Leonidas”.</b> Marble, 480–470 BCE, Sparta Museum. Nobody knows whom it shows.</figcaption>
   </figure>
 
   <div class="stack lead" style="grid-column: c6 / c12e; grid-row: r1 / r8e">
@@ -74,8 +79,8 @@
       <div class="kicker">Chapter 16 · Sparta</div>
       <h1>Raising a Spartan</h1>
     </header>
-    <p class="standfirst">Spartan boyhood is famous for its hardness. Its vivid details come from two writers: an Athenian who knew Sparta, and a man writing <b>some five centuries later.</b></p>
-    <div class="text cols-2 main grow">
+    <p class="standfirst">The famously hard Spartan boyhood comes to us from two writers: an Athenian who knew Sparta, and a man writing <b>some five centuries later.</b></p>
+    <div class="text cols-2 main">
       <h3>The eyewitness <span class="who x">Xenophon</span></h3>
       <p>Xenophon, an Athenian admirer living under Spartan protection, wrote in the 390s–370s BCE. His boys go barefoot, wear one garment all year and eat little; they may steal food, but are whipped if caught, for stealing badly.</p>
       <p>As elsewhere in Greece, men and older youths took boys as “lovers” and mentors, an unequal relationship. Xenophon insists that at Sparta it was not sexual, but admits others did not believe him.</p>
@@ -84,9 +89,13 @@
       <h3>Red cloaks, long hair</h3>
       <p>Xenophon’s soldiers wear red cloaks and bronze shields, and grown men grow their hair long to seem taller and fiercer. The Λ on shields rests on one comic poet’s line and a later historian; leather shorts come from the comic book and film <i>300</i>.</p>
     </div>
+    <aside class="box ww" data-label="Word watch">
+      <h3>Not yet “the <i>agōgē</i>”</h3>
+      <p>The word <i>agōgē</i> for Sparta’s system is not found before the 200s BCE; Xenophon never used it.</p>
+    </aside>
   </div>
 
-  <div class="stages" style="grid-column: c1 / c9e; grid-row: r9 / r12e">
+  <div class="stages" style="grid-column: c1 / c12e; grid-row: r9 / r12e">
     <div class="top">
       <h3 class="subhead">Ages and stages: who says what</h3>
       <div class="legend"><span class="lp"><i></i>Plutarch, c. 100 CE</span><span class="lx"><i></i>Xenophon, 390s–370s BCE</span></div>
@@ -105,18 +114,14 @@
       <div class="band fz" style="left: 8%; width: 40%">Boys</div>
       <div class="band fz" style="left: 44%; width: 26%">Lads</div>
       <div class="band fz-r" style="left: 66%; width: 34%">Young men in their prime</div>
-      <div class="xn" style="left: 0%; width: 40%"><em>Xenophon gives stages but no ages.</em></div>
+      <div class="xn" style="left: 0%; width: 40%"><em>Xenophon: stages, no ages</em></div>
       <div class="xn" style="left: 68%; width: 32%">Three officers each pick 100: the first “Three Hundred” <span class="xref" data-chapter="22">Chapter 22</span></div>
     </div>
   </div>
 
-  <aside class="box" data-label="Word watch" style="grid-column: c10 / c12e; grid-row: r9 / r12e">
-    <h3>Not yet “the <i>agōgē</i>”</h3>
-    <p>The word <i>agōgē</i> for the Spartan upbringing is not found before the 200s BCE. Xenophon never used it.</p>
-  </aside>
 
   <!-- ===================== RIGHT PAGE ===================== -->
-  <figure class="fig plan" style="grid-column: c13 / c20e; grid-row: r1 / r5e">
+  <figure class="fig plan ratio" style="grid-column: c13 / c20e; grid-row: r1 / r5e; --ratio: 4669 / 3234">
     <img data-img="c16s2-orthia-plan-1910" alt="Excavation plan of the sanctuary of Artemis Orthia: a rectangular temple at left, altars in front of it, and the curved foundations of a Roman theater, beside the bed of the river Eurotas.">
     <figcaption><b>Dug up 1906–10.</b> British excavators’ plan of the sanctuary; the curve is the Roman theater.</figcaption>
   </figure>
@@ -124,14 +129,14 @@
   <div class="blk orthia" style="grid-column: c21 / c24e; grid-row: r1 / r5e">
     <h3 class="subhead">The whips of Orthia</h3>
     <p><span class="who x">Xenophon</span> Boys try to steal cheeses from the altar while others whip them. Perhaps a later insertion.</p>
-    <p><span class="who p">Roman times</span> Cicero, probably visiting in 79 BCE, heard that boys were sometimes whipped to death. Plutarch says he saw boys die. An arena for crowds followed in the 200s CE.</p>
+    <p><span class="who p">Roman times</span> Cicero, probably visiting in 79 BCE, heard boys were sometimes whipped to death. Plutarch says he saw boys die. An arena for crowds followed in the 200s CE.</p>
     <figure class="fig">
       <img data-img="c16s2-orthia-today" style="--pos: 50% 60%" alt="Low stone foundations in a grassy field, with trees and mountains behind.">
       <figcaption><b>The site today.</b> Remains of the temple.</figcaption>
     </figure>
   </div>
 
-  <aside class="box myth" style="grid-column: c13 / c19e; grid-row: r6 / r12e">
+  <aside class="box myth" style="grid-column: c13 / c20e; grid-row: r6 / r12e">
     <p class="claim">Spartans threw weak babies off a cliff.</p>
     <p class="truth">Only Plutarch, about 100 CE, says sickly newborns went to the Apothetae, “a chasm-like place at the foot of Mount Taÿgetus” (tr. Perrin, 1914). No earlier writer mentions it.</p>
     <div class="evid">
@@ -141,11 +146,11 @@
     </div>
     <figure class="cave">
       <img data-img="c16s2-keadas-cave" alt="A narrow vertical cleft in grey limestone, with a fig tree growing from the rock.">
-      <figcaption><b>Keadas cave,</b> 12 km from Sparta: perhaps the Apothetae, but not certainly.</figcaption>
+      <figcaption><b>Keadas cave</b> near Sparta: perhaps the Apothetae; nobody is sure.</figcaption>
     </figure>
   </aside>
 
-  <div class="stack" style="grid-column: c20 / c24e; grid-row: r6 / r12e; justify-content: space-between">
+  <div class="stack" style="grid-column: c21 / c24e; grid-row: r6 / r12e; justify-content: space-between">
     <div class="blk">
       <h3 class="subhead">Mess-mates</h3>
       <p>Citizens dined in messes (<i>syssitia</i>) of about 15. A squashed bread ball blackballed a newcomer (Plutarch); men who could not pay dues lost citizenship (Aristotle). A visiting king hated the black broth: first, he was told, bathe in the Eurotas.</p>

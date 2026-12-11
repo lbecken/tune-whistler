@@ -93,7 +93,8 @@
    "lon": 21.92,
    "lat": 37.18,
    "kind": "city",
-   "pos": "S"
+   "pos": "S",
+   "sub": "city founded 369 BCE"
   },
   {
    "text": "Mt Ithome",
