@@ -822,3 +822,156 @@ All licences checked via the Commons API (`extmetadata` LicenseShortName), 11 De
 
 **Pointers and data services (not cited as authority)**
 - Wikipedia "Troy"; Livius.org "Troy"; Pleiades gazetteer (JSON); Wikidata; Wikimedia Commons API (licences).
+
+---
+
+## Verification log
+
+*Independent verifier, 11 Dec 2026. 76 numbered claims checked, plus the Numbers table (35 rows), two map tables (45 places), the diagram note, 14 popular errors, 14 striking details, 13 quotations and 29 images. Verdicts on the 76 numbered claims: **30 OK, 19 FIXED, 25 HEDGE, 2 CUT** (plus a number of sub-claims cut inside OK/HEDGE claims, listed below). About 60 sources opened (Perseus TEI Greek/Latin/English texts, Gutenberg, LacusCurtius, ToposText/CHS Parian Marble, *The Ahhiyawa Texts* PDF, Cline *1177 B.C.* rev. 2021, Pulak 2008, Korfmann 2004, Jablonka & Rose 2004, Kolb 2004 and 2005, Easton et al. 2002, Kraft et al. 2003, Nur & Cline 2000, AIA Troy pages, Tübingen and UvA project pages, SMB 2023, Times Higher Education 1996 and 1999, Moscow Times 1996, Pushkin Museum, Hürriyet 2017/2018/2025, Archaeology news 2025/2026, Schliemann-Museum Ankershagen, Traill 2000 extract, BAS, FHW, Commons API, Pleiades, Nominatim).*
+
+### Corrections (before → after → source)
+
+| # | Before | After | Source |
+|---|---|---|---|
+| 1 (Cycle table) | *Telegony* author/books garbled | 2 books, Eugammon of Cyrene | Proclus, Evelyn-White 1914 |
+| 1 | Protesilaus killed (killer unspecified/other) | killed by Hector | Proclus *Cypria* summary |
+| 1 | Philoctetes bitten elsewhere | bitten at Tenedos | Proclus *Cypria* summary |
+| 19 | Parian Marble 1209/8 "UNVERIFIED" | verified: entry A24, 945 years before 264/3 = 1209/8 BCE, 7th day from the end of Thargelion, 22nd year of Menestheus | CHS edition ch. 5; ToposText |
+| 20 | Ephorus' date for the fall | cut the year; Clement gives only intervals to Alexander's crossing (Ephorus 735, Timaeus/Clitarchus 820, Phanias 750, Eratosthenes 774) | Clement *Strom.* 1.21 (ANF) |
+| 21 | Strabo "thirty stadia" at 13.1.31 | 13.1.32 | Strabo, Jones (LacusCurtius) |
+| 24 | Trench quotation located in ch. XXII | ch. X, report "On the Hill of Hissarlik, June 18th, 1872" | Schliemann 1875, Gutenberg #45190 |
+| 26 | Sophia "in Athens" (reason unstated; Easton 1984 cited) | in Athens for her father's funeral; Schliemann later admitted the story to C. Newton; Easton citation removed | Schliemann-Museum Ankershagen; Traill 2000 extract |
+| 29 | Treasure's existence "confirmed 1993/1994" (confused) | Yeltsin's statement in Greece 1993; foreign experts 1994; Pushkin exhibition April 1996 (259 objects) | THE 21 Jun 1996; Moscow Times 1996 |
+| 31 | Dörpfeld's work dates | 1893–1894 campaigns; Mycenaean pottery recognised 1890 | Easton et al. 2002 |
+| 33 | Korfmann/Aslan dates | Korfmann 1988–2005; Pernicka to 2012; Aslan from 2013 | Tübingen; UvA |
+| 35 | flute find; Aslan dates | flute cut; sling stones 2025 and agora 2026 hedged as press reports | Hürriyet 2025; *Archaeology* 2025, 2026 |
+| 43 | End of Troy VI "c. 1250" | "around 1300 BCE (some say as late as 1250)" | J&R 2004; Nur & Cline 2000; Cline 2021 |
+| 46 | single ditch size | three published sets of dimensions; print "a few metres wide, 1–2 m deep, traced for over 500 m" | Korfmann 2004; J&R 2004; Kolb 2004 |
+| 48 | Tübingen symposium (unverified) | 15–16 Feb 2002 | Tübingen/Kolb 2005 |
+| 50 | Alexander "ran naked around the tomb" | anointed the gravestone and ran a race by it naked with his companions | Plutarch *Alex.* 15 (Perrin) |
+| 57 | Ahhiyawa capital "Thebes (Latacz) … debated" | most favour Mycenae; AhT dismisses Thebes | AhT pp. 4, 7 |
+| 60 | "Kassu … to attack Wilusa" as plain fact | name restored in a broken line; exact wording quoted; Atpa installed over the writer | AhT 7 §§3–4 |
+| 61 | §12 words attributed to Hittite king | words drafted for the Ahhiyawan king to send; AhT's range "outright war … to verbal dispute" | AhT 4 §12 and commentary |
+| 70 | "metal biscuits with ears"; date c. 1320 ± 15 | quote cut; "end of the 14th c. / about 1300 BCE" | Pulak 2008; Cline 2021 |
+| 71 | "lavender" glass; 3 ostrich eggs; KW-4052 | purple and amber; count omitted; number omitted | Pulak 2008 |
+| 76 | Tiboni's reception via a blogger | Aslan's reaction (Hürriyet 8 Nov 2017); Castello 2018 review | Hürriyet; *Historia Magistra* 28.3 |
+| Q2 | "So shall we war" | "so shall we war" (lowercase in Murray) | Perseus Murray |
+| Q3 | Od. 8.500–503 | Od. 8.502–504 | Perseus Greek/Murray line numbers |
+| Q4 | Od. 8.509–513 | Od. 8.511–513 | Perseus |
+| Q10 | Lucan lines "check context" | verified exact wording | Gutenberg #602 |
+| Q13 | Plutarch with ellipsis | full sentence | LacusCurtius Perrin |
+| Map | Gallipoli 40.35, 26.45 | 40.41, 26.67 | Nominatim |
+| Map | Thebes (Egypt) 25.66, 32.63 | 25.70, 32.64 | Nominatim/Pleiades |
+| Map | Mount Ida unverified | 39.70, 26.83 | Nominatim |
+| Image 20 | "Bodrum Museum" | replica of the Uluburun ship at the museum | Commons file description |
+| Image 23 | 1269 BCE (file title) | caption 1259 BCE | AhT |
+| Connections | Ramesses II 1279–1213 unverified; Sea Peoples snippet | 1279–1212 (Cline); 1177 = year 8 of Ramesses III | Cline 2021 |
+
+### Cuts
+
+- Claim 20 (Ephorus' year for the fall); claim 40 (2–3% of the site excavated).
+- Inside other claims: "jewels of Helen" as a description (27, keep only as Schliemann's phrase in quotation marks); the flute find (35); "about 50 building levels" (38); 800 m museum distance (37); Constantine considering Troy as capital (53); British Museum number 1913,1011.22 for the Alaksandu treaty (59); "metal biscuits with ears" (70); scarab number KW-4052 and "3 ostrich eggs" (71); BM fibula 1898,1118.1 as an earlier Horse image (74); Raaflaub attribution (72); Poseidon link as Andrews' argument (76); UNESCO criteria (36); mound dimensions in metres (Numbers table, Wikipedia only).
+
+### Residual risks
+
+- UNESCO 1998 and the Troy Museum details rest on secondary sources (UNESCO site unreachable).
+- Commons licences of images 6, 7, 8 not confirmed (API rate limit); images 11 and 15 lack proper author/date metadata. Re-check all three before layout.
+- Luwian seal: date ("12th c.", BAS caption) and the names are not checked in Hawkins & Easton 1996.
+- Alaksandu treaty: Appaliunas reading not checked in an edition.
+- Aslan's 2025–26 finds are press reports, not excavation reports.
+- Mykonos vase find year (1961) only from pointers.
+- Dates of Troy VI's end, VIIa's destruction, lower-city size and population vary by author: always print as ranges with "about".
+- Earthquake vs. attack at the end of Troy VI remains genuinely disputed.
+- Herodotus quoted only in paraphrase (Perseus modernized Godley is not public domain); AhT translations are in copyright — short quotations only.
+
+### Verified coordinates (decimal degrees, 2 dp)
+
+| Place | Lat | Lon | Check |
+|---|---|---|---|
+| Troy / Hisarlik | 39.96 | 26.24 | Pleiades |
+| Troy Museum | 39.96 | 26.25 | plausible (not contradicted) |
+| Kumkale village | 39.98 | 26.24 | Nominatim |
+| Kumtepe | 39.98 | 26.20 | Pleiades |
+| Sigeion | 39.99 | 26.18 | Pleiades |
+| Rhoiteion | 40.01 | 26.30 | Pleiades |
+| Dardanos | 40.08 | 26.37 | Pleiades |
+| Abydos | 40.19 | 26.41 | Pleiades |
+| Çanakkale | 40.15 | 26.41 | Nominatim |
+| Gallipoli (Gelibolu) | 40.41 | 26.67 | Nominatim (corrected) |
+| Tenedos / Bozcaada | 39.83 | 26.05 | Pleiades/Nominatim |
+| Beşik Bay | 39.82 | 26.15 | plausible |
+| Alexandria Troas | 39.75 | 26.16 | Pleiades |
+| Lesbos | 39.21 | 26.28 | plausible |
+| Mount Ida (Kaz Dağı) | 39.70 | 26.83 | Nominatim (supplied) |
+| Mycenae | 37.73 | 22.75 | Pleiades |
+| Tiryns | 37.60 | 22.80 | Pleiades |
+| Sparta | 37.08 | 22.42 | Pleiades |
+| Pylos (Palace of Nestor) | 37.03 | 21.69 | Pleiades |
+| Thebes (Greece) | 38.32 | 23.32 | Pleiades |
+| Aulis | 38.43 | 23.59 | Pleiades |
+| Knossos | 35.30 | 25.16 | Pleiades |
+| Mykonos | 37.46 | 25.36 | plausible |
+| Ialysos | 36.41 | 28.13 | Pleiades |
+| Miletus | 37.53 | 27.28 | Pleiades |
+| Ephesus | 37.94 | 27.35 | Pleiades |
+| Hattusa | 40.02 | 34.62 | Pleiades |
+| Carchemish | 36.83 | 38.01 | Pleiades |
+| Alalakh | 36.24 | 36.38 | Pleiades |
+| Ugarit | 35.60 | 35.79 | plausible |
+| Byblos | 34.12 | 35.65 | Pleiades |
+| Megiddo | 32.58 | 35.18 | Pleiades |
+| Tell Abu Hawam | 32.80 | 35.02 | plausible |
+| Enkomi | 35.17 | 33.87 | Pleiades |
+| Uluburun wreck | 36.13 | 29.69 | plausible (c. 9 km SE of Kaş, Pulak) |
+| Kaş | 36.20 | 29.64 | Nominatim |
+| Cape Gelidonya | 36.19 | 30.40 | plausible |
+| Bodrum | 37.03 | 27.43 | plausible |
+| Pi-Ramesses | 30.79 | 31.82 | Pleiades |
+| Memphis | 29.85 | 31.25 | Pleiades |
+| Amarna | 27.64 | 30.90 | plausible |
+| Thebes (Egypt) / Luxor | 25.70 | 32.64 | corrected |
+
+### Safe-to-print summary (final wording)
+
+1. Homer's *Iliad* covers only a few weeks in the tenth year of the war; it ends with Hector's funeral, not with the fall of Troy.
+2. The Trojan Horse is not in the *Iliad*. It appears in the *Odyssey* (books 4, 8 and 11), in lost poems of the Epic Cycle (known from later summaries), in Virgil's *Aeneid* 2 and in Quintus of Smyrna.
+3. Homer's Catalogue of Ships lists 1,186 ships in 29 contingents. "A thousand ships" is a round number; Aeschylus already calls the fleet "thousand-ship".
+4. "Was this the face that launch'd a thousand ships" comes from Christopher Marlowe's *Doctor Faustus* (c. 1592), not from an ancient author.
+5. "I fear the Greeks, even bearing gifts" is from Virgil (*Aeneid* 2.49), not Homer.
+6. Ancient Greeks dated the fall of Troy differently: Eratosthenes put it in 1184/3 BCE, the Parian Marble in 1209/8 BCE, and Herodotus implies about 1250 BCE.
+7. Herodotus heard from Egyptian priests that Helen spent the war in Egypt, and he believed them (Histories 2.112–120).
+8. Thucydides argued that Homer exaggerated, but that the expedition really happened and was smaller than the war of his own day (1.9–11).
+9. The Greek and Roman city of Ilion stood on the mound of Hisarlik; Xerxes sacrificed 1,000 cattle there in 480 BCE, and Alexander the Great honoured Achilles' tomb there in 334 BCE.
+10. Frank Calvert, who owned part of the mound, identified Hisarlik as Troy and dug there before Heinrich Schliemann.
+11. Schliemann dug at Hisarlik on and off from 1870 until his death in 1890. His great trench was about 98 feet wide at the top, and it destroyed many of the layers he was looking for.
+12. On 31 May 1873 Schliemann found a hoard of gold, silver and bronze objects he called "Priam's Treasure".
+13. The treasure actually comes from Troy II, about 2400–2300 BCE — more than a thousand years before any possible Trojan War.
+14. Schliemann wrote that his wife Sophia helped carry the treasure away in her shawl; in fact she was in Athens at the time, and Schliemann later admitted the story was untrue.
+15. Schliemann took the treasure out of the Ottoman Empire in breach of his permit; in 1881 he gave his Trojan collection to the museums in Berlin.
+16. At the end of the Second World War the treasure was taken from Berlin to Moscow. Its presence there was kept secret until Russia acknowledged it in the early 1990s; it went on show at the Pushkin Museum in 1996.
+17. Wilhelm Dörpfeld (1893–94) showed that the sixth city, Troy VI, had great walls and Mycenaean pottery.
+18. Carl Blegen of the University of Cincinnati excavated from 1932 to 1938 and argued that Troy VIIa was Homer's Troy.
+19. Manfred Korfmann led new excavations from 1988 to 2005; since 2013 the excavations have been directed by Rüstem Aslan.
+20. Archaeologists count nine main cities (Troy I–IX), one on top of another, from about 3000 BCE to Roman and Byzantine times.
+21. Troy VI (about 1750–1300 BCE) was a strong citadel with sloping limestone walls, towers and gates, and fine houses on terraces.
+22. Later Greek and Roman builders levelled the top of the mound, so most of Troy VI survives only around the edges.
+23. Troy VI ended around 1300 BCE (some say as late as 1250); some scholars blame an earthquake, others are unsure.
+24. Troy VIIa, a more crowded town, was destroyed by fire around 1180 BCE — about the time many Mycenaean palaces in Greece were collapsing.
+25. Korfmann's team found traces of a ditch and a lower town south of the citadel; how large and how populous Bronze Age Troy was is still argued — estimates run from about 1,000 to 10,000 people.
+26. Geologists showed that a bay once reached much closer to Troy; today the site is about 6 km (4 miles) from the sea.
+27. Hittite texts mention a land called Ahhiyawa in nearly thirty texts; almost all specialists now think Ahhiyawa meant Mycenaean Greeks, probably ruled from Mycenae.
+28. Hittite texts also mention Wilusa, which many scholars identify with (W)ilios, Homer's name for Troy, and Taruisa, perhaps Troia.
+29. Around 1280 BCE a Hittite king made a treaty with Alaksandu of Wilusa — a name that recalls Alexandros, Homer's other name for Paris.
+30. A Hittite letter to the king of Ahhiyawa, whom the Hittite king calls "my brother", says the two had been hostile over Wilusa but had made peace. Nobody knows whether this was a war or a diplomatic quarrel.
+31. Another Hittite letter says Walmu, king of Wilusa, had been driven out, and the Hittite king wanted him back on his throne.
+32. The only Bronze Age writing found at Troy so far is a small bronze seal, found in 1995, written in Luwian hieroglyphs — a hint that the Trojans spoke an Anatolian language.
+33. Homer remembers some genuine Bronze Age things, such as a boar's-tusk helmet (Il. 10.261–265) and Ajax's huge body-shield; but he also mentions iron and a temple with a cult statue, which belong to his own later time.
+34. The Uluburun ship sank off southern Turkey about 1300 BCE. Divers made more than 22,400 dives between 1984 and 1994 to excavate it.
+35. Its cargo included about 10 tons of Cypriot copper and nearly 1 ton of tin — enough for 11 tons of bronze — plus glass ingots, ebony, ivory, gold and a gold scarab bearing Nefertiti's name.
+36. It also carried folding wooden writing boards, like the "folded tablet" in *Iliad* 6.
+37. Scholars disagree about the Trojan War: some think there were real conflicts over Wilusa that Homer's tradition remembers; others think the story is mostly poetry. Archaeology has not proved it either way.
+38. Korfmann wrote that it is "more likely than not that there were several armed conflicts" at Troy.
+39. One of the earliest known pictures of the Trojan Horse is on a clay storage jar from Mykonos, about 670 BCE; it shows the horse on wheels with soldiers looking out of hatches.
+40. In the 2nd century CE Pausanias already thought the Horse must really have been a siege engine.
+41. In 1177 BCE, the eighth year of his reign, Pharaoh Ramesses III recorded fighting off the "Sea Peoples".
+42. Troy was added to UNESCO's World Heritage List in 1998, and a large new Troy Museum opened near the site in 2018.

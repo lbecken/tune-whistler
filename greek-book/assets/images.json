@@ -103,31 +103,6 @@
       1728
     ]
   },
-  "c01-pre-keros-dhaskalio": {
-    "file": "assets/img/c01-pre-keros-dhaskalio.jpg",
-    "title": "Keros and the islet of Dhaskalio from the sea",
-    "author": "Zde",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Keros_and_Daskalion_(Daktylio)_from_the_deck_of_the_ferry_boat,_213183.jpg",
-    "origin": "commons",
-    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Keros_and_Daskalion_%28Daktylio%29_from_the_deck_of_the_ferry_boat%2C_213183.jpg",
-    "width": 2600,
-    "height": 1040,
-    "note": "",
-    "ref": "File:Keros and Daskalion (Daktylio) from the deck of the ferry boat, 213183.jpg",
-    "credit": "Own work",
-    "crop": [
-      0,
-      0.18,
-      1,
-      0.6
-    ],
-    "sourceSize": [
-      3072,
-      2048
-    ]
-  },
   "c01-pre-obsidian-cores": {
     "file": "assets/img/c01-pre-obsidian-cores.jpg",
     "title": "Obsidian cores from Nychia, Milos Mining Museum",
