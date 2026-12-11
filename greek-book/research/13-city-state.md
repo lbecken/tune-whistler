@@ -763,6 +763,8 @@ All Commons metadata (author, licence) comes from the Commons imageinfo API or t
 - **Eastern Zhou China** (from 770) is a world of rival states.
 - **Confucius** was born, traditionally, in 551.
 
+**Verifier on connections:** [OK] Ch. 1, 6, 12, 14 (dates must follow Ch. 14's table: Naxos 734, Syracuse 733/2, Megara Hyblaia 728, Gela 689/8, Selinus 628/7 or 651/50, Akragas c. 580, Cyrene c. 631), 15, 16, 17, 19, 26, 28, 29, 30, 34, 35. [FIXED] Ch. 8: the Odyssey lines are now checked in Murray 1919 (see the note after Q10): use Murray's "About the city he had drawn a wall, he had built houses and made temples for the gods, and divided the ploughlands" (6.9–10) and "Neither assemblies for council have they, nor appointed laws" (9.112). The "drove a wall ... divided the fields" wording is Butcher & Lang's and was not checked. [OK] Meanwhile: Carthage leader after Tyre's fall in 585 (Livius 'Carthage'); Eastern Zhou from 770 (Met record); Confucius trad. 551 (SEP: 'trad. 551–479 BCE'). [HEDGE] Etruscan twelve-city league still unverified.
+
 ## 9. Sensitive topics
 
 1. **Slavery underpinned the polis.** Present the slave estimates as ranges (claim 97) and do not repeat 400,000 without saying it is rejected. Aristotle's ideal state in *Politics* 7.10 says "the husbandmen should be slaves" (Jowett 1885, vol. 1, p. 224, wording UNVERIFIED in the scan; check before quoting). Don't print it without context. Recommended framing: "The Greek idea of the citizen-community depended on people who were shut out of it."
@@ -772,6 +774,8 @@ All Commons metadata (author, licence) comes from the Commons imageinfo API or t
 5. ***Barbaroi*.** Explain it as "people whose speech sounded like 'bar-bar'". Note that it later became an insult; don't use it as the book's own word.
 6. **Aristotle's "political animal"** is often used today as "humans are political". Explain the original: "made to live in a polis".
 7. **Modern nationalism.** "Greece" as one country is modern; avoid implying the poleis were proto-nation-states (claims 44–45).
+
+**Verifier on sensitive topics:** [OK] 1 — *Politics* 7.10 checked in the 1885 scan: "The very best thing of all would be that the husbandmen should be slaves, not all of the same race and not spirited" (wording now confirmed; page c. 224). [OK] 2, 3, 5, 6, 7. [OK] 4 — Thuc. 6.4 (Crawley scan): "Hyblon, a Sicel king, having given up the place and inviting them thither"; and note that Herodotus 7.156 says Gelon sold the Megarian common people into slavery (Inventory no. 36), a further sensitive point.
 
 ## 10. Open questions and UNVERIFIED items
 
@@ -799,6 +803,8 @@ All Commons metadata (author, licence) comes from the Commons imageinfo API or t
 17. **Homer *Od.* 6.7–10 and 9.112 wording** was not copied from a scan.
 18. **Hippodamus' dates:** Aristotle gives none. He is conventionally 5th century, linked to Piraeus (c. 470s–450s?) and Thurii (444/3). The dates were not verified this session beyond Aristotle's "laid out the Piraeus".
 
+**Verifier on open questions:** 1 resolved (Inventory opened: full-text copy, Introduction p. 72 and entry no. 36). 2 resolved (Sparta c. 8,400 before 371; Athens c. 2,500: Inventory p. 72). 3 resolved as far as possible: Neapoli (De Rossi 2017; Whitley 2024); Agios Nikolaos rests on a 2009 secondary page. 4 stands ("about 650–600 BCE"). 5 resolved: Q5 checked against De Rossi's Greek. 6 resolved by CUT. 7 stands ("about 728 BCE, traditional"). 8 stands. 9 still open (no Agathe record for an Old Bouleuterion found). 10 still open. 11 stands (no Priene population). 12 resolved: Jowett d. 1893, Godley d. 1925, Crawley d. 1893, Kenyon d. 1952, Chase d. 1902 (archive.org authority records): all public domain in the USA and in life+70 countries (Kenyon only since 2023). 13 still open (English ch. 12 not reached). 14 resolved: Kenyon's 1891 notes give the traditional dates Draco 621, Solon 594, Comeas 560 (modern 561/0), Philoneos 527 (modern 528/7), Harpactides 511 (511/10), Isagoras 508; these match the Ch. 15 dossier's table. 15 stands; Ch. 14 dates Alalia "c. 540–535" (Inventory): use that. 16 resolved for Crawley (1914 Dent scan) and Kenyon (1891 scan; Gutenberg is the 1920 version); the Ethics matches the Everyman scan. 17 resolved (Murray 1919 scan). 18 stands: print "400s BCE".
+
 ## 11. Part III opener: candidate scenes
 
 **Scene A: "The polis has decided" (Dreros, Crete, about 650–600 BCE)**
@@ -812,6 +818,7 @@ Sources:
 "As long as a tall man": 1.74 m (claim 38).
 
 Not sourced, and flagged as invented: "a mason", and the line "The town is laying down a rule for itself." Keep them as framing or cut them.
+**Verifier Scene A [HEDGE]:** Block size (1.74 m), grey stone, boustrophedon lines and the decision formula: OK (BCH 1937; De Rossi). "Will go into the east wall of the temple of Apollo, where the whole town can see it": the excavators' inference (stones found in a cistern below the temple; Whitley 2024 suggests the agora) — write "on the wall of Apollo's temple, or nearby in the square". "On a hillside": Dreros lies on a saddle between two peaks above the Neapoli plain (site photos 21–22): OK. Invented framing, keep flagged: "a mason", "Its first words are new to the world", "The town is laying down a rule for itself". Use the corrected Q5 wording ("So the polis has decided"; "shall be nothing").
 
 **Scene B: "I am the boundary of the agora" (Athens, about 500 BCE)**
 > At the corner of a big open square below the Acropolis, workmen set a marble post into the ground at a fork in the road. Letters run around its top, right to left: *I am the boundary of the agora*. Beyond this line is public ground: the market, the law-courts, the altars, the place where citizens meet. People will pass it for centuries, until their feet wear its top smooth.
@@ -822,6 +829,7 @@ Sources:
 - agora functions: claim 62.
 
 Caution: the "right to left" detail belongs to I 7039. I 5510's text runs round the top and right side. Merging the two stones in one scene is a simplification: say "posts".
+**Verifier Scene B [HEDGE]:** Fork in the road (I 5510, Agathe: "at the fork in the ancient road ... East of the Tholos"), right-to-left letters and worn top (I 7039: "Top worn smooth by traffic"; "retrograde across top and along left side"): OK, but they are two stones — say "posts". "Workmen set": invention (fine as framing). "Feet wear its top smooth": "traffic" in Agathe; keep "feet and wheels" or "passers-by". Agora functions: Lang & Camp describe the Classical Agora; in 500 BCE say "the market, the altars, the place where citizens meet" and drop "law-courts".
 
 **Scene C: "An empty square" (Megara Hyblaia, Sicily, about 728 BCE)**
 > Settlers from Megara have tried three places on Sicily's east coast already: Trotilus, then Leontini, then Thapsus. Now a local king, Hyblon, gives them land on a flat stretch of coast north of what will become Syracuse. They mark out streets and house plots, and leave an open space in the middle. For about a hundred years nobody builds on it. It is the agora, kept for the whole community.
@@ -833,6 +841,7 @@ Sources:
 - the empty agora: Moniz (67).
 
 Check Thuc. 6.4's wording for "betrayed" and "gave" in a scan.
+**Verifier Scene C [FIXED]:** Checked in Crawley's printed text (Dent scan): Lamis founded "a place called Trotilus beyond the river Pantacyas", then joined the Chalcidians at Leontini, "was driven out by them and founded Thapsus"; after his death his companions founded "the Hyblaean Megara; Hyblon, a Sicel king, having given up the place and inviting them thither". Crawley says "given up", not "betrayed" (the other English version, which says "betraying", is not Crawley). ERROR: "north of what will become Syracuse" — by the traditional dates Syracuse (733) was founded before Megara Hyblaia (728): write "north of the new Corinthian colony of Syracuse". Note that Lamis himself died at Thapsus: "Settlers from Megara" is right. "For about a hundred years nobody builds on it" → "for two or three generations" (see 67).
 
 **Hero images:**
 - Megara Hyblaea vista dall'alto.jpg (Mauro, CC BY-SA 4.0), image #13;
@@ -849,44 +858,80 @@ Recommendation: Scene A as the text, with the Agora panorama as the image.
 Format: date — event — source — firmness.
 
 **Greece and the Greek world**
-1. c. 900–700 BCE — The polis takes shape (the date is debated) — Hansen 2006, p. 41 (claim 31) — range, debated.
-2. 734 / 733 BCE — Naxos founded in Sicily, then Syracuse, by Corinthians under Archias — Thuc. 6.3; Livius — traditional (Thucydides' counts).
-3. c. 728 BCE — Megara Hyblaia founded, with a planned agora — Thuc. 6.4 (claim 69) — traditional.
-4. 689/8 BCE — Gela founded "forty-five years after Syracuse" — Thuc. 6.4 — traditional.
-5. c. 660–630 BCE — The first coins, of electrum, in Lydia and Ionia — Meadows 2021, p. 450 — firm-ish (archaeological).
-6. c. 650 BCE — The polis is attested at Thasos (Archilochus) and Sparta (Tyrtaeus) — Hansen 2006, p. 41 (32) — approximate.
-7. c. 650 BCE — The Chigi vase shows hoplites in a phalanx; Corinthian helmet 650–600 (Met 20.51.2) — Commons description; Met — approximate, art-historical.
-8. c. 650 BCE — Kolophon founds Siris in southern Italy — Hansen 2006, p. 54 — approximate.
-9. c. 650–600 BCE — The Dreros law: "This the polis has decided" — De Rossi 2017 (38) — approximate.
-10. c. 630 BCE — Thera founds Cyrene in Libya (Battus I c. 631–599) — Hansen 2006, p. 52; Livius — traditional.
-11. 628/7 BCE — Selinus founded "a hundred years" after Megara Hyblaia — Thuc. 6.4 — traditional.
-12. 621/0 BCE — Draco's laws at Athens — standard archon date (conversion UNVERIFIED this session) — traditional.
-13. 594/3 BCE — Solon archon: ends debt-slavery — Livius; Akrigg (claim 100) — firm (archon year).
-14. c. 590–580 BCE — The New York kouros carved (Met 32.11.1); the Halieis acropolis destroyed — Met; Boyd & Jameson (71) — approximate.
-15. 585 BCE — The eclipse Thales was said to predict ends a Lydian–Median battle — Hdt. 1.74, Godley's note "May 28, 585 B.C." — firm date for the eclipse; the story is traditional.
-16. c. 580 BCE — Acragas (Agrigento) founded from Gela — Thuc. 6.4 (108 years after Gela) — traditional.
-17. 561/0 BCE — Peisistratos seizes the Acropolis — *Ath. Pol.* 14 (archon Comeas) (60) — firm-ish.
-18. c. 546 BCE — After Persia conquers Ionia, Thales and Bias propose Greek unity plans — Hdt. 1.170 (56) — approximate.
-19. c. 540 BCE — Phocaeans fight Etruscans and Carthaginians off Sardinia (Alalia) — Hdt. 1.166 — approximate (Herodotus gives no year).
-20. 550–500 BCE — Altar of the Twelve Gods built in the Athenian Agora — Agathe monument record (66) — approximate.
-21. late 6th century BCE — The Southeast Fountain House supplies public water in Athens — Agathe (84) — approximate.
-22. 528/7 BCE — Peisistratos dies; his sons Hippias and Hipparchos rule — *Ath. Pol.* 17 (archon Philoneos) — firm-ish.
-23. 511/10 BCE — Hippias expelled from Athens — *Ath. Pol.* 19 (archon Harpactides) — firm-ish.
-24. 508/7 BCE — Cleisthenes' reforms: 10 tribes, demes (claim 90) — *Ath. Pol.* 21; Livius — firm.
-25. c. 500 BCE — Boundary stones mark the Athenian Agora — Lang & Camp 2004; Agathe (63–64) — approximate.
+1. [OK] c. 900–700 BCE — The polis takes shape (the date is debated) — Hansen 2006, p. 41 (claim 31) — range, debated.
+    - **Verifier [OK]:** Hansen 2006 pp. 39, 41 (c. 900–700, debated; also c. 850–750 p. 45). Print 'c. 800–700 BCE' if the axis starts at 800, with 'date debated'.
+2. [FIXED] 734 / 733 BCE — Naxos founded in Sicily, then Syracuse, by Corinthians under Archias — Thuc. 6.3; Livius — traditional (Thucydides' counts).
+    - **Verifier [FIXED]:** Thuc. 6.3 (Crawley scan): Naxos first, Syracuse 'the year afterwards' by Archias. Ch. 14 table: Naxos 734, Syracuse 733/2 (Eusebius). Hansen 2006 p. 45 gives Syracuse 734. Print: '734 BCE Naxos; 733 BCE Syracuse (traditional dates)' to match Ch. 14.
+3. [HEDGE] c. 728 BCE — Megara Hyblaia founded, with a planned agora — Thuc. 6.4 (claim 69) — traditional.
+    - **Verifier [HEDGE]:** Thuc. 6.4 (Crawley scan: 245 years before Gelon) → 728 (Inventory no. 36). Archaeology: Greek presence from the mid-8th c. 'With a planned agora' → 'later laid out around an open agora' (see claim 67). Traditional.
+4. [FIXED] 689/8 BCE — Gela founded "forty-five years after Syracuse" — Thuc. 6.4 — traditional.
+    - **Verifier [FIXED]:** Crawley's print: Gela founded 'in the forty-fifth year after the foundation of Syracuse' (not 'forty-five years after'). 689/8 = Ch. 14. Traditional.
+5. [HEDGE] c. 660–630 BCE — The first coins, of electrum, in Lydia and Ionia — Meadows 2021, p. 450 — firm-ish (archaeological).
+    - **Verifier [HEDGE]:** Meadows 2021 not opened by me. Commons (CNG) record: earliest Lydian coins of Alyattes c. 620/10–564/53, Artemision hoard suggests 'closer to 630'. Ch. 15 dossier: 'c. 625–585'. Print 'about 630 BCE (perhaps earlier): the first coins, of electrum, in Lydia and Ionia' and harmonize with Chs 15 and 19.
+6. [OK] c. 650 BCE — The polis is attested at Thasos (Archilochus) and Sparta (Tyrtaeus) — Hansen 2006, p. 41 (32) — approximate.
+    - **Verifier [OK]:** Hansen 2006 p. 41: 'middle of the seventh century'.
+7. [FIXED] c. 650 BCE — The Chigi vase shows hoplites in a phalanx; Corinthian helmet 650–600 (Met 20.51.2) — Commons description; Met — approximate, art-historical.
+    - **Verifier [FIXED]:** Chigi vase: Ch. 15 dossier (D'Acunto) 'c. 650–640 BCE'; Commons file says 650. Print 'c. 650–640 BCE'. Met helmet 20.51.2 ca. 650–600 BCE confirmed (API).
+8. [HEDGE] c. 650 BCE — Kolophon founds Siris in southern Italy — Hansen 2006, p. 54 — approximate.
+    - **Verifier [HEDGE]:** Hansen 2006 p. 54: 'In c.650 bc the entire population of Kolophon transferred their city ... to Siris' (and Kolophon was soon repopulated). Print 'c. 650 BCE Colophonians settle Siris in southern Italy'.
+9. [OK] c. 650–600 BCE — The Dreros law: "This the polis has decided" — De Rossi 2017 (38) — approximate.
+    - **Verifier [OK]:** De Rossi 2017 '2nd half 7th c.'; Whitley 2024 'c. 640'. 'c. 650–600 BCE'. Use the corrected wording 'So the polis has decided'.
+10. [OK] c. 630 BCE — Thera founds Cyrene in Libya (Battus I c. 631–599) — Hansen 2006, p. 52; Livius — traditional.
+    - **Verifier [OK]:** Hansen 2006 p. 52 'c.630'; Ch. 14 'c. 631' (Inventory). Traditional; Battus' reign dates not checked: drop '631–599'.
+11. [HEDGE] 628/7 BCE — Selinus founded "a hundred years" after Megara Hyblaia — Thuc. 6.4 — traditional.
+    - **Verifier [HEDGE]:** Crawley's print: 'a hundred years after they had settled there' → 628/7; Ch. 14 notes the alternative 651/50 (Diodorus, Eusebius) favoured by the cemeteries. Print 'c. 650–628 BCE Selinus founded (dates differ)' or follow Ch. 14's final choice.
+12. [OK] 621/0 BCE — Draco's laws at Athens — standard archon date (conversion UNVERIFIED this session) — traditional.
+    - **Verifier [OK]:** Traditional: Kenyon 1891 note 'the traditional date of Draco is 621 B.C.'; Ch. 15 '621/0 traditional (archon Aristaichmus)'. Print '621 BCE (traditional)'.
+13. [HEDGE] 594/3 BCE — Solon archon: ends debt-slavery — Livius; Akrigg (claim 100) — firm (archon year).
+    - **Verifier [HEDGE]:** Traditional 594/3 (Kenyon 1891: 'The traditional date for Solon's legislation is 594 B.C.'; Ch. 15: 'widely accepted; some argue later'). Debt-slavery abolition checked in Ath. Pol. 6.1 (Kenyon 1891 scan). Not 'firm': mark 'traditional'.
+14. [OK] c. 590–580 BCE — The New York kouros carved (Met 32.11.1); the Halieis acropolis destroyed — Met; Boyd & Jameson (71) — approximate.
+    - **Verifier [OK]:** Met 32.11.1 ca. 590–580 BCE (API); Halieis destruction ca. 590–580 (Boyd & Jameson p. 328).
+15. [OK] 585 BCE — The eclipse Thales was said to predict ends a Lydian–Median battle — Hdt. 1.74, Godley's note "May 28, 585 B.C." — firm date for the eclipse; the story is traditional.
+    - **Verifier [OK]:** Godley Loeb I note: 'May 28, 585 B.C.'; Ch. 19 dossier (NASA canon) agrees: 28 May 585 BCE (Julian). Add 'Herodotus says Thales foretold only the year' (Ch. 19).
+16. [OK] c. 580 BCE — Acragas (Agrigento) founded from Gela — Thuc. 6.4 (108 years after Gela) — traditional.
+    - **Verifier [OK]:** Crawley's print: 'Near one hundred and eight years after the foundation of Gela' → c. 580; Ch. 14 'c. 580'. Traditional.
+17. [HEDGE] 561/0 BCE — Peisistratos seizes the Acropolis — *Ath. Pol.* 14 (archon Comeas) (60) — firm-ish.
+    - **Verifier [HEDGE]:** Ath. Pol. 14.1 (Kenyon 1891: archonship of Comeas; Kenyon dates it 560). Modern 561/0, = Ch. 15. Print '561/0 BCE (traditional)' — not 'firm-ish'. Note: Peisistratus held power three times (Ch. 15); the 546 return is 'fairly firm'.
+18. [OK] c. 546 BCE — After Persia conquers Ionia, Thales and Bias propose Greek unity plans — Hdt. 1.170 (56) — approximate.
+    - **Verifier [OK]:** Hdt. 1.170 (Godley scan); 'c. 546' is inferred from the Persian conquest of Ionia after Sardis (c. 547/6; Livius 'Cyrus': 'In c. 547').
+19. [FIXED] c. 540 BCE — Phocaeans fight Etruscans and Carthaginians off Sardinia (Alalia) — Hdt. 1.166 — approximate (Herodotus gives no year).
+    - **Verifier [FIXED]:** Hdt. 1.165–166 (Godley scan) gives no year; Ch. 14 uses 'c. 540–535' (Inventory Italia intro). Print 'c. 540–535 BCE' to match.
+20. [FIXED] 550–500 BCE — Altar of the Twelve Gods built in the Athenian Agora — Agathe monument record (66) — approximate.
+    - **Verifier [FIXED]:** Agathe: 550–500 BCE; Thuc. 6.54 (Crawley scan): dedicated by the younger Pisistratus as archon. The finished spread p2-c09-s3-olympians.html prints 'Around 522 BCE ... dedicated an Altar of the Twelve Gods'. Print 'c. 522 BCE' for consistency.
+21. [OK] late 6th century BCE — The Southeast Fountain House supplies public water in Athens — Agathe (84) — approximate.
+    - **Verifier [OK]:** Agathe: Southeast Fountain House 'Late 6th B.C.'.
+22. [OK] 528/7 BCE — Peisistratos dies; his sons Hippias and Hipparchos rule — *Ath. Pol.* 17 (archon Philoneos) — firm-ish.
+    - **Verifier [OK]:** Ath. Pol. 17.1 (Kenyon 1891: archonship of Philoneos, Kenyon 527); modern 528/7 = Ch. 15 ('fairly firm').
+23. [OK] 511/10 BCE — Hippias expelled from Athens — *Ath. Pol.* 19 (archon Harpactides) — firm-ish.
+    - **Verifier [OK]:** Ath. Pol. 19.6 (Kenyon 1891: archon Harpactides, '511 B.C.'); 511/10 = Ch. 15 ('firm').
+24. [OK] 508/7 BCE — Cleisthenes' reforms: 10 tribes, demes (claim 90) — *Ath. Pol.* 21; Livius — firm.
+    - **Verifier [OK]:** Ath. Pol. 21 (Kenyon 1891; Isagoras archon 508); 508/7 = Ch. 15 ('firm'). 'Demes' fine; the 10 tribes and 30 trittyes confirmed in Ath. Pol. 21.
+25. [OK] c. 500 BCE — Boundary stones mark the Athenian Agora — Lang & Camp 2004; Agathe (63–64) — approximate.
+    - **Verifier [OK]:** Lang & Camp p. 5; Agathe 'Ca. 500 B.C.'.
 
 **Meanwhile, elsewhere**
-26. 770 BCE — The Eastern Zhou period begins in China — Met 2021.259 record — conventional.
-27. 668–627 BCE — Ashurbanipal rules Assyria from Nineveh — Met 322030 record — firm.
-28. 664–610 BCE — Psamtik (Psammetichus) I reunites Egypt — Livius — firm.
-29. c. 620 BCE — Greek traders settle at Naukratis in Egypt — Livius — approximate.
-30. 612 BCE — Nineveh sacked by Babylonians and Medes — Livius — firm.
-31. 587/586 BCE — Nebuchadnezzar II (r. 605–562) destroys Jerusalem — Livius; Met 321676 — firm.
-32. c. 585 BCE — Tyre submits to Babylon; Carthage takes the lead among western Phoenicians — Livius — approximate.
-33. 560–546 BCE — Croesus of Lydia strikes gold coins — Met 26.59.2; Livius (Croesus 560–547) — firm-ish.
-34. 551 BCE — Confucius born (traditional date) — SEP "Confucius" — traditional.
-35. 550–539 BCE — Cyrus of Persia defeats the Medes (550), takes Sardis (c. 547) and Babylon (Oct. 539) — Livius — firm.
-36. 525 / 522 BCE — Cambyses conquers Egypt; Darius I becomes king (522–486) — Livius — firm.
+26. [OK] 770 BCE — The Eastern Zhou period begins in China — Met 2021.259 record — conventional.
+    - **Verifier [OK]:** Met record (2021.259): 'Eastern Zhou dynasty (770–256 BCE)'; Part II ends the Western Zhou at 771. Conventional.
+27. [OK] 668–627 BCE — Ashurbanipal rules Assyria from Nineveh — Met 322030 record — firm.
+    - **Verifier [OK]:** Met 86.11.413: 'ca. 668–627 BCE'.
+28. [OK] 664–610 BCE — Psamtik (Psammetichus) I reunites Egypt — Livius — firm.
+    - **Verifier [OK]:** Livius 'Psammetichus I': 'ruler of Egypt from 664 to 610'.
+29. [HEDGE] c. 620 BCE — Greek traders settle at Naukratis in Egypt — Livius — approximate.
+    - **Verifier [HEDGE]:** Livius 'Psammetichus I': 'c.620: Psammetichus founds Naucratis'; Ch. 14 'late 7th c.' (BM). Herodotus 2.178 credits Amasis (570–526) with giving it to the Greeks. Print 'late 600s BCE'.
+30. [OK] 612 BCE — Nineveh sacked by Babylonians and Medes — Livius — firm.
+    - **Verifier [OK]:** Livius 'Psammetichus I' and 'Nebuchadnezzar II': '612: The Assyrian capital Nineveh captured by the Babylonians and Medes'.
+31. [OK] 587/586 BCE — Nebuchadnezzar II (r. 605–562) destroys Jerusalem — Livius; Met 321676 — firm.
+    - **Verifier [OK]:** Livius 'Nebuchadnezzar II': ruled 605–562; '587 (or 586): Second capture of Jerusalem'. Met 86.11.60 cylinder ca. 604–562.
+32. [OK] c. 585 BCE — Tyre submits to Babylon; Carthage takes the lead among western Phoenicians — Livius — approximate.
+    - **Verifier [OK]:** Livius 'Nebuchadnezzar II': '585: Peace with Tyre, after a siege that had lasted thirteen years'; Livius 'Carthage': after Tyre's fall in 585 Carthage 'became the leader of the Phoenician colonies in the west'. Keep 'c. 585'.
+33. [OK] 560–546 BCE — Croesus of Lydia strikes gold coins — Met 26.59.2; Livius (Croesus 560–547) — firm-ish.
+    - **Verifier [OK]:** Met 26.59.2 gold stater ca. 560–546 BCE (API); Livius 'Croesus': reign 'may have lasted from 560 to 547'.
+34. [OK] 551 BCE — Confucius born (traditional date) — SEP "Confucius" — traditional.
+    - **Verifier [OK]:** SEP 'Confucius': 'trad. 551–479 BCE'; birth date from the Gongyang Commentary. Traditional.
+35. [OK] 550–539 BCE — Cyrus of Persia defeats the Medes (550), takes Sardis (c. 547) and Babylon (Oct. 539) — Livius — firm.
+    - **Verifier [OK]:** Livius 'Cyrus': Medes 550 ('or 554/553 according to another chronology'), Sardis 'c. 547', Babylon 'October 539'.
+36. [OK] 525 / 522 BCE — Cambyses conquers Egypt; Darius I becomes king (522–486) — Livius — firm.
+    - **Verifier [OK]:** Livius 'Cambyses II': 'In 525, he conquered Egypt'; 'Darius I ... reign lasted from 522 to 486'.
 
 Optional extras, outside the 36:
 - the Etruscan Monteleone chariot, 2nd quarter of the 6th century (Met 03.23.1);
