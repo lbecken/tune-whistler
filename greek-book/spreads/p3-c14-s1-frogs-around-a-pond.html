@@ -10,6 +10,8 @@
     .p3c14s1 .dot { display: inline-block; width: 2.6mm; height: 2.6mm; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 .25mm var(--paper); vertical-align: -.35mm; margin-right: 1.6mm; }
     /* shrink the colony discs drawn by the map tool (badge symbol) so close neighbors stay apart */
     .p3c14s1 svg.wds-map g > circle[r="4.7"] { r: 3.5px; }
+    /* the map tool sets scale-bar text at 6.6 pt; lift it to the book's 7 pt minimum */
+    .p3c14s1 #map-colonies .map-colonies-t0, .p3c14s1 #map-colonies-sicily .map-colonies-sicily-t0 { font-size: 7px; }
     /* key */
     .p3c14s1 .key { padding: 2.6mm 3.4mm 2.6mm; font: 400 7.2pt/9.4pt var(--f-sans); color: var(--ink); }
     .p3c14s1 .key h4 { font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 1.8mm; }
@@ -31,7 +33,7 @@
     .p3c14s1 .inset .foot b, .p3c14s1 .inset .arrive b { color: var(--ink); }
     /* subheads in the lower band */
     .p3c14s1 .subhead { font: 700 7.5pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); padding-bottom: 1.6mm; border-bottom: .3mm solid var(--rule); margin: 0 0 2.6mm; }
-    .p3c14s1 ol.steps.two { display: block; columns: 2; column-gap: 4mm; font-size: 8pt; line-height: 10.6pt; }
+    .p3c14s1 ol.steps.two { display: block; columns: 2; column-gap: 4mm; font-size: 8.2pt; line-height: 11pt; }
     .p3c14s1 ol.steps.two > li { break-inside: avoid; margin-bottom: 2.2mm; }
     .p3c14s1 .src { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
     .p3c14s1 .box.wds dl { margin: 0; display: grid; grid-template-columns: auto 1fr; column-gap: 2.4mm; row-gap: 1.2mm; }
@@ -110,6 +112,7 @@
       <li><b>False starts</b>The settlers spent two years on an offshore island, then six on the mainland.</li>
       <li><b>A hole in the sky</b>Libyans guided them to a site with “a hole in the sky”: plenty of rain. Cyrene was founded about 631 BCE.</li>
       <li><b>The oath</b>A stone carved in the 300s BCE claims to copy the founders’ oath. They burned wax figures, praying that an oath-breaker would “melt and flow away like the figures.” Whether it is genuine is debated.</li>
+      <li><b>A dynasty</b>Battus founded a line of kings that lasted eight generations.</li>
     </ol>
     <p class="src">Herodotus 4.150–158, trans. A. D. Godley, 1921; oath translated for this book.</p>
   </div>

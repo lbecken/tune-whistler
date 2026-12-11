@@ -3258,6 +3258,100 @@
       2400
     ]
   },
+  "c15s2-draco-law-stone": {
+    "file": "assets/img/c15s2-draco-law-stone.jpg",
+    "title": "Draco's law on homicide, republished on stone 409/8 BCE, Epigraphic Museum, Athens (EM 6602, IG I³ 104)",
+    "author": "TimeTravelRome",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Republication_of_Draco_Law_on_homicide_-_408-409_BC.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Republication_of_Draco_Law_on_homicide_-_408-409_BC.jpg/1920px-Republication_of_Draco_Law_on_homicide_-_408-409_BC.jpg",
+    "width": 1498,
+    "height": 2010,
+    "note": "",
+    "ref": "File:Republication of Draco Law on homicide - 408-409 BC.jpg",
+    "credit": "https://www.flickr.com/photos/168399512@N02/52027752370/",
+    "crop": [
+      0.12,
+      0.07,
+      0.78,
+      0.72
+    ],
+    "sourceSize": [
+      3713,
+      5397
+    ]
+  },
+  "c15s2-eupalinos-tunnel": {
+    "file": "assets/img/c15s2-eupalinos-tunnel.jpg",
+    "title": "Inside the tunnel of Eupalinos, Samos",
+    "author": "GrigorisKoulouriotis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%95%CF%85%CF%80%CE%B1%CE%BB%CE%AF%CE%BD%CE%B5%CE%B9%CE%BF_%CF%8C%CF%81%CF%85%CE%B3%CE%BC%CE%B1_03.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/%CE%95%CF%85%CF%80%CE%B1%CE%BB%CE%AF%CE%BD%CE%B5%CE%B9%CE%BF_%CF%8C%CF%81%CF%85%CE%B3%CE%BC%CE%B1_03.jpg/3840px-%CE%95%CF%85%CF%80%CE%B1%CE%BB%CE%AF%CE%BD%CE%B5%CE%B9%CE%BF_%CF%8C%CF%81%CF%85%CE%B3%CE%BC%CE%B1_03.jpg",
+    "width": 2600,
+    "height": 1649,
+    "note": "",
+    "ref": "File:Ευπαλίνειο όρυγμα 03.jpg",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0,
+      1,
+      0.95
+    ],
+    "sourceSize": [
+      4239,
+      2830
+    ]
+  },
+  "c15s2-gortyn-code": {
+    "file": "assets/img/c15s2-gortyn-code.jpg",
+    "title": "The law code of Gortyn, Crete, about 450 BCE (detail of the inscribed wall)",
+    "author": "Carole Raddato",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Law_Code_of_Gortyn_dated_to_the_early_5th_century_BC,_Gortyn_-_29906650124.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/The_Law_Code_of_Gortyn_dated_to_the_early_5th_century_BC%2C_Gortyn_-_29906650124.jpg/3840px-The_Law_Code_of_Gortyn_dated_to_the_early_5th_century_BC%2C_Gortyn_-_29906650124.jpg",
+    "width": 2600,
+    "height": 1722,
+    "note": "",
+    "ref": "File:The Law Code of Gortyn dated to the early 5th century BC, Gortyn - 29906650124.jpg",
+    "credit": "https://www.flickr.com/photos/41523983@N08/29906650124/",
+    "sourceSize": [
+      4928,
+      3264
+    ]
+  },
+  "c15s2-tyrannicides-naples": {
+    "file": "assets/img/c15s2-tyrannicides-naples.jpg",
+    "title": "Harmodius and Aristogeiton, Roman marble copy, National Archaeological Museum, Naples",
+    "author": "Elliott Brown",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Archaeological_Museum_of_Naples_-_Tyrannicide_group_-_Harmodius_and_Aristogeiton.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/National_Archaeological_Museum_of_Naples_-_Tyrannicide_group_-_Harmodius_and_Aristogeiton.jpg",
+    "width": 1347,
+    "height": 2600,
+    "note": "",
+    "ref": "File:National Archaeological Museum of Naples - Tyrannicide group - Harmodius and Aristogeiton.jpg",
+    "credit": "Flickr: National Archaeological Museum of Naples - Tyrannicide group - Harmodius and Aristogeiton",
+    "crop": [
+      0.17,
+      0.02,
+      0.67,
+      0.97
+    ],
+    "sourceSize": [
+      3216,
+      4288
+    ]
+  },
   "c16s1-boreads-cup": {
     "file": "assets/img/c16s1-boreads-cup.jpg",
     "title": "Laconian kylix attributed to the Boreads Painter, c. 570–560 BCE, Met 50.11.7",
@@ -3464,6 +3558,31 @@
     "sourceSize": [
       6000,
       4000
+    ]
+  },
+  "c17s3-athens-1896-stadium": {
+    "file": "assets/img/c17s3-athens-1896-stadium.jpg",
+    "title": "The Panathenaic Stadium, Athens, during the 1896 Olympic Games, seen from the top of the tiers",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Athens_1896-The_Pan-Athenian_stadium_from_the_top_of_the_tiers.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Athens_1896-The_Pan-Athenian_stadium_from_the_top_of_the_tiers.jpg",
+    "width": 2160,
+    "height": 1552,
+    "note": "",
+    "ref": "File:Athens 1896-The Pan-Athenian stadium from the top of the tiers.jpg",
+    "credit": "https://www.olympic.org/photos/athens-1896/all-photos",
+    "crop": [
+      0,
+      0,
+      1,
+      0.97
+    ],
+    "sourceSize": [
+      2160,
+      1600
     ]
   },
   "c17s3-zanes-bases": {

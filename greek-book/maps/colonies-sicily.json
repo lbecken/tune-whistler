@@ -25,17 +25,17 @@
  "legend": false,
  "scalebar": {
   "position": [
-   3,
-   86
+   62,
+   84.5
   ],
   "km": 50,
   "miles": true
  },
  "labels": [
   {
-   "text": "TYRRHENIAN SEA",
-   "lon": 15.0,
-   "lat": 39.25,
+   "text": "TYRRHENIAN\nSEA",
+   "lon": 15.2,
+   "lat": 39.45,
    "kind": "sea",
    "size": 7.6
   },
@@ -75,7 +75,7 @@
   },
   {
    "text": "PHOENICIANS",
-   "lon": 12.85,
+   "lon": 12.98,
    "lat": 38.42,
    "kind": "region",
    "size": 7,
@@ -272,7 +272,7 @@
    "badgeColor": "#8A8178",
    "sub": "from Gela, trad. 580",
    "subSize": 7,
-   "pos": "SW"
+   "pos": "S"
   },
   {
    "text": "Lipara",

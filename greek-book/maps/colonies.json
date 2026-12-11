@@ -99,7 +99,7 @@
  },
  "scalebar": {
   "position": [
-   372,
+   354,
    158
   ],
   "km": 500,
@@ -320,8 +320,8 @@
   },
   {
    "text": "IBERIA",
-   "lon": -3.4,
-   "lat": 37.75,
+   "lon": -3.7,
+   "lat": 37.25,
    "kind": "region",
    "size": 8.2,
    "spacing": 0.3,

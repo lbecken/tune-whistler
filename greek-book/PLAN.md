@@ -204,6 +204,8 @@ Several research items were only verified at headline level. Every chapter gets 
 
 **Repository layout.** Everything lives in `greek-book/`: `spreads/` (content), `styles/`, `tools/`, `assets/` (maps, diagrams, image manifest), `dist/` (PDFs). Downloaded photographs are cached, not committed; the manifest lets them be re-fetched.
 
+- Ch14 s2: the Vix krater hero is a dim visitor photo through glass (PD); look for a better licensed photo. Abu Simbel pointer assumes the facade faces east (second colossus from the south = second from the left); Aegina coin card says "6th century" though AIC dates the piece 650–600.
+
 ## After the book
 
 - Requested by the owner: once the book is finished, write guidelines for running a project like this (different subject, same research depth and professional layout) with an Opus model as lead, aimed at the weaknesses seen here: self-review of rendered pages, staying inside verified facts, cross-chapter consistency, word limits. Do not start before the book is done.
