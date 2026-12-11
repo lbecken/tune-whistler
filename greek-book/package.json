@@ -1,0 +1,22 @@
+{
+  "name": "wine-dark-sea",
+  "private": true,
+  "type": "module",
+  "description": "Wine-Dark Sea: an illustrated history of ancient Greece (HTML to PDF book)",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "lint": "node tools/lint.mjs",
+    "images": "node tools/img.mjs fetch"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5",
+    "@fontsource/gentium-book-plus": "^5",
+    "@fontsource/source-sans-3": "^5",
+    "@fontsource/source-serif-4": "^5",
+    "d3-geo": "^3",
+    "d3-geo-projection": "^4",
+    "pdf-lib": "^1.17.1",
+    "sharp": "^0.33",
+    "topojson-client": "^3"
+  }
+}

@@ -1,0 +1,199 @@
+# WINE-DARK SEA
+### The Epic Story of Ancient Greece — from the heroes of Troy to the heirs of Alexander
+
+*Working title. "Wine-dark sea" is Homer's own phrase for the Aegean. Alternates: "Beyond the Odyssey", "The Long Way Home".*
+
+A book plan: an illustrated history of ancient Greece for a smart 15-year-old who arrived via *EPIC: The Musical*.
+
+---
+
+## 1. The idea
+
+**Reader.** Fifteen, sharp, already emotionally invested in Odysseus, Athena, Poseidon, Penelope. She knows the songs; she doesn't yet know that Troy is a real place you can visit, that Mycenaean palaces kept tax records, or that the Odyssey was sung for centuries before anyone wrote it down.
+
+**Promise.** Start from the story she loves and walk outward: from the song to the poem, from the poem to the Bronze Age world behind it, then forward through 3,000 years to the reason a musical about a Greek king went viral in the 2020s.
+
+**Voice.** A knowledgeable older friend, not a textbook. Direct, curious, occasionally funny, never talking down. Honest about what we don't know ("probably", "the evidence suggests") and honest about the dark parts — slavery, the exclusion of women, the brutality of war — stated plainly, without sensationalism.
+
+**Spine.** Chronological. Eight parts follow the timeline; a timeline ribbon runs along the foot of every spread so the reader always knows *when* she is. Thematic chapters (myth, Olympics, theatre, science, art) sit at the point in time where they belong.
+
+**The EPIC thread.** A recurring "EPIC connection" box links chapters to sagas and songs (by title only — no lyrics are quoted), and Chapter 8 compares the musical with Homer saga by saga. It is a doorway, not a gimmick: it appears where it genuinely helps, heavily in Parts I–II and lightly afterwards.
+
+**Language.** English (assumed — easy to change before writing starts).
+
+---
+
+## 2. Format and design
+
+| | |
+|---|---|
+| Page | 216 × 280 mm portrait (the classic DK Eyewitness trim), designed as double-page spreads |
+| Length | ≈ 135 spreads ≈ 270 pages; ≈ 55,000 words; ≈ 600 images, 45 maps, 40 diagrams |
+| Outputs | Two PDFs: **spreads** (for laptop/tablet) and **single pages** (for print). Also one PDF per part while in progress |
+| Words per spread | 350–550, split into a standfirst, 2–4 short text blocks, captions and boxes |
+
+**Look.** Vase-painting meets modern museum catalogue. Warm marble-coloured paper, black-glaze ink, terracotta as the signature colour, Aegean blue for maps and sea. A meander (Greek key) band is the recurring ornament. Each part has its own accent colour on tabs, headings and the timeline ribbon:
+
+| Part | Accent |
+|---|---|
+| I Age of Heroes | Bronze gold |
+| II Songs and Gods | Tyrian purple |
+| III Rise of the Polis | Terracotta |
+| IV Persian Wars | Crimson |
+| V Golden Age | Aegean blue |
+| VI Greeks Against Greeks | Iron grey-red |
+| VII Alexander's World | Deep teal and gold |
+| VIII The Long Echo | Olive green |
+
+**Type.** Cormorant Garamond for display, Source Serif 4 for body, Source Sans 3 for captions and boxes, Gentium Book Plus for words in Greek script (all open-licence).
+
+**Spread types** (the variety is what makes DK books work):
+1. **Part opener** — full-bleed photograph, part title, dates, a 120-word scene-setter, "what was happening elsewhere".
+2. **Story spread** — hero image, standfirst, narrative text, 4–6 captioned images, one or two boxes.
+3. **Object in focus** — one artefact large, cut out, with leader-line annotations (Mask of Agamemnon, a trireme, the Antikythera mechanism).
+4. **Map spread** — custom map with numbered events (Odysseus' route, the colonies, Xerxes' invasion, Alexander's march).
+5. **Cutaway / how it worked** — vector diagram (hoplite kit, temple orders, theatre, Greek house, Olympia site plan).
+6. **Gallery** — grid of profiles (Olympians, monsters, philosophers, the Seven Wonders).
+7. **Timeline spread** — one per part, plus the master timeline.
+8. **Big question** — a debate laid out as evidence for and against (Was there a Trojan War? Should the Parthenon Marbles go back? Was Alexander "great"?).
+
+**Recurring boxes.**
+- **EPIC connection** — where the musical meets the history.
+- **How do we know?** — the evidence: a dig, a text, a DNA study.
+- **Mythbuster** — statues weren't white; 300 Spartans weren't alone; no ancient torch relay.
+- **In their own words** — a short quotation from an ancient source (public-domain or fresh translation).
+- **Greek word** — a word in Greek script, its meaning and its English descendants (*xenia, kleos, nostos, hubris, demokratia*).
+- **Meanwhile, elsewhere** — Egypt, Persia, India, China, the Americas at the same moment.
+- **Face of Greece** — a short biography card.
+
+**Images — what is realistic.**
+- *Photographs and art*: openly licensed only — Wikimedia Commons, The Met, Cleveland Museum of Art and similar open-access collections, NASA satellite imagery, and public-domain paintings and engravings (Flaxman's Odyssey outlines, Waterhouse, Alma-Tadema, Draper, Klenze). Every image is logged with title, author, source and licence, and credited at the back.
+- *Maps*: drawn for the book from public-domain Natural Earth data, in one consistent style.
+- *Illustrations*: vector diagrams, cutaways, family trees and ornaments drawn for the book in a flat, vase-painting-inspired style. There is no painterly image generator in this toolchain, so reconstruction scenes come from public-domain art and photographs of models/reconstructions rather than new paintings.
+
+---
+
+## 3. Structure: 8 parts, 45 chapters
+
+Numbers in brackets are spreads. Each part also has an opener spread and ends with a timeline.
+
+### Front matter (6)
+Cover · Title and dedication · Contents and how to use this book · **Prologue: The Song and the Scroll** (2) — why a 2,700-year-old poem became a hit musical, and a saga-by-saga guide to where the real story is in this book · **The Greek World at a Glance** — master map and a 3,000-year master timeline.
+
+### Part I — The Age of Heroes (c. 3200–1100 BCE)
+*The real Bronze Age world that the Trojan War stories remember.*
+
+1. **A Land Made of Sea** (2) — mountains, 6,000 islands, thin soil, olives and vines; why geography produced hundreds of small states and a nation of sailors. *Visuals: satellite image of the Aegean, relief map, olive/vine/grain triad.*
+2. **The Minoans: Palaces of the Bull** (3) — Knossos, frescoes, bull-leaping, Linear A (still unread), the Minotaur myth, the Thera eruption and Akrotiri. *Object in focus: the bull-leaping fresco. How do we know: Evans' reconstructions — helpful or misleading?*
+3. **The Mycenaeans: Lords of Gold** (3) — Mycenae's Lion Gate and shaft graves, Pylos, the wanax and his palace economy, Linear B and its decipherment, the Griffin Warrior and the Combat Agate, ancient DNA. *Object in focus: the "Mask of Agamemnon".*
+4. **Troy: The War Behind the Song** (3) — Schliemann, the nine cities of Hisarlik, Hittite letters about Wilusa and Ahhiyawa, the Uluburun wreck and Bronze Age trade. *Big question: was there a Trojan War? Mythbuster: the Horse.*
+5. **The Great Collapse** (2) — around 1200 BCE the palaces burn; drought, earthquakes, Sea Peoples, system failure; writing is lost. *Map: the collapse across the eastern Mediterranean.*
+
+### Part II — Songs and Gods (c. 1100–700 BCE, and the myths)
+*How the stories were made, and what they say.*
+
+6. **Out of the Dark: Bards and the Alphabet** (2) — Lefkandi, oral poetry and how singers composed, the Phoenician alphabet becomes Greek, Nestor's Cup. *Greek word: aoidos. Feature: write your name in Greek.*
+7. **The Iliad: The Rage of Achilles** (2) — fifty days in a ten-year war; Achilles, Hector, Patroclus, Priam; kleos and the price of glory. *Visuals: vase paintings of each scene.*
+8. **The Odyssey: The Long Way Home** (4) — the centrepiece. (a) Map of the wanderings and the real places later Greeks pinned them to; (b) the poem's structure, xenia and nostos; (c) **EPIC and Homer, saga by saga** — what the musical keeps, changes and invents (Polites, Astyanax and the Epic Cycle, "God Games", Zeus' choice, Poseidon); (d) Penelope, Circe, Calypso, Athena — the women who run the story; where is Ithaca?
+9. **From Chaos to Olympus** (4) — Hesiod's creation story, Titans and the war for heaven, Prometheus and Pandora; the twelve Olympians as a gallery; a divine family tree.
+10. **Heroes and Monsters** (3) — Heracles' labours, Perseus, Theseus, Jason and Medea, Atalanta; a bestiary (Medusa, Hydra, Chimera, Sirens, Scylla); what heroes were *for*.
+11. **The Underworld** (2) — map of Hades, Persephone and the seasons, Orpheus, the judges, what Greeks actually expected after death, the Eleusinian Mysteries.
+12. **Living with the Gods** (2) — sacrifice, festivals, temples as houses for gods, Delphi and its oracle, curse tablets and everyday magic. *Did they really believe it?*
+
+### Part III — The Rise of the Polis (c. 800–500 BCE)
+*Greece reinvents itself as a world of city-states.*
+
+13. **The City-State** (2) — what a polis was; agora and acropolis; citizens and outsiders; about 1,000 of them. *Diagram: anatomy of a polis.*
+14. **Greeks Overseas** (2) — colonies from Spain to the Black Sea, "frogs around a pond", trade, the first coins. *Map spread.*
+15. **Hoplites, Tyrants and Lawgivers** (2) — the phalanx and why it mattered politically; tyrants; Draco, Solon, Peisistratos, Cleisthenes. *Cutaway: a hoplite's kit.*
+16. **Sparta** (3) — two kings, the agoge, helots, unusually free Spartan women, and how much of the legend is later myth-making. *Mythbuster: babies and cliffs.*
+17. **The Olympic Games** (3) — Olympia site plan, the events, the sacred truce, nudity and olive wreaths, cheats and superstars (Milo, Leonidas of Rhodes), the Heraia and Cynisca, the other three great games. *Mythbuster: the torch relay.*
+18. **Sappho's Lyre** (2) — lyric poetry (Sappho, Archilochus, Pindar), kouroi and korai, black-figure vases; how an art style grows up.
+19. **The First Scientists** (2) — Thales, Anaximander, Heraclitus, Pythagoras: asking "what is everything made of?" without answering "the gods".
+
+### Part IV — The Persian Wars (499–479 BCE)
+*A handful of quarrelsome cities against the largest empire on Earth.*
+
+20. **The Empire of the Great King** (2) — Persia from its own side: Cyrus, Darius, Persepolis, the Royal Road, a tolerant superpower. *Map: the empire at full extent.*
+21. **Marathon** (2) — the Ionian Revolt, 490 BCE, the battle step by step. *Mythbuster: who ran where.*
+22. **Thermopylae** (2) — Xerxes' invasion, the pass, Leonidas — and the 7,000 other Greeks. *Battle map.*
+23. **Salamis and Plataea** (3) — Themistocles' silver and his fleet, Athens burned, the sea battle, Artemisia, the final land victory. *Cutaway: the trireme.*
+24. **Herodotus Invents History** (1) — the first historian, his method, his tall tales.
+
+### Part V — The Golden Age (479–431 BCE)
+*Fifty years in one city that changed everything.*
+
+25. **Athens Takes the Lead** (2) — the Delian League becomes an empire; Pericles; Aspasia.
+26. **Democracy: Power to (Some of) the People** (3) — Assembly, Council, lottery machines, juries of hundreds, ostracism; who was left out; how it differs from ours. *Object in focus: ostraka with Themistocles' name.*
+27. **The Acropolis** (4) — the building programme; the Parthenon's architecture and optical tricks; the three orders; frieze, metopes and pediments; the statues were painted. *Big question: the Parthenon Marbles.*
+28. **The Theatre** (3) — the Dionysia, masks and chorus, Aeschylus, Sophocles, Euripides, Aristophanes; anatomy of a theatre (Epidaurus); why tragedy still works.
+29. **A Day in Athens** (3) — house, food, clothes, school, money, the gymnasium, the symposium, the agora.
+30. **The Other Greeks** (2) — women's lives, enslaved people (including the Laurion silver mines), metics; the people democracy stood on.
+31. **Clay, Bronze and Marble** (3) — how a red-figure vase was made and how to read one; lost-wax bronze; from stiff kouros to living bodies; the Riace warriors.
+32. **Healers and Thinkers** (2) — Hippocrates and the sanctuary of Asclepius; the sophists; Democritus' atoms; Anaxagoras says the Sun is a rock.
+
+### Part VI — Greeks Against Greeks (431–336 BCE)
+*The golden age destroys itself.*
+
+33. **The Peloponnesian War** (4) — causes, the plague, Melos, Alcibiades, the Sicilian disaster, Athens starved into surrender; Thucydides as the first "scientific" historian. *Map and timeline.*
+34. **Socrates, Plato, Aristotle** (4) — the questioning method, the trial and the hemlock; Plato's Academy and the Cave; Aristotle, who studied everything; one teacher-pupil chain that runs on to Alexander.
+35. **The Fourth-Century Shuffle** (2) — Xenophon and the Ten Thousand, Sparta's fall, Epaminondas and the Sacred Band of Thebes.
+36. **Philip of Macedon** (2) — a kingdom on the edge, the sarissa phalanx, Chaeronea, murder at the theatre; the royal tombs at Vergina and the restored palace of Aigai.
+
+### Part VII — Alexander's World (336–30 BCE)
+*Greek culture goes global.*
+
+37. **Alexander** (4) — the march from Macedon to India as a map spread; Granicus, Issus, Gaugamela; cities named Alexandria; death at 32. *Big question: "Great"?*
+38. **The Successor Kingdoms** (2) — Ptolemies, Seleucids, Antigonids; Greek kings in Afghanistan and Greek-style Buddhas in Gandhara.
+39. **Alexandria** (2) — the Library and Museum, the Lighthouse, a multicultural megacity. *Mythbuster: the single great fire.*
+40. **The Great Age of Science** (4) — Euclid, Archimedes, Eratosthenes measuring the Earth, Aristarchus' Sun-centred idea, Hipparchus, Heron's machines; **the Antikythera mechanism** as an object in focus.
+41. **Drama in Stone** (3) — Hellenistic sculpture (Nike of Samothrace, Laocoön, Venus de Milo); Stoics, Epicureans and Cynics; the Seven Wonders as a gallery.
+
+### Part VIII — The Long Echo (146 BCE – today)
+*How Greece ended, and why it never did.*
+
+42. **Rome Conquers Greece — and Vice Versa** (2) — Pyrrhus, the sack of Corinth, Cleopatra (the last Hellenistic ruler) and Actium; Romans go to school in Athens.
+43. **Byzantium and the Survival of Greek Learning** (3) — Plutarch, Galen, Ptolemy, Hypatia; the last ancient Olympics; Constantinople; Byzantine scribes, Baghdad's translators, the Renaissance; how thin the thread was.
+44. **Digging Up Greece** (2) — Schliemann, Evans, Ventris; underwater archaeology; DNA, isotopes, and the Herculaneum scrolls read by X-ray and AI — a whole scroll in 2026.
+45. **Greece Is Everywhere** (3) — words you already speak; democracy, theatre, the 1896 Olympics, columns on banks and parliaments; myth in books, games and musicals — ending back at EPIC; plus modern Greece and the sites you can visit.
+
+### Back matter (7)
+Who's who: gods (with family tree) · Who's who: people · Glossary with pronunciation · The Greek alphabet · What to read, watch and listen to next (Emily Wilson's *Odyssey*, Madeline Miller, Stephen Fry, museums online) · Sources and notes · Image credits · Index.
+
+---
+
+## 4. What the research changed
+
+Things confirmed or updated by the research pass, which the text must get right:
+
+- **Thera eruption**: "around 1600 BCE", no single year — the dating is still argued.
+- **Trojan War**: Troy was real and important; Hittite texts name Wilusa and Ahhiyawa; a war as Homer tells it is unproven.
+- **Bronze Age collapse**: a "perfect storm", not just the Sea Peoples.
+- **DNA**: Minoans and Mycenaeans were closely related, mostly descended from early Aegean farmers.
+- **Linear A**: still undeciphered; recent AI claims are unverified.
+- **Antikythera**: new work on the calendar ring (2024) and wreck finds to 2025.
+- **Herculaneum scrolls**: first words read 2023–24; a complete scroll reported read in 2026.
+- **Aigai palace**: reopened January 2024.
+- **Parthenon Marbles**: talks stalled as of late 2026; nothing returned. Recheck at publication.
+- **EPIC**: 9 sagas, 40 songs (Dec 2022 – Dec 2024); an animated film adaptation was announced in 2026; a follow-up, *Ilium*, is in the works. Recheck at publication.
+- **Sensitive topics**: slavery presented as central, not a footnote; women's lives from primary sources; pederasty noted briefly and factually as an unequal practice, not romanticised; Sparta not glorified.
+
+Several research items were only verified at headline level. Every chapter gets its own fact-check against primary and scholarly sources before it is laid out, with a sources list kept per chapter.
+
+---
+
+## 5. How it gets built
+
+**Toolchain.** Each spread is an HTML file using a shared stylesheet of components; a build script assembles them and headless Chromium prints the PDFs. Maps are generated from Natural Earth data by a small map tool. An image tool downloads each photograph, checks its licence, and records the credit. A lint step renders every spread and flags overflowing text or missing images.
+
+**Phases.**
+
+| Phase | Work | Output |
+|---|---|---|
+| 0 | Toolchain, design system, map and image tools; **pilot**: cover, prologue, Part II opener, Chapter 8 (Odyssey) | Pilot PDF for design sign-off |
+| 1–8 | Parts I–VIII in order. Per chapter: fact-checked brief → text and image sourcing → layout → render → review | One PDF per part |
+| 9 | Back matter, cross-references, full fact-check and consistency pass, credits, index | Final spreads PDF and pages PDF |
+
+**Quality gates per chapter.** Facts sourced · every image openly licensed and logged · no text overflow · reads well aloud · passes a visual review of the rendered spreads.
+
+**Repository layout.** Everything lives in `greek-book/`: `spreads/` (content), `styles/`, `tools/`, `assets/` (maps, diagrams, image manifest), `dist/` (PDFs). Downloaded photographs are cached, not committed; the manifest lets them be re-fetched.
