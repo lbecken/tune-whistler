@@ -12,6 +12,7 @@
     .lnds .triad { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 4mm; }
     .lnds .triad > div { border-left: .25mm solid var(--rule); padding-left: 2.6mm; }
     .lnds .triad > div:first-child { border-left: none; padding-left: 0; }
+    .lnds .triad img { display: block; width: 100%; height: 16mm; object-fit: cover; object-position: var(--pos, 50% 50%); margin-bottom: 1.8mm; }
     .lnds .triad h4 { font: 600 italic 12pt/1.1 var(--f-serif); color: var(--accent); margin: 0 0 1mm; }
     .lnds .triad p { font: 400 8pt/10.6pt var(--f-sans); color: var(--ink); margin: 0; }
     .lnds .triad-intro { font: 400 8pt/10.6pt var(--f-sans); color: var(--ink-soft); margin: 0 0 2mm; }
@@ -36,15 +37,13 @@
     </aside>
 
   <!-- ===== RIGHT PAGE ===== -->
-  <div class="stack" style="grid-column: c17 / c24e; grid-row: r1 / r3e">
+  <div class="stack" style="grid-column: c17 / c24e; grid-row: r1 / r12e">
     <header class="chapter-head sm">
       <div class="kicker">Chapter 1 · A Land Made of Sea</div>
       <h1>Walls of Rock, Roads of Water</h1>
     </header>
-    <p class="standfirst">Greece is mostly mountain, wrapped in sea and scattered across thousands of islands. Its soil is thin, its summers dry, its ground restless. This landscape did not decide Greek history, but <b>every farmer, sailor and city</b> had to live by its rules.</p>
-  </div>
+    <p class="standfirst">Greece is mostly mountain, wrapped in sea and scattered across thousands of islands. This landscape did not decide Greek history, but <b>every farmer, sailor and city</b> had to live by its rules.</p>
 
-  <div class="stack" style="grid-column: c17 / c24e; grid-row: r4 / r12e">
     <div class="facts">
       <div class="fact"><div class="big">c. ⅘</div><div class="lbl">of Greece is <b>mountain and hill</b> country</div></div>
       <div class="fact"><div class="big">2,918</div><div class="lbl">meters: <b>Mount Olympus</b>, the highest peak</div></div>
@@ -54,21 +53,21 @@
 
     <div class="text cols-2">
       <h3>Walls and corridors</h3>
-      <p>Ranges run the length of the mainland, with the Pindus as its spine. Between them lie a few large plains, in Thessaly and Macedonia, and many small ones. Today only about one-seventh of Greece is ploughland; nobody knows the figure for ancient times. Winters are mild and wet, summers hot and dry, and many streams run only after rain.</p>
+      <p>Ranges run the length of the mainland, with the Pindus as its spine. Between them lie a few large plains, in Thessaly and Macedonia. Today only about one-seventh of Greece is ploughland; nobody knows the figure for ancient times. Summers are hot and dry; many streams run only after rain.</p>
       <h3>The sea was the road</h3>
-      <p>Greece has about 13,700 km of coastline, more than the distance from Athens to Tokyo. In much of the Aegean, on a clear day, you can often see the next island before you lose sight of the last. Sailing had seasons: the poet Hesiod advised setting out “fifty days after the solstice” (<i>Works and Days</i> 663). In a modern test, a paddled reed boat took 15 days to cover the 120 km from Lavrio to Melos, eight of them stuck on Seriphos waiting out the wind.</p>
+      <p>Greece has about 13,700 km of coastline. Islands make up about one-fifth of its land. Sailing had seasons: the poet Hesiod advised setting out “fifty days after the solstice” (<i>Works and Days</i> 663, trans. Evelyn-White, 1914). In a modern test, a paddled reed boat took 15 days from Lavrio to Melos, eight of them stuck on Seriphos waiting out the wind.</p>
       <h3>Restless ground</h3>
-      <p>Greece is one of the most earthquake-prone regions in Europe: Africa is sliding under the Aegean a few centimeters a year. In early 2025 more than 25,000 small earthquakes shook the sea between Santorini and Amorgos as magma moved underground. Thera’s great eruption, around 1600 BCE, waits in <span class="xref" data-chapter="2">Chapter 2</span>.</p>
+      <p>Greece is one of the most earthquake-prone regions in Europe: Africa is sliding under the Aegean a few centimeters a year. In early 2025 more than 25,000 small earthquakes shook the sea between Santorini and Amorgos as magma moved underground. Thera’s great eruption comes in <span class="xref" data-chapter="2">Chapter 2</span>.</p>
       <h3>Did geography make the city-state?</h3>
-      <p>The classic answer: mountains split Greece into pockets, so Greeks lived in many small states, not one kingdom. Historians now stress that the sea also tied the pockets together. And why did the broad plains of Thessaly and Macedonia not become city-state country? Geography made small states possible, not inevitable (<span class="xref" data-chapter="13">Chapter 13</span>).</p>
+      <p>The classic answer: mountains split Greece into pockets, so Greeks lived in many small states, not one kingdom. Historians add that the sea tied the pockets together. And why did the broad plains of Thessaly and Macedonia not become city-state country? Geography made small states possible, not inevitable (<span class="xref" data-chapter="13">Chapter 13</span>).</p>
     </div>
 
     <div>
       <h3 class="subhead">The Mediterranean triad: grain, olive, vine</h3>
-            <div class="triad">
-        <div><h4>Grain</h4><p>Wheat and barley came with the first farmers, around 7000–6500 BCE. Classical Athens imported much of its grain.</p></div>
-        <div><h4>Olive</h4><p>Olive trees grew wild in Greece. By the Early Bronze Age, around 3000–2000 BCE, people tended them widely.</p></div>
-        <div><h4>Vine</h4><p>Late in the 5th millennium BCE, villagers at Dikili Tash in northern Greece were pressing wild grapes, probably for wine.</p></div>
+      <div class="triad">
+        <div><img data-img="c01-land-barley-ears" alt="Green ears of barley against a blue sky" style="--pos: 60% 22%"><h4>Grain</h4><p>Wheat and barley came with the first farmers, around 7000–6500 BCE. Classical Athens imported much of its grain.</p></div>
+        <div><img data-img="c01-land-olives-rhodes" alt="Green olives hanging among narrow olive leaves"><h4>Olive</h4><p>Olive trees grew wild in Greece. By the Early Bronze Age, around 3000–2000 BCE, people tended them widely.</p></div>
+        <div><img data-img="c01-land-grapes-crete" alt="Bunches of dark purple grapes among vine leaves"><h4>Vine</h4><p>Late in the 5th millennium BCE, villagers at Dikili Tash in northern Greece were pressing wild grapes, probably for wine.</p></div>
       </div>
     </div>
 

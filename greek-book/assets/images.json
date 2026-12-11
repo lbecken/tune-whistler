@@ -18,6 +18,26 @@
       1933
     ]
   },
+  "c01-land-barley-ears": {
+    "file": "assets/img/c01-land-barley-ears.jpg",
+    "title": "Ears of four-row barley",
+    "author": "Lucash",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Barley_in_Slovenia.jpg",
+    "width": 1374,
+    "height": 1996,
+    "note": "",
+    "ref": "File:Barley in Slovenia.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      1374,
+      1996
+    ]
+  },
   "c01-land-grapes-crete": {
     "file": "assets/img/c01-land-grapes-crete.jpg",
     "title": "Grapes on a vine, Margarites, Crete",
@@ -138,16 +158,16 @@
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bull_leaping_minoan_fresco_archmus_Heraklion.jpg/3840px-Bull_leaping_minoan_fresco_archmus_Heraklion.jpg",
     "width": 2600,
-    "height": 1454,
+    "height": 1308,
     "note": "",
     "ref": "File:Bull leaping minoan fresco archmus Heraklion.jpg",
     "credit": "Own work",
     "assessment": "FP",
     "crop": [
-      0.057,
-      0.094,
-      0.886,
-      0.808
+      0.071,
+      0.1436,
+      0.855,
+      0.7015
     ],
     "sourceSize": [
       4305,
