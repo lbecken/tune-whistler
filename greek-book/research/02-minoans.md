@@ -930,3 +930,145 @@ All licences were read from the Commons API (extmetadata `LicenseShortName`) or 
 71. Himmelswege museum (Nebra) research history page.
 
 Count: c. 70 distinct sources opened. Items marked "search-level" in the text were **not** opened and are not in this list.
+
+---
+
+## Verification log
+
+Verifier: independent fact-check, 11 Dec 2026. Every numbered claim (1–89) is tagged in place, and every tag has a **Verifier** note under its claim. The numbers table, coordinates, popular errors, striking details, quotations, image wishlist and connections are annotated in place too.
+
+**Tally.** Numbered claims: 89 checked. **44 OK, 13 FIXED, 32 HEDGE, 0 CUT** as whole claims; sub-points were cut inside 3, 9, 21, 27, 28, 43, 64 and 72. Elsewhere: popular errors 13 OK, 2 HEDGE, 1 CUT, 2 added; striking details 7 OK, 2 FIXED, 2 HEDGE; quotations 7 OK, 2 added; images 27 OK, 2 HEDGE; coordinates 26 OK, 8 FIXED, 4 added, 4 approximate. About 75 sources opened (listed below).
+
+### Corrections (before → after → source)
+
+1. **Protopalatial dates (claim 7).** Before: MM IB c. 2000/1950–1900/1850, with other MM sub-phase dates, attributed to Rutter L10. After: those sub-phase dates are not in Rutter. His chronology page gives Protopalatial MM IB–IIB c. 1925/1900–1750/1720, with palaces first built at the start of MM IB. Source: sites.dartmouth.edu/aegean-prehistory/chronology/.
+2. **LM table (claim 9).** Before: a five-row low/high table attributed to Rutter L14. After: only the LM IA row (1550–1500 vs 1675–1600) is in L14; the other rows are cut. Source: Rutter L14, L17, L18.
+3. **Knossos size and population (claims 20–21; numbers table).** Before: Neopalatial Knossos 60–80 ha, population 12,000–17,500. After: Neopalatial Knossos about 100 ha, 22,000–25,000 people; 60–70 ha and 12,000–17,500 belong to the end of the Protopalatial. Source: Whitelaw 2017, UCL Discovery PDF.
+4. **Bull-Leaping Fresco size (claim 42).** Before: UNVERIFIED. After: restored panel 78.2 cm high including border, figured band 37.5 cm, border 20 cm (Evans, PoM III, 1930, p. 210); 107 × 184 cm as displayed (Heraklion catalogue Τ14). Evans dated it c. 1500; the museum says LM II, 1450–1400. Share of original surface: no published figure, so hedge.
+5. **MacGillivray "quotation" (claim 43).** Before: quoted as "no person ever jumped over a bull's back". After: it is McInerney's *paraphrase* ("asserts that no person ever jumped…"). The rodeo-experts detail is not in McInerney and is cut. Source: McInerney 2011, *Expedition* 53.3.
+6. **Saffron Gatherer (claim 49).** Before: Gilliéron drawing "Ashmolean L/3". After: the Ashmolean credits the early version to Gilliéron père, c. 1921 (ISAW labels L/3 a "Unidentified Artist"). Evans' own footnote admits \"the head and outstretched arm are his restorations\". Source: Ashmolean Minoan Room catalogue; PoM I p. 265 n.
+7. **Snake goddess "wire" (claim 54).** Before: "parts are joined with wire" (read as restoration). After: the museum describes *ancient* manufacture. The modern restoration made the smaller figure's head, arm and snake, and the hat and cat were placed on her head. Lapatin says "as many as five" figurines, the museum "six or seven". Sources: Heraklion; Lapatin 2001; Smarthistory/LibreTexts (S. German).
+8. **Plutarch *labrys* (claim 65).** Before: Lydian or Carian, unresolved. After: **Lydian** ("for the Lydians call the axe labrys"). Source: *Greek Questions* 45, Babbitt, Perseus.
+9. **Thera eruption phases (claim 68).** Before: "Phases 2–4: pyroclastic flows". After: Phase 2 pyroclastic surges; Phase 3 low-temperature flows; Phase 4 hot flows. Source: Karstens 2023.
+10. **Çeşme victims (claim 70; striking details).** Before: "a man and his dog". After: an articulated young adult male and, separately, a dog. Source: Şahoğlu et al. 2022.
+11. **"Archaeological side" (claim 73).** Before: Pearson 2018/2023 listed as the archaeological evidence. After: they are radiocarbon studies. The archaeological argument is "after 1540 BCE" (some say 1524). Source: Pearson 2023; Manning 2022.
+12. **Hallager (claim 85).** Before: Hallager proposes "several fires over about two centuries". After: that is Rutter's summary of palaeographers. Hallager (2025) only "tepidly suggests" a final destruction c. 1270–1250 BCE. Source: BMCR 2026.04.27.
+13. **Molloy pages (claim 37).** 87–141 → 87–142 (Crossref).
+14. **Atlantis bull-hunt quotation (striking details).** Before: "with no weapon of iron" attributed implicitly to Jowett. After: that is Bury's wording; Jowett has "without weapons, but with staves and nooses". Source: Gutenberg #1571; Perseus Bury.
+15. **Coordinates.** Palaikastro, Amnisos, Kamares Cave, Ayia Irini (Kea; old point ≈ 5 km off), Arkalochori, Anemospilia and Juktas adjusted. Ugarit, Psychro, Petsofas and Çeşme are now verified.
+
+### Cuts
+
+- Kaptara/Caphtor/Kom el-Hetan, and the Rekhmire kilt repainting (claim 3).
+- Evans' 1928 population guess (21).
+- The maze-pattern fragments at Tell el-Dab'a (27).
+- Tel Kabri, Alalakh and Qatna paintings, and the Mari "Kaptara" texts, unless re-checked (28).
+- The rodeo-expert objection (43).
+- Manning 2024 "peak c. 1608" (72).
+- The "1,300 rooms" figure.
+- The Middle Kingdom, Shang, Indus and Stonehenge "meanwhile" anchors.
+- The earliest Minotaur vase date.
+- "The adjective existed in antiquity" (claim 1).
+
+### Residual risks the writer must hedge
+
+- **All absolute dates before c. 1350 BCE** depend on the high/low chronology. Print ranges and say "about".
+- **Thera's size.** Print "tens of cubic kilometres" or "about 35 km³ (2023 measurement); older estimates up to about 86". Use VEI 7 only as "usually rated". Krakatoa comparison: "two to six times".
+- **Akrotiri's people.** Experts disagree on whether they escaped (Rutter vs the Ephorate).
+- **Bull-leaping.** Real sport, form uncertain. Do not quote MacGillivray directly.
+- **Fresco colour code** (white = female) is the usual reading, but debated.
+- **The Bull-Leaping Fresco** is restored. There is no percentage for the original surface, so do not invent one.
+- **Human sacrifice.** Always pair it with Hughes' doubts.
+- **Hieroglyphic find-sites and Linear A site counts** are dated (Rutter). Avoid "only" and exact counts.
+- **The Phaistos Disc's** diameter (c. 16 cm) and the forgery debate were not re-opened. Use "about" and "a few scholars".
+- **Wishlist #4 (Met "Ladies in Blue")** has conflicting licence data. **Wishlist #21** needs an attribution.
+- **Knossos end date.** "Burnt c. 1375; may have lasted into the 1200s."
+
+### Verified coordinates (map-ready)
+
+| Site | Lat | Lon | Site | Lat | Lon |
+|---|---|---|---|---|---|
+| Knossos | 35.30 | 25.16 | Akrotiri | 36.35 | 25.40 |
+| Phaistos | 35.05 | 24.81 | Thera (centre) | 36.42 | 25.43 |
+| Hagia Triada | 35.06 | 24.79 | Therasia | 36.43 | 25.33 |
+| Kommos | 35.01 | 24.76 | Phylakopi | 36.76 | 24.51 |
+| Malia | 35.29 | 25.49 | Ayia Irini (Kea) | 37.67 | 24.33 |
+| Zakros | 35.10 | 26.26 | Ialysos/Trianda | 36.40 | 28.14 |
+| Gournia | 35.11 | 25.79 | Miletos | 37.53 | 27.28 |
+| Palaikastro | 35.20 | 26.28 | Mycenae | 37.73 | 22.76 |
+| Zominthos | 35.25 | 24.89 | Çeşme-Bağlararası | 38.32 | 26.31 |
+| Chania (Kydonia) | 35.52 | 24.02 | Tell el-Dab'a | 30.79 | 31.82 |
+| Amnisos | 35.33 | 25.21 | Rekhmire tomb, Thebes | 25.73 | 32.61 |
+| Mochlos | 35.19 | 25.91 | el-Lahun | 29.23 | 30.97 |
+| Pseira | 35.19 | 25.86 | Byblos | 34.12 | 35.65 |
+| Tylissos | 35.30 | 25.02 | Ugarit | 35.60 | 35.79 |
+| Anemospilia | 35.26 | 25.14 | Qatna | 34.84 | 36.87 |
+| Mt Juktas sanctuary | 35.24 | 25.14 | Tel Kabri | 33.01 | 35.14 |
+| Kamares Cave | 35.18 | 24.83 | Psychro Cave | 35.16 | 25.45 |
+| Idaean Cave | 35.21 | 24.83 | Petsofas | 35.19 | 26.28 |
+| Arkalochori | 35.14 | 25.26 | Archanes–Phourni | 35.25 | 25.16 |
+
+Approximate, not re-checked: Petras 35.20/26.12, Galatas 35.17/25.25, Kastri (Kythera) 36.23/23.03, Mari 34.55/40.89.
+
+### Safe-to-print summary (final wording)
+
+1. "Minoan" is a modern name: Arthur Evans proposed it in 1904, after the legendary King Minos. We do not know what the Minoans called themselves.
+2. Their writing, Linear A, is still unread, despite many claims to have cracked it.
+3. Ancient DNA shows the Minoans were descended mostly (at least three-quarters) from the early farmers of western Anatolia and the Aegean, not from Africa or Egypt.
+4. Minoans and Mycenaeans were genetically close cousins. New ancestry, also found on the mainland, arrived in Crete gradually from the 1600s to the 1100s BCE.
+5. DNA also shows that many couples in the Bronze Age Aegean were close relatives, often probably first cousins.
+6. The first palaces were built around 1900 BCE, at Knossos, Phaistos and Malia.
+7. After destructions around 1750–1700 BCE they were rebuilt, grander.
+8. Nearly all the palaces were destroyed in the 1400s BCE except Knossos, which then had Greek-speaking (Mycenaean) rulers.
+9. The palace at Knossos covered about 13,000 m² on one level, with two or more storeys in many places; its central court is 54 × 27 m.
+10. Scholars still argue whether these buildings were really royal "palaces"; no text names a Minoan king.
+11. By about 1600 BCE Knossos was a town of about 100 hectares, perhaps 20,000–25,000 people (one archaeologist's estimate).
+12. The palace had stone drains so big that Evans' workmen "spent whole days in them without inconvenience".
+13. The throne in the Knossos Throne Room is Europe's oldest, but the room as we see it dates from the time of the Mycenaean rulers.
+14. Much of what visitors see at Knossos is Evans' reconstruction in reinforced concrete, with painted copies.
+15. Thucydides (5th century BCE) says Minos was the first person known to have built a navy. Archaeologists debate whether a Minoan sea-empire ever existed.
+16. Cretan pottery reached Egyptian towns in the 1800s BCE. Later Egyptian tomb paintings show men of "Keftiu", probably Cretans, bringing gifts.
+17. Paintings of bull-leaping in Minoan style were found in a palace in Egypt's Nile Delta, from the reign of Thutmose III.
+18. Linear A has about 85 signs; about 1,534 inscriptions are known (2024 count), most of them short lists.
+19. The Phaistos Disc, found on 3 July 1908, has 241 signs in 61 groups, stamped into the clay before firing. Its script is found nowhere else.
+20. The Minoans had weapons and some fortifications. "Peaceful Minoans" was largely Evans' idea.
+21. The Bull-Leaping Fresco shows three figures and a charging bull. It was painted around 1450–1400 BCE and found in fragments in the palace's east wing.
+22. The restored panel is about 80 cm high including its border. Large areas are modern infill, pieced together from fragments.
+23. In the fresco the leapers are painted red and white, the usual Egyptian-style code for men and women, though some scholars question it.
+24. Some kind of bull sport was real, but exactly how the leap was done, and whether the pictures are literal, is argued about. A similar sport, the *course landaise*, survives in south-west France.
+25. The "Prince of the Lilies" is three pieces that do not join; how they fit together is still debated.
+26. The famous "blue boy" gathering saffron was really a monkey: a tail fragment had been missed, and Evans admitted the head and arm were the restorer's invention.
+27. The Dolphin Fresco probably decorated an upstairs floor, not the wall where the copy hangs today.
+28. The faience "snake goddesses" found in 1903 were heavily restored. The smaller one's head was made by the restorers, who also put a cat and a hat on it. At least 14 "Minoan goddesses" in museums and collections are modern fakes.
+29. Minoans worshipped at mountain-top "peak sanctuaries" (two dozen or more) and in caves, and used the double axe and "horns of consecration" as sacred symbols.
+30. At Anemospilia, near Knossos, a building destroyed by an earthquake around 1700 BCE held four skeletons. The excavators thought a young man was being sacrificed, but other scholars doubt it.
+31. The Minotaur story comes from much later Greek writers. Homer mentions Minos, Ariadne and Daedalus' dancing-floor, but not the Minotaur.
+32. A Linear B tablet from Knossos offers honey to the "Mistress of the Labyrinth". Whether "labyrinth" comes from *labrys*, the double axe (a Lydian word, says Plutarch), is a tempting guess, not proven.
+33. Around 1600 BCE the volcano of Thera (Santorini), about 120 km north of Crete, exploded in one of the largest eruptions of the last 10,000 years.
+34. A 2023 survey of the sea floor measured about 35 km³ of erupted rock, at least two to three times Krakatoa in 1883; older estimates were larger.
+35. Scientists still argue over exactly when it erupted: dates from about 1630 to about 1500 BCE have been proposed.
+36. Thera's tsunamis reached Crete and the Turkish coast. At Çeşme a young man and a dog were found in the debris: the first known victims.
+37. Akrotiri on Thera, excavated since 1967, is a Bronze Age town buried in ash, with more than 30 multi-storey buildings, paved streets and drains.
+38. No bodies have been found at Akrotiri. Some experts think the people had time to flee, others think they may not have escaped.
+39. Akrotiri's wall paintings include a fleet of ships, boxing boys and girls gathering saffron for a goddess.
+40. Thera erupted decades or more before most Cretan palaces were destroyed, so it did not simply "end" the Minoans.
+41. After about 1450 BCE, Knossos was run in Linear B, an early form of Greek (deciphered by Michael Ventris in 1953).
+42. When the Knossos palace finally ended is still debated: it burned around 1375 BCE, but it may have lasted into the 1200s.
+43. Plato's Atlantis (Timaeus and Critias) was an island beyond the Pillars of Heracles that sank "in a single day and night". Most scholars see it as Plato's invention, and the Thera link as a modern theory.
+44. In Homer, Crete lies "in the midst of the wine-dark sea" and has "ninety cities" (Odyssey 19).
+
+### Sources opened by the verifier (c. 75)
+
+- **Rutter, *Aegean Prehistoric Archaeology*** (Dartmouth): narratives for lessons 10, 12, 13, 14, 15, 17, 18, 22 and 25, plus the chronology pages (3).
+- **Heraklion Museum**: exhibit pages (11) and the CollectiveAccess record Τ14.
+- **Evans, *Palace of Minos***: I (archive.org `palaceofminoscom01evanuoft`) and III (`palaceofminoscom03evan`).
+- **Papers read in full**: Karstens 2023; Şahoğlu 2022; Lazaridis 2017; Skourtanioti 2023; Hughey 2013; Bruins and van der Plicht 2025; Manning 2022; Pearson 2023; Whitelaw 2017; Palaima 1998.
+- **Reviews and articles**: BMCR 1992.01.26; BMCR 2026.04.27; McInerney 2011; Lapatin 2001 (abstract and interview); Brouwers (*Ancient World Magazine*, two articles).
+- **Museum and site pages**: ISAW *Restoring the Minoans* (main, catalogue and bibliography pages, 6 object pages); Ashmolean Minoan Room catalogue; Ephorate of the Cyclades (Akrotiri); ÖAW publisher page; CNR Linear A announcement.
+- **Smarthistory** via LibreTexts.
+- **Databases and APIs**: Met Collection API (Rekhmire 30.4.84/85, 31.6.42; Ladies in Blue reproduction 27.251); Wikimedia Commons API (29 files); Wikidata and OpenStreetMap (coordinates); Crossref (Molloy, Newman, Morgan, Frost, Younger, Günkel-Maschek).
+- **Ancient texts, Perseus TEI**: Thucydides (Crawley), Herodotus (Godley), Odyssey and Iliad (Murray), Apollodorus *Library* and *Epitome* (Frazer), Plato *Timaeus* and *Critias* (Bury), Plutarch *Greek Questions* (Babbitt).
+- **Project Gutenberg**: Jowett's *Timaeus* (#1572) and *Critias* (#1571).
+- **Search-result level only**: the UNESCO decision; Kalokairinos' dates.
+
+Not opened, and treated as such: the odysseus.culture.gr Knossos page (503), Pearson 2018 (403), Friedrich 2006 (title only), Manning 2024 (title only), Davis, NatGeo, the Penn finding aid, Morgan 1998 and Frost 1913 (title only).

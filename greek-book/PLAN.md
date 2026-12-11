@@ -83,7 +83,7 @@ Cover · Title and dedication · Contents and how to use this book · **Prologue
 ### Part I — The Age of Heroes (c. 3200–1100 BCE)
 *The real Bronze Age world that the Trojan War stories remember.*
 
-1. **A Land Made of Sea** (2) — mountains, 6,000 islands, thin soil, olives and vines; why geography produced hundreds of small states and a nation of sailors. *Visuals: satellite image of the Aegean, relief map, olive/vine/grain triad.*
+1. **A Land Made of Sea** (2) — mountains, thousands of islands, thin soil, olives and vines; why geography produced hundreds of small states and a nation of sailors. *Visuals: satellite image of the Aegean, relief map, olive/vine/grain triad.*
 2. **The Minoans: Palaces of the Bull** (3) — Knossos, frescoes, bull-leaping, Linear A (still unread), the Minotaur myth, the Thera eruption and Akrotiri. *Object in focus: the bull-leaping fresco. How do we know: Evans' reconstructions — helpful or misleading?*
 3. **The Mycenaeans: Lords of Gold** (3) — Mycenae's Lion Gate and shaft graves, Pylos, the wanax and his palace economy, Linear B and its decipherment, the Griffin Warrior and the Combat Agate, ancient DNA. *Object in focus: the "Mask of Agamemnon".*
 4. **Troy: The War Behind the Song** (3) — Schliemann, the nine cities of Hisarlik, Hittite letters about Wilusa and Ahhiyawa, the Uluburun wreck and Bronze Age trade. *Big question: was there a Trojan War? Mythbuster: the Horse.*
