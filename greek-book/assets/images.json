@@ -18,6 +18,45 @@
       1933
     ]
   },
+  "c03-pylos-hearth": {
+    "file": "assets/img/c03-pylos-hearth.jpg",
+    "title": "The great round hearth of the throne room, Palace of Nestor, Pylos, 13th century BCE",
+    "author": "Peulle",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Nestor_throne_base_(1).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Palace_of_Nestor_throne_base_%281%29.jpg/3840px-Palace_of_Nestor_throne_base_%281%29.jpg",
+    "width": 2600,
+    "height": 1722,
+    "note": "",
+    "ref": "File:Palace of Nestor throne base (1).jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      4928,
+      3264
+    ]
+  },
+  "c03-tiryns-gallery": {
+    "file": "assets/img/c03-tiryns-gallery.jpg",
+    "title": "Corbel-vaulted gallery inside the walls of Tiryns, 13th century BCE",
+    "author": "Davide Mauro",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gallery_in_Tiryns_02.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Gallery_in_Tiryns_02.jpg/3840px-Gallery_in_Tiryns_02.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Gallery in Tiryns 02.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      6000,
+      4000
+    ]
+  },
   "c08-bronze-lyre-player": {
     "file": "assets/img/c08-bronze-lyre-player.jpg",
     "title": "Statuette of a lyre player, bronze, Greek, 3rd quarter of the 6th century BCE (Met 08.258.5)",
