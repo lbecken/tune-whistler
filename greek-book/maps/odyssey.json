@@ -545,13 +545,6 @@
       "size": 7.5
     },
     {
-      "text": "ASIA MINOR",
-      "kind": "region",
-      "lon": 29.2,
-      "lat": 39.3,
-      "size": 8.5
-    },
-    {
       "text": "CRETE",
       "kind": "region",
       "lon": 24.85,
