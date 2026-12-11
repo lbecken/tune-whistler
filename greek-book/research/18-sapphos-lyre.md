@@ -586,49 +586,49 @@ Licences marked **[checked]** were read this session from the Commons API (`prop
 
 | # | Shows | File / record | Author | Licence | Notes |
 |---|---|---|---|---|---|
-| 1 | New York Kouros, full figure | Met 32.11.1, primary image DP-23263-005.jpg (Met API object 253370) | The Met | CC0 [checked] | best free kouros |
-| 2 | Kroisos (Anavyssos kouros) | Commons "File:Kouros NAMA 3851 Athens Greece.jpg" | Jebulon | CC0 [checked] | Greek state museum: permission note |
-| 3 | Sounion kouros | Commons "File:Cape Sounion kouros (NAMA 2720) 2017.jpg" | Peulle | CC BY-SA 4.0 [checked] | Greek state museum |
-| 4 | Phrasikleia kore | Commons "File:Phrasikleia Kore.jpg" | Yair-haklai | CC BY-SA 4.0 [checked] | Greek state museum |
-| 5 | Phrasikleia base with Aristion's signature | Commons "File:Phrasikleia Kore Pedastal.jpg" | R.Marthaler | CC BY-SA 4.0 [checked] | for the epigram |
-| 6 | Lady of Auxerre | Commons "File:Lady of Auxerre Louvre Ma3098 n1.jpg" | (unknown/ Commons user) | CC BY 2.5 [checked] | Louvre: no Greek-law issue |
-| 7 | Lady of Auxerre, cast in Cambridge | Commons "File:Lady of Auxerre University of Cambridge.jpg" | en:User:Neddyseagoon | CC BY-SA 3.0 [checked] | alternative |
-| 8 | Kleobis and Biton | Commons "File:Kleobis and Biton, 580 BC, AM of Delphi, 201360.jpg" | Zde | CC BY-SA 4.0 [checked] | Greek state museum |
-| 9 | Peplos Kore (marble) | Commons "File:ACMA 679 Kore 1.JPG" | (Commons user; artist field blank) | CC BY-SA 2.5 [checked] | Acropolis Museum |
-| 10 | Peplos Kore, painted cast by Gilliéron (Munich cast museum) | Commons "File:Painted plaster cast of Acropolis kore 679 by Emile Gilliéron (Museum für Abgüsse Klassischer Bildwerke München DL 116) 02.jpg" | Mark Landon | CC BY 4.0 [checked] | colour reconstruction (older) |
-| 11 | Peplos Kore, Cambridge cast and Cook's painted reconstruction side by side | Commons "File:Peplos Kore, cast and reconstruction, Cambridge Museum of Classical Archaeology, 154248.jpg" | Zde | CC BY-SA 4.0 [checked] | perfect "white vs painted" pair |
-| 12 | Gilliéron's 1887 watercolour of kore 679 (paint traces) | Commons "File:Watercolor of Acropolis kore 679 by Émile Gilliéron (ArchEph 1887, pl 9).jpg" | Émile Gilliéron | Public domain [checked] | evidence for paint |
-| 13 | Brygos Painter kalathos Munich 2416: Alcaeus and Sappho | Commons "File:Brygos Painter ARV 385 228 Alkaios and Sappho - Dionysos and maenad (05).jpg" | ArchaiOptix | CC BY-SA 4.0 [checked] | 3648×5296 px; German state museum, no restriction known |
-| 14 | Warsaw hydria, Sappho with lyre (Sappho Painter, inv. 142333) | search Commons "Sappho hydria Warsaw" / National Museum Warsaw digital collection | — | [licence NOT checked] | claim 121 |
-| 15 | Pompeii "Sappho" fresco (MANN 9084) | Commons "Woman with wax tablets and stylus (so-called Sappho)" — exact title NOT checked | — | likely PD-Art [NOT checked] | **caption must say it is NOT Sappho** |
-| 16 | A Sappho papyrus: P. Oxy. I 7 (fr. 5) or P. Oxy. 1231 (fr. 16) | Commons search "P. Oxy. 1231" / Bodleian or Oxyrhynchus Online; 1898 Grenfell & Hunt plate (PD) | — | [NOT checked] | plate in *Oxyrhynchus Papyri* I (1898) is PD; scan on archive.org |
-| 17 | Florence ostrakon with Sappho fr. 2 (PSI XIII 1300) | Commons search "PSI 1300" | — | [NOT checked] | |
-| 18 | Elgin lyre | BM 1816,0610.501 collection image (BM licence CC BY-NC-SA 4.0 for non-commercial only) | British Museum | [NOT checked; BM 403] | commercial use requires BM permission |
-| 19 | Lyre-player statuette | Met 08.258.5 (Greek, 3rd quarter 6th c.) | The Met | CC0 [checked: PD per API, earlier this session] | |
-| 20 | Cypriot lyre-player | Met 74.51.1667 (ca. 750–600 BCE) | The Met | CC0 [checked] | |
-| 21 | Aulos player | Met 74.51.2534 (Cypriot) | The Met | CC0 [checked] | |
-| 22 | Kitharode/musician on red-figure | Met 20.245 (Pan Painter, ca. 470, neck-amphora; tag "musical instruments") and 21.88.73 (Polygnotos bell-krater) | The Met | CC0 [checked] | confirm the scene visually |
-| 23 | Berlin Painter amphora (kitharode?) | Met 56.171.38 (ca. 490, 41.5 cm) | The Met | CC0 [checked] | scene not confirmed from API |
-| 24 | Exekias neck-amphora | Met 17.230.14a,b (ca. 540, 47 cm) | The Met | CC0 [checked] | free Exekias |
-| 25 | Exekias, Achilles and Ajax | Vatican 16757; Commons search "Exekias Vatican Achilles Ajax" | — | [NOT checked] | Vatican permission note |
-| 26 | Exekias Dionysus cup (Munich 8729) | Commons, e.g. Bibi Saint-Pol photos (often released PD) | — | [NOT checked] | |
-| 27 | François Vase (Florence 4209) | Commons file with "66 cm" in title (seen in search, exact title not recorded) | — | [NOT checked] | Italian state museum note |
-| 28 | Euthymides amphora Munich 2307 | Commons search | — | [NOT checked] | the "as never Euphronios" side |
-| 29 | Andokides Painter amphora (early red-figure) | Met 63.11.6 | The Met | CC0 [checked] | for 2G |
-| 30 | Bilingual amphora Munich 2301 | Commons search | — | [NOT checked] | |
-| 31 | Column-krater (shapes chart) | Met 31.11.11 (Lydos) | The Met | CC0 [checked] | |
-| 32 | Psykter | Met 1989.281.69 (Oltos, warriors on dolphins) | The Met | CC0 [checked] | delightful image |
-| 33 | Hydria | Met 1988.11.3 (Lydos) | The Met | CC0 [checked] | |
-| 34 | Oinochoe | Met 1974.11.4 (Andokides Painter) | The Met | CC0 [checked] | |
-| 35 | Kylix (eye-cup) | Met 25.78.6 (Lydos) | The Met | CC0 [checked] | |
-| 36 | Lekythos with women weaving | Met 31.11.10 (Amasis Painter) | The Met | CC0 [checked] | women's work: useful for section 9 |
-| 37 | Marble kore (late 6th c.) | Met 07.306 (105.4 cm) | The Met | CC0 [checked earlier] | free kore image |
-| 38 | Nikandre's kore | Commons search "Nikandre kore NAMA 1" | — | [NOT checked] | |
-| 39 | Samos kouros (Isches) | Commons search | — | [NOT checked] | the giant |
-| 40 | Kritios Boy | Commons search | — | [NOT checked] | contrapposto |
-| 41 | Aristodikos | Commons search | — | [NOT checked] | |
-| 42 | Bacchylides papyrus (BL Papyrus 733) | British Library Digitised Manuscripts | — | [NOT checked] | |
-| 43 | Wharton's 1887 title page / Swinburne sapphics | archive.org scan of Wharton 1887 | — | PD (1887) | |
+| 1 | New York Kouros, full figure | Met 32.11.1, primary image DP-23263-005.jpg (Met API object 253370) | The Met | CC0 [checked] | best free kouros **[OK]** Met API re-opened in the final pass (object 253370, isPublicDomain true). Not yet used in the book. Nude male (museum-standard). |
+| 2 | Kroisos (Anavyssos kouros) | Commons "File:Kouros NAMA 3851 Athens Greece.jpg" | Jebulon | CC0 [checked] | Greek state museum: permission note **[OK]** Commons REST page re-opened: cc-zero, Jebulon. Greek state museum (NAM): permission note stands (Greek rule itself not verified). Nude male. |
+| 3 | Sounion kouros | Commons "File:Cape Sounion kouros (NAMA 2720) 2017.jpg" | Peulle | CC BY-SA 4.0 [checked] | Greek state museum **[OK]** Commons REST page re-opened: cc-by-sa-4.0, Peulle. NAM. Nude male. |
+| 4 | Phrasikleia kore | Commons "File:Phrasikleia Kore.jpg" | Yair-haklai | CC BY-SA 4.0 [checked] | Greek state museum **[OK]** Commons REST page re-opened: cc-by-sa-4.0, Yair-haklai. NAM. |
+| 5 | Phrasikleia base with Aristion's signature | Commons "File:Phrasikleia Kore Pedastal.jpg" | R.Marthaler | CC BY-SA 4.0 [checked] | for the epigram **[HEDGE]** licence NOT re-confirmed by me (Commons HTTP 429 in the final pass); the dossier's CC BY-SA 4.0 / R.Marthaler is the researcher's reading. Re-check before use. |
+| 6 | Lady of Auxerre | Commons "File:Lady of Auxerre Louvre Ma3098 n1.jpg" | (unknown/ Commons user) | CC BY 2.5 [checked] | Louvre: no Greek-law issue **[HEDGE]** Commons REST page re-opened: Cc-by-2.5, but the Author field is blank: CC BY needs a credit line; take it from the file page's history before use. Louvre: no Greek-law issue. |
+| 7 | Lady of Auxerre, cast in Cambridge | Commons "File:Lady of Auxerre University of Cambridge.jpg" | en:User:Neddyseagoon | CC BY-SA 3.0 [checked] | alternative **[OK]** Commons REST page re-opened: GFDL with migration=relicense (i.e. also CC BY-SA 3.0), en:User:Neddyseagoon. A cast: no museum restriction. |
+| 8 | Kleobis and Biton | Commons "File:Kleobis and Biton, 580 BC, AM of Delphi, 201360.jpg" | Zde | CC BY-SA 4.0 [checked] | Greek state museum **[OK]** Commons REST page re-opened: cc-by-sa-4.0, Zde. Caption: "probably Cleobis and Biton" (book form, WRITING.md); Delphi museum (Greek state). Nude male. |
+| 9 | Peplos Kore (marble) | Commons "File:ACMA 679 Kore 1.JPG" | (Commons user; artist field blank) | CC BY-SA 2.5 [checked] | Acropolis Museum **[HEDGE]** Commons REST page re-opened: cc-by-sa-2.5, but the Author field is blank: find the credit before use. Acropolis Museum (Greek state). |
+| 10 | Peplos Kore, painted cast by Gilliéron (Munich cast museum) | Commons "File:Painted plaster cast of Acropolis kore 679 by Emile Gilliéron (Museum für Abgüsse Klassischer Bildwerke München DL 116) 02.jpg" | Mark Landon | CC BY 4.0 [checked] | colour reconstruction (older) **[OK]** Commons REST page re-opened: PD-art-70-3d plus Cc-by-4.0 Mark Landon (photo of a cast). Credit "Mark Landon, CC BY 4.0". |
+| 11 | Peplos Kore, Cambridge cast and Cook's painted reconstruction side by side | Commons "File:Peplos Kore, cast and reconstruction, Cambridge Museum of Classical Archaeology, 154248.jpg" | Zde | CC BY-SA 4.0 [checked] | perfect "white vs painted" pair **[HEDGE]** licence NOT re-confirmed (Commons 429 throughout the final pass); dossier reading CC BY-SA 4.0, Zde. Best "white vs painted" pair: re-check first. |
+| 12 | Gilliéron's 1887 watercolour of kore 679 (paint traces) | Commons "File:Watercolor of Acropolis kore 679 by Émile Gilliéron (ArchEph 1887, pl 9).jpg" | Émile Gilliéron | Public domain [checked] | evidence for paint **[OK]** licence page not re-opened (429), but published 1887; Émile Gilliéron (father) d. 13 Oct 1924 and his son d. 1939 (Wikidata): PD everywhere by age. |
+| 13 | Brygos Painter kalathos Munich 2416: Alcaeus and Sappho | Commons "File:Brygos Painter ARV 385 228 Alkaios and Sappho - Dionysos and maenad (05).jpg" | ArchaiOptix | CC BY-SA 4.0 [checked] | 3648×5296 px; German state museum, no restriction known **[HEDGE]** licence NOT re-confirmed (429); dossier reading CC BY-SA 4.0, ArchaiOptix. Munich museum page not opened. Side B (Dionysus and maenad) not explicit per the file title; eyeball. |
+| 14 | Warsaw hydria, Sappho with lyre (Sappho Painter, inv. 142333) | search Commons "Sappho hydria Warsaw" / National Museum Warsaw digital collection | — | [licence NOT checked] | claim 121 **[HEDGE]** not checked (no Commons access); the Warsaw National Museum digital collection was not opened. Caption: "one of the earliest pictures labeled with Sappho's name, c. 500 BCE". |
+| 15 | Pompeii "Sappho" fresco (MANN 9084) | Commons "Woman with wax tablets and stylus (so-called Sappho)" — exact title NOT checked | — | likely PD-Art [NOT checked] | **caption must say it is NOT Sappho** **[HEDGE]** not checked. MANN inv. 9084 confirmed (ancientrome.ru, photo Marie-Lan Nguyen, who usually releases PD/CC BY: check). Italian state museum: authorisation rule for commercial reproduction (not verified). Caption must say it is NOT Sappho. |
+| 16 | A Sappho papyrus: P. Oxy. I 7 (fr. 5) or P. Oxy. 1231 (fr. 16) | Commons search "P. Oxy. 1231" / Bodleian or Oxyrhynchus Online; 1898 Grenfell & Hunt plate (PD) | — | [NOT checked] | plate in *Oxyrhynchus Papyri* I (1898) is PD; scan on archive.org **[HEDGE]** the 1898 Oxyrhynchus Papyri I scan (archive.org) is PD by age; whether it has a plate of P. Oxy. 7 not checked. No Commons file checked. |
+| 17 | Florence ostrakon with Sappho fr. 2 (PSI XIII 1300) | Commons search "PSI 1300" | — | [NOT checked] | **[HEDGE]** not checked; Florence (Italian state collection): authorisation note. |
+| 18 | Elgin lyre | BM 1816,0610.501 collection image (BM licence CC BY-NC-SA 4.0 for non-commercial only) | British Museum | [NOT checked; BM 403] | commercial use requires BM permission **[HEDGE]** BM page 403 again. BM images are CC BY-NC-SA (non-commercial): a commercial book needs BM permission. Open-access alternatives: Met 74.51.1667 (#20) for a lyre, or a CC0 Met vase showing a lyre (to be found). |
+| 19 | Lyre-player statuette | Met 08.258.5 (Greek, 3rd quarter 6th c.) | The Met | CC0 [checked: PD per API, earlier this session] | **[CUT]** already used in the book (assets/images.json id c08-bronze-lyre-player, Met 08.258.5). Do not reuse. |
+| 20 | Cypriot lyre-player | Met 74.51.1667 (ca. 750–600 BCE) | The Met | CC0 [checked] | **[OK]** Met API re-opened: object 241222, "Standing male lyre player", ca. 750–600 BCE, isPublicDomain true. |
+| 21 | Aulos player | Met 74.51.2534 (Cypriot) | The Met | CC0 [checked] | **[OK]** Met API re-opened: object 242085, limestone aulos player, 6th c. BCE, isPublicDomain true. |
+| 22 | Kitharode/musician on red-figure | Met 20.245 (Pan Painter, ca. 470, neck-amphora; tag "musical instruments") and 21.88.73 (Polygnotos bell-krater) | The Met | CC0 [checked] | confirm the scene visually **[OK]** Met API re-opened: 250994 (Pan Painter, ca. 470) and 251097 (Polygnotos, ca. 450–440), both isPublicDomain true. Scenes still to be eyeballed. |
+| 23 | Berlin Painter amphora (kitharode?) | Met 56.171.38 (ca. 490, 41.5 cm) | The Met | CC0 [checked] | scene not confirmed from API **[OK]** Met API re-opened: 254896, Berlin Painter, ca. 490, isPublicDomain true. Scene not confirmed. |
+| 24 | Exekias neck-amphora | Met 17.230.14a,b (ca. 540, 47 cm) | The Met | CC0 [checked] | free Exekias **[OK]** Met API re-opened: 250551, Exekias neck-amphora, ca. 540, isPublicDomain true. The free alternative to the Vatican Exekias (#25). |
+| 25 | Exekias, Achilles and Ajax | Vatican 16757; Commons search "Exekias Vatican Achilles Ajax" | — | [NOT checked] | Vatican permission note **[HEDGE]** no Commons file checked; Vatican permission for commercial use (not verified). Use #24 if permission is a problem. |
+| 26 | Exekias Dionysus cup (Munich 8729) | Commons, e.g. Bibi Saint-Pol photos (often released PD) | — | [NOT checked] | **[CUT]** already used on the book cover (cover-exekias-dionysus-cup, Munich 8729). Do not reuse. |
+| 27 | François Vase (Florence 4209) | Commons file with "66 cm" in title (seen in search, exact title not recorded) | — | [NOT checked] | Italian state museum note **[HEDGE]** no Commons file checked; Florence MAN (Italian state museum): authorisation note. Height 66 cm only from Commons metadata. |
+| 28 | Euthymides amphora Munich 2307 | Commons search | — | [NOT checked] | the "as never Euphronios" side **[HEDGE]** no Commons file checked. Side B is a komos of nude revellers (nude, not explicit); side A (Hector arming) is the safe side and carries the "as never Euphronios" text per the Beazley summary: confirm which side before captioning. |
+| 29 | Andokides Painter amphora (early red-figure) | Met 63.11.6 | The Met | CC0 [checked] | for 2G **[CUT]** already used in the book (met-herakles-apollo-tripod-amphora, Met 63.11.6). Do not reuse. |
+| 30 | Bilingual amphora Munich 2301 | Commons search | — | [NOT checked] | **[HEDGE]** no Commons file checked; Munich museum page not opened. |
+| 31 | Column-krater (shapes chart) | Met 31.11.11 (Lydos) | The Met | CC0 [checked] | **[OK]** Met API re-opened: 253349, Lydos, ca. 550, isPublicDomain true. |
+| 32 | Psykter | Met 1989.281.69 (Oltos, warriors on dolphins) | The Met | CC0 [checked] | delightful image **[OK]** Met API re-opened: 255946, Oltos, ca. 520–510, isPublicDomain true. |
+| 33 | Hydria | Met 1988.11.3 (Lydos) | The Met | CC0 [checked] | **[OK]** Met API re-opened: 255894, Lydos, ca. 560, isPublicDomain true. |
+| 34 | Oinochoe | Met 1974.11.4 (Andokides Painter) | The Met | CC0 [checked] | **[OK]** Met API re-opened: 255531, Andokides Painter, ca. 530, isPublicDomain true. |
+| 35 | Kylix (eye-cup) | Met 25.78.6 (Lydos) | The Met | CC0 [checked] | **[OK]** Met API re-opened: 251804, Lydos eye-cup, ca. 540, isPublicDomain true. Eyeball the tondo. |
+| 36 | Lekythos with women weaving | Met 31.11.10 (Amasis Painter) | The Met | CC0 [checked] | women's work: useful for section 9 **[OK]** Met API re-opened: 253348, Amasis Painter, ca. 550–530, isPublicDomain true. |
+| 37 | Marble kore (late 6th c.) | Met 07.306 (105.4 cm) | The Met | CC0 [checked earlier] | free kore image **[OK]** Met API re-opened: 248008, "Marble statue of a kore (maiden)", late 6th c. BCE, isPublicDomain true. The open-access alternative to the Greek-museum korai (#4, #9). |
+| 38 | Nikandre's kore | Commons search "Nikandre kore NAMA 1" | — | [NOT checked] | **[HEDGE]** no file checked (Commons 429). NAM (Greek state). Height: "about 1.8 m" (sources differ). |
+| 39 | Samos kouros (Isches) | Commons search | — | [NOT checked] | the giant **[HEDGE]** no file checked. Samos museum (Greek state). Nude male. |
+| 40 | Kritios Boy | Commons search | — | [NOT checked] | contrapposto **[HEDGE]** no file checked. Acropolis Museum (Greek state). Nude male. Height 1.17 m (Perseus). |
+| 41 | Aristodikos | Commons search | — | [NOT checked] | **[HEDGE]** no file checked. NAM (Greek state). Nude male. Date 500–490 (Perseus). |
+| 42 | Bacchylides papyrus (BL Papyrus 733) | British Library Digitised Manuscripts | — | [NOT checked] | **[HEDGE]** not checked; British Library digitised-manuscripts service not opened. Rights to be cleared with the BL. |
+| 43 | Wharton's 1887 title page / Swinburne sapphics | archive.org scan of Wharton 1887 | — | PD (1887) | **[OK]** archive.org scan sapphomemoirtext00sappiala opened; published 1887; Wharton d. 1895: PD. |
 
 **Symposium flag:** before using any kylix or krater by the Brygos Painter, Pedieus Painter, Nikosthenes, etc., check both sides and the tondo: many show sex. The Met CC0 items above were chosen from tags without explicit content, but each must be eyeballed.
 
