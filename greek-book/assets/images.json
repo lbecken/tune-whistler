@@ -1,4 +1,23 @@
 {
+  "bull-leaping-fresco": {
+    "file": "assets/img/bull-leaping-fresco.jpg",
+    "title": "Bull-leaping fresco from the palace of Knossos, c. 1600–1450 BC",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bull_leaping_minoan_fresco_archmus_Heraklion_(cropped).jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Bull_leaping_minoan_fresco_archmus_Heraklion_%28cropped%29.jpg",
+    "width": 2600,
+    "height": 1363,
+    "note": "",
+    "ref": "File:Bull leaping minoan fresco archmus Heraklion (cropped).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3686,
+      1933
+    ]
+  },
   "demo-agamemnon-mask": {
     "file": "assets/img/demo-agamemnon-mask.jpg",
     "title": "The so-called Mask of Agamemnon, gold, c. 1550 BCE, National Archaeological Museum, Athens",
@@ -164,15 +183,34 @@
     "width": 1800,
     "height": 3750
   },
+  "flaxman-odyssey-sirens": {
+    "file": "assets/img/flaxman-odyssey-sirens.jpg",
+    "title": "The Sirens, after John Flaxman's illustrations to the Odyssey (engraved by Réveil)",
+    "author": "John Flaxman Jr.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:OdysseySirens.png",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/OdysseySirens.png",
+    "width": 2112,
+    "height": 1404,
+    "note": "",
+    "ref": "File:OdysseySirens.png",
+    "credit": "From [1]",
+    "sourceSize": [
+      2112,
+      1404
+    ]
+  },
   "lion-gate-mycenae": {
     "file": "assets/img/lion-gate-mycenae.jpg",
-    "title": "Lion Gate, Mycenae, 201507",
+    "title": "The Lion Gate, main entrance to the citadel of Mycenae, c. 1250 BC",
     "author": "Zde",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lion_Gate,_Mycenae,_201507.jpg",
     "origin": "commons",
-    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lion_Gate%2C_Mycenae%2C_201507.jpg/3840px-Lion_Gate%2C_Mycenae%2C_201507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lion_Gate%2C_Mycenae%2C_201507.jpg/3840px-Lion_Gate%2C_Mycenae%2C_201507.jpg",
     "width": 2600,
     "height": 1729,
     "note": "",
@@ -201,6 +239,48 @@
     "sourceSize": [
       3000,
       3000
+    ]
+  },
+  "met-herakles-apollo-tripod-amphora": {
+    "file": "assets/img/met-herakles-apollo-tripod-amphora.jpg",
+    "title": "Amphora signed by Andokides: Herakles and Apollo struggle for the Delphic tripod, c. 530 BC",
+    "author": "Signed by Andokides",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/255154",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP116936.jpg",
+    "width": 1950,
+    "height": 2600,
+    "note": "",
+    "ref": "255154",
+    "credit": "The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1963 (63.11.6)",
+    "assessment": "highlight"
+  },
+  "parthenon-west": {
+    "file": "assets/img/parthenon-west.jpg",
+    "title": "The west front of the Parthenon, Acropolis of Athens",
+    "author": "Skander zarrad",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Le_Parth%C3%A9non_-_vue_de_face_2.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Le_Parth%C3%A9non_-_vue_de_face_2.jpg/3840px-Le_Parth%C3%A9non_-_vue_de_face_2.jpg",
+    "width": 2600,
+    "height": 1387,
+    "note": "",
+    "ref": "File:Le Parthénon - vue de face 2.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "crop": [
+      0,
+      0.2,
+      1,
+      0.8
+    ],
+    "sourceSize": [
+      9504,
+      6336
     ]
   }
 }

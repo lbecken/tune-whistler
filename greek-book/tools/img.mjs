@@ -185,6 +185,7 @@ function stripHtml(s) {
     .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
     .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
     .replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? m)
+    .replace(/&(quot|amp|nbsp)(?![a-z;])/gi, (m, n) => ENT[n.toLowerCase()])
     .replace(/\s+/g, ' ')
     .replace(/\s+([,.;:)])/g, '$1')
     .replace(/\(\s+/g, '(')
@@ -354,7 +355,7 @@ function metRecord(o) {
     title: stripHtml(o.title || o.objectName) + date,
     author: stripHtml(author),
     credit: `The Metropolitan Museum of Art, ${o.creditLine || ''}`.replace(/, $/, '') + (o.accessionNumber ? ` (${o.accessionNumber})` : ''),
-    description: [o.objectName, o.culture, o.medium].filter(Boolean).join(' · '),
+    description: [o.objectName, o.culture, o.medium, (o.tags || []).map((t) => t.term).join(', ')].filter(Boolean).join(' · '),
     license: 'Public domain (CC0)', licenseUrl: CC0_URL,
     licOk: !!o.isPublicDomain && !!o.primaryImage, licReason: o.isPublicDomain ? 'no primary image' : 'not public domain',
     width: null, height: null,
@@ -638,8 +639,15 @@ async function cmdFetch() {
     for (let item; (item = queue.shift());) {
       const [id, e] = item;
       try {
-        if (!e.originalUrl) throw new Error('no originalUrl');
-        const raw = await downloadBuffer(e.originalUrl);
+        let url = e.originalUrl;
+        if (!url && /commons\.wikimedia\.org\/wiki\//.test(e.source || '')) {
+          // hand-written entry without originalUrl: resolve it from the Commons page
+          const max = e.max || DEFAULT_MAX;
+          const [rec] = await commonsInfo([e.source], { width: max, height: max });
+          url = rec && (Math.max(rec.width, rec.height) > max ? rec.thumb : rec.url);
+        }
+        if (!url) throw new Error('no originalUrl (and source is not a Commons file page)');
+        const raw = await downloadBuffer(url);
         const { buf, ext, width, height } = await processImage(raw, { crop: e.crop, max: e.max || DEFAULT_MAX });
         const want = e.file ? path.extname(e.file).slice(1) : ext;
         const target = path.join(ROOT, e.file || `assets/img/${id}.${ext}`);
@@ -685,7 +693,13 @@ async function cmdRemove(pos) {
 
 const VIA = { commons: 'Wikimedia Commons', met: 'The Metropolitan Museum of Art', cma: 'Cleveland Museum of Art' };
 function creditLine(e) {
-  const via = VIA[e.origin] || (e.source ? new URL(e.source).host.replace(/^www\./, '') : '');
+  let via = VIA[e.origin] || '';
+  if (!via && e.source) {
+    try {
+      const host = new URL(e.source).host.replace(/^www\./, '');
+      via = /wikimedia\.org$/.test(host) ? VIA.commons : /metmuseum\.org$/.test(host) ? VIA.met : /clevelandart\.org$/.test(host) ? VIA.cma : e.origin || host;
+    } catch { via = e.origin || ''; }
+  }
   return `${e.title} — ${e.author}, ${e.license}${via ? `, via ${via}` : ''}`;
 }
 async function cmdCredits() {

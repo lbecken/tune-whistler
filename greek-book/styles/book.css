@@ -1,0 +1,612 @@
+/* ==========================================================================
+   WINE-DARK SEA — book.css
+   Design system for the illustrated history of ancient Greece.
+   Page 216 x 280 mm; spreads 432 x 280 mm. See AUTHORING.md.
+   ========================================================================== */
+
+/* ---------- 1. Fonts (fontsource woff2, latin / latin-ext / greek subsets) */
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-500-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-600-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-700-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-500-italic.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-ext-600-italic.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-600-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-greek-400-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-greek-600-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-ext-600-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-greek-700-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-ext-700-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-greek-400-italic.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-ext-400-italic.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-400-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-greek-600-italic.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-ext-600-italic.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-ext-400-normal.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-400-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-ext-600-normal.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-600-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-ext-600-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:600;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-600-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-ext-700-normal.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-700-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-ext-700-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:800;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-ext-800-normal.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:800;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-800-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:800;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-ext-800-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:800;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-800-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-ext-400-italic.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Source Sans 3';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-400-italic.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Source Sans 3';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-ext-400-italic.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-latin-400-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-greek-ext-400-normal.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-greek-400-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-latin-ext-400-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-latin-400-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-greek-ext-700-normal.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-greek-700-normal.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-latin-ext-700-normal.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Gentium Book Plus';font-style:normal;font-weight:700;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-latin-700-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Gentium Book Plus';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-greek-ext-400-italic.woff2") format("woff2");unicode-range:U+1F00-1FFF}
+@font-face{font-family:'Gentium Book Plus';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-greek-400-italic.woff2") format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:'Gentium Book Plus';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-latin-ext-400-italic.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Gentium Book Plus';font-style:italic;font-weight:400;font-display:block;src:url("../node_modules/@fontsource/gentium-book-plus/files/gentium-book-plus-latin-400-italic.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* ---------- 2. Tokens ---------------------------------------------------- */
+:root {
+  --paper: #F5EFE2;
+  --paper-deep: #EAE0CB;
+  --ink: #1E1A17;
+  --ink-soft: #5A5048;
+  --black-glaze: #1B1714;
+  --terracotta: #B9502B;
+  --aegean: #1D5C85;
+  --sea-light: #D3E2E6;
+  --gold: #B8892B;
+  --rule: color-mix(in srgb, var(--ink) 28%, transparent);
+
+  --p1: #A9772A; --p2: #5E2B63; --p3: #B9502B; --p4: #A3232E;
+  --p5: #1D5C85; --p6: #6E3B3B; --p7: #0F6B6B; --p8: #66752F;
+  --accent: var(--terracotta);
+
+  --f-display: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
+  --f-serif: 'Source Serif 4', Georgia, serif;
+  --f-sans: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --f-greek: 'Gentium Book Plus', 'Source Serif 4', serif;
+
+  /* grid: 12 columns per page, 4 mm gaps; live area 190 x 250 mm per page */
+  --col: calc((190mm - 44mm) / 12);   /* 12.1667 mm */
+  --row: calc((250mm - 44mm) / 12);   /* 17.1667 mm */
+  --gap: 4mm;
+
+  --meander: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 10'%3E%3Cpath d='M0 9H9M8 9V1H1V7H6V3H3V5.5' fill='none' stroke='%23000' stroke-width='1.05' stroke-linecap='square'/%3E%3C/svg%3E");
+}
+
+[data-part="0"] { --accent: var(--terracotta); }
+[data-part="1"] { --accent: var(--p1); }
+[data-part="2"] { --accent: var(--p2); }
+[data-part="3"] { --accent: var(--p3); }
+[data-part="4"] { --accent: var(--p4); }
+[data-part="5"] { --accent: var(--p5); }
+[data-part="6"] { --accent: var(--p6); }
+[data-part="7"] { --accent: var(--p7); }
+[data-part="8"] { --accent: var(--p8); }
+
+/* ---------- 3. Page set-up ---------------------------------------------- */
+@page { size: 432mm 280mm; margin: 0; }
+
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; background: #4a4642; font-kerning: normal; text-rendering: geometricPrecision; }
+@media print { body { background: none; } }
+@media screen {
+  body { padding: 12mm 0; }
+  .spread { margin: 0 auto 12mm; box-shadow: 0 2mm 8mm rgba(0,0,0,.45); }
+}
+img { display: block; max-width: none; }
+svg { overflow: hidden; }
+
+/* ---------- 4. The spread and its grid ---------------------------------- */
+.spread {
+  position: relative;
+  width: 432mm; height: 280mm;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font: 9.5pt/13.5pt var(--f-serif);
+  display: grid;
+  grid-template-columns: [bleed-l] 12mm [c1] var(--col) [c1e] 4mm [c2] var(--col) [c2e] 4mm [c3] var(--col) [c3e] 4mm [c4] var(--col) [c4e] 4mm [c5] var(--col) [c5e] 4mm [c6] var(--col) [c6e] 4mm [c7] var(--col) [c7e] 4mm [c8] var(--col) [c8e] 4mm [c9] var(--col) [c9e] 4mm [c10] var(--col) [c10e] 4mm [c11] var(--col) [c11e] 4mm [c12] var(--col) [c12e] 14mm [spine] 14mm [c13] var(--col) [c13e] 4mm [c14] var(--col) [c14e] 4mm [c15] var(--col) [c15e] 4mm [c16] var(--col) [c16e] 4mm [c17] var(--col) [c17e] 4mm [c18] var(--col) [c18e] 4mm [c19] var(--col) [c19e] 4mm [c20] var(--col) [c20e] 4mm [c21] var(--col) [c21e] 4mm [c22] var(--col) [c22e] 4mm [c23] var(--col) [c23e] 4mm [c24] var(--col) [c24e] 12mm [bleed-r];
+  grid-template-rows: [bleed-t] 13mm [r1] var(--row) [r1e] 4mm [r2] var(--row) [r2e] 4mm [r3] var(--row) [r3e] 4mm [r4] var(--row) [r4e] 4mm [r5] var(--row) [r5e] 4mm [r6] var(--row) [r6e] 4mm [r7] var(--row) [r7e] 4mm [r8] var(--row) [r8e] 4mm [r9] var(--row) [r9e] 4mm [r10] var(--row) [r10e] 4mm [r11] var(--row) [r11e] 4mm [r12] var(--row) [r12e] 17mm [bleed-b];
+  break-after: page; page-break-after: always;
+  break-inside: avoid;
+  isolation: isolate;
+}
+.spread:last-of-type { break-after: auto; page-break-after: auto; }
+.spread.single { width: 216mm; grid-template-columns: [bleed-l spine] 14mm [c1] var(--col) [c1e] 4mm [c2] var(--col) [c2e] 4mm [c3] var(--col) [c3e] 4mm [c4] var(--col) [c4e] 4mm [c5] var(--col) [c5e] 4mm [c6] var(--col) [c6e] 4mm [c7] var(--col) [c7e] 4mm [c8] var(--col) [c8e] 4mm [c9] var(--col) [c9e] 4mm [c10] var(--col) [c10e] 4mm [c11] var(--col) [c11e] 4mm [c12] var(--col) [c12e] 12mm [bleed-r]; }
+@media print { .spread.single { margin-right: 216mm; } }
+
+.spread > * { min-width: 0; min-height: 0; position: relative; z-index: 2; }
+
+/* placement helpers (combine with inline grid-row / grid-column) */
+.L     { grid-column: c1 / c12e; }
+.R     { grid-column: c13 / c24e; }
+.LR    { grid-column: c1 / c24e; }
+.bleed       { grid-column: bleed-l / bleed-r; grid-row: bleed-t / bleed-b; }
+.bleed-L     { grid-column: bleed-l / spine; }
+.bleed-R     { grid-column: spine / bleed-r; }
+.bleed-x     { grid-column: bleed-l / bleed-r; }
+.to-top      { grid-row-start: bleed-t !important; }
+.to-bottom   { grid-row-end: bleed-b !important; }
+.rows-all    { grid-row: r1 / r12e; }
+.z-back  { z-index: 0 !important; }
+.z-front { z-index: 4 !important; }
+
+/* stacks: a vertical flow of blocks inside one grid area */
+.stack { display: flex; flex-direction: column; gap: 4mm; }
+.stack.tight { gap: 2.5mm; }
+.stack.loose { gap: 6mm; }
+.stack > .grow { flex: 1 1 0; min-height: 0; }
+.stack.bottom { justify-content: flex-end; }
+.self-end { align-self: end; }
+.self-center { align-self: center; }
+
+/* ---------- 5. Base typography ------------------------------------------ */
+.spread p { margin: 0; }
+.spread h1, .spread h2, .spread h3, .spread h4 { margin: 0; font-weight: 600; }
+.spread b, .spread strong { font-weight: 700; }
+.gr, [lang="el"] { font-family: var(--f-greek); font-style: normal; }
+.sc { font-variant: small-caps; letter-spacing: .06em; }
+.label {
+  font: 700 7pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase;
+  color: var(--accent);
+}
+.accent { color: var(--accent); }
+.soft { color: var(--ink-soft); }
+abbr.bce { font-size: .82em; letter-spacing: .04em; }
+
+/* ---------- 6. Chapter head --------------------------------------------- */
+.chapter-head { display: flex; flex-direction: column; gap: 2.4mm; }
+.chapter-head .kicker {
+  display: flex; align-items: center; gap: 3mm;
+  font: 700 7.5pt/1 var(--f-sans); letter-spacing: .2em; text-transform: uppercase; color: var(--accent);
+}
+.chapter-head .kicker::after {
+  content: ""; flex: 1 1 auto; height: 2.6mm; max-width: 40mm;
+  background: var(--accent); -webkit-mask: var(--meander) repeat-x left center / auto 100%; mask: var(--meander) repeat-x left center / auto 100%;
+}
+.chapter-head h1 {
+  font: 600 50pt/0.92 var(--f-display); letter-spacing: -.012em; color: var(--ink);
+  text-wrap: balance;
+}
+.chapter-head h1 em { font-style: italic; font-weight: 500; }
+.chapter-head.xl h1 { font-size: 68pt; }
+.chapter-head.sm h1 { font-size: 38pt; }
+.chapter-head .dates {
+  font: 600 8pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft);
+}
+.on-image, .on-image .chapter-head h1, .on-image .dates, .on-image .standfirst { color: var(--paper); }
+.on-image .kicker { color: var(--paper); }
+.on-image .kicker::after { background: var(--paper); }
+.on-image h1 { text-shadow: 0 .4mm 3mm rgba(0,0,0,.35); }
+
+/* ---------- 7. Standfirst & body text ----------------------------------- */
+.standfirst {
+  font: italic 400 13pt/17pt var(--f-serif); color: var(--ink);
+  text-wrap: pretty;
+}
+.standfirst b, .standfirst strong { font-style: normal; font-weight: 600; color: var(--accent); }
+
+.text { font: 400 9.5pt/13.5pt var(--f-serif); text-align: left; hyphens: manual; text-wrap: pretty; }
+.text p + p { text-indent: 1.1em; }
+.text h3, .subhead {
+  font: 700 8pt/11pt var(--f-sans); letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent); margin: 0 0 1.2mm;
+}
+.text p + h3 { margin-top: 3.2mm; }
+.text h3 + p { text-indent: 0; }
+.text.cols-2 { column-count: 2; column-gap: 4mm; }
+.text.cols-3 { column-count: 3; column-gap: 4mm; }
+.text.cols-2 h3, .text.cols-3 h3 { break-after: avoid; }
+.text .lead { font-variant: small-caps; letter-spacing: .05em; font-weight: 600; }
+.dropcap > p:first-of-type::first-letter {
+  float: left; font: 600 45pt/36pt var(--f-display); color: var(--accent);
+  margin: 1.1mm 1.6mm -1mm 0; padding: 0;
+}
+.dropcap > p:first-of-type { text-indent: 0; }
+
+/* ---------- 8. Meander ornament ----------------------------------------- */
+.meander {
+  height: 3.2mm; background: var(--accent);
+  -webkit-mask: var(--meander) repeat-x left center / auto 100%; mask: var(--meander) repeat-x left center / auto 100%;
+}
+.meander.thin { height: 2.2mm; }
+.meander.gold { background: var(--gold); }
+.meander.vertical {
+  width: 3.2mm; height: auto;
+  -webkit-mask: var(--meander) repeat-y center top / 100% auto; mask: var(--meander) repeat-y center top / 100% auto;
+}
+.rule { height: 0; border-top: .25mm solid var(--rule); }
+.rule.accent { border-top: .5mm solid var(--accent); }
+
+/* ---------- 9. Images & figures ----------------------------------------- */
+.fig { margin: 0; display: flex; flex-direction: column; gap: 1.6mm; }
+.fig > img, .fig > .img { flex: 1 1 auto; min-height: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); background: var(--paper-deep); }
+.fig.contain > img { object-fit: contain; background: none; }
+.fig figcaption, .caption {
+  flex: 0 0 auto;
+  font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); text-wrap: pretty;
+}
+.fig figcaption b, .caption b { color: var(--ink); font-weight: 700; }
+.fig figcaption .credit, .caption .credit { font-size: 6.6pt; opacity: .8; }
+/* fixed-ratio images instead of filling the grid cell */
+.fig.ratio > img { flex: 0 0 auto; height: auto; aspect-ratio: var(--ratio, 4 / 3); }
+/* caption beside the image */
+.fig.cap-side { flex-direction: row; align-items: flex-end; gap: 3mm; }
+.fig.cap-side > img { width: auto; flex: 1 1 auto; }
+.fig.cap-side > figcaption { flex: 0 0 var(--cap-w, 34mm); }
+/* framed: museum mat */
+.fig.framed > img { border: 2.2mm solid var(--paper-deep); outline: .25mm solid color-mix(in srgb, var(--ink) 25%, transparent); outline-offset: -2.2mm; }
+/* round portrait */
+.fig.round { align-items: center; text-align: center; }
+.fig.round > img { flex: 0 0 auto; width: var(--d, 34mm); height: var(--d, 34mm); border-radius: 50%; box-shadow: 0 0 0 .7mm var(--paper), 0 0 0 1.1mm var(--accent); }
+/* cut-out museum object (transparent PNG, or white-background photo) */
+.fig.cutout > img { object-fit: contain; background: none; filter: drop-shadow(0 1.6mm 2.2mm rgba(40,25,10,.28)); }
+.fig.cutout.multiply > img { mix-blend-mode: multiply; filter: none; }
+/* numbered pointer on a caption */
+.fig figcaption .num, .caption .num { margin-right: 1mm; }
+
+/* caption arrows: "▲ Above", "◀ Left" — authors write <span class="dir">Left</span> */
+.dir { font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .08em; font-size: .92em; }
+
+/* ---------- 10. Hero images --------------------------------------------- */
+.hero { position: relative; overflow: hidden; margin: 0; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
+.hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
+.hero.scrim-bottom::after { background: linear-gradient(to top, rgba(20,14,10,.78) 0%, rgba(20,14,10,.35) 38%, rgba(20,14,10,0) 62%); }
+.hero.scrim-top::after    { background: linear-gradient(to bottom, rgba(20,14,10,.72) 0%, rgba(20,14,10,.3) 35%, rgba(20,14,10,0) 60%); }
+.hero.scrim-left::after   { background: linear-gradient(to right, rgba(20,14,10,.8) 0%, rgba(20,14,10,.45) 30%, rgba(20,14,10,0) 58%); }
+.hero.scrim-right::after  { background: linear-gradient(to left, rgba(20,14,10,.8) 0%, rgba(20,14,10,.45) 30%, rgba(20,14,10,0) 58%); }
+.hero.scrim-full::after   { background: rgba(20,14,10,.42); }
+.hero.fade-paper::after   { background: linear-gradient(to bottom, rgba(245,239,226,0) 60%, var(--paper) 100%); }
+.hero .hero-credit, .hero figcaption {
+  position: absolute; z-index: 1; right: 4mm; bottom: 3mm; max-width: 70mm; text-align: right;
+  font: 400 7.6pt/10pt var(--f-sans); color: rgba(245,239,226,.92); text-shadow: 0 0 2mm rgba(0,0,0,.6);
+}
+.hero figcaption b { color: var(--paper); }
+.hero figcaption.left { right: auto; left: 4mm; text-align: left; }
+.hero figcaption.top { bottom: auto; top: 3mm; }
+
+/* ---------- 11. Annotated figure (object in focus) ---------------------- */
+.annotated { position: relative; margin: 0; }
+.annotated > img { position: absolute; left: var(--img-x, 0%); top: var(--img-y, 0%); width: var(--img-w, 100%); height: var(--img-h, 100%); object-fit: contain; }
+.annotated.cutout > img { filter: drop-shadow(0 2mm 3mm rgba(40,25,10,.3)); }
+.annotated > svg.leaders { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2; }
+.leaders line, .leaders polyline { stroke: var(--leader, var(--ink)); stroke-width: .3mm; fill: none; vector-effect: non-scaling-stroke; }
+.leaders circle { fill: var(--paper); stroke: var(--leader, var(--ink)); stroke-width: .3mm; vector-effect: non-scaling-stroke; }
+.leaders circle.dot { fill: var(--leader, var(--ink)); }
+.annotated .note {
+  position: absolute; z-index: 3; width: var(--w, 40mm);
+  font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft);
+}
+.annotated .note b { display: block; font: 700 8pt/10.5pt var(--f-sans); color: var(--ink); margin-bottom: .5mm; }
+.annotated .note .num { margin-right: 1.2mm; }
+.annotated .note.right { text-align: left; }
+.annotated .note.left { text-align: right; }
+.annotated .note.left b { text-align: right; }
+
+/* ---------- 12. Boxes ---------------------------------------------------- */
+.box {
+  position: relative;
+  padding: 3.6mm 4mm 4mm;
+  background: var(--paper-deep);
+  font: 400 8.6pt/11.6pt var(--f-sans);
+  color: var(--ink);
+  display: flex; flex-direction: column; gap: 1.8mm;
+}
+.box::before {
+  content: attr(data-label);
+  font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent);
+}
+.box h3 { font: 600 15pt/15.5pt var(--f-display); color: var(--ink); text-wrap: balance; }
+.box p + p { margin-top: 1.4mm; }
+.box ul { margin: 0; padding-left: 3.6mm; }
+.box li + li { margin-top: .8mm; }
+.box > img, .box .fig > img { border-radius: 0; }
+.box.flush { padding: 0; background: none; }
+
+/* EPIC connection: theatre lights, black glaze and gold */
+.box.epic {
+  background:
+    radial-gradient(120% 80% at 85% -10%, rgba(184,137,43,.28), rgba(184,137,43,0) 60%),
+    var(--black-glaze);
+  color: #EDE3CF;
+  border: .35mm solid var(--gold);
+  outline: .35mm solid var(--gold); outline-offset: -1.6mm;
+  padding: 4.6mm 5mm 5mm;
+}
+.box.epic::before { content: "\2605\00a0 EPIC connection \00a0\2605"; color: var(--gold); letter-spacing: .22em; }
+.box.epic h3 { color: #F6E7C1; font-style: italic; font-weight: 600; font-size: 17pt; line-height: 17pt; }
+.box.epic b, .box.epic strong { color: #F2C66B; }
+.box.epic .song { font-style: italic; color: #F2D9A0; }
+
+/* How do we know? */
+.box.how { background: var(--sea-light); }
+.box.how::before { content: "How do we know?"; color: var(--aegean); }
+.box.how h3 { color: #14425F; }
+
+/* Mythbuster */
+.box.myth { background: var(--paper); border: .5mm solid var(--terracotta); padding-top: 3.4mm; }
+.box.myth::before { content: "Mythbuster"; align-self: flex-start; background: var(--terracotta); color: var(--paper); padding: 1.3mm 2mm 1.1mm; margin: -3.4mm 0 .4mm -4mm; }
+.box.myth .claim, .box.myth .truth { padding-left: 11mm; position: relative; }
+.box.myth .claim { font-style: italic; color: var(--ink-soft); }
+.box.myth .claim::before, .box.myth .truth::before {
+  position: absolute; left: 0; top: .5mm; font: 800 6.4pt/1 var(--f-sans); letter-spacing: .12em;
+}
+.box.myth .claim::before { content: "MYTH"; color: var(--ink-soft); }
+.box.myth .truth::before { content: "TRUTH"; color: var(--terracotta); }
+.box.myth .claim s, .box.myth s { text-decoration-color: var(--terracotta); text-decoration-thickness: .3mm; }
+
+/* In their own words */
+.box.words { background: none; border-top: .6mm solid var(--accent); border-bottom: .25mm solid var(--rule); padding: 3mm 0 3.4mm; }
+.box.words::before { content: "In their own words"; }
+.box.words blockquote { margin: 0; position: relative; padding-left: 7.5mm; font: italic 400 10.5pt/14pt var(--f-serif); color: var(--ink); text-wrap: pretty; }
+.box.words blockquote::before { content: "\201C"; position: absolute; left: -.6mm; top: -2.6mm; font: 700 34pt/1 var(--f-display); color: var(--accent); }
+.box.words .source, .source {
+  font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .06em; color: var(--ink-soft); padding-left: 7.5mm;
+}
+.box.words .source::before { content: "\2014\2002"; }
+.box.words .note { font-size: 7.6pt; line-height: 10pt; color: var(--ink-soft); padding-left: 7.5mm; }
+
+/* Greek word */
+.box.greek { background: var(--paper-deep); border-top: none; padding-top: 0; text-align: center; align-items: center; }
+.box.greek::before {
+  content: "Greek word"; width: calc(100% + 8mm); margin: 0 -4mm 1.2mm; padding: 4.6mm 0 0;
+  background: linear-gradient(var(--accent), var(--accent)) top / 100% 2.6mm no-repeat;
+  -webkit-mask: none;
+}
+.box.greek .word { font: 400 30pt/1.05 var(--f-greek); color: var(--accent); }
+.box.greek .translit { font: italic 400 11pt/1.2 var(--f-serif); color: var(--ink); }
+.box.greek .translit::after { content: ""; }
+.box.greek .meaning { font: 600 8.6pt/11.6pt var(--f-sans); }
+.box.greek .descendants { font-size: 8pt; line-height: 11pt; color: var(--ink-soft); text-align: left; align-self: stretch; border-top: .25mm solid var(--rule); padding-top: 1.8mm; }
+.box.greek .descendants b { color: var(--ink); }
+.box.greek .descendants::before { content: "\2192\2002"; color: var(--accent); font-weight: 700; }
+.box.greek .pron { font: 400 7.6pt/1 var(--f-sans); color: var(--ink-soft); letter-spacing: .04em; }
+
+/* Meanwhile, elsewhere */
+.box.elsewhere { background: none; border: .25mm solid var(--ink-soft); }
+.box.elsewhere::before { content: "Meanwhile, elsewhere"; color: var(--ink-soft); }
+.box.elsewhere ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 1.6mm; }
+.box.elsewhere li { margin: 0; padding-left: 0; }
+.box.elsewhere li b { display: block; font: 700 7pt/1.2 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.box.elsewhere.row ul { flex-direction: row; gap: 4mm; }
+.box.elsewhere.row li { flex: 1 1 0; }
+
+/* Face of Greece (biography card) */
+.box.face { display: grid; grid-template-columns: var(--d, 24mm) 1fr; column-gap: 4mm; row-gap: 1.2mm; align-content: start; background: var(--paper-deep); }
+.box.face::before { content: "Face of Greece"; grid-column: 1 / -1; margin-bottom: 1mm; }
+.box.face > img { grid-column: 1; grid-row: 2 / span 3; width: var(--d, 24mm); height: var(--d, 24mm); border-radius: 50%; object-fit: cover; object-position: var(--pos, 50% 30%); box-shadow: 0 0 0 .6mm var(--paper), 0 0 0 1mm var(--accent); margin-top: 1mm; }
+.box.face h3 { grid-column: 2; font-size: 17pt; line-height: 17pt; }
+.box.face .life { grid-column: 2; font: 700 7pt/1.2 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.box.face .bio { grid-column: 2; }
+.box.face .bio p + p { margin-top: 1.4mm; }
+.box.face.wide .bio { grid-column: 1 / -1; }
+
+/* ---------- 13. Pull quote ---------------------------------------------- */
+.pull { margin: 0; padding: 3mm 0; position: relative; }
+.pull::before, .pull::after {
+  content: ""; display: block; height: 2.4mm; background: var(--accent);
+  -webkit-mask: var(--meander) repeat-x left center / auto 100%; mask: var(--meander) repeat-x left center / auto 100%;
+}
+.pull blockquote, .pull p { margin: 3mm 0; font: italic 500 19pt/21pt var(--f-display); color: var(--accent); text-wrap: balance; }
+.pull cite { display: block; margin-bottom: 3mm; font: 600 7.4pt/1.2 var(--f-sans); font-style: normal; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+.pull.plain::before, .pull.plain::after { height: .5mm; -webkit-mask: none; mask: none; }
+
+/* ---------- 14. Number badges ------------------------------------------- */
+.num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 3.9mm; height: 3.9mm; border-radius: 50%; vertical-align: .1mm;
+  background: var(--accent); color: #fff;
+  font: 700 7pt/1 var(--f-sans); font-style: normal; letter-spacing: 0; text-indent: 0;
+}
+.num.sea { background: var(--aegean); }
+.num.ink { background: var(--ink); }
+
+/* ---------- 15. Horizontal timeline ------------------------------------- */
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; grid-template-rows: auto auto 1fr; column-gap: 3mm; }
+.timeline > li { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; font: 400 7.8pt/10.4pt var(--f-sans); color: var(--ink); }
+.timeline > li > img { grid-row: 1; width: 100%; height: var(--tl-img, 24mm); object-fit: cover; object-position: var(--pos, 50% 30%); margin-bottom: 2.6mm; }
+.timeline > li > time {
+  grid-row: 2; position: relative; display: block; padding: 4.4mm 0 1.2mm;
+  font: 700 8.4pt/1 var(--f-sans); color: var(--accent); letter-spacing: .02em;
+}
+.timeline > li > time::before { /* the line */
+  content: ""; position: absolute; left: 0; right: -3mm; top: 1.3mm; height: .5mm; background: var(--accent);
+}
+.timeline > li:last-child > time::before { right: 0; }
+.timeline > li > time::after { /* the dot */
+  content: ""; position: absolute; left: 0; top: 0; width: 3.1mm; height: 3.1mm; border-radius: 50%;
+  background: var(--paper); border: .6mm solid var(--accent); box-sizing: border-box;
+}
+.timeline > li > div { grid-row: 3; }
+.timeline > li b { display: block; font: 700 8.4pt/10.6pt var(--f-sans); margin-bottom: .6mm; }
+.timeline > li.key > time::after { background: var(--accent); }
+
+/* ---------- 16. Gallery of profile cards -------------------------------- */
+.gallery { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); grid-auto-rows: 1fr; gap: 4mm; }
+.card { display: flex; flex-direction: column; background: var(--paper-deep); min-height: 0; overflow: hidden; }
+.card > img { flex: 1 1 auto; min-height: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 20%); background: #d8ccb2; }
+.card .card-body { flex: 0 0 auto; padding: 2.4mm 3mm 3mm; font: 400 7.8pt/10.4pt var(--f-sans); }
+.card h4 { display: flex; align-items: baseline; justify-content: space-between; gap: 2mm; font: 600 15pt/1 var(--f-display); color: var(--ink); margin-bottom: 1mm; }
+.card h4 .gr { font-size: 9.5pt; color: var(--accent); font-weight: 400; }
+.card .role { font: 700 6.8pt/1.25 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2mm; }
+.card .attr { margin-top: 1.2mm; font-size: 7.2pt; line-height: 9.6pt; color: var(--ink-soft); }
+.card .attr::before { content: "Look for: "; font-weight: 700; color: var(--ink); }
+
+/* ---------- 17. Big question -------------------------------------------- */
+.bigq { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr auto; column-gap: 9mm; row-gap: 3.4mm; position: relative; }
+.bigq > .question { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 1.6mm; }
+.bigq > .question::before { content: "The big question"; font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+.bigq > .question h3 { font: 600 26pt/26pt var(--f-display); color: var(--ink); text-wrap: balance; }
+.bigq > .side { font: 400 8.6pt/11.6pt var(--f-sans); padding-top: 2.6mm; border-top: 1.4mm solid; display: flex; flex-direction: column; gap: 1.8mm; }
+.bigq > .side h4 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; }
+.bigq > .side.for { border-color: var(--aegean); }
+.bigq > .side.for h4 { color: var(--aegean); }
+.bigq > .side.against { border-color: var(--terracotta); }
+.bigq > .side.against h4 { color: var(--terracotta); }
+.bigq > .side ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 1.8mm; }
+.bigq > .side li { padding-left: 4mm; position: relative; }
+.bigq > .side.for li::before { content: "+"; position: absolute; left: 0; font-weight: 800; color: var(--aegean); }
+.bigq > .side.against li::before { content: "\2212"; position: absolute; left: 0; font-weight: 800; color: var(--terracotta); }
+.bigq::after { /* central divider with a question mark */
+  content: "?"; position: absolute; left: 50%; top: var(--q-top, 30mm); transform: translateX(-50%);
+  width: 7mm; height: 7mm; border-radius: 50%; background: var(--accent); color: var(--paper);
+  font: 700 13pt/7mm var(--f-display); text-align: center;
+}
+.bigq > .verdict { grid-column: 1 / -1; background: var(--paper-deep); padding: 2.6mm 3.4mm; font: 400 8.6pt/11.6pt var(--f-sans); }
+.bigq > .verdict::before { content: "Verdict \2014 "; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 7.4pt; color: var(--accent); }
+
+/* ---------- 18. Maps ----------------------------------------------------- */
+.map { position: relative; margin: 0; overflow: hidden; background: var(--sea-light); }
+.map > svg { display: block; width: 100%; height: 100%; }
+.map.map-missing {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  background: repeating-linear-gradient(135deg, var(--sea-light) 0 4mm, #c6d8dd 4mm 8mm);
+  font: 600 9pt/1.3 var(--f-sans); color: var(--aegean); letter-spacing: .06em; border: .3mm dashed var(--aegean);
+}
+.map-caption { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); }
+.map-caption b { color: var(--ink); }
+ol.legend { list-style: none; margin: 0; padding: 0; counter-reset: lg; display: flex; flex-direction: column; gap: 1.8mm; font: 400 7.8pt/10.4pt var(--f-sans); }
+ol.legend > li { counter-increment: lg; position: relative; padding-left: 6mm; }
+ol.legend > li::before {
+  content: counter(lg); position: absolute; left: 0; top: .2mm;
+  width: 3.9mm; height: 3.9mm; border-radius: 50%; background: var(--accent); color: #fff;
+  font: 700 7pt/3.9mm var(--f-sans); text-align: center;
+}
+ol.legend > li[value]::before { content: attr(value); }
+ol.legend b { font-weight: 700; }
+ol.legend.cols-2 { display: block; column-count: 2; column-gap: 4mm; }
+ol.legend.cols-2 > li { break-inside: avoid; margin-bottom: 1.8mm; }
+
+/* ---------- 19. Numbered steps ------------------------------------------ */
+ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: st; display: flex; flex-direction: column; gap: 2.6mm; font: 400 8.4pt/11.4pt var(--f-sans); }
+ol.steps > li { counter-increment: st; display: grid; grid-template-columns: 8mm 1fr; column-gap: 2.4mm; align-items: start; }
+ol.steps > li::before {
+  content: counter(st); grid-row: span 2; width: 8mm; height: 8mm; border-radius: 50%;
+  border: .5mm solid var(--accent); color: var(--accent);
+  font: 700 15pt/7mm var(--f-display); text-align: center;
+}
+ol.steps > li b { display: block; font-weight: 700; }
+ol.steps.across { flex-direction: row; gap: 4mm; }
+ol.steps.across > li { flex: 1 1 0; grid-template-columns: 1fr; row-gap: 1.6mm; }
+ol.steps.across > li::before { grid-row: auto; }
+
+/* ---------- 20. Fact strip ---------------------------------------------- */
+.facts { display: flex; align-items: stretch; border-top: .6mm solid var(--accent); border-bottom: .25mm solid var(--rule); padding: 2.6mm 0 2.8mm; }
+.facts > .fact { flex: 1 1 0; padding: 0 3.2mm; display: flex; flex-direction: column; gap: 1.2mm; }
+.facts > .fact + .fact { border-left: .25mm solid var(--rule); }
+.facts > .fact:first-child { padding-left: 0; }
+.facts .big { font: 700 30pt/0.9 var(--f-display); color: var(--accent); letter-spacing: -.01em; font-variant-numeric: lining-nums; }
+.facts .big small { font-size: .5em; font-weight: 600; letter-spacing: .02em; }
+.facts .lbl { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); }
+.facts .lbl b { color: var(--ink); }
+
+/* ---------- 21. Part opener --------------------------------------------- */
+.spread.opener { background: var(--black-glaze); color: var(--paper); }
+.opener .part-label { font: 700 9pt/1 var(--f-sans); letter-spacing: .4em; text-transform: uppercase; color: var(--paper); }
+.opener .part-num {
+  font: 700 230pt/0.78 var(--f-display); color: transparent;
+  -webkit-text-stroke: .5mm rgba(245,239,226,.85);
+  letter-spacing: -.02em;
+}
+.opener .part-num.solid { color: var(--paper); -webkit-text-stroke: 0; }
+.opener .part-title { font: 600 66pt/0.9 var(--f-display); color: var(--paper); text-wrap: balance; letter-spacing: -.01em; text-shadow: 0 .4mm 4mm rgba(0,0,0,.35); }
+.opener .part-dates { font: 600 9.5pt/1 var(--f-sans); letter-spacing: .24em; text-transform: uppercase; color: var(--paper); display: flex; align-items: center; gap: 3mm; }
+.opener .part-dates::before { content: ""; width: 12mm; height: .5mm; background: var(--accent-light, var(--paper)); }
+.opener .scene { font: 400 11pt/15.5pt var(--f-serif); color: rgba(245,239,226,.94); text-wrap: pretty; }
+.opener .scene p + p { margin-top: 2.4mm; }
+.opener .scene p:first-child::first-line { font-variant: small-caps; letter-spacing: .05em; }
+.opener .panel { background: color-mix(in srgb, var(--black-glaze) 78%, transparent); padding: 6mm; backdrop-filter: none; }
+.opener .accent-bar { background: var(--accent); }
+
+.strip {  /* "elsewhere in the world" strip */
+  display: grid; grid-template-columns: auto repeat(var(--n, 4), 1fr); column-gap: 5mm; align-items: start;
+  padding: 3.4mm 0 0; border-top: .35mm solid rgba(245,239,226,.55);
+  font: 400 7.8pt/10.4pt var(--f-sans); color: rgba(245,239,226,.9);
+}
+.strip > h4 { font: 700 7pt/1.3 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--paper); max-width: 26mm; }
+.strip > div b { display: block; font: 700 7pt/1.25 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-light, #E3C27A); margin-bottom: .6mm; }
+.strip > div time { display: block; font: 600 italic 12pt/1.1 var(--f-display); color: var(--paper); margin-bottom: .6mm; }
+
+/* ---------- 22. Dark spread variant ------------------------------------- */
+.spread.dark { background: var(--black-glaze); color: #E9E0CE; --rule: rgba(245,239,226,.28); --ink-soft: #B7AB98; }
+.spread.dark .chapter-head h1, .spread.dark .standfirst, .spread.dark h3, .spread.dark .box h3 { color: var(--paper); }
+.spread.dark .text { color: #E4DACA; }
+.spread.dark .chapter-head .dates { color: #B7AB98; }
+.spread.dark .fig figcaption, .spread.dark .caption, .spread.dark .annotated .note, .spread.dark .map-caption { color: #BDB19E; }
+.spread.dark .fig figcaption b, .spread.dark .caption b, .spread.dark .annotated .note b { color: var(--paper); }
+.spread.dark .box { background: rgba(245,239,226,.07); color: #E4DACA; }
+.spread.dark .box.how { background: rgba(211,226,230,.12); }
+.spread.dark .box.how::before { color: #9CC3DA; }
+.spread.dark .box.how h3 { color: #DCEAF0; }
+.spread.dark .box.myth { background: none; }
+.spread.dark .box.words, .spread.dark .box.elsewhere { background: none; }
+.spread.dark .box.words blockquote { color: var(--paper); }
+.spread.dark .box.epic { background: radial-gradient(120% 80% at 85% -10%, rgba(184,137,43,.3), rgba(184,137,43,0) 60%), #0f0c0a; }
+.spread.dark .leaders { --leader: #D9CDB6; }
+.spread.dark .leaders circle { fill: var(--black-glaze); }
+.spread.dark .facts .lbl { color: #BDB19E; }
+.spread.dark .facts .lbl b { color: var(--paper); }
+.spread.dark .card { background: rgba(245,239,226,.07); }
+.spread.dark .card h4 { color: var(--paper); }
+.spread.dark ol.steps b { color: var(--paper); }
+.spread.dark .timeline > li > time::after { background: var(--black-glaze); }
+.spread.dark .timeline > li { color: #E4DACA; }
+.spread.dark { --accent-light: color-mix(in srgb, var(--accent) 55%, #fff); }
+.spread.dark .label, .spread.dark .chapter-head .kicker, .spread.dark .box::before, .spread.dark .facts .big, .spread.dark .text h3, .spread.dark .dropcap > p:first-of-type::first-letter, .spread.dark .card .role { color: var(--accent-light); }
+.spread.dark .chapter-head .kicker::after, .spread.dark .meander { background: var(--accent-light); }
+.spread.dark .box.epic::before { color: var(--gold); }
+.spread.dark .box.myth::before { color: var(--paper); }
+.spread.dark .facts { border-top-color: var(--accent-light); }
+
+/* ---------- 23. Build-generated furniture ------------------------------- */
+.furniture { position: absolute; inset: 0; pointer-events: none; z-index: 30; grid-area: auto; }
+.furniture .tab {
+  position: absolute; top: 13mm; width: 7mm; height: 15mm;
+  background: var(--accent); color: var(--paper);
+  font: 700 7.4pt/15mm var(--f-display); font-size: 10pt; text-align: center; letter-spacing: .02em;
+}
+.furniture .tab-l { left: 0; padding-right: .4mm; }
+.furniture .tab-r { right: 0; padding-left: .4mm; }
+.furniture .ribbon { position: absolute; top: 263.4mm; height: 9.4mm; width: 192mm; overflow: hidden; }
+.furniture .ribbon-l { left: 12mm; }
+.furniture .ribbon-r { left: 228mm; }
+.furniture .ribbon svg { display: block; width: 192mm; height: 9.4mm; overflow: hidden; }
+.furniture .ribbon text { font-family: var(--f-sans); }
+.furniture .foot {
+  position: absolute; top: 273.6mm; height: 4mm; display: flex; align-items: baseline; gap: 2.4mm;
+  font: 600 6.8pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap;
+}
+.furniture .foot .folio { font: 700 8.6pt/1 var(--f-sans); letter-spacing: .02em; color: var(--ink); }
+.furniture .foot .sep { width: .25mm; height: 2.6mm; background: var(--accent); align-self: center; }
+.furniture .foot-l { left: 12mm; }
+.furniture .foot-r { right: 12mm; }
+.spread.single .furniture .foot-r { right: 12mm; }
+.spread.dark .furniture .foot, .spread.opener .furniture .foot { color: #B7AB98; }
+.spread.dark .furniture .foot .folio, .spread.opener .furniture .foot .folio { color: var(--paper); }
+.furniture .rb-label { font-size: 2.05px; font-weight: 700; letter-spacing: .02em; }
+.furniture .rb-end { font-size: 1.75px; font-weight: 600; letter-spacing: .06em; }
+
+/* utility: keep something out of lint's overflow check (rare, e.g. decorative type) */
+.allow-overflow {}
