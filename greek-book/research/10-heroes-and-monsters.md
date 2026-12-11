@@ -117,11 +117,15 @@ Apollodorus 2.5.1–2.5.12 [APOL-E], with Diodorus 4.11–4.26 [DIOD] for compar
 
 28. **Diodorus: hero-offerings first, then worship as a god.** After the pyre his companions "performed the offerings to the dead as to a hero"; Menoetius ordered yearly hero-sacrifices at Opus; "the Athenians were the first of all other men to honour Heracles with sacrifices like as to a god". — Diodorus 4.39.1 — **high** — The claim that Athens was first is Diodorus' own; present as "according to Diodorus".
 
-29. **Heracles as "the most-worshipped hero" — evidence.** (Add from sources opened below: see 1F continued.)
-
 29. **Hero cult and god cult were different rituals.** Gregory Nagy (Harvard, course notes) explains that sacrifice to a hero had its own Greek verb, *enagizein*; the offering was "directed toward the earth", often into "a depression in the earth", whereas sacrifice to an Olympian "was visualized as happening above earth-level"; the hero's marker (*sêma*) "ordinarily took the physical shape of a 'tomb'", and "hero cult was a fundamentally local practice". — G. Nagy, "Relevant facts about ancient Greek hero cults", https://www.uh.edu/~cldue/3307/herocults.html — **medium** (teaching page by a leading specialist; undated) — This is why Heracles, with no tomb (his body vanished from the pyre, Diodorus 4.38.5), could be worshipped everywhere.
 
 30. **Heracles as "the most widely worshipped hero" — evidence status.** I did not open a scholarly source (e.g. the OCD entry or Stafford, *Herakles*, Routledge 2012) that states this in so many words — UNVERIFIED as a superlative. What is verified: Herodotus knew temples of Heracles at Tyre and on Thasos as well as in Greece and approved of a double cult (2.44); Diodorus describes hero-offerings at Oeta, Opus and Thebes and divine sacrifices at Athens, spreading "throughout the inhabited world" (4.39.1). Safe wording: "Heracles was worshipped all over the Greek world, both as a hero and as a god."
+
+### 1G. Earliest images and dating notes (added late)
+
+117. **A candidate for the earliest Heracles in art: an Italo-Geometric bird askos, c. 700 BCE (Cleveland 1993.1).** The museum says the scene "could be the earliest known representation of the hero Herakles performing his third labor" (the hind). — Cleveland Museum of Art Open Access record 1993.1, https://openaccess-api.clevelandart.org/api/artworks/1993.1 — **medium** — the museum's own wording is hedged ("could be"); print as "possibly the earliest". CC0 image.
+
+118. **Euripides' *Heracles* dates to c. 420 BCE (with a query).** — Emma Stafford, University of Leeds lecture slides (EJS.pdf, "c.420 BC?") — **medium** — exact year disputed; use "about 420 BCE". Same slides cite the Hesiodic *Catalogue of Women* fr. 25.20–25 MW as an early text in which Heracles dies and goes to Hades (contrast Th. 950–955, where he marries Hebe on Olympus) — **medium** (secondary report; fragment not opened).
 
 ---
 
@@ -177,7 +181,7 @@ Apollodorus 2.5.1–2.5.12 [APOL-E], with Diodorus 4.11–4.26 [DIOD] for compar
    - **Talos**, "the man of bronze", guards Crete, striding round it "thrice a day", invulnerable except for "a blood-red vein" at the ankle under thin skin; Medea's evil eye brings him down (4.1638–1688).
    - — https://www.gutenberg.org/cache/epub/830/pg830.txt — **high** for content; line ranges from the Greek file (start lines checked: 2.188, 4.892, 4.899, 4.1638). Date of Apollonius (3rd c. BCE): UNVERIFIED in this session.
 
-50. **Medea at Corinth (Euripides, *Medea*).** After ten years in Corinth Jason married the king's daughter (Glauce in Apollodorus); Medea killed the bride and her father with a poisoned robe, then killed her own two sons and fled in the Sun's chariot drawn by winged dragons. Apollodorus also records "another tradition" in which **the Corinthians** killed the children. — Apollodorus 1.9.28; Euripides, *Medea* 1236–1250, 1317–1328, 1378–1388 (Coleridge 1906, Perseus) — **high** — Euripides' date (431 BCE) is UNVERIFIED in this session. How to tell it: see Sensitive topics.
+50. **Medea at Corinth (Euripides, *Medea*).** After ten years in Corinth Jason married the king's daughter (Glauce in Apollodorus); Medea killed the bride and her father with a poisoned robe, then killed her own two sons and fled in the Sun's chariot drawn by winged dragons. Apollodorus also records "another tradition" in which **the Corinthians** killed the children. — Apollodorus 1.9.28; Euripides, *Medea* 1236–1250, 1317–1328, 1378–1388 (Coleridge 1906, Perseus) — **high** — Date: *Medea* was first produced at Athens in 431 BCE — Cleveland Museum of Art, object 1991.1 description (https://openaccess-api.clevelandart.org/api/artworks/1991.1) and Paul Salmond, The Conversation, 19 Nov 2018 ("performed first in the spring of 431 BC … the festival judges placed it third") — **high**. How to tell it: see Sensitive topics.
 
 51. **Earliest images**: Douris' cup in the Vatican (c. 480–470 BCE) shows Jason being disgorged by the snake that guards the fleece, while Athena looks on — a version found in no surviving text. — Commons `File:Douris cup Jason Vatican 16545.jpg` (description) — **medium**. Met column-krater by the Orchard Painter, 34.11.7 (c. 470–460 BCE; tags "Jason", "Athena") — Met API — **high**. Earlier images (e.g. the Sicyonian treasury at Delphi) — UNVERIFIED in this session.
 
@@ -403,7 +407,7 @@ Song and saga names are from the verified `00-epic-and-homer.md` (A3 song list; 
 11. **The Cyclopes are not all one kind.** Hesiod's three smiths of the thunderbolt vs Homer's cave-dwelling shepherds (Th. 139–146; Od. 9).
 12. **The Sphinx's riddle as quoted in popular books ("morning … noon … evening") is not Apollodorus' wording**, which is "one voice … four-footed and two-footed and three-footed" (3.5.8). Do not invent a "classic" text.
 13. **Theseus did not kill the Minotaur with a sword in every source** — Apollodorus says "with his fists" (*Epit.* 1.9).
-14. **"Atalanta was the only woman Argonaut"** — not in Apollodorus' crew list as opened (1.9.16 continuing; not fully read — UNVERIFIED either way). Her firm ancient credits are the boar hunt, wrestling Peleus and the footrace (Apollodorus 1.8.2, 3.9.2).
+14. **"Atalanta sailed on the Argo" — sources disagree; do not state it flatly.** Apollodorus' crew list does include "Atalanta, daughter of Schoeneus" (1.9.16), but Apollonius of Rhodes says Jason himself refused to take her, "for he feared bitter strife on account of her love"; she gave him his spear instead (Argonautica 1.769–773, Seaton 1912, Gutenberg #830; Greek line 768–769 in Perseus grc2). Safe wording: "In one version she was the only woman among the Argonauts; in another, Jason left her behind."
 15. **"The Protoceratops–griffin link is proven."** It is a hypothesis, strongly challenged (Witton & Hing 2024).
 
 ---

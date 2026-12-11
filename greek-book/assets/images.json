@@ -1680,6 +1680,63 @@
       3792
     ]
   },
+  "c09-gods-apollo": {
+    "file": "assets/img/c09-gods-apollo.jpg",
+    "title": "Apollo, wreathed, with lyre, pouring a libation, tondo of an Attic white-ground cup, c. 480–470 BCE, Archaeological Museum of Delphi 8140",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kylix_with_Apollo,_AM_of_Delphi_8140,_201391y.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Kylix_with_Apollo%2C_AM_of_Delphi_8140%2C_201391y.jpg",
+    "width": 2536,
+    "height": 1902,
+    "note": "",
+    "ref": "File:Kylix with Apollo, AM of Delphi 8140, 201391y.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2536,
+      1902
+    ]
+  },
+  "c09-gods-artemis": {
+    "file": "assets/img/c09-gods-artemis.jpg",
+    "title": "Artemis drawing an arrow from her quiver, bow in hand, Attic red-figure lekythos, c. 480–470 BCE, Munich, Staatliche Antikensammlungen NI 7514",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Early_classical_red_figure_lekythos_ARV_extra_Artemis_(03).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Early_classical_red_figure_lekythos_ARV_extra_Artemis_%2803%29.jpg/1920px-Early_classical_red_figure_lekythos_ARV_extra_Artemis_%2803%29.jpg",
+    "width": 1733,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Early classical red figure lekythos ARV extra Artemis (03).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3648,
+      5472
+    ]
+  },
+  "c09-gods-athena": {
+    "file": "assets/img/c09-gods-athena.jpg",
+    "title": "Athena with helmet, spear and snake-fringed aegis, and her owl, Attic red-figure lekythos attributed to the Brygos Painter, c. 490–480 BCE, Metropolitan Museum of Art 09.221.43",
+    "author": "Attributed to the Brygos Painter",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Athena_owl_Met_09.221.43.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Athena_owl_Met_09.221.43.jpg",
+    "width": 1240,
+    "height": 1840,
+    "note": "",
+    "ref": "File:Athena owl Met 09.221.43.jpg",
+    "credit": "Marie-Lan Nguyen (2011)",
+    "sourceSize": [
+      1240,
+      1840
+    ]
+  },
   "c09-gods-demeter": {
     "file": "assets/img/c09-gods-demeter.jpg",
     "title": "Demeter with sceptre and ears of grain beside Triptolemos' winged chariot, Attic red-figure volute-krater by the Berlin Painter, c. 490 BCE, Karlsruhe, Badisches Landesmuseum 68/101",

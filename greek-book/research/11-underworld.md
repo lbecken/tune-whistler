@@ -553,16 +553,16 @@ All Wikimedia Commons titles below were confirmed to exist through the Commons A
 | 13 | **Hipponion gold tablet**, c. 400 BCE | Museo Archeologico Statale "Capialbi", Vibo Valentia | `File:Orphic Gold Tablet (Hipponion-Museo Archeologico Statale Capialbi, Vibo Valentia).jpg` | "Public domain" (author "sconosciuti") — **doubtful for a photo of an object; verify or replace** |
 | 14 | **Orpheus, Eurydice and Hermes relief** (Roman copy of a Greek original of c. 420s BCE — date standard, not checked), Naples MAN | Naples MAN (inv. 6727 — UNVERIFIED) | `File:Relief with Orpheus and Eurydice (49345265576).jpg` | CC BY-SA 2.0 (Jamie Heath) |
 | 15 | Same relief, plaster cast | Cambridge Museum of Classical Archaeology | `File:Hermes, Eurydice and Orpheus, plaster copy, Cambridge Museum of Classical Archaeology, 154244.jpg` | CC BY-SA 4.0 (Zde) |
-| 16 | **Orpheus playing among Thracians**, red-figure bell-krater, Painter of London E 497, c. 440 BCE | Met **24.97.30** | Met object 251491 (tags Orpheus, Lyres) — Commons copy not checked | CC0 (Met) |
+| 16 | **Orpheus** (Met tags: Orpheus, lyres; exact scene not checked), red-figure bell-krater, Painter of London E 497, c. 440 BCE | Met **24.97.30** | Met object 251491 (tags Orpheus, Lyres) — Commons copy not checked | CC0 (Met) |
 | 17 | **Heracles brings Cerberus to Eurystheus (hiding in a jar)**, Caeretan hydria, Eagle Painter | Louvre **E701** | `File:Herakles Kerberos Eurystheus Louvre E701.jpg` | Public domain |
 | 18 | **Hades with Cerberus**, marble statue, Roman period | Heraklion Archaeological Museum | `File:Hades-et-Cerberus-III.jpg` | CC BY 3.0 / GFDL |
 | 19 | **Ixion bound to the wheel**, South Italian vase, Schwerin Group | Tübingen **MUT 67-6202** | `File:Schwerin Group - LCS I 351a - Ixion bound to the wheel - Tübingen MUT 67-6202.jpg` | CC BY-SA 4.0 (ArchaiOptix) |
 | 20 | **Titian, *Sisyphus*, 1548–49** (date standard) | Prado, Madrid | `File:Titian - Sisyphus - Madrid - Prado.jpg` | Public domain |
 | 21 | **Late Geometric krater with ekphora** (body carried to the grave, mourners), Hirschfeld Workshop, c. 750–735 BCE | Met **14.130.14** | `File:Hirschfeld Workshop Terracotta Krater ca 750-735 bce. Detail.jpg`; Met 248904 | CC BY-SA 4.0 (detail photo); Met's own image CC0 |
-| 22 | **White-ground lekythos: women at a tomb**, Thanatos Painter, c. 440–430 BCE | Met **12.229.10** | `File:Terracotta lekythos (oil flask) MET DP114973.jpg` | CC0 |
-| 23 | **White-ground lekythos, funeral scene**, Sabouroff Painter, c. 450 BCE | Met **07.286.40** | `File:Terracotta lekythos (oil flask) MET DT11952.jpg` | CC0 |
+| 22 | **White-ground lekythos** (funerary scene; subject not checked), Thanatos Painter, c. 440–430 BCE | Met **12.229.10** | `File:Terracotta lekythos (oil flask) MET DP114973.jpg` | CC0 |
+| 23 | **White-ground lekythos** (subject not checked), Sabouroff Painter, c. 450 BCE | Met **07.286.40** | `File:Terracotta lekythos (oil flask) MET DT11952.jpg` | CC0 |
 | 24 | **White-ground lekythos: youths at a tomb**, Group R, c. 420–400 BCE | Cleveland **1928.859** | https://clevelandart.org/art/1928.859 | CC0 |
-| 25 | **Hydria with Persephone and Demeter (chariot)**, Niobid Painter, c. 460–450 BCE | Met **41.162.98** | `File:Terracotta hydria- kalpis (water jar) MET DP281884.jpg` | CC0 |
+| 25 | **Hydria (kalpis) — subject per earlier search Persephone/Demeter; confirm on Met page**, Niobid Painter, c. 460–450 BCE | Met **41.162.98** | `File:Terracotta hydria- kalpis (water jar) MET DP281884.jpg` | CC0 |
 | 26 | **Grave stele of Hegeso**, Kerameikos, c. 410–400 BCE | Athens NAM **3624** (from a Commons file name) | `File:NAMA Stèle d'Hègèsô.jpg` | CC BY 2.5 |
 | 27 | **Telesterion, Eleusis** (site photo) | — | `File:Archaeological Site of Eleusis - Telesterion 01.jpg`; `… Telesterion 06.jpg` | CC BY 2.0 (TimeTravelRome) |
 | 28 | **Ploutonion cave and temple, Eleusis** | — | `File:Ploutonion, Eleusis cave, temple and pit.jpg` | CC0 (Furius) |
@@ -641,4 +641,53 @@ Wanted but **not found or not confirmed** this session: a Cape Tainaron cave/tem
 - Hesiod's *Shield* 226–227 (Perseus wearing the cap of Hades) — not opened.
 - Iliad 8.368 ("hound of Hades") — not opened.
 - Plato *Gorgias* 497c (Lesser before Greater Mysteries) — not opened.
+
+---
+
+## BIBLIOGRAPHY (sources actually opened this session)
+
+### Primary texts (PerseusDL TEI XML, fetched raw from GitHub: https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/… and …/canonical-latinLit/…)
+- Homer, *Odyssey* — Greek (tlg0012.tlg002.perseus-grc2) and Murray 1919 English (perseus-eng3). Books 4, 10, 11, 24.
+- Homer, *Iliad* — Greek (tlg0012.tlg001.perseus-grc2) and Murray 1924 English. Books 5, 8, 9, 15, 16, 20, 23.
+- Hesiod, *Theogony* and *Works and Days* — Greek (tlg0020 perseus-grc2) and Evelyn-White 1914.
+- *Homeric Hymn to Demeter* — Greek (tlg0013.tlg002) and Evelyn-White 1914.
+- Plato, *Gorgias*, *Apology*, *Cratylus*, *Symposium*, *Phaedo*, *Republic* — Greek and Lamb/Fowler English where PD (tlg0059).
+- Pausanias — Greek and Jones 1918 English (tlg0525.tlg001). Books 1, 3, 6, 10.
+- Apollodorus, *Library* — Frazer 1921 (tlg0548.tlg001).
+- Herodotus 5.92, 8.65 — Greek and Godley (facts only).
+- Aristophanes, *Frogs* — Greek (tlg0019.tlg009).
+- Euripides, *Alcestis* — Greek and Coleridge 1891.
+- Isocrates, *Panegyricus*, *Busiris* (tlg0010.tlg004, tlg0010.tlg010) — Norlin 1928 / Van Hook (facts).
+- Andocides, *On the Mysteries* 1.11–13 — Greek (facts/paraphrase).
+- Xenophon, *Anabasis* 6.2.2 — Brownson 1922.
+- Plutarch, *Alcibiades* 22, *Solon* 12, 21 — Perrin 1914/1916.
+- Demosthenes 43.62 — Greek (paraphrase only).
+- Ovid, *Metamorphoses* 5, 10 — Latin (phi0959.phi006) and More 1922.
+- Virgil, *Georgics* 4 — Latin; *Aeneid* 6 — Latin and Williams 1910 / Rhoades 1881.
+- Cicero, *De Legibus* 2.36 — Barham translation via ToposText: https://topostext.org/work/752
+- Lucian, *Of Mourning* — Fowler 1905, Project Gutenberg #6829: https://www.gutenberg.org/ebooks/6829
+- Plutarch, *Consolatio ad Uxorem* — LacusCurtius (De Lacy & Einarson 1959): https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Consolatio_ad_uxorem*.html
+- Livy 31.14 — only the index of the Bohn translation, Project Gutenberg #44318 (text of 31.14 itself NOT opened — UNVERIFIED).
+
+### Scholarly and official sources
+- Ephorate of Antiquities of West Attica, Eleusis site pages: https://www.efada.gr (Telesterion, Ploutonion, Sacred Way, history).
+- Centre for the Greek Language, Hymn to Demeter introduction: https://www.greek-language.gr
+- J. E. Harrison, *Prolegomena to the Study of Greek Religion* (1903), appendix on the gold tablets by Gilbert Murray — Project Gutenberg #78248.
+- S. G. Cole, "New Evidence for the Mysteries of Dionysos", *GRBS* 21 (1980) 223–238 (PDF via grbs.library.duke.edu).
+- C. Segal, "Dionysus and the Gold Tablets from Pelinna", *GRBS* 31 (1990) 411–419 (PDF via grbs.library.duke.edu).
+- J. Wiseman, "Insight: Rethinking the 'Halls of Hades'", *Archaeology* 51.3 (1998): https://archive.archaeology.org
+- CAMWS abstract on Charon's obol (citing S. T. Stevens, *Phoenix* 45, 1991) — PDF at camws.org. Stevens 1991 itself NOT opened.
+
+### Museum and image databases
+- Metropolitan Museum Open Access API: https://collectionapi.metmuseum.org/public/collection/v1/objects/{251043, 248182, 252973, 248899, 248904, 248679, 247920, 251491, 254270}
+- Cleveland Museum of Art Open Access API: https://openaccess-api.clevelandart.org/api/artworks/{2023.103, 2019.251, 1928.859}
+- Wikimedia Commons API (search + imageinfo/extmetadata): https://commons.wikimedia.org/w/api.php
+- OpenStreetMap Nominatim (coordinates): https://nominatim.openstreetmap.org
+
+### Pointers only (not cited as authority)
+- Wikipedia: "Charon's obol", "Persephone" (used to locate primary passages and scholarship).
+- Search-result snippets only (NOT opened): Beazley Archive/CARC vase records; Cambridge Museum of Classical Archaeology cast catalogue.
+
+### Tried and blocked (NOT opened)
+- British Museum collection pages (403); Met website/Heilbrunn essays (429); Center for Hellenic Studies (503); Perseus hopper (503); a Helsinki PDF on the gold tablets (unreadable).
 
