@@ -1,0 +1,233 @@
+{
+  "title": "Minoan Crete: palaces, towns and harbors, with Thera to the north",
+  "description": "Crete with the Minoan palaces (Knossos, Phaistos, Malia, Zakros, Kydonia/Chania) and the palatial building at Zominthos, towns and harbors (Gournia, Palaikastro, Mochlos, Pseira, Kommos, Amnisos), the villas or sites at Hagia Triada, Tylissos and Archanes, and Akrotiri on Thera. Coordinates from the verified table in the Chapter 2 dossier (Wikidata/OpenStreetMap checks).",
+  "size": [
+    202,
+    136
+  ],
+  "bbox": [
+    23.45,
+    34.78,
+    26.42,
+    36.52
+  ],
+  "fit": "cover",
+  "accent": "#A9772A",
+  "layers": {
+    "relief": true,
+    "frame": false
+  },
+  "cartouche": {
+    "title": "Minoan Crete",
+    "subtitle": "palaces c. 1900–1450 BCE",
+    "position": [
+      10,
+      17
+    ]
+  },
+  "legend": {
+    "position": [
+      150,
+      40
+    ],
+    "title": "Key",
+    "width": 46,
+    "items": [
+      {
+        "symbol": "dot",
+        "text": "Palace or palatial centre"
+      },
+      {
+        "symbol": "smalldot",
+        "text": "Town or harbor"
+      },
+      {
+        "symbol": "ring",
+        "text": "Villa or other site"
+      }
+    ],
+    "note": "Modern coastline. Palaces as listed by UNESCO (2025) and Rutter."
+  },
+  "scalebar": {
+    "position": "bottom-left",
+    "miles": true
+  },
+  "labels": [
+    {
+      "text": "SEA OF CRETE",
+      "kind": "sea",
+      "lon": 24.75,
+      "lat": 35.95,
+      "size": 9
+    },
+    {
+      "text": "LIBYAN SEA",
+      "kind": "sea",
+      "lon": 25.45,
+      "lat": 34.92,
+      "size": 9
+    },
+    {
+      "text": "AEGEAN SEA",
+      "kind": "sea",
+      "lon": 24.4,
+      "lat": 36.35,
+      "size": 8
+    },
+    {
+      "text": "C R E T E",
+      "kind": "region",
+      "lon": 25.0,
+      "lat": 35.13,
+      "size": 9
+    },
+    {
+      "text": "Knossos",
+      "kind": "major",
+      "lon": 25.16,
+      "lat": 35.3,
+      "pos": "SW",
+      "size": 9.6
+    },
+    {
+      "text": "Phaistos",
+      "kind": "major",
+      "lon": 24.81,
+      "lat": 35.05,
+      "pos": "SE"
+    },
+    {
+      "text": "Malia",
+      "kind": "major",
+      "lon": 25.49,
+      "lat": 35.29,
+      "pos": "N"
+    },
+    {
+      "text": "Zakros",
+      "kind": "major",
+      "lon": 26.26,
+      "lat": 35.1,
+      "pos": "SW"
+    },
+    {
+      "text": "Kydonia",
+      "sub": "modern Chania",
+      "kind": "major",
+      "lon": 24.02,
+      "lat": 35.52,
+      "pos": "S"
+    },
+    {
+      "text": "Zominthos",
+      "kind": "major",
+      "lon": 24.89,
+      "lat": 35.25,
+      "pos": "W"
+    },
+    {
+      "text": "Gournia",
+      "kind": "town",
+      "lon": 25.79,
+      "lat": 35.11,
+      "pos": "W"
+    },
+    {
+      "text": "Palaikastro",
+      "kind": "town",
+      "lon": 26.28,
+      "lat": 35.2,
+      "pos": "NW"
+    },
+    {
+      "text": "Mochlos",
+      "kind": "town",
+      "lon": 25.91,
+      "lat": 35.19,
+      "pos": "S"
+    },
+    {
+      "text": "Pseira",
+      "kind": "town",
+      "lon": 25.86,
+      "lat": 35.19,
+      "pos": "N"
+    },
+    {
+      "text": "Kommos",
+      "kind": "town",
+      "lon": 24.76,
+      "lat": 35.01,
+      "pos": "SW"
+    },
+    {
+      "text": "Amnisos",
+      "kind": "town",
+      "lon": 25.21,
+      "lat": 35.33,
+      "pos": "NE"
+    },
+    {
+      "text": "Hagia Triada",
+      "kind": "site",
+      "lon": 24.79,
+      "lat": 35.06,
+      "pos": "NW"
+    },
+    {
+      "text": "Tylissos",
+      "kind": "site",
+      "lon": 25.02,
+      "lat": 35.3,
+      "pos": "NW"
+    },
+    {
+      "text": "Archanes",
+      "kind": "site",
+      "lon": 25.16,
+      "lat": 35.25,
+      "pos": "E"
+    },
+    {
+      "text": "Thera",
+      "sub": "Santorini",
+      "kind": "island",
+      "lon": 25.43,
+      "lat": 36.42,
+      "pos": "SE",
+      "dy": 1
+    },
+    {
+      "text": "Akrotiri",
+      "kind": "site",
+      "lon": 25.4,
+      "lat": 36.35,
+      "pos": "W"
+    }
+  ],
+  "routes": [
+    {
+      "points": [
+        [
+          25.42,
+          36.33
+        ],
+        [
+          25.42,
+          35.36
+        ]
+      ],
+      "style": "dotted",
+      "color": "#5A5048",
+      "width": 0.7,
+      "arrows": "none",
+      "casing": false,
+      "smooth": false,
+      "label": {
+        "text": "about 120 km",
+        "at": 0.45,
+        "side": "above"
+      }
+    }
+  ]
+}

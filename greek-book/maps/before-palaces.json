@@ -1,0 +1,156 @@
+{
+ "title": "Before the palaces: Franchthi, Melos, Lerna and the Cyclades",
+ "size": [
+  109.2,
+  81
+ ],
+ "bbox": [
+  22.6,
+  36.35,
+  25.8,
+  38.1
+ ],
+ "fit": "contain",
+ "accent": "#A9772A",
+ "layers": {
+  "relief": true
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     24.44,
+     36.73
+    ],
+    [
+     23.13,
+     37.42
+    ]
+   ],
+   "smooth": false,
+   "style": "dashed",
+   "color": "route",
+   "width": 0.9,
+   "arrows": "end",
+   "casing": false,
+   "legend": "Obsidian from Melos",
+   "label": {
+    "text": "about 139 km",
+    "at": 0.45,
+    "side": "above"
+   }
+  }
+ ],
+ "labels": [
+  {
+   "text": "Franchthi Cave",
+   "lon": 23.13,
+   "lat": 37.42,
+   "kind": "site",
+   "pos": "N"
+  },
+  {
+   "text": "Lerna",
+   "lon": 22.72,
+   "lat": 37.55,
+   "kind": "site",
+   "pos": "N"
+  },
+  {
+   "text": "Nychia",
+   "sub": "obsidian source",
+   "lon": 24.44,
+   "lat": 36.73,
+   "kind": "site",
+   "pos": "NE"
+  },
+  {
+   "text": "Melos",
+   "lon": 24.43,
+   "lat": 36.69,
+   "kind": "island",
+   "pos": "S"
+  },
+  {
+   "text": "Chalandriani",
+   "sub": "Syros",
+   "lon": 24.94,
+   "lat": 37.49,
+   "kind": "site",
+   "pos": "E"
+  },
+  {
+   "text": "Keros",
+   "lon": 25.6,
+   "lat": 36.89,
+   "kind": "site",
+   "pos": "S",
+   "sub": "and Dhaskalio"
+  },
+  {
+   "text": "Naxos",
+   "lon": 25.4,
+   "lat": 37.09,
+   "kind": "island",
+   "pos": "E"
+  },
+  {
+   "text": "Paros",
+   "lon": 25.2,
+   "lat": 37.07,
+   "kind": "island",
+   "pos": "W"
+  },
+  {
+   "text": "Kea",
+   "lon": 24.33,
+   "lat": 37.61,
+   "kind": "island"
+  },
+  {
+   "text": "Kythnos",
+   "lon": 24.43,
+   "lat": 37.39,
+   "kind": "island"
+  },
+  {
+   "text": "Athens",
+   "lon": 23.73,
+   "lat": 37.98,
+   "kind": "town",
+   "sub": "later city"
+  },
+  {
+   "text": "CYCLADES",
+   "lon": 24.95,
+   "lat": 37.25,
+   "kind": "region"
+  },
+  {
+   "text": "Aegean Sea",
+   "lon": 25.2,
+   "lat": 37.85,
+   "kind": "sea"
+  }
+ ],
+ "legend": {
+  "position": "bottom-left",
+  "title": null,
+  "width": 34,
+  "items": [
+   {
+    "route": 0
+   },
+   {
+    "symbol": "ring",
+    "text": "Archaeological site"
+   }
+  ],
+  "note": "Modern coastline"
+ },
+ "scalebar": {
+  "position": "bottom-right",
+  "km": 50
+ },
+ "cartouche": false
+}

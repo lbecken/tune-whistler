@@ -1,0 +1,396 @@
+{
+ "title": "Greece: mountains, plains, islands and seas",
+ "description": "Shaded-relief map of Greece and the Aegean showing the main seas, mountain ranges and peaks, the large plains, the island groups and places met later in the book.",
+ "size": [
+  290.7,
+  263
+ ],
+ "bbox": [
+  19.0,
+  34.75,
+  28.2,
+  41.45
+ ],
+ "fit": "cover",
+ "projection": {
+  "type": "conicConformal",
+  "parallels": [
+   36,
+   40
+  ],
+  "offset": [
+   7.2,
+   0
+  ]
+ },
+ "accent": "#A9772A",
+ "layers": {
+  "relief": true
+ },
+ "gutter": {
+  "at": 216,
+  "width_mm": 24
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     24.06,
+     37.71
+    ],
+    [
+     24.47,
+     37.16
+    ],
+    [
+     24.43,
+     36.69
+    ]
+   ],
+   "style": "dotted",
+   "color": "route",
+   "width": 1.1,
+   "arrows": "end",
+   "legend": "Papyrella reed-boat test voyage: 15 days"
+  }
+ ],
+ "legend": {
+  "position": [
+   14,
+   4
+  ],
+  "title": "Key",
+  "width": 62,
+  "items": [
+   {
+    "symbol": "triangle",
+    "text": "Peak, height in metres"
+   },
+   {
+    "symbol": "star",
+    "text": "Athens"
+   },
+   {
+    "symbol": "ring",
+    "text": "Places you will meet later"
+   },
+   {
+    "route": 0
+   }
+  ],
+  "note": "Modern coastline. Heights: Hellenic Military Geographical Service; Olympus: 2022 satellite survey."
+ },
+ "scalebar": {
+  "position": [
+   14,
+   248
+  ],
+  "km": 100,
+  "miles": true
+ },
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 24.55,
+   "lat": 39.35,
+   "size": 10
+  },
+  {
+   "text": "IONIAN SEA",
+   "kind": "sea",
+   "lon": 19.85,
+   "lat": 37.75,
+   "size": 9
+  },
+  {
+   "text": "SEA OF CRETE",
+   "kind": "sea",
+   "lon": 24.55,
+   "lat": 35.95,
+   "size": 8
+  },
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 23.2,
+   "lat": 34.95,
+   "size": 8
+  },
+  {
+   "text": "MACEDONIA",
+   "kind": "region",
+   "lon": 22.9,
+   "lat": 41.15
+  },
+  {
+   "text": "THESSALY",
+   "kind": "region",
+   "lon": 22.0,
+   "lat": 39.75
+  },
+  {
+   "text": "EPIRUS",
+   "kind": "region",
+   "lon": 20.4,
+   "lat": 39.8
+  },
+  {
+   "text": "PELOPONNESE",
+   "kind": "region",
+   "lon": 22.15,
+   "lat": 37.42,
+   "size": 7.4
+  },
+  {
+   "text": "ATTICA",
+   "kind": "region",
+   "lon": 23.55,
+   "lat": 38.2,
+   "size": 6.5,
+   "spacing": 0.1
+  },
+  {
+   "text": "ANATOLIA",
+   "kind": "region",
+   "lon": 27.65,
+   "lat": 39.0,
+   "size": 8
+  },
+  {
+   "text": "CRETE",
+   "kind": "region",
+   "lon": 24.4,
+   "lat": 35.42,
+   "size": 7.4
+  },
+  {
+   "text": "PINDUS MOUNTAINS",
+   "kind": "range",
+   "lon": 21.3,
+   "lat": 39.5,
+   "rotate": -62,
+   "size": 8
+  },
+  {
+   "text": "Plain of\nThessaly",
+   "kind": "note",
+   "lon": 22.25,
+   "lat": 39.45
+  },
+  {
+   "text": "Plain of\nMacedonia",
+   "kind": "note",
+   "lon": 22.55,
+   "lat": 40.68
+  },
+  {
+   "text": "Olympus",
+   "sub": "2,918 m",
+   "kind": "mountain",
+   "lon": 22.36,
+   "lat": 40.09,
+   "pos": "E",
+   "priority": 10
+  },
+  {
+   "text": "Smolikas",
+   "sub": "2,631 m",
+   "kind": "mountain",
+   "lon": 20.93,
+   "lat": 40.09,
+   "pos": "N"
+  },
+  {
+   "text": "Parnassos",
+   "sub": "2,456 m",
+   "kind": "mountain",
+   "lon": 22.62,
+   "lat": 38.54,
+   "pos": "NE"
+  },
+  {
+   "text": "Kyllini",
+   "sub": "2,375 m",
+   "kind": "mountain",
+   "lon": 22.4,
+   "lat": 37.94,
+   "pos": "N"
+  },
+  {
+   "text": "Taygetos",
+   "sub": "2,405 m",
+   "kind": "mountain",
+   "lon": 22.35,
+   "lat": 36.95,
+   "pos": "W"
+  },
+  {
+   "text": "Psiloritis",
+   "sub": "Mount Ida, 2,454 m",
+   "kind": "mountain",
+   "lon": 24.77,
+   "lat": 35.23,
+   "pos": "S"
+  },
+  {
+   "text": "Lefka Ori",
+   "sub": "2,453 m",
+   "kind": "mountain",
+   "lon": 24.03,
+   "lat": 35.29,
+   "pos": "S"
+  },
+  {
+   "text": "Athos",
+   "sub": "2,027 m",
+   "kind": "mountain",
+   "lon": 24.33,
+   "lat": 40.16,
+   "pos": "E"
+  },
+  {
+   "text": "Athens",
+   "kind": "capital",
+   "lon": 23.73,
+   "lat": 37.98,
+   "pos": "SW"
+  },
+  {
+   "text": "Sparta",
+   "kind": "site",
+   "lon": 22.42,
+   "lat": 37.08,
+   "pos": "E"
+  },
+  {
+   "text": "Mycenae",
+   "kind": "site",
+   "lon": 22.75,
+   "lat": 37.73,
+   "pos": "E"
+  },
+  {
+   "text": "Delphi",
+   "kind": "site",
+   "lon": 22.5,
+   "lat": 38.48,
+   "pos": "W"
+  },
+  {
+   "text": "Olympia",
+   "kind": "site",
+   "lon": 21.63,
+   "lat": 37.64,
+   "pos": "W"
+  },
+  {
+   "text": "Knossos",
+   "kind": "site",
+   "lon": 25.16,
+   "lat": 35.3,
+   "pos": "W"
+  },
+  {
+   "text": "Troy",
+   "kind": "site",
+   "lon": 26.24,
+   "lat": 39.96,
+   "pos": "E"
+  },
+  {
+   "text": "Lavrio",
+   "kind": "town",
+   "lon": 24.06,
+   "lat": 37.71,
+   "pos": "E"
+  },
+  {
+   "text": "Thera",
+   "sub": "Santorini, a volcano",
+   "kind": "island",
+   "lon": 25.43,
+   "lat": 36.41,
+   "pos": "SW",
+   "gap": 2
+  },
+  {
+   "text": "CYCLADES",
+   "kind": "island",
+   "lon": 25.05,
+   "lat": 37.4,
+   "upper": true,
+   "spacing": 0.2,
+   "size": 7.4,
+   "pos": "C"
+  },
+  {
+   "text": "DODECANESE",
+   "kind": "island",
+   "lon": 27.15,
+   "lat": 36.75,
+   "upper": true,
+   "spacing": 0.2,
+   "size": 7,
+   "pos": "C"
+  },
+  {
+   "text": "IONIAN\nISLANDS",
+   "kind": "island",
+   "lon": 19.95,
+   "lat": 38.95,
+   "upper": true,
+   "spacing": 0.2,
+   "size": 7,
+   "pos": "C"
+  },
+  {
+   "text": "Euboea",
+   "kind": "island",
+   "lon": 24.2,
+   "lat": 38.55,
+   "pos": "E",
+   "gap": 6
+  },
+  {
+   "text": "Melos",
+   "kind": "island",
+   "lon": 24.43,
+   "lat": 36.69,
+   "pos": "W",
+   "gap": 7
+  },
+  {
+   "text": "Seriphos",
+   "kind": "island",
+   "lon": 24.47,
+   "lat": 37.16,
+   "pos": "W",
+   "gap": 6
+  },
+  {
+   "text": "Lesbos",
+   "kind": "island",
+   "lon": 26.25,
+   "lat": 39.2,
+   "pos": "S",
+   "gap": 14
+  },
+  {
+   "text": "Rhodes",
+   "kind": "island",
+   "lon": 27.95,
+   "lat": 36.2,
+   "pos": "W",
+   "gap": 8
+  },
+  {
+   "text": "Lemnos",
+   "kind": "island",
+   "lon": 25.25,
+   "lat": 39.88,
+   "pos": "W",
+   "gap": 9
+  }
+ ]
+}
