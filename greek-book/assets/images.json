@@ -2997,6 +2997,50 @@
     "ref": "247244",
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1021.77)"
   },
+  "c13s2-kerameikos-sphinx": {
+    "file": "assets/img/c13s2-kerameikos-sphinx.jpg",
+    "title": "Sphinx crowning a grave stele, 560–550 BCE, from the Themistoclean wall by the Sacred Gate, Kerameikos",
+    "author": "Sharon Mollerus",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sphinx_Crowning_a_Grave_Stele,_560-550_BC._From_the_Themisoclean_wall_by_the_Sacred_Gate,_Kerameikos_Ancient_Cemetery_of_Athens_3_8_09_(25000471247).jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sphinx_Crowning_a_Grave_Stele%2C_560-550_BC._From_the_Themisoclean_wall_by_the_Sacred_Gate%2C_Kerameikos_Ancient_Cemetery_of_Athens_3_8_09_%2825000471247%29.jpg",
+    "width": 1900,
+    "height": 2599,
+    "note": "",
+    "ref": "File:Sphinx Crowning a Grave Stele, 560-550 BC. From the Themisoclean wall by the Sacred Gate, Kerameikos Ancient Cemetery of Athens 3 8 09 (25000471247).jpg",
+    "credit": "Sphinx Crowning a Grave Stele, 560-550 BC. From the Themisoclean wall by the Sacred Gate, Kerameikos Ancient Cemetery of Athens 3/8/09",
+    "sourceSize": [
+      1900,
+      2599
+    ]
+  },
+  "c13s2-megara-hyblaia-road": {
+    "file": "assets/img/c13s2-megara-hyblaia-road.jpg",
+    "title": "Megara Hyblaia, the main road looking north",
+    "author": "Alun Salt",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Megara_Hyblaea_-_Main_road_looking_north.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Megara_Hyblaea_-_Main_road_looking_north.jpg",
+    "width": 2057,
+    "height": 899,
+    "note": "",
+    "ref": "File:Megara Hyblaea - Main road looking north.jpg",
+    "credit": "Flickr",
+    "crop": [
+      0,
+      0.3,
+      1,
+      0.7
+    ],
+    "sourceSize": [
+      2057,
+      1285
+    ]
+  },
   "c16s1-boreads-cup": {
     "file": "assets/img/c16s1-boreads-cup.jpg",
     "title": "Laconian kylix attributed to the Boreads Painter, c. 570–560 BCE, Met 50.11.7",
@@ -3021,11 +3065,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/251630",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP120863.jpg",
-    "width": 1442,
-    "height": 1922,
+    "width": 808,
+    "height": 1384,
     "note": "",
     "ref": "251630",
-    "credit": "The Metropolitan Museum of Art, Gift of A. J. B. Wace, 1924 (24.195.64)"
+    "credit": "The Metropolitan Museum of Art, Gift of A. J. B. Wace, 1924 (24.195.64)",
+    "crop": [
+      0.22,
+      0.14,
+      0.56,
+      0.72
+    ]
   },
   "c16s1-lead-woman": {
     "file": "assets/img/c16s1-lead-woman.jpg",
@@ -3036,11 +3086,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/251580",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP118287.jpg",
-    "width": 1950,
+    "width": 1517,
     "height": 2600,
     "note": "",
     "ref": "251580",
-    "credit": "The Metropolitan Museum of Art, Gift of A. J. B. Wace, 1924 (24.195.14)"
+    "credit": "The Metropolitan Museum of Art, Gift of A. J. B. Wace, 1924 (24.195.14)",
+    "crop": [
+      0.22,
+      0.14,
+      0.56,
+      0.72
+    ]
   },
   "c16s1-sparta-from-menelaion": {
     "file": "assets/img/c16s1-sparta-from-menelaion.jpg",
@@ -3118,6 +3174,31 @@
       3234
     ]
   },
+  "c16s2-orthia-today": {
+    "file": "assets/img/c16s2-orthia-today.jpg",
+    "title": "Remains of the Temple of Artemis Orthia, Sparta, 2019",
+    "author": "George E. Koronaios",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Artemis_Orthia_in_Sparta_on_15_May_2019.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/The_remains_of_the_Temple_of_Artemis_Orthia_in_Sparta_on_15_May_2019.jpg/3840px-The_remains_of_the_Temple_of_Artemis_Orthia_in_Sparta_on_15_May_2019.jpg",
+    "width": 2496,
+    "height": 1536,
+    "note": "",
+    "ref": "File:The remains of the Temple of Artemis Orthia in Sparta on 15 May 2019.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.2,
+      0.25,
+      0.65,
+      0.6
+    ],
+    "sourceSize": [
+      6000,
+      4000
+    ]
+  },
   "c16s3-cynisca-base": {
     "file": "assets/img/c16s3-cynisca-base.jpg",
     "title": "Inscribed statue base of Cynisca (IG V.1 1564a), Museum of the History of the Olympic Games in Antiquity, Olympia",
@@ -3136,21 +3217,6 @@
       675,
       506
     ]
-  },
-  "c16s3-mirror-girl": {
-    "file": "assets/img/c16s3-mirror-girl.jpg",
-    "title": "Bronze mirror with a support in the form of a nude girl, Laconian, 2nd half of the 6th century BCE (Met 38.11.3)",
-    "author": "Greek, Laconian, Archaic",
-    "license": "Public domain (CC0)",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://www.metmuseum.org/art/collection/search/253556",
-    "origin": "met",
-    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT229145.jpg",
-    "width": 2080,
-    "height": 2600,
-    "note": "",
-    "ref": "253556",
-    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1938 (38.11.3)"
   },
   "c16s3-running-girl": {
     "file": "assets/img/c16s3-running-girl.jpg",
