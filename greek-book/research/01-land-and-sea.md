@@ -520,7 +520,7 @@ Dates BCE, approximate. Sources:
 3. **The shrine of broken statues.** 550 smashed figurines on Keros, broken *before* they arrived, with hardly any pieces fitting together (claim 71).
 4. **A man-made pyramid island.** Dhaskalio was terraced into a stepped pyramid with over 1,000 tons of imported marble, around 2500 BCE (claim 73).
 5. **Make-up for statues.** Mercury-red cinnabar and copper-blue azurite on "white" marble figures (claim 67).
-6. **Hesiod's dad was a migrant.** He fled poverty by sea; Hesiod himself hated sailing and only crossed a strait about 65 m wide... *Writer:* the Euripos width is UNVERIFIED; just say "the narrow strait to Euboea" (claim 40).
+6. **Hesiod's dad was a migrant.** He fled poverty by sea; Hesiod himself disliked sailing and had only ever crossed the narrow strait from Aulis to Euboea (claim 40).
 7. **Plato's bee mountains.** Mountains with "nothing but food for bees" once grew roof-beams for temples (claim 38).
 8. **The paddled reed boat that got stuck for 8 days** on Seriphos (claim 43).
 9. **Olympus has been re-measured.** 2,917.727 m, versus 2,917.85 m in 1921 (claim 3).
@@ -624,7 +624,7 @@ Every Commons file below was confirmed to exist via the Commons API on 11 Dec 20
 - **Human remains.** Franchthi's Mesolithic burial (claim 60), Cycladic graves, and the ancient DNA samples. Describe them respectfully. No images of skeletons are needed.
 - **Looting and contested heritage.** Cycladic figurines are a textbook case of looting destroying knowledge: 85% of the funerary record lost, 90% of figurines without context, and forgeries (claim 69). Many famous figurines in Western museums lack provenance. Say so plainly. Prefer images of excavated pieces (Keros harpist from a grave; NAM pieces; the Syros frying pan from grave XI), and note in captions when context is unknown. The Met harp player's findspot is unknown (`UNVERIFIED`; check the Met record).
 - **Ancient DNA and identity.** Avoid "pure Greeks" or "race" language. The 2021 *Cell* paper's line that present-day Greeks resemble 2000 BCE northern Aegeans is easily misused for nationalist claims. Pair it with "genes are not languages or identities".
-- **Enslaved labour.** Hesiod tells his reader to "rouse up your slaves" at harvest (WD 573, Evelyn-White; in the Perseus text, read). Laurion's mines were worked by enslaved people in the Classical period (Chapter 30). A one-line mention here is enough.
+- **Enslaved labour.** Hesiod tells his reader to "rouse up your slaves" at harvest (WD c. 571–573, Evelyn-White; read in the Perseus text, which marks line 570 just before the phrase). Laurion's mines were worked by enslaved people in the Classical period (Chapter 30). A one-line mention here is enough.
 - **Migration.** The first farmers were migrants; Hesiod's father was an economic migrant (WD 633–640). This is a humane framing, supported by the sources.
 
 ---
