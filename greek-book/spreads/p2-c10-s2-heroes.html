@@ -1,0 +1,190 @@
+<section class="spread c10s2" data-part="2" data-chapter="10" data-title="Heroes and Monsters" data-from="-431" data-to="-431" data-dates="Euripides’ Medea, 431 BCE">
+
+  <style>
+    /* scoped to this spread: five hero cards, family line, "What were heroes for?" panel */
+    .c10s2 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .c10s2 .xref::before { content: "\2192\2009"; }
+
+    /* hero cards */
+    .c10s2 .card { --img-h: 58mm; }
+    .c10s2 .card > img { flex: 0 0 var(--img-h); height: var(--img-h); min-height: 0; }
+    .c10s2 .card .card-body { display: flex; flex-direction: column; gap: 1.2mm; padding: 2.4mm 3.2mm 2.8mm; }
+    .c10s2 .card .card-body p { margin: 0; }
+    .c10s2 .card h4 { margin-bottom: 0; }
+    .c10s2 .card h4 .gr { font-size: 10.5pt; }
+    .c10s2 .card .role { margin-bottom: 0; }
+    .c10s2 .card .twist { border-left: .7mm solid var(--accent); padding-left: 2.2mm; color: var(--ink); }
+    .c10s2 .card .twist::before { content: "The sources say "; font: 700 6.8pt/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+    .c10s2 .card .pic { margin-top: auto !important; font-size: 7pt; line-height: 9pt; color: var(--ink-soft); border-top: .25mm solid var(--rule); padding-top: 1.2mm; }
+    .c10s2 .card .pic b { color: var(--ink); }
+
+    /* cards with two pictures */
+    .c10s2 .card > .pair { flex: 0 0 var(--img-h); display: grid; grid-template-columns: 1fr 1fr; gap: .8mm; height: var(--img-h); min-height: 0; overflow: hidden; }
+    .c10s2 .card > .pair img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); min-height: 0; }
+    .c10s2 .card.wide .cols { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4mm; align-items: start; }
+    .c10s2 .card.wide .cols > div { display: flex; flex-direction: column; gap: 1.2mm; }
+    .c10s2 .card.wide .pics { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4mm; margin-top: auto; }
+
+    /* family line */
+    .c10s2 .family { display: flex; flex-direction: column; border-top: .6mm solid var(--accent); padding-top: 2.4mm; }
+    .c10s2 .family h3 { font: 700 7.4pt/1.2 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 1mm; }
+    .c10s2 .family svg { flex: 1 1 auto; width: 100%; min-height: 0; }
+    .c10s2 .family svg text { font-family: var(--f-sans); fill: var(--ink); }
+    .c10s2 .family svg .hero { font-weight: 700; }
+    .c10s2 .family svg .god { fill: var(--ink-soft); font-style: italic; }
+    .c10s2 .family svg .ln { stroke: var(--ink-soft); stroke-width: .25; fill: none; }
+    .c10s2 .family svg .mar { stroke: var(--accent); stroke-width: .25; }
+    .c10s2 .family p { margin: 1.4mm 0 0; font: 400 7.4pt/9.8pt var(--f-sans); color: var(--ink-soft); border-top: .25mm solid var(--rule); padding-top: 1.4mm; }
+    .c10s2 .family p b { color: var(--ink); }
+
+    /* "What were heroes for?" panel */
+    .c10s2 .why { border-top: .6mm solid var(--accent); padding-top: 2.6mm; display: grid; grid-template-columns: 1fr 1.3fr 1.3fr; column-gap: 5mm; font: 400 8pt/10.8pt var(--f-sans); }
+    .c10s2 .why h3 { font: 600 17pt/17pt var(--f-display); color: var(--ink); margin-bottom: 1.6mm; }
+    .c10s2 .why p { margin: 0; }
+    .c10s2 .why p + p { margin-top: 1.2mm; }
+    .c10s2 .why b { color: var(--ink); }
+    .c10s2 .why .lead { font: italic 400 10.5pt/13.5pt var(--f-serif); color: var(--ink); }
+
+    .c10s2 .side { display: flex; flex-direction: column; gap: 4mm; }
+    .c10s2 .side .box.myth { flex: 1 1 auto; }
+    .c10s2 .side .box.words { flex: 1 1 auto; }
+    .c10s2 .side .box.words blockquote { font-size: 12.5pt; line-height: 16.5pt; }
+  </style>
+
+  <!-- ============ LEFT PAGE ============ -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 10 · Heroes and Monsters</div>
+    <h1>Slayers, Sailors and a Runner</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Heracles was not the only hero. Here are five more: <b>monster-slayers, a sailor and a runner</b>, painted on pots, sung by poets and worshipped at their tombs.</p>
+
+  <article class="card" style="grid-column: c1 / c6e; grid-row: r3 / r7e; --img-h: 56mm">
+    <img data-img="c10-hero-perseus-pelike" style="--pos: 50% 40%" alt="Red-figure jar: Athena with a spear watches Perseus, in winged boots, beheading a sleeping winged Medusa">
+    <div class="card-body">
+      <h4>Perseus <span class="gr">Περσεύς</span></h4>
+      <div class="role">Home: Argos</div>
+      <p>Cast out to sea as a baby by his grandfather, King Acrisius of Argos, Perseus grew up to behead the Gorgon Medusa, watching her only in a bronze shield, and to save Andromeda from a sea monster.</p>
+      <p class="twist">Pegasus sprang out when Medusa was beheaded (Hesiod). Perseus flew on winged sandals.</p>
+      <p class="pic"><b>Medusa asleep,</b> with a young woman’s face. Attributed to Polygnotos, c. 450–440 BCE. Met, New York.</p>
+    </div>
+  </article>
+
+  <article class="card" style="grid-column: c7 / c12e; grid-row: r3 / r7e">
+    <div class="pair">
+      <img data-img="c10-hero-theseus-skyphos" style="--pos: 55% 45%" alt="Red-figure cup: a young man lunges forward, drawing a sword from its scabbard">
+      <img data-img="c10-hero-minotaur-skyphos" style="--pos: 40% 40%" alt="Red-figure cup: the bull-headed Minotaur runs, both arms raised">
+    </div>
+    <div class="card-body">
+      <h4>Theseus <span class="gr">Θησεύς</span></h4>
+      <div class="role">Home: Troezen, then Athens</div>
+      <p>On the road to Athens, Theseus killed bandits such as Procrustes. On Crete, Ariadne’s thread led him to the Minotaur. Sailing home, he forgot to change his black sail, and his father Aegeus leapt to his death.</p>
+      <p class="twist">Homer has no Minotaur. In Apollodorus, Theseus kills it with his fists. <span class="xref" data-chapter="2">Chapter 2</span></p>
+      <p class="pic"><b>Two sides of one cup.</b> Pan Painter, c. 470–460 BCE. Met, New York.</p>
+    </div>
+  </article>
+
+  <article class="card wide" style="grid-column: c1 / c8e; grid-row: r8 / r12e; --img-h: 50mm">
+    <div class="pair">
+      <img data-img="c10-hero-jason-douris" style="--pos: 50% 45%" alt="Red-figure cup: Jason hangs head-down from the jaws of a huge serpent while Athena, in helmet and aegis, watches; the fleece hangs on a tree behind">
+      <img data-img="c10-hero-medea-chariot" style="--pos: 60% 40%" alt="Red-figure bowl: Medea, crowned, drives a chariot drawn by two spotted serpents inside a sun disc">
+    </div>
+    <div class="card-body">
+      <h4>Jason and Medea <span class="gr">Ἰάσων · Μήδεια</span></h4>
+      <div class="role">Home: Iolcus · Quest: Colchis</div>
+      <div class="cols">
+        <div>
+          <p>Told to beware a man with one sandal, King Pelias of Iolcus sent one-sandaled Jason for the Golden Fleece. He sailed in the <i>Argo</i> with heroes such as Orpheus <span class="xref" data-chapter="11">Chapter 11</span>. Medea, a witch and the king of Colchis’ daughter, helped him win it.</p>
+        </div>
+        <div>
+          <p class="twist">In Euripides’ play <i>Medea</i> (431 BCE, third prize), Medea kills her own two sons. Other versions blamed the Corinthians; whether Euripides invented her crime is still argued.</p>
+        </div>
+      </div>
+      <div class="pics">
+        <p class="pic"><b>Swallowed?</b> Jason in the dragon’s jaws, a scene in no surviving text. Douris, c. 480–470 BCE. Vatican Museums.</p>
+        <p class="pic"><b>Medea escapes</b> in the Sun’s dragon chariot. Wine bowl, c. 400 BCE. Cleveland Museum of Art.</p>
+      </div>
+    </div>
+  </article>
+
+  <div class="family" style="grid-column: c9 / c12e; grid-row: r8 / r12e">
+    <h3>From Perseus to Heracles</h3>
+    <svg viewBox="0 0 60 78" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Family line: Zeus and Danae, parents of Perseus; Perseus and Andromeda, parents of Alcaeus, Electryon and Sthenelus; Alcaeus father of Amphitryon, Electryon father of Alcmena, Sthenelus father of Eurystheus; Alcmena and Amphitryon, parents of Iphicles; Alcmena and Zeus, parents of Heracles.">
+      <!-- generation 1 -->
+      <text x="30" y="5" text-anchor="middle" font-size="2.7"><tspan class="god">Zeus</tspan> + Danae</text>
+      <path class="ln" d="M30 6.4 V11"/>
+      <!-- generation 2 -->
+      <text x="30" y="14.6" text-anchor="middle" font-size="3.3" class="hero">Perseus <tspan font-weight="400" font-size="2.7">+ Andromeda</tspan></text>
+      <path class="ln" d="M30 16 V20 M10 20 H50 M10 20 V23.5 M30 20 V23.5 M50 20 V23.5"/>
+      <!-- generation 3 -->
+      <text x="10" y="27" text-anchor="middle" font-size="2.7">Alcaeus</text>
+      <text x="30" y="27" text-anchor="middle" font-size="2.7">Electryon</text>
+      <text x="50" y="27" text-anchor="middle" font-size="2.7">Sthenelus</text>
+      <path class="ln" d="M10 28.4 V33.5 M30 28.4 V33.5 M50 28.4 V45.5"/>
+      <!-- generation 4 -->
+      <text x="10" y="37" text-anchor="middle" font-size="2.7">Amphitryon</text>
+      <text x="30" y="37" text-anchor="middle" font-size="2.7">Alcmena</text>
+      <path class="mar" d="M17.6 36.1 H23.6 M17.6 36.9 H23.6"/>
+      <text x="30" y="43" text-anchor="middle" font-size="2.5" class="god">and Zeus</text>
+      <path class="ln" d="M20.6 37.6 V41 H19 V46.5 M30 44.4 V46.5"/>
+      <!-- generation 5 -->
+      <text x="19" y="50" text-anchor="middle" font-size="2.7">Iphicles</text>
+      <text x="32" y="50.4" text-anchor="middle" font-size="3.3" class="hero">Heracles</text>
+      <text x="50" y="50.4" text-anchor="middle" font-size="3.3" class="hero">Eurystheus</text>
+      <!-- rivalry -->
+      <path class="ln" d="M32 52.6 V57 H50 V52.6" style="stroke: var(--accent); stroke-dasharray: .8 .6"/>
+      <text x="41" y="61" text-anchor="middle" font-size="2.5" style="fill: var(--accent); font-style: italic">cousins and rivals</text>
+    </svg>
+    <p><b>A family feud.</b> Heracles and Eurystheus, who set his labors, both descended from Perseus (Apollodorus).</p>
+  </div>
+
+  <!-- ============ RIGHT PAGE ============ -->
+  <div class="why" style="grid-column: c13 / c24e; grid-row: r1 / r2e">
+    <div>
+      <h3>What were heroes for?</h3>
+      <p class="lead">Heroes were not just told about. They were worshipped. <span class="xref" data-chapter="12">Chapter 12</span></p>
+    </div>
+    <div>
+      <p><b>Powerful dead.</b> A hero was usually a dead mortal, given offerings at a tomb, mostly by one city.</p>
+      <p><b>Older tombs.</b> From the late 8th century BCE, Greeks also left offerings in Bronze Age tombs. Why? Inspired by epic poems, thought L. R. Farnell (1921); others disagree. <span class="xref" data-chapter="3">Chapter 3</span></p>
+    </div>
+    <div>
+      <p><b>Bones as weapons.</b> Sparta beat Tegea after stealing “Orestes’” bones there, from a coffin about 3 m long. In the 470s BCE Cimon brought “Theseus’” bones home to Athens.</p>
+    </div>
+  </div>
+
+  <article class="card" style="grid-column: c13 / c18e; grid-row: r3 / r7e">
+    <img data-img="c10-hero-bellerophon-pelike" style="--pos: 55% 0%" alt="Red-figure jar: a young man rides the winged horse Pegasus, a spear levelled">
+    <div class="card-body">
+      <h4>Bellerophon <span class="gr">Βελλεροφῶν</span></h4>
+      <div class="role">Home: Corinth · Quest: Lycia</div>
+      <p>Sent to Lycia, Bellerophon was ordered to kill the fire-breathing Chimera. In Pindar, Athena gives him a golden bridle to tame Pegasus, who later throws him when he tries to fly to heaven.</p>
+      <p class="twist">Homer’s version, in the <i>Iliad</i>, has no Pegasus. <span class="xref" data-chapter="7">Chapter 7</span></p>
+      <p class="pic"><b>Into battle</b> on Pegasus. Athenian jar, c. 440 BCE. Louvre, Paris.</p>
+    </div>
+  </article>
+
+  <article class="card" style="grid-column: c19 / c24e; grid-row: r3 / r7e">
+    <img data-img="c10-hero-atalanta-amphora" style="--pos: 50% 42%" alt="Black-figure jar: Atalanta, painted white, grapples with the bearded Peleus while onlookers watch">
+    <div class="card-body">
+      <h4>Atalanta <span class="gr">Ἀταλάντη</span></h4>
+      <div class="role">Home: Arcadia</div>
+      <p>Suckled by a she-bear, Atalanta drew first blood in the Calydonian boar hunt and out-wrestled Peleus. Suitors who lost a race to her died; Melanion won by dropping golden apples for her to pick up.</p>
+      <p class="twist">Apollodorus counts her an Argonaut; Apollonius says Jason left her behind.</p>
+      <p class="pic"><b>Wrestling Peleus.</b> Athenian jar, 500–490 BCE. Antikensammlungen, Munich.</p>
+    </div>
+  </article>
+
+  <figure class="map natural" data-svg="assets/maps/heroes.svg" style="grid-column: c13 / c19e; grid-row: r8 / r12e; align-self: end"></figure>
+
+  <div class="side" style="grid-column: c20 / c24e; grid-row: r8 / r12e">
+    <aside class="box words">
+      <blockquote>… and there was found a coffin of a man of extraordinary size, a bronze spear lying by its side, and a sword.</blockquote>
+      <p class="source">Plutarch, <i>Theseus</i> 36.2, on the dig on Skyros · trans. B. Perrin, 1914</p>
+    </aside>
+    <aside class="box myth">
+      <p class="claim">Medusa was always a hideous monster.</p>
+      <p class="truth">Pindar already calls her “fair-cheeked”, and by about 450–440 BCE she could be painted as a sleeping young woman (opposite). Snaky hair as Athena’s punishment, after Poseidon attacked her, comes from the Roman poet Ovid, early 1st century CE.</p>
+    </aside>
+  </div>
+
+</section>

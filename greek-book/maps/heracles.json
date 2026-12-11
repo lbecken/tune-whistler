@@ -1,0 +1,247 @@
+{
+ "title": "Where Heracles went: the twelve labors",
+ "description": "The northern Peloponnese with the places of labors 1 to 6 (Nemea, Lerna, Ceryneia, Mount Erymanthus, Elis, Stymphalus), Tiryns and Mycenae, Olympia, and Cape Taenarum (labor 12). Arrows point off the map to Crete, Thrace, the Amazons on the Black Sea, and the mythical Erytheia and Garden of the Hesperides in the far west. Coordinates from the Pleiades gazetteer as verified in the Chapter 10 dossier (Map A and Verified coordinates).",
+ "size": [
+  109.2,
+  123
+ ],
+ "bbox": [
+  20.45,
+  35.95,
+  23.75,
+  38.95
+ ],
+ "fit": "contain",
+ "accent": "#5E2B63",
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "Where Heracles Went",
+  "subtitle": "Labors 1–6 and 12",
+  "position": "bottom-left",
+  "size": 13
+ },
+ "legend": {
+  "position": "top-left",
+  "title": null,
+  "width": 36,
+  "items": [
+   {
+    "badge": "1",
+    "text": "Labor (see the cards)"
+   },
+   {
+    "symbol": "star",
+    "text": "Citadel"
+   },
+   {
+    "symbol": "ring",
+    "text": "Sanctuary"
+   },
+   {
+    "symbol": "triangle",
+    "text": "Mountain"
+   }
+  ],
+  "note": "Modern coastline."
+ },
+ "scalebar": {
+  "position": "bottom-right",
+  "miles": true
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     21.0,
+     37.1
+    ],
+    [
+     20.45,
+     37.1
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.9,
+   "arrows": "end",
+   "casing": false,
+   "smooth": false
+  },
+  {
+   "points": [
+    [
+     23.38,
+     36.56
+    ],
+    [
+     23.75,
+     36.36
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.9,
+   "arrows": "end",
+   "casing": false,
+   "smooth": false
+  },
+  {
+   "points": [
+    [
+     23.4,
+     38.15
+    ],
+    [
+     23.75,
+     38.4
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.9,
+   "arrows": "end",
+   "casing": false,
+   "smooth": false
+  }
+ ],
+ "labels": [
+  {
+   "text": "Nemea",
+   "lon": 22.71,
+   "lat": 37.81,
+   "kind": "city",
+   "badge": "1",
+   "pos": "N"
+  },
+  {
+   "text": "Lerna",
+   "lon": 22.72,
+   "lat": 37.55,
+   "kind": "city",
+   "badge": "2",
+   "pos": "W"
+  },
+  {
+   "text": "Ceryneia",
+   "lon": 22.15,
+   "lat": 38.16,
+   "kind": "city",
+   "badge": "3",
+   "pos": "W"
+  },
+  {
+   "text": "Mt Erymanthus",
+   "lon": 21.83,
+   "lat": 37.97,
+   "kind": "city",
+   "badge": "4",
+   "pos": "N"
+  },
+  {
+   "text": "Elis",
+   "lon": 21.37,
+   "lat": 37.89,
+   "kind": "city",
+   "badge": "5",
+   "pos": "N"
+  },
+  {
+   "text": "Stymphalus",
+   "lon": 22.46,
+   "lat": 37.86,
+   "kind": "city",
+   "badge": "6",
+   "pos": "S"
+  },
+  {
+   "text": "Cape Taenarum",
+   "lon": 22.48,
+   "lat": 36.39,
+   "kind": "city",
+   "badge": "12",
+   "pos": "E",
+   "sub": "way to Hades (myth)"
+  },
+  {
+   "text": "Mycenae",
+   "lon": 22.75,
+   "lat": 37.73,
+   "kind": "capital",
+   "pos": "E",
+   "sub": "Eurystheus’ city"
+  },
+  {
+   "text": "Tiryns",
+   "lon": 22.8,
+   "lat": 37.6,
+   "kind": "capital",
+   "pos": "E",
+   "sub": "Heracles’ home"
+  },
+  {
+   "text": "Olympia",
+   "lon": 21.63,
+   "lat": 37.64,
+   "kind": "site",
+   "pos": "S",
+   "sub": "the metopes"
+  },
+  {
+   "text": "Thebes",
+   "lon": 23.32,
+   "lat": 38.32,
+   "kind": "city",
+   "pos": "E",
+   "sub": "his birthplace"
+  },
+  {
+   "text": "Mt Oeta",
+   "lon": 22.27,
+   "lat": 38.8,
+   "kind": "mountain",
+   "pos": "E",
+   "sub": "his pyre"
+  },
+  {
+   "text": "PELOPONNESE",
+   "kind": "region",
+   "lon": 22.15,
+   "lat": 37.3
+  },
+  {
+   "text": "IONIAN SEA",
+   "kind": "sea",
+   "lon": 21.0,
+   "lat": 36.55
+  },
+  {
+   "text": "AEGEAN\nSEA",
+   "kind": "sea",
+   "lon": 23.3,
+   "lat": 37.08
+  },
+  {
+   "text": "to 10 Erytheia and\n11 the Hesperides,\nin the far west\n(mythical places)",
+   "kind": "note",
+   "lon": 20.78,
+   "lat": 37.36,
+   "size": 7
+  },
+  {
+   "text": "to 7 Crete",
+   "kind": "note",
+   "lon": 23.5,
+   "lat": 36.66,
+   "size": 7
+  },
+  {
+   "text": "to 8 Thrace and\n9 the Amazons",
+   "kind": "note",
+   "lon": 23.45,
+   "lat": 38.03,
+   "size": 7
+  }
+ ]
+}

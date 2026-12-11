@@ -2396,11 +2396,17 @@
     "source": "https://commons.wikimedia.org/wiki/File:Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg/1920px-Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg",
-    "width": 1486,
-    "height": 2600,
+    "width": 1920,
+    "height": 2352,
     "note": "",
     "ref": "File:Herakles Farnese MAN Napoli Inv6001 n01.jpg",
     "credit": "Marie-Lan Nguyen (2011)",
+    "crop": [
+      0,
+      0,
+      1,
+      0.7
+    ],
     "sourceSize": [
       2300,
       4025
@@ -2916,25 +2922,6 @@
     "sourceSize": [
       3508,
       4678
-    ]
-  },
-  "c12-gift-goat-lekythos": {
-    "file": "assets/img/c12-gift-goat-lekythos.jpg",
-    "title": "Theseus Painter - ABV extra - sacrifice of a goat - Piraeus AM 7339 - 01",
-    "author": "ArchaiOptix",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Theseus_Painter_-_ABV_extra_-_sacrifice_of_a_goat_-_Piraeus_AM_7339_-_01.jpg",
-    "origin": "commons",
-    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Theseus_Painter_-_ABV_extra_-_sacrifice_of_a_goat_-_Piraeus_AM_7339_-_01.jpg/1280px-Theseus_Painter_-_ABV_extra_-_sacrifice_of_a_goat_-_Piraeus_AM_7339_-_01.jpg",
-    "width": 1261,
-    "height": 2600,
-    "note": "",
-    "ref": "File:Theseus Painter - ABV extra - sacrifice of a goat - Piraeus AM 7339 - 01.jpg",
-    "credit": "Own work",
-    "sourceSize": [
-      1989,
-      4103
     ]
   },
   "c12-gift-hephaisteion": {

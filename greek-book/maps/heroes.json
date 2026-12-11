@@ -3,12 +3,12 @@
  "description": "Home towns of Perseus (Argos), Theseus (Troezen, then Athens), Jason (Iolcus), Bellerophon (Corinth) and Atalanta (Arcadia), with schematic routes of their journeys: Perseus' chest to Seriphos, Theseus' road to Athens and voyage to Knossos, the Argo toward Colchis, Bellerophon to Lycia, Atalanta to the boar hunt at Calydon. Coordinates from Pleiades as verified in the Chapter 10 dossier. Journeys are mythical; Colchis of the Fleece is mythical geography.",
  "size": [
   109,
-  80
+  102
  ],
  "bbox": [
   21.2,
   35.1,
-  29.6,
+  29.9,
   40.6
  ],
  "fit": "contain",
@@ -71,12 +71,7 @@
    "color": "accent",
    "width": 0.8,
    "arrows": "end",
-   "legend": "A hero's journey",
-   "label": {
-    "text": "chest",
-    "at": 0.75,
-    "side": "below"
-   }
+   "legend": "A hero's journey"
   },
   {
    "points": [
@@ -363,13 +358,13 @@
    "kind": "city",
    "lon": 29.32,
    "lat": 36.36,
-   "pos": "N",
+   "pos": "NW",
    "sub": "Chimera"
   },
   {
-   "text": "to Colchis, the mythical\nland of the Fleece",
+   "text": "to Colchis, the mythical land\nof the Fleece, on the far\nshore of the Black Sea",
    "kind": "note",
-   "lon": 27.55,
+   "lon": 27.75,
    "lat": 40.25,
    "size": 6.8
   }

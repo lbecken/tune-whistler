@@ -1,0 +1,300 @@
+<section class="spread beasts" data-part="2" data-chapter="10" data-title="Heroes and Monsters" data-from="-700" data-to="-700" data-dates="Hesiod’s Theogony, c. 700 BCE">
+
+  <style>
+    /* scoped to this spread: monster field-guide cards, Hydra head tally, family tree, "where do monsters come from?" panel */
+    .beasts .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .beasts .xref::before { content: "\2192\2009"; }
+
+    /* cards */
+    .beasts .card { --img-h: 31mm; }
+    .beasts .card > img { flex: 0 0 var(--img-h); height: var(--img-h); min-height: 0; }
+    .beasts .card > img.dark { background: #2a2622; }
+    .beasts .card .card-body { display: flex; flex-direction: column; gap: .9mm; padding: 2mm 3mm 2.2mm; font: 400 7.6pt/10pt var(--f-sans); }
+    .beasts .card .card-body p { margin: 0; }
+    .beasts .card h4 { margin-bottom: 0; font-size: 14pt; }
+    .beasts .card h4 .gr { font-size: 9.5pt; }
+    .beasts .card .role { margin-bottom: 0; letter-spacing: .1em; }
+    .beasts .card .spec, .beasts .card .foe { font-size: 7.3pt; line-height: 9.6pt; }
+    .beasts .card .spec b, .beasts .card .foe b { font: 700 7pt/1 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); margin-right: 1mm; }
+    .beasts .card .pic { margin-top: auto !important; font-size: 7pt; line-height: 9pt; color: var(--ink-soft); border-top: .25mm solid var(--rule); padding-top: 1.1mm; }
+    .beasts .card .pic .xref { float: right; margin-left: 2mm; }
+    .beasts q { quotes: "\201C" "\201D"; }
+
+    /* Hydra head tally */
+    .beasts .tally { display: block; width: 100%; height: auto; }
+    .beasts .tally text { font-family: var(--f-sans); }
+    .beasts .tally .n { font-size: 3.6px; font-weight: 700; fill: var(--accent); }
+    .beasts .tally .who { font-size: 2.5px; fill: var(--ink-soft); }
+    .beasts .tally circle { fill: var(--ink); }
+
+    /* family tree */
+    .beasts .tree-block { display: flex; flex-direction: column; gap: 1.4mm; }
+    .beasts .tree-block .hd { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+    .beasts .tree-block h3 { font: 600 17pt/1 var(--f-display); color: var(--ink); }
+    .beasts .tree-block .tsub { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); margin: 0; }
+    .beasts svg.tree { display: block; width: 125mm; height: auto; margin-top: 2mm; }
+    .beasts svg.tree text { font-family: var(--f-sans); fill: var(--ink); }
+    .beasts svg.tree .nm { font-size: 2.95px; font-weight: 700; letter-spacing: .02em; }
+    .beasts svg.tree .nm.k { fill: var(--accent); }
+    .beasts svg.tree .pr { font-size: 2.95px; font-weight: 700; fill: var(--ink-soft); letter-spacing: .06em; }
+    .beasts svg.tree .nt { font-size: 2.5px; font-style: italic; fill: var(--ink-soft); }
+    .beasts svg.tree .ln { fill: none; stroke: #4A413A; stroke-width: .28; }
+    .beasts svg.tree .ln.q { stroke-dasharray: 1 .8; }
+    .beasts svg.tree .hc { fill: var(--terracotta); }
+    .beasts svg.tree .rule { stroke: var(--rule); stroke-width: .25; }
+
+    /* where do monsters come from? */
+    .beasts .origins { border-top: .6mm solid var(--accent); padding-top: 2.4mm; display: grid; grid-template-columns: 1.1fr 1.1fr 1fr; grid-template-rows: auto 1fr; column-gap: 5mm; row-gap: 2.4mm; font: 400 7.9pt/10.6pt var(--f-sans); color: var(--ink); }
+    .beasts .origins .q { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 4mm; }
+    .beasts .origins .q .lbl { font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
+    .beasts .origins .q h3 { font: 600 19pt/1 var(--f-display); color: var(--ink); }
+    .beasts .origins > div > h4 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--aegean); margin-bottom: 1.4mm; }
+    .beasts .origins > div > h4.t { color: var(--terracotta); }
+    .beasts .origins p { margin: 0; }
+    .beasts .origins blockquote { margin: 1.8mm 0 0; font: italic 400 9pt/11.6pt var(--f-serif); color: var(--ink); border-left: .6mm solid var(--accent); padding-left: 2.4mm; }
+    .beasts .origins .src { font-size: 7pt; line-height: 9pt; color: var(--ink-soft); margin-top: .8mm; padding-left: 3mm; }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 10 · Heroes and Monsters</div>
+    <h1>A Field Guide to Monsters</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Hesiod gave many of Greece’s monsters <b>one family tree</b>. Here are twelve, with their parents, their parts and the heroes who faced them.</p>
+
+  <div class="gallery" style="grid-column: c1 / c12e; grid-row: r3 / r9e">
+    <article class="card">
+      <img data-img="c10-beast-gorgon-antefix" style="--pos: 50% 45%" alt="Clay roof-tile end shaped as a Gorgon’s face with bulging eyes, a wide grin, tusks and a stuck-out tongue">
+      <div class="card-body">
+        <h4>Medusa <span class="gr">Μέδουσα</span></h4>
+        <div class="role">Parents: Phorcys and Ceto</div>
+        <p class="spec"><b>Body</b>snaky hair, tusks, wings</p>
+        <p>The only mortal Gorgon of three. Faces like this, on roofs, were probably meant to scare off evil.</p>
+        <p class="foe"><b>Beaten by</b>Perseus</p>
+        <p class="pic">Roof tile, c. 580–570 BCE, Met.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-pegasus-stater" class="dark" style="--pos: 45% 40%" alt="Silver coin stamped with a winged horse rearing up">
+      <div class="card-body">
+        <h4>Pegasus <span class="gr">Πήγασος</span></h4>
+        <div class="role">Parents: Medusa and Poseidon</div>
+        <p class="spec"><b>Body</b>winged horse</p>
+        <p>Not a monster, but born from one: he sprang out when Perseus cut off Medusa’s head.</p>
+        <p class="foe"><b>Tamed by</b>Bellerophon</p>
+        <p class="pic">Silver coin of Corinth, 510–480 BCE, Berlin.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-hydra-hydria" style="--pos: 50% 50%" alt="Vase painting of two men attacking a many-headed serpent, one with a club, one with a sickle">
+      <div class="card-body">
+        <h4>Hydra <span class="gr">Ὕδρα</span></h4>
+        <div class="role">Parents: Typhon and Echidna</div>
+        <svg class="tally" viewBox="0 0 53 8.4" aria-label="Heads by source: Pausanias one, Apollodorus nine, Diodorus one hundred">
+          <text class="n" x="0" y="3.6">1</text><circle cx="4" cy="2.4" r=".55"/><text class="who" x="0" y="7.8">Pausanias</text>
+          <text class="n" x="16" y="3.6">9</text>
+          <g transform="translate(19.6 .6)"><circle cx="0" cy="0" r=".42"/><circle cx="1.2" cy="0" r=".42"/><circle cx="2.4" cy="0" r=".42"/><circle cx="0" cy="1.2" r=".42"/><circle cx="1.2" cy="1.2" r=".42"/><circle cx="2.4" cy="1.2" r=".42"/><circle cx="0" cy="2.4" r=".42"/><circle cx="1.2" cy="2.4" r=".42"/><circle cx="2.4" cy="2.4" r=".42"/></g>
+          <text class="who" x="16" y="7.8">Apollodorus</text>
+          <text class="n" x="35" y="3.6">100</text>
+          <g id="hrow"><circle cx="41.6" cy=".3" r=".2"/><circle cx="42.15" cy=".3" r=".2"/><circle cx="42.7" cy=".3" r=".2"/><circle cx="43.25" cy=".3" r=".2"/><circle cx="43.8" cy=".3" r=".2"/><circle cx="44.35" cy=".3" r=".2"/><circle cx="44.9" cy=".3" r=".2"/><circle cx="45.45" cy=".3" r=".2"/><circle cx="46" cy=".3" r=".2"/><circle cx="46.55" cy=".3" r=".2"/></g>
+          <use href="#hrow" y=".55"/><use href="#hrow" y="1.1"/><use href="#hrow" y="1.65"/><use href="#hrow" y="2.2"/><use href="#hrow" y="2.75"/><use href="#hrow" y="3.3"/><use href="#hrow" y="3.85"/><use href="#hrow" y="4.4"/><use href="#hrow" y="4.95"/>
+          <text class="who" x="35" y="7.8">Diodorus</text>
+        </svg>
+        <p>Hesiod gives no number. Hera sent a crab to bite Heracles.</p>
+        <p class="foe"><b>Beaten by</b>Heracles, with Iolaus</p>
+        <p class="pic">Jar from Caere, c. 525 BCE, Getty: nine heads.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-chimera-arezzo" style="--pos: 55% 40%" alt="Bronze beast with a lion’s body and maned head, a goat’s head rising from its back and a snake for a tail">
+      <div class="card-body">
+        <h4>Chimera <span class="gr">Χίμαιρα</span></h4>
+        <div class="role">Parents: Typhon and Echidna?</div>
+        <p class="spec"><b>Body</b>lion, goat and snake; breathes fire</p>
+        <p>Builders dug up this bronze at Arezzo in 1553 and at first took it for a lion.</p>
+        <p class="foe"><b>Beaten by</b>Bellerophon</p>
+        <p class="pic">Etruscan, c. 400 BCE, Florence.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-sphinx-naxians" style="--pos: 50% 30%" alt="Marble sphinx with a woman’s head, feathered chest and tall curving wings, seated on a column capital">
+      <div class="card-body">
+        <h4>Sphinx <span class="gr">Σφίγξ</span></h4>
+        <div class="role">Parents: Orthus and Echidna?</div>
+        <p class="spec"><b>Body</b>woman, lion and bird</p>
+        <p><q>What is that which has one voice and yet becomes four-footed and two-footed and three-footed?</q></p>
+        <p class="foe"><b>Beaten by</b>Oedipus: “man”</p>
+        <p class="pic">Marble, 570–560 BCE, Delphi · Apollod. 3.5.8, Frazer</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-minotaur-amphora" style="--pos: 50% 45%" alt="Black-figure vase painting of a hero stabbing a bull-headed man who sinks to one knee, women watching">
+      <div class="card-body">
+        <h4>Minotaur <span class="gr">Μινώταυρος</span></h4>
+        <div class="role">Parents: Pasiphae and a bull</div>
+        <p class="spec"><b>Body</b>bull’s face, man’s body</p>
+        <p>Real name Asterius. Homer has Minos and Daedalus, but no Minotaur. <span class="xref" data-chapter="2">Chapter 2</span></p>
+        <p class="foe"><b>Beaten by</b>Theseus, bare-handed in Apollodorus</p>
+        <p class="pic">Athenian jar, c. 540 BCE, Met.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="origins" style="grid-column: c1 / c12e; grid-row: r10 / r12e">
+    <div class="q"><span class="lbl">The big question</span><h3>Where do monsters come from?</h3></div>
+    <div>
+      <h4>Dinosaur bones?</h4>
+      <p>From about 1990 the historian Adrienne Mayor argued that <i>Protoceratops</i> fossils inspired the griffin. In 2024 the paleontologists Mark Witton and Richard Hing called the link “uncompelling”: the fossils lie hundreds of kilometers from ancient gold sites. Mayor stands by her work.</p>
+    </div>
+    <div>
+      <h4>Elephant skulls?</h4>
+      <p>In 1914 Othenio Abel suggested that dwarf-elephant skulls in Sicilian caves lay behind the one-eyed Cyclops. An attractive idea, but speculation.</p>
+      <blockquote>But this too I hold incredible, that there can be men in all else like other men, yet having but one eye.</blockquote>
+      <p class="src">Herodotus 3.116, tr. Godley 1921</p>
+    </div>
+    <div>
+      <h4 class="t">Borrowed from the east</h4>
+      <p>Sphinxes and griffins are older than Greece. Egyptian sphinxes were usually male, often kings. Griffins appear in Egyptian and Near Eastern art from the 4th millennium BCE.</p>
+    </div>
+  </div>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <div class="gallery" style="grid-column: c13 / c24e; grid-row: r1 / r7e">
+    <article class="card">
+      <img data-img="c10-beast-centaur-bronze" style="--pos: 50% 40%" alt="Small bronze group of a stick-thin man facing a centaur, both on one base">
+      <div class="card-body">
+        <h4>Centaurs <span class="gr">Κένταυροι</span></h4>
+        <div class="role">Parents: Kentauros and mares</div>
+        <p class="spec"><b>Body</b>man above, horse below</p>
+        <p>Homer calls them “beasts”. The exception, wise Chiron, taught Achilles medicine.</p>
+        <p class="foe"><b>Fought by</b>Heracles</p>
+        <p class="pic">Bronze, c. 750 BCE, Met.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-cyclops-argos" style="--pos: 40% 50%" alt="Vase fragment painted with men driving a long pole into the eye of a reclining giant">
+      <div class="card-body">
+        <h4>Cyclopes <span class="gr">Κύκλωπες</span></h4>
+        <div class="role">Parents: Earth and Heaven</div>
+        <p class="spec"><b>Body</b>one eye mid-forehead</p>
+        <p>Hesiod’s three are smiths who made Zeus’ thunderbolt. Homer’s are lawless shepherds. <span class="xref" data-chapter="8">Chapter 8</span></p>
+        <p class="foe"><b>Blinded by</b>Odysseus</p>
+        <p class="pic">Bowl fragment, 7th century BCE, Argos.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-siren-mirror" style="--pos: 50% 42%" alt="Bronze mirror support in the form of a bird with spread wings and a woman’s head">
+      <div class="card-body">
+        <h4>Sirens <span class="gr">Σειρῆνες</span></h4>
+        <div class="role">Parents: Achelous and a Muse</div>
+        <p class="spec"><b>Body</b>part bird, part woman</p>
+        <p>Homer never describes them. <span class="xref" data-chapter="8">Chapter 8</span> Apollonius makes them <q>in part like birds and in part like maidens</q>.</p>
+        <p class="foe"><b>Out-sung by</b>Orpheus</p>
+        <p class="pic">Mirror stand, c. 475 BCE, Cleveland · tr. Seaton</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-scylla-askos" style="--pos: 50% 40%" alt="Clay figure of a woman with raised arms, sea-serpents and the foreparts of dogs springing from her waist">
+      <div class="card-body">
+        <h4>Scylla <span class="gr">Σκύλλα</span></h4>
+        <div class="role">Facing Charybdis</div>
+        <p class="spec"><b>Body</b>twelve feet, six heads, three rows of teeth</p>
+        <p>Her voice is no greater than <q>a new-born whelp</q>. Charybdis swallows the sea three times a day.</p>
+        <p class="foe"><b>Survived by</b>Odysseus, minus six men</p>
+        <p class="pic">Flask, 3rd century BCE, Met · <i>Od.</i> 12.86, Murray</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-harpies-cup" style="--pos: 18% 50%" alt="Black-figure frieze of winged figures in flight, the Harpies fleeing their winged pursuers">
+      <div class="card-body">
+        <h4>Harpies <span class="gr">Ἅρπυιαι</span></h4>
+        <div class="role">Parents: Thaumas and Electra</div>
+        <p class="spec"><b>Body</b>winged women, as fast as the winds</p>
+        <p>Their name means “snatchers”. They stole the blind seer Phineus’ food and left it stinking.</p>
+        <p class="foe"><b>Chased off by</b>Zetes and Calais</p>
+        <p class="pic">Cup, c. 530 BCE, Würzburg.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c10-beast-griffin-protome" style="--pos: 50% 22%" alt="Bronze griffin head with an open hooked beak, upright ears and a knob on top">
+      <div class="card-body">
+        <h4>Griffins <span class="gr">Γρῦπες</span></h4>
+        <div class="role">Parents: none given</div>
+        <p class="spec"><b>Body</b>lion and bird</p>
+        <p>Aeschylus: <q>the sharp-beaked hounds of Zeus that bark not</q>. They guarded gold.</p>
+        <p class="foe"><b>Robbed by</b>one-eyed Arimaspians, said some</p>
+        <p class="pic">Cauldron fitting, 625–575 BCE, Cleveland · tr. Smyth</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="tree-block" style="grid-column: c13 / c20e; grid-row: r8 / r12e">
+    <div class="hd"><h3>One monstrous family</h3><span class="xref" data-chapter="9">Typhon: Chapter 9</span></div>
+    <p class="tsub">Hesiod, <i>Theogony</i> 270–336. Heracles fought five of the family.</p>
+    <svg class="tree" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125 70" width="125mm" height="70mm" role="img" aria-label="Family tree of monsters in Hesiod's Theogony">
+      <!-- generation 1 -->
+      <text class="pr" x="30" y="4" text-anchor="middle">PHORCYS + CETO</text>
+      <path class="ln" d="M30 5.6 V10 M14 10 H30 M14 10 V14.4"/>
+      <path class="ln q" d="M30 10 H70 V14.6"/>
+      <text class="nt" x="50" y="8.8" text-anchor="middle">mother unclear</text>
+
+      <!-- generation 2 -->
+      <text class="nt" x="14" y="17.6" text-anchor="middle">Sthenno, Euryale and</text>
+      <text class="nm k" x="14" y="21.6" text-anchor="middle">MEDUSA</text>
+      <text class="nm" x="70" y="18.6" text-anchor="middle">ECHIDNA</text>
+      <text class="nt" x="70" y="21.8" text-anchor="middle">half nymph, half snake</text>
+      <text class="pr" x="87" y="18.6" text-anchor="middle">+</text>
+      <text class="nm" x="104" y="18.6" text-anchor="middle">TYPHON</text>
+      <text class="nt" x="104" y="21.8" text-anchor="middle">100 snake heads</text>
+
+      <!-- Medusa's children -->
+      <text class="nt" x="14" y="25.4" text-anchor="middle">with Poseidon</text>
+      <path class="ln" d="M14 26.6 V30 M8 30 H27 M8 30 V33.6 M27 30 V33.6"/>
+      <text class="nm k" x="8" y="37.6" text-anchor="middle">PEGASUS</text>
+      <text class="nm" x="27" y="37.6" text-anchor="middle">CHRYSAOR</text>
+
+      <!-- Typhon and Echidna's children -->
+      <path class="ln" d="M87 20.4 V30 M46 30 H95 M46 30 V33.6 M67 30 V33.6 M88 30 V33.6"/>
+      <path class="ln q" d="M95 30 H112 V33.6"/>
+      <text class="nm" x="46" y="37.6" text-anchor="middle"><tspan class="hc">● </tspan>ORTHUS</text>
+      <text class="nt" x="46" y="40.8" text-anchor="middle">Geryon’s hound</text>
+      <text class="nm" x="67" y="37.6" text-anchor="middle"><tspan class="hc">● </tspan>CERBERUS</text>
+      <text class="nt" x="67" y="40.8" text-anchor="middle">50 heads · Ch. 11</text>
+      <text class="nm k" x="88" y="37.6" text-anchor="middle"><tspan class="hc">● </tspan>HYDRA</text>
+      <text class="nt" x="88" y="40.8" text-anchor="middle">of Lerna</text>
+      <text class="nm k" x="112" y="37.6" text-anchor="middle">CHIMERA</text>
+
+      <!-- generation 4 -->
+      <text class="nt" x="27" y="42.4" text-anchor="middle">with Callirrhoe</text>
+      <path class="ln" d="M27 43.6 V52.6"/>
+      <text class="nm" x="27" y="56.6" text-anchor="middle"><tspan class="hc">● </tspan>GERYON</text>
+      <text class="nt" x="27" y="59.8" text-anchor="middle">three-headed</text>
+
+      <text class="nt" x="46" y="44.6" text-anchor="middle">with Echidna</text>
+      <path class="ln" d="M46 45.8 V48 H92 M64 48 V52.6 M92 48 V52.6"/>
+      <path class="ln q" d="M112 39.4 V48 H92"/>
+      <text class="nt" x="102" y="46.8" text-anchor="middle">or the Chimera?</text>
+      <text class="nm k" x="64" y="56.6" text-anchor="middle">SPHINX</text>
+      <text class="nm" x="92" y="56.6" text-anchor="middle"><tspan class="hc">● </tspan>NEMEAN LION</text>
+
+      <!-- key -->
+      <path class="rule" d="M0 63.6 H125"/>
+      <text class="nt" x="0" y="68"><tspan class="hc" style="font-style: normal">●</tspan> fought by Heracles</text>
+      <path class="ln q" d="M30 67.1 H36"/>
+      <text class="nt" x="37.6" y="68">Hesiod’s Greek is unclear</text>
+      <text class="nm k" x="74" y="68" style="font-size: 2.5px">RED NAME</text>
+      <text class="nt" x="86.4" y="68">has a card on this spread</text>
+    </svg>
+  </div>
+
+  <aside class="box epic" style="grid-column: c21 / c24e; grid-row: r8 / r10e">
+    <h3>Monsters on stage</h3>
+    <p>EPIC’s Cyclops is Homer’s shepherd, not Hesiod’s smith. Scylla keeps Homer’s bargain of six men. In EPIC a Siren takes Penelope’s shape and the Sirens are killed: neither is in Homer.</p>
+  </aside>
+
+  <aside class="box myth" style="grid-column: c21 / c24e; grid-row: r11 / r12e">
+    <p class="claim">Medusa was a monster until modern retellings made her beautiful.</p>
+    <p class="truth">Pindar already calls her “fair-cheeked” (lit.). Ovid, early 1st century CE, made her a victim punished with snakes.</p>
+  </aside>
+
+</section>
