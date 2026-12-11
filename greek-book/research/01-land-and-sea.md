@@ -297,7 +297,7 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
     - Calendar date: popular sources say "c. 11,000 BCE" or "13,000 BC"; Wikipedia says "as early as 13,000 BC", citing Laskaris et al., *JAS* 38 (2011) 2475–2479 (obsidian hydration). Hydration dating is contested (Inside Science, 2011, quoting E. Frahm: "The OHD method alone is not very reliable").
     - **Safe wording:** "by about 13,000–11,000 years ago — before farming — someone was crossing over 100 km of sea to Melos". The calibrated date is `UNVERIFIED` (Perlès' calibrated figures not opened).
     - Franchthi to Nychia on Melos is about 137 km by my great-circle calculation.
-    - **Verifier (FIXED):** Carter et al. 2025 quotations confirmed (PLoS XML). **Correction:** Laskaris et al., *JAS* 38 (2011) 2475–2479 (PDF opened) did **not** date Franchthi obsidian. They say "obsidian hydration dating was not applied to the artifacts recovered" at Franchthi. Their 13th–10th millennium BP hydration dates come from other Aegean sites, and they say Franchthi has obsidian "from the 11th millennium B.P. levels". So Wikipedia's "as early as 13,000 BC" at Franchthi is unsupported. Laskaris also notes two possible routes: "a direct one of c. 120 km with islets in between" or one via Attica with crossings "of c. 15–20 km between islands". "Crossing over 100 km of sea" is therefore wrong as stated. **Print:** "By the end of the Ice Age, about 12,000 years ago and long before farming, obsidian from the island of Melos was reaching Franchthi Cave, so someone was already making sea crossings, probably hopping between islands." Do not give a calendar date more precise than "about 12,000 years ago" or "by about 10,000 BCE". My calculation of Franchthi–Melos (Nychia) is about 145 km in a straight line (the researcher had 137); print "well over 100 km away".
+    - **Verifier (FIXED):** Carter et al. 2025 quotations confirmed (PLoS XML). **Correction:** Laskaris et al., *JAS* 38 (2011) 2475–2479 (PDF opened) did **not** date Franchthi obsidian. They say "obsidian hydration dating was not applied to the artifacts recovered" at Franchthi. Their 13th–10th millennium BP hydration dates come from other Aegean sites, and they say Franchthi has obsidian "from the 11th millennium B.P. levels". So Wikipedia's "as early as 13,000 BC" at Franchthi is unsupported. Laskaris also notes two possible routes: "a direct one of c. 120 km with islets in between" or one via Attica with crossings "of c. 15–20 km between islands". "Crossing over 100 km of sea" is therefore wrong as stated. **Print:** "By the end of the Ice Age, about 12,000 years ago and long before farming, obsidian from the island of Melos was reaching Franchthi Cave, so someone was already making sea crossings, probably hopping between islands." Do not give a calendar date more precise than "about 12,000 years ago" or "by about 10,000 BCE". Franchthi–Nychia is about 139 km in a straight line by my calculation (OSM peak 36.725 N, 24.435 E), which confirms the researcher's 137 km. Print "well over 100 km away".
 58. [OK] **Two Melian sources: Sta Nychia and Demenegaki.** Sta Nychia "was the preferred Melian source for Late Pleistocene – Early Holocene populations". Mesolithic Livari Skiadi (SE Crete) has "the earliest Melian obsidian on Crete". — T. Carter, *ABSA* 111 (2016) 13–34 (abstract read) — **high**.
     - **Verifier (OK):** Abstract confirmed via Crossref (DOI 10.1017/S006824541600006X), including "preferred Melian source" and "earliest Melian obsidian on Crete".
 59. [OK] **Mesolithic tuna.** In Stage 4 (Upper Mesolithic, "seventh millennium B.C." uncorrected), large fish bones appear suddenly. They are largely bluefin tuna "of sizes which reach nearly 2.5 m. in length and 200 kg. in weight", making up "at least 95% of all the fishbones". Obsidian becomes "more abundant than ever before". Jacobsen links tuna and obsidian cautiously. — Jacobsen 1981, 307–308 — **high**. Teen hook: the earliest Aegean "sailors" may have been fishermen chasing tuna.
@@ -436,6 +436,7 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
     - https://pmc.ncbi.nlm.nih.gov/articles/PMC10064553/ — **high**.
     - **Verifier (OK):** PMC full text checked; all quotations verbatim (727; 1,317; "admixed with locals"; "~4%"; "~17%"; Mycenaean period sentence; West Asia homeland). The ~4% is *Eastern hunter-gatherer* ancestry, a marker of steppe ancestry, not "steppe ancestry" itself; keep the wording precise.
 82. [HEDGE] **Safe summary for the reader:** "DNA shows newcomers with steppe ancestry reached northern Greece by about 2000 BCE, and small amounts reached the Mycenaeans. That fits — but doesn't prove — the idea that Greek arrived during the Bronze Age, sometime between about 2500 and 1600 BCE. Genes are not languages." Coordinate with Chapter 3's DNA box.
+    - **Verifier (HEDGE):** Fair, but add that some geneticists (Lazaridis 2022) place the deeper Indo-European homeland in West Asia and that the older Anatolian-farming hypothesis is not dead. **Print:** "DNA shows newcomers with steppe ancestry reached northern Greece by about 2000 BCE, and smaller amounts are found in Mycenaeans. That fits the idea that Greek arrived during the Bronze Age, but it doesn't prove it. Genes are not languages." Drop the "2500–1600" range, which no source opened gives.
 
 ### 2F. Compact chronology of Aegean prehistory
 
@@ -465,7 +466,20 @@ Dates BCE, approximate. Sources:
 - "High" chronology: LM IA ends c. 1600 or earlier, following radiocarbon.
 - "Low" chronology: c. 1500, from Egyptian synchronisms.
 - The detailed high/low numbers are `UNVERIFIED` here; Chapter 2 handles them. For this chapter print only "the dates before 1500 BCE can shift by up to a century or so, depending on how Thera is dated" (`UNVERIFIED` magnitude, so hedge).
-    - **Verifier (HEDGE):** Fair, but add that some geneticists (Lazaridis 2022) place the deeper Indo-European homeland in West Asia and that the older Anatolian-farming hypothesis is not dead. **Print:** "DNA shows newcomers with steppe ancestry reached northern Greece by about 2000 BCE, and smaller amounts are found in Mycenaeans. That fits the idea that Greek arrived during the Bronze Age, but it doesn't prove it. Genes are not languages." Drop the "2500–1600" range, which no source opened gives.
+
+**[HEDGE] Verifier on table 2F.**
+- I opened the Warsaw handout (archeologia.uw.edu.pl/wp-content/uploads/2020/01/AegeanChronology.pdf), which says "after S.W. Manning … p. 23". It is a **high-chronology** scheme:
+  - LM IA 1700/1675–1625/1600; LH I 1700/1675–1635/1600;
+  - EM I / EC I 3100–3000 start; EH I "3100+ to 3000";
+  - EH II 2650–2500 and EH II (Lefkandi I) 2500–2200;
+  - EC II 2650–2500 and Kastri phase 2500–2250;
+  - EH III 2250–2100/2050; MH from 2100/2050;
+  - LH IIIC 1200/1190–1075/1050.
+- The table's BA rows are consistent with this. Label the table "approximate, high chronology". Manning 2010 itself and the Dartmouth page were not reachable (503).
+- The Neolithic start is now supported by Perlès et al. 2013: cultivation at Franchthi in the first half of the 7th millennium BC (claim 63).
+- The Late and Final Neolithic boundaries stay unverified. Print them only as "c." and round to the half-millennium (Late Neolithic "5th millennium BCE"; Final Neolithic "4th millennium BCE").
+- The "Plakias ≥130,000" entry must carry "claimed".
+- High vs low: printing "up to a century" is acceptable as a hedge. The high scheme ends LM IA at c. 1625/1600; the traditional low scheme puts it c. 1500. Chapter 2 owns the details.
 
 ---
 
@@ -473,44 +487,44 @@ Dates BCE, approximate. Sources:
 
 | Item | Figure | Source | Conf. |
 |---|---|---|---|
-| Area of Greece | 131,957 km² (land 130,647) | Factbook mirror | high |
-| Coastline | 13,676 km | Factbook mirror | high (as Factbook) |
-| Mean elevation | 498 m | Factbook mirror | high |
-| Highest point | Mytikas (Olympus) 2,917.727 m (2022–23 GNSS) | J. Mountain Sci. 2023 abstract; Greek Herald 2024 | high |
-| Pindus high point | Smolikas 2,637 m | Wikipedia/Wikidata | medium |
-| Share mountainous | c. 80% ("four-fifths") | Wikipedia infobox; Britannica via search | medium |
-| Arable land | 14.4% (2023); was 19.7% (2018 est.) | Factbook mirror; search summary | high/medium |
-| Agricultural land | 41.7% (2023) | Factbook | high |
-| Permanent crops (olives, vines etc.) | 8% (2023) | Factbook | high |
-| Forest | 36.9% (2023) | Factbook | high |
-| Islands | about 2,000 (Factbook); 6,000 islands and islets (tourism); 9,835 incl. rocks (Navy Hydrographic Service, via Geopop); 29,372 every rock (Military Geographic Service, via Geopop) | as stated | medium |
-| Inhabited islands | 227 (tourism); c. 220 (Hydrographic Service via Geopop); 119 (2011 census per Geopop) | as stated | medium |
-| Aegean islands | "More than 3,000" | NASA caption 2019 | high (as NASA) |
-| Aegean area | NASA caption: "approximately 93,664 square mile- (240,000 square kilometer-)" — internally inconsistent (240,000 km² ≈ 92,700 sq mi) | NASA caption | low; use "about 215,000–240,000 km²" only after checking |
-| Rainfall | c. 400 mm/yr SE (Attica area) to >1,400 mm/yr NW mountains (ERA5-Land) | Retalis et al. 2026 | high |
-| Etesian gale speeds | 62–74 km/h (gale force) | NASA caption 2024 | high |
-| Hesiod's best sailing | 50 days after summer solstice (mid-July to Aug) | WD 663–665 | high |
-| Plate convergence | c. 35 mm/yr | RGS | medium |
-| Santorini (Factbook) | 367 m | Factbook | high |
-| Longboat range | c. 40 km/day (paddled); canoe 20 km/day; sailing ship 100 km/day (model estimates) | Tartaron 2018 | high |
-| *Papyrella* voyage | Lavrion–Melos c. 120 km: 7 days paddling + 8 days storm-bound = 15 days | Tartaron 2018 | high |
-| Franchthi–Melos | c. 137 km | my calculation | — |
-| Earliest obsidian at Franchthi | Final Palaeolithic, "ca. 10,000–12/13,000 years ago" (uncorrected 14C) | Jacobsen 1981 | high |
-| Franchthi tuna | up to c. 2.5 m, 200 kg; ≥95% of fish bones | Jacobsen 1981 | high |
-| Neolithic genome Revenia | 6438–6264 cal BCE | Hofmanová 2016 | high |
-| EBA start | c. 3300 BCE (N. Greece); c. 3100 BCE (south) | Arvaniti & Maniatis 2018; Manning via handout | high/medium |
-| Keros sanctuary use | 2750–2300 cal BCE | Renfrew, Boyd & Bronk Ramsey 2012 | high |
-| Special Deposit South | 550 figurine fragments; 2,236 stone vessel pieces; 53,639 sherds; 3,452 obsidian pieces | Carter et al. 2025 | high |
-| Dhaskalio imported stone | >1,000 tons from Naxos, c. 10 km | Cambridge 2018; Carter 2025 | high |
-| Figures with paint | >200 of c. 450 examined | Hendrix 2003 | high |
-| Unprovenanced figurines | c. 90% | Broodbank, via Gill BMCR 2002 | high (as quoted) |
-| Funerary record lost | c. 85% | Gill & Chippindale 1993 p. 625, via BMCR | high (as quoted) |
-| House of the Tiles | 25 × 12 m; 300 m²; 143 sealings | FHW | medium-high |
-| Steppe ancestry, MBA N. Greece | c. 50%; admixture c. 2300 BCE | Clemente 2021 | high |
-| EHG ancestry, Mycenaeans | c. 4% | Lazaridis 2022 | high |
-| Poleis (Archaic–Classical) | 1,035 | Hansen & Nielsen 2004 via BMCR | high |
-| Athens' Bosporan grain (4th c.) | c. 400,000 medimnoi a year (claim) | Dem. 20.32 | high (as a claim) |
-| Uluburun wreck | c. 1320 BCE; 105 tin ingots analysed; c. 1/3 Central Asian tin (disputed) | Powell 2022 | high (as claim) |
+| [OK] Area of Greece | 131,957 km² (land 130,647) | Factbook mirror | high — verifier: also ELSTAT 132,017 km²; print "about 132,000 km²" |
+| [HEDGE] Coastline | 13,676 km | Factbook mirror | high (as Factbook) — verifier: Factbook; HNHS 18,400 km (IHR, opened); see claim 12 |
+| [OK] Mean elevation | 498 m | Factbook mirror | high |
+| [FIXED] Highest point | Mytikas (Olympus) 2,917.727 m (2022–23 GNSS) | J. Mountain Sci. 2023 abstract; Greek Herald 2024 | high — verifier: GNSS campaign Sept–Oct 2022 (not 2022–23); print 2,918 m; ELSTAT/HMGS table still says 2,904: do not use |
+| [FIXED] Pindus high point | Smolikas 2,637 m | Wikipedia/Wikidata | medium — verifier: Smolikas 2,631 m (ELSTAT/HMGS) |
+| [HEDGE] Share mountainous | c. 80% ("four-fifths") | Wikipedia infobox; Britannica via search | medium — verifier: FAO EIFAC c. 1990 "About 80 percent"; print "about four-fifths" |
+| [OK] Arable land | 14.4% (2023); was 19.7% (2018 est.) | Factbook mirror; search summary | high/medium — verifier: World Bank/FAO: 14.2% (2023), 16.6% (2018), 19.9% (2010) |
+| [HEDGE] Agricultural land | 41.7% (2023) | Factbook | high — verifier: World Bank: 41.7% (2022), 38.9% (2023); do not print |
+| [OK] Permanent crops (olives, vines etc.) | 8% (2023) | Factbook | high — verifier: 8.2% (2023, World Bank) |
+| [OK] Forest | 36.9% (2023) | Factbook | high — verifier: Factbook |
+| [FIXED] Islands | about 2,000 (Factbook); 6,000 islands and islets (tourism); 9,835 incl. rocks (Navy Hydrographic Service, via Geopop); 29,372 every rock (Military Geographic Service, via Geopop) | as stated | medium — verifier: HNHS "over 9,800 islands, islets and rocks" confirmed in IHR; print "thousands … over 9,800 counting every islet and rock" |
+| [FIXED] Inhabited islands | 227 (tourism); c. 220 (Hydrographic Service via Geopop); 119 (2011 census per Geopop) | as stated | medium — verifier: "119 per 2011 census" is NOT in Geopop (no source); print "fewer than 250" |
+| [OK] Aegean islands | "More than 3,000" | NASA caption 2019 | high (as NASA) — verifier: NASA Commons caption confirmed |
+| [CUT] Aegean area | NASA caption: "approximately 93,664 square mile- (240,000 square kilometer-)" — internally inconsistent (240,000 km² ≈ 92,700 sq mi) | NASA caption | low; use "about 215,000–240,000 km²" only after checking — verifier: NASA caption self-inconsistent; no other source opened |
+| [HEDGE] Rainfall | c. 400 mm/yr SE (Attica area) to >1,400 mm/yr NW mountains (ERA5-Land) | Retalis et al. 2026 | high — verifier: "south and southeast regions" ~400 mm, not Attica specifically |
+| [OK] Etesian gale speeds | 62–74 km/h (gale force) | NASA caption 2024 | high — verifier: NASA caption on Commons confirmed |
+| [OK] Hesiod's best sailing | 50 days after summer solstice (mid-July to Aug) | WD 663–665 | high — verifier: 663–665; Loeb note "July-August" |
+| [HEDGE] Plate convergence | c. 35 mm/yr | RGS | medium — verifier: RGS only; print "a few cm a year" |
+| [OK] Santorini (Factbook) | 367 m | Factbook | high |
+| [OK] Longboat range | c. 40 km/day (paddled); canoe 20 km/day; sailing ship 100 km/day (model estimates) | Tartaron 2018 | high — verifier: label as ideal model figures |
+| [OK] *Papyrella* voyage | Lavrion–Melos c. 120 km: 7 days paddling + 8 days storm-bound = 15 days | Tartaron 2018 | high |
+| [OK] Franchthi–Melos | c. 137 km | my calculation | — — verifier: verifier: c. 139 km (OSM Nychia); print "well over 100 km" |
+| [HEDGE] Earliest obsidian at Franchthi | Final Palaeolithic, "ca. 10,000–12/13,000 years ago" (uncorrected 14C) | Jacobsen 1981 | high — verifier: uncalibrated; print "about 12,000 years ago / by c. 10,000 BCE" |
+| [OK] Franchthi tuna | up to c. 2.5 m, 200 kg; ≥95% of fish bones | Jacobsen 1981 | high |
+| [OK] Neolithic genome Revenia | 6438–6264 cal BCE | Hofmanová 2016 | high |
+| [OK] EBA start | c. 3300 BCE (N. Greece); c. 3100 BCE (south) | Arvaniti & Maniatis 2018; Manning via handout | high/medium |
+| [OK] Keros sanctuary use | 2750–2300 cal BCE | Renfrew, Boyd & Bronk Ramsey 2012 | high |
+| [OK] Special Deposit South | 550 figurine fragments; 2,236 stone vessel pieces; 53,639 sherds; 3,452 obsidian pieces | Carter et al. 2025 | high — verifier: "550 broken marble figurines" (fragments) |
+| [OK] Dhaskalio imported stone | >1,000 tons from Naxos, c. 10 km | Cambridge 2018; Carter 2025 | high |
+| [OK] Figures with paint | >200 of c. 450 examined | Hendrix 2003 | high — verifier: print "nearly half of those examined" |
+| [HEDGE] Unprovenanced figurines | c. 90% | Broodbank, via Gill BMCR 2002 | high (as quoted) — verifier: Broodbank as quoted by Gill; attribute it |
+| [OK] Funerary record lost | c. 85% | Gill & Chippindale 1993 p. 625, via BMCR | high (as quoted) — verifier: "may have been lost" |
+| [OK] House of the Tiles | 25 × 12 m; 300 m²; 143 sealings | FHW | medium-high — verifier: FHW re-opened |
+| [OK] Steppe ancestry, MBA N. Greece | c. 50%; admixture c. 2300 BCE | Clemente 2021 | high — verifier: individuals c. 2000–1900 BCE (not 2000–1830) |
+| [OK] EHG ancestry, Mycenaeans | c. 4% | Lazaridis 2022 | high — verifier: EHG, not "steppe" as such |
+| [OK] Poleis (Archaic–Classical) | 1,035 | Hansen & Nielsen 2004 via BMCR | high |
+| [OK] Athens' Bosporan grain (4th c.) | c. 400,000 medimnoi a year (claim) | Dem. 20.32 | high (as a claim) — verifier: §32; Vince renders "bushels" |
+| [OK] Uluburun wreck | c. 1320 BCE; 105 tin ingots analysed; c. 1/3 Central Asian tin (disputed) | Powell 2022 | high (as claim) |
 
 **For a "Greece in numbers" strip** (suggested wording):
 - 4/5 mountains (approx.)
@@ -522,6 +536,16 @@ Dates BCE, approximate. Sources:
 - 400 mm of rain a year in Athens
 - 0 tin mines
 
+**[FIXED] Verifier: the strip as it should be printed.** Use these instead; sources are in the Verification log.
+- "About 4/5 mountains and hills" (FAO).
+- "Olympus 2,918 m" (2022 GNSS survey; not 2,917).
+- "About 13,700 km of coast" (Factbook; the navy's finer survey says 18,400).
+- "Thousands of islands (over 9,800 counting every islet and rock); fewer than 250 inhabited". "1 in 25" is CUT: it depends on which pair of counts you divide.
+- "About 1/7 ploughland today" (14%, FAO/World Bank 2023).
+- "1,035 city-states in the standard inventory".
+- "About 400 mm of rain a year in the dry south-east". The "in Athens" wording is unverified.
+- "Almost no tin". "0 tin mines" is CUT: unsourced, and a negative absolute.
+
 ---
 
 ## MAP AND DIAGRAM DATA
@@ -530,8 +554,8 @@ Dates BCE, approximate. Sources:
 
 | Site | Lat | Lon | Note |
 |---|---|---|---|
-| Mt Olympus (Mytikas) | 40.08 | 22.35 | 2,917.7 m |
-| Smolikas | 40.09 | 20.93 | 2,637 m |
+| Mt Olympus (Mytikas) | 40.09 | 22.36 | [FIXED] OSM peak node 40.086, 22.359; 2,918 m |
+| Smolikas | 40.09 | 20.93 | [OK] OSM; 2,631 m (HMGS) |
 | Mt Parnassus | 38.53 | 22.62 | |
 | Taygetus | 36.95 | 22.35 | |
 | Mt Kyllini | 37.94 | 22.40 | |
@@ -549,7 +573,7 @@ Dates BCE, approximate. Sources:
 | Paros | 37.05 | 25.18 | marble |
 | Naxos | 37.08 | 25.47 | marble, emery |
 | Keros | 36.89 | 25.65 | |
-| Dhaskalio | 36.89 | 25.60 | Wikidata; check — may be c. 25.63 |
+| Dhaskalio | 36.89 | 25.60 | [OK] OSM 36.888, 25.604 — the islet lies just west of Keros; 25.60 is right |
 | Chalandriani (Syros) | 37.48 | 24.93 | |
 | Kythnos | 37.38 | 24.42 | copper |
 | Sifnos | 36.99 | 24.67 | silver |
@@ -568,6 +592,13 @@ Dates BCE, approximate. Sources:
 | Mt Pelion | 39.44 | 23.05 | |
 | Strait of Otranto | 40.22 | 18.93 | |
 
+**[HEDGE] Verifier on coordinates.** I spot-checked 27 of 37 rows against OpenStreetMap (Nominatim, opened). The Wikimedia API was rate-limited, so I could not re-query Wikidata.
+- Agree to ±0.01–0.02°: Smolikas, Taygetus, Kyllini, Psiloritis, Lefka Ori (Pachnes), Hymettus, Lavrio, Franchthi, Phylakopi, Keros, Dhaskalio, Chalandriani, Kythnos, Kea, Akrotiri, Knossos, Lerna (Myloi), Sesklo, Nea Nikomedeia, Sitagroi, Poliochni and Pelion (range).
+- Corrected: Mytikas.
+- Sifnos: OSM island point is 36.97, 24.71. Island centroids vary, which is fine at map scale.
+- Not checked (no unambiguous OSM hit): Parnassus, Athos, Pentelicus, Parnitha, Dimini, Copais, Otranto, Paros, Naxos, Santorini, Milos. They are plausible from the Wikipedia coordinates API (Parnassus 38.54/22.62, Athos 40.16/24.33, Paros 37.07/25.20, Naxos 37.09/25.40, Santorini 36.41/25.43, Milos 36.69/24.43, Athens 37.98/23.73, Knossos 35.30/25.16, all matching the table). The Paros and Naxos rows differ by ≤0.07° from the API, which is fine for island labels.
+- Add Nychia (Melos obsidian source) at 36.73, 24.44 (OSM peak).
+
 **Diagrams worth drawing:**
 1. **Relief map with "walls and corridors".** Pindus spine, plains of Thessaly and Macedonia, Peloponnese ranges, Cyclades stepping-stones. Base: Natural Earth + a DEM.
 2. **Hellenic arc cross-section.** African plate diving north under the Aegean; volcanic arc of Methana–Milos–Santorini–Nisyros (Factbook names Santorini, Methana, Nisyros); 35 mm/yr arrow (hedge).
@@ -581,33 +612,41 @@ Dates BCE, approximate. Sources:
 
 ## POPULAR ERRORS TO AVOID
 
-1. **"Greece has 6,000 islands" as a hard fact.** It is the tourism count; the Factbook says "about 2,000"; the navy count is 9,835 including rocks (claim 13).
-2. **"80% mountainous, 20% arable" as precise statistics.** Both are rounded; arable land was 14.4% in 2023 (claim 9).
-3. **"Frogs around a pond" is about Greek colonies.** In *Phaedo* 109b it describes everyone living "between the pillars of Hercules and the river Phasis", in a mythic picture of the earth. It is "like ants or frogs about a pond", and the ants are usually dropped (claim 47).
-4. **Plato's *Critias* as eyewitness proof of ancient deforestation.** The "then" is a 9,000-year-old Atlantis-era fiction; ecologists dispute the "ruined landscape" reading (claims 39, 48).
-5. **"Geography made the polis."** Scholars now stress connectivity and reject determinism (claims 52–54).
-6. **Cycladic figurines were white.** They were painted (claim 67). This ties to the book's "statues weren't white" mythbuster.
-7. **"The Keros hoard" was excavated.** It was looted in the 1960s; the later excavations found a second, deliberately broken deposit (claims 70–71).
-8. **"The Greeks arrived in 2000 BCE."** There is no consensus; DNA fits several dates; genes are not languages (claims 79–82).
-9. **"Bronze Age ships sailed in straight lines at constant speed."** The *Papyrella* took 15 days for 120 km (claim 43).
-10. **"Laurion silver made Mycenae rich."** Contested: the Wood et al. 2021 argument (claim 34).
-11. **"Athens got most of its grain from the Black Sea" as a fact.** It is a claim in a speech (claim 31).
-12. **"Greece is the most earthquake-prone country in Europe."** Say "one of the most seismically active regions".
+1. [OK] **"Greece has 6,000 islands" as a hard fact.** It is the tourism count; the Factbook says "about 2,000"; the navy count is 9,835 including rocks (claim 13).
+2. [OK] **"80% mountainous, 20% arable" as precise statistics.** Both are rounded; arable land was 14.4% in 2023 (claim 9).
+3. [OK] **"Frogs around a pond" is about Greek colonies.** In *Phaedo* 109b it describes everyone living "between the pillars of Hercules and the river Phasis", in a mythic picture of the earth. It is "like ants or frogs about a pond", and the ants are usually dropped (claim 47).
+4. [OK] **Plato's *Critias* as eyewitness proof of ancient deforestation.** The "then" is a 9,000-year-old Atlantis-era fiction; ecologists dispute the "ruined landscape" reading (claims 39, 48).
+5. [HEDGE] **"Geography made the polis."** Scholars now stress connectivity and reject determinism (claims 52–54).
+6. [OK] **Cycladic figurines were white.** They were painted (claim 67). This ties to the book's "statues weren't white" mythbuster.
+7. [OK] **"The Keros hoard" was excavated.** It was looted in the 1960s; the later excavations found a second, deliberately broken deposit (claims 70–71).
+8. [OK] **"The Greeks arrived in 2000 BCE."** There is no consensus; DNA fits several dates; genes are not languages (claims 79–82).
+9. [OK] **"Bronze Age ships sailed in straight lines at constant speed."** The *Papyrella* took 15 days for 120 km (claim 43).
+10. [OK] **"Laurion silver made Mycenae rich."** Contested: the Wood et al. 2021 argument (claim 34).
+11. [OK] **"Athens got most of its grain from the Black Sea" as a fact.** It is a claim in a speech (claim 31).
+12. [OK] **"Greece is the most earthquake-prone country in Europe."** Say "one of the most seismically active regions".
 
 ---
 
+**Verifier on errors list.**
+- #1: also add "the Greek navy's count is over 9,800 including rocks" (now verified in IHR).
+- #2: also correct for 2023, 14.2% per World Bank.
+- #5: say scholars "stress connectivity and avoid simple determinism". "Reject" is too strong: Broodbank keeps micro-regions and environment central.
+- New #13 [OK]: "Olympus is 2,917 m" (or 2,904 in the official statistics tables). The 2022 GNSS survey gives 2,917.7 m, so print 2,918 m.
+- New #14 [OK]: "Obsidian proves Ice Age sailors crossed 120 km of open sea." Routes with island-hops of 15–20 km were possible (Laskaris et al. 2011).
+
+
 ## STRIKING DETAILS FOR A TEENAGER
 
-1. **Ice Age sailors.** Someone was crossing over 100 km of open sea to Melos for volcanic glass thousands of years before anyone in Greece farmed (claims 56–57).
-2. **Tuna as big as a car is long.** Mesolithic Franchthi people landed bluefin up to about 2.5 m and 200 kg (claim 59). *Writer:* "car" is my comparison; check it.
-3. **The shrine of broken statues.** 550 smashed figurines on Keros, broken *before* they arrived, with hardly any pieces fitting together (claim 71).
-4. **A man-made pyramid island.** Dhaskalio was terraced into a stepped pyramid with over 1,000 tons of imported marble, around 2500 BCE (claim 73).
-5. **Make-up for statues.** Mercury-red cinnabar and copper-blue azurite on "white" marble figures (claim 67).
-6. **Hesiod's dad was a migrant.** He fled poverty by sea; Hesiod himself disliked sailing and had only ever crossed the narrow strait from Aulis to Euboea (claim 40).
-7. **Plato's bee mountains.** Mountains with "nothing but food for bees" once grew roof-beams for temples (claim 38).
-8. **The paddled reed boat that got stuck for 8 days** on Seriphos (claim 43).
-9. **Olympus has been re-measured.** 2,917.727 m, versus 2,917.85 m in 1921 (claim 3).
-10. **The ground is still moving.** In 2025 thousands of small quakes made people leave Santorini (claim 23).
+1. [FIXED] **Ice Age sailors.** Someone was crossing over 100 km of open sea to Melos for volcanic glass thousands of years before anyone in Greece farmed (claims 56–57). — *Verifier:* "open sea" is wrong; island-hopping was possible. Print: "People were sailing to Melos, well over 100 km away, for volcanic glass thousands of years before anyone in Greece farmed."
+2. [FIXED] **Tuna as big as a car is long.** *(Verifier: 2.5 m is shorter than a car; say "longer than a tall man and heavier than two men".)* Mesolithic Franchthi people landed bluefin up to about 2.5 m and 200 kg (claim 59). *Writer:* "car" is my comparison; check it.
+3. [OK] **The shrine of broken statues.** 550 smashed figurines on Keros, broken *before* they arrived, with hardly any pieces fitting together (claim 71).
+4. [HEDGE] **A man-made pyramid island.** *(Verifier: a natural pyramid-shaped promontory terraced by builders; say "shaped into a stepped pyramid".)* Dhaskalio was terraced into a stepped pyramid with over 1,000 tons of imported marble, around 2500 BCE (claim 73).
+5. [OK] **Make-up for statues.** Mercury-red cinnabar and copper-blue azurite on "white" marble figures (claim 67).
+6. [OK] **Hesiod's dad was a migrant.** He fled poverty by sea; Hesiod himself disliked sailing and had only ever crossed the narrow strait from Aulis to Euboea (claim 40).
+7. [OK] **Plato's bee mountains.** Mountains with "nothing but food for bees" once grew roof-beams for temples (claim 38).
+8. [OK] **The paddled reed boat that got stuck for 8 days** on Seriphos (claim 43).
+9. [HEDGE] **Olympus has been re-measured.** 2,917.727 m, versus 2,917.85 m in 1921 (claim 3). *(Verifier: the paper says it agrees with Kurz to within 12.8 cm; the 2,917.85 figure is from the Greek Herald only. Print "re-measured by satellite in 2022: 2,917.7 m, almost exactly what a Swiss surveyor found in 1921".)*
+10. [HEDGE] **The ground is still moving.** *(Verifier: use claim 23 wording, "more than 25,000 earthquakes" per the Nature 2025 study / GEOMAR.)* In 2025 thousands of small quakes made people leave Santorini (claim 23).
 
 ---
 
@@ -615,17 +654,25 @@ Dates BCE, approximate. Sources:
 
 All are public domain; wording copied from the Perseus TEI of the named edition.
 
-1. **Plato, *Phaedo* 109a–b (Fowler 1914):** "I believe that the earth is very large and that we who dwell between the pillars of Hercules and the river Phasis live in a small part of it about the sea, like ants or frogs about a pond, and that many other people live in many other such regions."
-2. **Plato, *Critias* 111b (Bury 1929):** "And, just as happens in small islands, what now remains compared with what then existed is like the skeleton of a sick man, all the fat and soft earth having wasted away, and only the bare framework of the land being left."
-3. **Plato, *Critias* 111c (Bury 1929):** "for there are some mountains which now have nothing but food for bees, but they had trees no very long time ago, and the rafters from those felled there to roof the largest buildings are still sound."
-4. **Herodotus 7.102.1 (Godley 1922):** "in Hellas poverty is always endemic, but courage is acquired as the fruit of wisdom and strong law; by use of this courage Hellas defends herself from poverty and tyranny."
-5. **Hesiod, *Works and Days* 663–665, 670 (Evelyn-White 1914):** "Fifty days after the solstice, when the season of wearisome heat is come to an end, is the right time for men to go sailing. … At that time the winds are steady, and the sea is harmless."
-6. **Hesiod, WD 682–686 (Evelyn-White 1914):** "Such a sailing is snatched, and you will hardly avoid mischief. Yet in their ignorance men do even this, for wealth means life to poor mortals; but it is fearful to die among the waves."
-7. **Hesiod, WD 643 (Evelyn-White 1914):** "Admire a small ship, but put your freight in a large one".
-8. **Thucydides 1.2.5 (Crawley 1874):** "Accordingly Attica, from the poverty of its soil enjoying from a very remote period freedom from faction, never changed its inhabitants."
-9. **Demosthenes 20.31 (Vince 1930):** "For you are aware that we consume more imported corn than any other nation."
-10. **Homer, *Odyssey* 1.182–184 (Murray 1919):** "sailing over the wine-dark sea to men of strange speech, on my way to Temese for copper". Verify against the 1919 print as in the Chapter 8 dossier.
-11. **Pliny NH 36.4 [§14] (Bostock & Riley 1855):** Parian marble "was known as "lychnites" at first, because, according to Varro, it was cut in the quarries by lamplight."
+1. [OK] **Plato, *Phaedo* 109a–b (Fowler 1914):** "I believe that the earth is very large and that we who dwell between the pillars of Hercules and the river Phasis live in a small part of it about the sea, like ants or frogs about a pond, and that many other people live in many other such regions."
+2. [OK] **Plato, *Critias* 111b (Bury 1929):** "And, just as happens in small islands, what now remains compared with what then existed is like the skeleton of a sick man, all the fat and soft earth having wasted away, and only the bare framework of the land being left."
+3. [OK] **Plato, *Critias* 111c (Bury 1929):** "for there are some mountains which now have nothing but food for bees, but they had trees no very long time ago, and the rafters from those felled there to roof the largest buildings are still sound."
+4. [OK] **Herodotus 7.102.1 (Godley 1922):** "in Hellas poverty is always endemic, but courage is acquired as the fruit of wisdom and strong law; by use of this courage Hellas defends herself from poverty and tyranny."
+5. [OK] **Hesiod, *Works and Days* 663–665, 670 (Evelyn-White 1914):** "Fifty days after the solstice, when the season of wearisome heat is come to an end, is the right time for men to go sailing. … At that time the winds are steady, and the sea is harmless."
+6. [FIXED] **Hesiod, WD 684–687 (Evelyn-White 1914)** *(verifier: was "682–686"; ἁρπακτός is line 684 and "fearful to die among the waves" is 687)*: "Such a sailing is snatched, and you will hardly avoid mischief. Yet in their ignorance men do even this, for wealth means life to poor mortals; but it is fearful to die among the waves."
+7. [OK] **Hesiod, WD 643 (Evelyn-White 1914):** "Admire a small ship, but put your freight in a large one".
+8. [OK] **Thucydides 1.2.5 (Crawley 1874):** "Accordingly Attica, from the poverty of its soil enjoying from a very remote period freedom from faction, never changed its inhabitants."
+9. [OK] **Demosthenes 20.31 (Vince 1930):** "For you are aware that we consume more imported corn than any other nation."
+10. [OK] **Homer, *Odyssey* 1.182–184 (Murray 1919):** "sailing over the wine-dark sea to men of strange speech, on my way to Temese for copper". Verify against the 1919 print as in the Chapter 8 dossier.
+11. [OK] **Pliny NH 36.4 [§14] (Bostock & Riley 1855):** Parian marble "was known as "lychnites" at first, because, according to Varro, it was cut in the quarries by lamplight."
+
+**Verifier on the quotations.** I checked every quotation character for character against the named edition:
+- Plato, Herodotus, Thucydides, Demosthenes and Pliny: against the Perseus TEI files (Fowler 1914, Bury 1929, Godley, Crawley 1874, Vince printing 1930, Bostock & Riley 1855).
+- Hesiod: also against archive.org scans of the **1914** printing (`hesiodhomerichym00hesi_0`, imprint MCMXIV) and the 1920 reprint. The wording is identical to Perseus.
+- Odyssey: against a scan of the 1919 Murray edition (1945 reprint).
+- Homer's Iliad phrases in claims 45 and 50: against a scan of the 1924 Murray edition (1928 reprint).
+- Copyright: Bury 1929 is public domain in the US from 2025 and Vince 1930 from 2026; outside the US the terms may differ. Fowler, Godley, Crawley, Evelyn-White 1914, Murray and Bostock & Riley are public domain.
+- Quotation #8 starts mid-paragraph; it is exact.
 
 ---
 
@@ -635,34 +682,36 @@ Every Commons file below was confirmed to exist via the Commons API on 11 Dec 20
 
 | # | Item | Holder / ID | Commons file | Licence |
 |---|---|---|---|---|
-| 1 | Greece from space, MODIS Terra, 19 Aug 2004 (NASA EO "Greece") | NASA | `File:Greece MODIS Terra Satellite Image 19 Aug 2004.jpg` | PD |
-| 2 | **Etesian winds over the Aegean** (cloud streets), MODIS 28 Jul 2024 | NASA GSFC | `File:Etesian Winds over the Aegean Sea (MODIS 2024-08-05).jpg` | PD |
-| 3 | Islands of the Aegean, MODIS 30 Apr 2021 | NASA GSFC | `File:Islands of the Aegean Sea (MODIS 2021-05-03).jpg` | PD |
-| 4 | Greece, Turkey and the Aegean, MODIS 28 Jun 2019 | NASA GSFC | `File:Greece, Turkey and the Aegean Sea (MODIS 2019-07-08).jpg` | PD |
-| 5 | "Islands in the Midst of the World", MISR, 30 Sep 2001 (369 × 567 km) | NASA/JPL PIA03725 | https://www.jpl.nasa.gov/images/pia03725-islands-in-the-midst-of-the-world | PD (NASA); Commons copy not checked |
-| 6 | Santorini caldera from the ISS, 25 Jun 2022 | NASA ISS067-E-153820 | `File:ISS067-E-153820 Santorini caldera.jpg` | PD |
-| 7 | Santorini caldera from the ISS, 3 Sep 2016 | NASA | `File:ISS-48 Santorini Caldera, Greece.jpg` | PD |
-| 8 | Cape Malea from the ISS, 21 May 2007 (the stormy cape) | NASA ISS015-E-9024 | `File:Cape Malea and Elafonissos island in the Bay of Vatika.ISS015-E-9024.JPG` | PD |
-| 9 | Mytikas summit of Olympus | — | `File:Olympus Mytikas from Skala.jpg` | CC0 |
-| 10 | Obsidian cores and blades from Nychia | Milos Mining Museum | `File:Obsidian from Nychia, Milos Mining Museum, 153025.jpg` | CC BY-SA 4.0 (Zde) |
-| 11 | Raw obsidian on Nychia hill | — | `File:Obsidian on the Nychia hill on Milos, 153214.jpg` | CC BY-SA 4.0 |
-| 12 | Franchthi Cave seen from Koilada | — | `File:Franchthi Cave from Koilada Argolidas.jpg` | "Attribution" (licence label only, so verifier must check terms) |
-| 13 | Neolithic figurines from Franchthi (6500–5300 BC) | Nafplio Archaeological Museum | `File:Neolithic figurines, Franchthi Cave, AM of Nafplio, 202069.jpg` | CC BY-SA 4.0 |
-| 14 | Sesklo, the "Little Megaron" | site | `File:Sesklo, 'Little Megaron'.jpg` | CC BY 4.0 (Mark Landon) |
-| 15 | Finds from Sesklo (Neolithic) | NAM Athens | `File:Sesklo and Dimini neolithic 4800 BC, NAMA 080795.jpg` | CC BY-SA 3.0 |
-| 16 | Dimini ceramics and settlement model | museum display | `File:Dimini 1.jpg` | CC0 (Gary Todd) |
-| 17 | **Harpist of Keros**, EC II | NAM Athens **3908** | `File:Harpist of Keros, NAMA3908, Athens, Greece1.jpg` | CC0 (Jebulon) |
-| 18 | Harpist of Keros (alt.) | NAM 3908 | `File:Harpist of Keros, 2800-2200 BC, NAMA 3908, 190920.jpg` | CC BY-SA 4.0 |
-| 19 | Seated harp player, Cycladic, 2800–2700 BC | Met (accession `UNVERIFIED`; believed 47.100.1) | `File:Marble seated harp player MET DT252.jpg` | CC0 |
-| 20 | **Near-life-size Spedos-type female figure**, c. 2600–2500 BC, Parian marble | NAM Athens **3978** | `File:EC II early Spedos type female statue - Αθήνα EAM 3978 - 01.jpg` | CC BY-SA 4.0 (ArchaiOptix; museum photo terms flag) |
-| 21 | Kapsala-type female figurine from Amorgos, c. 2700–2600 BC | NAM 4719 | `File:EC II Kapsala type female figurine from Amorgos - Αθήνα EAM 4719.jpg` | CC BY-SA 4.0 (ArchaiOptix) |
-| 22 | Plastiras-type male figurine, EC I, 3200–2800 BC | NAM 3912 | `File:Cycladic figurine, male, Plastiras variety, NAMA 3912, 190927.jpg` | CC BY-SA 4.0 |
-| 23 | **"Frying pan" with longboat**, Chalandriani, EC II | Syros Arch. Museum | `File:Cycladic "frying pan" with ship.JPG` | CC BY 3.0 (Phso2) |
-| 24 | "Frying pan" from Chalandriani grave XI | Syros Arch. Museum cat. **1176A** | `File:Cycladic Frying Pan from Chalandriani, 2700-2300 BC, AM Syros, 180178.jpg` | CC BY-SA 4.0 |
-| 25 | Keros and Dhaskalio from the sea | — | `File:Keros and Daskalion (Daktylio) from the deck of the ferry boat, 213183.jpg` | CC BY-SA 4.0 |
-| 26 | Keros and Dhaskalio (alt.) | — | `File:Keros and Daskalio, 180781.jpg` | CC BY-SA 4.0 |
-| 27 | **House of the Tiles**, Lerna: stair to the upper storey | site | `File:Lerna1.JPG` | CC BY-SA 2.5 (Heinz Schmitz) |
-| 28 | Ore-washing site at Thorikos (Laurion) | site | `File:Laurion Washing Site in Thorikos.jpg` | CC BY-SA 4.0 |
+| 1 | [OK] Greece from space, MODIS Terra, 19 Aug 2004 (NASA EO "Greece") | NASA | `File:Greece MODIS Terra Satellite Image 19 Aug 2004.jpg` | PD — verifier: PD (NASA); exists |
+| 2 | [OK] **Etesian winds over the Aegean** (cloud streets), MODIS 28 Jul 2024 | NASA GSFC | `File:Etesian Winds over the Aegean Sea (MODIS 2024-08-05).jpg` | PD — verifier: PD; caption confirmed (taken 28 Jul 2024) |
+| 3 | [OK] Islands of the Aegean, MODIS 30 Apr 2021 | NASA GSFC | `File:Islands of the Aegean Sea (MODIS 2021-05-03).jpg` | PD — verifier: PD; exists |
+| 4 | [OK] Greece, Turkey and the Aegean, MODIS 28 Jun 2019 | NASA GSFC | `File:Greece, Turkey and the Aegean Sea (MODIS 2019-07-08).jpg` | PD — verifier: PD; caption confirmed ("More than 3,000 islands") |
+| 5 | [OK] "Islands in the Midst of the World", MISR, 30 Sep 2001 (369 × 567 km) | NASA/JPL PIA03725 | https://www.jpl.nasa.gov/images/pia03725-islands-in-the-midst-of-the-world | PD (NASA); Commons copy not checked — verifier: JPL page confirmed: MISR, 30 Sep 2001, 369 × 567 km; NASA/JPL images are generally PD, credit "NASA/GSFC/LaRC/JPL, MISR Team" |
+| 6 | [OK] Santorini caldera from the ISS, 25 Jun 2022 | NASA ISS067-E-153820 | `File:ISS067-E-153820 Santorini caldera.jpg` | PD — verifier: PD; exists |
+| 7 | [OK] Santorini caldera from the ISS, 3 Sep 2016 | NASA | `File:ISS-48 Santorini Caldera, Greece.jpg` | PD — verifier: PD; exists |
+| 8 | [OK] Cape Malea from the ISS, 21 May 2007 (the stormy cape) | NASA ISS015-E-9024 | `File:Cape Malea and Elafonissos island in the Bay of Vatika.ISS015-E-9024.JPG` | PD — verifier: PD; exists |
+| 9 | [OK] Mytikas summit of Olympus | — | `File:Olympus Mytikas from Skala.jpg` | CC0 — verifier: CC0; derivative of a Melkov photo; exists |
+| 10 | [OK] Obsidian cores and blades from Nychia | Milos Mining Museum | `File:Obsidian from Nychia, Milos Mining Museum, 153025.jpg` | CC BY-SA 4.0 (Zde) — verifier: CC BY-SA 4.0 (Zde); exists |
+| 11 | [OK] Raw obsidian on Nychia hill | — | `File:Obsidian on the Nychia hill on Milos, 153214.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (Zde); exists |
+| 12 | [OK] Franchthi Cave seen from Koilada | — | `File:Franchthi Cave from Koilada Argolidas.jpg` | "Attribution" (licence label only, so verifier must check terms) — verifier: "Attribution" template: any use incl. commercial, credit "Xalaros"; acceptable |
+| 13 | [OK] Neolithic figurines from Franchthi (6500–5300 BC) | Nafplio Archaeological Museum | `File:Neolithic figurines, Franchthi Cave, AM of Nafplio, 202069.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (Zde); caption dates confirmed |
+| 14 | [OK] Sesklo, the "Little Megaron" | site | `File:Sesklo, 'Little Megaron'.jpg` | CC BY 4.0 (Mark Landon) — verifier: CC BY 4.0 (Mark Landon); exists |
+| 15 | [HEDGE] Finds from Sesklo (Neolithic) | NAM Athens | `File:Sesklo and Dimini neolithic 4800 BC, NAMA 080795.jpg` | CC BY-SA 3.0 — verifier: CC BY-SA 3.0 (Zde); description says "Finds from Sesklo … circa 5300 BC" (title says 4800 BC); caption from description |
+| 16 | [OK] Dimini ceramics and settlement model | museum display | `File:Dimini 1.jpg` | CC0 (Gary Todd) — verifier: CC0 (Gary Todd); museum display |
+| 17 | [OK] **Harpist of Keros**, EC II | NAM Athens **3908** | `File:Harpist of Keros, NAMA3908, Athens, Greece1.jpg` | CC0 (Jebulon) — verifier: CC0 (Jebulon); NAM 3908, from Keros; height 22.5 cm |
+| 18 | [OK] Harpist of Keros (alt.) | NAM 3908 | `File:Harpist of Keros, 2800-2200 BC, NAMA 3908, 190920.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (Zde); "from a grave on Keros", EC II |
+| 19 | [HEDGE] Seated harp player, Cycladic, 2800–2700 BC | Met (accession `UNVERIFIED`; believed 47.100.1) | `File:Marble seated harp player MET DT252.jpg` | CC0 — verifier: CC0; Met accession 47.100.1 confirmed (Commons metadata, "Rogers Fund, 1947"); no find-spot recorded, so caption "find-spot unknown" |
+| 20 | [HEDGE] **Near-life-size Spedos-type female figure**, c. 2600–2500 BC, Parian marble | NAM Athens **3978** | `File:EC II early Spedos type female statue - Αθήνα EAM 3978 - 01.jpg` | CC BY-SA 4.0 (ArchaiOptix; museum photo terms flag) — verifier: CC BY-SA 4.0 (ArchaiOptix); findspot Amorgos; the page warns museum photo terms may restrict commercial use, so check with NAM if the book is sold |
+| 21 | [HEDGE] Kapsala-type female figurine from Amorgos, c. 2700–2600 BC | NAM 4719 | `File:EC II Kapsala type female figurine from Amorgos - Αθήνα EAM 4719.jpg` | CC BY-SA 4.0 (ArchaiOptix) — verifier: CC BY-SA 4.0 (ArchaiOptix); same museum-terms caution |
+| 22 | [OK] Plastiras-type male figurine, EC I, 3200–2800 BC | NAM 3912 | `File:Cycladic figurine, male, Plastiras variety, NAMA 3912, 190927.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (Zde); "Antiparos or Amorgos", EC I 3200–2800 BC |
+| 23 | [FIXED] **"Frying pan" with longboat**, Chalandriani, EC II | Syros Arch. Museum | `File:Cycladic "frying pan" with ship.JPG` | CC BY 3.0 (Phso2) — verifier: CC BY 3.0 / GFDL (Phso2); object is NAM Athens 4974 (Commons category), not Syros Museum |
+| 24 | [OK] "Frying pan" from Chalandriani grave XI | Syros Arch. Museum cat. **1176A** | `File:Cycladic Frying Pan from Chalandriani, 2700-2300 BC, AM Syros, 180178.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (Zde); Syros cat. 1176A, grave XI, excavated 2002–08 |
+| 25 | [OK] Keros and Dhaskalio from the sea | — | `File:Keros and Daskalion (Daktylio) from the deck of the ferry boat, 213183.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (Zde); exists |
+| 26 | [OK] Keros and Dhaskalio (alt.) | — | `File:Keros and Daskalio, 180781.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (Zde); bad weather shot, prefer #25 |
+| 27 | [OK] **House of the Tiles**, Lerna: stair to the upper storey | site | `File:Lerna1.JPG` | CC BY-SA 2.5 (Heinz Schmitz) — verifier: CC BY-SA 2.5 (Heinz Schmitz); stairway in the House of the Tiles |
+| 28 | [HEDGE] Ore-washing site at Thorikos (Laurion) | site | `File:Laurion Washing Site in Thorikos.jpg` | CC BY-SA 4.0 — verifier: CC BY-SA 4.0 (BDoe8); only 720 × 960 px (too small for print); categorised under Agrileza valley, so caption "ancient ore-washery, Laurion" (Classical, not Bronze Age) |
+
+**Verifier:** all 27 Commons files plus the JPL page were opened (Commons API for 1–4, 6–16; Commons file pages for the rest); all exist with the licences shown. Twenty-eight items in total.
 
 **Not usable or not checked:**
 - The Liebieghaus painted reconstruction of a Spedos figure: probably copyrighted.
@@ -674,18 +723,18 @@ Every Commons file below was confirmed to exist via the Commons API on 11 Dec 20
 ## CONNECTIONS
 
 **EPIC / Odyssey (real links only):**
-- The sea is the antagonist of the Odyssey, and the epithets in claim 50 are the poem's own.
-- Hesiod's late-autumn storms (WD 618–623) are the world in which Odysseus loses years at sea.
-- Cape Malea (image 8) is where the North Wind drives Odysseus off the map (Od. 9.80–81; see the Chapter 8 dossier).
-- Poseidon, the "Earth-Shaker" in Hesiod WD 667, is both sea god and earthquake god. The Hellenic arc (1E) explains why Greeks put those two jobs together. *Writer:* frame this as an interpretation, not a proven origin.
-- Athena-as-Mentes sailing "to Temese for copper" (Od. 1.182–184) is the Bronze Age metals trade inside the poem.
+- [OK] The sea is the antagonist of the Odyssey, and the epithets in claim 50 are the poem's own.
+- [OK] Hesiod's late-autumn storms (WD 618–623) are the world in which Odysseus loses years at sea.
+- [OK] *(verifier: Od. 9.80–81 checked in the Greek text: Μάλειαν … Βορέης)* Cape Malea (image 8) is where the North Wind drives Odysseus off the map (Od. 9.80–81; see the Chapter 8 dossier).
+- [HEDGE] *(verifier: ἐνοσίχθων at WD 667 confirmed; the link is an interpretation)* Poseidon, the "Earth-Shaker" in Hesiod WD 667, is both sea god and earthquake god. The Hellenic arc (1E) explains why Greeks put those two jobs together. *Writer:* frame this as an interpretation, not a proven origin.
+- [OK] Athena-as-Mentes sailing "to Temese for copper" (Od. 1.182–184) is the Bronze Age metals trade inside the poem.
 
 **Meanwhile, elsewhere (c. 3300–2000 BCE):**
-1. **Writing in Sumer.** Proto-cuneiform is "first attested on clay tablets at the city of Uruk" in southern Iraq, c. 3350–3000 BC (level Eanna IVa). — Kelley, Cartolano & Ferrara, *Antiquity* 99 (2025) 64–82 — **high**. This is about when the Aegean Bronze Age begins.
-2. **Stonehenge.** The first earthwork was built "about 3000 BC"; the stones were set up "In about 2500 BC". — English Heritage, https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/ — **high**. The same generations as the Keros sanctuary (2750–2300).
-3. **The Great Pyramid of Giza (Khufu).** Usually c. 2560 BCE. Khufu's reign is c. 2589–2566 BCE in one common chronology, but Egyptian dates differ by decades between authorities. — search summaries only (worldhistory.org; Britannica) — **medium / UNVERIFIED-opened**. Print "around 2550 BCE". Contemporary with Dhaskalio's terraces.
-4. **Indus cities (Mohenjo-daro, Harappa).** The mature phase is commonly put at c. 2600–1900 BCE. Britannica gives "nuclear dates" of c. 2500–1700. — search summaries only — **medium / UNVERIFIED-opened**.
-5. **Egypt unified.** c. 3100 BCE — `UNVERIFIED` (no source opened).
+1. [HEDGE] **Writing in Sumer.** Proto-cuneiform is "first attested on clay tablets at the city of Uruk" in southern Iraq, c. 3350–3000 BC (level Eanna IVa). — Kelley, Cartolano & Ferrara, *Antiquity* 99 (2025) 64–82 — **high**. This is about when the Aegean Bronze Age begins. *(Verifier: the paper exists (Crossref, DOI 10.15184/aqy.2024.165, "Seals and signs: tracing the origins of writing in ancient South-west Asia"), but I could open only its abstract, not the quoted sentence. Print "writing was invented in Mesopotamia around 3300 BCE", the standard textbook date.)*
+2. [OK] **Stonehenge.** The first earthwork was built "about 3000 BC"; the stones were set up "In about 2500 BC". — English Heritage, https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/ — **high**. The same generations as the Keros sanctuary (2750–2300). *(Verifier: both English Heritage quotations re-confirmed.)*
+3. [HEDGE] **The Great Pyramid of Giza (Khufu).** Usually c. 2560 BCE. Khufu's reign is c. 2589–2566 BCE in one common chronology, but Egyptian dates differ by decades between authorities. — search summaries only (worldhistory.org; Britannica) — **medium / UNVERIFIED-opened**. Print "around 2550 BCE". Contemporary with Dhaskalio's terraces. *(Verifier: the Met is reported (via LiveScience) to date Khufu c. 2551–2528 BC, against the common 2589–2566. Both bracket "around 2550 BCE"; print that wording.)*
+4. [FIXED] **Indus cities (Mohenjo-daro, Harappa).** The mature phase is commonly put at c. 2600–1900 BCE. Britannica gives "nuclear dates" of c. 2500–1700. — search summaries only — **medium / UNVERIFIED-opened**. *(Verifier: use the excavators' dating. Harappa.com, J. M. Kenoyer's Harappa Archaeological Research Project, says "Harappa Phase occupations (2600-1900 BCE)" (via search excerpt). Print "the great cities of the Indus valley flourished c. 2600–1900 BCE". Drop the Britannica alternative.)*
+5. [FIXED] **Egypt unified.** c. 3100 BCE — `UNVERIFIED` (no source opened). *(Verifier: Dee et al., *Proc. R. Soc. A* 469 (2013) 20130395 (PMC3780825, opened) put the accession of King Aha, first king of the 1st Dynasty, at "3111–3045 BCE (68% hpd range; median 3085 BCE)". Print "Egypt was united under its first kings around 3100 BCE".)*
 
 **Cross-references in PLAN.md:**
 - Ch. 2 (Minoans; Thera; Akrotiri)
@@ -704,11 +753,11 @@ Every Commons file below was confirmed to exist via the Commons API on 11 Dec 20
 
 ## SENSITIVE TOPICS
 
-- **Human remains.** Franchthi's Mesolithic burial (claim 60), Cycladic graves, and the ancient DNA samples. Describe them respectfully. No images of skeletons are needed.
-- **Looting and contested heritage.** Cycladic figurines are a textbook case of looting destroying knowledge: 85% of the funerary record lost, 90% of figurines without context, and forgeries (claim 69). Many famous figurines in Western museums lack provenance. Say so plainly. Prefer images of excavated pieces (Keros harpist from a grave; NAM pieces; the Syros frying pan from grave XI), and note in captions when context is unknown. The Met harp player's findspot is unknown (`UNVERIFIED`; check the Met record).
-- **Ancient DNA and identity.** Avoid "pure Greeks" or "race" language. The 2021 *Cell* paper's line that present-day Greeks resemble 2000 BCE northern Aegeans is easily misused for nationalist claims. Pair it with "genes are not languages or identities".
-- **Enslaved labour.** Hesiod tells his reader to "rouse up your slaves" at harvest (WD c. 571–573, Evelyn-White; read in the Perseus text, which marks line 570 just before the phrase). Laurion's mines were worked by enslaved people in the Classical period (Chapter 30). A one-line mention here is enough.
-- **Migration.** The first farmers were migrants; Hesiod's father was an economic migrant (WD 633–640). This is a humane framing, supported by the sources.
+- [OK] **Human remains.** Franchthi's Mesolithic burial (claim 60), Cycladic graves, and the ancient DNA samples. Describe them respectfully. No images of skeletons are needed.
+- [FIXED] **Looting and contested heritage.** Cycladic figurines are a textbook case of looting destroying knowledge: 85% of the funerary record lost, 90% of figurines without context, and forgeries (claim 69). Many famous figurines in Western museums lack provenance. Say so plainly. Prefer images of excavated pieces (Keros harpist from a grave; NAM pieces; the Syros frying pan from grave XI), and note in captions when context is unknown. The Met harp player's findspot is unknown (`UNVERIFIED`; check the Met record). *(Verifier: Met 47.100.1, "Rogers Fund, 1947"; Commons metadata records no find-spot. Caption "find-spot unknown". The Chalandriani frying pan with the ship (image 23) is in NAM Athens 4974; the Syros-museum pan is image 24.)*
+- [OK] **Ancient DNA and identity.** Avoid "pure Greeks" or "race" language. The 2021 *Cell* paper's line that present-day Greeks resemble 2000 BCE northern Aegeans is easily misused for nationalist claims. Pair it with "genes are not languages or identities".
+- [FIXED] **Enslaved labour.** *(Verifier: δμῶας ἐγείρειν is WD 573 exactly; wording confirmed in the 1914 scan.)* Hesiod tells his reader to "rouse up your slaves" at harvest (WD c. 571–573, Evelyn-White; read in the Perseus text, which marks line 570 just before the phrase). Laurion's mines were worked by enslaved people in the Classical period (Chapter 30). A one-line mention here is enough.
+- [OK] **Migration.** The first farmers were migrants; Hesiod's father was an economic migrant (WD 633–640). This is a humane framing, supported by the sources.
 
 ---
 
@@ -729,6 +778,23 @@ Every Commons file below was confirmed to exist via the Commons API on 11 Dec 20
 13. The Perseus Evelyn-White text should be checked against the 1914 (not 1936) printing; the Murray Odyssey line against the 1919 print.
 14. Dhaskalio longitude (Wikidata 25.60) looks slightly west of the islet; check.
 15. Plakias (130,000 years): accepted by some, doubted by others; I did not open any critique.
+
+**Verifier: status of the open questions.**
+1. Resolved as far as possible. Laskaris 2011 was opened and did not date Franchthi; obsidian there is from "11th millennium B.P." levels. Print "about 12,000 years ago". The calibrated date remains open.
+2. Replaced by FAO (EIFAC c. 1990), "About 80 percent". Britannica and mfa.gr are still 403.
+3. HNHS 9,800+ and 18,400 km are confirmed via the IHR profile. The mfa.gr pages are still 403, so the 14,000 km figure is CUT. The 119 count remains unsourced.
+4. Neolithic start resolved (Perlès et al. 2013). Sesklo and Dimini stay hedged to millennia.
+5. Lerna 1952–58 confirmed via search excerpt (TAP leaflet). Fire: "around 2200 BCE".
+6. Met still 429. Replaced by the Museum of Cycladic Art essay. The Met paint statistic is CUT.
+7. The handout was re-opened; Manning 2010 itself was not reachable. Hedged.
+8. Still unopened; hedged.
+9. Unchanged: print none of these.
+10. Replaced by GEOMAR/*Nature* 2025 (opened). UCL is still 403.
+11. Resolved: Egypt (Dee 2013, opened), Indus (Kenoyer/harappa.com), Giza hedged.
+12. CUT.
+13. Resolved: both match the pre-revision printings.
+14. Resolved: 25.60 is right (OSM).
+15. Unchanged: present it as a claim.
 
 ---
 

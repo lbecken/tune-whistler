@@ -6,9 +6,9 @@
  ],
  "bbox": [
   15.2,
-  30.5,
+  30.0,
   44.0,
-  40.5
+  40.4
  ],
  "fit": "cover",
  "projection": {
@@ -54,8 +54,8 @@
  ],
  "legend": {
   "position": [
-   120,
-   120
+   112,
+   108
   ],
   "title": "Key",
   "width": 78,
@@ -83,7 +83,7 @@
  },
  "scalebar": {
   "position": [
-   300,
+   112,
    150
   ],
   "km": 200,
@@ -93,8 +93,8 @@
   {
    "text": "MEDITERRANEAN SEA",
    "kind": "sea",
-   "lon": 27.5,
-   "lat": 33.3,
+   "lon": 25.0,
+   "lat": 32.35,
    "size": 9
   },
   {
@@ -142,16 +142,9 @@
   {
    "text": "SYRIA",
    "kind": "region",
-   "lon": 37.3,
-   "lat": 35.0,
+   "lon": 37.15,
+   "lat": 34.75,
    "size": 8
-  },
-  {
-   "text": "EGYPT",
-   "kind": "region",
-   "lon": 30.4,
-   "lat": 30.9,
-   "size": 8.5
   },
   {
    "text": "ASSYRIA",
@@ -178,7 +171,7 @@
    "badge": "",
    "badgeColor": "#9E2A22",
    "sub": "burned c. 1180",
-   "pos": "W"
+   "pos": "S"
   },
   {
    "text": "Thebes",
@@ -226,7 +219,7 @@
    "lat": 38.16,
    "badge": "",
    "badgeColor": "#9E2A22",
-   "pos": "W"
+   "pos": "SE"
   },
   {
    "text": "Troy",
@@ -311,7 +304,7 @@
    "lat": 33.27,
    "badge": "",
    "badgeColor": "#2E6E5C",
-   "pos": "W"
+   "pos": "E"
   },
   {
    "text": "Megiddo",
@@ -376,7 +369,7 @@
    "lat": 30.8,
    "badge": "",
    "badgeColor": "#2E6E5C",
-   "sub": "Egypt's capital",
+   "sub": "Egypt’s capital",
    "pos": "E"
   },
   {
