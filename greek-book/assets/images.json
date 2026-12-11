@@ -845,6 +845,25 @@
       1273
     ]
   },
+  "c04-war-oxhide-ingot": {
+    "file": "assets/img/c04-war-oxhide-ingot.jpg",
+    "title": "Copper oxhide ingot from the Uluburun wreck, c. 1300 BCE, Bodrum Museum",
+    "author": "Zunkir",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Uluburun_copper_ingot_oxhide_shaped.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Uluburun_copper_ingot_oxhide_shaped.jpg/3840px-Uluburun_copper_ingot_oxhide_shaped.jpg",
+    "width": 2600,
+    "height": 1483,
+    "note": "",
+    "ref": "File:Uluburun copper ingot oxhide shaped.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5564,
+      3173
+    ]
+  },
   "c04-war-tiepolo-horse": {
     "file": "assets/img/c04-war-tiepolo-horse.jpg",
     "title": "G. D. Tiepolo, The Procession of the Trojan Horse into Troy, c. 1760, National Gallery, London",
