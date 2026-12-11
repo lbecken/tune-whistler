@@ -10,6 +10,7 @@
     .myc1 .hero figcaption { right: 18mm; max-width: 74mm; }
     .myc1 .box.greek .word.lb { font: 400 25pt/1.1 'Noto Sans Linear B', var(--f-greek); letter-spacing: .06em; }
     .myc1 .box.greek .descendants + .descendants { border-top: none; padding-top: 0; margin-top: .4mm; }
+    .myc1 .box.myth .truth + .truth::before { content: none; }
     .myc1 .diagram { display: flex; flex-direction: column; gap: 2mm; margin: 0; }
     .myc1 .diagram svg { display: block; width: 141mm; height: 84mm; }
     .myc1 .diagram figcaption { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); }
@@ -21,14 +22,13 @@
     <img data-img="lion-gate-mycenae" alt="A massive stone gateway between walls of huge blocks; above its lintel, a triangular relief shows two headless lions flanking a column">
     <figcaption class="top"><b>The Lion Gate,</b> Mycenae, c. 1250 BCE, still in place: often called Europe’s first monumental sculpture. The lions’ heads are missing; one study suggests they looked back over their shoulders.</figcaption>
   </figure>
-  <header class="chapter-head on-image" style="grid-column: c1 / c9e; grid-row: r3 / r5e; align-self: end">
+  <header class="chapter-head on-image" style="grid-column: c1 / c10e; grid-row: r2 / r5e; align-self: end; padding-bottom: 3.5mm">
     <div class="kicker">Chapter 3 · The Mycenaeans</div>
     <h1>Lords of Gold</h1>
+    <p class="standfirst">From about 1400 to 1200 BCE, Greek-speaking kings ruled the mainland from <b>fortress-palaces</b>, kept accounts on clay and drained a lake. Theirs is the world the Trojan War stories remember.</p>
   </header>
 
-  <p class="standfirst" style="grid-column: c1 / c12e; grid-row: r6 / r6e; align-self: center">From about 1400 to 1200 BCE, Greek-speaking kings ruled the mainland from <b>fortress-palaces</b>. They kept accounts on clay, built roads and drained a lake. Theirs is the world the Trojan War stories remember.</p>
-
-  <div class="text cols-2" style="grid-column: c1 / c8e; grid-row: r7 / r12e">
+  <div class="text cols-2" style="grid-column: c1 / c8e; grid-row: r6 / r12e">
     <h3>What to call them</h3>
     <p>“Mycenaean” is a modern label taken from Mycenae. Homer calls these Greeks Achaeans, Danaans and Argives. Hittite texts mention a western power, Ahhiyawa, which most scholars think meant some or all of the Mycenaean world <span class="xref" data-chapter="4">Chapter 4</span>. An Egyptian list from Amenhotep III’s temple (14th century BCE) names Tanaja, mainland Greece, and probably holds the earliest written mention of Mycenae.</p>
     <p>Ancient DNA shows Mycenaeans and Minoans were closely related: both had at least three-quarters of their ancestry from the Aegean’s first farmers, and Mycenaeans also had some ancestry from the north-east (steppe or Armenia).</p>
@@ -37,19 +37,20 @@
     <h3>Who ran it</h3>
     <p>The clay tablets are accounts, not stories: people, land, rations, metals and offerings. At the top stood the <i>wanax</i>, the king. Below him came the <i>lawagetas</i>, “leader of the people”, perhaps a war leader; landholders called <i>telestai</i>; and village communities, each a <i>damos</i>, that held land. Bronzesmiths and other workers were listed by trade.</p>
     <p>The Pylos tablets also count enslaved or bonded people. Some groups of women were named after eastern Aegean places such as Miletus, Knidos and probably Lemnos: perhaps captives or bought slaves.</p>
-    <p>The gods are familiar: Zeus, Hera, Artemis, a “Lady of Atana”, perhaps Athena, and Poseidon, the god named most often at Pylos. In the <i>Odyssey</i>, Telemachus finds the Pylians sacrificing bulls to him <span class="ref">3.4–6</span>.</p>
+    <p>The gods are familiar: Zeus, Hera, Artemis, a “Lady of Atana”, perhaps Athena, and Poseidon, the god named most often at Pylos. In the <i>Odyssey</i>, Telemachus finds the Pylians sacrificing bulls to Poseidon on the shore <span class="ref">3.4–6</span>.</p>
   </div>
 
-  <aside class="box greek" style="grid-column: c9 / c12e; grid-row: r7 / r9e">
+  <aside class="box greek" style="grid-column: c9 / c12e; grid-row: r6 / r8e">
     <div class="word lb" lang="gmy">𐀷𐀙𐀏</div>
     <div class="translit">wa-na-ka <span class="pron">· wanax, king</span></div>
     <p class="descendants">In Homer it lives on as <b>anax</b>, an old word for a king.</p>
     <p class="descendants">A lesser title, <i>qasireu</i>, a local chief, became <b>basileus</b>, later Greek for “king”.</p>
   </aside>
 
-  <aside class="box myth" style="grid-column: c9 / c12e; grid-row: r10 / r12e">
+  <aside class="box myth" style="grid-column: c9 / c12e; grid-row: r9 / r12e">
     <p class="claim">Giants built the walls.</p>
     <p class="truth">Later Greeks thought so. Pausanias (2nd century CE) heard that the Cyclopes made the Lion Gate, and that at Tiryns a pair of mules could not shift the smallest stone. Mycenae’s real walls, up to 6 m thick, rose in three phases from c. 1350 BCE. Such masonry is still called “Cyclopean”.</p>
+    <p class="truth">These Cyclopes are builders, not Polyphemus: a different strand of myth that shares the name.</p>
   </aside>
 
   <!-- ===================== RIGHT PAGE ===================== -->
@@ -72,7 +73,7 @@
 <desc id="tholos-d">A long-section of the tomb: the open entrance passage (dromos), the doorway with its lintel, and the beehive-shaped chamber of 33 rings of stone, each ring set a little further in than the one below, under an earth mound. An inset shows the front of the doorway with the relieving triangle above the lintel.</desc>
 <defs>
   <pattern id="tholos-earth" width="2.2" height="2.2" patternUnits="userSpaceOnUse"><rect width="2.2" height="2.2" fill="#E6D9BD"/><circle cx=".55" cy=".6" r=".16" fill="#B9A57E"/><circle cx="1.65" cy="1.7" r=".13" fill="#B9A57E"/></pattern>
-  <marker id="tholos-ar" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="5" markerHeight="5" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .6 L5.6 3 L0 5.4 Z" fill="#5A5048"/></marker>
+  <marker id="tholos-ar" viewBox="0 0 6 6" refX="5.4" refY="3" markerWidth="2.1" markerHeight="2.1" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 .6 L5.6 3 L0 5.4 Z" fill="#5A5048"/></marker>
 </defs>
 <style>
   .tholos text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
@@ -83,11 +84,11 @@
   .tholos .ln { stroke: #5A5048; stroke-width: .22; fill: none; }
   .tholos .dl { stroke: #8A5F1C; stroke-width: .25; fill: none; }
 </style>
-<path d="M0.13 73.5 L0.13 77.19 L122.07 77.19 L122.07 39.94 L122.07 39.94 L120.04 39.08 L118.02 38.15 L115.99 37.15 L113.96 36.07 L111.94 34.94 L109.91 33.76 L107.88 32.55 L105.86 31.33 L103.83 30.11 L101.8 28.91 L99.78 27.76 L97.75 26.67 L95.72 25.68 L93.7 24.79 L91.67 24.03 L89.64 23.42 L87.62 22.97 L85.59 22.69 L83.56 22.58 L81.53 22.48 L79.51 22.54 L77.48 22.77 L75.45 23.16 L73.43 23.7 L71.4 24.37 L69.37 25.16 L67.35 26.03 L65.32 26.98 L63.29 27.98 L61.27 29.01 L59.24 30.04 L57.21 31.06 L55.19 32.05 L53.16 33 L51.13 33.9 L49.11 34.72 L47.08 35.48 L45.05 36.15 L43.03 36.75 L41 37.27 L41 38.32 L41 73.5 Z" fill="url(#tholos-earth)"/>
+<path d="M2.14 73.5 L2.14 77.19 L122.07 77.19 L122.07 39.94 L122.07 39.94 L120.04 39.08 L118.02 38.15 L115.99 37.15 L113.96 36.07 L111.94 34.94 L109.91 33.76 L107.88 32.55 L105.86 31.33 L103.83 30.11 L101.8 28.91 L99.78 27.76 L97.75 26.67 L95.72 25.68 L93.7 24.79 L91.67 24.03 L89.64 23.42 L87.62 22.97 L85.59 22.69 L83.56 22.58 L81.53 22.48 L79.51 22.54 L77.48 22.77 L75.45 23.16 L73.43 23.7 L71.4 24.37 L69.37 25.16 L67.35 26.03 L65.32 26.98 L63.29 27.98 L61.27 29.01 L59.24 30.04 L57.21 31.06 L55.19 32.05 L53.16 33 L51.13 33.9 L49.11 34.72 L47.08 35.48 L45.05 36.15 L43.03 36.75 L41 37.27 L41 38.32 L41 73.5 Z" fill="url(#tholos-earth)"/>
 <path d="M41 38.32 L41 37.27 L43.03 36.75 L45.05 36.15 L47.08 35.48 L49.11 34.72 L51.13 33.9 L53.16 33 L55.19 32.05 L57.21 31.06 L59.24 30.04 L61.27 29.01 L63.29 27.98 L65.32 26.98 L67.35 26.03 L69.37 25.16 L71.4 24.37 L73.43 23.7 L75.45 23.16 L77.48 22.77 L79.51 22.54 L81.53 22.48 L83.56 22.58 L85.59 22.69 L87.62 22.97 L89.64 23.42 L91.67 24.03 L93.7 24.79 L95.72 25.68 L97.75 26.67 L99.78 27.76 L101.8 28.91 L103.83 30.11 L105.86 31.33 L107.88 32.55 L109.91 33.76 L111.94 34.94 L113.96 36.07 L115.99 37.15 L118.02 38.15 L120.04 39.08 L122.07 39.94" fill="none" stroke="#5A5048" stroke-width=".3"/>
-<path d="M0.13 73.5 L0.13 68.14 L41 38.32 L41 73.5 Z" fill="#D8C7A3" fill-opacity=".55" stroke="#5A5048" stroke-width=".25"/>
-<line x1="0.13" y1="70.99" x2="41" y2="70.99" stroke="#B6A17A" stroke-width=".14"/>
-<line x1="0.13" y1="68.47" x2="41" y2="68.47" stroke="#B6A17A" stroke-width=".14"/>
+<path d="M2.14 73.5 L2.14 66.67 L41 38.32 L41 73.5 Z" fill="#D8C7A3" fill-opacity=".55" stroke="#5A5048" stroke-width=".25"/>
+<line x1="2.14" y1="70.99" x2="41" y2="70.99" stroke="#B6A17A" stroke-width=".14"/>
+<line x1="2.14" y1="68.47" x2="41" y2="68.47" stroke="#B6A17A" stroke-width=".14"/>
 <line x1="3.11" y1="65.96" x2="41" y2="65.96" stroke="#B6A17A" stroke-width=".14"/>
 <line x1="6.56" y1="63.45" x2="41" y2="63.45" stroke="#B6A17A" stroke-width=".14"/>
 <line x1="10" y1="60.94" x2="41" y2="60.94" stroke="#B6A17A" stroke-width=".14"/>
@@ -99,7 +100,7 @@
 <line x1="30.67" y1="45.86" x2="41" y2="45.86" stroke="#B6A17A" stroke-width=".14"/>
 <line x1="34.11" y1="43.35" x2="41" y2="43.35" stroke="#B6A17A" stroke-width=".14"/>
 <line x1="37.56" y1="40.84" x2="41" y2="40.84" stroke="#B6A17A" stroke-width=".14"/>
-<path d="M-1.07 78.53 L0.73 68.14 L-0.47 64.79 L1.33 65.13" fill="none" stroke="#1E1A17" stroke-width=".3"/>
+<path d="M0.94 78.53 L2.74 68.14 L1.54 64.79 L3.34 63.66" fill="none" stroke="#1E1A17" stroke-width=".3"/>
 <path d="M41 50.38 L41 38.32 L66.63 38.32 L59.09 50.38 Z" fill="#D8C7A3" stroke="#5A5048" stroke-width=".25"/>
 <rect x="41" y="50.38" width="18.09" height="5.03" fill="#A9772A" stroke="#8A5F1C" stroke-width=".3"/>
 <path d="M41 73.5 L107.66 73.5 L107.66 73.5 L107.66 72.76 L107.66 72.01 L107.65 71.27 L107.64 70.53 L107.62 69.79 L107.6 69.04 L107.58 68.3 L107.55 67.56 L107.51 66.82 L107.47 66.07 L107.42 65.33 L107.36 64.59 L107.3 63.85 L107.23 63.1 L107.16 62.36 L107.08 61.62 L106.99 60.88 L106.89 60.13 L106.79 59.39 L106.67 58.65 L106.55 57.91 L106.43 57.16 L106.29 56.42 L106.14 55.68 L105.99 54.94 L105.82 54.19 L105.65 53.45 L105.46 52.71 L105.27 51.97 L105.06 51.22 L104.84 50.48 L104.61 49.74 L104.37 48.99 L104.12 48.25 L103.85 47.51 L103.57 46.77 L103.27 46.02 L102.96 45.28 L102.64 44.54 L102.29 43.8 L101.93 43.05 L101.55 42.31 L101.15 41.57 L100.72 40.83 L100.27 40.08 L99.8 39.34 L99.3 38.6 L98.77 37.86 L98.2 37.11 L97.59 36.37 L96.94 35.63 L96.24 34.89 L95.48 34.14 L94.64 33.4 L93.72 32.66 L92.68 31.92 L91.48 31.17 L90.03 30.43 L88.11 29.69 L83.38 28.94 L83.38 28.94 L78.65 29.69 L76.73 30.43 L75.28 31.17 L74.07 31.92 L73.03 32.66 L72.11 33.4 L71.28 34.14 L70.52 34.89 L69.81 35.63 L69.16 36.37 L68.56 37.11 L67.99 37.86 L67.46 38.6 L66.95 39.34 L66.48 40.08 L66.03 40.83 L65.61 41.57 L65.21 42.31 L64.83 43.05 L64.46 43.8 L64.12 44.54 L63.79 45.28 L63.48 46.02 L63.19 46.77 L62.9 47.51 L62.64 48.25 L62.38 48.99 L62.14 49.74 L61.91 50.48 L61.7 51.22 L61.49 51.97 L61.29 52.71 L61.11 53.45 L60.93 54.19 L60.77 54.94 L60.67 55.41 L41 55.41 Z" fill="#F5EFE2"/>
@@ -157,7 +158,7 @@
 <rect x="75.83" y="28.94" width="3.04" height="1.35" fill="#C9B48A" stroke="#5A5048" stroke-width=".12"/>
 <rect x="87.89" y="28.94" width="3.04" height="1.35" fill="#C9B48A" stroke="#5A5048" stroke-width=".12"/>
 <rect x="80.36" y="26.43" width="6.03" height="2.51" fill="#C9B48A" stroke="#5A5048" stroke-width=".15"/>
-<line x1="0.13" y1="73.5" x2="112.35" y2="73.5" stroke="#1E1A17" stroke-width=".45"/>
+<line x1="2.14" y1="73.5" x2="112.35" y2="73.5" stroke="#1E1A17" stroke-width=".45"/>
 <g fill="#5A5048"><circle cx="96.61" cy="68.4" r="0.76"/><path d="M95.97 68.93 Q96.61 68.69 97.25 68.93 L97.14 71.04 L97.02 73.5 L96.7 73.5 L96.61 71.16 L96.52 73.5 L96.2 73.5 L96.08 71.04 Z"/></g>
 <line class="dl" x1="59.42" y1="60.44" x2="107.33" y2="60.44" marker-start="url(#tholos-ar)" marker-end="url(#tholos-ar)"/>
 <text class="dim" x="75.34" y="59.44" text-anchor="middle">c. 14.5 m across</text>

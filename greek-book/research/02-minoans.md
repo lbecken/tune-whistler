@@ -736,7 +736,7 @@ This shows readers why dates are given in ranges.
 6. **Arthur Evans, *The Palace of Minos* I (1921), on the drains:** "The stone channels themselves, ventilated by air-shafts and made accessible by manholes, were so roomy, that, in the course of their excavation, my Cretan workmen spent whole days in them without inconvenience". **[OK]**: archive.org OCR checked.
 7. **Evans 1921, p. 265, on the Saffron Gatherer:** "a youthful figure, naked except for a girdle, gathering saffron-flowers". (Pair it with the monkey.) **[OK]**: OCR checked. Add Evans' footnote: "The head and outstretched arm are his [Gilliéron's] restorations."
 8. [ADDED] **Plato, *Critias* 119d–e (Jowett):** "the ten kings, being left alone in the temple, after they had offered prayers to the god that they might capture the victim which was acceptable to him, hunted the bulls, without weapons, but with staves and nooses". Checked against Gutenberg #1571.
-9. [ADDED] **Plutarch, *Greek Questions* 45 (F. C. Babbitt, Loeb 1936):** "for the Lydians call the axe *labrys*". Checked against Perseus `tlg0007.tlg084b.perseus-eng3`; the Perseus transcription has the typo "Lydialis". Babbitt's Loeb vol. IV (1936) may still be in copyright in the UK, so check before quoting; otherwise paraphrase.
+9. [ADDED] **Plutarch, *Greek Questions* 45 (F. C. Babbitt, Loeb 1936):** "for the Lydians call the axe *labrys*". Checked against Perseus `tlg0007.tlg084b.perseus-eng3`; the Perseus transcription has the typo "Lydialis". Babbitt died in 1935, so it is public domain in the UK; its US status (published 1936) depends on copyright renewal. Check that before quoting; otherwise paraphrase.
 
 ---
 
@@ -744,37 +744,39 @@ This shows readers why dates are given in ranges.
 
 All licences were read from the Commons API (extmetadata `LicenseShortName`) or the Met API on 11 Dec 2026. AMH = Archaeological Museum of Heraklion; NAM = National Archaeological Museum, Athens; MPTh = Museum of Prehistoric Thera. A museum inventory number is given where the photographer recorded one; the number after "AMH," in Zde's file titles is the photographer's file number, **not** a museum accession number.
 
-| # | Item | Holder / ID | Commons file (exact title) | Licence |
-|---|---|---|---|---|
-| 1 | Bull-Leaping Fresco, Knossos, c. 1450–1400 BCE | AMH | `File:Bull leaping minoan fresco archmus Heraklion.jpg` (Jebulon) | CC0 |
-| 2 | Prince of the Lilies | AMH | `File:Prince of the Lilies, Minoan fresco from Knossos, 1550 BC, AMH, 145372.jpg` (Zde) | CC BY-SA 4.0 |
-| 3 | Ladies in Blue (restored original) | AMH | `File:Wall painting of three women (Ladies in Blue) from Knossos (outside Royal Magazines) - Heraklion AM.jpg` (ArchaiOptix) | CC BY-SA 4.0 |
-| 4 | Ladies in Blue, Gilliéron reproduction | Met (photo DP234770) | `File:Reproduction of the "Ladies in Blue" fresco MET DP234770.jpg` | CC0 |
-| 5 | Dolphin Fresco | AMH | `File:Wall painting of dolphins from Knossos (Queen´s Megaron) - Heraklion AM.jpg` (ArchaiOptix) | CC BY-SA 4.0 |
-| 6 | Queen's Megaron with dolphin copy (in situ) | Knossos | `File:Queen's Megaron with dolphins Knossos Palace.jpg` (Jebulon) | CC0 |
-| 7 | "Blue Boy" Saffron Gatherer (Gilliéron restoration) | AMH | `File:Blue Boy collect saffron, Minoan fresco from Knossos, AMH, 145375.jpg` | Public domain (per Commons) |
-| 8 | Same fresco restored as blue monkey | AMH | `File:Blue Monkeys collect saffron, Minoan fresco, 1600 - 1450 BC, 145376.jpg` (Zde) | CC BY-SA 4.0 |
-| 9 | Saffron Gatherer, Gilliéron reproduction | Met | `File:Reproduction of the "Saffron-Gatherer" fresco (IA mma reproduction of the saffrongatherer fresco 258128).jpg` | Public domain |
-| 10 | Snake Goddess | AMH | `File:Snake goddess archmus Heraklion.jpg` (Jebulon) | CC0 |
-| 11 | Phaistos Disc, side A | AMH | `File:Δίσκος της Φαιστού πλευρά Α 6380.JPG` (C messier) | CC BY-SA 4.0 |
-| 12 | Linear A tablet, Hagia Triada | AMH | `File:Minoan Linear A, Crete, AMH, 145099.jpg` (Zde) | CC BY-SA 4.0 |
-| 13 | Linear A tablet HT 7 | AMH | `File:HT 7 tablet.jpg` | CC0 |
-| 14 | Harvester Vase | AMH | `File:Harvester vase from Hagia Triada 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 |
-| 15 | Malia bee pendant | AMH | `File:Bee pendant, gold ornament, Chrysolakos necropolis near Malia, 1800-1700 BC, AMH, 144879.jpg` (Zde) | CC BY-SA 4.0 |
-| 16 | Bull's-head rhyton, Little Palace | AMH | `File:Stone bull's head rhyton archmus Heraklion.jpg` (Jebulon) | CC0 |
-| 17 | Kamares ware | AMH | `File:Kamares ware, Knossos, 1800-1700 BC, AMH, 144975.jpg` (Zde) | CC BY-SA 4.0 |
-| 18 | Hagia Triada sarcophagus | AMH | `File:Painting on limestone sarcophagus of religious rituals from Hagia Triada - Heraklion AM - 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 |
-| 19 | Gold votive double axes, Arkalochori | AMH | `File:Votive double axes, gold, Arkilochori Cave (Crete), 1700-1450 BC, AMH, 145146.jpg` (Zde) | CC BY-SA 4.0 |
-| 20 | Throne Room, Knossos | in situ | `File:Knossos, Throne room, Sept. 2019.jpg` (Cayambe) | CC BY-SA 4.0 |
-| 21 | Pithoi in the magazines | in situ | `File:Pithoi in Knossos.jpg` | CC BY-SA 3.0 (no author in metadata; check the file page for attribution) |
-| 22 | Horns of consecration, Knossos | in situ | `File:Horns of Consecration and House with Fresco of Processions. Knossos, 144480.jpg` (Zde) | CC BY-SA 4.0 |
-| 23 | Gournia town | in situ | `File:Gournia Minoan Town (34035215922).jpg` (Shadowgate) | CC BY 2.0 |
-| 24 | Akrotiri Boxing Boys | NAM | `File:Wall painting of boxing boys and anthelopes from Akrotiri (room B 1) – Athen NAM - 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 |
-| 25 | Akrotiri Spring Fresco | NAM | `File:Wall painting of spring landscape from Akrotiri (shrine D 2) – Athen NAM - 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 |
-| 26 | Akrotiri Saffron Gatherers, Xeste 3 | MPTh | `File:Saffron gatherers, fresco from Akrotiri, 17th c BC, MPTh, 226310.jpg` (Zde) | CC BY-SA 4.0 |
-| 27 | Santorini caldera from space, 25 June 2022 | NASA ISS067-E-153820 | `File:ISS067-E-153820 Santorini caldera.jpg` | Public domain (NASA) |
-| 28 | Keftiu bearing gifts, Tomb of Rekhmire (facsimile by Nina de Garis Davies) | Met 30.4.85 (also 31.6.42, 33.8.1) | Met Open Access (download from Met; `isPublicDomain: true`) | CC0 |
-| 29 | Evans' Palace of Minos plate (plan source) | Internet Archive Book Images | `File:The palace of Minos - a comparative account of the successive stages of the early Cretan civilization as illustrated by the discoveries at Knossos (1921) (14773601065).jpg` | No known restrictions (PD, 1921) |
+| # | Item | Holder / ID | Commons file (exact title) | Licence | Verifier |
+|---|---|---|---|---|---|
+| 1 | Bull-Leaping Fresco, Knossos, c. 1450–1400 BCE | AMH | `File:Bull leaping minoan fresco archmus Heraklion.jpg` (Jebulon) | CC0 | OK. CC0 (Jebulon); exists. The panel is heavily restored: caption it so. |
+| 2 | Prince of the Lilies | AMH | `File:Prince of the Lilies, Minoan fresco from Knossos, 1550 BC, AMH, 145372.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists. Zde's "1550 BC" in the title differs from the museum's 1600–1450 BC: use the museum date in captions. |
+| 3 | Ladies in Blue (restored original) | AMH | `File:Wall painting of three women (Ladies in Blue) from Knossos (outside Royal Magazines) - Heraklion AM.jpg` (ArchaiOptix) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (ArchaiOptix); exists. |
+| 4 | Ladies in Blue, Gilliéron reproduction | Met (photo DP234770) | `File:Reproduction of the "Ladies in Blue" fresco MET DP234770.jpg` | CC0 | HEDGE. Commons says CC0, but the **Met's own API record for 27.251 returns isPublicDomain: false**. Do not use until cleared; prefer #3. |
+| 5 | Dolphin Fresco | AMH | `File:Wall painting of dolphins from Knossos (Queen´s Megaron) - Heraklion AM.jpg` (ArchaiOptix) | CC BY-SA 4.0 | OK. CC BY-SA 4.0; exists. |
+| 6 | Queen's Megaron with dolphin copy (in situ) | Knossos | `File:Queen's Megaron with dolphins Knossos Palace.jpg` (Jebulon) | CC0 | OK. CC0; exists (the dolphins in situ are a copy). |
+| 7 | "Blue Boy" Saffron Gatherer (Gilliéron restoration) | AMH | `File:Blue Boy collect saffron, Minoan fresco from Knossos, AMH, 145375.jpg` | Public domain (per Commons) | OK. Public domain per Commons (Zde photo; Gilliéron père restoration). Commons flags it PD because the photo is of a 2D work. |
+| 8 | Same fresco restored as blue monkey | AMH | `File:Blue Monkeys collect saffron, Minoan fresco, 1600 - 1450 BC, 145376.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists. |
+| 9 | Saffron Gatherer, Gilliéron reproduction | Met | `File:Reproduction of the "Saffron-Gatherer" fresco (IA mma reproduction of the saffrongatherer fresco 258128).jpg` | Public domain | OK. Public domain per Commons; exists (restoration by É. Gilliéron). |
+| 10 | Snake Goddess | AMH | `File:Snake goddess archmus Heraklion.jpg` (Jebulon) | CC0 | OK. CC0 (Jebulon); exists. Caption: "as restored by Evans". |
+| 11 | Phaistos Disc, side A | AMH | `File:Δίσκος της Φαιστού πλευρά Α 6380.JPG` (C messier) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (C messier); exists. |
+| 12 | Linear A tablet, Hagia Triada | AMH | `File:Minoan Linear A, Crete, AMH, 145099.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists. |
+| 13 | Linear A tablet HT 7 | AMH | `File:HT 7 tablet.jpg` | CC0 | OK. CC0 (ShlomoKatzav); exists. |
+| 14 | Harvester Vase | AMH | `File:Harvester vase from Hagia Triada 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (ArchaiOptix); exists. |
+| 15 | Malia bee pendant | AMH | `File:Bee pendant, gold ornament, Chrysolakos necropolis near Malia, 1800-1700 BC, AMH, 144879.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists. |
+| 16 | Bull's-head rhyton, Little Palace | AMH | `File:Stone bull's head rhyton archmus Heraklion.jpg` (Jebulon) | CC0 | OK, with a caption warning. CC0 (Jebulon). Its Commons caption says the *left* side is restored, but the Heraklion Museum says the left side is the original: follow the museum. |
+| 17 | Kamares ware | AMH | `File:Kamares ware, Knossos, 1800-1700 BC, AMH, 144975.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists. |
+| 18 | Hagia Triada sarcophagus | AMH | `File:Painting on limestone sarcophagus of religious rituals from Hagia Triada - Heraklion AM - 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (ArchaiOptix); exists. |
+| 19 | Gold votive double axes, Arkalochori | AMH | `File:Votive double axes, gold, Arkilochori Cave (Crete), 1700-1450 BC, AMH, 145146.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists. |
+| 20 | Throne Room, Knossos | in situ | `File:Knossos, Throne room, Sept. 2019.jpg` (Cayambe) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Cayambe); exists. |
+| 21 | Pithoi in the magazines | in situ | `File:Pithoi in Knossos.jpg` | CC BY-SA 3.0 (no author in metadata; check the file page for attribution) | HEDGE. CC BY-SA 3.0; the API returns no author, so check the file page for the attribution before use. |
+| 22 | Horns of consecration, Knossos | in situ | `File:Horns of Consecration and House with Fresco of Processions. Knossos, 144480.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists. |
+| 23 | Gournia town | in situ | `File:Gournia Minoan Town (34035215922).jpg` (Shadowgate) | CC BY 2.0 | OK. CC BY 2.0 (Shadowgate from Novara, Italy); exists. |
+| 24 | Akrotiri Boxing Boys | NAM | `File:Wall painting of boxing boys and anthelopes from Akrotiri (room B 1) – Athen NAM - 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (ArchaiOptix); exists. |
+| 25 | Akrotiri Spring Fresco | NAM | `File:Wall painting of spring landscape from Akrotiri (shrine D 2) – Athen NAM - 01.jpg` (ArchaiOptix) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (ArchaiOptix); exists; title gives "shrine D 2". |
+| 26 | Akrotiri Saffron Gatherers, Xeste 3 | MPTh | `File:Saffron gatherers, fresco from Akrotiri, 17th c BC, MPTh, 226310.jpg` (Zde) | CC BY-SA 4.0 | OK. CC BY-SA 4.0 (Zde); exists (Xeste 3, Room 3, 1st floor). |
+| 27 | Santorini caldera from space, 25 June 2022 | NASA ISS067-E-153820 | `File:ISS067-E-153820 Santorini caldera.jpg` | Public domain (NASA) | OK. Public domain (NASA); exists; taken 25 June 2022, Expedition 67. |
+| 28 | Keftiu bearing gifts, Tomb of Rekhmire (facsimile by Nina de Garis Davies) | Met 30.4.85 (also 31.6.42, 33.8.1) | Met Open Access (download from Met; `isPublicDomain: true`) | CC0 | OK. Met API: 30.4.85 "Gifts from the Keftiu, Tomb of Rekhmire", ca. 1479–1425 BCE, isPublicDomain true. Also 30.4.84 and 31.6.42 "Cretans Bringing Gifts" (both true). 33.8.1 was not re-checked. |
+| 29 | Evans' Palace of Minos plate (plan source) | Internet Archive Book Images | `File:The palace of Minos - a comparative account of the successive stages of the early Cretan civilization as illustrated by the discoveries at Knossos (1921) (14773601065).jpg` | No known restrictions (PD, 1921) | OK. "No restrictions" (Internet Archive Book Images; source `cu31924081667796`); exists. |
+
+*Verifier:* all 29 titles were re-queried on the Commons API (extmetadata) on 11 Dec 2026, and all exist with the licences shown. Two need action (#4 Met conflict, #21 attribution). "Still wanted": the Bull-Leaping Fresco size is now known (see numbers table). Evans portrait and Flotilla fresco not searched.
 
 **Still wanted** (titles not found or not licence-checked): the **Akrotiri Flotilla/Miniature Frieze** (the Commons search returned nothing usable; search again); a portrait of Arthur Evans (search failed; Evans died in 1941, so a pre-1929 photo may be PD); the Ashmolean Evans fresco drawings (copyright status unknown); a Tell el-Dab'a bull-leaping fragment (likely in copyright).
 
@@ -783,21 +785,21 @@ All licences were read from the Commons API (extmetadata `LicenseShortName`) or 
 ## CONNECTIONS
 
 **EPIC / Odyssey (real links only)**
-- Od. 19.172–179: Odysseus, disguised, tells Penelope he is a Cretan, and describes Crete "in the midst of the wine-dark sea" with ninety cities. This is the book's title phrase and real Homer. Odysseus' false tales often claim a Cretan identity (ties to Ch. 8).
-- Od. 11.321–325: Ariadne appears among the dead women in the Underworld (EPIC's "Underworld" saga is the hook; the musical does not feature Ariadne, so make no claim that it does).
+- Od. 19.172–179: Odysseus, disguised, tells Penelope he is a Cretan, and describes Crete "in the midst of the wine-dark sea" with ninety cities. This is the book's title phrase and real Homer. Odysseus' false tales often claim a Cretan identity (ties to Ch. 8). **[OK]**: text checked (Murray); in it Odysseus gives his false name as Aethon, brother of Idomeneus.
+- Od. 11.321–325: Ariadne appears among the dead women in the Underworld (EPIC's "Underworld" saga is the hook; the musical does not feature Ariadne, so make no claim that it does). **[OK]**: Od. 11.321–325 checked. The EPIC claim was not re-checked; it needs no fact beyond "no claim".
 - There are no Minoan elements in EPIC itself; do not invent them.
 
 **Meanwhile, elsewhere (c. 2000–1450 BCE)**
-- **Babylon:** Hammurabi reigns c. 1792–1750 BCE (middle chronology) and issues his law code. — CDLI page; search-level for Louvre — **medium**.
+- **Babylon:** Hammurabi reigns c. 1792–1750 BCE (middle chronology) and issues his law code. — CDLI page; search-level for Louvre — **medium**. **[HEDGE]**: not re-checked; use "c. 1750s BCE" only if Ch. 3/4 verification confirms it.
 - **Egypt:**
-  - Middle Kingdom (pyramids at el-Lahun, where Kamares pottery turned up). Dates **UNVERIFIED**; use "c. 2000–1700".
-  - Hyksos rule from Avaris.
-  - New Kingdom from c. 1550 BCE.
-  - Thutmose III and his vizier Rekhmire, c. 1479–1425 BCE (Met).
-- **Central Europe:** the Nebra Sky Disc, c. 1600 BCE. It is the oldest known concrete depiction of the sky and was listed by UNESCO Memory of the World in 2013. — Himmelswege museum page; search — **medium**.
-- **China:** Shang dynasty begins c. 1600 BCE — **UNVERIFIED** (not checked this session).
-- **Indus:** decline of the Harappan cities c. 1900 BCE — **UNVERIFIED**.
-- **Britain:** later phases of Stonehenge — **UNVERIFIED**.
+  - Middle Kingdom (pyramids at el-Lahun, where Kamares pottery turned up). Dates **UNVERIFIED**; use "c. 2000–1700". **[CUT]** the dates: unverified. Keep "Cretan pottery reached Egyptian towns in the 1800s BCE" (Rutter L10).
+  - Hyksos rule from Avaris. **[OK]** in substance: Manning 2022 and Bruins 2025 discuss the Second Intermediate Period. No dates opened: print none.
+  - New Kingdom from c. 1550 BCE. **[HEDGE]**: Manning 2022 gives the New Kingdom start as "~1565–1540 BCE"; Pearson 2023 cites views from c. 1560 to after 1540. Print "around 1550 BCE".
+  - Thutmose III and his vizier Rekhmire, c. 1479–1425 BCE (Met). **[OK]**: the Met's date for the tomb paintings (these are Thutmose III's regnal years).
+- **Central Europe:** the Nebra Sky Disc, c. 1600 BCE. It is the oldest known concrete depiction of the sky and was listed by UNESCO Memory of the World in 2013. — Himmelswege museum page; search — **medium**. **[HEDGE]**: not re-checked. Print "the Nebra Sky Disc (Germany), about 3,600 years old" only after Ch. 5's verifier confirms it, or cut.
+- **China:** Shang dynasty begins c. 1600 BCE — **UNVERIFIED** (not checked this session). **[CUT]**
+- **Indus:** decline of the Harappan cities c. 1900 BCE — **UNVERIFIED**. **[CUT]**
+- **Britain:** later phases of Stonehenge — **UNVERIFIED**. **[CUT]**
 
 **Cross-references in PLAN.md**
 - Ch 1 (A Land Made of Sea): Thera geology.
@@ -808,6 +810,8 @@ All licences were read from the Commons API (extmetadata `LicenseShortName`) or 
 - Ch 10 (Heroes and Monsters): Theseus and the Minotaur, Daedalus and Icarus in full.
 - Ch 34 (Plato): Atlantis as philosophy.
 - Ch 44 (Digging Up Greece): Evans, Kalokairinos, Harriet Boyd, Ventris, Marinatos, the Gilliérons.
+
+*Verifier:* chapter numbers checked against PLAN.md §3 (Ch 1, 3, 4, 5, 8, 10, 34 "Socrates, Plato, Aristotle", 44 "Digging Up Greece"): all correct. For Ch 5, use "end of Knossos: palace burnt c. 1375; final end disputed, perhaps c. 1250".
 
 ---
 
@@ -820,25 +824,27 @@ All licences were read from the Commons API (extmetadata `LicenseShortName`) or 
 - **Natural disaster:** a tsunami victim is a human being; treat the Çeşme skeleton respectfully.
 - **Evans' restorations:** critique the methods, but recognise that he preserved the site.
 
+*Verifier:* all agreed. Add for the Çeşme victim: the paper identifies him only as a young adult male found prone in the debris, with no sign of burial. Do not embellish. For Anemospilia, Rutter's account gives the excavators' reading; Hughes' doubts (BMCR 1992) must be printed alongside it.
+
 ---
 
 ## OPEN QUESTIONS AND UNVERIFIED ITEMS
 
-1. Bull-Leaping Fresco: original panel dimensions, and the share of original versus restored surface — **UNVERIFIED**.
-2. "Knossos had c. 1,300 rooms" — **UNVERIFIED**; do not print.
-3. Plutarch *Quaest. Graec.* 45: "Lydian" vs "Carian" *labrys* — Plutarch's text was not opened; Palaima says Lydian, Rutter says Carian.
-4. Tell el-Dab'a fresco details (date, find context) — search-level only; the JAEI articles were blocked.
-5. Keftiu–Kaptara–Caphtor equivalences and the Kom el-Hetan list — search-level.
-6. Snake goddess restoration specifics (head, hat, cat) — search-level.
-7. Marinatos' death year (1974) and the 1939 *Antiquity* article — not opened.
-8. Brent Davis, *The Undeciphered Aegean Scripts*: publication year (c. 2025) — UNVERIFIED.
-9. Linear A AI decipherment claims (2025–26) — snippets only; not peer-reviewed.
-10. Akrotiri warning time: Rutter (years or decades between quake and eruption) vs the Ephorate (a few score days; perhaps no escape). Still open.
-11. Coordinates for Ugarit, Psychro, Petsofas, Trianda, and Kastri on Kythera — approximate/UNVERIFIED.
-12. "Meanwhile" anchors for China, Indus, Britain and Egyptian Middle Kingdom dates — UNVERIFIED.
-13. Harriet Boyd's "first woman" claim — Penn finding aid, search-level.
-14. The UNESCO 2025 inscription — confirmed via press, not the UNESCO page (403).
-15. Earliest depiction of Theseus and the Minotaur in Greek art — not checked.
+1. Bull-Leaping Fresco: original panel dimensions, and the share of original versus restored surface — **UNVERIFIED**. **Verifier:** RESOLVED: panel 78.2 cm high including border (Evans PoM III p. 210); 107 × 184 cm as displayed (Heraklion Τ14). The share of original surface is still unpublished, so hedge it.
+2. "Knossos had c. 1,300 rooms" — **UNVERIFIED**; do not print. **Verifier:** RESOLVED: CUT, no source found.
+3. Plutarch *Quaest. Graec.* 45: "Lydian" vs "Carian" *labrys* — Plutarch's text was not opened; Palaima says Lydian, Rutter says Carian. **Verifier:** RESOLVED: Plutarch says **Lydian** (Babbitt, Perseus).
+4. Tell el-Dab'a fresco details (date, find context) — search-level only; the JAEI articles were blocked. **Verifier:** PARTLY RESOLVED: ÖAW: palatial complex of the Tuthmoside period at ʿEzbet Helmi, excavated since 1991. Maze-pattern detail cut.
+5. Keftiu–Kaptara–Caphtor equivalences and the Kom el-Hetan list — search-level. **Verifier:** CUT from print.
+6. Snake goddess restoration specifics (head, hat, cat) — search-level. **Verifier:** RESOLVED: Smarthistory (S. German), see claim 54.
+7. Marinatos' death year (1974) and the 1939 *Antiquity* article — not opened. **Verifier:** RESOLVED: 1974 (Bruins and van der Plicht 2025); 1939 (Rutter L17). The journal was not checked.
+8. Brent Davis, *The Undeciphered Aegean Scripts*: publication year (c. 2025) — UNVERIFIED. **Verifier:** Still UNVERIFIED; the Davis claims were hedged.
+9. Linear A AI decipherment claims (2025–26) — snippets only; not peer-reviewed. **Verifier:** No specific claim to be printed.
+10. Akrotiri warning time: Rutter (years or decades between quake and eruption) vs the Ephorate (a few score days; perhaps no escape). Still open. **Verifier:** Still open: print both views.
+11. Coordinates for Ugarit, Psychro, Petsofas, Trianda, and Kastri on Kythera — approximate/UNVERIFIED. **Verifier:** RESOLVED for Ugarit, Psychro, Petsofas, Ialysos/Trianda (see table). Kastri (Kythera), Galatas, Petras and Mari stay approximate.
+12. "Meanwhile" anchors for China, Indus, Britain and Egyptian Middle Kingdom dates — UNVERIFIED. **Verifier:** China/Indus/Britain/Middle Kingdom CUT.
+13. Harriet Boyd's "first woman" claim — Penn finding aid, search-level. **Verifier:** HEDGED via Rutter L13.
+14. The UNESCO 2025 inscription — confirmed via press, not the UNESCO page (403). **Verifier:** Decision 47COM 8B.25 (search-level for the UNESCO page; it is blocked).
+15. Earliest depiction of Theseus and the Minotaur in Greek art — not checked. **Verifier:** Still UNVERIFIED: print no date.
 
 ---
 

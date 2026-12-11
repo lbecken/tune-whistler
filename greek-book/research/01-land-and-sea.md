@@ -150,7 +150,7 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
     - At Dikili Tash (eastern Macedonia), houses burnt down in the Neolithic preserved "the remains of wild grapes and figs". A pile of pips with skins is "clear evidence for the extraction of juice". The authors argue it was "probably used to make wine" — "towards the end of the fifth millennium BC the earliest so far from the Aegean".
     - Valamoti, Mangafa, Koukouli-Chrysanthaki & Malamidou, *Antiquity* 81 (311) (2007) 54–61, DOI 10.1017/S0003598X00094837 (extract read on cambridge.org).
     - — **high**. Note the authors say *wild* grapes.
-    - **Verifier (HEDGE):** Abstract confirmed via Crossref. Note the paper's title ends with a question mark: "Grape-pressings from northern Greece: the earliest wine in the Aegean?" Garnier & Valamoti, *JAS* 74 (2016) 195–206 (DOI 10.1016/j.jas.2016.03.003, title opened) adds residue analysis. **Print:** "By about 4300 BCE villagers in northern Greece were pressing wild grapes, probably for wine." Keep "wild".
+    - **Verifier (HEDGE):** Abstract confirmed via Crossref. Note the paper's title ends with a question mark: "Grape-pressings from northern Greece: the earliest wine in the Aegean?" Garnier & Valamoti, *JAS* 74 (2016) 195–206 (DOI 10.1016/j.jas.2016.03.003, title opened) adds residue analysis. **Print:** "Late in the 5th millennium BCE, villagers in northern Greece were pressing wild grapes, probably for wine." Keep "wild".
 28. [OK] **Olive and grape at Dhaskalio.** Cambridge (18 Jan 2018): Dhaskalio "has already provided important evidence about the cultivation of olive and grape", described as "two key new domesticates" of the third millennium BCE. — https://www.cam.ac.uk/research/news/unusually-sophisticated-prehistoric-monuments-and-technology-revealed-in-the-heart-of-the-aegean — **high**.
     - **Verifier (OK):** Cambridge news 18 Jan 2018 re-opened; both phrases confirmed.
 29. [HEDGE] **The "Mediterranean triad" as a term goes back to Renfrew's *The Emergence of Civilisation* (1972).** Margaritis' abstract refers to "Colin Renfrew's thesis of 1972". — **medium**. That the phrase itself is Renfrew's is `UNVERIFIED` (I did not open the 1972 book).
@@ -869,3 +869,161 @@ Every Commons file below was confirmed to exist via the Commons API on 11 Dec 20
 - Met Collection API (spot checks only)
 
 **Total distinct sources opened: about 60.**
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1–82), every row of the numbers table (38), all 11 quotations, all 28 image entries, the coordinates (27 spot-checked), the errors, striking details and connections lists were re-checked from sources I opened myself.
+
+**Tallies (numbered claims 1–82):** 41 OK · 14 FIXED · 26 HEDGE · 1 CUT. Several sub-claims inside OK or HEDGE claims are also cut (listed below). **Sources opened:** about 95 (including 28 Wikimedia Commons file records and 12 Perseus TEI files).
+
+Britannica, mfa.gr, UCL and the OECD returned 403, and the Met essays returned 429, again for me. Every claim that rested on them has been re-sourced or cut. No claim now depends on them.
+
+### Headline numbers: one recommended figure each
+
+| Number | Print this | Source (opened) | What the rival figures count |
+|---|---|---|---|
+| Mountainous share | "About four-fifths of Greece is mountain and hill country" | FAO, *Inland Fisheries of Europe* (EIFAC Tech. Paper 52, c. 1990), Greece chapter: "About 80 percent of Greece is mountainous" | Round traditional figure. ELSTAT publishes no percentage. The OECD's "two-thirds medium-height mountains" (search excerpt only) measures something narrower. Never print a decimal. |
+| Ploughland (arable) | "Today only about one-seventh (14%) of Greece is ploughland; with olive groves, vineyards and orchards, still under a quarter" | World Bank/FAO API: arable 14.2% (2023), permanent crops 8.2%; Factbook 14.4% | 19.7–20% is an older (2010s) series value; 22–23% was the 1960s–90s level. **Ancient share: unknown. Print no number.** |
+| Islands | "Thousands of islands: over 9,800 if you count every islet and rock on the Greek navy's charts" | *International Hydrographic Review* profile of the Hellenic Navy Hydrographic Service: "over 9,800 islands, islets and rocks" | 2,000 = CIA Factbook (threshold unstated). 3,000+ = NASA (Aegean only). 6,000 = national tourism body's "islands and islets" (no method). 9,835 = Navy count incl. rocks (via Geopop/mfa). 29,372 = every rock, attributed to the Military Geographical Service, not in a primary document. |
+| Inhabited islands | "Fewer than 250 have anyone living on them" | Every count found is under 250. Tourism: 227. Navy via Geopop: c. 220. Secondary counts: 166 and 119. | 119 comes from travel blogs counting 2011 census rows and is unsourced in Geopop. 227 is the tourism figure. Differences come from whether you count islets with one monastery or family, and census years. |
+| Coastline | "About 13,700 km of coastline (the Greek navy's finer survey gets 18,400 km)" | Factbook 13,676 km; IHR/HNHS 18,400 km | Coastline paradox: the finer the measuring scale, the longer the coast. The mfa.gr "about 14,000 km, longest in Europe" is CUT (unopened; Norway is longer by the Factbook's own figures). |
+| Highest peak | "Mount Olympus (Mytikas), 2,918 m" | Ampatzidis et al., *J. Mountain Sci.* 20 (2023): 2,917.727 m (GNSS, Sept–Oct 2022) | The Factbook truncates to 2,917. The ELSTAT/HMGS official table still prints 2,904. Older books give 2,918–2,919. |
+| Other peaks | Smolikas 2,631 (2nd); Grammos 2,521; Voras 2,519; Gkiona 2,508; Parnassos 2,456; Psiloritis 2,454; Lefka Ori 2,453; Taygetos 2,405; Kyllini 2,375; Athos 2,027 | ELSTAT *Greece in Figures* 2026 Q1, Table 3 (source: Hellenic Military Geographical Service) | Wikipedia figures differ by 1–6 m. Use one source consistently. |
+| City-states | "1,035 city-states are known from the Archaic and Classical periods" | Hansen & Nielsen, *Inventory* (2004), via BMCR 2005.02.29 | This counts poleis with enough evidence for an entry, not every community. |
+| Area | "about 132,000 km²" | Factbook 131,957; ELSTAT 132,017 | |
+| Islands' share of land | "about one-fifth" | IHR/HNHS; ELSTAT 2001 inhabited-islands table (24,809 km²) | |
+
+### Corrections (before → after → source)
+1. Olympus campaign "2022–23" / Greek Herald "October 2023" → GNSS campaign Sept–Oct 2022; print 2,918 m → Crossref abstract of Ampatzidis et al. 2023.
+2. Smolikas 2,637 m → 2,631 m → ELSTAT/HMGS 2026.
+3. Eight peak heights (table 1A) → HMGS values → ELSTAT 2026 Table 3.
+4. Trichonida 98.6 km² → 96.2 km² → ELSTAT 2026 Table 4.
+5. Crete 8,336 km² → island 8,261 km² (region with islets 8,342) → ELSTAT 2001-census table (HNHS) / ELSTAT 2026.
+6. "119 inhabited, attributed to the 2011 census (per Geopop)" → Geopop gives 119 with no source → Geopop re-opened.
+7. Navy island count "via Geopop only" → independently confirmed as "over 9,800 islands, islets and rocks" → IHR profile of HNHS.
+8. *Critias* 111d quote "was not lost to it" → "which were not lost to it" → Bury 1929 (Perseus).
+9. Hesiod line numbers: Pleiades 618 → 619–620; "Such a sailing is snatched" 682–683 → 684; quotable 6 "682–686" → 684–687; slaves "c. 571–573" → 573 → Greek text (Perseus grc2) and the 1914 scan. Loeb note at 620: "end of October or beginning of November".
+10. Homeric "grey sea" in the Odyssey "—" → about 10; violet sea Odyssey 1 → 2 → my script on Perseus grc2.
+11. BMCR 2014.07.51 phrase "la mobilité et la connectivité" → "micro-écologies, connectivité et incertitude" → BMCR re-opened.
+12. Franchthi obsidian "as early as 13,000 BC (Laskaris 2011)" → Laskaris did not date Franchthi; obsidian there is from "11th millennium B.P." levels; print "about 12,000 years ago" → Laskaris et al. 2011 PDF.
+13. "Crossing over 100 km of open sea" → routes could island-hop (crossings of c. 15–20 km), so drop "open" → Laskaris et al. 2011.
+14. Start of farming "c. 7000 (Wikipedia/Argissa)" → cultivation at Franchthi "began during the first half of the seventh millennium BC" → Perlès et al., *Antiquity* 87 (2013).
+15. Elati-Logkas individuals "c. 2000–1830 BCE" → "around 2000–1900 BCE (gene flow by ∼1,900 BCE)" → Clemente et al. 2021 full text.
+16. Frying pan with ship (Commons, Phso2) "Syros Arch. Museum" → NAM Athens 4974 → Commons file page.
+17. Indus "c. 2600–1900 or 2500–1700" → 2600–1900 BCE (excavators' dating) → harappa.com/Kenoyer (search excerpt).
+18. Egypt unified "UNVERIFIED c. 3100" → Aha's accession 3111–3045 BCE (68%) → Dee et al. 2013 (PMC).
+19. 2025 Santorini swarm: hook strengthened to "more than 25,000–28,000 earthquakes, caused by moving magma" → GEOMAR release on Isken, Karstens et al., *Nature* 2025.
+20. Arvaniti & Maniatis DOI → 10.1017/RDC.2018.28 (Crossref).
+21. "Greece in numbers" strip → rewritten (see the section after the numbers table).
+22. "Mediterranean triad coined by Renfrew" → do not credit the coinage.
+23. Coordinates: Mytikas 40.08/22.35 → 40.09/22.36 (OSM). Dhaskalio 25.60 confirmed.
+
+### Cuts
+- mfa.gr coastline/"longest in Europe" (claim 12).
+- Factbook "52 peaks" (claim 3).
+- Crete coastline 1,046 km (claim 16).
+- Corfu/Athens Britannica rainfall (claim 18).
+- Ilissos detail (claim 20).
+- Pentelikon marble here (claim 32; it belongs to Ch. 27).
+- Cypriot oxhide copper here (claim 36; Ch. 4).
+- Clay (claim 37).
+- Met "30 of 95 painted" (claim 67).
+- Precise Sesklo/Dimini ranges and the "Dimini destroyed Sesklo" story (claim 64).
+- "2500–1600 BCE" window for the arrival of Greek (claim 82).
+- NASA Aegean area (numbers table).
+- "0 tin mines" and "1 in 25 inhabited" (numbers strip).
+- Car-length tuna comparison (striking 2).
+
+### Residual risks the writer must hedge
+- **Numbers by definition:** islands, inhabited islands, coastline and "mountainous" all depend on definitions. Always say what is being counted ("counting every islet and rock").
+- **Calendar dates before c. 1500 BCE:** use "c."/"around". The Aegean chronology table follows a high-chronology handout "after Manning 2010", and Manning himself was not reachable.
+- **Franchthi obsidian:** dates are uncalibrated in Jacobsen. Keep to "about 12,000 years ago / by about 10,000 BCE".
+- **The arrival of Greek:** no consensus. Mylonas (1962) shows the Middle Helladic date was once "generally accepted"; Caskey's EH II/III date was also widely held; Renfrew's Neolithic and Palmer's c. 1600 views are minority. DNA (Clemente 2021; Lazaridis 2022) is compatible with several views. Genes ≠ language.
+- **Keros "oldest maritime sanctuary":** the 2012 paper's title is a question.
+- **"About 90% of figurines lack context":** one archaeologist's estimate (Broodbank, quoted by Gill). The Museum of Cycladic Art says "most".
+- **Bury (1929) and Vince (1930)** are public domain in the US. Check other markets.
+- **Images:** the ArchaiOptix photos of NAM 3978 and 4719 carry a museum-terms caution for commercial use. The Laurion washery photo is only 720 × 960 px.
+- **Unopened but plausible:** Plakias 130,000-year claim (contested); sails' arrival date; Sesklo/Dimini exact dates; Coleman 2000; Renfrew 1987.
+
+### Verified coordinates (WGS84, 2 dp)
+
+| Site | Lat | Lon | Check |
+|---|---|---|---|
+| Mytikas (Olympus summit) | 40.09 | 22.36 | OSM peak node |
+| Smolikas | 40.09 | 20.93 | OSM peak |
+| Kyllini | 37.94 | 22.40 | OSM peak |
+| Taygetos (Profitis Ilias) | 36.95 | 22.35 | OSM (two summit nodes 36.93–36.98) |
+| Psiloritis | 35.23 | 24.77 | OSM peak |
+| Pachnes (Lefka Ori) | 35.29 | 24.03 | OSM peak |
+| Hymettus (range) | 37.95 | 23.82 | OSM range point |
+| Athens | 37.98 | 23.73 | Wikipedia API |
+| Lavrio | 37.71 | 24.06 | OSM town |
+| Franchthi Cave | 37.42 | 23.13 | OSM site |
+| Nychia obsidian source, Melos | 36.73 | 24.44 | OSM peak (new) |
+| Phylakopi | 36.76 | 24.51 | OSM |
+| Keros (island) | 36.89 | 25.64 | OSM |
+| Dhaskalio | 36.89 | 25.60 | OSM |
+| Chalandriani (Syros) | 37.49 | 24.94 | OSM hamlet |
+| Kythnos | 37.39 | 24.43 | OSM island |
+| Kea | 37.61 | 24.33 | OSM island |
+| Akrotiri | 36.35 | 25.40 | OSM |
+| Knossos | 35.30 | 25.16 | OSM / Wikipedia |
+| Lerna (Myloi) | 37.55 | 22.72 | OSM |
+| Sesklo | 39.35 | 22.83 | OSM village (site ~1 km away) |
+| Nea Nikomedeia | 40.59 | 22.25 | OSM |
+| Sitagroi | 41.11 | 24.03 | OSM |
+| Poliochni | 39.85 | 25.34 | OSM site |
+| Pelion (range) | 39.44 | 23.05 | OSM range |
+| Milos (island) | 36.69 | 24.43 | Wikipedia API |
+| Santorini | 36.41 | 25.43 | Wikipedia API |
+| Naxos | 37.09 | 25.40 | Wikipedia API |
+| Paros | 37.07 | 25.20 | Wikipedia API |
+| Mt Athos | 40.16 | 24.33 | Wikipedia API |
+| Mt Parnassus | 38.54 | 22.62 | Wikipedia API |
+
+Distances computed from these points: Franchthi–Nychia c. 139 km; Lavrion–Adamas c. 115 km; Knossos–Thera caldera c. 124 km; Athens–Tokyo c. 9,500 km.
+
+### Safe-to-print summary (final wording)
+1. About four-fifths of Greece is mountain and hill country. (FAO)
+2. Mount Olympus is 2,918 m high. A satellite survey in 2022 found almost exactly the height a Swiss surveyor measured in 1921. (Ampatzidis et al. 2023)
+3. The next-highest peak, Smolikas in the Pindus range, is about 2,630 m. (ELSTAT/HMGS)
+4. Greece has thousands of islands: over 9,800 counting every islet and rock on the navy's charts. Fewer than 250 are inhabited. (HNHS via IHR; tourism and other counts)
+5. Islands make up about one-fifth of Greece's land. (HNHS; ELSTAT)
+6. Greece has about 13,700 km of coastline, more than the distance from Athens to Tokyo. (CIA Factbook)
+7. Today only about one-seventh of Greece is ploughland. (FAO/World Bank 2023)
+8. The climate has mild, wet winters and hot, dry summers. (Factbook)
+9. The north-western mountains get more than 1,400 mm of rain a year; the dry south-east about 400 mm. (Retalis et al. 2026)
+10. Greece is one of the most earthquake-prone regions in Europe, because Africa is sliding under the Aegean a few centimetres a year. (RGS; Factbook)
+11. In early 2025 more than 25,000 small earthquakes shook the sea between Santorini and Amorgos as magma moved underground. (Nature 2025 via GEOMAR)
+12. In summer the north wind, the meltemi (Etesian wind), can blow at gale force. (NASA; Dafka et al.)
+13. Hesiod said the safe sailing season was "fifty days after the solstice", in high summer. Spring sailing was "snatched". (WD 663–665, 684)
+14. Hesiod's father crossed the sea fleeing "wretched poverty"; Hesiod himself had only sailed from Aulis to Euboea. (WD 633–640, 650–651)
+15. A paddled Early Bronze Age longboat might manage about 40 km a day in good weather. A reed-boat experiment took 15 days to cover about 120 km. (Tartaron 2018)
+16. Plato pictured the Greeks living around the sea "like ants or frogs about a pond". He meant the whole world from Gibraltar to the Black Sea. (*Phaedo* 109a–b)
+17. Plato described Attica's hills as "the skeleton of a sick man". He set the lush "before" 9,000 years earlier, in the Atlantis story. Historians warn against reading it as a record of real deforestation. (*Critias* 111; Purcell, BMCR 1997)
+18. Herodotus: "in Hellas poverty is always endemic". (7.102)
+19. Athens imported much of its grain; a speech of the 350s BCE claims about 400,000 medimnoi a year came from the Black Sea. (Dem. 20.31–32)
+20. Greece has almost no tin; Bronze Age smiths had to import it. (Powell et al. 2022; Carter et al. 2025)
+21. More than 1,000 city-states are known from the Archaic and Classical periods (1,035 in the standard inventory). (Hansen & Nielsen 2004)
+22. Mountains divided Greece and the sea connected it. Scholars stress this "connectivity" and avoid saying geography made the city-state inevitable. (Horden & Purcell; Broodbank)
+23. By about 12,000 years ago, long before farming, obsidian from Melos was reaching Franchthi Cave, well over 100 km away by sea. (Jacobsen 1981; Laskaris et al. 2011)
+24. Before farming arrived, in the Mesolithic, Franchthi's people were landing bluefin tuna up to about 2.5 m long. Do not give a calendar date: Jacobsen's "seventh millennium B.C." is uncalibrated. (Jacobsen 1981)
+25. Farming reached Greece around 7000–6500 BCE, with sheep, goats, wheat and barley brought by newcomers from Anatolia and the Near East. (Perlès 2001; Perlès et al. 2013)
+26. Ancient DNA shows Europe's first farmers descend from people of Greece and north-western Anatolia. (Hofmanová et al. 2016)
+27. Olive trees grew wild in Greece; people tended them more and more and used them widely by the Early Bronze Age. (Margaritis 2013)
+28. Late in the 5th millennium BCE (over 6,000 years ago), villagers at Dikili Tash in northern Greece were pressing wild grapes, probably for wine. (Valamoti et al. 2007)
+29. The Aegean Bronze Age began around 3300 BCE in northern Greece and a little later in the south and the Cyclades. (Arvaniti & Maniatis 2018)
+30. Cycladic marble figures range from a few centimetres to about 1.5 m tall. (Museum of Cycladic Art)
+31. They were painted: one study found paint on more than 200 of about 450 figures, in red cinnabar, red iron oxide and blue azurite. (Hendrix 2003)
+32. Nobody knows what they were for. Most excavated ones come from graves. (Hendrix; Museum of Cycladic Art)
+33. About nine in ten known figurines have no recorded find-spot, because looters dug them up for collectors. (Broodbank, quoted by Gill; Museum of Cycladic Art)
+34. On Keros, excavators found 550 marble figurines that had been deliberately broken elsewhere and brought to the island, perhaps as offerings. (Carter et al. 2025; Cambridge 2011)
+35. Keros was used as a sanctuary from about 2750 to 2300 BCE, possibly the oldest maritime sanctuary in the world. (Renfrew, Boyd & Bronk Ramsey 2012)
+36. Next to it, the islet of Dhaskalio was terraced into a stepped pyramid with over 1,000 tonnes of marble shipped from Naxos. (Cambridge 2018; Carter et al. 2025)
+37. Early Cycladic boats were paddled longboats, shown scratched on clay "frying pans" whose use is still a mystery. (Broodbank; Syros Museum 1176A)
+38. At Lerna, the "House of the Tiles" (25 × 12 m) burned around 2200 BCE, leaving thousands of roof tiles and 143 clay seal impressions. (FHW)
+39. When Greek arrived is still debated; proposals range from the first farmers to about 1600 BCE. (Mylonas 1962; Clemente et al. 2021)
+40. DNA shows people with steppe ancestry reached northern Greece by about 2000 BCE, and Mycenaeans carried a little of it. That fits, but does not prove, a Bronze Age arrival of Greek. Genes are not languages. (Clemente 2021; Lazaridis 2022)
+41. Meanwhile: Egypt was united around 3100 BCE (Dee et al. 2013); Stonehenge's stones went up around 2500 BCE (English Heritage); the Great Pyramid was built around 2550 BCE; the Indus cities flourished c. 2600–1900 BCE (Kenoyer).
