@@ -22,7 +22,7 @@
     .wis .box.myth { display: grid; grid-template-columns: 44mm 1fr; column-gap: 4mm; row-gap: 1.6mm; align-content: start; }
     .wis .box.myth::before { grid-column: 1 / -1; }
     .wis .box.myth figure { grid-column: 1; grid-row: 2 / span 3; margin: 0; display: flex; flex-direction: column; gap: 1.4mm; }
-    .wis .box.myth figure img { width: 44mm; height: 50mm; object-fit: cover; object-position: 50% 45%; }
+    .wis .box.myth figure img { width: 44mm; height: 63mm; object-fit: cover; object-position: 50% 45%; }
     .wis .box.myth figcaption { font: 400 7pt/9.2pt var(--f-sans); color: var(--ink-soft); }
     .wis .box.myth figcaption b { color: var(--ink); }
     .wis .box.myth .claim, .wis .box.myth .truth { grid-column: 2; }
@@ -35,7 +35,7 @@
     .wis .bigq > .question h3 { font-size: 21pt; line-height: 21pt; }
     .wis .bigq > .side { font-size: 8.2pt; line-height: 11pt; gap: 1.4mm; padding-top: 2mm; }
     .wis .bigq > .side ul { gap: 1.4mm; }
-    .wis .bigq > .verdict { font-size: 8.2pt; line-height: 11pt; padding: 2.2mm 3mm; }
+    .wis .bigq > .verdict { align-self: start; font-size: 8.2pt; line-height: 11pt; padding: 2.2mm 3mm; }
     .wis .box.words blockquote { font-size: 9.8pt; line-height: 13pt; }
     .wis .box.real h3 { font-size: 16pt; line-height: 16pt; }
     .wis .box.real { font-size: 8.2pt; line-height: 11pt; }
@@ -59,7 +59,7 @@
     </div>
   </article>
 
-  <article class="card" style="grid-column: c7 / c9e; grid-row: r3 / r6e">
+  <article class="card" style="grid-column: c7 / c9e; grid-row: r3 / r6e; --img-h: 52%">
     <img data-img="c08-eurycleia-skyphos" style="--pos: 45% 55%" alt="Red-figure cup: an old woman kneels to wash the feet of a seated traveler">
     <div class="card-body">
       <h4>Eurycleia</h4>
@@ -69,7 +69,7 @@
     </div>
   </article>
 
-  <article class="card" style="grid-column: c10 / c12e; grid-row: r3 / r6e">
+  <article class="card" style="grid-column: c10 / c12e; grid-row: r3 / r6e; --img-h: 52%">
     <img data-img="c08-nausicaa-amphora" style="--pos: 30% 40%" alt="Red-figure jar: naked Odysseus holding a branch faces Athena in a helmet">
     <div class="card-body">
       <h4>Nausicaa</h4>
@@ -80,7 +80,7 @@
   </article>
 
   <!-- Row B -->
-  <article class="card" style="grid-column: c1 / c3e; grid-row: r7 / r10e; --img-h: 48%">
+  <article class="card" style="grid-column: c1 / c3e; grid-row: r7 / r10e; --img-h: 54%">
     <img data-img="c08-circe-krater" style="--pos: 22% 50%" alt="Red-figure bowl: men with animal heads stagger forward">
     <div class="card-body">
       <h4>Circe</h4>
@@ -90,7 +90,7 @@
     </div>
   </article>
 
-  <article class="card" style="grid-column: c4 / c6e; grid-row: r7 / r10e; --img-h: 48%">
+  <article class="card" style="grid-column: c4 / c6e; grid-row: r7 / r10e; --img-h: 54%">
     <img data-img="c08-helen-krater" style="--pos: 50% 40%" alt="Red-figure bowl: Helen turns toward Menelaus as he drops his sword">
     <div class="card-body">
       <h4>Helen</h4>
@@ -126,7 +126,7 @@
     <p class="truth">Homer never describes their bodies; Greek art made them bird-women, and fish tails came in the Middle Ages. Their lure is knowledge: “we know all things that come to pass upon the fruitful earth” <span class="ref">12.191</span>.</p>
   </aside>
 
-  <div class="twelve" style="grid-column: c1 / c6e; grid-row: r11 / r12e; align-self: end">
+  <div class="twelve" style="grid-column: c1 / c6e; grid-row: r11 / r12e; align-self: start">
     <h3>The twelve women</h3>
     <p>After the suitors die, Eurycleia names 12 enslaved women as disloyal, and Telemachus hangs them <span class="ref">22.421–473</span>. Margaret Atwood’s <i>The Penelopiad</i> (2005) gives them a voice. Real lives show through: wool, weaving, laundry, and a son telling his mother that “speech shall be for men” <span class="ref">1.358–359</span>. <span class="xref" data-chapter="30">Chapter 30</span></p>
   </div>
@@ -138,21 +138,21 @@
   </header>
   <p class="standfirst" style="grid-column: c20 / c24e; grid-row: r1 / r2e; align-self: end">The island of Ithaki is the obvious answer, but <b>Homer’s own description</b> does not quite fit it.</p>
 
-  <figure class="map natural" data-svg="assets/maps/ithaca.svg" style="grid-column: c13 / c18e; grid-row: r3 / r7e"></figure>
-  <p class="map-caption" style="grid-column: c13 / c18e; grid-row: r7 / r7e; align-self: end"><b>Three Ithacas.</b> A: where ancient Ithacans honored Odysseus. B, C: modern theories.</p>
+  <figure class="map natural" data-svg="assets/maps/ithaca.svg" style="grid-column: c13 / c18e; grid-row: r3 / r8e"></figure>
+  <p class="map-caption" style="grid-column: c13 / c18e; grid-row: r8 / r8e; align-self: end"><b>Three Ithacas.</b> A: where ancient Ithacans honored Odysseus. B, C: modern theories.</p>
 
-  <figure class="fig" style="grid-column: c19 / c24e; grid-row: r3 / r5e; --pos: 50% 50%">
+  <figure class="fig" style="grid-column: c19 / c24e; grid-row: r3 / r6e; --pos: 50% 50%">
     <img data-img="c08-ithaki-vathy" alt="Aerial view of a long blue bay between green hills, with a small town at its head">
     <figcaption><b>Vathy Bay, Ithaki,</b> in 2007. Homer calls Ithaca “a rugged isle”; his Greek also calls it “low-lying”.</figcaption>
   </figure>
 
-  <aside class="box words" style="grid-column: c19 / c24e; grid-row: r6 / r7e">
+  <aside class="box words" style="grid-column: c19 / c24e; grid-row: r7 / r8e">
     <blockquote>Ithaca itself lies close in to the mainland the furthest toward the gloom, but the others lie apart toward the Dawn and the sun</blockquote>
     <p class="source">Homer, <i>Odyssey</i> 9.21–27 (trans. A. T. Murray, 1919)</p>
-    <p class="note">“Toward the gloom” means west. Ithaki lies east of its big neighbor, Kefalonia.</p>
+    <p class="note">“Toward the gloom” means west, yet Ithaki lies east of Kefalonia.</p>
   </aside>
 
-  <div class="bigq" style="grid-column: c13 / c20e; grid-row: r8 / r12e; --q-top: 26mm">
+  <div class="bigq" style="grid-column: c13 / c20e; grid-row: r9 / r12e; --q-top: 24mm">
     <div class="question"><h3>Ithaki, or somewhere else?</h3></div>
     <div class="side for">
       <h4>Ithaki: the finds</h4>
@@ -171,10 +171,10 @@
     <div class="verdict">The shrine is about a thousand years later than the age of heroes: proof of a cult, not a palace.</div>
   </div>
 
-  <aside class="box real" data-label="Honest answer" style="grid-column: c21 / c24e; grid-row: r8 / r12e">
+  <aside class="box real" data-label="Honest answer" style="grid-column: c21 / c24e; grid-row: r9 / r12e">
     <h3>Was Odysseus real?</h3>
-    <p>Nobody can know; there is no direct evidence. People lived in northwest Ithaki in the 14th–13th centuries BCE, and later Greeks honored Odysseus as a hero. That proves belief, not a man.</p>
-    <p>The gods who fought over him come next. <span class="xref" data-chapter="9">Chapter 9</span></p>
+    <p>Nobody can know; there is no direct evidence. People lived in northwest Ithaki in the 14th–13th centuries BCE, and the Iliad gives Odysseus 12 ships <span class="ref">Il. 2.637</span>. Later Greeks honored him as a hero. That proves belief, not a man.</p>
+    <p style="margin-top: auto">The gods who fought over him come next. <span class="xref" data-chapter="9">Chapter 9</span></p>
   </aside>
 
 </section>
