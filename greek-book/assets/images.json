@@ -3268,6 +3268,197 @@
       4000
     ]
   },
+  "c19s1-didyma-temple": {
+    "file": "assets/img/c19s1-didyma-temple.jpg",
+    "title": "Temple of Apollo at Didyma, near Miletus",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo,_Didyma_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Temple_of_Apollo%2C_Didyma_01.jpg/3840px-Temple_of_Apollo%2C_Didyma_01.jpg",
+    "width": 2600,
+    "height": 1828,
+    "note": "",
+    "ref": "File:Temple of Apollo, Didyma 01.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      4296,
+      3021
+    ]
+  },
+  "c19s1-miletus-theater": {
+    "file": "assets/img/c19s1-miletus-theater.jpg",
+    "title": "The theater of Miletus, western Turkey",
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Miletus_-_Ancient_Greek_theatre_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Miletus_-_Ancient_Greek_theatre_01.jpg/3840px-Miletus_-_Ancient_Greek_theatre_01.jpg",
+    "width": 2600,
+    "height": 798,
+    "note": "",
+    "ref": "File:Miletus - Ancient Greek theatre 01.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      4983,
+      1530
+    ]
+  },
+  "c19s2-empedocles-1580": {
+    "file": "assets/img/c19s2-empedocles-1580.jpg",
+    "title": "Empedocles, imaginary portrait, line engraving, 1580 (Wellcome Collection V0001766)",
+    "author": "Unknown",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Empedocles._Line_engraving,_1580._Wellcome_V0001766.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Empedocles._Line_engraving%2C_1580._Wellcome_V0001766.jpg/1920px-Empedocles._Line_engraving%2C_1580._Wellcome_V0001766.jpg",
+    "width": 1868,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Empedocles. Line engraving, 1580. Wellcome V0001766.jpg",
+    "credit": "https://wellcomeimages.org/indexplus/obf_images/2c/0d/dba621e5038de1fc2b236644ade5.jpg Gallery: https://wellcomeimages.org/indexplus/image/V0001766.html Wellcome Collection gallery (2018-03-29): http…",
+    "sourceSize": [
+      2299,
+      3201
+    ]
+  },
+  "c19s2-fossil-fish-bolca": {
+    "file": "assets/img/c19s2-fossil-fish-bolca.jpg",
+    "title": "Fossil fish (Mene rhombea), Middle Eocene, Monte Bolca, Italy; Houston Museum of Natural Science",
+    "author": "Daderot",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Mene_rhombea,_Middle_Eocene,_Monte_Bolca,_Verona,_Italy_-_Houston_Museum_of_Natural_Science_-_DSC01966.JPG",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mene_rhombea%2C_Middle_Eocene%2C_Monte_Bolca%2C_Verona%2C_Italy_-_Houston_Museum_of_Natural_Science_-_DSC01966.JPG",
+    "width": 2600,
+    "height": 2496,
+    "note": "",
+    "ref": "File:Mene rhombea, Middle Eocene, Monte Bolca, Verona, Italy - Houston Museum of Natural Science - DSC01966.JPG",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0.03,
+      1,
+      0.72
+    ],
+    "sourceSize": [
+      3240,
+      4320
+    ]
+  },
+  "c19s2-gaffurio-1492": {
+    "file": "assets/img/c19s2-gaffurio-1492.jpg",
+    "title": "Pythagoras with bells, glasses, monochord and pipes; woodcut from Gaffurio, Theorica musicae, 1492",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Gaffurio_Pythagoras.png",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Gaffurio_Pythagoras.png",
+    "width": 2000,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Gaffurio Pythagoras.png",
+    "credit": "This file comes from Gallica Digital Library and is available under the digital ID bpt6k58171q.f36",
+    "sourceSize": [
+      2000,
+      2600
+    ]
+  },
+  "c19s2-porta-rosa-elea": {
+    "file": "assets/img/c19s2-porta-rosa-elea.jpg",
+    "title": "Porta Rosa, Elea (Velia), 4th century BCE",
+    "author": "Ol le",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Velia_-_Porta_Rosa.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Velia_-_Porta_Rosa.jpg/1920px-Velia_-_Porta_Rosa.jpg",
+    "width": 1460,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Velia - Porta Rosa.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2336,
+      4160
+    ]
+  },
+  "c19s2-raphael-heraclitus": {
+    "file": "assets/img/c19s2-raphael-heraclitus.jpg",
+    "title": "'Heraclitus' (modelled on Michelangelo), detail of Raphael's School of Athens, 1510–11, Vatican",
+    "author": "Raffael (1483–1520)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Heraclitus_in_the_form_of_Michelangelo,_detail_from_Raphael%27s_The_School_of_Athens_(1510%E2%80%931511),_fresco_in_the_Stanza_della_Segnatura,_Vatican.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Heraclitus_in_the_form_of_Michelangelo%2C_detail_from_Raphael%27s_The_School_of_Athens_%281510%E2%80%931511%29%2C_fresco_in_the_Stanza_della_Segnatura%2C_Vatican.jpg",
+    "width": 1460,
+    "height": 1776,
+    "note": "",
+    "ref": "File:Heraclitus in the form of Michelangelo, detail from Raphael's The School of Athens (1510–1511), fresco in the Stanza della Segnatura, Vatican.jpg",
+    "credit": "https://www.museivaticani.va/content/museivaticani/de/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html",
+    "sourceSize": [
+      1460,
+      1776
+    ]
+  },
+  "c19s2-ybc7289": {
+    "file": "assets/img/c19s2-ybc7289.jpg",
+    "title": "Old Babylonian school tablet YBC 7289 (YPM BC 021354), obverse, c. 1800 BCE, Yale",
+    "author": "Urcia, A., Yale Peabody Museum of Natural History, http://peabody.yale.edu, http://hdl.handle.net/10079/8931zqj derivative work, user:Theodor Langhorne Franklin",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:YBC-7289-OBV-REV.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/YBC-7289-OBV-REV.jpg",
+    "width": 1152,
+    "height": 1119,
+    "note": "",
+    "ref": "File:YBC-7289-OBV-REV.jpg",
+    "credit": "File:YBC-7289-OBV.jpg, File:YBC-7289-REV.jpg",
+    "crop": [
+      0.33,
+      0.035,
+      0.6,
+      0.42
+    ],
+    "sourceSize": [
+      1920,
+      2665
+    ]
+  },
+  "c19s2-zeno-escorial": {
+    "file": "assets/img/c19s2-zeno-escorial.jpg",
+    "title": "Zeno of Elea shows youths the doors of Truth and Falsehood, fresco, Escorial, 1588–95",
+    "author": "Pellegrini Tiballdi",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Zeno_of_Elea_Tibaldi_or_Carducci_Escorial.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Zeno_of_Elea_Tibaldi_or_Carducci_Escorial.jpg",
+    "width": 1104,
+    "height": 750,
+    "note": "",
+    "ref": "File:Zeno of Elea Tibaldi or Carducci Escorial.jpg",
+    "credit": "http://web.madritel.es/personales2/jcdc/presocraticos/pinac06_zenon.htm",
+    "crop": [
+      0.52,
+      0,
+      0.48,
+      1
+    ],
+    "sourceSize": [
+      2300,
+      750
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",

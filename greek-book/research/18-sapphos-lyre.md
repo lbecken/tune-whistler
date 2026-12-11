@@ -382,55 +382,57 @@ Sources for heights and museum numbers: the University of Cambridge Museum of Cl
 
 ## 2. NUMBERS TABLE
 
-| Number | What | Source (claim) | Confidence |
-|---|---|---|---|
-| 7 | strings on the classic lyre (Hermes' invention) | h.Herm., Evelyn-White 1914 (claim 6) | high |
-| 6 April 648 BCE (−647 Apr 06) | total solar eclipse; greatest eclipse 13:53:47 TD, duration 5 m 02 s | NASA catalogue (claim 17) | high (astronomy); link to poem medium |
-| 35 | lines in the Cologne Epode (P. Köln inv. 7511, 21 × 10 cm) | Marcovich / ZPE 14 (1974) (claim 22) | high |
-| 612–609 BCE | 42nd Olympiad, Suda's floruit for Sappho | Suda σ 107 (claim 26) | high (as stated) |
-| 9 | books of Sappho in the Alexandrian edition | Suda; Companion p. 1 (claims 2, 26) | high |
-| 10,000+ | lines of Sappho in antiquity ("probably") | Companion p. 1 (claim 2) | medium |
-| ~650 | lines surviving (brief's figure) | — | UNVERIFIED |
-| 28 | lines of fr. 1, the only poem complete from antiquity | Dionysius *De comp.* 23 (claim 34) | high |
-| 1898 | first Sappho papyrus from Oxyrhynchus published (P. Oxy. I 7) | Grenfell & Hunt (claim 52) | high |
-| 2004 | Tithonus poem published (Gronewald & Daniel, ZPE 147) | claim 54 | high |
-| 2014 | Brothers Poem announced (January) | claim 56 | high |
-| £12,000,000 | Christie's private-sale valuation of the "Sappho papyrus" offered 2013/2015 | Sampson BASP 2020 (claim 59) | high |
-| 2021 | Brill retracts the chapter on the Green Collection fragments | Nongbri (claim 61) | medium-high |
-| 9 | "the tenth Muse" epigram number: AP 9.506 | Paton 1917 (claim 45) | high |
-| 45 | Pindar's surviving victory odes (14 + 12 + 11 + 8) | Sandys 1915 (claim 77) | high |
-| 1896 / 1897 | Bacchylides papyrus to BM / Kenyon's edition | Jebb 1905 (claim 80) | high |
-| ~200 | fragments of the Bacchylides papyrus on arrival | Jebb (claim 80) | high |
-| c. 640 BCE / 0.65 m | Lady of Auxerre | MCA (claim 83) | high/medium |
-| 1.75 m | Nikandre's kore | MCA (84) | high |
-| 194.6 cm | New York Kouros, ca. 590–580 | Met API (85) | high |
-| 2.17 m | Kleobis (Delphi), c. 580 | MCA (86) | high |
-| 3.05 m | Sounion kouros, c. 600 | MCA (87) | high |
-| 4.80 m | Samos kouros (Isches), c. 570 | MCA (88) | high |
-| 1972 | Phrasikleia found at Merenda | AWM (90) | high |
-| 1.76 m | Phrasikleia kore | AWM (90) | high |
-| ~1.94 m | Kroisos, c. 530 | Smarthistory (91) | medium |
-| 1.18 m | Peplos Kore, c. 530 | MCA (92) | high |
-| 2.51 m | Antenor's kore (with base?) | MCA (93) | high (as recorded) |
-| ~1.95 m | Aristodikos, c. 510–500 | search (94) | medium |
-| 0.86 m | Kritios Boy, c. 485–480 | MCA (96) | high |
-| 21¼ | parts of the body in the Egyptian method (Diodorus) | Diod. 1.98 (98) | high |
-| 3 | firing stages (oxidising–reducing–oxidising) | Solard 2023 (107) | high |
-| c. 700 / c. 620 / c. 525 BCE | black-figure in Corinth / in Athens / red-figure invented | Getty (106, 113) | high |
-| 270 / 131 | figures / inscriptions on the François Vase (brief: 121) | Amadori thesis (109) | medium (counts vary) |
-| 638 | pieces after the 1900 smashing | Amadori (109) | high |
-| 66 cm | François Vase height | Commons title (109) | medium |
-| 61.1 cm | Exekias Achilles & Ajax amphora | Vatican (110) | high |
-| 1834 | Exekias amphora given to Gregory XVI | Vatican (110) | high |
-| 120,000+ | records in the Beazley Archive Pottery Database (2020) | Oxford news (117) | high |
-| 1828 | Vulci tombs discovered on the Bonaparte estate | Mazet 2023 (118) | high |
-| 220+ | vases from the Cuccumella mound at Vulci | Mazet (118) | high |
+| Number | What | Source (claim) | Confidence | Verifier |
+|---|---|---|---|---|
+| 7 | strings on the classic lyre (Hermes' invention) | h.Herm., Evelyn-White 1914 (claim 6) | high | [OK] h.Herm. 51, scan p. 366–367 |
+| 6 April 648 BCE (−647 Apr 06) | total solar eclipse; greatest eclipse 13:53:47 TD, duration 5 m 02 s | NASA catalogue (claim 17) | high (astronomy); link to poem medium | [OK] astronomy re-opened (NASA −0647); [HEDGE] link to fr. 122 is an inference: "probably" |
+| 35 | lines in the Cologne Epode (P. Köln inv. 7511, 21 × 10 cm) | Marcovich / ZPE 14 (1974) (claim 22) | high | [OK] — print only "a long new poem was published in 1974" (brief); no line count needed |
+| 612–609 BCE | 42nd Olympiad, Suda's floruit for Sappho | Suda σ 107 (claim 26) | high (as stated) | [OK] as the Suda's date; print "about 600 BCE" |
+| 9 | books of Sappho in the Alexandrian edition | Suda; Companion p. 1 (claims 2, 26) | high | [HEDGE] Rayor & Lardinois p. 7: "about nine… may be slightly less (eight or seven)". Print "about nine books" |
+| 10,000+ | lines of Sappho in antiquity ("probably") | Companion p. 1 (claim 2) | medium | [OK] Rayor & Lardinois p. 7 "roughly 10,000 lines" — print "about 10,000" |
+| ~650 | lines surviving (brief's figure) | Rayor & Lardinois 2014 p. 7 | ~~UNVERIFIED~~ | [FIXED] now sourced: "only 650 survive" (Rayor & Lardinois, CUP 2014, Intro p. 7). Print "about 650 lines" |
+| 28 | lines of fr. 1, the only poem complete from antiquity | Dionysius *De comp.* 23 (claim 34) | high | [HEDGE] 28 lines / 7 stanzas OK; Rayor & Lardinois p. 7 "only one complete song (fr. 1)"; the Tithonus poem is nearly complete from papyri: say "the only poem preserved whole by an ancient writer" (claim 35) |
+| 1898 | first Sappho papyrus from Oxyrhynchus published (P. Oxy. I 7) | Grenfell & Hunt (claim 52) | high | [OK] scan title page 1898 |
+| 2004 | Tithonus poem published (Gronewald & Daniel, ZPE 147) | claim 54 | high | [OK] |
+| 2014 | Brothers Poem announced (January) | claim 56 | high | [OK] |
+| £12,000,000 | Christie's private-sale valuation of the "Sappho papyrus" offered 2013/2015 | Sampson BASP 2020 (claim 59) | ~~high~~ medium | [FIXED] not a valuation: an asking price reported by prospective buyers; do not print the figure as a valuation. Safe: "offered for sale for millions of pounds" or omit |
+| 2021 | Brill retracts the chapter on the Green Collection fragments | Nongbri (claim 61) | ~~medium-high~~ high | [OK] Crossref retraction notice DOI 10.1163/9789004314832_retr, 1 March 2021 |
+| 9 | "the tenth Muse" epigram number: AP 9.506 | Paton ~~1917~~ 1915 (claim 45) | high | [FIXED] Paton vol. III first printed 1915 (scan); epigram "attributed to Plato" — say "said to be by Plato" |
+| 45 | Pindar's surviving victory odes (14 + 12 + 11 + 8) | Sandys 1915 (claim 77) | high | [OK] |
+| 1896 / 1897 | Bacchylides papyrus to BM / Kenyon's edition | Jebb 1905 (claim 80) | high | [OK] |
+| ~200 | fragments of the Bacchylides papyrus on arrival | Jebb (claim 80) | high | [OK] |
+| c. 640 BCE / 0.65 m | Lady of Auxerre | MCA (claim 83) | high/medium | [HEDGE] Louvre/Commons 640–630; height given as 0.65 or 0.75 m (with base): print "about 65 cm" |
+| ~~1.75 m~~ about 1.8 m | Nikandre's kore | MCA 1.75; Perseus 1.90 (84) | ~~high~~ medium | [FIXED] sources differ (MCA 1.75 m, 650–625; Perseus 1.90 m, 640–630): print "nearly life-size" or "about 1.8 m" |
+| 194.6 cm | New York Kouros, ca. 590–580 | Met API (85) | high | [OK] Met API re-opened |
+| 2.17 m | Kleobis (Delphi), c. 580 | MCA (86) | high | [HEDGE] heights 1.97–2.18 m in different sources (with/without plinth); print "over 2 m"; identification as Dioskouroi argued by some |
+| 3.05 m | Sounion kouros, c. 600 | MCA (87) | high | [OK] MCA; print "about 3 m" |
+| 4.80 m | Samos kouros (Isches), c. 570 | MCA (88) | high | [OK] MCA; print "nearly 5 m" |
+| 1972 | Phrasikleia found at Merenda | AWM (90) | high | [OK] |
+| 1.76 m | Phrasikleia kore | AWM (90) | high | [OK] (with plinth ~1.86 m in some sources; print 1.76 m or "life-size") |
+| ~1.94 m | Kroisos, ~~c. 530~~ 530–520 | ~~Smarthistory~~ Perseus (91) | ~~medium~~ high | [FIXED] Perseus: 1.94 m, 530–520 BCE |
+| 1.18 m | Peplos Kore, c. 530 | MCA (92) | high | [OK] (Perseus 1.20 m with plinth: print "about 1.2 m") |
+| ~~2.51 m~~ over 2 m | Antenor's kore ~~(with base?)~~ | Perseus (93) | high | [FIXED] Perseus 2.01 m without plinth, 2.155 m with plinth; MCA 2.51 m apparently includes the base. Print "over 2 m" |
+| ~1.95 m | Aristodikos, ~~c. 510–500~~ 500–490 | Perseus (94) | ~~medium~~ high | [FIXED] Perseus: 1.95 m, 500–490 BCE |
+| ~~0.86 m~~ 1.17 m | Kritios Boy, c. 485–480 (date debated) | ~~MCA~~ Perseus (96) | ~~high~~ medium | [FIXED] Perseus 1.167 m (1.24 m as restored); MCA 0.86 m is wrong |
+| 21¼ | parts of the body in the Egyptian method (Diodorus) | Diod. 1.98 (98) | high | [OK] as Diodorus says; [HEDGE] Diodorus' claim, not modern fact (claim 98) |
+| 3 | firing stages (oxidising–reducing–oxidising) | Solard 2023 (107) | high | [OK] (stage temperatures per 3d below) |
+| c. 700 / c. 620 / c. 525 BCE | black-figure in Corinth / in Athens / red-figure invented | Getty (106, 113) | high | [OK] Getty; NAM gives 530/520 for red-figure: print "about 525 BCE" |
+| 270 / 131 | figures / inscriptions on the François Vase (brief: 121) | Amadori thesis citing Torelli 2007 (109) | medium (counts vary) | [HEDGE] print "more than 200 figures and over 100 inscriptions" |
+| 638 | pieces after the 1900 smashing | Amadori (109) | high | [OK] |
+| 66 cm | François Vase height | Commons title (109) | medium | [HEDGE] only from Commons metadata; print "about two-thirds of a metre" or omit |
+| 61.1 cm | Exekias Achilles & Ajax amphora | Vatican (110) | high | [OK] Vatican page re-opened |
+| 1834 | Exekias amphora given to Gregory XVI | Vatican (110) | high | [OK] (Candelori collection, 1834) |
+| 120,000+ | records in the Beazley Archive Pottery Database (2020) | Oxford news (117) | high | [OK] as of 2020; print "more than 100,000" |
+| 1828 | Vulci tombs discovered on the Bonaparte estate | Mazet 2023 (118) | high | [HEDGE] Mazet (OpenEdition) blocked this session; 1828 matches standard accounts; print "in the 1820s" |
+| 220+ | vases from the Cuccumella mound at Vulci | Mazet (118) | high | [CUT] source unreachable this session; not needed |
 
 ---
 
 ## 3. MAP AND DIAGRAM DATA
 
 ### 3a. Map: Pleiades coordinates (reprPoint, opened as JSON this session; lat, lon to 2 decimals)
+
+**Verifier [OK] (all 18 rows):** every Pleiades JSON record re-opened this session; IDs and reprPoint coordinates match to 2 decimals. Pleiades titles: "Myrrinous" (book: Merenda/Myrrhinous) and "Anaphlystos" (book: Anavyssos). Book form for Delphi row: "Cleobis and Biton" (WRITING.md familiar-English rule). Optional extra points stay UNVERIFIED (not opened).
 
 | Place (book form) | Pleiades ID | Lat | Lon | Why on the map |
 |---|---|---|---|---|
@@ -444,7 +446,7 @@ Sources for heights and museum numbers: the University of Cambridge Museum of Cl
 | Thebes | 541138 | 38.32 | 23.32 | Pindar |
 | Athens | 579885 | 37.97 | 23.72 | vases, Acropolis korai |
 | Corinth | 570182 | 37.91 | 22.88 | black-figure invented |
-| Delphi | 540726 | 38.48 | 22.50 | Kleobis and Biton |
+| Delphi | 540726 | 38.48 | 22.50 | Cleobis and Biton |
 | Samos (town) | 599925 | 37.69 | 26.94 | Anacreon, Polycrates, giant kouros |
 | Samos (island) | 599926 | 37.73 | 26.84 | |
 | Sounion (cape) | 580108 | 37.65 | 24.03 | Sounion kouros |
@@ -457,7 +459,8 @@ Optional extra points without opened Pleiades IDs: Teos (Anacreon), Ceos (Simoni
 
 ### 3b. Lyre diagram (Greek part names)
 
-Label (from LSJ entries opened via Logeion and h.Herm.; claims 6–9): **chelys** (χέλυς, "tortoise", the shell sound-box); **pecheis** (πήχεις, the two arms); **zygon** (ζυγόν, the crossbar/yoke); **kollopes** (κόλλοπες, pegs or leather collars for tuning on the crossbar); **chordai** (χορδαί, 7 gut strings); **magas** (μαγάς, bridge); **plektron** (πλῆκτρον, plectrum, tied on a cord); skin (oxhide) stretched over the shell (h.Herm.). Elgin lyre (BM 1816,0610.501): wooden, with a ceramic copy of a tortoise-shell sound-box; restored. — confidence per claims 6–13; "magas" and "kollopes" glosses medium.
+Label (from LSJ entries opened via Logeion and h.Herm.; claims 6–9): **chelys** (χέλυς, "tortoise", the shell sound-box); **pecheis** (πήχεις, the two arms); **zygon** (ζυγόν, the crossbar/yoke); **kollopes** (κόλλοπες, pegs or leather collars for tuning on the crossbar); **chordai** (χορδαί, 7 gut strings); **magas** (μαγάς, bridge); **plektron** (πλῆκτρον, plectrum, tied on a cord); skin (oxhide) stretched over the shell (h.Herm. 49: "he stretched ox hide all over it"). Elgin lyre (BM 1816,0610.501): wooden, with a ceramic copy of a tortoise-shell sound-box; restored. — confidence per claims 6–13; "magas" and "kollopes" glosses medium.
+- **Verifier [OK] / [HEDGE]:** chelys, pecheis, zygon, chordai, plektron: [OK] (LSJ via Logeion; h.Herm. 47–51, Evelyn-White: 'tortoise', 'horns', 'bridge' [= crossbar], 'seven strings of sheep-gut'). kollopes and magas: [HEDGE] LSJ gives kollops as tuning peg/collar and magas as bridge, but their exact shape on an Archaic lyre is uncertain; label "tuning pegs" and "bridge" in English with the Greek in small type. Elgin lyre: BM page blocked (403); say "a wooden lyre from Athens, restored" without detail on surviving shell.
 
 ### 3c. Sapphic stanza (scansion diagram)
 
@@ -469,36 +472,41 @@ Line 2:  – ∪ – × – ∪ ∪ – ∪ – ×
 Line 3:  – ∪ – × – ∪ ∪ – ∪ – ×
 Line 4:  – ∪ ∪ – ×            (the short "adonic")
 ```
-Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δι-τα → – ∪ – ∪ – ∪ ∪ – ∪ – × (syllables: ποι long; κι short; λό long by position before θρ; θρο short = the free 4th position, filled short here; ᾱ- of ἀθανάτ᾽ long (epic lengthening, as in ᾱθάνατος); θα, να short; τ᾽Ἀ long by position before φρ; φρό short; δῑ long; τα free). This agrees with claim 67. My own analysis — medium; **verifier: confirm against a metrical commentary.** English model: Swinburne, *Sapphics* ("All the night sleep came not upon my eyelids"), quoted in Wharton (claim 68).
+Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δι-τα → – ∪ – ∪ – ∪ ∪ – ∪ – × (syllables: ποι long; κι short; λό long by position before θρ; θρο short = the free 4th position, filled short here; ᾱ- of ἀθανάτ᾽ long (epic lengthening, as in ᾱθάνατος); θα, να short; τ᾽Ἀ long by position before φρ; φρό short; δῑ long; τα free). This agrees with claim 67. My own analysis — medium; **verifier: confirm against a metrical commentary.**
+**Verifier [HEDGE]:** the 3 + 1 layout (three 11-syllable lines and a short 5-syllable 4th line, the adonic) is [OK] — corrected in the text and claim 66 from "fifth line". The pattern – ∪ – × – ∪ ∪ – ∪ – × matches the standard Sapphic hendecasyllable in Rayor & Lardinois and Wharton; no metrical commentary page with fr. 1.1 scanned syllable by syllable was opened, so the worked example stays medium: the diagram may show the pattern, but leave the Greek syllable breakdown out of the printed panel or have it checked. Wharton prints Swinburne's "Sapphics" [OK]. English model: Swinburne, *Sapphics* ("All the night sleep came not upon my eyelids"), quoted in Wharton (claim 68).
 
 ### 3d. Black-figure and red-figure process (6 panels)
 
 1. Throw the pot on the wheel; let it dry to leather-hard (Getty).
 2a. Black-figure: paint the figures in gloss slip; incise details with a point; add red/white (Getty).
 2b. Red-figure: outline the figures, paint the background with gloss, draw details with fine lines and diluted gloss (Getty).
+**Verifier [OK] with one fix (claim 107):** panels 1, 2a, 2b per Getty [OK]; incision before firing [OK]. Solard et al. 2023 (opened): stage 1 oxidising up to about 850–900 °C; the reducing stage happens **as the temperature falls** (not at a higher 900–950 °C peak; any such figure removed); stage 3 reoxidising. Keep the panels below as worded.
+
 3. Firing stage 1 — oxidising (vents open), up to c. 850–900 °C: all red (Solard 2023).
-4. Stage 2 — reducing (smoke, vents closed): all black; the slip seals (Solard).
+4. Stage 2 — reducing (smoke, vents closed; temperature now falling): all black; the slip seals (Solard).
 5. Stage 3 — reoxidising as the kiln cools: the body turns red again; the sealed slip stays black (Solard).
 
 ### 3e. Ruler timeline (heights to scale, a 1.70 m teenager for comparison)
 
+**Verifier [FIXED]:** heights and dates corrected from Perseus/MCA/Met re-opened this session (old values struck through). Euthydikos row removed: 1.24 m was wrong (Acr. 686 upper part is 0.589 m) and a fragment misleads on a height chart.
+
 | Date (BCE) | Statue | Height (m) |
 |---|---|---|
 | c. 640 | Lady of Auxerre | 0.65 |
-| c. 650–625 | Nikandre | 1.75 |
+| c. 650–625 | Nikandre | ~~1.75~~ about 1.8 (MCA 1.75, Perseus 1.90) |
 | c. 600 | Sounion kouros | 3.05 |
 | c. 600 | Dipylon head (head only) | 0.44 |
 | 590–580 | New York Kouros | 1.95 |
-| c. 580 | Kleobis | 2.17 |
+| c. 580 | Cleobis (Kleobis) | 2.17 (MCA; print "over 2") |
 | c. 570 | Samos kouros (Isches) | 4.80 |
 | 560–550 | Volomandra kouros | 1.79 |
 | c. 550–540 | Phrasikleia | 1.76 |
-| c. 530 | Kroisos | c. 1.94 |
+| ~~c. 530~~ 530–520 | Kroisos | 1.94 |
 | c. 530 | Peplos Kore | 1.18 |
-| c. 530–520 | Antenor kore | 2.51 (with base) |
-| c. 510–500 | Aristodikos | c. 1.95 |
-| c. 490–480 | Euthydikos kore (upper part) | 1.24 |
-| c. 485–480 | Kritios Boy | 0.86 |
+| c. 530–520 | Antenor kore | ~~2.51 (with base)~~ 2.01 (2.15 with plinth; Perseus) |
+| ~~c. 510–500~~ c. 500–490 | Aristodikos | 1.95 |
+| ~~c. 490–480~~ | ~~Euthydikos kore (upper part)~~ | ~~1.24~~ [CUT] |
+| c. 485–480 (debated) | Kritios Boy | ~~0.86~~ 1.17 (Perseus) |
 
 ### 3f. Vase shapes chart: see claim 119 (Met CC0 examples). Add **kalathos** (Munich 2416) and **volute krater** (François Vase).
 

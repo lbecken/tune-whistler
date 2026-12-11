@@ -1,0 +1,174 @@
+{
+ "title": "Where the first thinkers lived",
+ "description": "The Greek world from Sicily to the coast of Ionia, with the home cities of the first scientists and philosophers: Miletus (Thales, Anaximander, Anaximenes), Colophon (Xenophanes), Ephesus (Heraclitus), Samos, Croton and Metapontum (Pythagoras), Elea (Parmenides, Zeno) and Akragas (Empedocles). Athens is shown for comparison. Coordinates from the Pleiades gazetteer as verified in the Chapter 19 dossier (Athens: Pleiades 579885, verified in the Chapter 6 dossier).",
+ "size": [
+  190,
+  81
+ ],
+ "bbox": [
+  12.5,
+  36.3,
+  29.3,
+  40.9
+ ],
+ "fit": "contain",
+ "accent": "#B9502B",
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "Where the First Thinkers Lived",
+  "subtitle": "the 500s and 400s BCE",
+  "position": [
+   38,
+   58
+  ],
+  "size": 13
+ },
+ "legend": {
+  "position": [
+   92,
+   3
+  ],
+  "title": null,
+  "width": 46,
+  "size": 7,
+  "noteSize": 7,
+  "items": [
+   {
+    "symbol": "star",
+    "text": "Miletus: the first three"
+   },
+   {
+    "symbol": "dot",
+    "text": "Home of a later thinker"
+   },
+   {
+    "symbol": "smalldot",
+    "text": "Athens, for comparison"
+   }
+  ],
+  "note": "Modern coastline."
+ },
+ "scalebar": {
+  "position": [
+   4,
+   64
+  ],
+  "miles": true
+ },
+ "labels": [
+  {
+   "text": "IONIA",
+   "kind": "region",
+   "lon": 28.4,
+   "lat": 38.75
+  },
+  {
+   "text": "SICILY",
+   "kind": "region",
+   "lon": 14.2,
+   "lat": 37.55
+  },
+  {
+   "text": "ITALY",
+   "kind": "region",
+   "lon": 16.4,
+   "lat": 40.75
+  },
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 25.0,
+   "lat": 39.3
+  },
+  {
+   "text": "IONIAN SEA",
+   "kind": "sea",
+   "lon": 18.7,
+   "lat": 38.45
+  },
+  {
+   "text": "Miletus",
+   "kind": "capital",
+   "lon": 27.28,
+   "lat": 37.53,
+   "weight": 700,
+   "size": 8.4,
+   "sub": "Thales, Anaximander,\nAnaximenes",
+   "subSize": 7.2,
+   "pos": "S"
+  },
+  {
+   "text": "Ephesus",
+   "kind": "city",
+   "lon": 27.34,
+   "lat": 37.94,
+   "sub": "Heraclitus",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Colophon",
+   "kind": "city",
+   "lon": 27.15,
+   "lat": 38.11,
+   "sub": "Xenophanes",
+   "subSize": 7,
+   "pos": "N"
+  },
+  {
+   "text": "Samos",
+   "kind": "city",
+   "lon": 26.94,
+   "lat": 37.69,
+   "sub": "Pythagoras, born",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "text": "Croton",
+   "kind": "city",
+   "lon": 17.13,
+   "lat": 39.08,
+   "sub": "Pythagoras, c. 530",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Metapontum",
+   "kind": "city",
+   "lon": 16.82,
+   "lat": 40.38,
+   "sub": "Pythagoras dies",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Elea",
+   "kind": "city",
+   "lon": 15.16,
+   "lat": 40.16,
+   "sub": "Parmenides, Zeno",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "text": "Akragas",
+   "kind": "city",
+   "lon": 13.59,
+   "lat": 37.29,
+   "sub": "Empedocles",
+   "subSize": 7,
+   "pos": "S"
+  },
+  {
+   "text": "Athens",
+   "kind": "town",
+   "size": 7.2,
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "W"
+  }
+ ]
+}
