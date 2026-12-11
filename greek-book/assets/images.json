@@ -1,0 +1,167 @@
+{
+  "demo-sirens-draper": {
+    "file": "assets/img/demo-sirens-draper.jpg",
+    "title": "Ulysses and the Sirens, by Herbert James Draper (1909)",
+    "author": "Herbert James Draper",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Draper-Ulysses_and_Sirens.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 2074,
+    "height": 1704
+  },
+  "demo-bocklin-polyphemus": {
+    "file": "assets/img/demo-bocklin-polyphemus.jpg",
+    "title": "Odysseus and Polyphemus, by Arnold Böcklin (1896)",
+    "author": "Arnold Böcklin",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:B%C3%B6cklin_-_Odysseus_und_Polyphem_(Odysseus_and_Polyphemus),_1896,_lot.8.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 2880,
+    "height": 1247
+  },
+  "demo-polyphemus-amphora": {
+    "file": "assets/img/demo-polyphemus-amphora.jpg",
+    "title": "The blinding of Polyphemus on the Eleusis Amphora, c. 670 BCE",
+    "author": "Davide Mauro",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Polyphemus_amphora_(detail).jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1280,
+    "height": 1769
+  },
+  "demo-homer-bust": {
+    "file": "assets/img/demo-homer-bust.jpg",
+    "title": "Portrait bust of Homer, Roman copy of a Hellenistic original, British Museum",
+    "author": "Unknown Roman sculptor; photograph by Marie-Lan Nguyen (Jastrow)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Homer_British_Museum.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 635,
+    "height": 800
+  },
+  "demo-agamemnon-mask": {
+    "file": "assets/img/demo-agamemnon-mask.jpg",
+    "title": "The so-called Mask of Agamemnon, gold, c. 1550 BCE, National Archaeological Museum, Athens",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Agamemnon_mask_NAMA_Athens_Greece.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 3000,
+    "height": 3000
+  },
+  "demo-schliemann": {
+    "file": "assets/img/demo-schliemann.jpg",
+    "title": "Heinrich Schliemann, photograph, c. 1880s",
+    "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Heinrich_Schliemann,_half-length_portrait,_facing_front_LCCN96516246.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 3226,
+    "height": 4096
+  },
+  "demo-mycenae-a": {
+    "file": "assets/img/demo-mycenae-a.jpg",
+    "title": "Mycenae, Greece",
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mykene_BW_2017-10-10_13-17-14.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 3840,
+    "height": 2386
+  },
+  "demo-mycenae-b": {
+    "file": "assets/img/demo-mycenae-b.jpg",
+    "title": "Mycenae, Greece",
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mykene_BW_2017-10-10_13-19-22.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 3840,
+    "height": 2553
+  },
+  "demo-zeus": {
+    "file": "assets/img/demo-zeus.jpg",
+    "title": "Zeus (the 'Jupiter of Smyrna'), marble, 2nd century CE, Louvre",
+    "author": "Marie-Lan Nguyen",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Jupiter_Smyrna_Louvre_Ma13.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1800,
+    "height": 3750
+  },
+  "demo-hera": {
+    "file": "assets/img/demo-hera.jpg",
+    "title": "Hera (the 'Hera Campana'), Roman marble, Louvre",
+    "author": "Marie-Lan Nguyen",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hera_Campana_Louvre_Ma2283.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1947,
+    "height": 3551
+  },
+  "demo-poseidon": {
+    "file": "assets/img/demo-poseidon.jpg",
+    "title": "Poseidon of Melos, marble, 125–100 BCE, National Archaeological Museum, Athens",
+    "author": "George E. Koronaios",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Marble_statue_of_Poseidon_from_Melos._125-100_B.C.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1733,
+    "height": 2600
+  },
+  "demo-athena": {
+    "file": "assets/img/demo-athena.jpg",
+    "title": "Athena Giustiniani, Roman copy of a Greek original, Vatican Museums",
+    "author": "Daderot",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Athena_Giustiniani_-_Braccio_Nuovo,_Museo_Chiaramonti_-_Vatican_Museums_-_DSC00910.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1635,
+    "height": 2600
+  },
+  "demo-apollo": {
+    "file": "assets/img/demo-apollo.jpg",
+    "title": "Apollo Belvedere, Roman marble, Vatican Museums",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apollo_del_Belvedere.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1602,
+    "height": 2600
+  },
+  "demo-hermes": {
+    "file": "assets/img/demo-hermes.jpg",
+    "title": "Hermes (the 'Hermes Ingenui'), Roman copy of a Greek original, Vatican Museums",
+    "author": "Unknown",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Hermes_Ingenui_Pio-Clementino_Inv544.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1189,
+    "height": 2600
+  },
+  "demo-agamemnon-mask-cut": {
+    "file": "assets/img/demo-agamemnon-mask-cut.png",
+    "title": "The so-called Mask of Agamemnon, gold, c. 1550 BCE, National Archaeological Museum, Athens (background removed)",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Agamemnon_mask_NAMA_Athens_Greece.jpg",
+    "origin": "Wikimedia Commons",
+    "width": 1438,
+    "height": 1453
+  }
+}

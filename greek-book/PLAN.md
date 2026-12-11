@@ -194,6 +194,12 @@ Several research items were only verified at headline level. Every chapter gets 
 | 1–8 | Parts I–VIII in order. Per chapter: fact-checked brief → text and image sourcing → layout → render → review | One PDF per part |
 | 9 | Back matter, cross-references, full fact-check and consistency pass, credits, index | Final spreads PDF and pages PDF |
 
-**Quality gates per chapter.** Facts sourced · every image openly licensed and logged · no text overflow · reads well aloud · passes a visual review of the rendered spreads.
+**Per-chapter workflow.**
+1. **Deep research** — a dossier in `research/NN-slug.md`: every fact, date, number and quotation tied to a source that was actually opened and read (primary texts with book/line references; current scholarship; excavation reports; museum records), with uncertainties and scholarly disagreements marked.
+2. **Independent verification** — a second researcher, who has not seen the first one's reasoning, re-checks every claim in the dossier against sources and marks each confirmed, corrected or unverifiable. Unverifiable claims are cut or hedged.
+3. **Write and lay out** — text written only from the verified dossier; images sourced and logged; maps and diagrams drawn.
+4. **Editorial review** — rendered spreads reviewed for accuracy, voice, design and illustration quality before the chapter is accepted.
+
+**Quality gates per chapter.** Facts sourced and double-checked · every image openly licensed and logged · maps and diagrams at professional standard · no text overflow · reads well aloud · passes a visual review of the rendered spreads.
 
 **Repository layout.** Everything lives in `greek-book/`: `spreads/` (content), `styles/`, `tools/`, `assets/` (maps, diagrams, image manifest), `dist/` (PDFs). Downloaded photographs are cached, not committed; the manifest lets them be re-fetched.
