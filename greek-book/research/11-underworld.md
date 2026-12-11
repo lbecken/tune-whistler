@@ -86,7 +86,7 @@ Consistency note: the order of the dead in Odyssey 11, Tiresias' prophecy, and E
 
 27. **Cerberus is named first in Hesiod, with fifty heads.** Echidna bore "Cerberus who eats raw flesh, the brazen-voiced hound of Hades, fifty-headed, relentless and strong". — Theog. 310–312, Evelyn-White (card 304) — high. (Three heads is the later standard: Apollodorus 2.5.12, A5.)
 
-28. **The Isles of the Blessed (Hesiod).** Zeus gave some of the heroes who fought at Thebes and Troy "a living and an abode apart from men … at the ends of earth. And they live untouched by sorrow in the islands of the blessed along the shore of deep-swirling Ocean, happy heroes for whom the grain-giving earth bears honey-sweet fruit flourishing thrice a year … and Cronos rules over them". — Hesiod, *Works and Days* 167–173, Evelyn-White 1914 — high. (The line about Cronos is often bracketed as a later addition; Evelyn-White prints it.)
+28. **The Isles of the Blessed (Hesiod).** Zeus gave some of the heroes who fought at Thebes and Troy "a living and an abode apart from men … at the ends of earth. And they live untouched by sorrow in the islands of the blessed along the shore of deep-swirling Ocean, happy heroes for whom the grain-giving earth bears honey-sweet fruit flourishing thrice a year … and Cronos rules over them". — Hesiod, *Works and Days* 167–173, Evelyn-White 1914; Greek 167–173 checked (ἐν μακάρων νήσοισι, 171) — high. (The clause about Cronos is not in the numbered Greek lines 167–173 of the Perseus Greek text; it belongs to extra lines, 173a–e, found on papyrus and printed by Evelyn-White. Safer to leave Cronos out of captions.)
 
 29. **Forgetfulness (Lēthē) appears in Hesiod as a person, not a river:** "abhorred Strife bore painful Toil and Forgetfulness and Famine and tearful Sorrows" (Theog. 226–227). — Evelyn-White — high.
 
@@ -114,7 +114,7 @@ Consistency note: the order of the dead in Odyssey 11, Tiresias' prophecy, and E
 
 39. **Virgil's Charon became the classic image:** "Portitor has horrendus aquas et flumina servat / terribili squalore Charon" (Aen. 6.298–299). Williams 1910: "A ferryman of gruesome guise keeps ward / Upon these waters,—Charon, foully garbed, / With unkempt, thick gray beard upon his chin, / And staring eyes of flame". Only the buried may cross; the unburied "A hundred years / Round this dark borderland … haunt and roam" (6.325–330). — Latin and Williams checked — high.
 
-40. **Charon's obol in archaeology: to fill from secondary sources (see C-section claims 120–124).**
+40. **Charon's obol: literature vs. archaeology.** See claims 115–119 (Spread 2, B5), where the funerary evidence is collected.
 
 ### A5. Cerberus
 
@@ -185,4 +185,174 @@ Consistency note: the order of the dead in Odyssey 11, Tiresias' prophecy, and E
 67. **Cult: almost none.** Pausanias: the Eleans had a sacred enclosure and temple of Hades, "opened once every year, but not even on this occasion is anybody permitted to enter except the priest … they are the only men we know of so to do." His guess for the once-a-year opening: "because men too go down only once to Hades." — Paus. 6.25.2–3, Jones — high.
 
 68. **Hades as a god of wealth and the earth's riches**: Plouton/Pluto (claim 65). In the Hymn, Hades promises Persephone she will "rule all that lives and moves and shall have the greatest rights among the deathless gods" (Hymn 364–366). — Evelyn-White — high.
+
+69. **The ancient sceptic's summary (2nd century CE).** Lucian, *Of Mourning* (De Luctu) 2–9, sums up what "the common people" believe: Hades ringed by rivers (Cocytus, Pyriphlegethon, Acheron "which none may pass save by the ferryman's boat"); a gate of adamant guarded by Aeacus and "a three-headed dog"; a meadow of asphodel and "the fountain that makes war on memory, and is hence called Lethe"; Minos and Rhadamanthus sending the good to "the Elysian Plain" and the wicked to the Furies; Ixion, Sisyphus, Tantalus; and "neutral characters" who "wander about the meadow; formless phantoms … like smoke" and depend on offerings at their tombs. — Lucian, tr. H. W. and F. G. Fowler, *The Works of Lucian of Samosata* vol. 3 (Oxford 1905), "Of Mourning", Project Gutenberg #6829 — high. This is the "full package" Underworld that textbooks give, and it is a late, mocking summary. Note Lucian makes **Aeacus the gatekeeper**, not a judge.
+
+---
+
+## SPREAD 2 — PERSEPHONE, ORPHEUS AND WHAT GREEKS EXPECTED
+
+### B1. The Homeric Hymn to Demeter
+
+70. **Date: late 7th or early 6th century BCE.** The Centre for the Greek Language (Κέντρο Ελληνικής Γλώσσας) encyclopedia of epic: on linguistic, formulaic and factual grounds, and its closeness to the Hymn to Aphrodite, a date "towards the end of the 7th c. BC, shortly before 610 BC, or at the beginning of the 6th c. BC" is favoured; the poet is unknown, "probably" from Eleusis and certainly personally connected with the Mysteries. — https://www.greek-language.gr/digitalResources/ancient_greek/encyclopedia/epic/page_052.html (in Greek; my translation) — high. Bibliography there: Richardson 1974; Foley 1994; Parker 1991.
+
+71. **Length: 495 lines** (Greek text, Evelyn-White; last line numbered 495). — Perseus grc2 — high.
+
+72. **Plot, with line numbers (Greek numbering; Evelyn-White 1914 for wording):**
+   - 1–3: Aidoneus (Hades) "rapt away" Demeter's daughter, "given to him by all-seeing Zeus".
+   - 5–18: picking flowers with the daughters of Ocean; Earth grows a narcissus with "a hundred blooms" "to be a snare"; "the wide-pathed earth yawned there in the plain of Nysa" (17).
+   - 19–20: he seized her "reluctant on his golden car and bare her away lamenting" (ἁρπάξας δʼ ἀέκουσαν, 19). Only Hecate and Helios hear.
+   - 47–51: Demeter wanders **nine days** with torches, without food, drink or bath; on the tenth Hecate meets her.
+   - 74–87: Helios tells her Zeus gave Persephone to Hades, "her father's brother"; Hades is "no unfitting husband" and holds "that third share" of the world.
+   - 90–183: Demeter, disguised as an old woman ("Doso", 122), sits by the Maiden Well at Eleusis; the daughters of King Celeus take her home.
+   - 192–205: she sits silent and unsmiling until the servant Iambe makes her laugh with jokes.
+   - 206–211: she refuses red wine and asks for barley meal and water mixed with "soft mint" (γλήχων, pennyroyal); Metaneira makes the **kykeon** (κυκεῶ, 210).
+   - 231–255: she nurses the baby Demophoön, anointing him with ambrosia and hiding him "like a brand in the heart of the fire" at night to make him immortal; his mother sees and screams (248), and the chance is lost.
+   - 268–274: Demeter reveals herself and orders a temple "above Callichorus" (272).
+   - 305–313: "a most dreadful and cruel year": no seed sprouts; humanity would have died and the gods lost their sacrifices.
+   - 334–369: Zeus sends Hermes; Hades obeys; he "secretly gave her sweet pomegranate seed to eat" (ῥοιῆς κόκκον … λάθρῃ, 372).
+   - 393–403: Demeter asks if she has eaten: if she has, she must live below "a third part of the seasons every year" (ὡρέων τρίτατον μέρος, 399), returning "when the earth shall bloom with the fragrant flowers of spring" (401–403).
+   - 411–413: Persephone: "he secretly put in my mouth sweet food, a pomegranate seed, and forced me to taste against my will" (ἄκουσαν δὲ βίῃ, 413).
+   - 445–447, 463–465: Zeus' settlement: one third of the year below, two thirds above.
+   - 470–482: Demeter makes crops grow again and teaches her "awful mysteries" to Triptolemus, Diocles, Eumolpus and Celeus.
+   — Hymn to Demeter, Greek checked at every number above; Evelyn-White 1914 (Perseus eng2) — high.
+
+73. **One seed, not six.** The Hymn says "a pomegranate seed" (singular κόκκον, 372 and 412). Apollodorus also has "a seed of a pomegranate" and "a third of every year" (1.5.3, Frazer 1921). Ovid makes it **seven** grains (septem … grana, *Met.* 5.535–538 Latin; More 1922 5.821–823 "chewed seven grains, picked from the pallid rind") and **six months** each way (5.564–567 Latin; More 5.859–863 "for six months with her mother she abides, / and six months with her husband"). — high. The popular "six seeds = six months" story matches none of these sources (UNVERIFIED where it began).
+
+74. **The tell-tale gardener.** In Apollodorus, Ascalaphus testifies that she ate, and Demeter pins him under a heavy rock in Hades (1.5.3); Heracles later rolls the rock away (2.5.12). In Ovid, Ascalaphus alone saw her eat (5.538–539 Latin) and is turned into an owl (standard; transformation lines not checked). — Apollodorus checked; Ovid seeing-line checked — high/medium.
+
+75. **Which season is Persephone underground? Debated.** The Hymn ties her return to spring flowers (401–403), which suggests about four months below in the cold season. A long-standing alternative reading links her absence to the dry Greek summer, when the seed grain was stored underground in jars or silos and the fields were bare, with her "return" at the autumn sowing. Wikipedia attributes this reading to Burkert, *Greek Religion* (1985), p. 160 — the Burkert page itself UNVERIFIED this session; the Hymn lines checked — medium. Safe wording: "Greeks themselves linked the story to the farming year, but scholars still argue over which season she spends below."
+
+76. **The famine in the Hymn is a one-time catastrophe, not an annual winter.** The Hymn never says that the earth goes barren *every* year while Persephone is away; the "dreadful year" (305–313) happens once, before the settlement. The "origin of winter" explanation is a later, simplified reading. — Hymn checked — high for what the text says; medium as an interpretation.
+
+77. **Hades' promise.** "While you are here, you shall rule all that lives and moves and shall have the greatest rights among the deathless gods" (363–366). In the Hymn Persephone is a queen, not only a victim. — high.
+
+78. **Abduction: how the Hymn tells it.** The narrator stresses her unwillingness again and again: "reluctant" (19), "all unwilling" (30; 432), "as of one seized violently" (Demeter, 67–68), "forced me to taste against my will" (413). Zeus arranged the marriage without asking Demeter (3, 78–79). — Hymn checked — high. Ovid adds that Venus made Cupid shoot Pluto to cause the abduction (More 5.568–575) — high.
+
+79. **Where was she taken?** The Hymn says the "plain of Nysa" (17), probably a mythical place; Sicilians placed it near Enna (Ovid's Proserpina is snatched at a lake "nomine Pergus" not far from the walls of Henna, *Met.* 5.385–386, Latin checked; Wikipedia pointer citing Nilsson for local traditions) — high for Ovid; medium for the traditions.
+
+### B2. The Eleusinian Mysteries
+
+80. **What initiates hoped for — in the Hymn itself (c. 600 BCE):** "Happy is he among men upon earth who has seen these mysteries; but he who is uninitiate and who has no part in them, never has lot of like good things once he is dead, down in the darkness and gloom." — Hymn 480–482, Evelyn-White 1914 — high. Note the verb: the initiate has *seen* (ὄπωπεν, 480).
+
+81. **Secrecy in the Hymn:** "awful mysteries which no one may in any way transgress or pry into or utter, for deep awe of the gods checks the voice." — Hymn 478–479, Evelyn-White — high.
+
+82. **Isocrates (380 BCE): Demeter's two gifts** to Athens were "the fruits of the earth, which have enabled us to rise above the life of the beasts, and the holy rite which inspires in those who partake of it sweeter hopes regarding both the end of life and all eternity". — Isocrates, *Panegyricus* 28, Norlin 1928 — high.
+
+83. **Cicero (1st c. BCE), himself an initiate:** through the Mysteries "we especially learn the grand principles of philosophic life, and gain, not only the art of living agreeably, but of dying with a better hope." Atticus adds "we ourselves happen to have been initiated in them." — Cicero, *De Legibus* 2.36, tr. Francis Barham (London 1841–42), via ToposText https://topostext.org/work/752 — high (Barham is PD; his wording is loose but genuine).
+
+84. **Who could be initiated?** Herodotus' Dicaeus: "Every year the Athenians observe this festival for the Mother and the Maiden, and any Athenian or other Hellene who wishes is initiated." — Hdt. 8.65.4 (Godley, Perseus modernized file; facts only) — high. Non-Greeks ("barbarians") were formally barred: "the Eumolpidae and the Kerykes … give solemn warning to the other barbarians also, even as to men guilty of murder, that they are for ever banned from the sacred rites." — Isocrates, *Panegyricus* 157, Norlin 1928 — high. Women took part (Polygnotus' painting shows Cleoboea bringing "the orgies of Demeter" to Thasos, Paus. 10.28.3; the gold-tablet and Mysteries sources include women) — medium as a general statement. Enslaved people: UNVERIFIED this session (often stated from Eleusinian building accounts; not opened). Roman emperors were later initiated (Ephorate of West Attica, below) — high.
+
+85. **A myth that foreigners once could not be initiated:** Heracles had to be adopted by Pylius and purified before Eumolpus would initiate him, "it was not then lawful for foreigners to be initiated". — Apollodorus 2.5.12, Frazer — high.
+
+86. **The miracle of 480 BCE.** With Attica empty before Salamis, Dicaeus and the Spartan exile Demaratus saw "advancing from Eleusis a cloud of dust as if raised by the feet of about thirty thousand men" and heard the "Iacchus" cry of the Mysteries. — Hdt. 8.65.1 (facts) — high. The number 30,000 is a ghost-army estimate, not an attendance figure.
+
+87. **Two stages.** The Lesser Mysteries at Agrai on the Ilissos in Athens in spring (Anthesterion, about March) were a preliminary; the Greater Mysteries at Eleusis came in autumn ("each September") and lasted **nine days**, "in memory of the wandering of the goddess Demeter". — Ephorate of Antiquities of West Attica (Greek Ministry of Culture), "Eleusis" page, https://www.efada.gr/en-us/Archaeological-Sites-Monuments/Eleusis — high for an official source, but note it is popular in tone. Plato *Gorgias* 497c alludes to the Lesser Mysteries before the Greater (standard locus, UNVERIFIED).
+
+88. **The sequence as reconstructed (Ephorate):** the sacred objects are brought from Eleusis to Athens; the Gathering, with a proclamation excluding the impure; the day called "Ἅλαδε μύσται" ("To the sea, initiates!"), bathing at Phaleron; the procession back along the Sacred Way, "a distance of about 22 km", with stops at shrines; entry by torchlight at night; the initiation in the Telesterion of "things done, things shown, things said"; a second night for the higher grade (epopteia). — Ephorate page — medium (order and details are a modern reconstruction; the English "proclamation" quoted on that page is a modern paraphrase, **do not quote it as ancient**). The Fitzwilliam caryatid label quoted on the same page says "twelve miles" for the walk. Distance: use "about 20 km".
+
+89. **The fast and the kykeon** are modelled on Demeter's own actions in the Hymn (fasting, 47–50, 200; the barley-and-pennyroyal drink, 206–211). The initiates' formula "I fasted, I drank the kykeon …" is preserved by Clement of Alexandria (*Protrepticus* 2.21.2, standard locus) — UNVERIFIED (not opened). — Hymn checked — high for the Hymn.
+
+90. **The Telesterion (initiation hall).** Classical hall planned by Ictinus, architect of the Parthenon, finished by Coroebus, Metagenes and Xenocles; "a columned, almost square hall, its side measuring about 51,50m", with eight rows of steps on all four sides for the initiates, a roof on **42 columns**, an *opaion* (raised lightwell) in the roof, and the **Anaktoron** ("Holy of Holies") near the centre, which only the Hierophant could enter, bringing out "the 'sacred objects'" on the night of the Mysteries. Earlier phases: a Mycenaean "Megaron B", a "Solonian" Telesterion (early 6th c. BCE), a larger Peisistratid one (2nd half 6th c.); the Portico of Philo (4th c.); burnt by the Costoboci in **170 CE**, rebuilt under Marcus Aurelius. — Ephorate of West Attica, "Telesterion", https://www.efada.gr/en-us/Archaeological-Sites-Monuments/Eleusis/Archaeological-Site-of-Eleusis/telesterion — high. Capacity "about 5,000" appears in a travel-guide search snippet only — UNVERIFIED.
+
+91. **The cult's beginning and end.** First certain cult evidence is a sacrificial deposit of the Late Geometric period (8th c. BCE) under the Telesterion; "After the predominance of Christianity and the decree of the emperor Theodosius I, in 392 A.D., the worship of Demeter stopped and the Sanctuary was permanently closed." — Ephorate "Eleusis" page — high. So the Mysteries ran for **over 1,000 years** (8th c. BCE to 392 CE). The often-quoted destruction by Alaric's Goths in 395/396 CE is UNVERIFIED (search snippet only).
+
+92. **Other site details (Ephorate):** the Kallichoron well, where "the maidens of Eleusis" danced (Pausanias); a small temple of Pluto (about 5.12 × 6.80 m) in front of a cave at the foot of the acropolis, the "Ploutonion", probably the core of the oldest cult; the Roman Greater Propylaea, an almost exact copy of the Acropolis Propylaea. — efada.gr site pages — high.
+
+93. **Pausanias would not describe the inside:** "My dream forbade the description of the things within the wall of the sanctuary, and the uninitiated are of course not permitted to learn that which they are prevented from seeing." — Paus. 1.38.7, Jones 1918 — high. **Striking:** our best ancient guidebook writer goes silent at the gate.
+
+94. **The penalty: death.** In 415 BCE Athens was shaken by charges that men had performed the Mysteries mockingly in private houses. The formal impeachment of Alcibiades, as Plutarch preserves it, accused him of "mimicking the mysteries and showing them forth to his companions in his own house, wearing a robe such as the High Priest wears". Alcibiades fled and was condemned to death in his absence. — Plutarch, *Alcibiades* 22.3–4 (Perrin 1916) — high. Andocides lists one informer's ten accused: all but one fled and "were sentenced to death by you in their absence; Polystratus was arrested and executed". — Andocides 1.12–13 (Maidment 1941, not PD; facts only) — high.
+
+95. **Even trespass could kill.** In 200 BCE two young Acarnanians who entered the temple of Demeter at Eleusis during the Mysteries without being initiated were put to death, an incident Livy says helped trigger war with Macedon. — Livy 31.14 (opened only via the index of the Bohn translation, Project Gutenberg #44318: "Two Acarnanians killed at Athens, for entering the temple of Ceres, which gives rise to the Macedonian war, xxxi. 14") — medium (Livy's chapter itself not opened). Cicero: in the Mysteries "even a stolen glance was in ancient times a crime" (De Leg. 2.36, Barham) — high.
+
+96. **What is NOT known.** What exactly was "shown" (the *hiera*), what was said, and what was enacted in the Telesterion is unknown; ancient writers kept the secret. "What, exactly this mystic ritual was, no one knows" (Ephorate page) — high. Christian writers of the 2nd–3rd centuries CE (Clement, Hippolytus) claim to reveal pieces (e.g., an ear of grain reaped in silence) — UNVERIFIED this session, and hostile witnesses. Modern theories that the kykeon was psychedelic (ergot) are speculative and not accepted by most scholars — UNVERIFIED (not researched); best left out or flagged as speculation.
+
+97. **The Mysteries and the afterlife in Plato:** "whoever goes uninitiated and unsanctified to the other world will lie in the mire, but he who arrives there initiated and purified will dwell with the gods. For as they say in the mysteries, the thyrsus-bearers are many, but the mystics few." — Plato, *Phaedo* 69c, Fowler 1914 — high. (Plato is quoting Bacchic/Orphic sayings; he means true philosophers.)
+
+### B3. Orpheus and Eurydice
+
+98. **Earliest mention:** the poet Ibycus (6th c. BCE) calls him "famous-named Orpheus" (fr. 306 PMG) — UNVERIFIED (not opened). Earliest image: an Argo metope of the Sicyonian Treasury at Delphi (built c. 560 BCE per Oxford's CARC, via search snippet), on which names were painted, Orpheus' reportedly as "Orphas" — Cambridge Museum of Classical Archaeology cast record confirms four metopes incl. "Jason's ship Argo" and painted names (https://museum.classics.cam.ac.uk/node/3502) — medium for the Argo metope; low-medium for the Orpheus label.
+
+99. **The earliest descent stories have no tragic look back.** Euripides' *Alcestis* (438 BCE): Admetus wishes for "the tongue, the tuneful voice of Orpheus to charm Demeter's daughter or her husband by my lay and bring thee back from Hades" (357–362, Coleridge 1891) — the story implies success. Isocrates' *Busiris* (c. 390 BCE): "Orpheus led the dead back from Hades" (Bus. 8, Norlin 1928). — high. **Plato's Symposium** (c. 380 BCE) gives a third version: the gods "sent back with failure from Hades, showing him only a wraith of the woman for whom he came … for he was accounted to have gone upon a coward's quest, too like the minstrel that he was, and to have lacked the spirit to die as Alcestis did". — *Symp.* 179d, Lamb 1925 — high. Plato does not name her.
+
+100. **The famous version is Roman: Virgil, *Georgics* 4 (29 BCE)** — Eurydice, fleeing Aristaeus, is bitten by a water-snake (4.457–459); Orpheus charms the dead; Proserpina sets the rule that she must follow behind (4.486–487); "at the very threshold of the day" he looks back (4.490–491); "a crash was heard / Three times like thunder in the meres of hell" (4.492–493); she cries "what ruin hath thy frenzy wrought / On me, alas! and thee?" and fades "Like smoke dissolving into empty air" (4.494–500); Charon will not ferry him again (4.502–503); he weeps "for seven whole months" (4.507, "Septem illum totos perhibent ex ordine menses"). — Latin checked (Greenough); Rhoades 1881 — high. Date of the Georgics (29 BCE) — standard, medium.
+
+101. **Ovid, *Metamorphoses* 10.1–85 (c. 8 CE)** retells it: she dies of a snakebite at the wedding (10.8–10); the condition is not to look back "donec Avernas exierit valles" (10.50–52); near the top, afraid she was failing and "eager for another look", he turns (10.55–57); dying the second time "she could not say / a word of censure of her husband's fault; / what had she to complain of — his great love?" and her last word is "Farewell!" (Latin 10.60–63; More 1922 10.102–106). — Latin and More checked — high.
+
+102. **Apollodorus' short version:** the condition was that Orpheus "would not turn round until he should be come to his own house"; he did, and "she turned back". He was later torn to pieces by Maenads and buried in Pieria. — Apollodorus 1.3.2, Frazer — high.
+
+103. **The name Eurydice** is not in any classical Greek source opened this session (Euripides, Isocrates and Plato leave her unnamed). Earliest secure Greek attestation — UNVERIFIED. Virgil and Ovid name her.
+
+### B4. The "Orphic" (Bacchic) gold tablets
+
+104. **What they are:** small sheets of gold leaf, inscribed in Greek hexameters with instructions or passwords for the dead, buried with them (often folded, near the hand or skull). Except for one from Rome of about 300 CE, all known in 1980 were of the 4th and 3rd centuries BCE. — Susan Guettel Cole, "New Evidence for the Mysteries of Dionysos", *GRBS* 21 (1980) 223–238, p. 223 — high.
+
+105. **Hipponion (Vibo Valentia, Calabria) — the earliest.** Found 1969 in a woman's grave with eight vases, two lamps and bronze fragments; the folded tablet measures **5 × 3 cm** and carries **16 hexameter lines**; dated by pottery and lettering "to the very end of the fifth century or the beginning of the fourth" (c. 400 BCE). It tells the dead to avoid a spring by a shining cypress, ask the guardians of the lake of Mnemosyne (Memory) for water, and then walk "a sacred road" trodden by other **mystai and bakchoi** (initiates and Bacchic worshippers). — Cole 1980, pp. 223–225 — high. First published by Foti and Pugliese Carratelli, *Parola del Passato* 29 (1974).
+
+106. **Petelia (Calabria), British Museum.** Murray's 1903 translation: "Thou shalt find to the left of the House of Hades a Well-spring, / And by the side thereof standing a white cypress. / To this Well-spring approach not near. / But thou shalt find another by the Lake of Memory, / Cold water flowing forth, and there are Guardians before it. / Say: 'I am a child of Earth and of Starry Heaven; / But my race is of Heaven (alone). This ye know yourselves. / And lo, I am parched with thirst and I perish. Give me quickly / The cold water flowing forth from the Lake of Memory.' / And of themselves they will give thee to drink from the holy Well-spring, / And thereafter among the other Heroes thou shalt have lordship." — Gilbert Murray, "Critical Appendix on the Orphic Tablets", in J. E. Harrison, *Prolegomena to the Study of Greek Religion* (Cambridge 1903), Project Gutenberg #78248 — high (PD). Date: 4th century BCE tablet in a gold case of the 2nd–3rd century CE (Cole 1980 p. 224 n. 6) — high. BM registration number: Wikipedia gives 1843,0724.3 — **UNVERIFIED** (BM site blocked this session). Note: the forbidden spring is **not named Lethe** on the tablet.
+
+107. **Thurii (Sybaris, Calabria) tablets**, found in tumuli (the "Timpone Grande", near the skull; others "close to the hand of the skeleton"): "Out of the pure I come, Pure Queen of Them Below … I have flown out of the sorrowful weary Wheel … Happy and Blessed One, thou shalt be God instead of mortal. / A kid I have fallen into milk." and "Thou art become God from Man. A kid thou art fallen into milk." — Murray 1903 in Harrison, *Prolegomena*, Appendix III and V — high (text); note Murray wrongly places the "Compagno" estate "near Naples"; it is near Thurii/Sybaris (Harrison's main text: "in the territory of ancient Sybaris, in the modern commune of Corigliano-Calabro") — high.
+
+108. **Pelinna (Thessaly): two ivy-leaf-shaped gold leaves** from a woman's sarcophagus, published 1987 by Tsantsanoglou and Parassoglou; dated by grave goods and lettering to the end of the 4th century BCE. They begin (paraphrase of Segal's translation): now you have died and now you have been born, thrice-blessed, on this day; tell Persephone that the Bacchic one himself has released you; and they mention milk and wine. — Charles Segal, "Dionysus and the Gold Tablets from Pelinna", *GRBS* 31 (1990) 411–419, p. 411–412 — high (paraphrase; Segal's translation is in copyright).
+
+109. **Are they "Orphic"?** The label is traditional; Cole stresses that Hipponion's "mystai and bakchoi" is the first explicit cult language and points to Dionysiac mysteries; Segal notes the Pelinna texts give Persephone no special emphasis and differ from Eleusis. Many scholars now say "Bacchic" or "Orphic-Bacchic"; Radcliffe Edmonds is a leading sceptic of a single "Orphic" doctrine (search result summary only). — Cole 1980; Segal 1990 — medium. Safe wording: "gold tablets linked to the mystery cults of Dionysus, often called 'Orphic'."
+
+### B5. Ordinary expectations: what most Greeks thought happened
+
+110. **Achilles' verdict** (Od. 11.488–491, Murray 1919): "Nay, seek not to speak soothingly to me of death, glorious Odysseus. I should choose, so I might live on earth, to serve as the hireling of another, of some portionless man whose livelihood was but small, rather than to be lord over all the dead that have perished." — high. (Matches 08-odyssey safe-to-print 32.)
+
+111. **Homer's dead are "unheeding … the phantoms of men outworn"** (11.475–476), "powerless heads" (10.521, 11.29), cannot remember or speak until they drink blood. — high.
+
+112. **The unburied cannot rest.** Elpenor begs: "Leave me not behind thee unwept and unburied … lest haply I bring the wrath of the gods upon thee. Nay, burn me with my armour … and heap up a mound for me on the shore of the grey sea … and fix upon the mound my oar" (11.72–78); Odysseus does so (12.8–15, per 08-odyssey). Patroclus' ghost (Il. 23.71–74, claim 12). — high. Antigone's whole tragedy turns on this belief (Sophocles, 441 BCE?; connections).
+
+113. **Funeral law in Athens (prothesis and ekphora).** The law read out in Demosthenes 43 (*Against Macartatus*) 62: the dead shall be laid out (prothesis) in the house; carried out (ekphora) "on the day after that on which they lay him out, before the sun rises"; men walk in front, women behind; no woman under sixty may enter the chamber or follow the body except close relatives. — Dem. 43.62, Murray 1939 (Perseus; paraphrased, not PD) — high.
+
+114. **Solon's limits on mourning (early 6th c. BCE):** "Laceration of the flesh by mourners, and the use of set lamentations, and the bewailing of any one at the funeral ceremonies of another, he forbade. The sacrifice of an ox at the grave was not permitted, nor the burial with the dead of more than three changes of raiment, nor the visiting of other tombs than those of their own family, except at the time of interment." — Plutarch, *Solon* 21.4–5, Perrin 1914 — high. Earlier, Epimenides had made Athenians "milder in their rites of mourning" (Sol. 12.8) — high.
+
+115. **Grave goods and lekythoi.** White-ground lekythoi (oil flasks with a white slip) were made for graves; their scenes include Charon's boat. The Met's lekythos by the Sabouroff Painter (21.88.17, c. 450 BCE) shows Hermes bringing a young man to Charon; another (09.221.44, Painter of Munich 2335, c. 430 BCE) shows a little boy with his toy cart on a rock waving to his mother as Charon waits — the child is the one who has died. — Met Open Access API object records 251043 and 248182 (isPublicDomain true; dates, painters, tags "Hermes", "Boats", "Children"); scene descriptions from the Met record and Beazley/CARC via search results — high for object data; medium for the scene readings (Met page itself returned HTTP 429).
+
+116. **Charon on vases is mostly 5th century and Athenian.** Search results (CARC/Beazley Archive) show Charon lekythoi dated c. 500–450 (Tymbos Painter, Ashmolean V547) to 420–400 BCE (BM). A full survey is in J. H. Oakley, *Picturing Death in Classical Athens* (2004) — not opened; medium.
+
+117. **Coins in graves: the "obol for Charon" was real but uncommon.** A CAMWS conference abstract summarising Stevens 1991: "only a small portion of burials contain[ed] any coins, and the placement of these coins varies" — mouth, forehead, arms, shoulders, feet, hands, bags or boxes — and the practice "appears to be more popular in cemeteries of the Roman period"; literary references run "from the late fifth century BCE to late second century CE". — https://camws.org/sites/default/files/31463%20Charon%E2%80%99s%20Obol%20or%20Death-Coin.pdf, citing Susan T. Stevens, "Charon's Obol and Other Coins in Ancient Funerary Practice", *Phoenix* 45 (1991) 215–229 — medium (Stevens not opened). Wikipedia (pointer): coins appear in Greek burials "by the 5th century BCE"; at Apollonia Pontica one cemetery had coins in **17 percent** of graves — UNVERIFIED (Wikipedia citing Panayotova).
+
+118. **Lucian's joke** about the obol, quoted from Fowler 1905: relatives "put a penny into his mouth, that he may have wherewithal to pay the ferryman: they do not stop to inquire what is the local currency, whether Attic or Macedonian or Aeginetan; nor does it occur to them how much better it would be for the departed one if the fare were not forthcoming,—because then the ferryman would decline to take him, and he would be sent back into the living world." — Lucian, *Of Mourning* 10 — high. (Fowler's "penny" translates obol.)
+
+119. **Aristophanes' two-obol fare** (*Frogs* 140, 405 BCE; claim 38) is the earliest fixed price in literature. — high.
+
+120. **The Anthesteria: when the dead walked in Athens.** A three-day festival of Dionysus on 11–13 Anthesterion (about February–March): Pithoigia ("cask-opening"), Choes ("jugs"), Chytroi ("pots"). On the Choes, according to the lexicographer Photius, "they believed that the spirits of the dead rose up again. From early morning they used to chew buckthorn and anointed their doors with pitch." On the Chytroi they cooked a pot of mixed grains, offered to Hermes Chthonios "on account of the dead" (Theopompus via scholiast on Aristophanes). At the end a proverb dismissed the ghosts: "Out of the doors! ye Keres; it is no longer Anthesteria", which Suidas (the Suda) says implies "that in the Anthesteria the ghosts are going about in the city." — J. E. Harrison, *Prolegomena* (1903), ch. 2, Project Gutenberg #78248 (quoting Harpocration, Photius, Suda, scholia) — high for the ancient testimonia as she quotes them; Harrison's interpretations are dated. Note: some scholars read "Keres" as "Kares" (Carians, i.e. slaves) — medium (Wikipedia pointer).
+
+121. **Grief, in a father's own words.** Plutarch's letter to his wife on the death of their two-year-old daughter Timoxena: "we should not consider the small good a great evil, nor, because Fortune did not add what we hoped for, be ungrateful for what was given." He also mentions "the mystic formulas of Dionysiac rites, the knowledge of which we who are participants share with each other". — Plutarch, *Consolatio ad Uxorem* 610E–611D, tr. De Lacy and Einarson (Loeb 1959), LacusCurtius, which states the translation is public domain because its copyright was not renewed — high. A humane panel for the sensitive-topics angle.
+
+122. **Socrates' two possibilities (399 BCE):** death is either like a dreamless sleep, "all time seems to be no longer than one night", or a journey to a place where the true judges sit and he can question Homer, Odysseus and Sisyphus. — Plato, *Apology* 40c–41c, Fowler 1914 — high.
+
+### B6. Plato's afterlife myths (point forward to Chapter 34)
+
+123. **Gorgias (judgment of naked souls; Minos, Rhadamanthys, Aeacus; Isles of the Blest vs Tartarus; curable and incurable sinners)** — claims 51–54. **Phaedo (rivers inside the earth; Acherusian lake; reincarnation)** — claim 31. **Republic 10, the Myth of Er** (a Pamphylian soldier killed in battle revives "on the twelfth day as he lay upon the pyre"; judges between two openings in the earth and two in the sky; souls choose new lives and drink from the River of Forgetfulness) — Rep. 614b–621b, Shorey (paraphrased) — high. These are philosophical myths, not popular belief: Socrates himself calls the Gorgias story one "you will regard as a fable" (523a).
+
+---
+
+## C. EPIC'S UNDERWORLD SAGA AGAINST ODYSSEY 11
+
+EPIC's Underworld Saga (released 26 April 2024) has three songs: "The Underworld", "No Longer You", "Monster" (00-epic-and-homer.md, B5 and saga table, verified). No lyrics are quoted here.
+
+124. **Who Odysseus meets in Homer, in order, with lines (Murray 1919; Greek checked at key lines):**
+   1. **Elpenor**, unburied, asks for burial and his oar on the mound (11.51–83).
+   2. **Anticleia**, his mother, whom he holds back from the blood, weeping (11.84–89).
+   3. **Tiresias** (Teiresias), the seer, with the prophecy (11.90–151).
+   4. **Anticleia** again: she died of longing for him (11.152–224).
+   5. **The heroines**, sent by Persephone (11.225–332): Tyro (235), Antiope (260), Alcmene (266), Megara (269), Epicaste (Jocasta, 271), Chloris (281), Leda (298), Iphimedeia (305), Phaedra, Procris, Ariadne (321), Maera, Clymene, Eriphyle (326).
+   — *Interlude:* Odysseus stops; Queen Arete and King Alcinous urge him on (11.333–384).
+   6. **Agamemnon**, murdered by Aegisthus and Clytemnestra (11.385–464).
+   7. **Achilles**, with Patroclus, Antilochus and Ajax nearby (11.467–540); the "hireling" speech (488–491); he strides off happy over the asphodel at news of his son (538–540).
+   8. **Ajax**, who refuses to speak (11.543–567).
+   9. **Minos** judging the dead (11.568–571).
+   10. **Orion** hunting (11.572–575).
+   11. **Tityos** (576–581), **Tantalus** (582–592), **Sisyphus** (593–600).
+   12. **Heracles' phantom** (11.601–627).
+   13. He wishes to see Theseus and Pirithous, but the crowd of the dead and fear of the Gorgon's head drive him back to the ship (11.628–640).
+   — high. This order agrees with 00-epic-and-homer claim 62 (which is verified): note that **Anticleia appears before Tiresias** but cannot speak until after him.
+
+125. **What EPIC uses and changes** — rely on 00-epic-and-homer B5 (claims 62–64) and safe-to-print 22: Tiresias in Homer gives a conditional warning (leave the Sun-god's cattle alone and you all get home, 11.104–117), not a demand that Odysseus become ruthless; EPIC's "Monster" turn is invented; the oar-planting prophecy (11.119–137) is left out. — verified dossiers — high.
+
+126. **Things in Homer's Book 11 an EPIC fan may not know** (all from claims above): Odysseus never crosses a river or meets Charon; there is no Cerberus in the scene; the ghosts must drink sheep's blood to speak; he tries three times to hug his mother and cannot; Achilles would rather be a poor man's farmhand than king of the dead; Ajax gives him the silent treatment; he leaves because he fears Persephone will send up the Gorgon's head. — high.
 
