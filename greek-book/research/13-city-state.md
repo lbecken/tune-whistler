@@ -485,3 +485,245 @@ The Greek ΗΟΡΟΣ ΕΙΜΙ ΤΕΣ ΑΓΟΡΑΣ is public domain as an ancient
 
 Copyright: Kenyon died 1952 (not verified this session), so the text would be public domain in life+70 countries from 2023; it is public domain in the USA in any case. Gutenberg text not checked against the 1891 print.
 
+
+## 7. Image wishlist
+
+All Commons metadata (author, licence) comes from the Commons imageinfo API or the file pages, opened this session. Met objects come from the Met Collection API (`isPublicDomain: true`; Open Access CC0). Credit lines below follow the Commons author field.
+
+| # | Exact title / record | Author | Licence | What it shows | Use |
+|---|---|---|---|---|---|
+| 1 | File:Athens Agora horos I 7039 in situ.jpg | Mark Landon | CC BY 4.0 | Agora boundary stone I 7039 in place by the Middle Stoa; retrograde "horos" text, worn top | S1/S2 hero detail; opener scene B |
+| 2 | File:Athens Agora horos I 5510 in situ (1991).jpg | Mark Landon | CC BY 4.0 | Boundary stone I 5510 at the SW corner of the Agora, photographed 1991 | S2 agora box |
+| 3 | File:Athens Agora House of Simon from NE.jpg | Mark Landon | CC BY 4.0 | Foundations of a private house/workshop at the Agora edge, beside the horos | S2 public vs private |
+| 4 | File:Archathensag.JPG | Dimitsal | CC BY-SA 3.0 | Plan, "The Agora of Athens in 490 B.C." | base for the diagram |
+| 5 | File:AgoraAthens5thcentury.png | Madmedea | CC BY-SA 2.0 | Plan of the Agora in the 5th century BCE | comparison (Classical, after Part III) |
+| 6 | File:Plan Agora of Athens Classical colored.svg | Tomisti | CC BY-SA 4.0 | Coloured plan of the Classical Agora, with key | diagram reference |
+| 7 | File:Pianta della fontana di SE dell'Agorà di Atene.jpg | Saralinda90 | CC BY-SA 4.0 | Plan of the Southeast Fountain House | fountain-house inset |
+| 8 | File:Altar of the Twelve Gods.jpg | Tomisti | CC BY-SA 4.0 | Remains of the Altar of the Twelve Gods (Agathe date 550–500 BCE, claim 66) | S2 caption |
+| 9 | File:Ancient Agora Panorama (208938095).jpeg | Georgios Liakopoulos | CC BY-SA 3.0 | Panorama of the Athenian Agora with the Acropolis behind | S2 hero / opener |
+| 10 | File:Greeceathensagoraview01.jpg | Daniel Di Palma | CC BY-SA 4.0 | View over the Agora toward the Acropolis | opener hero candidate |
+| 11 | File:Agora Megara Hyblaea 01.jpg | Davide Mauro | CC BY-SA 4.0 | Archaic agora area at Megara Hyblaia | S2 grid box |
+| 12 | File:Agora Megara Hyblaea 02.jpg | Davide Mauro | CC BY-SA 4.0 | Second view of the agora | alternative |
+| 13 | File:Megara Hyblaea vista dall'alto.jpg | Davide Mauro | CC BY-SA 4.0 | Aerial view of the excavated town | opener hero candidate; S2 |
+| 14 | File:Planimetria di Megara Hyblaea.jpg | Davide Mauro | CC BY-SA 4.0 | Site plan of Megara Hyblaia (photo of site board) | diagram base; check for third-party plan copyright on the board, as it may be a photo of an excavators' plan |
+| 15 | File:Megara Hyblaea - Main road looking north.jpg | Alun Salt | CC BY-SA 2.0 | Excavated main street | S2 grid |
+| 16 | File:Megarean Colonies.png | O. Mustafin | Public domain | Map of Megara's colonies | link to Ch. 14; redraw recommended |
+| 17 | File:Plan of Priene, in Griechische Stadeanlagen Wellcome M0009550.jpg | Wellcome Collection | CC BY 4.0 | Grid plan of Priene from a German book on Greek town planning | S2 grid comparison (4th c. BCE) |
+| 18 | File:Panorama of Priene, according to German excavations of 1895-8 Wellcome M0009551.jpg | Wellcome Collection | CC BY 4.0 | Reconstruction panorama of Priene (after Zippelius) | S2 model city; label as 4th-century |
+| 19 | File:Olynth Nordstadt.jpg | Balduin | CC BY-SA 2.0 | House blocks of Olynthus' North Hill | S2 houses |
+| 20 | File:Olynthos from ancient Olynthos.jpg | Hermann Hammer | CC BY-SA 4.0 | View of the Olynthus site | alternative |
+| 21 | File:Dreros 05.jpg | Olaf Tausch | CC BY 3.0 | Site of Dreros (agora/temple area) in eastern Crete | S1 Dreros box; opener scene A |
+| 22 | File:Dreros-elisa atene-3588.jpg | Elisa Triolo | CC BY-SA 2.0 | Dreros site view | alternative |
+| 23 | File:Dreros Medusa 01.jpg | Olaf Tausch | CC BY 3.0 | 6th-century BCE Medusa roof ornament from the agora temple at Dreros, Heraklion Museum | S1 caption |
+| 24 | File:Χάλκινο έλασμα Αθηνάς ΑΜΗ 9032.jpg | C messier | CC BY-SA 4.0 | Bronze sheet of Athena, Heraklion Museum inv. 9032 (check Dreros provenance in the museum record before captioning) | optional |
+| 25 | File:Halieis Akropolis.jpg | Heinz Schmitz | CC BY-SA 4.0 | Acropolis hill at Halieis | S2 grid box |
+| 26 | File:Tepekule Smyrna ruins Izmir.jpg | A. Savin | Free Art Licence | Old Smyrna (Bayraklı/Tepekule) ruins | S1 emergence: early walls |
+| 27 | File:Thasos Gate of Silenos.jpg | Mark Landon | CC BY 4.0 | Relief at the Gate of Silenos, Thasos city wall | S2 walls |
+| 28 | File:Thasos circuit wall Gate of Zeus and Hera relief.jpg | Mark Landon | CC BY 4.0 | Gate relief of Zeus and Hera, Thasos | alternative |
+| 29 | File:Wall street of the tombs sacred way Kerameikos Athens.jpg | Jebulon | CC0 | Street of Tombs, Kerameikos cemetery outside the Dipylon | S2 cemetery |
+| 30 | File:Sphinx Crowning a Grave Stele, 560-550 BC. From the Themisoclean wall by the Sacred Gate, Kerameikos Ancient Cemetery of Athens 3 8 09 (25000471247).jpg | Sharon Mollerus | CC BY 2.0 | Archaic grave-marker sphinx, 560–550 BCE | S2 cemetery |
+| 31 | File:Chigi vase detail.jpg | (Commons: public domain) | PD | Hoplite phalanx on the Chigi vase, Corinthian, c. 650 BCE (Villa Giulia) | timeline; link to Ch. 15 |
+| 32 | File:Electrum trite, Alyattes, Lydia, 620-563 BC.jpg | Classical Numismatic Group (CNG) | CC BY-SA 3.0 (GFDL dual) | Early Lydian electrum coin with lion head | timeline: coins |
+| 33 | File:Lydia - 600-530 BC - elektron trite - head of lion - incusum - London BM 1866-1201-3671.jpg | ArchaiOptix | CC BY-SA 4.0 | Lydian electrum trite in the British Museum | alternative; BM photography terms: the photographer's licence governs; check BM note |
+| 34 | Met 06.1021.77, terracotta hydria, 510–500 BCE | Met Museum | Public domain (CC0) | Women fetching water at a fountain house | S2 fountain house: the best image |
+| 35 | Met 20.51.2, bronze Corinthian helmet, 650–600 BCE | Met Museum | PD (CC0) | Hoplite helmet | timeline |
+| 36 | Met 32.11.1, marble kouros, c. 590–580 BCE | Met Museum | PD (CC0) | Attic funerary statue of a youth | timeline; link to Ch. 18 |
+| 37 | Met 11.185, marble stele of a youth and little girl, c. 530 BCE | Met Museum | PD (CC0) | Attic aristocratic grave marker | S2 cemetery |
+| 38 | Met 26.59.2, Lydian gold stater, 560–546 BCE | Met Museum | PD (CC0) | Croesus-period gold coin | elsewhere lane |
+| 39 | Met 42.11.42, bronze armorer statuette, late 8th–early 7th c. BCE | Met Museum | PD (CC0) | A Geometric craftsman making a helmet | S2 "who lived there": craftsmen |
+| 40 | Met object 322030, Ashurbanipal annals fragment, 668–627 BCE | Met Museum | PD (CC0) | Assyrian royal inscription | elsewhere lane |
+| 41 | Met object 321676, Nebuchadnezzar II cylinder, 604–562 BCE | Met Museum | PD (CC0) | Babylonian building inscription | elsewhere lane |
+| 42 | Met 03.23.1, Etruscan bronze chariot (Monteleone), 2nd quarter of the 6th c. BCE | Met Museum | PD (CC0) | Etruscan parade chariot | elsewhere lane |
+| 43 | Met 2021.259, bronze *hu* wine vessel, Eastern Zhou | Met Museum | PD (CC0) — confirm the `isPublicDomain` flag before use | Chinese ritual vessel | elsewhere lane |
+
+**Missing:** no free image of the Dreros law stone itself was found on Commons. The Neapoli/Agios Nikolaos museum or the Greek Ministry of Culture (the Odysseus site was down, 503) would need a permission request. Commission a line drawing of the boustrophedon text from De Rossi's published Greek, which as an ancient text is free.
+
+## 8. Connections
+
+**Within the book:**
+- **Ch. 1, A Land Made of Sea:** why mountains and islands produced many small states. Point back to it in S1 ("Why they never united", claim 50).
+- **Ch. 6, Out of the Dark:** Lefkandi, Zagora and the alphabet. Without writing, no Dreros law (claims 35, 37).
+- **Ch. 8, The Odyssey and EPIC:** the Phaeacians' city is the poem's model polis. Nausithoos "drove a wall about the city, and built houses, and made temples for the gods, and divided the fields" (*Od.* 6.7–10; claim 33). The Cyclopes, who have "neither assemblies for council nor appointed laws" (*Od.* 9.112), are the anti-polis. Quote these only after checking a PD translation scan (Butcher & Lang 1879 or Murray 1919); they were not copied from a scan this session (UNVERIFIED wording). EPIC fans: Odysseus' Ithaca is a kingdom, not a polis; the musical's "home" is a household (*oikos*).
+- **Ch. 12, Living with the Gods:** sanctuaries as civic centres (claims 79–82).
+- **Ch. 14, Greeks Overseas:** colonies as instant poleis. Megara Hyblaia, Syracuse and Cyrene (claims 34, 69); Thucydides 6.3–4 dates.
+- **Ch. 15, Hoplites, Tyrants and Lawgivers:** Dreros' anti-tyranny rule; Peisistratos and the Acropolis (60); Cleisthenes' demes (90).
+- **Ch. 16, Sparta:** the giant territory (22); perioikic towns as dependent poleis (8).
+- **Ch. 17, The Olympic Games:** a victor proclaimed with his polis (48).
+- **Ch. 19, The First Scientists:** Thales' federal plan (56).
+- **Ch. 26, Democracy:** Pnyx, Council, citizenship law of 451/0 (94, 104).
+- **Ch. 28, The Theatre:** theatres as later civic buildings (85).
+- **Ch. 29, A Day in Athens:** Agora and houses (Olynthus, claims 77–78, 103).
+- **Ch. 30, The Other Greeks:** slaves, metics, women (92–100).
+- **Ch. 34, Socrates, Plato, Aristotle:** Aristotle's *Politics* (51–55).
+- **Ch. 35, The Fourth-Century Shuffle:** Mantinea split up in 385 (30).
+
+**Meanwhile, elsewhere (c. 800–500 BCE):**
+- The **Phoenician** cities (Tyre, Sidon) were also city-states, and Carthage led the western Phoenicians after 585 (Livius). A good "the Greeks weren't unique" box.
+- **Etruscan** cities were likewise a league of city-states (Met chariot; 6th century). Treat the twelve-city league as UNVERIFIED: not opened this session.
+- **Assyria, Babylon, Lydia and Persia** were the big territorial monarchies against which the poleis look tiny.
+- **Eastern Zhou China** (from 770) is a world of rival states.
+- **Confucius** was born, traditionally, in 551.
+
+## 9. Sensitive topics
+
+1. **Slavery underpinned the polis.** Present the slave estimates as ranges (claim 97) and do not repeat 400,000 without saying it is rejected. Aristotle's ideal state in *Politics* 7.10 says "the husbandmen should be slaves" (Jowett 1885, vol. 1, p. 224, wording UNVERIFIED in the scan; check before quoting). Don't print it without context. Recommended framing: "The Greek idea of the citizen-community depended on people who were shut out of it."
+2. **Women** were part of the citizen body by birth but had no vote or office (93). Avoid "women were property" as a blanket statement; Ch. 30 handles nuance.
+3. **Mass enslavement after conquest (*andrapodismos*)** happened to whole poleis (Hansen: whole poleis could disappear, claim 30). Mention without gore.
+4. **Colonists and local people.** Megara Hyblaia's land was a gift of the Sikel king Hyblon (Thuc. 6.4). Other colonies took land by force. Many colonists probably married local women (claim 49 on mother-tongues); the evidence is debated. Avoid "empty land" language.
+5. ***Barbaroi*.** Explain it as "people whose speech sounded like 'bar-bar'". Note that it later became an insult; don't use it as the book's own word.
+6. **Aristotle's "political animal"** is often used today as "humans are political". Explain the original: "made to live in a polis".
+7. **Modern nationalism.** "Greece" as one country is modern; avoid implying the poleis were proto-nation-states (claims 44–45).
+
+## 10. Open questions and UNVERIFIED items
+
+1. **The Copenhagen Inventory itself was not opened.** All Inventory statistics come via Hansen 2008 and Hansen 2006. The figures are high-confidence as Hansen's own, but page numbers within the Inventory are not given.
+2. **Territory figures for Sparta (8,400 km²) and Athens (2,500 km²)** come from Devereaux and from Osborne's model via Akrigg. Hansen 2006 gives only "more than 8,000" for Sparta. Print "about 8,000+" and "about 2,500".
+3. **Dreros law museum:** Neapoli (De Rossi 2017, inv. 239) versus Agios Nikolaos (historyofinformation.com, "as of 2009"). It may have moved. Ask the verifier or the Ephorate of Lasithi.
+4. **The Dreros date:** "second half of the 7th century" (De Rossi) or "c. 650" (Hansen). Print "about 650–600 BCE".
+5. **ML 2 wording** came via a secondary transcription, and the ML book was not opened. Q5 is a free translation instead.
+6. **Megara Hyblaia's "4.5 m²" first houses** (claim 70) is almost certainly a slip for c. 4.5 m a side, or similar. Do not print until checked in De Angelis 2003.
+7. **The Megara Hyblaia foundation date:** 728 (Thucydides' count) versus earlier archaeological dates (c. 750). Print "about 728 BCE (traditional date)".
+8. **Linking the Agora boundary stones to Cleisthenes** is an interpretation (claim 65). Print "around 500 BCE".
+9. **The date of the Old Bouleuterion in Athens** is debated (Agathe lists the Bouleuterion 450–400; the earlier "Old Bouleuterion" was not checked).
+10. **The dates of the Thasos gates and reliefs** were not checked. Commons gives none reliably; the circuit is Classical.
+11. **Priene's population** was not found in a source opened this session. Don't print a number.
+12. **Translators' death years and PD outside the USA:**
+    - Jowett 1893: safe.
+    - Godley (believed 1925): UNVERIFIED. If he died in 1925, the text is PD worldwide.
+    - Crawley (believed 1893): UNVERIFIED.
+    - Kenyon (believed 1952): UNVERIFIED. If so, PD in life+70 countries from 2023.
+    - The *Nicomachean Ethics* translator (Chase?): UNVERIFIED.
+13. **Hansen 2006 ch. 12** (town sizes) was read only in a Polish translation (claim 17); English pages not checked.
+14. **Archon-year conversions for Draco (621/0)** were not checked this session. Peisistratos 561/0, 528/7 and Hippias 511/10 rest on *Ath. Pol.* archon names plus standard conversion; the conversion tables were not opened.
+15. **The Alalia date (c. 540)** is modern inference. Herodotus 1.166 gives no year.
+16. **Gutenberg texts** (Crawley, Kenyon, the *Ethics*) were not checked against printed scans as the brief requires. The verifier must compare them with archive.org scans before printing.
+17. **Homer *Od.* 6.7–10 and 9.112 wording** was not copied from a scan.
+18. **Hippodamus' dates:** Aristotle gives none. He is conventionally 5th century, linked to Piraeus (c. 470s–450s?) and Thurii (444/3). The dates were not verified this session beyond Aristotle's "laid out the Piraeus".
+
+## 11. Part III opener: candidate scenes
+
+**Scene A: "The polis has decided" (Dreros, Crete, about 650–600 BCE)**
+> On a hillside in eastern Crete, a mason cuts letters into a long block of grey schist, as long as a tall man. The lines snake back and forth, one right to left, the next left to right. The block will go into the east wall of the temple of Apollo, where the whole town can see it. Its first words are new to the world: "This the polis has decided." No man who has been chief magistrate, the *kosmos*, may hold the post again for ten years. Break the rule, and everything you did in office "shall be nothing". The town is laying down a rule for itself.
+
+Sources:
+- schist, size, temple wall, boustrophedon: De Rossi 2017 (claim 38);
+- the wording: ML 2 via historyofinformation.com and De Rossi (39–40);
+- date: claim 38.
+
+"As long as a tall man": 1.74 m (claim 38).
+
+Not sourced, and flagged as invented: "a mason", and the line "The town is laying down a rule for itself." Keep them as framing or cut them.
+
+**Scene B: "I am the boundary of the agora" (Athens, about 500 BCE)**
+> At the corner of a big open square below the Acropolis, workmen set a marble post into the ground at a fork in the road. Letters run around its top, right to left: *I am the boundary of the agora*. Beyond this line is public ground: the market, the law-courts, the altars, the place where citizens meet. People will pass it for centuries, until their feet wear its top smooth.
+
+Sources:
+- position at the SW corner by a road fork, the retrograde text and the worn top: Agathe records for I 5510 and I 7039 (claim 64);
+- the text and date: Lang & Camp 2004 (63);
+- agora functions: claim 62.
+
+Caution: the "right to left" detail belongs to I 7039. I 5510's text runs round the top and right side. Merging the two stones in one scene is a simplification: say "posts".
+
+**Scene C: "An empty square" (Megara Hyblaia, Sicily, about 728 BCE)**
+> Settlers from Megara have tried three places on Sicily's east coast already: Trotilus, then Leontini, then Thapsus. Now a local king, Hyblon, gives them land on a flat stretch of coast north of what will become Syracuse. They mark out streets and house plots, and leave an open space in the middle. For about a hundred years nobody builds on it. It is the agora, kept for the whole community.
+
+Sources:
+- Trotilus, Leontini, Thapsus, Hyblon's gift and the date: Thucydides 6.4 (Crawley; claim 69);
+- the flat site: claim 61;
+- streets and plots: claim 69;
+- the empty agora: Moniz (67).
+
+Check Thuc. 6.4's wording for "betrayed" and "gave" in a scan.
+
+**Hero images:**
+- Megara Hyblaea vista dall'alto.jpg (Mauro, CC BY-SA 4.0), image #13;
+- Greeceathensagoraview01.jpg (Di Palma, CC BY-SA 4.0), #10;
+- Ancient Agora Panorama (208938095).jpeg (Liakopoulos, CC BY-SA 3.0), #9;
+- for Scene A, Dreros 05.jpg (Tausch, CC BY 3.0), #21, as a site view. No image of the law exists.
+
+Recommendation: Scene A as the text, with the Agora panorama as the image.
+
+## 12. Part III timeline (c. 800–500 BCE)
+
+**Consistency with Part II (`spreads/p2-c99-timeline.html`):** Part II already shows c. 775 Pithekoussai, 776 first Olympics, c. 750 Cumae, 753 Rome, 745–727 Tiglath-pileser III, c. 724 Israel, 720–715 Bocchoris, c. 705–690 Shabaqo, 701 Lachish, c. 700 Lefkandi abandoned, and the Western Zhou to 771. None of these is repeated below. Event 1 overlaps in time with Part II, by design: it is a span.
+
+Format: date — event — source — firmness.
+
+**Greece and the Greek world**
+1. c. 900–700 BCE — The polis takes shape (the date is debated) — Hansen 2006, p. 41 (claim 31) — range, debated.
+2. 734 / 733 BCE — Naxos founded in Sicily, then Syracuse, by Corinthians under Archias — Thuc. 6.3; Livius — traditional (Thucydides' counts).
+3. c. 728 BCE — Megara Hyblaia founded, with a planned agora — Thuc. 6.4 (claim 69) — traditional.
+4. 689/8 BCE — Gela founded "forty-five years after Syracuse" — Thuc. 6.4 — traditional.
+5. c. 660–630 BCE — The first coins, of electrum, in Lydia and Ionia — Meadows 2021, p. 450 — firm-ish (archaeological).
+6. c. 650 BCE — The polis is attested at Thasos (Archilochus) and Sparta (Tyrtaeus) — Hansen 2006, p. 41 (32) — approximate.
+7. c. 650 BCE — The Chigi vase shows hoplites in a phalanx; Corinthian helmet 650–600 (Met 20.51.2) — Commons description; Met — approximate, art-historical.
+8. c. 650 BCE — Kolophon founds Siris in southern Italy — Hansen 2006, p. 54 — approximate.
+9. c. 650–600 BCE — The Dreros law: "This the polis has decided" — De Rossi 2017 (38) — approximate.
+10. c. 630 BCE — Thera founds Cyrene in Libya (Battus I c. 631–599) — Hansen 2006, p. 52; Livius — traditional.
+11. 628/7 BCE — Selinus founded "a hundred years" after Megara Hyblaia — Thuc. 6.4 — traditional.
+12. 621/0 BCE — Draco's laws at Athens — standard archon date (conversion UNVERIFIED this session) — traditional.
+13. 594/3 BCE — Solon archon: ends debt-slavery — Livius; Akrigg (claim 100) — firm (archon year).
+14. c. 590–580 BCE — The New York kouros carved (Met 32.11.1); the Halieis acropolis destroyed — Met; Boyd & Jameson (71) — approximate.
+15. 585 BCE — The eclipse Thales was said to predict ends a Lydian–Median battle — Hdt. 1.74, Godley's note "May 28, 585 B.C." — firm date for the eclipse; the story is traditional.
+16. c. 580 BCE — Acragas (Agrigento) founded from Gela — Thuc. 6.4 (108 years after Gela) — traditional.
+17. 561/0 BCE — Peisistratos seizes the Acropolis — *Ath. Pol.* 14 (archon Comeas) (60) — firm-ish.
+18. c. 546 BCE — After Persia conquers Ionia, Thales and Bias propose Greek unity plans — Hdt. 1.170 (56) — approximate.
+19. c. 540 BCE — Phocaeans fight Etruscans and Carthaginians off Sardinia (Alalia) — Hdt. 1.166 — approximate (Herodotus gives no year).
+20. 550–500 BCE — Altar of the Twelve Gods built in the Athenian Agora — Agathe monument record (66) — approximate.
+21. late 6th century BCE — The Southeast Fountain House supplies public water in Athens — Agathe (84) — approximate.
+22. 528/7 BCE — Peisistratos dies; his sons Hippias and Hipparchos rule — *Ath. Pol.* 17 (archon Philoneos) — firm-ish.
+23. 511/10 BCE — Hippias expelled from Athens — *Ath. Pol.* 19 (archon Harpactides) — firm-ish.
+24. 508/7 BCE — Cleisthenes' reforms: 10 tribes, demes (claim 90) — *Ath. Pol.* 21; Livius — firm.
+25. c. 500 BCE — Boundary stones mark the Athenian Agora — Lang & Camp 2004; Agathe (63–64) — approximate.
+
+**Meanwhile, elsewhere**
+26. 770 BCE — The Eastern Zhou period begins in China — Met 2021.259 record — conventional.
+27. 668–627 BCE — Ashurbanipal rules Assyria from Nineveh — Met 322030 record — firm.
+28. 664–610 BCE — Psamtik (Psammetichus) I reunites Egypt — Livius — firm.
+29. c. 620 BCE — Greek traders settle at Naukratis in Egypt — Livius — approximate.
+30. 612 BCE — Nineveh sacked by Babylonians and Medes — Livius — firm.
+31. 587/586 BCE — Nebuchadnezzar II (r. 605–562) destroys Jerusalem — Livius; Met 321676 — firm.
+32. c. 585 BCE — Tyre submits to Babylon; Carthage takes the lead among western Phoenicians — Livius — approximate.
+33. 560–546 BCE — Croesus of Lydia strikes gold coins — Met 26.59.2; Livius (Croesus 560–547) — firm-ish.
+34. 551 BCE — Confucius born (traditional date) — SEP "Confucius" — traditional.
+35. 550–539 BCE — Cyrus of Persia defeats the Medes (550), takes Sardis (c. 547) and Babylon (Oct. 539) — Livius — firm.
+36. 525 / 522 BCE — Cambyses conquers Egypt; Darius I becomes king (522–486) — Livius — firm.
+
+Optional extras, outside the 36:
+- the Etruscan Monteleone chariot, 2nd quarter of the 6th century (Met 03.23.1);
+- the Buddha, "fl. circa 450 BCE" (SEP). He is outside Part III. Do not put him at c. 563, the old traditional date.
+
+## 13. Bibliography (sources opened in this session)
+
+**Primary, in printed public-domain translations (scans):**
+- Aristotle, *Politics*, trans. B. Jowett, *The Politics of Aristotle*, vol. 1 (Oxford: Clarendon, 1885). archive.org `politicsofaristo01arisuoft`.
+- Herodotus, trans. A. D. Godley, Loeb Classical Library, vol. I (archive.org `herodotus01hero`), vol. III (1938 reprint) and vol. IV (1930 reprint).
+
+**Primary, in Gutenberg e-texts (not checked against a scan):**
+- Thucydides, trans. R. Crawley (1874), Gutenberg #7142.
+- [Aristotle], *Athenian Constitution*, trans. F. G. Kenyon (1891), Gutenberg #26095.
+- Aristotle, *Nicomachean Ethics* (Everyman translation), Gutenberg #8438.
+
+**Scholarship:**
+- M. H. Hansen, *Polis: An Introduction to the Ancient Greek City-State* (Oxford 2006), chs. 4–8, via a course PDF (St Olaf College); ch. 12 in Polish translation.
+- M. H. Hansen, "An Update on the Shotgun Method", *GRBS* 48 (2008), pp. 259–286.
+- F. De Rossi, on the Dreros law, *Axon* 1.2 (2017) (open access, CC BY 4.0).
+- R. Meiggs & D. Lewis, *A Selection of Greek Historical Inscriptions* (1969), no. 2, via https://www.historyofinformation.com/detail.php?id=4092 (secondary).
+- M. Lang & J. McK. Camp II, *The Athenian Citizen: Democracy in the Athenian Agora* (ASCSA 2004).
+- T. D. Boyd & M. H. Jameson, "Urban and Rural Land Division in Ancient Greece", *Hesperia* 50 (1981), pp. 327–342.
+- D. M. Robinson, "The Residential Districts and the Cemeteries at Olynthos", *AJA* 36 (1932), pp. 118–138.
+- W. Raeck, on the Priene excavations, *Forschung Frankfurt* (2005).
+- B. Akrigg, *Population and Economy in Classical Athens* (Cambridge 2019), ch. 4 and pp. 90–93, 129–130; J. Blok's review of it.
+- A. Meadows, on early coinage, *Revue numismatique* (2021), p. 450.
+- M. Moniz, MA thesis on Megara Hyblaia (McMaster University, 2014).
+- Kirkpatrick (2015), thesis on Greek town planning (citing Cahill 2000, *Household and City Organization at Olynthus*).
+- B. Devereaux, *A Collection of Unmitigated Pedantry* (acoup.blog), 2023 post on polis sizes.
+- *Stanford Encyclopedia of Philosophy*: "Confucius"; "Buddha".
+
+**Databases:**
+- Agathe.gr (Athenian Agora excavation database): I 5510, I 7039 and monument records.
+- Pleiades (pleiades.stoa.org): all IDs in section 3A, checked via JSON.
+- Livius.org: Syracuse, Naxos, Cyrene, Battus, Solon, Cleisthenes, Peisistratos, Croesus, Cyrus, Cambyses, Darius, Nebuchadnezzar, Psammetichus, Naukratis, Pythagoras, Carthage.
+- The Metropolitan Museum of Art Collection API: objects listed in section 7.
+- Wikimedia Commons file pages and the imageinfo API: files listed in section 7. Used for licences and descriptions only, not for facts.
+- Institut Arkaia (Aix-Marseille), Megara Hyblaia fieldwork page.
