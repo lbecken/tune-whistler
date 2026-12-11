@@ -386,3 +386,122 @@ Song and saga names are from the verified `00-epic-and-homer.md` (A3 song list; 
 | Mayor's griffin hypothesis | 1989 paper; book 2000 (new ed. 2023) | Portsmouth release; Princeton UP |
 | Witton & Hing paper | June 2024, *Interdisciplinary Science Reviews* | Portsmouth release (21 June 2024) |
 
+---
+
+## POPULAR ERRORS TO AVOID
+
+1. **"Hercules" is his Greek name.** It is the Latin form (Ovid's Latin uses *Hercules*, *Herculeus*); the Greek is Ἡρακλῆς, Herakles/Heracles (Apollodorus 2.4.12 Greek, Ἡρακλέα). Beware: Frazer's 1921 English Apollodorus itself says "Hercules". Use "Heracles" in the book and explain "Hercules" once (Disney's *Hercules*, 1997, uses the Roman name — Stafford's Leeds slides show it; https://herculesproject.leeds.ac.uk/wp-content/uploads/sites/7/2016/12/EJS.pdf).
+2. **Pegasus was not Heracles' horse.** Disney's *Hercules* gives him Pegasus (Stafford slides above), but in Greek myth Pegasus belongs to Bellerophon (Pindar Ol. 13.63–92; Apollodorus 2.3.2) and ends up carrying Zeus' thunderbolts (Hesiod Th. 285–286). No ancient source opened links Pegasus to Heracles.
+3. **Perseus did not ride Pegasus.** Pegasus is born at the moment Perseus beheads Medusa (Th. 280–281); Perseus flies on winged sandals (Hesiod *Shield* 220; Apollodorus 2.4.2). The Perseus-on-Pegasus picture is a much later (post-classical) mix-up; when exactly it began is UNVERIFIED in this session.
+4. **Sirens were not mermaids.** Bird-women in Greek art and in Apollonius (4.898–899); Homer gives no body (Chapter 8 item 65; 00-EPIC 65).
+5. **Medusa was not "always" a beautiful victim — nor always a monster.** Archaic texts and art make her monstrous (Shield 233–237; Apollodorus 2.4.2; Corfu pediment c. 580 BCE), but Pindar already calls her "fair-cheeked" (Pyth. 12.16) and 5th-century painters give her a lovely face (Met 45.11.1). Ovid (Met. 4) is the source for the temple, the assault and the snakes as Minerva's punishment.
+6. **"Twelve labours" was not fixed from the start.** Apollodorus' oracle says ten (2.4.12); Euripides' *Heracles* lists a different set (359–435); the twelve as a group first appear together on the Olympia metopes (470–456 BCE).
+7. **The labours did not come after the madness in every version.** Apollodorus and Diodorus: madness first, labours as penance. Euripides: labours first, madness after (*Heracles* 822–842).
+8. **The Hydra did not always have many heads.** Pausanias thought it had one (2.37.4); counts vary from 9 to 100.
+9. **Cerberus did not always have three heads.** Hesiod: fifty (Th. 312).
+10. **Homer's Bellerophon has no Pegasus** (Il. 6.155–195); Pegasus enters by Hesiod (Th. 325).
+11. **The Cyclopes are not all one kind.** Hesiod's three smiths of the thunderbolt vs Homer's cave-dwelling shepherds (Th. 139–146; Od. 9).
+12. **The Sphinx's riddle as quoted in popular books ("morning … noon … evening") is not Apollodorus' wording**, which is "one voice … four-footed and two-footed and three-footed" (3.5.8). Do not invent a "classic" text.
+13. **Theseus did not kill the Minotaur with a sword in every source** — Apollodorus says "with his fists" (*Epit.* 1.9).
+14. **"Atalanta was the only woman Argonaut"** — not in Apollodorus' crew list as opened (1.9.16 continuing; not fully read — UNVERIFIED either way). Her firm ancient credits are the boar hunt, wrestling Peleus and the footrace (Apollodorus 1.8.2, 3.9.2).
+15. **"The Protoceratops–griffin link is proven."** It is a hypothesis, strongly challenged (Witton & Hing 2024).
+
+---
+
+## STRIKING DETAILS FOR A 15-YEAR-OLD
+
+1. Eurystheus was so scared of Heracles that he had a bronze jar built underground to hide in, and sent orders through a herald (Apollodorus 2.5.1). Vase-painters loved showing him diving into it (Louvre E 701).
+2. Heracles cleaned the Augean stables "in a single day" by diverting two rivers (Apollodorus 2.5.5) — and then was told it didn't count because he'd asked to be paid.
+3. When the Sun was too hot, Heracles aimed his bow at him; the Sun, impressed, lent him a giant golden cup to sail the Ocean (Apollodorus 2.5.10).
+4. Atlas nearly tricked Heracles into holding up the sky forever; Heracles asked him to hold it "just for a moment" while he put a pad on his head — and walked off with the apples (Apollodorus 2.5.11).
+5. Pausanias, the ancient travel writer, thought the Hydra really had one head and that a poet added the rest "in order that the beast might appear more frightful" (2.37.4).
+6. Hesiod's Cerberus is a reverse bouncer: he wags his tail at people coming into the Underworld but eats anyone trying to leave (Th. 769–774).
+7. The Chimaera of Arezzo was dug up by Renaissance builders in 1553; the Medici duke cleaned its fellow bronzes himself with the goldsmith Benvenuto Cellini (Getty).
+8. Typhon's hundred snake-heads could bark like puppies, bellow like a bull and roar like a lion (Th. 829–835).
+9. Athena invented the pipes (aulos) to copy the wailing of the Gorgons (Pindar Pyth. 12).
+10. Talos, a bronze giant, ran round Crete three times a day throwing rocks at ships — undone by a single vein in his ankle (Apollonius 4.1638–1688).
+11. Theseus' tomb in Athens was a safe refuge for runaway slaves (Plutarch *Thes.* 36.2).
+12. The Spartans won a war by stealing a dead hero's bones from a blacksmith's yard (Herodotus 1.67–68).
+13. Medusa's blood gave birth to a winged horse (Th. 280–281).
+14. Heracles killed his music teacher with a lyre (Apollodorus 2.4.9) — and got off by pleading self-defence.
+15. Atalanta was raised by a bear, out-wrestled Achilles' father, and lost a race only because she stopped to pick up golden apples (Apollodorus 3.9.2).
+
+---
+
+## QUOTABLE PASSAGES (public-domain translations; text copied exactly from the Perseus/Gutenberg/LacusCurtius files named)
+
+Copyright note: Frazer (1921), Evelyn-White (1914), Murray (1919, 1924–25), Perrin (1914), Godley (1920), Jones (Pausanias vol. 1–3, 1918–1926?), Smyth (1922), More (1922) and Seaton (1912) were all published before 1929 and are public domain in the United States. UK/EU status depends on the translator's death date (Frazer d. 1941, Murray d. 1940, Evelyn-White d. 1924, Godley d. 1925, Perrin d. 1920, Smyth d. 1937, Jones d. 1963 — death dates UNVERIFIED in this session). **Flag:** W. H. S. Jones lived until the 1960s (UNVERIFIED), so his Pausanias may still be in copyright in the UK/EU; quote Pausanias sparingly or paraphrase if the book is printed in the UK. Oldfather's Diodorus (1935) is declared public domain by LacusCurtius (US renewal check by Bill Thayer).
+
+1. **Hesiod, *Theogony* 950–955 (Evelyn-White 1914)** — Heracles' reward:
+   "And mighty Heracles, the valiant son of neat-ankled Alcmena, when he had finished his grievous toils, made Hebe the child of great Zeus and goldshod Hera his shy wife in snowy Olympus. Happy he! For he has finished his great work and lives amongst the undying gods, untroubled and unaging all his days."
+2. **Hesiod, *Theogony* 769–774 (Evelyn-White)** — Cerberus:
+   "A fearful hound guards the house in front, pitiless, and he has a cruel trick. On those who go in he fawns with his tail and both his ears, but suffers them not to go out back again, but keeps watch and devours whomever he catches going out of the gates of strong Hades and awful Persephone."
+3. **Hesiod, *Theogony* 319–324 (Evelyn-White)** — the Chimera:
+   "She was the mother of Chimaera who breathed raging fire, a creature fearful, great, swift footed and strong, who had three heads, one of a grim-eyed lion, another of a goat, and another of a snake, a fierce dragon"
+4. **Apollodorus 2.4.12 (Frazer 1921)** — the oracle (note "Hercules"):
+   "she told him to dwell in Tiryns, serving Eurystheus for twelve years and to perform the ten labours imposed on him, and so, she said, when the tasks were accomplished, he would be immortal."
+5. **Apollodorus 2.5.1 (Frazer)** — Eurystheus' jar:
+   "They say, too, that in his fear he had a bronze jar made for himself to hide in under the earth, and that he sent his commands for the labours through a herald, Copreus, son of Pelops the Elean."
+6. **Apollodorus 3.5.8 (Frazer)** — the riddle:
+   "What is that which has one voice and yet becomes four-footed and two-footed and three-footed?"
+7. **Homer, *Iliad* 6.181–183 (Murray)** — the Chimaera:
+   "in the fore part a lion, in the hinder a serpent, and in the midst a goat, breathing forth in terrible wise the might of blazing fire. And Bellerophon slew her, trusting in the signs of the gods."
+8. **Homer, *Odyssey* 11.601–604 (Murray 1919)**:
+   "And after him I marked the mighty Heracles—his phantom; for he himself among the immortal gods takes his joy in the feast, and has to wife Hebe, of the fair ankles, daughter of great Zeus and of Here, of the golden sandals."
+9. **Herodotus 3.116.1–2 (Godley 1920, Perseus text)** — griffins:
+   "it is said that one-eyed men called Arimaspians steal it from griffins. But I do not believe this, that there are one-eyed men who have a nature otherwise the same as other men."
+10. **Aeschylus, *Prometheus Bound* 803–804 (Smyth 1922)**:
+   "Beware of the sharp-beaked hounds of Zeus that do not bark, the gryphons"
+11. **Pausanias 2.37.4 (Jones 1918 — see copyright flag)**:
+   "It had, however, in my opinion, one head, and not several. It was Peisander of Camirus who, in order that the beast might appear more frightful and his poetry might be more remarkable, represented the hydra with its many heads."
+12. **Plutarch, *Theseus* 36.2 (Perrin 1914)**:
+   "and there was found a coffin of a man of extraordinary size, a bronze spear lying by its side, and a sword."
+13. **Apollonius, *Argonautica* 4.896–898 (Seaton 1912)** — the Sirens:
+   "and at that time they were fashioned in part like birds and in part like maidens to behold."
+14. **Ovid, *Metamorphoses* 4 (More 1922, his lines 1190–1192)** — Medusa:
+   "To punish that great crime Minerva changed the Gorgon's splendid hair to serpents horrible."
+   (Check against a scan of More's 1922 printing before use; Perseus files can contain small digitisation errors.)
+
+Not quotable (not public domain in the edition on Perseus): Pindar (Svarlien 1990) — use the literal renderings in this dossier, marked "lit.". Perseus' Coleridge *Heracles* and Jebb *Trachiniae* are "modernized by Perseus" — paraphrase only.
+
+---
+
+## SENSITIVE TOPICS — how to tell them
+
+1. **Heracles killing his children.** All main sources make it madness sent by Hera, followed by horror and remorse (Apollodorus 2.4.12; Diodorus 4.11.1–2; Euripides *Heracles* 822–842, 1418–1426). Tell it in one or two plain sentences without detail ("In a fit of madness sent by Hera, Heracles killed his own children. When he recovered, he was horrified…"). Avoid Apollodorus' detail of throwing them into the fire. Euripides' ending, where Theseus helps the broken Heracles home to Athens, is a good note on friendship and recovery.
+2. **Medea killing her children.** Euripides makes Medea do it deliberately (*Medea* 1236–1250); Apollodorus records an older-sounding alternative in which the Corinthians killed them (1.9.28). Tell it as tragedy, not horror: "In Euripides' famous play…"; mention that other versions blamed the Corinthians. No method.
+3. **Medusa in Ovid.** The Latin says Neptune violated (*vitiasse*) her in Minerva's temple and that she was punished. Suggested wording: "In the Roman poet Ovid's version, Medusa was a beautiful young woman attacked by Neptune (Poseidon) in Minerva's temple — and it was Medusa whom the goddess punished." Many modern readers see this as a story about blaming victims; that reading is modern, and the book can say so. Avoid "seduced" (More's "attained her love" is a 1922 euphemism). Hesiod's version is consensual ("in a soft meadow amid spring flowers", Th. 278–279).
+4. **The Amazons.** Apollodorus' detail that they cut off a breast (2.5.9) is a Greek folk etymology; do not illustrate it. Present the Amazons as the Greeks' imagined warrior women, whom heroes fight and often kill (Hippolyte in Apollodorus 2.5.9; Bellerophon Il. 6.186). Archaeology of real Scythian women warriors would need its own sourcing (UNVERIFIED in this session — Adrienne Mayor's *The Amazons*, Princeton 2014, not opened).
+5. **Sexual violence elsewhere**: Zeus and Alcmena (deception, Apollodorus 2.4.8), Danae, Pasiphae and the bull, the centaurs attacking Atalanta, Thespius' fifty daughters. Keep to "Zeus fathered…"; omit Pasiphae's details (say "the Minotaur was born to Queen Pasiphae").
+6. **Human remains**: hero "bones" (Orestes, Theseus) may have been ancient human or fossil animal bones — treat as a "mystery" box without gore.
+7. **Ethnic stereotypes**: Busiris the Egyptian who sacrificed strangers, the "Ethiopian" Andromeda, Diomedes "the Thracian" — Greek stories about foreigners as monsters or savages. A sentence on Greek "us and them" thinking is worth including (link to Chapter on Persians, if any).
+
+---
+
+## CONNECTIONS
+
+- **Chapter 2 (Minoans)**: Minotaur, Labyrinth, Daedalus, Ariadne — use 02 safe-to-print 31–32. The Cretan bull of labour 7 is the Minotaur's father (Apollodorus 2.5.7, 3.1.4).
+- **Chapter 3 (Mycenaeans)**: Perseus "fortified Midea and Mycenae" (Apollodorus 2.4.4); Heracles serves the king of Mycenae/Tiryns; Late-8th-century offerings in Mycenaean tombs (Prosymna, Menelaion) show later Greeks honouring the Bronze Age dead.
+- **Chapters 4/7 (Troy, Iliad)**: Heracles' bow passes to Philoctetes (Diodorus 4.38.4); Heracles earlier sacked Troy over Laomedon's broken promise (Apollodorus 2.5.9); Bellerophon's story is told by his grandson Glaucus in Iliad 6; Achilles' tutor Chiron.
+- **Chapter 8 (Odyssey) and EPIC**: Odysseus meets Heracles' ghost (Od. 11.601–626); fears the Gorgon's head (Od. 11.633–635); the Argo passed the Wandering Rocks (12.69–72); Circe is Medea's aunt (Th. 956–962). EPIC's Cyclops, Sirens, Scylla and Charybdis — see the EPIC section above.
+- **Underworld chapter**: Orpheus; Heracles and Theseus in Hades; Cerberus.
+- **Olympics / Olympia**: Diodorus says Heracles founded the Olympic Games (4.14.1); the labours on the temple of Zeus.
+- **Meanwhile, elsewhere**: the Egyptian sphinx of Senwosret III (c. 1878–1840 BCE; Met 17.9.2) is over a thousand years older than the Greek sphinxes; griffins appear at Susa (Iran) in the 4th millennium BCE (Witton 2016).
+
+---
+
+## OPEN QUESTIONS AND UNVERIFIED ITEMS
+
+1. Etymology of "Herakles" ("glory of Hera") — not sourced.
+2. Heracles as *the* most-worshipped hero — superlative not sourced to a scholarly text (OCD/Stafford not opened).
+3. Exact order and side of the Olympia metopes (west side order) — FHW only; check Ashmole & Yalouris 1967 or the Olympia museum.
+4. Louvre inventory numbers for Olympia metopes (Ma 716/717/718) — Commons and Cambridge give them in slightly different forms; check Louvre.
+5. Dates of: Euripides' *Heracles* (c. 420 BCE per Stafford slide; c. 416 often cited), Sophocles' *Trachiniae*, Pindar Pyth. 4 (462?) and Pyth. 12 (490?), Apollonius (3rd c. BCE), Ovid's *Metamorphoses* (c. 8 CE). Euripides' *Medea* 431 BCE is confirmed by La Trobe's Paul Salmond (The Conversation, 19 Nov 2018: "performed first in the spring of 431 BC … the festival judges placed it third") — **medium-high**.
+6. Earliest images of Heracles, Theseus/Minotaur, the Hydra, Orpheus (Sicyonian treasury), Atalanta (François Vase), Medea (Etruscan olpe from Caere) — not opened.
+7. The Met's Medusa essay and its exact wording on the Polygnotos pelike.
+8. Hesiod's "she" at Th. 295, 319, 326 — parentage of Echidna, Chimera, Sphinx genuinely ambiguous.
+9. Antonaccio *Hesperia* volume/year (61, 1992?) — check.
+10. Pausanias translator Jones' UK copyright status.
+11. Perseus-on-Pegasus: when the mix-up began.
+12. Bellerophon's fall from Pegasus — ancient locus (Pindar Isthmian 7) not opened.
+
