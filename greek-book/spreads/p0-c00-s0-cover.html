@@ -1,0 +1,29 @@
+<section class="spread single cover cover-a" data-part="0" data-title="Cover" data-furniture="none">
+<style>
+  .cover-a { background: #1B1714; --cream: #F3EBDA; --gold: #C79A3E; }
+  .cover-a .cv { grid-column: bleed-l / bleed-r; grid-row: bleed-t / bleed-b; position: relative; }
+  .cover-a .cv > * { position: absolute; left: 14mm; right: 14mm; text-align: center; }
+  /* subtle warm vignette behind the cup */
+  .cover-a .glow { inset: 0; left: 0; right: 0; background: radial-gradient(ellipse 62% 44% at 50% 57%, rgba(150, 62, 26, .28), rgba(27, 23, 20, 0) 70%); }
+  .cover-a .kicker { top: 14.5mm; font: 400 10.5pt/1 var(--f-greek); letter-spacing: .12em; color: var(--gold); }
+  .cover-a h1 { top: 24.5mm; margin: 0; font: 600 63pt/0.9 var(--f-display); letter-spacing: .045em; color: var(--cream); white-space: nowrap; padding-left: .045em; }
+  .cover-a .sub { top: 50mm; font: italic 500 22pt/1 var(--f-display); letter-spacing: .01em; color: var(--gold); }
+  .cover-a .tondo { left: 50%; top: 69.5mm; width: 168mm; height: 164mm; transform: translateX(-50%);
+    border-radius: 50%; box-shadow: 0 0 0 2.6mm #1B1714, 0 0 0 3mm rgba(199, 154, 62, .85), 0 4mm 14mm rgba(0, 0, 0, .6); }
+  .cover-a .tondo img { width: 100%; height: 100%; object-fit: fill; clip-path: ellipse(49.6% 49.6% at 50% 50%); }
+  .cover-a .line { top: 245mm; font: 500 9.6pt/1 var(--f-sans); letter-spacing: .22em; text-transform: uppercase; color: var(--cream); }
+  .cover-a .band { left: 38mm; right: 38mm; top: 254.8mm; height: 3.2mm; background: var(--gold);
+    -webkit-mask: var(--meander) repeat-x center center / auto 100%; mask: var(--meander) repeat-x center center / auto 100%; opacity: .9; }
+  .cover-a .imprint { top: 263.5mm; font: 400 8pt/1 var(--f-sans); letter-spacing: .3em; text-transform: uppercase; color: rgba(243, 235, 218, .7); }
+</style>
+<div class="cv">
+  <div class="glow"></div>
+  <div class="kicker" lang="el">ἐπὶ οἴνοπα πόντον</div>
+  <h1>WINE-DARK SEA</h1>
+  <div class="sub">The Epic Story of Ancient Greece</div>
+  <figure class="tondo" style="margin:0"><img data-img="cover-exekias-dionysus-cup" alt="Dionysus reclines in a ship whose mast sprouts a grapevine, dolphins all around: the interior of the Dionysus Cup by Exekias, c. 530 BCE"></figure>
+  <div class="line">From the heroes of Troy to the heirs of Alexander</div>
+  <div class="band"></div>
+  <div class="imprint">An illustrated history</div>
+</div>
+</section>

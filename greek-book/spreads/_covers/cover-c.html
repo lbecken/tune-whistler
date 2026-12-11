@@ -7,7 +7,7 @@
   .cover-c .title { left: 12mm; right: 12mm; top: 26mm; text-align: center; color: var(--glaze); }
   .cover-c h1 { margin: 0; font: 800 53pt/1 var(--f-sans); letter-spacing: .1em; padding-left: .1em; white-space: nowrap; }
   .cover-c .sub { margin-top: 3.5mm; font: italic 600 20pt/1 var(--f-display); letter-spacing: .01em; }
-  .cover-c .foot { left: 12mm; right: 12mm; top: 233mm; text-align: center; color: var(--cream); }
+  .cover-c .foot { left: 12mm; right: 12mm; top: 234mm; text-align: center; color: var(--cream); }
   .cover-c .line { font: italic 500 17pt/1.1 var(--f-display); }
   .cover-c .band { margin: 6.5mm auto 0; width: 120mm; height: 3.2mm; background: var(--clay);
     -webkit-mask: var(--meander) repeat-x center center / auto 100%; mask: var(--meander) repeat-x center center / auto 100%; }
@@ -18,7 +18,7 @@
   <defs>
     <!-- black-figure dolphin, facing right, ~42 mm long; incised belly line in clay colour -->
     <g id="cc-dolphin">
-      <path fill="#1B1714" d="M42,0.6 C39,0.2 36.5,-0.6 35,-1.6 C33.5,-4.2 30,-5.6 25,-5.6 C22.5,-6.5 20.5,-9.5 17,-10.4 C17.8,-8.4 17.6,-6.6 16,-5.2 C11,-4.2 6.5,-2.6 3.5,-1.2 C2,-2.8 0,-4.6 -2.6,-5.6 C-1.6,-3.4 -1.2,-1.4 -0.2,0 C-1.2,1.4 -1.6,3.4 -2.6,5.4 C0,4.4 2,2.8 3.5,1.4 C8,3.2 14,4.6 21,4.6 C21.8,6 21.4,8.6 19.8,10 C22.6,8.8 24.6,6.6 25.2,4.4 C30,3.8 33.6,2.6 35.4,1.4 C37.6,1.6 40,1.4 42,0.6 Z"/>
+      <path fill="#1B1714" d="M42,0.6 C39,0.2 36.5,-0.6 35,-1.6 C33.5,-4.2 30,-5.6 25,-5.6 C22.5,-6.5 20.5,-9.5 17,-10.4 C17.8,-8.4 17.6,-6.6 16,-5.2 C11,-4.2 6.5,-2.6 3.5,-1.2 C2,-2.8 0,-4.6 -2.6,-5.6 C-1.6,-3.4 -1.2,-1.4 -0.2,0 C-1.2,1.4 -1.6,3.4 -2.6,5.4 C0,4.4 2,2.8 3.5,1.4 C8,3.2 14,4.6 21,4.6 C21.4,5.6 20.6,7.4 19,8.4 C22,7.8 24,6.2 25.2,4.4 C30,3.8 33.6,2.6 35.4,1.4 C37.6,1.6 40,1.4 42,0.6 Z"/>
       <path fill="none" stroke="#BF5A2E" stroke-width=".35" stroke-linecap="round" d="M7,1.6 C15,3.2 25,3 33.5,0.9 M35.6,0.5 L40.5,0.6"/>
       <circle cx="33" cy="-1.9" r=".6" fill="#BF5A2E"/>
     </g>
@@ -30,7 +30,7 @@
   <!-- the reserved panel (clay) on the black body of the vase -->
   <rect x="12" y="12" width="192" height="208" fill="#BF5A2E"/>
   <!-- tongue frieze at the top of the panel -->
-  <rect x="12" y="12" width="192" height="1.6" fill="#1B1714"/>
+  <rect x="11" y="11" width="194" height="2.6" fill="#1B1714"/>
   <rect x="12" y="13.6" width="192" height="6" fill="url(#cc-tongues)"/>
 
   <!-- ===== the ship (drawn at 1:1, scaled up a touch around the panel centre) ===== -->
@@ -47,7 +47,6 @@
   <path d="M61,75.6 Q105,70.4 151,75.6 C152.6,92 152.2,110 149.5,127 C139,123 124,131 105,127.5 C88,124.5 75,131 62.5,126.5 C59.6,110 59.4,92 61,75.6 Z" fill="#F2E7CF"/>
   <g clip-path="url(#cc-sailclip)" stroke="#1B1714" fill="none">
     <path stroke-width=".42" d="M67.5,70 C66.5,95 66.5,110 67.5,132 M74.5,70 C74,95 74,110 74.5,132 M81.5,70 V132 M88.5,70 V132 M95.5,70 V132 M115.5,70 V132 M122.5,70 V132 M129.5,70 C130,95 130,110 129.5,132 M136.5,70 C137.3,95 137.3,110 136.5,132 M143.5,70 C144.6,95 144.6,110 143.5,132"/>
-    <path stroke-width=".32" d="M58,101 Q105,96.5 154,101" opacity=".6"/>
   </g>
   <rect x="104.4" y="72" width="2.5" height="58" fill="#1B1714"/>
   <path d="M57,76.6 Q105,70.2 155,76.6" stroke="#1B1714" stroke-width="2" fill="none" stroke-linecap="round"/>
@@ -108,11 +107,14 @@
   </g>
 
   <!-- dolphins -->
-  <use href="#cc-dolphin" transform="translate(24 199) rotate(-9) scale(.8)"/>
-  <use href="#cc-dolphin" transform="translate(84 201.5) rotate(3) scale(.8)"/>
-  <use href="#cc-dolphin" transform="translate(146 197) rotate(-10) scale(.8)"/>
+  <use href="#cc-dolphin" transform="translate(162 92) rotate(32) scale(.62)"/>
+  <use href="#cc-dolphin" transform="translate(54 92) scale(-1 1) rotate(32) scale(.62)"/>
+  <use href="#cc-dolphin" transform="translate(30 199) rotate(-7) scale(.76)"/>
+  <use href="#cc-dolphin" transform="translate(92 200.5) rotate(4) scale(.76)"/>
+  <use href="#cc-dolphin" transform="translate(150 197.5) rotate(-9) scale(.76)"/>
 
   <!-- breaking waves along the foot of the panel: the black body below is the sea -->
+  <rect x="11" y="217.6" width="194" height="5" fill="#1B1714"/>
   <g transform="translate(0 208)">
     <use href="#cc-wave" x="12"/><use href="#cc-wave" x="36"/><use href="#cc-wave" x="60"/><use href="#cc-wave" x="84"/>
     <use href="#cc-wave" x="108"/><use href="#cc-wave" x="132"/><use href="#cc-wave" x="156"/><use href="#cc-wave" x="180"/>
