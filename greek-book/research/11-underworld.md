@@ -532,6 +532,53 @@ Kerameikos (Athens) → Daphni → shrine of Aphrodite (Haidari) → the Rheitoi
 
 ---
 
+## IMAGE WISHLIST
+
+All Wikimedia Commons titles below were confirmed to exist through the Commons API (imageinfo/extmetadata, batched requests with User-Agent `WineDarkSeaBook/0.1 (personal educational book project)`) on 11 Dec 2026; the licence is the `LicenseShortName` returned. Met items were confirmed through the Met Open Access API (`isPublicDomain: true`); Cleveland items through the Cleveland Open Access API (`share_license_status: CC0`). ArchaiOptix and museum-photo files may carry notes about museum restrictions on commercial use; flag for the image log.
+
+| # | Item | Holder / ID / date | File or record | Licence |
+|---|---|---|---|---|
+| 1 | **Charon, Hermes and a young man**, white-ground lekythos, Sabouroff Painter, c. 450 BCE | Met **21.88.17** | `File:Terracotta lekythos (oil flask) MET DP102162.jpg`; Met object 251043 | CC0 |
+| 2 | **Charon waits for a little boy with a toy cart and his mother**, white-ground lekythos, Painter of Munich 2335, c. 430 BCE | Met **09.221.44** | `File:Terracotta lekythos (oil flask) MET DT244067.jpg`; Met 248182 | CC0 |
+| 3 | **Return of Persephone** (Hermes, Hecate with torches, Demeter), red-figure bell-krater, Persephone Painter, c. 440 BCE | Met **28.57.23** | `File:Terracotta bell-krater (bowl for mixing wine and water) MET DP116943.jpg`; Met 252973 (tags Persephone, Demeter, Hermes; scene reading from tags + standard identification — medium) | CC0 |
+| 4 | **Great Eleusinian Relief** (Demeter, Persephone, Triptolemus), marble, c. 440–430 BCE (date standard, not checked) | Athens NAM **126** | `File:Great Eleusinian relief (NAMA 126).jpg`; details `…detail of Persefone, NAMA 126, 225619.jpg`, `…detail of Triptolemos, NAMA 126, 225618.jpg` | CC BY-SA 4.0 (Yair Haklai; Zde) |
+| 5 | **Roman copy fragments of the Great Eleusinian Relief**, ca. 27 BCE–14 CE | Met **14.130.9** | `File:Ten marble fragments of the Great Eleusinian Relief MET DT203390.jpg`; Met 248899 | CC0 |
+| 6 | **Votive plaque with scenes of the Eleusinian Mysteries** (probably the "Ninnion tablet" — identification UNVERIFIED) | Athens NAM (no. not given on file page) | `File:NAMA Mystères d'Eleusis.jpg` | Public domain (Marsyas) — check |
+| 7 | **Locri pinax: Hades and Persephone enthroned**, terracotta, first half 5th c. BCE | Reggio Calabria, MArRC (Mannella sanctuary) | `File:Pinax con Ade e Persefone, da Locri - MARC.jpg` | CC BY-SA 4.0 (Fabien Bièvre-Perrin) |
+| 8 | Locri pinax, Persephone and Hades (alt.) | MArRC | `File:Locri Pinax Of Persephone And Hades.jpg` | CC BY-SA 4.0 |
+| 9 | **Locri pinax, Persephone and Hades enthroned**, 500–450 BCE, photographed in Cleveland | Cleveland Museum of Art (loan/display) | `File:Pinax with Persephone and Hades Enthroned, 500-450 BC, Greek, Locri Epizephirii, Mannella district, Sanctuary of Persephone, terracotta - Cleveland Museum of Art - DSC08242.JPG` | CC0 (Daderot) |
+| 10 | **Locri pinax: Persephone making her bridal bed**, c. 490–450 BCE | Cleveland **2023.103** | https://clevelandart.org/art/2023.103 | CC0 |
+| 11 | **Persephone and Hades**, tondo of an Attic red-figure kylix, Codrus Painter, c. 440–430 BCE, said to be from Vulci | British Museum **E82** | `File:Persephone Hades BM Vase E82.jpg` | CC BY 2.5 |
+| 12 | **Petelia gold tablet** with its Roman-period case | British Museum (reg. no. per Wikipedia 1843,0724.3 — UNVERIFIED) | `File:Orphic Gold Tablet (Petelia - British Museum, London).jpg`; cropped version also exists | CC BY-SA 3.0 (Jononmac46) |
+| 13 | **Hipponion gold tablet**, c. 400 BCE | Museo Archeologico Statale "Capialbi", Vibo Valentia | `File:Orphic Gold Tablet (Hipponion-Museo Archeologico Statale Capialbi, Vibo Valentia).jpg` | "Public domain" (author "sconosciuti") — **doubtful for a photo of an object; verify or replace** |
+| 14 | **Orpheus, Eurydice and Hermes relief** (Roman copy of a Greek original of c. 420s BCE — date standard, not checked), Naples MAN | Naples MAN (inv. 6727 — UNVERIFIED) | `File:Relief with Orpheus and Eurydice (49345265576).jpg` | CC BY-SA 2.0 (Jamie Heath) |
+| 15 | Same relief, plaster cast | Cambridge Museum of Classical Archaeology | `File:Hermes, Eurydice and Orpheus, plaster copy, Cambridge Museum of Classical Archaeology, 154244.jpg` | CC BY-SA 4.0 (Zde) |
+| 16 | **Orpheus playing among Thracians**, red-figure bell-krater, Painter of London E 497, c. 440 BCE | Met **24.97.30** | Met object 251491 (tags Orpheus, Lyres) — Commons copy not checked | CC0 (Met) |
+| 17 | **Heracles brings Cerberus to Eurystheus (hiding in a jar)**, Caeretan hydria, Eagle Painter | Louvre **E701** | `File:Herakles Kerberos Eurystheus Louvre E701.jpg` | Public domain |
+| 18 | **Hades with Cerberus**, marble statue, Roman period | Heraklion Archaeological Museum | `File:Hades-et-Cerberus-III.jpg` | CC BY 3.0 / GFDL |
+| 19 | **Ixion bound to the wheel**, South Italian vase, Schwerin Group | Tübingen **MUT 67-6202** | `File:Schwerin Group - LCS I 351a - Ixion bound to the wheel - Tübingen MUT 67-6202.jpg` | CC BY-SA 4.0 (ArchaiOptix) |
+| 20 | **Titian, *Sisyphus*, 1548–49** (date standard) | Prado, Madrid | `File:Titian - Sisyphus - Madrid - Prado.jpg` | Public domain |
+| 21 | **Late Geometric krater with ekphora** (body carried to the grave, mourners), Hirschfeld Workshop, c. 750–735 BCE | Met **14.130.14** | `File:Hirschfeld Workshop Terracotta Krater ca 750-735 bce. Detail.jpg`; Met 248904 | CC BY-SA 4.0 (detail photo); Met's own image CC0 |
+| 22 | **White-ground lekythos: women at a tomb**, Thanatos Painter, c. 440–430 BCE | Met **12.229.10** | `File:Terracotta lekythos (oil flask) MET DP114973.jpg` | CC0 |
+| 23 | **White-ground lekythos, funeral scene**, Sabouroff Painter, c. 450 BCE | Met **07.286.40** | `File:Terracotta lekythos (oil flask) MET DT11952.jpg` | CC0 |
+| 24 | **White-ground lekythos: youths at a tomb**, Group R, c. 420–400 BCE | Cleveland **1928.859** | https://clevelandart.org/art/1928.859 | CC0 |
+| 25 | **Hydria with Persephone and Demeter (chariot)**, Niobid Painter, c. 460–450 BCE | Met **41.162.98** | `File:Terracotta hydria- kalpis (water jar) MET DP281884.jpg` | CC0 |
+| 26 | **Grave stele of Hegeso**, Kerameikos, c. 410–400 BCE | Athens NAM **3624** (from a Commons file name) | `File:NAMA Stèle d'Hègèsô.jpg` | CC BY 2.5 |
+| 27 | **Telesterion, Eleusis** (site photo) | — | `File:Archaeological Site of Eleusis - Telesterion 01.jpg`; `… Telesterion 06.jpg` | CC BY 2.0 (TimeTravelRome) |
+| 28 | **Ploutonion cave and temple, Eleusis** | — | `File:Ploutonion, Eleusis cave, temple and pit.jpg` | CC0 (Furius) |
+| 29 | **Kallichoron well, Eleusis** | — | `File:Kallichoron well, Eleusis.jpg` | CC0 (Furius) |
+| 30 | **Nekromanteion of Acheron** (site) | — | `File:Nekromanteion of Acheron.jpg`; `File:Νεκρομαντείο Αχέροντα.jpg` | CC BY-SA 4.0 |
+| 31 | **Acheron river valley** | — | `File:Acheron river valley.jpg`; `File:Acheron river 1.jpg` | CC BY 2.5 (Samuli Lintula) |
+| 32 | **Lake Avernus** | — | `File:Lago d'Averno.jpg` | CC BY-SA 4.0 |
+| 33 | **Frederic Leighton, *The Return of Persephone*, 1891** | Leeds Art Gallery (holder standard, not checked) | `File:Frederic Leighton - The Return of Persephone (1891).jpg` | Public domain |
+| 34 | **D. G. Rossetti, *Proserpine*, 1874** (date standard) | Tate | `File:Dante Gabriel Rossetti - Proserpine - Google Art Project.jpg` | Public domain |
+| 35 | **Corot, *Orpheus Leading Eurydice from the Underworld*, 1861** (date standard) | Museum of Fine Arts, Houston | `File:Jean-Baptiste-Camille Corot - Orpheus Leading Eurydice from the Underworld - Google Art Project.jpg` | Public domain |
+| 36 | **Carpeaux, *Charon and the Souls of the Dead*, c. 1858** (drawing) | Cleveland **2019.251** | https://clevelandart.org/art/2019.251 | CC0 |
+
+Wanted but **not found or not confirmed** this session: a Cape Tainaron cave/temple photo; the Pelinna ivy-leaf tablets; Sisyphus/Persephone amphora in Munich (Antikensammlungen 1494); the Euphronios (Sarpedon) krater; the Vergina "Tomb of Persephone" painting; Polygnotus (lost — only reconstructions); BM Thanatos/Hypnos lekythos; Heraclea Pontica caves.
+
+---
+
 ## CONNECTIONS
 
 **EPIC: The Musical / the Odyssey (real links only)**
