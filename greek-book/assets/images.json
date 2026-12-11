@@ -2141,29 +2141,29 @@
       2666
     ]
   },
-  "c10-beast-hydra-hydria": {
-    "file": "assets/img/c10-beast-hydra-hydria.jpg",
-    "title": "Heracles and Iolaus fight the Hydra, Caeretan hydria by the Eagle Painter, c. 525 BCE, J. Paul Getty Museum 83.AE.346",
-    "author": "J. Paul Getty Museum",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:Caeretan_hydria_by_Eagle_Painter,_front_-_Getty_Museum_(83.AE.346).jpg",
+  "c10-beast-hydra-lekythos": {
+    "file": "assets/img/c10-beast-hydra-lekythos.jpg",
+    "title": "The Hydra, Attic black-figure lekythos, Class of Athens 581, Walters Art Museum 48.227",
+    "author": "Class of Athens 581",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Class_of_Athens_581_-_Herakles_and_Iolaos_fighting_the_Lernaean_Hydra_-_Walters_48227.jpg",
     "origin": "commons",
-    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Caeretan_hydria_by_Eagle_Painter%2C_front_-_Getty_Museum_%2883.AE.346%29.jpg/3840px-Caeretan_hydria_by_Eagle_Painter%2C_front_-_Getty_Museum_%2883.AE.346%29.jpg",
-    "width": 2534,
-    "height": 749,
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Class_of_Athens_581_-_Herakles_and_Iolaos_fighting_the_Lernaean_Hydra_-_Walters_48227.jpg",
+    "width": 524,
+    "height": 513,
     "note": "",
-    "ref": "File:Caeretan hydria by Eagle Painter, front - Getty Museum (83.AE.346).jpg",
-    "credit": "The Getty Center, Object 103VHE This image was taken from the Getty Research Institute 's Open Content Program, which states the following regarding their assessment that no known copyright restricti…",
+    "ref": "File:Class of Athens 581 - Herakles and Iolaos fighting the Lernaean Hydra - Walters 48227.jpg",
+    "credit": "Walters Art Museum: Home page Info about artwork",
     "crop": [
-      0.17,
-      0.515,
-      0.66,
-      0.165
+      0.31,
+      0.455,
+      0.39,
+      0.285
     ],
     "sourceSize": [
-      8708,
-      10290
+      1343,
+      1799
     ]
   },
   "c10-beast-minotaur-amphora": {

@@ -6,7 +6,7 @@
     .c10s2 .xref::before { content: "\2192\2009"; }
 
     /* hero cards */
-    .c10s2 .card { --img-h: 58mm; }
+    .c10s2 .card { --img-h: 57mm; }
     .c10s2 .card > img { flex: 0 0 var(--img-h); height: var(--img-h); min-height: 0; }
     .c10s2 .card .card-body { display: flex; flex-direction: column; gap: 1.2mm; padding: 2.4mm 3.2mm 2.8mm; }
     .c10s2 .card .card-body p { margin: 0; }
@@ -48,7 +48,9 @@
     .c10s2 .side { display: flex; flex-direction: column; gap: 4mm; }
     .c10s2 .side .box.myth { flex: 1 1 auto; }
     .c10s2 .side .box.words { flex: 1 1 auto; }
-    .c10s2 .side .box.words blockquote { font-size: 12.5pt; line-height: 16.5pt; }
+    .c10s2 .side .box.words blockquote { font-size: 12.5pt; line-height: 16.6pt; }
+    .c10s2 .side .box.myth .claim, .c10s2 .side .box.myth .truth { font-size: 8.2pt; line-height: 11pt; }
+    .c10s2 .side .box.words .note { margin-top: 1.6mm; font-size: 7.8pt; line-height: 10.4pt; }
   </style>
 
   <!-- ============ LEFT PAGE ============ -->
@@ -58,7 +60,7 @@
   </header>
   <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Heracles was not the only hero. Here are five more: <b>monster-slayers, a sailor and a runner</b>, painted on pots, sung by poets and worshipped at their tombs.</p>
 
-  <article class="card" style="grid-column: c1 / c6e; grid-row: r3 / r7e; --img-h: 56mm">
+  <article class="card" style="grid-column: c1 / c6e; grid-row: r3 / r7e">
     <img data-img="c10-hero-perseus-pelike" style="--pos: 50% 40%" alt="Red-figure jar: Athena with a spear watches Perseus, in winged boots, beheading a sleeping winged Medusa">
     <div class="card-body">
       <h4>Perseus <span class="gr">Περσεύς</span></h4>
@@ -77,13 +79,13 @@
     <div class="card-body">
       <h4>Theseus <span class="gr">Θησεύς</span></h4>
       <div class="role">Troezen → Athens</div>
-      <p>Walking to Athens, Theseus killed bandits such as Procrustes. On Crete, Ariadne’s thread led him to the Minotaur. Sailing home, he forgot to change his black sail, and his father Aegeus leapt to his death.</p>
+      <p>Walking to Athens, Theseus killed bandits like Procrustes. On Crete, Ariadne’s thread led him to the Minotaur. Sailing home, he forgot to change his black sail, and his father Aegeus leapt to his death.</p>
       <p class="twist">Homer has no Minotaur. In Apollodorus, Theseus kills it with his fists. <span class="xref" data-chapter="2">Chapter 2</span></p>
       <p class="pic"><b>Two sides of one cup.</b> Pan Painter, c. 470–460 BCE. Met, New York.</p>
     </div>
   </article>
 
-  <article class="card wide" style="grid-column: c1 / c8e; grid-row: r8 / r12e; --img-h: 50mm">
+  <article class="card wide" style="grid-column: c1 / c8e; grid-row: r8 / r12e; --img-h: 54.5mm">
     <div class="pair">
       <img data-img="c10-hero-jason-douris" style="--pos: 50% 45%" alt="Red-figure cup: Jason hangs head-down from the jaws of a huge serpent while Athena, in helmet and aegis, watches; the fleece hangs on a tree behind">
       <img data-img="c10-hero-medea-chariot" style="--pos: 60% 40%" alt="Red-figure bowl: Medea, crowned, drives a chariot drawn by two spotted serpents inside a sun disc">
@@ -96,7 +98,7 @@
           <p>Told to beware a man with one sandal, King Pelias of Iolcus sent one-sandaled Jason for the Golden Fleece. He sailed in the <i>Argo</i> with heroes such as Orpheus <span class="xref" data-chapter="11">Chapter 11</span>. Medea, a witch, daughter of Colchis’ king, helped him win it.</p>
         </div>
         <div>
-          <p class="twist">In Euripides’ play <i>Medea</i> (431 BCE, third prize), Medea kills her own two sons. Other versions blamed the Corinthians; whether Euripides invented her crime is still argued.</p>
+          <p class="twist">In Euripides’ play <i>Medea</i> (431 BCE, third prize), Medea kills her own two sons. Other versions blame the Corinthians; whether Euripides invented her crime is debated.</p>
         </div>
       </div>
       <div class="pics">
@@ -108,33 +110,27 @@
 
   <div class="family" style="grid-column: c9 / c12e; grid-row: r8 / r12e">
     <h3>From Perseus to Heracles</h3>
-    <svg viewBox="0 0 60 78" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Family line: Zeus and Danae, parents of Perseus; Perseus and Andromeda, parents of Alcaeus, Electryon and Sthenelus; Alcaeus father of Amphitryon, Electryon father of Alcmena, Sthenelus father of Eurystheus; Alcmena and Amphitryon, parents of Iphicles; Alcmena and Zeus, parents of Heracles.">
-      <!-- generation 1 -->
-      <text x="30" y="5" text-anchor="middle" font-size="2.7"><tspan class="god">Zeus</tspan> + Danae</text>
-      <path class="ln" d="M30 6.4 V11"/>
-      <!-- generation 2 -->
-      <text x="30" y="14.6" text-anchor="middle" font-size="3.3" class="hero">Perseus <tspan font-weight="400" font-size="2.7">+ Andromeda</tspan></text>
-      <path class="ln" d="M30 16 V20 M10 20 H50 M10 20 V23.5 M30 20 V23.5 M50 20 V23.5"/>
-      <!-- generation 3 -->
-      <text x="10" y="27" text-anchor="middle" font-size="2.7">Alcaeus</text>
-      <text x="30" y="27" text-anchor="middle" font-size="2.7">Electryon</text>
-      <text x="50" y="27" text-anchor="middle" font-size="2.7">Sthenelus</text>
-      <path class="ln" d="M10 28.4 V33.5 M30 28.4 V33.5 M50 28.4 V45.5"/>
-      <!-- generation 4 -->
-      <text x="10" y="37" text-anchor="middle" font-size="2.7">Amphitryon</text>
-      <text x="30" y="37" text-anchor="middle" font-size="2.7">Alcmena</text>
-      <path class="mar" d="M17.6 36.1 H23.6 M17.6 36.9 H23.6"/>
-      <text x="30" y="43" text-anchor="middle" font-size="2.5" class="god">and Zeus</text>
-      <path class="ln" d="M20.6 37.6 V41 H19 V46.5 M30 44.4 V46.5"/>
-      <!-- generation 5 -->
-      <text x="19" y="50" text-anchor="middle" font-size="2.7">Iphicles</text>
-      <text x="32" y="50.4" text-anchor="middle" font-size="3.3" class="hero">Heracles</text>
-      <text x="50" y="50.4" text-anchor="middle" font-size="3.3" class="hero">Eurystheus</text>
-      <!-- rivalry -->
-      <path class="ln" d="M32 52.6 V57 H50 V52.6" style="stroke: var(--accent); stroke-dasharray: .8 .6"/>
-      <text x="41" y="61" text-anchor="middle" font-size="2.5" style="fill: var(--accent); font-style: italic">cousins and rivals</text>
+    <svg viewBox="0 0 60 80" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Family line: Zeus and Danae, parents of Perseus; Perseus and Andromeda, parents of Alcaeus, Electryon and Sthenelus; Alcaeus father of Amphitryon, Electryon father of Alcmena, Sthenelus father of Eurystheus; Alcmena and Amphitryon, parents of Iphicles; Alcmena and Zeus, parents of Heracles.">
+      <text x="30" y="5" text-anchor="middle" font-size="3"><tspan class="god">Zeus</tspan> + Danae</text>
+      <path class="ln" d="M30 7 V13"/>
+      <text x="30" y="17.6" text-anchor="middle" font-size="3.8" class="hero">Perseus <tspan font-weight="400" font-size="3">+ Andromeda</tspan></text>
+      <path class="ln" d="M30 19.4 V25 M10 25 H51 M10 25 V30 M32 25 V30 M51 25 V30"/>
+      <text x="10" y="34" text-anchor="middle" font-size="3">Alcaeus</text>
+      <text x="32" y="34" text-anchor="middle" font-size="3">Electryon</text>
+      <text x="51" y="34" text-anchor="middle" font-size="3">Sthenelus</text>
+      <path class="ln" d="M10 35.6 V42 M32 35.6 V42 M51 35.6 V60"/>
+      <text x="10" y="46" text-anchor="middle" font-size="3">Amphitryon</text>
+      <text x="32" y="46" text-anchor="middle" font-size="3">Alcmena</text>
+      <path class="mar" d="M18.2 44.9 H23.6 M18.2 45.9 H23.6"/>
+      <text x="32" y="53.4" text-anchor="middle" font-size="2.8" class="god">and Zeus</text>
+      <path class="ln" d="M20.9 46.8 V51 H16 V60.4 M32 55 V60.4"/>
+      <text x="16" y="65" text-anchor="middle" font-size="3">Iphicles</text>
+      <text x="32" y="65.3" text-anchor="middle" font-size="3.5" class="hero">Heracles</text>
+      <text x="51" y="65.3" text-anchor="middle" font-size="3.5" class="hero">Eurystheus</text>
+      <path class="ln" d="M32 68 V73 H51 V68" style="stroke: var(--accent); stroke-dasharray: .8 .6"/>
+      <text x="41.5" y="77.6" text-anchor="middle" font-size="2.8" style="fill: var(--accent); font-style: italic">cousins and rivals</text>
     </svg>
-    <p><b>A family feud.</b> Heracles and Eurystheus, who set his labors, both descended from Perseus (Apollodorus).</p>
+    <p><b>Heracles and Eurystheus,</b> who set his labors, both descended from Perseus (Apollodorus).</p>
   </div>
 
   <!-- ============ RIGHT PAGE ============ -->
@@ -148,7 +144,7 @@
       <p><b>Older tombs.</b> From the late 8th century BCE, Greeks also left offerings in Bronze Age tombs. Why? L. R. Farnell (1921) credited epic poetry; others disagree. <span class="xref" data-chapter="3">Chapter 3</span></p>
     </div>
     <div>
-      <p><b>Bones as weapons.</b> Sparta beat Tegea after stealing “Orestes’” bones there, from a coffin about 3 m long. In the 470s BCE Cimon brought “Theseus’” bones home to Athens.</p>
+      <p><b>Bones as weapons.</b> Sparta beat Tegea after stealing “Orestes’” bones from a 3-meter coffin there. In the 470s BCE Cimon brought “Theseus’” bones home to Athens.</p>
     </div>
   </div>
 
@@ -180,6 +176,7 @@
     <aside class="box words">
       <blockquote>… and there was found a coffin of a man of extraordinary size, a bronze spear lying by its side, and a sword.</blockquote>
       <p class="source">Plutarch, <i>Theseus</i> 36.2, on the dig on Skyros · trans. B. Perrin, 1914</p>
+      <p class="note"><b>Fossils?</b> Historian Adrienne Mayor suggests some “giant” hero bones came from extinct animals; critics call this speculative.</p>
     </aside>
     <aside class="box myth">
       <p class="claim">Medusa was always a hideous monster.</p>

@@ -129,7 +129,8 @@
    "lat": 38.16,
    "kind": "city",
    "badge": "3",
-   "pos": "W"
+   "pos": "W",
+   "sub": "the hind’s name"
   },
   {
    "text": "Mt Erymanthus",
@@ -153,7 +154,7 @@
    "lat": 37.86,
    "kind": "city",
    "badge": "6",
-   "pos": "S"
+   "pos": "SW"
   },
   {
    "text": "Cape Taenarum",
@@ -161,7 +162,7 @@
    "lat": 36.39,
    "kind": "city",
    "badge": "12",
-   "pos": "E",
+   "pos": "S",
    "sub": "way to Hades (myth)"
   },
   {
@@ -177,7 +178,7 @@
    "lon": 22.8,
    "lat": 37.6,
    "kind": "capital",
-   "pos": "E",
+   "pos": "SE",
    "sub": "Heracles’ home"
   },
   {
