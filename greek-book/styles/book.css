@@ -267,7 +267,9 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .fig.round.cap-side { text-align: left; }
 .fig.round > img { flex: 0 0 auto; width: var(--d, 34mm); height: var(--d, 34mm); border-radius: 50%; box-shadow: 0 0 0 .7mm var(--paper), 0 0 0 1.1mm var(--accent); }
 /* cut-out museum object (transparent PNG, or white-background photo) */
-.fig.cutout > img { object-fit: contain; background: none; filter: drop-shadow(0 1.6mm 2.2mm rgba(40,25,10,.28)); }
+.fig.cutout > img { object-fit: contain; background: none; }
+/* optional soft shadow under cut-outs: Chromium rasterises filtered images at 300 ppi, so it costs file size */
+.fig.cutout.shadow > img, .annotated.cutout.shadow > img { filter: drop-shadow(0 1.6mm 2.2mm rgba(40,25,10,.28)); }
 .fig.cutout.multiply > img { mix-blend-mode: multiply; filter: none; }
 /* numbered pointer on a caption */
 .fig figcaption .num, .caption .num { margin-right: 1mm; }
@@ -288,17 +290,20 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .hero.fade-right::after   { background: linear-gradient(to left, var(--black-glaze) 0%, rgba(27,23,20,.85) 12%, rgba(27,23,20,0) 42%); }
 .hero.fade-paper::after   { background: linear-gradient(to bottom, rgba(245,239,226,0) 60%, var(--paper) 100%); }
 .hero .hero-credit, .hero figcaption {
-  position: absolute; z-index: 1; right: 4mm; bottom: 3mm; max-width: 70mm; text-align: right;
-  font: 400 7.6pt/10pt var(--f-sans); color: rgba(245,239,226,.92); text-shadow: 0 0 2mm rgba(0,0,0,.6);
+  /* captions on images sit on a solid chip so they read over any picture */
+  position: absolute; z-index: 1; right: 4mm; bottom: 3.5mm; max-width: 72mm; text-align: left;
+  padding: 1.5mm 2.3mm 1.7mm; background: rgba(20,15,11,.8);
+  font: 400 7.6pt/10pt var(--f-sans); color: rgba(245,239,226,.94);
 }
 .hero figcaption b { color: var(--paper); }
-.hero figcaption.left { right: auto; left: 4mm; text-align: left; }
+.hero figcaption.left { right: auto; left: 4mm; }
+.hero figcaption.light { background: rgba(245,239,226,.9); color: var(--ink-soft); }
+.hero figcaption.light b { color: var(--ink); }
 .hero figcaption.top { bottom: auto; top: 3mm; }
 
 /* ---------- 11. Annotated figure (object in focus) ---------------------- */
 .annotated { position: relative; margin: 0; }
 .annotated > img { position: absolute; left: var(--img-x, 0%); top: var(--img-y, 0%); width: var(--img-w, 100%); height: var(--img-h, 100%); object-fit: contain; }
-.annotated.cutout > img { filter: drop-shadow(0 2mm 3mm rgba(40,25,10,.3)); }
 .annotated > svg.leaders { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2; }
 .leaders line, .leaders polyline { stroke: var(--leader, var(--ink)); stroke-width: .3mm; fill: none; vector-effect: non-scaling-stroke; }
 .leaders circle { fill: none; stroke: none; }
@@ -559,7 +564,14 @@ ol.steps.across > li::before { grid-row: auto; }
 .opener .scene { font: 400 11pt/15.5pt var(--f-serif); color: rgba(245,239,226,.94); text-wrap: pretty; }
 .opener .scene p + p { margin-top: 2.4mm; }
 .opener .scene p:first-child::first-line { font-variant: small-caps; letter-spacing: .05em; }
-.opener .panel { background: color-mix(in srgb, var(--black-glaze) 78%, transparent); padding: 6mm; backdrop-filter: none; }
+.opener .panel, .panel {   /* opener variant: full-spread photo, title block in a dark panel */
+  background: rgba(24,19,15,.86); color: var(--paper);
+  padding: 7mm 7mm 6.5mm; display: flex; flex-direction: column; gap: 4mm;
+  border-top: 1.2mm solid var(--accent);
+}
+.panel .part-num { font-size: 150pt; }
+.panel .part-title { font-size: 60pt; }
+.panel .scene { font-size: 10pt; line-height: 14pt; }
 .opener .accent-bar { background: var(--accent); }
 
 .strip {  /* "elsewhere in the world" strip */
@@ -570,6 +582,25 @@ ol.steps.across > li::before { grid-row: auto; }
 .strip > h4 { font: 700 7pt/1.3 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--paper); max-width: 26mm; }
 .strip > div b { display: block; font: 700 7pt/1.25 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-light, #E3C27A); margin-bottom: .6mm; }
 .strip > div time { display: block; font: 600 italic 12pt/1.1 var(--f-display); color: var(--paper); margin-bottom: .6mm; }
+
+/* ---------- 21b. Cover and title page (use on .spread.single or any spread) ------- */
+.title-block { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4mm; }
+.title-block.left { align-items: flex-start; text-align: left; }
+.cover-kicker { font: 700 8.5pt/1.2 var(--f-sans); letter-spacing: .34em; text-transform: uppercase; color: currentColor; }
+.cover-title { font: 600 92pt/.86 var(--f-display); letter-spacing: -.015em; text-wrap: balance; margin: 0; }
+.cover-title.md { font-size: 68pt; }
+.cover-title em { font-style: italic; font-weight: 500; }
+.cover-subtitle { font: italic 400 15pt/19pt var(--f-serif); text-wrap: balance; max-width: 150mm; }
+.cover-author { font: 600 10pt/1.3 var(--f-sans); letter-spacing: .28em; text-transform: uppercase; }
+.cover-imprint { font: 400 8pt/1.3 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.ornament { display: flex; align-items: center; gap: 2.4mm; width: var(--w, 60mm); color: var(--accent); }
+.ornament::before, .ornament::after {
+  content: ""; flex: 1; height: 3mm; background: currentColor;
+  -webkit-mask: var(--meander) repeat-x center / auto 100%; mask: var(--meander) repeat-x center / auto 100%;
+}
+.ornament > i { width: 2.6mm; height: 2.6mm; background: currentColor; transform: rotate(45deg); flex: none; }
+.on-image .ornament, .opener .ornament { color: var(--gold); }
+.on-image .cover-title, .on-image .cover-subtitle, .on-image .cover-author { text-shadow: 0 .4mm 4mm rgba(0,0,0,.4); }
 
 /* ---------- 22. Dark spread variant ------------------------------------- */
 .spread.dark { background: var(--black-glaze); color: #E9E0CE; --rule: rgba(245,239,226,.28); --ink-soft: #B7AB98; }
@@ -627,7 +658,12 @@ ol.steps.across > li::before { grid-row: auto; }
 .spread.dark .furniture .foot, .spread.opener .furniture .foot { color: #B7AB98; }
 .spread.dark .furniture .foot .folio, .spread.opener .furniture .foot .folio { color: var(--paper); }
 .furniture .rb-label { font-size: 2.05px; font-weight: 700; letter-spacing: .02em; }
-.furniture .rb-end { font-size: 1.75px; font-weight: 600; letter-spacing: .06em; }
+.furniture .rb-tick { font-size: 1.72px; font-weight: 600; letter-spacing: .03em; }
+.furniture .rb-tick.cur { font-weight: 700; }
 
 /* utility: keep something out of lint's overflow check (rare, e.g. decorative type) */
 .allow-overflow {}
+
+/* elsewhere strip inside an opener panel: heading on its own row */
+.panel .strip { grid-template-columns: repeat(var(--n, 4), 1fr); row-gap: 2mm; column-gap: 4mm; }
+.panel .strip > h4 { grid-column: 1 / -1; max-width: none; }

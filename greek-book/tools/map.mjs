@@ -63,7 +63,7 @@ const KIND = {
   region:    { font: 'serif', size: 8, color: 'region', upper: true, spacing: 0.24, symbol: null, pos: 'C', priority: 20 },
   sea:       { font: 'serif', italic: true, size: 9, color: 'seaLabel', upper: true, spacing: 0.3, symbol: null, pos: 'C', priority: 20 },
   range:     { font: 'serif', italic: true, size: 6.8, color: 'mountain', upper: true, spacing: 0.25, symbol: null, pos: 'C', priority: 15 },
-  river:     { font: 'serif', italic: true, size: 6.5, color: 'riverLabel', symbol: null, pos: 'C', priority: 15 },
+  river:     { font: 'serif', italic: true, size: 7, spacing: 0.06, color: 'riverLabel', symbol: null, pos: 'C', priority: 15 },
   note:      { font: 'sans', italic: true, size: 6.8, color: 'inkSoft', symbol: null, pos: 'C', priority: 15 },
 };
 const SYMBOL_R = { star: 3.6, dot: 1.9, smalldot: 1.4, ring: 2.1, swords: 4.0, ship: 4.4, triangle: 2.8, badge: 4.7 };
@@ -731,6 +731,26 @@ async function renderMap(spec, name, opt = {}) {
   const obstacles = []; // {box, w}
   const symbolsSVG = [];
   const frameBox = { x0: 2, y0: 2, x1: W - 2, y1: H - 2 };
+  // gutter: a vertical band (spread fold) that labels, markers and furniture keep clear of
+  let gutter = null;
+  if (spec.gutter) {
+    const g = spec.gutter === true ? {} : spec.gutter;
+    const gw = (g.width_mm ?? 20) * PT;
+    const gc = g.at === undefined || g.at === 'center' ? W / 2 : g.at * PT;
+    gutter = { x0: gc - gw / 2, y0: -1e6, x1: gc + gw / 2, y1: 1e6 };
+  }
+  const inGutter = (b) => gutter && b.x1 > gutter.x0 && b.x0 < gutter.x1;
+  const gutterShift = (b) => { // horizontal shift that takes box b clear of the gutter, towards its nearer side
+    if (!inGutter(b)) return 0;
+    const cx = (b.x0 + b.x1) / 2, gc = (gutter.x0 + gutter.x1) / 2;
+    return cx < gc ? gutter.x0 - 1.5 - b.x1 : gutter.x1 + 1.5 - b.x0;
+  };
+  const placeF = (what, position, w, h) => {
+    let { x, y } = placeBox(position, w, h, W, H, margin);
+    const dx = gutterShift({ x0: x, x1: x + w });
+    if (dx) { x += dx; warn(`${what} moved ${r1(dx / PT)} mm out of the gutter`); }
+    return { x, y };
+  };
 
   // ---- routes -------------------------------------------------------------------
   const routeSVG = []; const routeLabelSVG = [];
@@ -882,6 +902,10 @@ async function renderMap(spec, name, opt = {}) {
     obstacles.push({ box: { x0: L.sx - r, y0: L.sy - r, x1: L.sx + r, y1: L.sy + r }, w: 3, owner: L });
   }
 
+  if (gutter) {
+    for (const L of labels) if (L.sym) { const r = SYMBOL_R[L.sym] || 2; if (inGutter({ x0: L.sx - r, x1: L.sx + r })) warn(`symbol of "${L.lines[0].t}" sits in the gutter (fixed by its coordinates)`); }
+    for (const m of spec.markers || []) { const q = proj([m.lon, m.lat]); if (q && inGutter({ x0: q[0] - 4, x1: q[0] + 4 })) warn(`marker ${m.n ?? m.type} sits in the gutter`); }
+  }
   // furniture boxes (legend, scale bar, cartouche, inset) are computed first so labels avoid them
   const furniture = [];
   const furnitureSVG = [];
@@ -896,7 +920,7 @@ async function renderMap(spec, name, opt = {}) {
     const pad = 9;
     const w = Math.max(...titleLines.map((t) => textWidth(t, tst)), ...subLines.map((t) => textWidth(t, sst))) + pad * 2;
     const h = pad + titleLines.length * tst.size * 0.95 + (subLines.length ? 7 + subLines.length * sst.size * 1.25 : 0) + pad * 0.8;
-    const { x, y } = placeBox(ct.position || 'top-left', w, h, W, H, margin);
+    const { x, y } = placeF('cartouche', ct.position || 'top-left', w, h);
     const tk = styleClass({ ...tst, color: 'ink' }), sk = styleClass({ ...sst, color: 'inkSoft' });
     let s = `<g transform="translate(${r1(x)} ${r1(y)})">${furnitureBox(w, h, pal)}`;
     let ty = pad + tst.size * 0.72;
@@ -939,7 +963,7 @@ async function renderMap(spec, name, opt = {}) {
       let w = lg.width ? lg.width * PT : Math.max(title ? textWidth(title.toUpperCase(), tst) : 0, ...rows.map((r) => sw + gapX + r.w)) + pad * 2;
       const noteLines = lg.note ? wrapText(lg.note, nst, w - pad * 2) : [];
       let h = pad + (title ? tst.size + 5 : 0) + rows.reduce((a, r) => a + rowH + (r.tl.length - 1) * ist.size * 1.15, 0) + (noteLines.length ? 3 + noteLines.length * nst.size * 1.3 : 0) + pad * 0.55;
-      const { x, y } = placeBox(lg.position || 'bottom-left', w, h, W, H, margin);
+      const { x, y } = placeF('legend', lg.position || 'bottom-left', w, h);
       const ik = styleClass({ ...ist, color: 'ink' }), tk = styleClass({ ...tst, color: 'inkSoft' }), nk = styleClass({ ...nst, color: 'inkSoft' });
       let s = `<g transform="translate(${r1(x)} ${r1(y)})">${furnitureBox(w, h, pal)}`;
       let cy = pad;
@@ -986,7 +1010,7 @@ async function renderMap(spec, name, opt = {}) {
     const tail = textWidth(' km', st);
     const miW = sb.miles ? (niceKm(km * 0.621371) / 0.621371) / kmPt + textWidth(' 0000 miles', st) : 0;
     const bw = Math.max(len + tail + 4, miW) + pad * 2, bh = 22 + (sb.miles ? 12 : 0);
-    const { x, y } = placeBox(sb.position || 'bottom-right', bw, bh, W, H, margin);
+    const { x, y } = placeF('scale bar', sb.position || 'bottom-right', bw, bh);
     let s = `<g transform="translate(${r1(x)} ${r1(y)})">${sb.box === false ? '' : furnitureBox(bw, bh, pal)}`;
     const by = 15;
     const n = 4;
@@ -1005,7 +1029,7 @@ async function renderMap(spec, name, opt = {}) {
   if (spec.inset) {
     const ins = spec.inset;
     const iw = (ins.size?.[0] ?? 40) * PT, ih = (ins.size?.[1] ?? 30) * PT;
-    const { x, y } = placeBox(ins.position || 'top-right', iw, ih, W, H, margin);
+    const { x, y } = placeF('inset', ins.position || 'top-right', iw, ih);
     const ip = makeProjection(ins.projection || 'conicEqualArea', ins.bbox, iw, ih, 'cover');
     const ikm = kmPerPt(ip, iw, ih) * PT;
     const idet = ins.detail || (ikm > 25 ? '110m' : '50m');
@@ -1065,6 +1089,7 @@ async function renderMap(spec, name, opt = {}) {
     for (const o of obstacles) if (o.owner !== L) c += boxOverlap(b, o.box) * o.w;
     if (L.preferSea) { const cx = (box.x0 + box.x1) / 2, cy = (box.y0 + box.y1) / 2; if (isLand([cx, cy])) c += 25; }
     const inside = boxOverlap(box, frameBox); c += ((box.x1 - box.x0) * (box.y1 - box.y0) - inside) * 8;
+    if (gutter) c += boxOverlap(box, gutter) * 12;
     return c;
   }
   const order = labels.slice().sort((a, b) => ((b.pos === 'C') - (a.pos === 'C')) || (b.priority - a.priority) || (a.idx - b.idx));
@@ -1102,6 +1127,7 @@ async function renderMap(spec, name, opt = {}) {
       const k = styleClass(st);
       const off = l.path ? ` dy="${r2(s * 0.33)}"` : '';
       textSVG.push(`<text class="${k}${l.halo === false ? '' : ' ' + haloClass(halo)}"${off}><textPath href="#${pid}" startOffset="50%" text-anchor="middle">${esc(ln.t)}</textPath></text>`);
+      if (inGutter(box)) warn(`label "${ln.t}" (curved/path) lies in the gutter; move its path`);
       placed.push({ box, L });
       if (opt.debug) debugSVG.push(`<rect x="${r1(box.x0)}" y="${r1(box.y0)}" width="${r1(box.x1 - box.x0)}" height="${r1(box.y1 - box.y0)}" fill="none" stroke="red" stroke-width=".3"/>`);
       continue;
@@ -1119,6 +1145,13 @@ async function renderMap(spec, name, opt = {}) {
       const sc = cost(box, L, ord);
       if (!best || sc < best.sc) best = { ...c, box, sc };
     });
+    if (inGutter(best.box) && l.gutter !== false) {
+      // fixed or crowded labels: slide sideways out of the fold
+      const dx = gutterShift(best.box);
+      const nb = { ...best.box, x0: best.box.x0 + dx, x1: best.box.x1 + dx };
+      if (!L.sym || L.pos === 'C' || Math.abs(dx) < 30) best = { ...best, x0: best.x0 + dx, box: nb };
+    }
+    if (inGutter(best.box)) warn(`label "${L.lines.map((q) => q.t).join(' ')}" could not be moved clear of the gutter`);
     ch = best;
     const hard = placed.reduce((a, p) => a + boxOverlap(best.box, p.box), 0) + obstacles.reduce((a, o) => a + (o.w >= 3 && o.owner !== L ? boxOverlap(best.box, o.box) : 0), 0);
     if (hard > 3 && !L.l.allowOverlap) warn(`label "${L.lines.map((q) => q.t).join(' ')}" overlaps another label or symbol (${hard.toFixed(0)} pt², pos ${best.pos})`);
@@ -1164,7 +1197,7 @@ async function renderMap(spec, name, opt = {}) {
     `<g>${leaderSVG.join('')}</g>`,
     `<g>${symbolsSVG.join('')}</g>`,
     `<g>${textSVG.join('\n')}</g>`,
-    debugSVG.join(''),
+    debugSVG.join('') + (opt.debug && gutter ? `<rect x="${r1(gutter.x0)}" y="0" width="${r1(gutter.x1 - gutter.x0)}" height="${r1(H)}" fill="red" fill-opacity=".08"/>` : ''),
     `<g>${furnitureSVG.join('\n')}</g>`,
     `</g>`,
     layers.frame ? `<rect x=".4" y=".4" width="${r2(W - 0.8)}" height="${r2(H - 0.8)}" fill="none" stroke="${pal.frame}" stroke-width=".8"/>` : '',

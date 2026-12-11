@@ -449,8 +449,8 @@
     {
       "text": "ITALY",
       "kind": "region",
-      "lon": 15.6,
-      "lat": 40.9,
+      "lon": 16.25,
+      "lat": 40.55,
       "size": 8.5
     },
     {
@@ -463,8 +463,8 @@
     {
       "text": "GREECE",
       "kind": "region",
-      "lon": 21.9,
-      "lat": 39.6,
+      "lon": 22.5,
+      "lat": 39.75,
       "size": 8.5
     },
     {
@@ -658,7 +658,7 @@
       "kind": "site",
       "lon": 19.72,
       "lat": 39.5,
-      "pos": "W"
+      "pos": "E"
     },
     {
       "badge": 15,
@@ -672,10 +672,14 @@
     {
       "text": "within sight of home —\nand blown back",
       "kind": "note",
-      "lon": 18.3,
-      "lat": 38.55,
+      "lon": 19.15,
+      "lat": 37.62,
       "color": "route",
       "size": 6.8
     }
-  ]
+  ],
+  "gutter": {
+    "at": "center",
+    "width_mm": 24
+  }
 }

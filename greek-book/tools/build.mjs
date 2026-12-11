@@ -4,10 +4,12 @@
 //   node tools/build.mjs                       all spreads -> dist/book.html + both PDFs
 //   node tools/build.mjs --only _demo --png    subset (substring or glob on the path under spreads/), PNG previews
 //   node tools/build.mjs --only "1*" --out part-1   per-part PDFs: dist/part-1-spreads.pdf, dist/part-1-pages.pdf
+//   node tools/build.mjs --profile print       300 ppi images for the printer (default: screen, ~150 ppi)
 //   node tools/build.mjs --no-pdf              HTML (+ credits, + PNG if asked) only
 //   --allow-missing                            unknown image ids become placeholders instead of failing the build
 //
-// Outputs: dist/book.html, dist/credits.json, dist/<out>-spreads.pdf, dist/<out>-pages.pdf, dist/preview/<name>.png
+// Outputs: dist/book.html, dist/credits.json, dist/<out>-spreads-<profile>.pdf, dist/<out>-pages-<profile>.pdf,
+//          dist/preview/<name>.png
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -20,21 +22,22 @@ const DIST = path.join(ROOT, 'dist');
 const MM = 72 / 25.4; // PDF points per mm
 
 // ---------------------------------------------------------------- the book's parts
+// Ribbon segments follow the part dates in PLAN.md (overlaps resolved at 700, 499 and 146 BCE).
 export const PARTS = {
   0: { roman: '',     name: 'Wine-Dark Sea' },
   1: { roman: 'I',    name: 'The Age of Heroes',      from: -3000, to: -1100, w: 15, color: '#A9772A' },
-  2: { roman: 'II',   name: 'Songs and Gods',         from: -1100, to: -800,  w: 12, color: '#5E2B63' },
-  3: { roman: 'III',  name: 'The Rise of the Polis',  from: -800,  to: -499,  w: 12, color: '#B9502B' },
+  2: { roman: 'II',   name: 'Songs and Gods',         from: -1100, to: -700,  w: 12, color: '#5E2B63' },
+  3: { roman: 'III',  name: 'The Rise of the Polis',  from: -700,  to: -499,  w: 12, color: '#B9502B' },
   4: { roman: 'IV',   name: 'The Persian Wars',       from: -499,  to: -479,  w: 9,  color: '#A3232E' },
   5: { roman: 'V',    name: 'The Golden Age',         from: -479,  to: -431,  w: 10, color: '#1D5C85' },
   6: { roman: 'VI',   name: 'Greeks Against Greeks',  from: -431,  to: -336,  w: 10, color: '#6E3B3B' },
-  7: { roman: 'VII',  name: "Alexander's World",      from: -336,  to: -31,   w: 13, color: '#0F6B6B' },
-  8: { roman: 'VIII', name: 'The Long Echo',          from: -31,   to: 2000,  w: 19, color: '#66752F' },
+  7: { roman: 'VII',  name: "Alexander's World",      from: -336,  to: -146,  w: 13, color: '#0F6B6B' },
+  8: { roman: 'VIII', name: 'The Long Echo',          from: -146,  to: 2026,  w: 19, color: '#66752F' },
 };
 
 // ---------------------------------------------------------------- args
 function parseArgs(argv) {
-  const a = { only: [], png: false, pdf: true, out: 'wine-dark-sea', allowMissing: false, quiet: false };
+  const a = { only: [], png: false, pdf: true, out: 'wine-dark-sea', allowMissing: false, quiet: false, profile: 'screen' };
   for (let i = 0; i < argv.length; i++) {
     const k = argv[i];
     if (k === '--only') a.only.push(...argv[++i].split(','));
@@ -44,10 +47,13 @@ function parseArgs(argv) {
     else if (k === '--out') a.out = argv[++i];
     else if (k.startsWith('--out=')) a.out = k.slice(6);
     else if (k === '--allow-missing') a.allowMissing = true;
+    else if (k === '--profile') a.profile = argv[++i];
+    else if (k.startsWith('--profile=')) a.profile = k.slice(10);
     else if (k === '-q' || k === '--quiet') a.quiet = true;
-    else if (k === '-h' || k === '--help') { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 12).join('\n').replace(/^\/\/ ?/gm, '')); process.exit(0); }
+    else if (k === '-h' || k === '--help') { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 15).join('\n').replace(/^\/\/ ?/gm, '')); process.exit(0); }
     else { console.error(`build: unknown argument ${k}`); process.exit(2); }
   }
+  if (!['screen', 'print'].includes(a.profile)) { console.error(`build: --profile must be screen or print`); process.exit(2); }
   return a;
 }
 
@@ -108,34 +114,55 @@ function yearToX(y) {
   for (const p of partList) if (y <= p.to) return p.x0 + (y - p.from) / (p.to - p.from) * (p.x1 - p.x0);
   return RIBBON_LEN;
 }
+const mixHex = (a, b, t) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - t) + parseInt(b.slice(i, i + 2), 16) * t).toString(16).padStart(2, '0')).join('');
 function ribbonSVG(part, from, to, label, dark) {
   const ink = dark ? '#EDE3CF' : '#1E1A17';
-  const soft = dark ? '#B7AB98' : '#5A5048';
+  const soft = dark ? '#A89C89' : '#6A5F55';
+  const HALF = RIBBON_LEN / 2;
   let s = '';
+  // segments: current part taller and solid, the others clearly coloured but quieter
   for (const p of partList) {
     const cur = p.n === part;
-    const y = cur ? 6.0 : 6.55, h = cur ? 2.1 : 1.0;
-    s += `<rect x="${(p.x0 + (p.n === 1 ? 0 : .25)).toFixed(2)}" y="${y}" width="${(p.x1 - p.x0 - (p.n === 1 ? .25 : .5)).toFixed(2)}" height="${h}" fill="${p.color}" opacity="${cur ? 1 : 0.42}"/>`;
+    const y = cur ? 4.35 : 4.95, h = cur ? 2.4 : 1.2;
+    const x = p.x0 + (p.n === 1 ? 0 : .3), w = p.x1 - p.x0 - (p.n === 1 ? .3 : .6) + (p.n === 8 ? .3 : 0);
+    const fill = dark && !cur ? mixHex(p.color, '#F5EFE2', 0.35) : p.color;
+    s += `<rect x="${x.toFixed(2)}" y="${y}" width="${w.toFixed(2)}" height="${h}" fill="${fill}" opacity="${cur ? 1 : dark ? 0.8 : 0.62}"/>`;
   }
-  s += `<text class="rb-end" x="0" y="9.3" fill="${soft}">3000 BCE</text>`;
-  s += `<text class="rb-end" x="${RIBBON_LEN}" y="9.3" text-anchor="end" fill="${soft}">2000 CE</text>`;
+  // boundary ticks and labels (below the ribbon, so they never meet the date label above it)
+  const bounds = [{ x: 0, t: '3000 BCE', anchor: 'start', parts: [1] }];
+  for (let i = 1; i < partList.length; i++) {
+    const y = partList[i].from;
+    bounds.push({ x: partList[i].x0, t: y === -146 ? '146 BCE' : String(-y), anchor: 'middle', parts: [i, i + 1] });
+  }
+  bounds.push({ x: RIBBON_LEN, t: 'today', anchor: 'end', parts: [8] });
+  let lastX = -99;
+  for (const b of bounds) {
+    const cur = b.parts.includes(part);
+    let x = b.x, anchor = b.anchor;
+    const w = b.t.length * 0.95;
+    if (anchor === 'middle' && Math.abs(x - HALF) < w / 2 + .5) { anchor = x < HALF ? 'end' : 'start'; x = x < HALF ? HALF - .4 : HALF + .4; }
+    if (b.anchor === 'middle') s += `<rect x="${(b.x - .12).toFixed(2)}" y="6.15" width=".24" height="1.1" fill="${soft}"/>`;
+    if (Math.abs(b.x - lastX) < 7) continue; // too close to the previous label: label one only
+    lastX = b.x;
+    s += `<text class="rb-tick${cur ? ' cur' : ''}" x="${x.toFixed(2)}" y="9.05" text-anchor="${anchor}" fill="${cur ? ink : soft}">${b.t}</text>`;
+  }
+  // the spread's own dates: bracket (or pointer) above the ribbon, label above that
   if (from !== undefined && !Number.isNaN(from)) {
     const x0 = yearToX(from), x1 = yearToX(to ?? from);
-    const top = 4.0, base = 5.5;
+    const top = 3.25, base = 4.35;
     if (x1 - x0 < 1.4) {
       const xm = (x0 + x1) / 2;
-      s += `<path d="M${(xm - 1).toFixed(2)} ${top} L${(xm + 1).toFixed(2)} ${top} L${xm.toFixed(2)} ${base + .3} Z" fill="${ink}"/>`;
+      s += `<path d="M${(xm - 1).toFixed(2)} ${top - .2} L${(xm + 1).toFixed(2)} ${top - .2} L${xm.toFixed(2)} ${base} Z" fill="${ink}"/>`;
     } else {
-      s += `<path d="M${x0.toFixed(2)} ${base + .3} V${top} H${x1.toFixed(2)} V${base + .3}" fill="none" stroke="${ink}" stroke-width=".35"/>`;
+      s += `<path d="M${x0.toFixed(2)} ${base} V${top} H${x1.toFixed(2)} V${base}" fill="none" stroke="${ink}" stroke-width=".35"/>`;
     }
-    // label: keep it on the same half as the marker centre, and inside that half
-    const xm = (x0 + x1) / 2, half = xm < RIBBON_LEN / 2 ? 0 : 1;
+    const xm = (x0 + x1) / 2, half = xm < HALF ? 0 : 1;
     const w = label.length * 1.18 + 1; // rough text width in mm
-    let lx = Math.min(Math.max(xm, half * 192 + w / 2 + .3), half * 192 + 192 - w / 2 - .3);
-    s += `<text class="rb-label" x="${lx.toFixed(2)}" y="2.9" text-anchor="middle" fill="${ink}">${esc(label)}</text>`;
+    const lx = Math.min(Math.max(xm, half * HALF + w / 2 + .3), half * HALF + HALF - w / 2 - .3);
+    s += `<text class="rb-label" x="${lx.toFixed(2)}" y="2.45" text-anchor="middle" fill="${ink}">${esc(label)}</text>`;
   }
   const mk = vb => `<svg viewBox="${vb} 0 192 9.4" preserveAspectRatio="none" aria-hidden="true">${s}</svg>`;
-  return { left: mk(0), right: mk(192) };
+  return { left: mk(0), right: mk(HALF) };
 }
 
 function furnitureHTML(sp, pages) {
@@ -377,10 +404,20 @@ async function renderPNGs(browser, htmlPath, spreads) {
   return out;
 }
 
-// Replace oversized images by copies resampled to ~300 ppi at their printed size (keeps PDFs small).
-const PRINT_PPI = 300;
-async function downsampleForPrint(page, htmlPath) {
+// Output profiles: images are resampled to the profile's ppi at their printed size.
+//   screen (default): ~150 ppi, JPEG q76, palette PNGs   — small files for laptops and tablets
+//   print:            ~300 ppi, JPEG q90                  — for the printer
+export const PROFILES = {
+  screen: { ppi: 150, q: 76, alwaysRecode: true, palettePng: true },
+  print:  { ppi: 300, q: 90, alwaysRecode: false, palettePng: false },
+};
+async function downsampleForPrint(page, htmlPath, profileName) {
+  const P = PROFILES[profileName];
   const { default: sharp } = await import('sharp');
+  const dir = path.join(DIST, 'print-img');
+  fs.mkdirSync(dir, { recursive: true });
+
+  // 1. <img> elements
   const list = await page.evaluate(() => [...document.querySelectorAll('img[src]')].map((img, i) => {
     img.dataset.pi = i;
     const r = img.getBoundingClientRect(), fit = getComputedStyle(img).objectFit;
@@ -388,21 +425,21 @@ async function downsampleForPrint(page, htmlPath) {
     const s = fit === 'cover' ? Math.max(sx, sy) : fit === 'contain' || fit === 'scale-down' ? Math.min(sx, sy) : Math.max(sx, sy);
     return { i, src: img.getAttribute('src'), nw: img.naturalWidth, s };
   }));
-  const dir = path.join(DIST, 'print-img');
-  fs.mkdirSync(dir, { recursive: true });
   const swaps = [];
   for (const it of list) {
     if (!it.nw || !it.s) continue;
-    const want = Math.ceil(it.nw * it.s * PRINT_PPI / 96);
-    if (want >= it.nw * 0.85) continue;
+    const want = Math.ceil(it.nw * it.s * P.ppi / 96);
+    const resize = want < it.nw * 0.85;
+    if (!resize && !P.alwaysRecode) continue;
     const srcFile = path.resolve(path.dirname(htmlPath), it.src);
     if (!fs.existsSync(srcFile)) continue;
     const ext = path.extname(srcFile).toLowerCase() === '.png' ? '.png' : '.jpg';
-    const w = Math.ceil(want / 100) * 100;
-    const out = path.join(dir, `${path.basename(srcFile, path.extname(srcFile))}-${w}${ext}`);
+    const w = resize ? Math.ceil(want / 50) * 50 : it.nw;
+    const out = path.join(dir, `${path.basename(srcFile, path.extname(srcFile))}-${w}-${profileName}${ext}`);
     if (!fs.existsSync(out) || fs.statSync(out).mtimeMs < fs.statSync(srcFile).mtimeMs) {
       const img = sharp(srcFile).resize({ width: w });
-      await (ext === '.png' ? img.png({ compressionLevel: 9 }) : img.jpeg({ quality: 86, mozjpeg: true })).toFile(out);
+      await (ext === '.png' ? img.png(P.palettePng ? { palette: true, quality: 85, dither: 0.8, compressionLevel: 9 } : { compressionLevel: 9 })
+                            : img.jpeg({ quality: P.q, mozjpeg: true })).toFile(out);
     }
     swaps.push({ i: it.i, src: path.relative(path.dirname(htmlPath), out).split(path.sep).join('/') });
   }
@@ -412,12 +449,40 @@ async function downsampleForPrint(page, htmlPath) {
       img.onload = img.onerror = res; img.src = src;
     })));
   }, swaps);
+
+  // 2. rasters embedded in inlined SVGs (map relief, textures): <image href="data:image/...">
+  const svgImgs = await page.evaluate(() => [...document.querySelectorAll('section.spread svg image')].map((im, i) => {
+    im.setAttribute('data-si', i);
+    const href = im.getAttribute('href') || im.getAttribute('xlink:href') || '';
+    const r = im.getBoundingClientRect();
+    return { i, href: href.startsWith('data:image/') ? href : '', w: r.width, h: r.height };
+  }).filter(x => x.href));
+  const svgSwaps = [];
+  for (const it of svgImgs) {
+    const buf = Buffer.from(it.href.slice(it.href.indexOf(',') + 1), 'base64');
+    let meta; try { meta = await sharp(buf).metadata(); } catch { continue; }
+    const s = Math.max(it.w / meta.width, it.h / meta.height);
+    const want = Math.ceil(meta.width * s * P.ppi / 96);
+    const resize = want < meta.width * 0.85;
+    if (!resize && !P.alwaysRecode) continue;
+    let img = sharp(buf); if (resize) img = img.resize({ width: want });
+    const jpeg = !meta.hasAlpha;
+    const out = await (jpeg ? img.jpeg({ quality: P.q, mozjpeg: true }) : img.png(P.palettePng ? { palette: true, quality: 85 } : {})).toBuffer();
+    if (out.length < buf.length) svgSwaps.push({ i: it.i, href: `data:image/${jpeg ? 'jpeg' : 'png'};base64,${out.toString('base64')}` });
+  }
+  await page.evaluate(async swaps => {
+    for (const { i, href } of swaps) {
+      const im = document.querySelector(`svg image[data-si="${i}"]`);
+      im.setAttribute('href', href); im.removeAttribute('xlink:href');
+    }
+    await new Promise(r => setTimeout(r, 300));
+  }, svgSwaps);
 }
 
-async function printPDFs(browser, htmlPath, spreads, base) {
+async function printPDFs(browser, htmlPath, spreads, base, profile) {
   const page = await openBook(browser, htmlPath);
   await page.emulateMedia({ media: 'print' });
-  await downsampleForPrint(page, htmlPath);
+  await downsampleForPrint(page, htmlPath, profile);
   const raw = await page.pdf({ width: '432mm', height: '280mm', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: false, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
   await page.close();
   const W = 432 * MM, H = 280 * MM, half = W / 2;
@@ -428,7 +493,7 @@ async function printPDFs(browser, htmlPath, spreads, base) {
   doc.setTitle('Wine-Dark Sea: The Epic Story of Ancient Greece'); doc.setCreator('tools/build.mjs'); doc.setProducer('Chromium + pdf-lib');
   doc.getPages().forEach((pg, i) => { if (spreads[i].single) box(pg, 0, half); else box(pg, 0, W); });
   const spreadsPdf = await doc.save();
-  fs.writeFileSync(path.join(DIST, `${base}-spreads.pdf`), spreadsPdf);
+  fs.writeFileSync(path.join(DIST, `${base}-spreads-${profile}.pdf`), spreadsPdf);
 
   // pages PDF: each spread page becomes two pages sharing the same content stream, cropped left / right
   const pd = await PDFDocument.load(raw);
@@ -447,8 +512,8 @@ async function printPDFs(browser, htmlPath, spreads, base) {
       insertAt += 1;
     }
   });
-  fs.writeFileSync(path.join(DIST, `${base}-pages.pdf`), await pd.save());
-  return [`dist/${base}-spreads.pdf`, `dist/${base}-pages.pdf`];
+  fs.writeFileSync(path.join(DIST, `${base}-pages-${profile}.pdf`), await pd.save());
+  return [`dist/${base}-spreads-${profile}.pdf`, `dist/${base}-pages-${profile}.pdf`];
 }
 
 // ---------------------------------------------------------------- main
@@ -485,7 +550,7 @@ async function main() {
       console.log(`build: ${pngs.length} preview(s) -> dist/preview/`);
     }
     if (opts.pdf) {
-      const out = await printPDFs(browser, htmlPath, spreads, opts.out);
+      const out = await printPDFs(browser, htmlPath, spreads, opts.out, opts.profile);
       console.log(`build: ${out.join(', ')}`);
     }
   } finally { await browser.close(); }

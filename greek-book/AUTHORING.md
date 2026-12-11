@@ -9,14 +9,18 @@ How to write and lay out a spread. The design system is `styles/book.css`; the b
 ```sh
 node tools/build.mjs                          # whole book -> dist/book.html, both PDFs, dist/credits.json
 node tools/build.mjs --only "05*" --png       # glob, or --only odyssey (substring of the path); PNG previews
-node tools/build.mjs --only "2*" --out part-2 # per-part PDFs: dist/part-2-spreads.pdf, dist/part-2-pages.pdf
+node tools/build.mjs --only "2*" --out part-2 # per-part PDFs: dist/part-2-spreads-screen.pdf, …
+node tools/build.mjs --profile print          # 300 ppi images for the printer (default: --profile screen)
 node tools/build.mjs --only _demo --no-pdf --png   # fastest preview loop
 node tools/lint.mjs [--only text] [--quiet]   # lint whatever the last build contained
 ```
 
 - Previews: `dist/preview/<file-name>.png` (about 1700 px wide). **Always look at them** after a change.
-- PDFs: `dist/<out>-spreads.pdf` (432 x 280 mm spreads; the cover is 216 x 280) and
-  `dist/<out>-pages.pdf` (216 x 280 mm single pages). Default `<out>` is `wine-dark-sea`.
+- PDFs: `dist/<out>-spreads-<profile>.pdf` (432 x 280 mm spreads; the cover is 216 x 280) and
+  `dist/<out>-pages-<profile>.pdf` (216 x 280 mm single pages). Default `<out>` is `wine-dark-sea`.
+- Profiles: `screen` (default; images ~150 ppi at printed size, JPEG q76, ~0.6 MB per spread) and
+  `print` (~300 ppi, q90, ~2 MB per spread). Text, maps and diagrams stay vector in both; rasters
+  embedded in map SVGs are resampled too.
 - The build stops on unknown image ids. `--allow-missing` builds with placeholders (lint still fails).
 - A spread is done when `lint` reports no errors and the PNG looks right.
 
@@ -24,6 +28,7 @@ Lint reports per spread: overflowing text (`overflow`), text over other text (`c
 past the trim (`outside`) or in the bottom furniture zone (`foot-zone`), text in the gutter
 (`gutter`), broken / unknown images, low-resolution images (warning), text under 7 pt
 (`tiny-text`), text outside the margins (warning) and the word count (warning outside 350–550).
+The gutter check includes text inside inlined SVG maps and diagrams.
 
 ## 2. Files
 
@@ -47,7 +52,7 @@ past the trim (`outside`) or in the bottom furniture zone (`foot-zone`), text in
 |---|---|
 | `data-part` | 1–8, or 0 for front/back matter. Sets `--accent` (part colour) and the part tab. |
 | `data-chapter`, `data-title` | running foot on the right page: "Chapter 8 · The Odyssey". `data-runfoot="…"` overrides it. |
-| `data-from`, `data-to` | years for the timeline ribbon; **negative = BCE** (`-725`). Same value = a single point. |
+| `data-from`, `data-to` | years for the timeline ribbon; **negative = BCE** (`-725`). Same value = a single point. The ribbon runs 3000 BCE → today in eight part segments (boundaries 1100, 700, 499, 479, 431, 336, 146 BCE); the current part is drawn taller. |
 | `data-dates` | optional label printed over the ribbon marker (default: "725–675 BCE"). |
 | `data-furniture` | `none` (part openers, cover: no ribbon/folios/tab) or `folio` (folios and running foot only). |
 
@@ -108,9 +113,13 @@ Useful heights: 1 row 17 mm · 2 rows 38 · 3 rows 60 · 4 rows 81 · 5 rows 102
   Unknown ids stop the build. Credits per page go to `dist/credits.json` automatically.
 - Crop with `object-fit` cover (default) and aim it with `--pos`: `style="--pos: 50% 20%"` (x y).
 - For cut-out objects, prefer a transparent PNG (see `demo-agamemnon-mask-cut`) or a photo on a
-  plain white background with `.fig.cutout.multiply`.
+  plain white background with `.fig.cutout.multiply`. Add `.shadow` for a soft drop shadow (costs file
+  size: Chromium rasterises filtered images at 300 ppi).
 - The build resamples images to ~300 ppi at their printed size for the PDFs; still choose files of at least
   2000 px for anything larger than a quarter page (lint warns under 150 ppi).
+- **Spread-wide maps** (any map that crosses the spine) must be generated with the map tool's `gutter`
+  option so that no label falls in the centre 24 mm (see `tools/MAPS.md`). Lint checks SVG text in the
+  gutter like any other text, and fails the spread if a label sits there.
 - Maps: `<figure class="map" data-svg="assets/maps/NAME.svg"></figure>`. The SVG is inlined at build time;
   if it does not exist yet a hatched placeholder is drawn. Maps are drawn at their final size in mm
   (`tools/MAPS.md`): use `.map.natural` so the map keeps its own proportions, and give it the width it
@@ -161,6 +170,7 @@ with a soft shadow, `object-fit: contain`), `.contain`, `.ratio` (`--ratio: 3 / 
 </figure>
 <header class="chapter-head on-image" style="grid-column: c1 / c10e; grid-row: r6 / r8e; align-self: end">…</header>
 ```
+Captions inside a hero sit on a small dark chip so they read over any picture (`.light` for a pale chip).
 Scrims: `scrim-bottom`, `scrim-top`, `scrim-left`, `scrim-right`, `scrim-full`; fades into the page:
 `fade-left`, `fade-right` (to black glaze), `fade-paper` (to paper, at the bottom).
 Images that run to the trim are exempt from the edge checks; keep them out of the foot zone unless
@@ -303,6 +313,34 @@ terracotta, set `style="--num: var(--terracotta)"` on the section. Badge variant
 ```
 `.part-num.solid` fills the outlined numeral.
 
+**Variant for landscape photographs** (`_demo/006-part1-opener-panel.html`): the photo fills the whole
+spread and the title block sits in a dark `.panel` (accent rule on top; the numeral and title are scaled
+down inside it, and the "elsewhere" strip puts its heading on its own row):
+```html
+<figure class="hero bleed z-back" style="--pos: 50% 45%"><img data-img="…"><figcaption>…</figcaption></figure>
+<div class="panel" style="grid-column: c1 / c9e; grid-row: r2 / r12e">
+  <div class="part-label">Part</div><div class="part-num">I</div>
+  <h1 class="part-title">The Age of Heroes</h1><div class="part-dates">c. 3000 – 1100 BCE</div>
+  <div class="scene"><p>…</p></div>
+  <div class="strip" style="--n: 4; margin-top: auto"><h4>Meanwhile, elsewhere</h4><div>…</div></div>
+</div>
+```
+
+### Cover and title page
+The cover is `<section class="spread single opener" data-part="0" data-furniture="none">` (one 216 mm
+page, no furniture; `.bleed` covers the whole page). A title page can be a single page or the right page
+of a spread with `data-furniture="none"`. Helper classes:
+```html
+<div class="title-block on-image">             <!-- centred stack; .left for left-aligned; .on-image = light text -->
+  <div class="cover-kicker">An illustrated history</div>
+  <h1 class="cover-title">Wine-Dark Sea</h1>     <!-- 92 pt; .md = 68 pt -->
+  <div class="ornament" style="--w: 70mm"><i></i></div>   <!-- meander – diamond – meander -->
+  <p class="cover-subtitle">The Epic Story of Ancient Greece</p>
+  <div class="cover-author">Author Name</div>
+  <div class="cover-imprint">Publisher · 2027</div>
+</div>
+```
+
 ### Dark spread
 Add `dark` to the section (`<section class="spread dark" …>`). Text, captions, boxes, leaders and
 furniture switch colours automatically; accents are lightened for contrast. Use it for objects on
@@ -312,7 +350,22 @@ black backgrounds, night scenes, the Underworld, and no more than about one spre
 `<div class="meander"></div>` (accent-coloured Greek key band; `.thin`, `.gold`, `.vertical`),
 `<div class="rule"></div>`, `<div class="rule accent"></div>`, `<span class="label">Small caps label</span>`.
 
-## 8. Do and don't
+## 8. House style (writers)
+
+- Dates: "BCE" and "CE" (never BC/AD); "c." for approximate dates: c. 1550 BCE, 725–675 BCE, 31 BCE – 14 CE.
+- **American spelling** (color, honor, center, defense) — the reader came from an American musical.
+  The design files keep British-spelled class names; that is code, not copy.
+- Names in their familiar Latinized forms: Achilles, Circe, Ajax, Heracles, Athens. Greek script only in
+  "Greek word" boxes and gallery cards (`<span class="gr">`); transliterations in italics in body text.
+- EPIC: saga and song titles in italics (*The Cyclops Saga*, *Polyphemus*); never quote lyrics.
+- Numbers and units metric (km, m, kg); miles appear only on map scale bars. Numerals for 10 and above,
+  words below, except in dates, measurements and fact strips.
+- No chains of dashes, no exclamation marks. "You" is allowed, sparingly.
+- Every caption starts with a bold lead-in and tells the reader something the picture alone does not
+  (who, when, why it matters, what to look for).
+- Quotations: public-domain translations or our own (mark "translated for this book" in the source line).
+
+## 9. Do and don't
 
 Do
 - Start from the closest demo spread. Place every block explicitly with `grid-column` and `grid-row`.

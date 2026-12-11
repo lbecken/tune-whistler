@@ -132,8 +132,14 @@ const results = await page.evaluate(() => {
       const g0 = S.left + (216 - GUTTER) * MM, g1 = S.left + (216 + GUTTER) * MM;
       for (const el of all) {
         if (!hasOwnText(el)) continue;
-        if (el.closest('.map')) continue;
+        if (el.closest('.map-missing')) continue;
         for (const q of textRects(el)) if (q.right > g0 + 0.3 && q.left < g1 - 0.3) { add('ERROR', 'gutter', el); break; }
+      }
+      // text inside inlined SVG maps and diagrams (generate spread-wide maps with the map tool's gutter option)
+      for (const t of sec.querySelectorAll('svg text')) {
+        if (t.closest('.furniture') || !t.textContent.trim()) continue;
+        const q = t.getBoundingClientRect();
+        if (q.width && q.right > g0 + 0.3 && q.left < g1 - 0.3) add('ERROR', 'gutter', null, `svg text "${t.textContent.trim().slice(0, 30)}" in ${t.closest('[data-svg]')?.getAttribute('data-svg') || 'inline SVG'}`);
       }
     }
 

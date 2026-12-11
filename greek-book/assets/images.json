@@ -18,6 +18,58 @@
       1933
     ]
   },
+  "cover-exekias-dionysus-cup": {
+    "file": "assets/img/cover-exekias-dionysus-cup.jpg",
+    "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exekias_-_ABV_146_21_-_Dionysos_reclining_in_a_ship_-_fight_-_M%C3%BCnchen_AS_8729_-_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Exekias_-_ABV_146_21_-_Dionysos_reclining_in_a_ship_-_fight_-_M%C3%BCnchen_AS_8729_-_01.jpg",
+    "width": 2791,
+    "height": 2725,
+    "note": "",
+    "ref": "File:Exekias - ABV 146 21 - Dionysos reclining in a ship - fight - München AS 8729 - 01.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.11,
+      0.115,
+      0.765,
+      0.747
+    ],
+    "max": 2800,
+    "sourceSize": [
+      3648,
+      3648
+    ]
+  },
+  "cover-waterhouse-ulysses-sirens": {
+    "file": "assets/img/cover-waterhouse-ulysses-sirens.jpg",
+    "title": "Ulysses and the Sirens by John William Waterhouse, 1891, National Gallery of Victoria, Melbourne (detail)",
+    "author": "John William Waterhouse",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_Ulysses_and_the_Sirens_-_Google_Art_Project.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/John_William_Waterhouse_-_Ulysses_and_the_Sirens_-_Google_Art_Project.jpg",
+    "width": 4844,
+    "height": 5400,
+    "note": "",
+    "ref": "File:John William Waterhouse - Ulysses and the Sirens - Google Art Project.jpg",
+    "credit": "qQH6ni1OHjyz9A at Google Cultural Institute maximum zoom level",
+    "crop": [
+      0.38,
+      0,
+      0.44,
+      1
+    ],
+    "max": 12000,
+    "sourceSize": [
+      11009,
+      5400
+    ]
+  },
   "demo-agamemnon-mask": {
     "file": "assets/img/demo-agamemnon-mask.jpg",
     "title": "The so-called Mask of Agamemnon, gold, c. 1550 BCE, National Archaeological Museum, Athens",
