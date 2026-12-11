@@ -514,40 +514,40 @@ Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δ�
 
 ## 4. POPULAR ERRORS
 
-1. **"Sappho ran a girls' school."** The "schoolmistress" idea comes from 19th-century German scholars (Welcker 1816; later Wilamowitz 1913), keen to explain her love poems away; Parker 1993: "On this slender basis has been erected the whole tower of Sappho Schoolmistress" (claim 49).
-2. **"Sappho killed herself for love of Phaon by leaping from the Leucadian cliff."** Later legend, partly from comedy; the Suda even invents a second Sappho to hold the story (claims 27–28).
-3. **"The Pompeii portrait of a woman with a stylus is Sappho."** It is an unnamed Roman woman of the 1st century CE (claim 122).
-4. **"Simonides wrote 'Go tell the Spartans'."** Herodotus credits Simonides only with the epitaph of the seer Megistias (claim 76).
-5. **"Elegy means a sad poem."** In Archaic Greek, *elegeia* is a metre (couplets) used for war, politics, love, drinking (claim 4).
-6. **"The aulos was a flute."** It was a pair of reed pipes, closer to an oboe (claims 10–11).
-7. **"The Cologne Epode was found in 1974."** It was *published* in 1974 (claim 22).
-8. **"The Brothers Poem came from mummy cartonnage / an old English collection."** The published provenance stories have been shown to be false; the real origin is unknown (claims 58–60).
-9. **"Black-figure details were engraved after firing."** Incision was done before firing (Getty), despite the Vatican page wording (claim 108).
-10. **"The François Vase has 121 inscriptions."** My opened source says 131 (claim 109). Counts vary by how one counts; do not print either without a printed catalogue check.
-11. **"Greek kouroi copy the Egyptian grid exactly."** Disputed: Carter & Steinberg 2010 (claim 100).
-12. **"Everything found in the Persian rubble is before 480."** Stewart 2008 (claim 105).
-13. **"Greek statues were white."** They were painted (Peplos Kore, Phrasikleia, Samos kouros, Antenor kore: claims 88, 90, 92, 93).
-14. **"The archaic smile shows happiness."** It appears on the dead and dying; meaning unknown (claim 102).
-15. **"Archilochus saw the eclipse in fr. 122."** Aristotle says the speaker in that poem is a character (a father), not the poet; and the eclipse date is inferred (claims 16–19).
+1. **"Sappho ran a girls' school."** The "schoolmistress" idea comes from 19th-century German scholars (Welcker 1816; later Wilamowitz 1913), keen to explain her love poems away; Parker 1993: "On this slender basis has been erected the whole tower of Sappho Schoolmistress" (claim 49). **[OK]** (Caciagli post-print; Parker 1993 and Stehle 1997 refute it). Wording: "There is no good evidence that Sappho ran a school."
+2. **"Sappho killed herself for love of Phaon by leaping from the Leucadian cliff."** Later legend, partly from comedy; the Suda even invents a second Sappho to hold the story (claims 27–28). **[OK]** Rayor & Lardinois p. 4 call the Phaon story a later fabrication; the Suda's second Sappho, a "harp-player" from Mytilene, is Suda σ 108 (SOL). Say "later legend"; the Attic comedies of the 4th century BCE helped spread it (Rayor & Lardinois pp. 5–6).
+3. **"The Pompeii portrait of a woman with a stylus is Sappho."** It is an unnamed Roman woman of the 1st century CE (claim 122). **[OK]** MANN inv. 9084; caption: "a young woman from Pompeii, often wrongly called Sappho".
+4. **"Simonides wrote 'Go tell the Spartans'."** Herodotus credits Simonides only with the epitaph of the seer Megistias (claim 76). **[HEDGE]** Godley's own note says ἐπιγράψας may mean Simonides wrote all three; Cicero (Tusc. 1.101) already credits him. Do not call it an "error": "The epitaph is traditionally credited to Simonides; Herodotus names him only for the seer Megistias' epitaph."
+5. **"Elegy means a sad poem."** In Archaic Greek, *elegeia* is a metre (couplets) used for war, politics, love, drinking (claim 4). **[HEDGE]** the metre point is safe; the ancient link of elegy with laments (*elegos*) is debated: say "elegy did not have to be sad".
+6. **"The aulos was a flute."** It was a pair of reed pipes, closer to an oboe (claims 10–11). **[OK]** LSJ αὐλός (Theoc. Ep. 5.1 "twin pipes"); consensus description. Say "reed pipes, often played in pairs".
+7. **"The Cologne Epode was found in 1974."** It was *published* in 1974 (claim 22). **[OK]** Merkelbach & West, ZPE 14 (1974). Print only "a long new poem was published in 1974" (brief rule).
+8. **"The Brothers Poem came from mummy cartonnage / an old English collection."** The published provenance stories have been shown to be false; the real origin is unknown (claims 58–60). **[OK]** Sampson 2020; Brill retraction 2021. Name no individuals.
+9. **"Black-figure details were engraved after firing."** Incision was done before firing (Getty), despite the Vatican page wording (claim 108). **[OK]** Getty; NAM Athens.
+10. **"The François Vase has 121 inscriptions."** My opened source says 131 (claim 109). Counts vary by how one counts; do not print either without a printed catalogue check. **[HEDGE]** Amadori (citing Torelli 2007): 270 figures, 131 inscriptions (signatures included); 121 seems to count named figures. Not a "popular error" to print; safe: "more than 100 inscriptions".
+11. **"Greek kouroi copy the Egyptian grid exactly."** Disputed: Carter & Steinberg 2010 (claim 100). **[HEDGE]** Say "Greek sculptors probably learned from Egypt, but scholars argue about how closely they followed Egyptian proportions."
+12. **"Everything found in the Persian rubble is before 480."** Stewart 2008 (claim 105). **[HEDGE]** too technical for the book; keep out of print unless the spread writer needs it.
+13. **"Greek statues were white."** They were painted (Peplos Kore, Phrasikleia, Samos kouros, Antenor kore: claims 88, 90, 92, 93). **[OK]** paint traces documented (Gilliéron 1887 watercolour, MCA, Perseus red paint on Aristodikos' hair).
+14. **"The archaic smile shows happiness."** It appears on the dead and dying; meaning unknown (claim 102). **[OK]** Ridgway (Eurozine 2008): perhaps "simply an effort to make the faces look more natural and pleasant". Say "nobody knows what it meant".
+15. **"Archilochus saw the eclipse in fr. 122."** Aristotle says the speaker in that poem is a character (a father), not the poet; and the eclipse date is inferred (claims 16–19). **[OK]** Aristotle Rhet. 1418b: a father speaks of his daughter. Rephrase as "The poet may not be speaking as himself."
 
 ---
 
 ## 5. STRIKING DETAILS (for captions and boxes)
 
 - Hermes made the first lyre on the day he was born, from a tortoise and seven sheep-gut strings (h.Herm.; claim 6).
-- Archilochus boasts of throwing away his shield to save his life: "Let the shield go; I'll buy another just as good" (fr. 5; claim 20).
-- A "nothing is unexpected" poem about the sun going dark at noon (fr. 122; claim 15).
-- In 1897 the editors of the first Sappho papyrus wrote that it was "not very likely that we shall find another poem of Sappho" — dozens followed (claim 53).
-- One Sappho poem (fr. 2) survives because someone copied it on a broken pot (claim 44).
-- A papyrus valued at £12 million came with a provenance story that turned out to be invented (claim 59).
-- A museum guard smashed the François Vase into 638 pieces in 1900 (claim 109).
-- Achilles and Ajax call out their dice throws, "four" and "three", in letters next to their mouths (claim 110).
-- A painter wrote "as never Euphronios!" next to his drawing — the first known artistic trash talk (claim 115).
-- Phrasikleia's statue says she was named "Kore" (maiden) forever instead of marriage (claim 90).
-- The Samos kouros is 4.80 m tall — almost three times a person (claim 88).
-- A potter, Nearchos, paid for a marble statue of a woman for Athena (claim 93).
-- Poets were hired by tyrants: Hipparchus sent a fifty-oared warship to fetch Anacreon (claim 74).
-- Bacchylides' poems came out of Egypt in some 200 scraps in 1896 and were glued back into rolls over 4 m long (claim 80).
+- **[FIXED]** Archilochus boasts of throwing away his shield to save his life: "I saved myself. What do I care about that shield? Let it go: I'll get another just as good" (fr. 5, own literal from West's text; claim 20). Old: "Let the shield go; I'll buy another just as good".
+- **[HEDGE]** A "nothing is unexpected" poem about the sun going dark at noon (fr. 122; claim 15). The speaker is a character (a father), per Aristotle.
+- **[FIXED]** In ~~1897~~ 1898 the editors of the first Sappho papyrus wrote that it was "not very likely that we shall find another poem of Sappho" — dozens followed (claim 53).
+- **[HEDGE]** One Sappho poem (fr. 2) survives because someone copied it on a broken pot (claim ~~44~~ 43). Rayor & Lardinois p. 8 confirm "a potsherd (fr. 2)"; but some lines are also quoted by Hermogenes and Athenaeus, and the 3rd-century-BCE date was not checked: say "Much of one poem survives only because someone copied it onto a broken piece of pottery."
+- **[FIXED]** ~~A papyrus valued at £12 million came with a provenance story that turned out to be invented~~ → "The stories first told about where a famous new Sappho papyrus came from turned out to be untrue; it had been quietly offered for sale for millions of pounds" (claim 59; £12 million was an asking price reported by two buyers, not a valuation). No names.
+- **[OK]** A museum guard smashed the François Vase into 638 pieces in 1900 (claim 109). (9 Sept 1900, with a wooden stool; do not dwell on his mental state.)
+- **[OK]** Achilles and Ajax call out their dice throws, "four" and "three", in letters next to their mouths (claim 110).
+- **[HEDGE]** A painter wrote "as never Euphronios!" next to his drawing — ~~the first known artistic trash talk~~ "one of the earliest artist's boasts we know" (claim 115; meaning debated).
+- **[OK]** Phrasikleia's statue says she was named "Kore" (maiden) forever instead of marriage (claim 90).
+- **[OK]** The Samos kouros is 4.80 m tall — almost three times a person (claim 88). (4.80 / 1.70 = 2.8.)
+- **[HEDGE]** A potter, Nearchos, paid for a marble statue of a woman for Athena (claim 93). (The Nearchos base is associated with the Antenor kore by most but not all scholars: "probably".)
+- **[OK]** Poets were hired by tyrants: Hipparchus sent a fifty-oared warship to fetch Anacreon (claim 74).
+- **[OK]** Bacchylides' poems came out of Egypt in some 200 scraps in 1896 and were glued back into rolls over 4 m long (claim 80).
 
 ---
 
