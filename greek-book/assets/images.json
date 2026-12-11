@@ -1680,6 +1680,25 @@
       3792
     ]
   },
+  "c09-gods-aphrodite": {
+    "file": "assets/img/c09-gods-aphrodite.jpg",
+    "title": "Aphrodite riding a goose (or swan), named APHRODITE, tondo of an Attic white-ground cup by the Pistoxenos Painter, c. 460 BCE, British Museum 1864,1007.77",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pistoxenos_Painter_ARV_862_22_Aphrodite_riding_on_a_goose_(01)_(cropped).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pistoxenos_Painter_ARV_862_22_Aphrodite_riding_on_a_goose_%2801%29_%28cropped%29.jpg/3840px-Pistoxenos_Painter_ARV_862_22_Aphrodite_riding_on_a_goose_%2801%29_%28cropped%29.jpg",
+    "width": 2600,
+    "height": 1940,
+    "note": "",
+    "ref": "File:Pistoxenos Painter ARV 862 22 Aphrodite riding on a goose (01) (cropped).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4889,
+      3648
+    ]
+  },
   "c09-gods-apollo": {
     "file": "assets/img/c09-gods-apollo.jpg",
     "title": "Apollo, wreathed, with lyre, pouring a libation, tondo of an Attic white-ground cup, c. 480–470 BCE, Archaeological Museum of Delphi 8140",
@@ -1775,6 +1794,44 @@
       1300
     ]
   },
+  "c09-gods-dionysus": {
+    "file": "assets/img/c09-gods-dionysus.jpg",
+    "title": "Dionysus with ivy wreath, kantharos and vine, Attic red-figure pointed amphora by the Kleophrades Painter, c. 500–490 BCE, Munich, Staatliche Antikensammlungen 2344",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleophrades_Painter_-_ARV_182_6_-_young_athletes_-_Dionysos_with_maenads_and_satyrs_-_M%C3%BCnchen_AS_2344_-_38.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Kleophrades_Painter_-_ARV_182_6_-_young_athletes_-_Dionysos_with_maenads_and_satyrs_-_M%C3%BCnchen_AS_2344_-_38.jpg/1920px-Kleophrades_Painter_-_ARV_182_6_-_young_athletes_-_Dionysos_with_maenads_and_satyrs_-_M%C3%BCnchen_AS_2344_-_38.jpg",
+    "width": 1734,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Kleophrades Painter - ARV 182 6 - young athletes - Dionysos with maenads and satyrs - München AS 2344 - 38.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5464,
+      8192
+    ]
+  },
+  "c09-gods-hephaestus": {
+    "file": "assets/img/c09-gods-hephaestus.jpg",
+    "title": "Hephaestus with his hammer-axe, seated in a winged chariot, tondo of an Attic red-figure cup, c. 520–500 BCE, Florence, Museo Archeologico Nazionale 81600",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Late_archaic_Attic_red_figure_kylix_-_ARV_extra_-_Hephaistos_in_winged_chariot_-_youths_preparing_bull_sacrifice_-_youths_preparing_horse_race_-_Firenze_MAN_81600_-_02.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Late_archaic_Attic_red_figure_kylix_-_ARV_extra_-_Hephaistos_in_winged_chariot_-_youths_preparing_bull_sacrifice_-_youths_preparing_horse_race_-_Firenze_MAN_81600_-_02.jpg/3840px-thumbnail.jpg",
+    "width": 2600,
+    "height": 2446,
+    "note": "",
+    "ref": "File:Late archaic Attic red figure kylix - ARV extra - Hephaistos in winged chariot - youths preparing bull sacrifice - youths preparing horse race - Firenze MAN 81600 - 02.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5638,
+      5304
+    ]
+  },
   "c09-gods-hera": {
     "file": "assets/img/c09-gods-hera.jpg",
     "title": "Hera with sceptre and diadem, named HRA, tondo of an Attic white-ground cup by the Sabouroff Painter, c. 470–460 BCE, Munich, Staatliche Antikensammlungen 2685",
@@ -1793,6 +1850,39 @@
       5352,
       8621
     ]
+  },
+  "c09-gods-hermes": {
+    "file": "assets/img/c09-gods-hermes.jpg",
+    "title": "Hermes running, with travel hat (petasos), winged boots and herald's staff (kerykeion), tondo of an Attic red-figure cup by the Ambrosios Painter, c. 510 BCE, Munich, Staatliche Antikensammlungen 2614",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ambrosios_Painter_ARV_173_2_Hermes_-_komos_(04).jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Ambrosios_Painter_ARV_173_2_Hermes_-_komos_%2804%29.jpg",
+    "width": 2600,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Ambrosios Painter ARV 173 2 Hermes - komos (04).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3732,
+      3732
+    ]
+  },
+  "c09-gods-hestia": {
+    "file": "assets/img/c09-gods-hestia.jpg",
+    "title": "The so-called Hestia Giustiniani, veiled goddess in a peplos, marble Roman copy (117–138 CE) of a Greek original of c. 470–460 BCE, Torlonia Collection MT 490",
+    "author": "Marie-Lan Taÿ Pamart",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hestia_Giustiniani_Torlonia_Collection_MT490.jpg",
+    "origin": "url",
+    "originalUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hestia_Giustiniani_Torlonia_Collection_MT490.jpg?width=2600",
+    "width": 1462,
+    "height": 2600,
+    "note": "Commons file page: photo {{self|Cc-by-4.0}}, artwork PD-old-100; added by --url so the photo licence is recorded.",
+    "ref": "https://commons.wikimedia.org/wiki/Special:FilePath/Hestia_Giustiniani_Torlonia_Collection_MT490.jpg?width=2600"
   },
   "c09-gods-poseidon": {
     "file": "assets/img/c09-gods-poseidon.jpg",
@@ -1837,10 +1927,16 @@
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP138718.jpg",
     "width": 2600,
-    "height": 1230,
+    "height": 727,
     "note": "",
     "ref": "248205",
-    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1910 (10.104)"
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1910 (10.104)",
+    "crop": [
+      0.085,
+      0.265,
+      0.83,
+      0.49
+    ]
   },
   "c09-tree-nike-lekythos": {
     "file": "assets/img/c09-tree-nike-lekythos.jpg",
@@ -1851,11 +1947,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/251799",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP102423.jpg",
-    "width": 1704,
-    "height": 2600,
+    "width": 1236,
+    "height": 1478,
     "note": "",
     "ref": "251799",
-    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1925 (25.78.1)"
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1925 (25.78.1)",
+    "crop": [
+      0.2,
+      0.27,
+      0.6,
+      0.47
+    ]
   },
   "c09-war-atlas-prometheus": {
     "file": "assets/img/c09-war-atlas-prometheus.jpg",

@@ -509,3 +509,228 @@ Not quotable (not public domain in the edition on Perseus): Pindar (Svarlien 199
 11. Perseus-on-Pegasus: when the mix-up began.
 12. Bellerophon's fall from Pegasus — ancient locus (Pindar Isthmian 7) not opened.
 
+
+---
+
+## MAP AND DIAGRAM DATA
+
+### Map A — "Where Heracles went" (Labours, in Apollodorus' order)
+Coordinates are decimal degrees (lat, lon), rounded to 2 decimals. Source key: **OSM** = OpenStreetMap Nominatim (https://nominatim.openstreetmap.org/search?q=NAME&format=json), **PL** = Pleiades gazetteer (https://pleiades.stoa.org/search_rss?SearchableText=NAME&portal_type=Place, then the place's /json "reprPoint"). Where the myth gives only a region, the point is a conventional site and is marked *(region)*.
+
+| # | Labour | Place on the map | Lat | Lon | Source | Note |
+|---|---|---|---|---|---|---|
+| 1 | Nemean lion | Nemea (sanctuary of Zeus) | 37.81 | 22.71 | OSM | Heracles lodged with Molorchus at Kleonai, 37.82, 22.75 (OSM, Αρχαίες Κλεωνές) — Apollod. 2.5.1 |
+| 2 | Lernaean Hydra | Lerna (modern Myloi), spring Amymone | 37.55 | 22.72 | OSM + PL (Amymone) | Apollod. 2.5.2 puts the Hydra by the spring Amymone |
+| 3 | Ceryneian hind | Oenoe in the Argolid | 37.75 | 22.75 | PL 570518 | Apollod. 2.5.3: hind "at Oenoe"; chase lasted a year. Check that PL 570518 is the Argolid Oenoe (several Oenoes) — **medium**. Keryneia (Achaea) 38.16, 22.15 (PL) is the place-name origin |
+| 4 | Erymanthian boar | Mount Erymanthos | 37.97 | 21.83 | PL (OSM summit area 37.91, 21.85) | Psophis 37.88, 21.90 (OSM Ψωφίδα); Pholoe (Pholus the centaur) 37.73, 21.75 *(region)* |
+| 5 | Augean stables | Elis (ancient city) | 37.89 | 21.37 | PL (Elis gymnasium) | Do NOT use OSM "Archaeological site of Elis" — it returned Olympia's coordinates |
+| 6 | Stymphalian birds | Lake Stymphalia | 37.85 | 22.46 | OSM (ancient Stymphalos 37.86, 22.46) | |
+| 7 | Cretan bull | Knossos (Crete) *(region)* | 35.30 | 25.16 | OSM | Myth says only "Crete"; Knossos is Minos' city |
+| 8 | Mares of Diomedes | Abdera (Thrace) | 40.93 | 24.97 | PL (OSM modern village 40.98, 24.95) | Apollod. 2.5.8: Heracles founded Abdera by the grave of Abderus |
+| 9 | Hippolyte's belt | Themiscyra, on the Thermodon (Terme, Türkiye) | 41.21 | 36.97 | OSM (PL Themiskyra 41.22, 36.97) | |
+| 10 | Cattle of Geryon | Erytheia, "near the ocean" ≈ Gadeira (Cádiz) | 36.53 | -6.29 | OSM (PL Erythea island 36.51, -6.49) | Pillars of Heracles at the Strait of Gibraltar (no coordinate fetched — UNVERIFIED point) |
+| 11 | Apples of the Hesperides | (a) Far west: Lixus (Morocco) or (b) Euesperides (Benghazi, Libya) | (a) 35.20 (b) 32.15 | (a) -6.11 (b) 20.10 | OSM; PL | Apollodorus places the garden "not, as some have said, in Libya, but on Atlas among the Hyperboreans" (2.5.11) — show as a dashed arrow off the map edge, not a point |
+| 12 | Cerberus | Cape Tainaron (entrance to Hades) | 36.39 | 22.48 | OSM + PL | Apollod. 2.5.12: "he went to Taenarum… the mouth of the descent to Hades" |
+| — | Base | Tiryns / Mycenae (Eurystheus) | 37.60 / 37.73 | 22.80 / 22.75 | OSM | Eurystheus' city: Mycenae in Apollod. 2.4.12; Tiryns given as Heracles' home there |
+| — | Death | Mount Oeta (pyre) | 38.80 | 22.27 | PL (OSM 38.79, 22.25) | Apollod. 2.7.7 |
+| — | Temple with metopes | Olympia | 37.64 | 21.63 | OSM | |
+| — | Birthplace | Thebes | 38.32 | 23.32 | OSM | |
+
+Design note: labours 1–6 cluster in the Peloponnese (a zoom box), 7–12 reach Crete, Thrace, the Black Sea, the Atlantic and the Underworld — the map visibly "goes off the edge", which is the point of the story.
+
+### Map B — Other heroes' home cities and adventures
+| Place | Lat | Lon | Source | Hero/monster |
+|---|---|---|---|---|
+| Argos | 37.63 | 22.73 | OSM | Perseus' birthplace (Danae) |
+| Seriphos | 37.16 | 24.47 | OSM | Perseus grows up; Polydectes turned to stone |
+| Troezen | 37.50 | 23.35 | PL (OSM 37.50, 23.36) | Theseus' birthplace |
+| Athens | 37.97 | 23.72 | OSM | Theseus' city |
+| Knossos | 35.30 | 25.16 | OSM | Minotaur, Labyrinth (see Ch. 2) |
+| Skyros | 38.87 | 24.52 | OSM | Theseus' death; Cimon's "bones" (Plut. Cimon 8) |
+| Iolcos (Volos/Dimini area) | 39.37 | 22.97 | PL | Jason's home; Argo sails |
+| Mount Pelion | 39.37 | 23.14 | OSM (Greek query) | Chiron's cave |
+| Phasis / Colchis (Poti, Georgia) | 42.14 | 41.69 | PL (OSM Poti 42.14, 41.67) | Golden Fleece |
+| Corinth (Acrocorinth) | 37.89 | 22.87 | OSM | Bellerophon; Peirene spring; Medea |
+| Xanthos, Lycia | 36.36 | 29.32 | OSM | Bellerophon's Chimera adventure (Lycia); Harpy Tomb |
+| Calydon | 38.37 | 21.53 | PL | Calydonian boar hunt (Atalanta) |
+| Tegea | 37.46 | 22.43 | OSM | Arcadia; Orestes' "bones" (Hdt 1.67–68) |
+| Thebes | 38.32 | 23.32 | OSM | Sphinx (Oedipus) |
+| Delphi | 38.48 | 22.50 | OSM (Greek query; English query returned Delft!) | Naxian Sphinx; Sicyonian treasury |
+| Eleusis | 38.05 | 23.53 | OSM | Eleusis amphora (Perseus' Gorgons; Polyphemus) |
+| Mount Etna | 37.75 | 14.99 | OSM | Typhon buried beneath (Pindar Pyth. 1.15–20) |
+| Arezzo | 43.52 | 11.76 | OSM | Chimera of Arezzo found 1553 |
+| Themiscyra | 41.21 | 36.97 | OSM | Amazons |
+| Mycenae | 37.73 | 22.75 | OSM | Perseus founded it (Apollod. 2.4.4) |
+
+### Diagram C — Family tree: Perseus to Heracles (Apollodorus 2.4.1–2.4.8)
+```
+Zeus + Danae
+     |
+  PERSEUS + Andromeda
+     |
+  +-------------+---------------+
+Alcaeus      Electryon        Sthenelus
+  |              |                |
+Amphitryon == Alcmena == Zeus   Eurystheus
+           |           |
+       Iphicles    HERACLES
+```
+Sources: Apollod. 2.4.5 (sons of Perseus), 2.4.8 (twins), Diodorus 4.9.1. Eurystheus and Heracles are thus both great-grandsons/grandsons in Perseus' line — the rivalry is a family affair.
+
+### Diagram D — Family tree of monsters (Hesiod, Theogony 270–336, Evelyn-White)
+```
+Phorcys + Ceto ──> Graiae; Gorgons (Stheno, Euryale, MEDUSA) ; Echidna (Th. 295) ; the guardian snake of the golden apples (Th. 333–335)
+Medusa (+ Poseidon) ──> PEGASUS and Chrysaor (Th. 280–281)
+Chrysaor + Callirrhoe ──> GERYON (three-headed) (Th. 287)
+TYPHON + ECHIDNA (Th. 306–307) ──> Orthus (Geryon's dog) · CERBERUS (fifty-headed) · HYDRA of Lerna · CHIMERA (Th. 319; "or she was the mother", text ambiguous)
+Chimera (or Echidna) + Orthus ──> PHIX (the Sphinx) and the NEMEAN LION (Th. 326–327)
+```
+Point for the caption: **four of Heracles' twelve opponents are siblings or cousins** (lion, Hydra, Cerberus, Orthus/Geryon) — Hesiod builds a single monster dynasty. Note Th. 319–325 is grammatically ambiguous about who mothered the Chimera; say "Echidna's family".
+
+### Diagram E — The Hydra's heads (count by source)
+| Source | Heads |
+|---|---|
+| Alcaeus (via Apollodorus scholia — not opened) | 9 (UNVERIFIED) |
+| Apollodorus 2.5.2 | 9 — eight mortal, "the midmost one immortal" |
+| Simonides (reported) | 50 (UNVERIFIED — not opened) |
+| Euripides, *Heracles* 419–420 (ode) | "hundred-headed" (as in claim 82) |
+| Pausanias 2.37.4 | Thinks it had **one** head; poets added the rest |
+| Getty Caeretan hydria 83.AE.346 | count heads on the image itself for the caption |
+Graphic idea: a "head counter" dial from 1 to 100.
+
+### Diagram F — Olympia, temple of Zeus: the twelve metopes (470–456 BCE)
+```
+         EAST (front porch, pronaos) — per FHW
+ [Boar] [Mares] [Geryon] [Atlas/apples] [Cerberus] [Augean stables]
+
+         WEST (rear porch, opisthodomos) — per FHW
+ [Lion] [Hydra] [Stymphalian birds] [Bull] [Hind] [Amazon's belt]
+```
+Order within each row: FHW list order (claim 15) — **medium**. Commons descriptions of the Louvre pieces say the lion is the "First metope of the West porch" and the bull the "fourth metope over the West porch" (files Nemean lion Olympia Louvre Ma718.jpg; Bull metope Olympia Louvre MA716.jpg), which fits the order Lion–Hydra–Birds–Bull–Hind–Belt; FHW's printed order puts the bull third — check before drawing (Open question 3). Pausanias (5.10.9) mentions only eleven: no Cerberus.
+
+---
+
+## IMAGE WISHLIST (openly licensed; checked via Met API, Cleveland Open Access API and Wikimedia Commons API, Dec 2026)
+Licences: **Met PD** = Met Open Access, CC0 (isPublicDomain=true in API); **CMA CC0** = Cleveland Museum of Art Open Access, CC0; Commons files give the licence as stated on the file page (photographs of 2-D/ancient objects marked "Public domain" may still need the photographer's credit; CC BY-SA requires attribution and share-alike). Met URLs: https://www.metmuseum.org/art/collection/search/{objectID} — the API record is https://collectionapi.metmuseum.org/public/collection/v1/objects/{objectID}. Cleveland: https://openaccess-api.clevelandart.org/api/artworks/{accession}. Commons: https://commons.wikimedia.org/wiki/File:{title}.
+
+### Heracles — the labours (at least one per labour)
+1. **Nemean lion** — Cleveland 1970.16, Attic black-figure neck-amphora, Herakles and the Nemean lion, 515–510 BCE — CMA CC0.
+2. Nemean lion — `File:Nemean lion Olympia Louvre Ma718.jpg` — Olympia metope (Louvre) — Public domain (Commons).
+3. Nemean lion — Met 40.11.20 (Herakles and the lion) and Met X.21.15 — Met PD (details in API).
+4. **Hydra** — `File:Caeretan hydria by Eagle Painter, front - Getty Museum (83.AE.346).jpg` — c. 525 BCE — CC0.
+5. Hydra — Met 74.51.2744 / 74.51.2745, Cypriot limestone Herakles and the Hydra — Met PD.
+6. **Ceryneian hind** — `File:Herakles hind BM B231.jpg` — Attic black-figure, 540–530 BCE — Public domain.
+7. Hind (possible earliest Heracles) — Cleveland 1993.1, Italo-Geometric bird askos, c. 700 BCE — CMA CC0 (caption: "possibly").
+8. **Erymanthian boar** — `File:Herakles Eurystheus boar Staatliche Antikensammlungen 1561.jpg` — Attic black-figure amphora, ca. 510 BCE; Eurystheus hides in his jar — Public domain. **Top pick for a 15-year-old.**
+9. Boar (alt.) — `File:Long-Nose Painter - ABV 328 6 - Herakles and the boar - Herakles and Kerberos - Würzburg MvWM L 203.jpg` — CC BY-SA 4.0.
+10. **Augean stables** — `File:Herakles Augean Stables.jpg` — Olympia metope, c. 460 BCE — Public domain.
+11. **Stymphalian birds** — `File:Herakles Stymphalian BM B163.jpg` — Attic black-figure, c. 540 BCE — Public domain.
+12. Birds (alt.) — `File:Group E - ABV 134 28 - Herakles and the Stymphalian birds - ... London BM 1843-1103-40 - 01.jpg` — CC BY-SA 4.0 (ArchaiOptix) — full title truncated in my search output; search Commons for "ABV 134 28".
+13. **Cretan bull** — `File:Bull metope Olympia Louvre MA716.jpg` — Public domain; and `File:2007 Greece Olympia Museum Heracles and Cretan Bull.jpg` — CC BY-SA 4.0.
+14. **Mares of Diomedes** — `File:Circle of the White Saccos Painter - RVAp 29-extra - Herakles and the horses of Diomedes - München AS NI 9681 - 01.jpg` — Apulian red-figure oinochoe — CC BY-SA 4.0 (ArchaiOptix series).
+15. **Amazon's belt** — Met 61.11.16, Attic neck-amphora, Herakles fighting Amazons, ca. 520 BCE — Met PD.
+16. **Geryon** — `File:Herakles Geryon Louvre F115.jpg` — Attic black-figure neck-amphora, ca. 520–510 BCE — Public domain; alt. `File:Herakles Geryon Cdm Paris 202.jpg` — Chalcidian amphora, ca. 540 BCE, dying Orthus and Eurytion on the ground — Public domain.
+17. Geryon (sculpture) — Met 74.51.2591, Cypriot limestone Geryon, 2nd half 6th c. BCE — Met PD (three bodies; very graphic-friendly).
+18. **Apples / Atlas** — `File:2007 Greece Olympia Museum Herakles and Atlas.jpg` — CC BY-SA 4.0 (Nicholas Hartmann); alt. `File:Curtius Olympia 1 t25.jpg` (19th-c. publication plate, Public domain).
+19. **Cerberus** — `File:Herakles Kerberos Eurystheus Louvre E701.jpg` — Caeretan hydria, c. 525 BCE; Eurystheus again in his jar — Public domain.
+20. Cerberus (metope) — `File:Héraclès et Cerbère - métope - temple de Zeus - Olympie.jpg` — Public domain (Jean Housen).
+
+### Heracles — life, death, afterlife
+21. Infant Heracles strangling snakes — `File:Antakya Archaeological Museum Antakya Heracles strangling snakes mosaic in 2019 03.jpg` — 2nd c. CE mosaic — CC BY-SA 4.0 (Dosseman).
+22. Farnese Heracles (resting, club, lion skin; apples behind his back) — `File:Farnese Hercules.jpg` — CC BY-SA 4.0 (Yair Haklai); `File:Herakles Farnese MAN Napoli Inv6001 n01.jpg` — CC BY 2.5.
+23. Small bronze Heracles — Met 28.77 — Met PD; Cleveland 2000.6 — CMA CC0.
+24. Heracles and centaurs — Met 56.171.23 — Met PD. Heracles and Triton — Met 56.171.21 — Met PD.
+25. Cameo Heracles and Cerberus — Met 32.142.1 — Met PD.
+
+### Other heroes
+26. **Perseus** — Met 45.11.1, Polygnotos pelike, Perseus beheading a sleeping, beautiful Medusa, c. 450–440 BCE — Met PD.
+27. Perseus (earliest-type image) — `File:Perseus Medusa Louvre CA795.jpg` — Boeotian, c. 660 BCE, Medusa as a centaur — Public domain.
+28. Perseus (alt.) — Met 06.1070 (Diosphos Painter lekythos, Medusa, Perseus, Pegasus); Met 17.230.37 (stamnos); Met 26.49 (Nearchos aryballos) — Met PD.
+29. **Theseus & Minotaur** — Cleveland 1975.1, Antimenes Painter hydria, c. 520 BCE — CMA CC0 (also `File:Clevelandart 1975.1.jpg`).
+30. Theseus (alt.) — `File:Kylix Theseus Minotauros Louvre F83.jpg` — Public domain; Met 21.88.92; Met 76.12.7 (Pan Painter); Met 56.171.12; Met 09.221.39 — Met PD. Theseus/Ariadne sarcophagus Met 90.12a,b — Met PD.
+31. **Jason** — `File:Douris cup Jason Vatican 16545.jpg` — Douris, Jason disgorged by the dragon (a story found in no surviving text!) — Public domain; alt. `File:Jason being saved by Athena from the dragon, ... Vatican Museums - DSC01046.jpg` (Daderot, PD; full title truncated — search "DSC01046 Jason").
+32. Jason (alt.) — Met 34.11.7, Orchard Painter column-krater, Jason taking the fleece — Met PD.
+33. **Medea** — Cleveland 1991.1, Lucanian calyx-krater, Medea escaping in the Sun's dragon chariot, c. 400 BCE — CMA CC0. (Do not use images of the child-killing itself as the lead picture.)
+34. **Bellerophon** — `File:Pelike Bellerophon Louvre G535.jpg` — Attic red-figure, ca. 440 BCE, Bellerophon on Pegasus vs Chimera — Public domain; alt. `File:Oinochoe apula con Bellerofonte su Pegaso che combatte la Chimera, 375-350 a.C. circa -FG.jpg` — CC0 (Taranto MArTA).
+35. **Atalanta** — `File:Peleus Atalante Staatliche Antikensammlungen 1541.jpg` — Atalanta wrestling Peleus, Attic black-figure neck-amphora, 500–490 BCE — CC BY 2.5. (Avoid `File:Atalanta Peleus Staatliche Antikensammlungen 596.jpg` until checked: Munich 596 is also the inventory number given for the Typhon hydria — UNVERIFIED which is right.)
+36. **Orpheus** — Met 24.97.30, bell-krater with Orpheus — Met PD; death of Orpheus context: `File:Pan Painter ARV 551 9 two Thracian women (01).jpg` — CC BY-SA 4.0.
+37. Argonauts and Harpies — `File:Group of the Phineus-cup - mask of satyr - Boreads pursuing Harpyies protecting Phineus - Dionysos with Ariadne - satyrs and nymphs - Würzburg MvWM L 164 - 03.jpg` — Chalcidian eye-cup, c. 530 BCE — CC BY-SA 4.0; PD alt. `File:Eye-cup with Silenus mask and frieze of mythological figures, Phineus Painter, Chalkidian, c. 530 BC, L 164 - Martin von Wagner Museum - Würzburg, Germany - DSC05577.jpg`.
+
+### Bestiary
+38. **Medusa, archaic monster** — `File:Close up of Gorgon at the pediment of Artemis temple in Corfu.jpg` — CC BY-SA 3.0 (Dr.K.); full pediment `File:Gorgon at the Artemis temple in Corfu.jpg` — CC BY-SA 4.0.
+39. **Medusa, classical beauty** — `File:Rondanini Medusa Glyptothek Munich 252 n2.jpg` — Roman copy after a 5th-c. original — Public domain.
+40. Medusa (Renaissance) — `File:Caravaggio - Medusa - Google Art Project.jpg` — 1597–98 — Public domain.
+41. **Gorgoneion** — Met 10.210.44 (antefix) — Met PD; Cleveland 2021.3 (antefix, c. 500 BCE) — CMA CC0.
+42. **Chimera** — `File:Chimera d'arezzo, fi, 04.JPG` — CC BY-SA 3.0 (sailko); `File:The Chimera of Arezzo, 400 BC, 224239.jpg` — CC BY-SA 4.0.
+43. **Typhon** — `File:Zeus Typhon Staatliche Antikensammlungen 596.jpg` and `File:Typhon Staatliche Antikensammlungen 596.jpg` — Chalcidian hydria, c. 540–530 BCE — Public domain.
+44. **Sphinx** — `File:Sphinx of Naxos in front of the Temple of Apollo at Delphi.jpg` (Tournaire 1894 reconstruction) — Public domain; Met 26.13 limestone sphinx; Met 96.18.38 (Sphinx Painter olpe) — Met PD; Cleveland 1928.858 sphinx head — CMA CC0.
+45. Egyptian sphinx for comparison — Met 17.9.2, Sphinx of Senwosret III, ca. 1878–1840 BCE — Met PD.
+46. **Centaur** — Met 17.190.2072, bronze man and centaur, ca. 750 BCE — Met PD.
+47. **Cyclops** — `File:Polyphemus amphora (detail).jpg` — Eleusis amphora, CC BY 3.0 (Davide Mauro); `File:Amphora of Polyphemus detail 02.jpg` — CC BY-SA 4.0. (Coordinate with Ch. 8 list.)
+48. **Sirens (bird-women)** — Cleveland 1967.204 mirror support c. 475 BCE and 1928.193 siren flask — CMA CC0; Met 20.256 and 2000.276 siren statuettes — Met PD; `File:Odysseus Sirens BM E440.jpg` (PD; already in Ch. 8).
+49. **Scylla** — Met 06.1021.232 (Würzburg Scylla group, per Met API) — Met PD.
+50. **Harpies** — Phineus cup (item 37); Harpy Tomb from Xanthos, `File:The Harpy Tomb reliefs, about 480 BC, Xanthos, British Museum, London (8825525382).jpg` — CC BY-SA 2.0 (Carole Raddato). Caution: the "harpies" on that tomb are winged women carrying small figures; the BM's identification (sirens vs harpies) is not checked — UNVERIFIED.
+51. **Griffins** — Met 59.11.18, griffin cauldron attachment, mid-7th c. BCE — Met PD; Cleveland 1927.146 griffin protome 625–575 BCE — CMA CC0; `File:Ancient Greek Bronze Griffin Protome; c. 640-630 BC; probably from Samos, Greece (28660236111).jpg` — CC0 (Gary Todd); `File:Griffin protome from a Cauldron. Bronze, from Greece, probably Samos (c. 640 BC).jpg` — Public domain (Uppsala UAS 449).
+52. **Pegasus** — `File:Corinth - 510-480 BC - silver stater - Pegasos - head of Athena - Berlin MK AM.jpg` — CC BY-SA 4.0 (also 600–580 BC Munich stater with incuse swastika — avoid that one for a teen book because of the symbol's modern meaning, or explain it); Met 2015.260.2 silver kylix with Pegasus — Met PD.
+53. **Hesperides (art-history)** — `File:Singer Sargent, John - Atlas and the Hesperides - 1925.jpg` — Public domain.
+
+Count: 53 numbered entries (~80 individual files/objects). Gaps: no openly licensed photo found of the Medea–Talos krater (Ruvo), the Sicyonian treasury Orpheus metope, the François Vase (Atalanta at the boar hunt), the Tinos relief pithos, or an ancient Chiron (only Baroque paintings appeared).
+
+---
+
+## BIBLIOGRAPHY — sources actually opened in this session
+
+### Ancient texts (Perseus Digital Library TEI files, raw from GitHub PerseusDL/canonical-greekLit and canonical-latinLit; https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/{tlg}/{work}/{file}.xml)
+1. Apollodorus, *Library*, tr. J. G. Frazer (1921) — tlg0548.tlg001.perseus-eng2 [APOL-E]; Greek tlg0548.tlg001.perseus-grc2 [APOL-G].
+2. Apollodorus, *Epitome*, tr. Frazer (1921) — tlg0548.tlg002.perseus-eng2 (and grc2).
+3. Hesiod, *Theogony*, tr. H. G. Evelyn-White (1914) — tlg0020.tlg001.perseus-eng2; Greek grc2 [HES-TH].
+4. [Hesiod], *Shield of Heracles*, tr. Evelyn-White (1914) — tlg0020.tlg003.perseus-eng2.
+5. Homer, *Iliad*, tr. A. T. Murray (1924) — tlg0012.tlg001.perseus-eng3; Greek grc2 [IL].
+6. Homer, *Odyssey*, tr. Murray (1919) — tlg0012.tlg002.perseus-eng3; Greek grc2 [OD].
+7. Pausanias, *Description of Greece*, tr. W. H. S. Jones (1918–35) — tlg0525.tlg001.perseus-eng2 [PAUS].
+8. Plutarch, *Theseus*, tr. B. Perrin (1914) — tlg0007.tlg001.perseus-eng3 [PLUT-THES].
+9. Plutarch, *Cimon*, tr. Perrin (1914) — cimon.xml (Perseus).
+10. Herodotus, *Histories*, tr. A. D. Godley (1920) — tlg0016.tlg001.perseus-eng2 [HDT]; Greek [HDT-G].
+11. Euripides, *Medea*, tr. E. P. Coleridge (1891/1906) — tlg0006.tlg003 eng2/grc2.
+12. Euripides, *Heracles* — tlg0006.tlg009.perseus-eng2 [EUR-HER].
+13. Sophocles, *Trachiniae* — tlg0011.tlg001.perseus-eng3.
+14. Pindar, *Olympians* and *Pythians*, Greek text — tlg0033.tlg001/002.perseus-grc2.
+15. Apollonius of Rhodes, *Argonautica*, Greek text — tlg0001.tlg001.perseus-grc2.
+16. Apollonius, *Argonautica*, tr. R. C. Seaton (1912) — Project Gutenberg #830, https://www.gutenberg.org/ebooks/830.
+17. Diodorus Siculus, *Library of History* Book 4, tr. C. H. Oldfather (Loeb 1935) — LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/4A*.html and 4B*.html [DIOD].
+18. Ovid, *Metamorphoses* — Latin (phi0959.phi006.perseus-lat2) and English (perseus-eng3, More 1922) — canonical-latinLit.
+19. [Aeschylus], *Prometheus Bound*, tr. H. W. Smyth (1922) — pv.xml (Perseus).
+20. Homer/Hesiod Greek check files (tlg0060.tlg001 Diodorus Greek grc5).
+
+### Museums and image sources
+21. Metropolitan Museum Collection API (search v1.1 and object records) — ~45 object records, incl. 45.11.1, 06.1070, 21.88.92, 76.12.7, 17.190.2072, 59.11.18, 34.11.7, 61.11.16, 96.18.38, 26.13, 10.210.44, 17.9.2, 74.51.2591, 24.97.30, 06.1021.232 — https://collectionapi.metmuseum.org/public/collection/v1/objects/{id}.
+22. Cleveland Museum of Art Open Access API — 1970.16, 1975.1, 1991.1, 1993.1, 1927.146, 1928.193, 1967.204, 2021.3, 1928.858, 2000.6.
+23. J. Paul Getty Museum, Chimaera pages (exhibition "The Chimaera of Arezzo", 2009–10; 4 pages on getty.edu) and Caeretan hydria 83.AE.346.
+24. Wikimedia Commons API (file search and extmetadata) — ~120 file records (commons1–4).
+25. Cambridge Museum of Classical Archaeology, cast records for Olympia metopes: https://museum.classics.cam.ac.uk/collections/casts/temple-zeus-olympia-metope (+ -0, -1).
+26. Foundation of the Hellenic World, "Temple of Zeus: metopes", https://www.fhw.gr/olympics/ancient/en/topo_templeofzeus_me.html.
+27. Perseus Ancient Olympics site (Heracles at Olympia page).
+
+### Scholarship and journalism
+28. Podlecki, A. J. "Cimon, Skyros and 'Theseus' Bones'", *JHS* 91 (1971) 141–143 — Cambridge Core abstract/first page.
+29. Coldstream, J. N. "Hero-cults in the Age of Homer", *JHS* 96 (1976) — Cambridge Core abstract.
+30. Morris, I. "Tomb cult and the 'Greek renaissance'", *Antiquity* 62 (1988) — Cambridge Core abstract.
+31. Whitley, J. "Early states and hero cults: a re-appraisal", *JHS* 108 (1988) — PDF (whitley.pdf).
+32. Antonaccio, C. "Contesting the Past: Hero Cult, Tomb Cult, and Epic in Early Greece" — Hesperia/AJA PDF (hesp.txt).
+33. Steiner, A. (2021) on the Eleusis amphora and Perseus — Cambridge Core abstract.
+34. Nagy, G., course notes on hero cult (*enagizein*), University of Houston / Harvard page (uh.edu).
+35. Stafford, E., lecture slides on Herakles, University of Leeds (EJS.pdf).
+36. MacLeod, N., review of A. Mayor, *The First Fossil Hunters* (2000), *Palaeontologia Electronica* (hunter.pdf).
+37. Witton, M., blog post on griffins and *Protoceratops* (2016) (witton.pdf / blog).
+38. Witton, M. & Hing, R., "Did *Protoceratops* inspire the griffin?", *Interdisciplinary Science Reviews* (2024), doi:10.1177/03080188241255543 — abstract.
+39. University of Portsmouth press release, 21 June 2024 (port.ac.uk), on Witton & Hing.
+40. Mayor's reply as reported by The Guardian / Yahoo News, 21 June 2024.
+41. Princeton University Press page for Mayor, *The First Fossil Hunters* (new edition, ISBN 9780691245607).
+42. Medievalists.net article on griffins/fossils.
+43. Salmond, P., "Guide to the classics: Euripides' Medea", The Conversation, 19 Nov 2018.
+44. Gazetteers: Pleiades (https://pleiades.stoa.org) — ~25 place records; OpenStreetMap Nominatim — ~50 queries.
+
+Total distinct sources opened: about 70 (counting each ancient text file, each museum/API record group as listed, and each article/page).
+
+### Tried but blocked or not opened (so NOT used as evidence)
+Oxford Classical Dictionary online (Cloudflare check — "Heracles" and "hero-cult" entries), Britannica (403), metmuseum.org web pages and Heilbrunn essays (Vercel checkpoint/429), Louvre collections (429), British Museum collection online (403), MFA Boston, Heidelberg digital library, Beazley Archive/CARC (bot check), Histos, APGRD, Smarthistory (403), Wikidata (429). Anything that would have come only from these is marked UNVERIFIED above.
