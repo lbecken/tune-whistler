@@ -1,0 +1,197 @@
+{
+  "title": "Mycenaean Greece: palaces and major sites, 14th–13th centuries BCE",
+  "description": "Mainland Greece with the Mycenaean palaces (Mycenae, Tiryns, Pylos, Thebes, the Menelaion and Ayios Vasileios; probably Midea, Athens and Orchomenos; possibly Iolkos), the fortress of Gla in the drained Lake Copais, and the Arkadiko bridge. Coordinates from Pleiades, as verified in the Chapter 3 dossier.",
+  "size": [
+    109,
+    132
+  ],
+  "bbox": [
+    21.25,
+    36.55,
+    24.15,
+    39.55
+  ],
+  "fit": "contain",
+  "accent": "#A9772A",
+  "layers": {
+    "relief": true
+  },
+  "cartouche": {
+    "title": "Mycenaean Greece",
+    "subtitle": "c. 1400–1200 BCE",
+    "position": "top-left"
+  },
+  "legend": {
+    "position": [
+      71,
+      103
+    ],
+    "title": "Key",
+    "width": 36,
+    "items": [
+      {
+        "symbol": "dot",
+        "text": "Palace"
+      },
+      {
+        "symbol": "ring",
+        "text": "Other site"
+      }
+    ],
+    "note": "? = palace probable or possible. Modern coastline."
+  },
+  "scalebar": {
+    "position": "bottom-left",
+    "miles": true
+  },
+  "labels": [
+    {
+      "text": "AEGEAN\nSEA",
+      "kind": "sea",
+      "lon": 23.8,
+      "lat": 37.62,
+      "size": 8.5
+    },
+    {
+      "text": "IONIAN SEA",
+      "kind": "sea",
+      "lon": 21.45,
+      "lat": 37.75,
+      "rotate": -62,
+      "size": 8.5
+    },
+    {
+      "text": "THESSALY",
+      "kind": "region",
+      "lon": 22.3,
+      "lat": 39.0
+    },
+    {
+      "text": "BOEOTIA",
+      "kind": "region",
+      "lon": 23.0,
+      "lat": 38.62,
+      "size": 7
+    },
+    {
+      "text": "ATTICA",
+      "kind": "region",
+      "lon": 23.62,
+      "lat": 38.13,
+      "size": 7
+    },
+    {
+      "text": "ARGOLID",
+      "kind": "region",
+      "lon": 22.65,
+      "lat": 37.45,
+      "size": 7
+    },
+    {
+      "text": "MESSENIA",
+      "kind": "region",
+      "lon": 21.95,
+      "lat": 37.2,
+      "size": 7
+    },
+    {
+      "text": "LACONIA",
+      "kind": "region",
+      "lon": 22.62,
+      "lat": 36.78,
+      "size": 7
+    },
+    {
+      "text": "Mycenae",
+      "kind": "major",
+      "lon": 22.756,
+      "lat": 37.731,
+      "pos": "W"
+    },
+    {
+      "text": "Tiryns",
+      "kind": "major",
+      "lon": 22.8,
+      "lat": 37.599,
+      "pos": "W"
+    },
+    {
+      "text": "Midea?",
+      "kind": "major",
+      "lon": 22.841,
+      "lat": 37.65,
+      "pos": "NE"
+    },
+    {
+      "text": "Pylos",
+      "sub": "“Palace of Nestor”",
+      "kind": "major",
+      "lon": 21.695,
+      "lat": 37.027,
+      "pos": "E"
+    },
+    {
+      "text": "Thebes",
+      "kind": "major",
+      "lon": 23.318,
+      "lat": 38.32,
+      "pos": "SE"
+    },
+    {
+      "text": "Athens?",
+      "kind": "major",
+      "lon": 23.724,
+      "lat": 37.972,
+      "pos": "E"
+    },
+    {
+      "text": "Orchomenos?",
+      "kind": "major",
+      "lon": 22.975,
+      "lat": 38.493,
+      "pos": "NW"
+    },
+    {
+      "text": "Iolkos?",
+      "kind": "major",
+      "lon": 22.969,
+      "lat": 39.366,
+      "pos": "E"
+    },
+    {
+      "text": "Menelaion",
+      "kind": "major",
+      "lon": 22.453,
+      "lat": 37.066,
+      "pos": "E"
+    },
+    {
+      "text": "Ayios Vasileios",
+      "sub": "found 2008",
+      "kind": "major",
+      "lon": 22.478,
+      "lat": 36.979,
+      "pos": "SE"
+    },
+    {
+      "text": "Gla",
+      "kind": "site",
+      "lon": 23.182,
+      "lat": 38.484,
+      "pos": "E"
+    },
+    {
+      "text": "Arkadiko bridge",
+      "kind": "site",
+      "lon": 22.939,
+      "lat": 37.596,
+      "pos": "SE"
+    },
+    {
+      "text": "Lake Copais\n(drained)",
+      "kind": "note",
+      "lon": 23.07,
+      "lat": 38.405
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+<section class="spread lnb" data-part="1" data-chapter="3" data-title="The Mycenaeans" data-from="-1500" data-to="-1200" data-dates="Griffin Warrior to the Pylos tablets, c. 1500–1200 BCE">
+
+  <style>
+    /* scoped to this spread: Linear B font, sign tiles, ideogram strip, tripod test, actual-size agate */
+    @font-face { font-family: 'Noto Sans Linear B'; font-style: normal; font-weight: 400; font-display: block;
+      src: url("../node_modules/@fontsource/noto-sans-linear-b/files/noto-sans-linear-b-linear-b-400-normal.woff2") format("woff2"),
+           url("../node_modules/@fontsource/noto-sans-linear-b/files/noto-sans-linear-b-linear-b-400-normal.woff") format("woff");
+      unicode-range: U+10000-100FF, U+10100-10102, U+10107-10133, U+10137-1013F; }
+    .lnb .lb { font-family: 'Noto Sans Linear B'; font-style: normal; font-weight: 400; }
+    .lnb .xref { font: 700 7.6pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .lnb .xref::before { content: "\2192\2009"; }
+    .lnb .ref { font: 600 7pt/1 var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+    .lnb .subhead { margin-bottom: 1.6mm; }
+    .lnb .text p + p { text-indent: 0; margin-top: 1.4mm; }
+
+    /* timeline */
+    .lnb .timeline > li > div { padding-right: 1mm; }
+    .lnb .timeline > li em { font-style: italic; }
+
+    /* read it yourself */
+    .lnb .readit { display: grid; grid-template-rows: auto 1fr; grid-template-columns: 38mm 1fr; column-gap: 5mm; align-content: stretch; }
+    .lnb .readit::before { grid-column: 1 / -1; }
+    .lnb .readit .intro { grid-column: 1; grid-row: 2; display: flex; flex-direction: column; gap: 1.6mm; }
+    .lnb .readit .intro h3 { font-size: 17pt; line-height: 17pt; }
+    .lnb .readit .intro { justify-content: center; }
+    .lnb .tiles { grid-column: 2; grid-row: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr 1fr; gap: 2.4mm; }
+    .lnb .tile { background: var(--paper); display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 4mm; padding: 1.6mm 1mm; }
+    .lnb .signs { display: flex; gap: 1.2mm; }
+    .lnb .signs > span { display: flex; flex-direction: column; align-items: center; gap: .5mm; }
+    .lnb .signs .lb { font-size: 22pt; line-height: 1; color: var(--ink); }
+    .lnb .signs em { font: italic 400 8pt/1 var(--f-serif); color: var(--ink-soft); }
+    .lnb .tile .mean { font: 400 8pt/10pt var(--f-sans); color: var(--ink-soft); text-align: left; min-width: 15mm; }
+    .lnb .tile .mean b { display: block; font-size: 8.6pt; }
+    .lnb .tile .mean b { color: var(--accent); font-weight: 700; }
+    .lnb .tile.rep .signs > span:last-child .lb { color: var(--accent); }
+
+    /* ideogram strip */
+    .lnb .ideo { display: grid; grid-template-columns: 40mm repeat(9, 1fr); column-gap: 2mm; align-items: center; border-top: .25mm solid var(--rule); border-bottom: .25mm solid var(--rule); padding: 1.6mm 0; }
+    .lnb .ideo .lbl { font: 700 7pt/9pt var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent);  }
+    .lnb .ideo span { display: flex; flex-direction: column; align-items: center; gap: .6mm; font: 400 7.2pt/1 var(--f-sans); color: var(--ink-soft); }
+    .lnb .ideo .lb { font-size: 20pt; line-height: 1; color: var(--ink); }
+
+    /* tripod test */
+    .lnb .tripod { display: flex; align-items: flex-end; justify-content: center; gap: 2.4mm; background: var(--paper); padding: 2mm 2mm 1.6mm; }
+    .lnb .tripod > span { display: flex; flex-direction: column; align-items: center; gap: .7mm; }
+    .lnb .tripod .lb { font-size: 24pt; line-height: 1; color: #14425F; }
+    .lnb .tripod em { font: italic 400 7.6pt/1 var(--f-serif); color: var(--ink-soft); }
+    .lnb .tripod .num2 .lb { color: var(--aegean); }
+
+    /* quotation and captions */
+    .lnb .box.words blockquote { font-size: 11pt; line-height: 14.6pt; }
+    .lnb .fig.cap-side > figcaption { align-self: flex-end; }
+
+    /* actual-size agate */
+    .lnb .agate { display: flex; flex-direction: column; gap: 1.6mm; }
+    .lnb .agate .draw { display: flex; align-items: center; gap: 3mm; margin: .6mm 0 .4mm; }
+    .lnb .agate svg { width: 36mm; height: 24mm; flex: 0 0 36mm; overflow: visible; }
+    .lnb .agate .tag { font: 700 7pt/9pt var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+    .lnb .agate .tag small { display: block; font: 400 7pt/9pt var(--f-sans); letter-spacing: 0; text-transform: none; color: var(--ink-soft); }
+  </style>
+
+  <!-- ===================== LEFT PAGE: cracking the code ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 3 · The Mycenaeans</div>
+    <h1>Cracking the Code</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">For half a century nobody could read the Mycenaeans’ clay tablets. Then an architect, building on others’ groundwork, <b>cracked the code</b>. The language was Greek.</p>
+
+  <figure class="fig" style="grid-column: c1 / c12e; grid-row: r3 / r7e; --pos: 50% 52%">
+    <img data-img="c03-pylos-tablet-fired" alt="A broken clay tablet in three pieces, gray, pale and brown, covered in ruled lines of small signs">
+    <figcaption><b>Baked by disaster.</b> A Linear B tablet from the palace at Pylos, 13th century BCE, National Archaeological Museum, Athens. Its pieces fired to different colors.</figcaption>
+  </figure>
+
+  <div style="grid-column: c1 / c12e; grid-row: r8 / r9e; display: flex; flex-direction: column">
+    <h3 class="subhead" style="margin-bottom: .4mm">Six steps to a decipherment</h3>
+    <ol class="timeline" style="flex: 1">
+      <li><time>1900</time><div><b>Knossos</b>Arthur Evans unearths thousands of tablets, names the script Linear B, and dismisses Greek.</div></li>
+      <li><time>1939</time><div><b>Pylos</b>Carl Blegen’s team finds a second archive on its first day of digging.</div></li>
+      <li><time>to 1950</time><div><b>Alice Kober</b>At Brooklyn College she proves that words change their endings, and begins a grid of related signs. Dies 1950.</div></li>
+      <li><time>1951</time><div><b>Emmett Bennett</b>Publishes the Pylos tablets and the first systematic classification of the signs.</div></li>
+      <li class="key"><time>1952</time><div><b>Michael Ventris</b>An architect who expected Etruscan reads <em>ko-no-so</em> as Knossos. On 1 July he tells BBC radio it is Greek.</div></li>
+      <li><time>1953</time><div><b>John Chadwick</b>The Cambridge philologist joins Ventris and they publish together. Ventris dies in a car crash in 1956.</div></li>
+    </ol>
+  </div>
+
+  <aside class="box readit" data-label="Read it yourself" style="grid-column: c1 / c12e; grid-row: r10 / r12e">
+    <div class="intro">
+      <h3>Sound it out</h3>
+      <p>Each sign is a syllable. Spot the sign that ends two of Ventris’s first place-names.</p>
+    </div>
+    <div class="tiles">
+      <div class="tile"><div class="signs"><span><i class="lb">𐀷</i><em>wa</em></span><span><i class="lb">𐀙</i><em>na</em></span><span><i class="lb">𐀏</i><em>ka</em></span></div><div class="mean"><b>wanax</b>king</div></div>
+      <div class="tile"><div class="signs"><span><i class="lb">𐀡</i><em>po</em></span><span><i class="lb">𐀮</i><em>se</em></span><span><i class="lb">𐀅</i><em>da</em></span><span><i class="lb">𐀃</i><em>o</em></span></div><div class="mean"><b>Poseidon</b></div></div>
+      <div class="tile"><div class="signs"><span><i class="lb">𐀁</i><em>e</em></span><span><i class="lb">𐀨</i><em>ra</em></span></div><div class="mean"><b>Hera</b></div></div>
+      <div class="tile"><div class="signs"><span><i class="lb">𐀢</i><em>pu</em></span><span><i class="lb">𐀫</i><em>ro</em></span></div><div class="mean"><b>Pylos</b></div></div>
+      <div class="tile rep"><div class="signs"><span><i class="lb">𐀒</i><em>ko</em></span><span><i class="lb">𐀜</i><em>no</em></span><span><i class="lb">𐀰</i><em>so</em></span></div><div class="mean"><b>Knossos</b></div></div>
+      <div class="tile rep"><div class="signs"><span><i class="lb">𐀀</i><em>a</em></span><span><i class="lb">𐀖</i><em>mi</em></span><span><i class="lb">𐀛</i><em>ni</em></span><span><i class="lb">𐀰</i><em>so</em></span></div><div class="mean"><b>Amnisos</b></div></div>
+    </div>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE: tablets, arms, the Griffin Warrior ===================== -->
+  <div class="text" style="grid-column: c13 / c18e; grid-row: r1 / r3e">
+    <h3 class="subhead">Accounts, not stories</h3>
+    <p>The tablets were unbaked clay. They survive because the fires that destroyed the palaces baked them hard <span class="xref" data-chapter="5">Chapter 5</span>. They hold no stories, letters or poems, only accounts of people, land, rations, livestock, metals, textiles and offerings. About 6,000 inscriptions are known, mostly from the 14th–13th centuries BCE.</p>
+  </div>
+
+  <div class="ideo" style="grid-column: c13 / c24e; grid-row: r4 / r4e; align-self: center">
+    <div class="lbl">About 90 sound signs, plus 100+ pictures</div>
+    <span><i class="lb">𐂀</i>man</span>
+    <span><i class="lb">𐂁</i>woman</span>
+    <span><i class="lb">𐂎</i>wheat</span>
+    <span><i class="lb">𐂖</i>wine</span>
+    <span><i class="lb">𐂚</i>bronze</span>
+    <span><i class="lb">𐂛</i>gold</span>
+    <span><i class="lb">𐃉</i>sword</span>
+    <span><i class="lb">𐃃</i>helmet</span>
+    <span><i class="lb">𐃍</i>chariot</span>
+  </div>
+
+  <aside class="box how" style="grid-column: c19 / c24e; grid-row: r1 / r3e">
+    <h3>The tripod test</h3>
+    <p>A code-breaker can fool himself. In 1953 a newly cleaned tablet from Pylos, PY Ta 641, was read with Ventris’s values. Beside a drawing of a three-legged cauldron stood:</p>
+    <div class="tripod">
+      <span><i class="lb">𐀴</i><em>ti</em></span><span><i class="lb">𐀪</i><em>ri</em></span><span><i class="lb">𐀡</i><em>po</em></span><span><i class="lb">𐀆</i><em>de</em></span>
+      <span class="num2" style="margin-left: 3mm"><i class="lb">𐄈</i><em>2</em></span>
+    </div>
+    <p><i>Tripode</i>, “two tripods”, then the number 2.</p>
+  </aside>
+
+  <!-- Armed like Homer's heroes -->
+  <div class="text" style="grid-column: c13 / c16e; grid-row: r5 / r7e">
+    <h3 class="subhead">Armed like Homer’s heroes</h3>
+    <p>Homer remembers real Bronze Age gear. On a night raid Odysseus wears a borrowed helmet faced with boars’ tusks, an heirloom <span class="ref">Iliad 10.260–271</span>. Ajax’s shield “like a city wall” may recall the Mycenaean tower shield. But Homer mixes objects from many centuries <span class="xref" data-chapter="7">Chapter 7</span>.</p>
+  </div>
+
+  <aside class="box words" style="grid-column: c13 / c16e; grid-row: r8 / r9e; align-self: end">
+    <blockquote>without the white teeth of a boar of gleaming tusks were set thick on this side and that, well and cunningly</blockquote>
+    <p class="source">Homer, <i>Iliad</i> 10.260–265 (trans. A. T. Murray, 1924)</p>
+  </aside>
+
+  <figure class="fig" style="grid-column: c17 / c21e; grid-row: r5 / r7e; --pos: 50% 45%">
+    <img data-img="c03-boars-tusk-helmet" alt="A conical helmet covered in rows of curved ivory-white tusk plates, with hanging cheek guards">
+    <figcaption><b>Tusks for armor.</b> Boar’s-tusk helmet from a tomb at Mycenae, 14th–13th century BCE, Athens. Look for the holes drilled through every plate.</figcaption>
+  </figure>
+
+  <figure class="fig cap-side" style="grid-column: c17 / c21e; grid-row: r8 / r9e; --pos: 50% 50%; --cap-w: 40mm">
+    <img data-img="c03-chariot-krater" alt="A two-handled pottery bowl painted with horses and a chariot carrying two men">
+    <figcaption><b>Chariot warriors</b> on a Mycenaean mixing bowl, c. 1375–1350 BCE, Met, New York. Scribes had a sign for a chariot, shown above.</figcaption>
+  </figure>
+
+  <figure class="fig" style="grid-column: c22 / c24e; grid-row: r5 / r9e; --pos: 52% 50%">
+    <img data-img="c03-dendra-panoply" alt="A suit of green-patinated bronze armor with shoulder guards and a banded skirt, topped by a tusk helmet">
+    <figcaption><b>Bronze suit.</b> The Dendra armor, c. 1450–1400 BCE, Nafplio: about 15 bronze pieces, one of Europe’s oldest complete suits. In a 2024 study, 13 Greek Marines fought an 11-hour mock battle in a replica. The helmet is reconstructed.</figcaption>
+  </figure>
+
+  <!-- The Griffin Warrior -->
+  <div class="text cols-2" style="grid-column: c13 / c19e; grid-row: r10 / r12e">
+    <h3 class="subhead">The Griffin Warrior</h3>
+    <p>In May 2015, on the first day of a new dig near the palace at Pylos, Jack Davis and Sharon Stocker’s University of Cincinnati team found an unlooted grave: a man aged 30–35, buried c. 1500–1450 BCE. DNA shows he was local.</p>
+    <p>With him lay more than 3,000 objects: four gold signet rings with Minoan scenes, over 50 sealstones, a sword with a gold-covered ivory hilt, a bronze mirror, six ivory combs, and carved ivory showing a griffin, which gave him his nickname.</p>
+  </div>
+
+  <aside class="box agate" data-label="The Pylos Combat Agate" style="grid-column: c20 / c24e; grid-row: r10 / r12e">
+    <div class="draw">
+      <svg viewBox="0 0 36 24" aria-label="Oval outline 3.6 cm long, the agate's length at actual size">
+        <ellipse cx="18" cy="11" rx="17.9" ry="9.4" fill="#F7F1E4" stroke="#3A2E24" stroke-width=".3"/>
+        <line x1=".1" y1="22.6" x2="35.9" y2="22.6" stroke="#3A2E24" stroke-width=".2"/>
+        <line x1=".1" y1="21.4" x2=".1" y2="23.8" stroke="#3A2E24" stroke-width=".2"/>
+        <line x1="35.9" y1="21.4" x2="35.9" y2="23.8" stroke="#3A2E24" stroke-width=".2"/>
+        <text x="18" y="12.3" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-weight="700" font-size="3" fill="#3A2E24">3.6 cm</text>
+      </svg>
+      <div class="tag">Actual size<small>length only; outline schematic</small></div>
+    </div>
+    <p>Near his right arm lay a sealstone carved with a fight, in details about half a millimeter wide. Cleaning it took over a year. Probably made on Crete, it may be, its excavators think, the finest Aegean seal carving yet found.</p>
+  </aside>
+
+</section>

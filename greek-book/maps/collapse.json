@@ -1,0 +1,392 @@
+{
+ "title": "The collapse across the eastern Mediterranean, c. 1225–1130 BCE",
+ "size": [
+  432,
+  178.33
+ ],
+ "bbox": [
+  15.2,
+  30.5,
+  44.0,
+  40.5
+ ],
+ "fit": "cover",
+ "projection": {
+  "type": "conicConformal",
+  "parallels": [
+   33,
+   39
+  ]
+ },
+ "accent": "#A9772A",
+ "layers": {
+  "relief": true
+ },
+ "gutter": {
+  "at": "center",
+  "width_mm": 24
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     35.79,
+     35.6
+    ],
+    {
+     "via": [
+      34.9,
+      35.55
+     ]
+    },
+    [
+     33.95,
+     35.2
+    ]
+   ],
+   "style": "dashed",
+   "color": "#9E2A22",
+   "width": 0.9,
+   "arrows": "end",
+   "casing": false,
+   "legend": "Ugarit's letter to the king of Cyprus (RS 20.238)"
+  }
+ ],
+ "legend": {
+  "position": [
+   120,
+   120
+  ],
+  "title": "Key",
+  "width": 78,
+  "items": [
+   {
+    "badge": "",
+    "color": "#9E2A22",
+    "text": "Destroyed or burned"
+   },
+   {
+    "badge": "",
+    "color": "#8A7660",
+    "text": "Abandoned or emptied"
+   },
+   {
+    "badge": "",
+    "color": "#2E6E5C",
+    "text": "Came through (some damaged)"
+   },
+   {
+    "route": 0
+   }
+  ],
+  "note": "Dates are BCE and approximate. A selection of sites; modern coastline."
+ },
+ "scalebar": {
+  "position": [
+   300,
+   150
+  ],
+  "km": 200,
+  "miles": true
+ },
+ "labels": [
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 27.5,
+   "lat": 33.3,
+   "size": 9
+  },
+  {
+   "text": "AEGEAN\nSEA",
+   "kind": "sea",
+   "lon": 25.2,
+   "lat": 38.6,
+   "size": 8.5
+  },
+  {
+   "text": "GREECE",
+   "kind": "region",
+   "lon": 21.9,
+   "lat": 39.7,
+   "size": 8.5
+  },
+  {
+   "text": "CRETE",
+   "kind": "region",
+   "lon": 24.9,
+   "lat": 35.22,
+   "size": 7
+  },
+  {
+   "text": "HITTITE LANDS",
+   "kind": "region",
+   "lon": 33.2,
+   "lat": 39.2,
+   "size": 8.5
+  },
+  {
+   "text": "LUKKA",
+   "kind": "region",
+   "lon": 29.0,
+   "lat": 36.75,
+   "size": 7.5
+  },
+  {
+   "text": "CYPRUS",
+   "kind": "region",
+   "lon": 33.1,
+   "lat": 35.05,
+   "size": 7
+  },
+  {
+   "text": "SYRIA",
+   "kind": "region",
+   "lon": 37.3,
+   "lat": 35.0,
+   "size": 8
+  },
+  {
+   "text": "EGYPT",
+   "kind": "region",
+   "lon": 30.4,
+   "lat": 30.9,
+   "size": 8.5
+  },
+  {
+   "text": "ASSYRIA",
+   "kind": "region",
+   "lon": 42.6,
+   "lat": 36.2,
+   "size": 8
+  },
+  {
+   "text": "Mycenae, Tiryns, Midea",
+   "kind": "city",
+   "lon": 22.75,
+   "lat": 37.73,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1190",
+   "pos": "E"
+  },
+  {
+   "text": "Pylos",
+   "kind": "city",
+   "lon": 21.69,
+   "lat": 37.03,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "burned c. 1180",
+   "pos": "W"
+  },
+  {
+   "text": "Thebes",
+   "kind": "city",
+   "lon": 23.32,
+   "lat": 38.32,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1190",
+   "pos": "E"
+  },
+  {
+   "text": "Orchomenos",
+   "kind": "city",
+   "lon": 22.97,
+   "lat": 38.49,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1190",
+   "pos": "N"
+  },
+  {
+   "text": "Dimini",
+   "kind": "city",
+   "lon": 22.89,
+   "lat": 39.36,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1190",
+   "pos": "E"
+  },
+  {
+   "text": "Menelaion",
+   "kind": "city",
+   "lon": 22.45,
+   "lat": 37.07,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "pos": "SE"
+  },
+  {
+   "text": "Teichos Dymaion",
+   "kind": "city",
+   "lon": 21.4,
+   "lat": 38.16,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "pos": "W"
+  },
+  {
+   "text": "Troy",
+   "kind": "city",
+   "lon": 26.24,
+   "lat": 39.96,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1190–1180",
+   "pos": "E"
+  },
+  {
+   "text": "Hattusa",
+   "kind": "city",
+   "lon": 34.62,
+   "lat": 40.01,
+   "badge": "",
+   "badgeColor": "#8A7660",
+   "sub": "emptied, later burned",
+   "pos": "E"
+  },
+  {
+   "text": "Tarsus",
+   "kind": "city",
+   "lon": 34.9,
+   "lat": 36.91,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "pos": "N"
+  },
+  {
+   "text": "Ugarit",
+   "kind": "city",
+   "lon": 35.79,
+   "lat": 35.6,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1190–1185",
+   "pos": "E"
+  },
+  {
+   "text": "Emar",
+   "kind": "city",
+   "lon": 38.11,
+   "lat": 35.99,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1185",
+   "pos": "E"
+  },
+  {
+   "text": "Carchemish",
+   "kind": "city",
+   "lon": 38.01,
+   "lat": 36.83,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "E"
+  },
+  {
+   "text": "Byblos",
+   "kind": "city",
+   "lon": 35.65,
+   "lat": 34.12,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "E"
+  },
+  {
+   "text": "Sidon",
+   "kind": "city",
+   "lon": 35.37,
+   "lat": 33.56,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "E"
+  },
+  {
+   "text": "Tyre",
+   "kind": "city",
+   "lon": 35.21,
+   "lat": 33.27,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "W"
+  },
+  {
+   "text": "Megiddo",
+   "kind": "city",
+   "lon": 35.18,
+   "lat": 32.58,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1130",
+   "pos": "E"
+  },
+  {
+   "text": "Lachish",
+   "kind": "city",
+   "lon": 34.85,
+   "lat": 31.57,
+   "badge": "",
+   "badgeColor": "#9E2A22",
+   "sub": "c. 1130",
+   "pos": "E"
+  },
+  {
+   "text": "Enkomi",
+   "kind": "city",
+   "lon": 33.87,
+   "lat": 35.17,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "E"
+  },
+  {
+   "text": "Kition",
+   "kind": "city",
+   "lon": 33.63,
+   "lat": 34.92,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "SE"
+  },
+  {
+   "text": "Palaipaphos",
+   "kind": "city",
+   "lon": 32.58,
+   "lat": 34.71,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "SW"
+  },
+  {
+   "text": "Kalavasos",
+   "kind": "city",
+   "lon": 33.3,
+   "lat": 34.75,
+   "badge": "",
+   "badgeColor": "#8A7660",
+   "pos": "S"
+  },
+  {
+   "text": "Pi-Ramesses",
+   "kind": "city",
+   "lon": 31.83,
+   "lat": 30.8,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "sub": "Egypt's capital",
+   "pos": "E"
+  },
+  {
+   "text": "Assur",
+   "kind": "city",
+   "lon": 43.26,
+   "lat": 35.46,
+   "badge": "",
+   "badgeColor": "#2E6E5C",
+   "pos": "S"
+  }
+ ]
+}

@@ -33,23 +33,29 @@ Plato quotations use **Jowett** (Project Gutenberg #1572 *Timaeus*, #1571 *Criti
 
 ### 1A. Who were the "Minoans"?
 
-1. **"Minoan" is a modern label.** Arthur Evans says he proposed "Minoan" for the Cretan Bronze Age at the British Association's Cambridge meeting in 1904. He notes the adjective already existed in antiquity, and he took it from the legendary king Minos. — Evans, *Palace of Minos* I (1921), Introduction (archive.org OCR) — **high**.
-2. **We do not know what they called themselves.** Their language (Linear A) is unread, so there is no self-name. — Rutter L10; Davis 2025 excerpt (see 1F) — **high**.
-3. **Egyptian "Keftiu" is usually taken to mean Crete or the Aegean, but the identification is debated.**
+1. [HEDGE] **"Minoan" is a modern label.** Arthur Evans says he proposed "Minoan" for the Cretan Bronze Age at the British Association's Cambridge meeting in 1904. He notes the adjective already existed in antiquity, and he took it from the legendary king Minos. — Evans, *Palace of Minos* I (1921), Introduction (archive.org OCR) — **high**.
+   - **Verifier (HEDGE):** Confirmed in Evans, PoM I (1921) Introduction (archive.org `palaceofminoscom01evanuoft`): he submitted to the British Association's Cambridge Meeting in 1904 a classification "for which I then ventured to propose the term 'Minoan'". I could not find in Evans the statement that the adjective existed in antiquity, so drop it. Safe wording: "'Minoan' is a modern name. Arthur Evans proposed it in 1904, after the legendary King Minos." Do not say he "invented" the word.
+2. [OK] **We do not know what they called themselves.** Their language (Linear A) is unread, so there is no self-name. — Rutter L10; Davis 2025 excerpt (see 1F) — **high**.
+   - **Verifier (OK):** Rutter L10: Linear A undeciphered; no self-name is known.
+3. [HEDGE] **Egyptian "Keftiu" is usually taken to mean Crete or the Aegean, but the identification is debated.**
    - Rutter notes "considerable debate over the precise location of Keftiu" — Rutter L22 — **high** that there is a debate.
    - The Met catalogues Nina de Garis Davies' facsimiles of the Tomb of Rekhmire paintings as "Gifts from the Keftiu" (30.4.85, ca. 1479–1425 BCE) and "Cretans Bringing Gifts" (31.6.42; 30.4.84). — Met Collection API — **high** for the records.
    - Related names: Akkadian *Kaptara* (Mari texts) and biblical *Caphtor*. The Amenhotep III "Aegean List" at Kom el-Hetan names Keftiu alongside Tanaja. — search-level — **medium**.
    - In Rekhmire's tomb the Aegean envoys' loincloths were repainted as kilts. This is often read as an update to fashions or to who was arriving. — search-level (Matić and Franković, SMEA) — **medium**, hedge.
-4. **DNA: the Minoans were local Aegean people, not incomers from Africa or elsewhere.**
+   - **Verifier (HEDGE):** Rutter L22 (narrative) confirmed: "there is considerable debate over the precise location of 'Keftiu'". Met Collection API (re-queried 11 Dec 2026) confirmed: 30.4.85 "Gifts from the Keftiu, Tomb of Rekhmire", 30.4.84 and 31.6.42 "Cretans Bringing Gifts, Tomb of Rekhmire", all ca. 1479–1425 BCE, Nina de Garis Davies, isPublicDomain true. **CUT from print** the Kaptara/Caphtor/Kom el-Hetan sub-point and the Rekhmire kilt-repainting sub-point: both remain search-level and I did not open a source. Safe wording: "Egyptian tomb paintings show men of 'Keftiu' bringing gifts. Most scholars think Keftiu meant Crete, or the Aegean, but this is debated."
+4. [OK] **DNA: the Minoans were local Aegean people, not incomers from Africa or elsewhere.**
    - Lazaridis et al. 2017, *Nature* 548:214–218, sequenced 19 ancient individuals. Minoans and Mycenaeans were genetically similar, with at least three-quarters of their ancestry from the first Neolithic farmers of western Anatolia and the Aegean. Most of the rest was related to the Caucasus and Iran.
    - Mycenaeans also had some ancestry related to the steppe and Armenia. Modern Greeks resemble the Mycenaeans.
    - Source: Europe PMC full text — **high**.
-5. **Evans' idea of a North African origin is refuted.** Hughey et al. 2013, *Nat. Commun.* 4:1861 (mtDNA from a cave ossuary on the Lasithi plateau). — Europe PMC — **high**.
-6. **Later DNA work (2023).**
+   - **Verifier (OK):** Lazaridis et al. 2017 (PMC5565772, full text opened): 19 ancient individuals, of whom 10 were Minoans and 4 Mycenaeans; "at least three quarters of their ancestry from the first Neolithic farmers of western Anatolia and the Aegean, and most of the remainder from ancient populations like those of the Caucasus and Iran"; Mycenaeans had extra ancestry via a source related to the Eurasian steppe or Armenia; "Modern Greeks resemble the Mycenaeans".
+5. [OK] **Evans' idea of a North African origin is refuted.** Hughey et al. 2013, *Nat. Commun.* 4:1861 (mtDNA from a cave ossuary on the Lasithi plateau). — Europe PMC — **high**.
+   - **Verifier (OK):** Hughey et al. 2013 (PMC3674256, opened): mtDNA of 37 Minoans from a cave ossuary on the Lasithi plateau, dated 4,400–3,700 years BP; the analyses "refute the Evans North African hypothesis".
+6. [HEDGE] **Later DNA work (2023).**
    - Skourtanioti et al., *Nat. Ecol. Evol.* 7:290–303, analysed 102 individuals. The "eastern" gene flow into Crete was mostly Anatolian. Ancestry related to the mainland appears in Crete gradually across the 17th–12th centuries BCE.
    - The same study found frequent marriage between close relatives (first cousins), a striking finding.
    - Lazaridis et al. 2022, *Science* 377, the "Southern Arc" study (727 individuals), gives the wider context.
    - Source: Europe PMC — **high**.
+   - **Verifier (HEDGE):** Skourtanioti et al. 2023 (PMC9911347, opened) confirmed: 102 individuals; EBA 'eastern' gene flow "predominantly of Anatolian origin in Crete"; Central/Eastern European (steppe-related) ancestry "appeared in Crete gradually from the seventeenth to twelfth centuries bc". The paper says the mainland fits as the source "but other proximal sources fit equally well", so say "ancestry also found on the mainland" rather than "mainland ancestry". On cousins: the paper reports "consanguineous endogamy practiced at high frequencies, unprecedented in the global ancient DNA record"; the ~50% figure is for a set of 27 individuals and the match is to first cousins, half-siblings or uncle/aunt–niece/nephew. Safe wording: "many couples were closely related, often probably first cousins". Lazaridis 2022 *Science* not re-opened: background only.
 
 ### 1B. Chronology (give ranges; never a single year)
 
@@ -59,14 +65,16 @@ There are two dating systems:
 
 Absolute dates are disputed by about 50–100 years for the 17th–15th centuries because of the Thera radiocarbon problem (see 3B).
 
-7. **Rutter's MM dates (after Manning 1995):**
+7. [FIXED] **Rutter's MM dates (after Manning 1995):**
    - MM IA c. 2050/2000–2000/1950.
    - MM IB c. 2000/1950–1900/1850, when the **first palaces** at Knossos and Phaistos were built.
    - MM IIA–B c. 1900/1850–1750/1720.
    - MM IIIA–B c. 1750/1720–1700/1675, when the palaces were rebuilt after destructions and Zakros was built.
    - Source: Rutter L10 — **high** (as one scholar's scheme).
-8. **Neopalatial ("second palace") period c. 1750/1720 to 1490/1470 BCE.** It ends with the LM IB destruction horizon, which may have been spread over 25–40 years (Niemeier). — Rutter L18 — **high**.
-9. **LM dates are given in two versions, low and high.**
+   - **Verifier (FIXED):** Old: MM IA c. 2050/2000–2000/1950; MM IB c. 2000/1950–1900/1850 (first palaces) etc. These sub-phase dates do not appear in Rutter L10 (narrative re-read) or on his chronology pages. Rutter's own chronology page (sites.dartmouth.edu/aegean-prehistory/chronology/) gives: Prepalatial EM I–MM IA c. 3100/3000–1925/1900; **Protopalatial MM IB–MM IIB c. 1925/1900–1750/1720**; "The Minoan 'palaces' were first built at the beginning of MM IB". L10 confirms the end of MM IIB is a major destruction horizon at Knossos and Phaistos and that Zakros was built in MM III. Use these figures.
+8. [OK] **Neopalatial ("second palace") period c. 1750/1720 to 1490/1470 BCE.** It ends with the LM IB destruction horizon, which may have been spread over 25–40 years (Niemeier). — Rutter L18 — **high**.
+   - **Verifier (OK):** Rutter chronology page: Neopalatial MM IIIA–LM IB c. 1750/1720–1490/1470 BC. Rutter L18: Niemeier's analyses suggest the destruction levels may be spread over "perhaps as much as a generation or more (25-40 years)".
+9. [FIXED] **LM dates are given in two versions, low and high.**
 
    | Phase | Traditional (low) | High chronology (Thera c. 1625) |
    |---|---|---|
@@ -77,108 +85,133 @@ Absolute dates are disputed by about 50–100 years for the 17th–15th centurie
    | LM IIIB | 1340–1190 | — |
 
    Source: Rutter L14 — **high**.
-10. **Ministry of Culture version (Knossos page):**
+   - **Verifier (FIXED):** Only the LM IA row is in Rutter L14: "until recently dated ca. 1550-1500 B.C.; now perhaps to be moved back to ca. 1675-1600 if the explosion of the Santorini volcano is to be dated ca. 1625 B.C." The other rows (LM IB 1500–1450 / 1600–1500, LM II 1450–1415 / 1500–1450, LM IIIA, LM IIIB) are **not in L14** and are CUT. Sourced replacements: LM IB destructions "ca. 1480/1470 B.C.?" (Rutter L17, low); end of Neopalatial 1490/1470 (Rutter chronology page); LM II–early IIIA2 = Mycenaean-period Knossos "ca. 1500-1375 B.C." (Rutter L18); Knossos burns early LM IIIA2 "ca. 1385 B.C." (L15) or "ca. 1375" (L18). On the high chronology Manning 2022 puts the LM IA eruption c. 1609–1560 BCE (95%). Draw the timeline from these, not from the cut rows.
+10. [HEDGE] **Ministry of Culture version (Knossos page):**
     - First palaces 19th–17th c. BC; second palaces 16th–14th c. BC.
     - Mycenaeans settled after the "partial destruction of 1450 BC".
     - Inhabited from the Neolithic (7000–3000 BC) to Roman times.
     - Source: odysseus.culture.gr Knossos page — **high** that this is the official wording. Note that it uses the low chronology.
-11. **Safe wording for the book:** "first palaces c. 1900 BCE; rebuilt grander c. 1700; destroyed across Crete c. 1500–1450; Knossos under Mycenaean (Greek-speaking) rulers afterwards." — synthesis of 7–10.
+    - **Verifier (HEDGE):** The odysseus.culture.gr page returned 503 on 11 Dec 2026, so I could not re-check it. The low-chronology dates are consistent with Rutter. Use this as context only, not as a quoted source.
+11. [HEDGE] **Safe wording for the book:** "first palaces c. 1900 BCE; rebuilt grander c. 1700; destroyed across Crete c. 1500–1450; Knossos under Mycenaean (Greek-speaking) rulers afterwards." — synthesis of 7–10.
+    - **Verifier (HEDGE):** Safe wording, adjusted to Rutter's chronology: "first palaces c. 1900 BCE; rebuilt, grander, after destructions c. 1750–1700; nearly all destroyed in the 1400s BCE (c. 1490–1450, depending on the chronology), except Knossos, which then had Greek-speaking (Mycenaean) rulers."
 
 ### 1C. The palaces
 
-12. **Size of the palaces (single-level ground-plan area):**
+12. [OK] **Size of the palaces (single-level ground-plan area):**
     - Knossos c. 13,000 m², with two or more storeys.
     - Malia c. 7,600 m².
     - Phaistos c. 6,500 m².
     - Zakros c. 2,800 m².
     - Smaller "palaces" or palatial buildings at Gournia, Petras, Galatas, Chania, Archanes and Kommos.
     - Source: Rutter L12 — **high**.
-13. **Central courts (all roughly north–south):** Knossos c. 54 × 27 m; Phaistos 63 × 22.5 m; Malia 48 × 23 m; Zakros 29 × 12 m. — Rutter L12 — **high**.
-14. **Recurring features:**
+    - **Verifier (OK):** Rutter L12 confirmed: Knossos "surface area measured at one level: ca. 13,000 m.2; ... much of this area was covered by two or more storeys"; Mallia 7,600 m²; Phaistos ca. 6,500 m²; Zakro ca. 2,800 m². Gournia (small-scale palace), Petras, Chania also named. (Galatas, Archanes, Kommos not re-checked; say "and others".)
+13. [OK] **Central courts (all roughly north–south):** Knossos c. 54 × 27 m; Phaistos 63 × 22.5 m; Malia 48 × 23 m; Zakros 29 × 12 m. — Rutter L12 — **high**.
+    - **Verifier (OK):** Rutter L12: Knossos 54 × 27 m; Phaistos 63 × 22.5 m; Mallia 48 × 23 m; Zakro 29 × 12 m. Usually N–S, but Zakro is aligned NE–SW, so say "roughly north–south".
+14. [OK] **Recurring features:**
     - A west court with raised walkways, and *kouloures* (stone-lined pits, probably for grain or refuse; three at Knossos, four at Phaistos, eight at Malia).
     - West storage magazines full of pithoi.
     - Residential suites, "lustral basins" (sunken rooms) and "theatral areas" (stepped spaces).
     - Source: Rutter L12 — **high**.
-15. **Plumbing.**
+    - **Verifier (OK):** Rutter L12: kouloures, three at Knossos, four at Phaistos (both Old Palace period only), eight at Mallia (Neopalatial, "probably" grain).
+15. [OK] **Plumbing.**
     - Evans: "Among the earliest elements of the Knossian Palace is the system of water-conveyance, by means of terra-cotta pipes". The tapered sections gave the water "a shooting motion well adapted to prevent the accumulation of sediment".
     - The drains were "so roomy, that, in the course of their excavation, my Cretan workmen spent whole days in them without inconvenience".
     - Evans describes a ground-floor latrine flushed by rainwater from September to April.
     - Source: Evans PoM I c. pp. 141–143, 228–230 — **high** that Evans says this. His claim that the pipes "show an advance on nearly all modern systems" is 1921 enthusiasm; quote it as his opinion.
-16. **The "Throne Room."**
+    - **Verifier (OK):** Quotations checked against the archive.org OCR of PoM I: "Among the earliest elements of the Knossian Palace is the system of water-conveyance, by means of terra-cotta pipes"; "gave the water a shooting motion well adapted to prevent the accumulation of sediment"; "show an advance on nearly all modern systems of earthenware pipes"; "so roomy, that, in the course of their excavation, my Cretan workmen spent whole days in them without inconvenience"; latrines flushed "Between September and April" by rainfall. Page numbers were not re-checked; cite as PoM I (1921), section on water supply.
+16. [OK] **The "Throne Room."**
     - Rutter calls the throne "Europe's oldest". It sits between painted griffins, opposite a lustral basin.
     - What survives is the room's **final** state (LM II–IIIA2), that is, probably the **Mycenaean-period** layout, not the classic Minoan one.
     - Evans imagined a ritual interrupted in progress. The room burned in early LM IIIA2 (c. 1385 BCE on Rutter's dates).
     - Source: Rutter L15 — **high**. A great caption twist: the iconic Minoan throne may belong to the Greek-speaking rulers who came after.
-17. **The word "palace" is Evans' assumption.**
+    - **Verifier (OK):** Rutter L15: "stone throne (Europe's oldest)", flanked by wingless griffins, Lustral Basin to the south; "In its present state, the Throne Room block dates from LM II-IIIA2 early, the period of the Mycenaean occupation"; Evans' interrupted ritual; burned early LM IIIA2 (ca. 1385 B.C.).
+17. [HEDGE] **The word "palace" is Evans' assumption.**
     - Scholars debate whether these buildings were royal residences, temples, redistribution centres or communal ceremonial complexes. "Court-centred building" is a neutral term.
     - No text names a Minoan king. Linear A gives no titles we can read.
     - Source: Rutter L12/L13 discussion of function — **medium** on the precise framing. Present it as a debate.
-18. **Discovery and restoration of Knossos.**
+    - **Verifier (HEDGE):** There is real support for the framing: Rutter writes 'palaces' in quotation marks, and Rutter in BMCR 2026.04.27 writes of "a building that he [Evans] identified as a palace". The precise list of rival functions is not from an opened source. Present it as a debate, without attributing the list to anyone.
+18. [HEDGE] **Discovery and restoration of Knossos.**
     - Minos Kalokairinos found Knossos in 1878. Evans excavated it from 1900 to 1931 and restored it with reinforced concrete.
     - The Linear B tablets give the place name *ko-no-so*.
     - Source: odysseus.culture.gr — **high**. (Evans' active seasons tailed off long before 1931; use "from 1900".)
-19. **UNESCO.** The "Minoan Palatial Centres" became a World Heritage Site in July 2025 (47th session). It has six components: Knossos, Phaistos, Malia, Zakros, Zominthos and Kydonia (Chania). — Greek press reports (Protothema, Greek News Agenda). The UNESCO page itself returned 403 — **medium-high**.
+    - **Verifier (HEDGE):** The Ministry page could not be re-opened (503). Secondary sources give Kalokairinos' trenches as Dec 1878–Feb 1879 (some say 1877/1878). Safe wording: "a local antiquarian, Minos Kalokairinos, first dug there in 1878–79; Arthur Evans excavated from 1900". Reinforced-concrete restoration is confirmed by ISAW ("reinforced concrete structures"). *ko-no-so* is standard Linear B but was not re-checked in an opened source this session; use with "the tablets call it ko-no-so" only if Ch. 3's verifier confirms it.
+19. [OK] **UNESCO.** The "Minoan Palatial Centres" became a World Heritage Site in July 2025 (47th session). It has six components: Knossos, Phaistos, Malia, Zakros, Zominthos and Kydonia (Chania). — Greek press reports (Protothema, Greek News Agenda). The UNESCO page itself returned 403 — **medium-high**.
+    - **Verifier (OK):** UNESCO nomination 1733, "Minoan Palatial Centres", inscribed at the 47th session (July 2025), decision 47COM 8B.25. Six components: Knossos, Phaistos, Malia, Zakros, Zominthos, Kydonia. Checked via search results pointing to whc.unesco.org/en/list/1733/documents and Greek News Agenda; the whc page itself is blocked (403).
 
 ### 1D. Towns, villas, people
 
-20. **Crete urbanised c. 2100–2000 BCE.**
+20. [FIXED] **Crete urbanised c. 2100–2000 BCE.**
     - Knossos grew from c. 7 ha to over 40 ha, reaching c. 60–70 ha by the end of the Protopalatial. Cutler and Whitelaw give c. 60–80 ha for Neopalatial Knossos.
     - Source: Whitelaw 2017 (UCL Discovery PDF) — **high**.
-21. **Population estimates (wide ranges):**
+    - **Verifier (FIXED):** Whitelaw 2017 (UCL Discovery PDF, opened) confirmed: urbanisation "at about 2100-2000 BC"; Knossos "from some 7ha to over 40ha"; "reaching some 60-70ha by the end of" the Protopalatial. But the Neopalatial figure is wrong. Old: "Cutler and Whitelaw give c. 60–80 ha for Neopalatial Knossos" (not found). Whitelaw 2017: "In the Neopalatial period, Knossos continued to expand, reaching about 100ha."
+21. [FIXED] **Population estimates (wide ranges):**
     - Knossos c. 12,000–17,500 people. Phaistos and Malia c. 10,000–12,500 each. Villages at most c. 400–800.
     - Source: Whitelaw 2017 — **medium** (estimates).
     - Evans (1928) guessed c. 12,000 for the central zone and c. 16,000 in total. — search-level — **low**.
-22. **Gournia is the best "ordinary town" to show.**
+    - **Verifier (FIXED):** Whitelaw 2017: "For Phaistos and Malia, we should be thinking of 10-12,500 inhabitants, for Knossos 12-17,500". These are **Protopalatial** (end of the first-palace period) figures. For the **Neopalatial** period Whitelaw estimates Knossos at "22-25,000 occupants". Villages "less than 4ha, with at most 400-800 inhabitants" confirmed. The Evans 1928 guess is CUT (search-level only). Safe wording: "By about 1600 BCE Knossos was a city of perhaps 20,000–25,000 people, one archaeologist estimates."
+22. [HEDGE] **Gournia is the best "ordinary town" to show.**
     - Its paved streets and small houses surround a small palace-like building. Cadogan classes it as a town with a small-scale palace. — Rutter L13 — **high**.
     - It was excavated by **Harriet Boyd (later Hawes)** in campaigns of 1901, 1903 and 1904 for the University of Pennsylvania. Penn's archive credits her as the first woman to lead a significant excavation. — Penn Museum archives finding aid 552822 (search-level) — **medium**.
     - Publication: *Gournia, Vasiliki and Other Prehistoric Sites on the Isthmus of Hierapetra* (1908). Not opened.
+    - **Verifier (HEDGE):** Rutter L13: Gournia is a town with a small-scale palace at its centre; it "was excavated from 1901 to 1904 by an expedition from the University of Pennsylvania under the direction of three women (the leader of whom, Harriet Boyd Hawes...)". The 'first woman to lead a significant excavation' claim is not verified (the Penn finding aid was search-level). Safe wording: "one of the first excavations led by a woman". The Cadogan attribution was not found; attribute the classification to Rutter.
 
 ### 1E. Sea, trade and "thalassocracy"
 
-23. **Thucydides credits Minos with the first navy.** He says Minos ruled the Cyclades, expelled the Carians and suppressed piracy. — Thuc. 1.4 (Crawley) — **high** for the text.
-24. **Herodotus also names a sea-ruling Minos.**
+23. [OK] **Thucydides credits Minos with the first navy.** He says Minos ruled the Cyclades, expelled the Carians and suppressed piracy. — Thuc. 1.4 (Crawley) — **high** for the text.
+    - **Verifier (OK):** Thuc. 1.4, Crawley (Perseus `perseus-eng6`), checked.
+24. [OK] **Herodotus also names a sea-ruling Minos.**
     - Hdt. 3.122.2 names "Minos of Cnossus" as a sea-ruler before Polycrates.
     - Hdt. 1.171.2: the Carians manned Minos' ships.
     - Hdt. 7.170.1: Minos died in Sicania (Sicily) hunting Daedalus.
     - Source: Godley — **high**.
-25. **Archaeologists have no consensus on a Minoan "thalassocracy".**
+    - **Verifier (OK):** Godley (Perseus `perseus-eng2`) contains each passage: the Carians "under the rule of Minos" (1.171), "leaving out of account Minos of [Cnossus]" (3.122), "Now Minos, it is said, went to Sicania" (7.170). The section numbering was not re-derived.
+25. [OK] **Archaeologists have no consensus on a Minoan "thalassocracy".**
     - The evidence is Minoan-style settlements and goods around the southern Aegean: Kastri on Kythera (Minoan colonists from MM IA), Trianda on Rhodes, Miletos, and Minoanised Akrotiri, Phylakopi and Ayia Irini.
     - That shows cultural reach, not proof of a navy or an empire.
     - Source: Rutter L10, L18 — **high** that it is debated.
-26. **Egypt.**
+    - **Verifier (OK):** Rutter L18: Kastri on Kythera "was a Minoan colony"; Minoan contact with Rhodes (Trianda, Ialysos), Kos, Miletus, Iasos, Knidos; Ayia Irini a "Minoanized seaside fortress". Rutter L10: Kastri was probably first settled by Minoan colonists in MM IA.
+26. [OK] **Egypt.**
     - Cretan (Kamares) pottery was found at Kahun and Harageh in the early 19th c. BCE. — Rutter L10 — **high**.
     - Rekhmire tomb paintings of Keftiu bearing gifts, ca. 1479–1425 BCE. — Met records — **high**.
-27. **Tell el-Dab'a (Avaris), Egypt: Minoan-style frescoes on Egyptian soil.**
+    - **Verifier (OK):** Rutter L10: "Cretan sherds of MM IB-IIA date have been found at Kahun and Harageh in Egypt in levels datable to the early 19th century B.C." Met: Rekhmire facsimiles ca. 1479–1425 BCE.
+27. [HEDGE] **Tell el-Dab'a (Avaris), Egypt: Minoan-style frescoes on Egyptian soil.**
     - Manfred Bietak's team found fragments of bull-leaping and maze-pattern paintings from 1991 onward at Ezbet Helmi.
     - They are dated to the early 18th Dynasty (c. Thutmose III).
     - Publication: Bietak, Marinatos and Palyvou 2007, *Taureador Scenes in Tell el-Dab'a and Knossos*.
     - Source: search-level, plus Günkel-Maschek 2024, who cites Tell el-Dab'a relief painting as Minoan-inspired — **medium**. Hedge: "Minoan-style artists, or artists trained in that style, worked for an Egyptian court."
-28. **The Levant and the Near East.**
+    - **Verifier (HEDGE):** Verlag der ÖAW publisher page (opened): Bietak, Marinatos and Palyvou, *Taureador Scenes in Tell el-Dabʿa (Avaris) and Knossos* (Vienna 2007) is "the first full publication of the wall paintings from a palatial complex of the Tuthmoside Period at ʿEzbet Helmi/Tell el-Dabʿa excavated since 1991". The Heraklion catalogue record for the Knossos fresco cites M. C. Shaw, "Bull Leaping Frescoes at Knossos and their Influence on the Tell el-Daba Murals", *Ä&L* 5 (1995). The "maze-pattern" detail is **not verified**, so drop it. Keep the researcher's hedge on who the painters were.
+28. [HEDGE] **The Levant and the Near East.**
     - Minoan objects at Ugarit — Rutter L10 — **high**.
     - Aegean-style painted floors and walls at Tel Kabri, Alalakh and Qatna — search-level — **medium**.
     - Mari texts mention "Kaptara" goods — search-level — **medium**.
+    - **Verifier (HEDGE):** Rutter L10 confirms Minoan objects at Ras Shamra (Ugarit) and more on Cyprus. Tel Kabri, Alalakh, Qatna and the Mari "Kaptara" texts are still **unverified**: either cut them, or print only "Aegean-style wall paintings have also been found in palaces in Syria and Israel" after checking.
 
 ### 1F. Writing: three scripts, none read
 
-29. **Cretan Hieroglyphic was used c. MM IA–MM IIIB (some 500 years), only at Knossos, Phaistos and Malia.** — Rutter L10 — **high**. (Mostly on sealstones; it is not Egyptian.)
-30. **Linear A.**
+29. [HEDGE] **Cretan Hieroglyphic was used c. MM IA–MM IIIB (some 500 years), only at Knossos, Phaistos and Malia.** — Rutter L10 — **high**. (Mostly on sealstones; it is not Egyptian.)
+    - **Verifier (HEDGE):** Rutter L10: the script "appears in MM IA and continues into the MM IIIB period, a 'life history' of some 500-550 years"; texts are few and very short; numerals decimal. Rutter says texts come "only from Knossos, Phaistos, and Mallia", but this is dated: later finds (e.g. at Petras) exist. Say "mainly at palace sites". "Not Egyptian" is fine.
+30. [HEDGE] **Linear A.**
     - About 85 basic syllabic signs. Used from MM IB/IIA to LM I.
     - Found at about 20 Cretan sites; the largest archive is **Ayia Triadha** (c. 168 tablets).
     - True texts outside Crete come only from Ayia Irini (Kea), Phylakopi (Melos) and Akrotiri (Thera).
     - Source: Rutter L10 — **high**.
-31. **The corpus, as of 2024–25: 1,534 inscriptions with 7,574 signs.**
+    - **Verifier (HEDGE):** Rutter L10: "some 85 distinct signs"; first appearance "MM IIA or perhaps even ... MM IB"; latest "no later than LM I"; "found at some twenty different sites" (Rutter does not say 'Cretan sites', and the count is dated, so say "dozens of sites" or omit the number); Ayia Triadha "168 tablets"; only Ayia Irini, Phylakopi and Akrotiri have true texts outside Crete (as of Rutter's writing).
+31. [OK] **The corpus, as of 2024–25: 1,534 inscriptions with 7,574 signs.**
     - This total comes from Del Freo and Zurbach, *Recueil des inscriptions en linéaire A, Supplément 1* (Études Crétoises 21.6, Athens 2024), which adds 107 documents to GORILA (Godart and Olivier 1976–85).
     - Source: CNR Dipartimento Scienze Umane announcement, 20 May 2025 — **high**.
     - Most texts are short administrative records, often only a few signs.
-32. **Why it is undeciphered.**
+    - **Verifier (OK):** CNR announcement, 20 May 2025 (dta.cnr.it post 2364; JSON opened): the supplement "incorporates all texts discovered since 1985 and made public up to 2023 ... adds 107 documents and 427 signs to the corpus, bringing the total to 1,534 inscriptions and 7,574 signs", and includes "a dedicated section for dubious texts". Safe wording: "about 1,500 known inscriptions (as of 2024)".
+32. [HEDGE] **Why it is undeciphered.**
     - Linear B signs can be used to *pronounce* Linear A roughly, because the shared signs probably had similar values. But the resulting words match no known language.
     - The corpus is tiny and mostly lists. There is no long bilingual text.
     - Brent Davis (*The Undeciphered Aegean Scripts*, CUP; excerpt opened) argues that "etymological" guesses are circular. What is secure comes from the combinatorial method, for example *ku-ro* = "total".
     - Source: Davis excerpt — **high**.
-33. **Tools and claims, 2020s.**
+    - **Verifier (HEDGE):** Rutter L10: the language of Linear A "is definitely different from" the Greek of Linear B; "Various decipherments ... have been claimed but none have met with general approval". The Davis excerpt was not re-opened. *ku-ro* = 'total' is standard, but I did not re-check it this session; print it only as "probably means 'total'".
+33. [HEDGE] **Tools and claims, 2020s.**
     - The SigLA online database (Salgarella and Castellan, 2020–) puts the corpus online. — sigla.phis.me — **high**.
     - Recurring media claims of decipherment (including AI-based claims reported in 2025–26) are **not peer-reviewed or accepted**. — GreekReporter search snippet — **UNVERIFIED/low**. Book wording: "still unread, despite many claims."
-34. **The Phaistos Disc.**
+    - **Verifier (HEDGE):** SigLA was not re-checked. AI-decipherment claims remain snippet-level: print no specific claim. Book wording "still unread, despite many claims" is safe (Rutter L10).
+34. [HEDGE] **The Phaistos Disc.**
     - Found 3 July 1908 by Luigi Pernier in the palace at Phaistos. Fired clay, dated c. 1700–1650 BCE.
     - **241 signs in 61 groups** on two sides (31 + 30 groups), from **45** different signs.
     - The signs were **stamped** before firing, with punches: the earliest "printing".
@@ -186,18 +219,23 @@ Absolute dates are disputed by about 50–100 years for the 17th–15th centurie
     - Source: Heraklion Museum page; Rutter L10 (MM IIIB context; retrograde; 45 signs) — **high**.
     - It is c. 16 cm (6.5 in) across. A few scholars suspect a forgery, but the scribe's corrections argue against that. — National Geographic, 26 Sep 2024 — **medium**.
     - Some of its signs resemble those on the Arkalochori axe. — Rutter L10 — **high**.
+    - **Verifier (HEDGE):** Heraklion Museum page: discovered by Luigi Pernier "on the 3rd of July 1908"; c. 1700–1650 BC; impressed with seals before firing, "241 signs in total", "61 groups"; a five-dot line marks the start and direction of reading, from the edge to the centre. Rutter L10: MM IIIB context; 31 + 30 groups; "forty-five different signs"; read outside-in, retrograde; "likely to be an import"; similar signs on the Arkalochori axe. The c. 16 cm diameter was not re-checked (the NatGeo article was not opened), so print "about 16 cm". The forgery debate also comes only from NatGeo: say "a few scholars have even questioned whether it is genuine".
 
 ### 1G. Walls and weapons: were the Minoans peaceful?
 
-35. **Evans and his successors built the image of a "peaceful, matriarchal paradise"**, an image the ISAW exhibition *Restoring the Minoans* (2017–18) examined critically. — ISAW — **high**.
-36. **Crete has few big fortification walls, but not none.**
+35. [OK] **Evans and his successors built the image of a "peaceful, matriarchal paradise"**, an image the ISAW exhibition *Restoring the Minoans* (2017–18) examined critically. — ISAW — **high**.
+    - **Verifier (OK):** ISAW *Restoring the Minoans* page: Evans fashioned Minoan Crete as "a peaceful, matriarchal paradise in harmony with nature, overseen by a Great Mother Goddess".
+36. [OK] **Crete has few big fortification walls, but not none.**
     - Alexiou documented EM III–MM II fortifications, including the Ayia Photia (Kouphota) circuit with towers. — Rutter L10 — **high**.
     - Island sites under Minoan influence (Ayia Irini, Phylakopi) were fortified. — Rutter L18 — **high**.
-37. **Barry Molloy, "Martial Minoans?" (*BSA* 107, 2012, 87–141), argues that warfare and weapons were part of Minoan life.**
+    - **Verifier (OK):** Rutter L10: fortifications documented by Alexiou for EM III–MM IA and into MM IB–II, at Knossos, Mallia and the Kouphota (Ayia Photia) circuit with towers and a 37-room complex. Rutter L18: Ayia Irini is a fortress.
+37. [FIXED] **Barry Molloy, "Martial Minoans?" (*BSA* 107, 2012, 87–141), argues that warfare and weapons were part of Minoan life.**
     - There are swords, daggers, helmets and sanctuary offerings of weapons, and martial imagery on seals.
     - The "peaceful Minoans" idea is a modern projection.
     - Source: *Archaeology* magazine news report, 16 Jan 2013, quoting Molloy; Cambridge abstract — **high**.
-38. **The frescoes show no battle or hunting scenes in the palaces (Rutter L14). That absence is probably about what was chosen for display.** — Rutter L14 — **high** for the observation.
+    - **Verifier (FIXED):** Old: *BSA* 107, 2012, 87–141. Crossref: Molloy, "Martial Minoans? War as social process, practice and event in Bronze Age Crete", *BSA* 107 (2012) **87–142**. The abstract confirms the argument (war and a warrior identity were part of Cretan society).
+38. [OK] **The frescoes show no battle or hunting scenes in the palaces (Rutter L14). That absence is probably about what was chosen for display.** — Rutter L14 — **high** for the observation.
+    - **Verifier (OK):** Rutter L14: "Note the absence of hunting scenes and scenes of warfare" in the Knossian palace repertoire. The 'chosen for display' reading is interpretation, so phrase it as such.
 
 ---
 

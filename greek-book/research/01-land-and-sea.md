@@ -20,16 +20,20 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
 
 ### 1A. How mountainous? Peaks, ranges, plains
 
-1. **"About 80% of Greece is mountainous" is the usual figure, but it is a round number and its basis is unclear.** — Wikipedia, "Geography of Greece" (infobox "80% mountainous", no footnote), https://en.wikipedia.org/wiki/Geography_of_Greece. A search summary attributes "some four-fifths" to Britannica (Britannica returned 403 to me) and "80% … mountainous or semi-mountainous" to the Greek government (I could not open the page). — **medium** — Safe wording: "roughly four-fifths of Greece is mountain or hill country". The Factbook gives no percentage. Its terrain line is: "mountainous with ranges extending into the sea as peninsulas or chains of islands" (factbook.json gr.json, *Terrain*). — **high** for the Factbook wording.
-2. **Mean elevation of Greece: 498 m.** — Factbook mirror, *Elevation*. — **high** (as a Factbook figure).
-3. **Highest point: Mytikas, the top of Mount Olympus, 2,917.7 m.**
+1. [HEDGE] **"About 80% of Greece is mountainous" is the usual figure, but it is a round number and its basis is unclear.** — Wikipedia, "Geography of Greece" (infobox "80% mountainous", no footnote), https://en.wikipedia.org/wiki/Geography_of_Greece. A search summary attributes "some four-fifths" to Britannica (Britannica returned 403 to me) and "80% … mountainous or semi-mountainous" to the Greek government (I could not open the page). — **medium** — Safe wording: "roughly four-fifths of Greece is mountain or hill country". The Factbook gives no percentage. Its terrain line is: "mountainous with ranges extending into the sea as peninsulas or chains of islands" (factbook.json gr.json, *Terrain*). — **high** for the Factbook wording.
+    - **Verifier (HEDGE):** Britannica and mfa.gr still return 403, so they stay unopened. A citable replacement: FAO, *Inland Fisheries of Europe* (EIFAC Technical Paper 52, c. 1990), Greece chapter: "About 80 percent of Greece is mountainous" (https://www.fao.org/4/t0798e/T0798E06.htm, opened). ELSTAT's *Greece in Figures* (2026 Q1, opened) gives no percentage. Treat 80% as a rounded traditional figure, not a measurement. **Print:** "About four-fifths of Greece is mountain and hill country." Do not print a decimal.
+2. [OK] **Mean elevation of Greece: 498 m.** — Factbook mirror, *Elevation*. — **high** (as a Factbook figure).
+    - **Verifier (OK):** Factbook mirror `europe/gr.json`, Elevation, opened: "mean elevation: 498 m". Print as "about 500 m" if used at all.
+3. [FIXED] **Highest point: Mytikas, the top of Mount Olympus, 2,917.7 m.**
    - A 2022–23 GNSS survey (project "AltiZeus") gave **2,917.727 m** above Greece's official mean sea level and 2,918.390 m above the global datum. Journal of Mountain Science 20 (2023), DOI 10.1007/s11629-022-7866-8: the paper page redirected to a login, so I have only the search abstract.
    - Greek Herald (2 Feb 2024), https://greekherald.com.au/news/mount-olympus-height-re-measured-a-century-later: 2,917.727 m, close to Marcel Kurz's 1921 figure of 2,917.85 m.
    - The Factbook says 2,917 m. Wikidata (Q80344) also gives 2,917.727.
    - — **high** — Print "2,917 m" or "2,918 m". Older books say 2,918 or 2,919.
    - Factbook note: "Mount Olympus actually has 52 peaks" — **medium** (single source).
-4. **The Pindus range is the mainland's spine. Its highest summit is Smolikas, 2,637 m.** — Wikipedia "List of mountains in Greece"; Wikidata Q139362 (2,637 m). — **medium** (Wikipedia/Wikidata only).
-5. **Other peaks for the relief map** (all from Wikipedia "List of mountains in Greece"; **medium**; verifier please check one or two against a survey source):
+    - **Verifier (FIXED):** Abstract confirmed via Crossref metadata (Ampatzidis et al., *J. Mountain Sci.* 20 (2023) 1026–1034): GNSS campaign in **September and October 2022** (the Greek Herald's "October 2023" is wrong), 2,917.727 m above Greek mean sea level, consistent with Kurz 1921 to 12.8 cm. Published figures range 2917–2919 m. **Warning:** ELSTAT's official table (*Greece in Figures* 2026 Q1, p. 12, source Hellenic Military Geographical Service) still prints "Olympos 2,904". Do not use it. **Print: "Olympus, 2,918 m"** (2,917.7 rounded). "52 peaks" is Factbook-only: CUT it.
+4. [FIXED] **The Pindus range is the mainland's spine. Its highest summit is Smolikas, 2,637 m.** — Wikipedia "List of mountains in Greece"; Wikidata Q139362 (2,637 m). — **medium** (Wikipedia/Wikidata only).
+    - **Verifier (FIXED):** Was "Smolikas, 2,637 m" (Wikipedia/Wikidata). The official list (ELSTAT *Greece in Figures* 2026 Q1, Table 3, source Hellenic Military Geographical Service, opened) gives **Smolikas 2,631 m**, second only to Olympus. **Print "Smolikas, about 2,630 m".**
+5. [FIXED] **Other peaks for the relief map** (all from Wikipedia "List of mountains in Greece"; **medium**; verifier please check one or two against a survey source):
 
    | Peak | Height | Region |
    |---|---|---|
@@ -45,29 +49,38 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
    | Penteli (Pentelikon) | 1,109 m | Attica |
    | Hymettus | 1,026 m | Attica |
 
-6. **Mountains wall off a few large plains.** The main lowlands are the Thessalian plain and the Thessaloniki–Giannitsa plain in central Macedonia; small plains are tucked between ranges elsewhere. — Wikipedia "Geography of Greece" — **medium**. Plato names the boundaries of ancient Attica (Cithaeron and Parnes; Oropus and the Asopus) at *Critias* 110d–e (Bury 1929, read in Perseus). — **high** for the text.
-7. **Longest river entirely in Greece: Haliacmon (Aliakmonas), 297 km. Largest natural lake: Trichonida, 98.6 km².** — Wikipedia infobox — **medium**.
-8. **NASA's caption for its 2004 image:** "Forming the southern tip of the Balkan Peninsula, Greece is made up of a series of mountains that run into the sea". MODIS on Terra, 19 Aug 2004. — https://science.nasa.gov/earth/earth-observatory/greece-4778 — **high**.
+    - **Verifier (FIXED):** Replace Wikipedia heights with the official HMGS list (ELSTAT 2026 Q1, Table 3): Voras 2,519 (was 2,524); Gkiona 2,508 (was 2,510); Parnassos 2,456 (was 2,457); Idi/Psiloritis 2,454 (was 2,456); Lefka Ori 2,453 (was 2,452); Taygetos 2,405 (was 2,404); Kyllini 2,375 (was 2,376); Athos 2,027 (was 2,033). The same table adds Grammos 2,521, Tymfi 2,500, Athamanon 2,429, Vardousia 2,413, Aroania 2,339. Parnitha 1,413, Penteli 1,109 and Hymettus 1,026 are not in the table and are Wikipedia-only: HEDGE, print as "about 1,400 / 1,100 / 1,000 m".
+
+6. [HEDGE] **Mountains wall off a few large plains.** The main lowlands are the Thessalian plain and the Thessaloniki–Giannitsa plain in central Macedonia; small plains are tucked between ranges elsewhere. — Wikipedia "Geography of Greece" — **medium**. Plato names the boundaries of ancient Attica (Cithaeron and Parnes; Oropus and the Asopus) at *Critias* 110d–e (Bury 1929, read in Perseus). — **high** for the text.
+    - **Verifier (HEDGE):** The plains statement is general geography (Wikipedia only); print it qualitatively. *Critias* 110d–e checked (Bury 1929, Perseus): the boundaries run from "the Isthmus", inland to "Cithaeron and Parnes", with "Oropia on the right" and "the Asopus on the left". OK for the text.
+7. [FIXED] **Longest river entirely in Greece: Haliacmon (Aliakmonas), 297 km. Largest natural lake: Trichonida, 98.6 km².** — Wikipedia infobox — **medium**.
+    - **Verifier (FIXED):** Aliakmonas 297 km is confirmed by ELSTAT 2026 Q1 Table 5 (HMGS). Trichonida was 98.6 km² (Wikipedia); the official figure is **96.2 km²** (ELSTAT Table 4: 96.228). **Print "Trichonida, about 96 km²".**
+8. [OK] **NASA's caption for its 2004 image:** "Forming the southern tip of the Balkan Peninsula, Greece is made up of a series of mountains that run into the sea". MODIS on Terra, 19 Aug 2004. — https://science.nasa.gov/earth/earth-observatory/greece-4778 — **high**.
+    - **Verifier (OK):** NASA Earth Observatory page opened; wording and MODIS/Terra 19 Aug 2004 confirmed (published 27 Aug 2004).
 
 ### 1B. Farmland
 
-9. **Modern land use (Factbook, 2023 estimates):**
+9. [OK] **Modern land use (Factbook, 2023 estimates):**
    - agricultural land 41.7%, made up of arable 14.4%, permanent crops 8% and permanent pasture 19.2%;
    - forest 36.9%; other 21.3%;
    - irrigated land 12,191 km² (2021).
    - — factbook.json gr.json, *Land use* — **high** as Factbook figures.
    - **Note:** earlier Factbook editions said arable land was **19.7%** (2018 est., per a search summary of the archived 2021 Factbook). The figure moves with definitions and years, so do not print "20% arable" as a timeless fact.
    - Safe wording: "today only about one-seventh of Greece is ploughland".
-10. **No reliable figure exists for arable land in antiquity.** I found no source to open. — `UNVERIFIED` — Avoid giving an ancient percentage.
-11. **Thucydides on poor soil and stability (1.2.4–5, Crawley 1874):** "Accordingly Attica, from the poverty of its soil enjoying from a very remote period freedom from faction, never changed its inhabitants." He contrasts the richest lands, "Thessaly, Boeotia, most of the Peloponnese, Arcadia excepted": there "the goodness of the land favoured the aggrandizement of particular individuals". — Perseus Crawley text — **high**.
+    - **Verifier (OK):** Factbook mirror opened (2023 est.). World Bank/FAO series (API, opened) agrees: arable land 14.2% (2023), 14.4% (2022); 16.6% (2018); 19.9% (2010); about 22–23% from the 1960s to 1990s. Permanent cropland 8.2% (2023). The fall is partly redefinition, so give no trend. **Print:** "Today only about one-seventh of Greece is ploughland (14%); add olive groves, vineyards and orchards and it is still under a quarter."
+10. [OK] **No reliable figure exists for arable land in antiquity.** I found no source to open. — `UNVERIFIED` — Avoid giving an ancient percentage.
+    - **Verifier (OK):** Correct as caution. No ancient percentage may be printed.
+11. [OK] **Thucydides on poor soil and stability (1.2.4–5, Crawley 1874):** "Accordingly Attica, from the poverty of its soil enjoying from a very remote period freedom from faction, never changed its inhabitants." He contrasts the richest lands, "Thessaly, Boeotia, most of the Peloponnese, Arcadia excepted": there "the goodness of the land favoured the aggrandizement of particular individuals". — Perseus Crawley text — **high**.
+    - **Verifier (OK):** Crawley text checked in Perseus `perseus-eng6`; wording exact. The second excerpt begins a sentence in Crawley ("The goodness of the land…"), so capitalise it if quoted as a sentence.
 
 ### 1C. Coastline and islands (modern figures)
 
-12. **Coastline: 13,676 km.** — Factbook mirror. — **high** as a Factbook figure.
+12. [HEDGE] **Coastline: 13,676 km.** — Factbook mirror. — **high** as a Factbook figure.
     - The Greek Ministry of Foreign Affairs (mfa.gr) reportedly says "the longest coastline in Europe" at about 14,000 km. Search-result only: mfa.gr returned 403 to me. — `UNVERIFIED`.
     - A Hellenic Navy–related journal reportedly gives 18,400 km. Search-result only. — `UNVERIFIED`.
     - Coastline length depends on the scale of measurement (the "coastline paradox"), so print "about 13,700 km (more than the distance from Athens to Tokyo)". *Writer:* the Tokyo comparison is my own; check it.
-13. **The number of islands depends entirely on definition. "6,000 islands, 227 inhabited" is a tourism figure, not a census.**
+    - **Verifier (HEDGE):** Factbook 13,676 km confirmed (mirror). The **18,400 km** figure is now verified. *International Hydrographic Review* profile of Greece and its Hydrographic Service (journals.lib.unb.ca/index.php/ihr/article/download/22996/26693/35074, opened): "Greece now has a coastline of considerable extent, i.e. 18,400 km". The mfa.gr "about 14,000 km / longest in Europe" claim is still unopened (403): CUT it. It is also doubtful, because the Factbook gives Norway 25,148 km. Athens–Tokyo great-circle distance is about 9,500 km (computed), so the comparison holds for 13,676 km. **Print:** "about 13,700 km of coastline (the Greek navy's finer survey gets 18,400 km): more than the distance from Athens to Tokyo."
+13. [FIXED] **The number of islands depends entirely on definition. "6,000 islands, 227 inhabited" is a tourism figure, not a census.**
     - Visit Greece (official tourism site): "The country includes 6,000 islands and islets scattered across the Greek seas, of which only 227 islands are inhabited." https://visitgreece.gr/islands/ — **high** that this is the official tourism claim.
     - Geopop (Italian science site) traces the 6,000/227 figure to the Greek National Tourism Organization as an approximation that was never corrected and later wrongly credited to ELSTAT. It also reports:
       - 9,835 islands, islets and rocks per the Hellenic Navy Hydrographic Service (about 220 inhabited), "confirmed by mfa.gr";
@@ -78,93 +91,120 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
     - NASA (caption of a 2019 MODIS image): "More than 3,000 islands are scattered across" the Aegean — Commons file metadata (see Images) — **high** as NASA's caption.
     - Wikipedia gives a range of about 1,200–6,000 islands and 166–227 inhabited. — **medium**.
     - **Recommendation:** "Greece has thousands of islands — about 6,000 by the tourist count, nearly 10,000 if you count every islet and rock the navy charts — but only around 120–230 have anyone living on them, depending on who counts." PLAN.md's "6,000 islands" should carry a "by one count" hedge.
-14. **Islands make up roughly one-fifth of Greece's land area.** — Wikipedia "Geography of Greece" (citing fn. 17); a search summary attributes the same to mfa.gr. — **medium**.
-15. **Total area 131,957 km² (land 130,647 km², water 1,310 km²).** — Factbook mirror — **high**.
-16. **Crete: 8,336 km², coastline 1,046 km.** — Wikipedia — **medium**.
+    - **Verifier (FIXED):** Geopop re-opened. It does **not** attribute "119 inhabited" to the 2011 census. It gives 446 islands over 1 km² and "only 119" inhabited with no source named. The "119 from the 2011 census" figure comes only from travel blogs counting census rows: UNVERIFIED. The Navy count is now confirmed independently. The *International Hydrographic Review* profile (HNHS) says "there are over 9,800 islands, islets and rocks". What each number counts: about 2,000 (Factbook, size threshold unstated); 3,000+ (NASA, Aegean only); 6,000 "islands and islets" (tourism body, no method); 9,835 / "over 9,800" (Navy Hydrographic Service, including rocks); 29,372 (attributed to the Military Geographical Service, every rock, not in a primary document). Inhabited: 227 (tourism), about 220 (Navy via Geopop), 166 and 119 (secondary). Every count of inhabited islands is under 250. **Print:** "Greece has thousands of islands: over 9,800 if you count every islet and rock on the navy's charts. Fewer than 250 have anyone living on them." PLAN.md's "6,000 islands" must become "thousands of islands" or carry "by the tourist count".
+14. [OK] **Islands make up roughly one-fifth of Greece's land area.** — Wikipedia "Geography of Greece" (citing fn. 17); a search summary attributes the same to mfa.gr. — **medium**.
+    - **Verifier (OK):** IHR (HNHS) profile, opened: "Islands account for one fifth of the total area of the country". This is cross-checked by ELSTAT's 2001-census table of inhabited islands (Concise Statistical Yearbook 2009, Table II.13, source HNHS), which gives a total of 24,808.5 km², about 19% of 131,957 km².
+15. [OK] **Total area 131,957 km² (land 130,647 km², water 1,310 km²).** — Factbook mirror — **high**.
+    - **Verifier (OK):** Factbook confirmed. ELSTAT 2026 Q1 Table 1 gives 132,017 km². **Print "about 132,000 km²".**
+16. [FIXED] **Crete: 8,336 km², coastline 1,046 km.** — Wikipedia — **medium**.
+    - **Verifier (FIXED):** Was "Crete: 8,336 km², coastline 1,046 km" (Wikipedia). The island alone is **8,261 km²** (ELSTAT 2001-census table, source Hellenic Navy Hydrographic Service), and the Kriti region with its islets is 8,342 km² (ELSTAT 2026). **Print "about 8,300 km²".** The coastline figure is unverified: CUT.
 
 ### 1D. Climate and seasons; rivers that dry up
 
-17. **Factbook climate line:** "temperate; mild, wet winters; hot, dry summers". — **high**.
-18. **Rain falls from autumn to spring; summer is dry.**
+17. [OK] **Factbook climate line:** "temperate; mild, wet winters; hot, dry summers". — **high**.
+    - **Verifier (OK):** Factbook mirror confirmed verbatim.
+18. [HEDGE] **Rain falls from autumn to spring; summer is dry.**
     - Rainfall is lowest in the south and south-east, about 400 mm a year (ERA5-Land). It is highest in the north-western mountains, "more than 1400 mm/year".
     - The E-OBS dataset gives lower maxima, "hardly reaching 1000 mm/year".
     - Source: Retalis, Katsanos, Lemesios & Giannakopoulos, "Analysis of Precipitation Climatology Trends over Greece…", *Climate* 14(2) 41 (2026), https://www.mdpi.com/2225-1154/14/2/41.
     - — **high** for the modern climatology. Safe wording: "the west is wet and the south-east, around Athens, dry: roughly three times less rain".
     - A search summary attributes to Britannica Corfu c. 1,320 mm vs Athens c. 400 mm — `UNVERIFIED` (403).
-19. **Hesiod's farming calendar runs on the stars.** At the setting of the Pleiades, Hyades and Orion, "remember to plough in season". The Loeb note dates this to the end of October (WD 614–617, Evelyn-White 1914). — **high**.
-20. **Seasonal torrents.** Many Greek rivers are winter torrents that dwindle or dry up in summer. Plato contrasts a lost past when rain "was not lost to it, as now, by flowing from the bare land into the sea" (*Critias* 111d, Bury). — **high** for the text.
+    - **Verifier (HEDGE):** Retalis et al. 2026 opened on MDPI; quotations confirmed. The ~400 mm is for "the south and southeast regions" in general, not Athens specifically, so the numbers strip should say "about 400 mm a year in the dry south-east". The Corfu/Athens Britannica figures are still blocked (403): CUT. The "three times" gloss (1,400 vs 400) is OK only as "roughly three times".
+19. [OK] **Hesiod's farming calendar runs on the stars.** At the setting of the Pleiades, Hyades and Orion, "remember to plough in season". The Loeb note dates this to the end of October (WD 614–617, Evelyn-White 1914). — **high**.
+    - **Verifier (OK):** Greek WD 614–617 checked (Pleiades, Hyades, Orion set; 616–617 "remember to plough in season"). The Loeb note reads "The end of October." Wording confirmed against the 1914 Heinemann/Macmillan scan (archive.org `hesiodhomerichym00hesi_0`, imprint MCMXIV).
+20. [FIXED] **Seasonal torrents.** Many Greek rivers are winter torrents that dwindle or dry up in summer. Plato contrasts a lost past when rain "was not lost to it, as now, by flowing from the bare land into the sea" (*Critias* 111d, Bury). — **high** for the text.
     - I did not find a modern hydrological source with a count of perennial vs seasonal rivers. — `UNVERIFIED`.
     - Safe wording: "many streams, including Athens' own Ilissos, ran only after rain". The Ilissos detail is UNVERIFIED for antiquity, so cut it if not confirmed.
+    - **Verifier (FIXED):** Bury actually reads "the yearly rains from Zeus, which were not lost to it, as now, by flowing from the bare land into the sea" (not "was not lost"). Quote it from "which were not lost…". The Ilissos detail is CUT (unverified). There is no modern count of seasonal rivers, so keep the wording general: "many streams run only after rain".
 
 ### 1E. Earthquakes and volcanoes: the Hellenic arc
 
-21. **Plate setting.** The Cyclades lie north of the Hellenic subduction zone, where the African plate moves north beneath the Aegean sub-plate of the Eurasian plate "at an average rate of 35mm per year".
+21. [HEDGE] **Plate setting.** The Cyclades lie north of the Hellenic subduction zone, where the African plate moves north beneath the Aegean sub-plate of the Eurasian plate "at an average rate of 35mm per year".
     - Royal Geographical Society schools resource "Greek earthquake swarm", https://www.rgs.org/schools/resources-for-schools/greek-earthquake-swarm/ — **medium** (educational source; the 35 mm/yr figure needs a geophysical paper).
     - Search summaries describe Greece as "one of the most seismically active regions in Europe". Do **not** say "the most".
-22. **Factbook hazards line.** "severe earthquakes". Santorini (367 m) is an IAVCEI "Decade Volcano", and "Methana and Nisyros in the Aegean are also classified as historically active". — Factbook mirror — **high** as a Factbook statement.
-23. **The 2025 Santorini–Amorgos swarm.**
+    - **Verifier (HEDGE):** RGS page re-opened: "at an average rate of 35mm per year" is confirmed as RGS wording. It is an educational source only, so the diagram should say "a few centimetres a year". OK for "one of the most seismically active regions in Europe"; never "the most".
+22. [OK] **Factbook hazards line.** "severe earthquakes". Santorini (367 m) is an IAVCEI "Decade Volcano", and "Methana and Nisyros in the Aegean are also classified as historically active". — Factbook mirror — **high** as a Factbook statement.
+    - **Verifier (OK):** Factbook Natural hazards line confirmed verbatim (mirror).
+23. [HEDGE] **The 2025 Santorini–Amorgos swarm.**
     - The RGS resource says it began 31 Jan 2025.
     - One day in February recorded "over 67 earthquakes".
     - "a few tremors have reached a magnitude of 5.1", with an average focal depth of 7 km.
     - "Many residents have evacuated to Athens".
     - — RGS (above) — **medium**.
     - UCL's November 2025 release (cause: magma moving through the crust; paper in *Science*) returned 403 to me. — `UNVERIFIED`. Use it only if the verifier confirms it. It is a great hook ("the ground is still moving").
-24. **Santorini's Bronze Age eruption.** Say "around 1600 BCE", per PLAN.md §4. Chapter 2 owns this topic. RGS: tsunami reaching Crete's north coast "about 110 km away". By my calculation from coordinates, Knossos is about 126 km from Santorini. — **medium**.
+    - **Verifier (HEDGE):** RGS details confirmed: began 31 Jan 2025; "over 67 earthquakes" in 24 h on 20–21 Feb; up to M5.1; average depth 7 km; "Many residents have evacuated to Athens and other locations". UCL still returns 403. Stronger replacement: the GEOMAR release (24 Sep 2025, opened) on Isken, Karstens et al., *Nature* 2025, "Volcanic crisis reveals coupled magma system at Santorini and Kolumbo": "more than 28,000 earthquakes were recorded", strongest "over 5.0", triggered by magma moving at depth. **Print:** "In early 2025 more than 25,000 small earthquakes shook the sea between Santorini and Amorgos as magma moved underground, and many islanders left for the mainland."
+24. [HEDGE] **Santorini's Bronze Age eruption.** Say "around 1600 BCE", per PLAN.md §4. Chapter 2 owns this topic. RGS: tsunami reaching Crete's north coast "about 110 km away". By my calculation from coordinates, Knossos is about 126 km from Santorini. — **medium**.
+    - **Verifier (HEDGE):** RGS says "reached Crete's northern coast - 110km away" (no "about"). My great-circle calculation gives Knossos–Thera caldera about 124 km and Knossos–Akrotiri about 119 km. Defer to Chapter 2. Print "about 110–120 km" only if needed.
 
 ### 1F. Grain, olives, vines (the "Mediterranean triad")
 
-25. **The first farmers' crops came from outside.** The sheep and goats "appear suddenly and immediately dominate", and "emmer wheat, einkorn wheat and perhaps two-row hulled barley" were not present at Franchthi before the Neolithic. — T. W. Jacobsen, "Franchthi Cave and the Beginning of Settled Village Life in Greece", *Hesperia* 50.4 (1981) 303–319, at 309 (ASCSA PDF http://www.ascsa.edu.gr/pdf/uploads/hesperia/147874.pdf, read in full). — **high**.
-26. **Olive: wild first, cultivated by the Early Bronze Age.**
+25. [OK] **The first farmers' crops came from outside.** The sheep and goats "appear suddenly and immediately dominate", and "emmer wheat, einkorn wheat and perhaps two-row hulled barley" were not present at Franchthi before the Neolithic. — T. W. Jacobsen, "Franchthi Cave and the Beginning of Settled Village Life in Greece", *Hesperia* 50.4 (1981) 303–319, at 309 (ASCSA PDF http://www.ascsa.edu.gr/pdf/uploads/hesperia/147874.pdf, read in full). — **high**.
+    - **Verifier (OK):** Jacobsen 1981 PDF re-downloaded (ascsa.edu.gr/uploads/media/hesperia/147874.pdf); both quotations are present on p. 309.
+26. [OK] **Olive: wild first, cultivated by the Early Bronze Age.**
     - Margaritis argues that "Small scale exploitation is detectable in the Neolithic, and is widespread by the Early Bronze Age". People were first drawn to olive wood. Domestication was "an unintended consequence of a production process driven by demand", which fits Colin Renfrew's 1972 model.
     - E. Margaritis, "Distinguishing exploitation, domestication, cultivation and production: the olive in the third millennium Aegean", *Antiquity* 87 (337) (2013) 746–757, DOI 10.1017/S0003598X00049437 (abstract read on cambridge.org).
     - — **high** for the abstract.
     - Safe wording: "Olive trees grew wild in Greece; by around 3000–2000 BCE people were tending them on a large scale".
-27. **Vine: grape juice, probably wine, in the late 5th millennium BCE.**
+    - **Verifier (OK):** Abstract confirmed verbatim via Crossref (DOI 10.1017/S0003598X00049437). Safe wording is fine: "Olive trees grew wild in Greece; by the Early Bronze Age (around 3000–2000 BCE) people were tending them widely." Do not say "domesticated in Greece" as a firm date.
+27. [HEDGE] **Vine: grape juice, probably wine, in the late 5th millennium BCE.**
     - At Dikili Tash (eastern Macedonia), houses burnt down in the Neolithic preserved "the remains of wild grapes and figs". A pile of pips with skins is "clear evidence for the extraction of juice". The authors argue it was "probably used to make wine" — "towards the end of the fifth millennium BC the earliest so far from the Aegean".
     - Valamoti, Mangafa, Koukouli-Chrysanthaki & Malamidou, *Antiquity* 81 (311) (2007) 54–61, DOI 10.1017/S0003598X00094837 (extract read on cambridge.org).
     - — **high**. Note the authors say *wild* grapes.
-28. **Olive and grape at Dhaskalio.** Cambridge (18 Jan 2018): Dhaskalio "has already provided important evidence about the cultivation of olive and grape", described as "two key new domesticates" of the third millennium BCE. — https://www.cam.ac.uk/research/news/unusually-sophisticated-prehistoric-monuments-and-technology-revealed-in-the-heart-of-the-aegean — **high**.
-29. **The "Mediterranean triad" as a term goes back to Renfrew's *The Emergence of Civilisation* (1972).** Margaritis' abstract refers to "Colin Renfrew's thesis of 1972". — **medium**. That the phrase itself is Renfrew's is `UNVERIFIED` (I did not open the 1972 book).
-30. **Yields.** No source opened. — `UNVERIFIED`. Do not print yield figures.
-31. **Classical Athens had to import grain.** Demosthenes, *Against Leptines* 20.31–32 (Vince 1930):
+    - **Verifier (HEDGE):** Abstract confirmed via Crossref. Note the paper's title ends with a question mark: "Grape-pressings from northern Greece: the earliest wine in the Aegean?" Garnier & Valamoti, *JAS* 74 (2016) 195–206 (DOI 10.1016/j.jas.2016.03.003, title opened) adds residue analysis. **Print:** "By about 4300 BCE villagers in northern Greece were pressing wild grapes, probably for wine." Keep "wild".
+28. [OK] **Olive and grape at Dhaskalio.** Cambridge (18 Jan 2018): Dhaskalio "has already provided important evidence about the cultivation of olive and grape", described as "two key new domesticates" of the third millennium BCE. — https://www.cam.ac.uk/research/news/unusually-sophisticated-prehistoric-monuments-and-technology-revealed-in-the-heart-of-the-aegean — **high**.
+    - **Verifier (OK):** Cambridge news 18 Jan 2018 re-opened; both phrases confirmed.
+29. [HEDGE] **The "Mediterranean triad" as a term goes back to Renfrew's *The Emergence of Civilisation* (1972).** Margaritis' abstract refers to "Colin Renfrew's thesis of 1972". — **medium**. That the phrase itself is Renfrew's is `UNVERIFIED` (I did not open the 1972 book).
+    - **Verifier (HEDGE):** Do not credit the coinage of the phrase to Renfrew. Write "what archaeologists call the Mediterranean triad".
+30. [OK] **Yields.** No source opened. — `UNVERIFIED`. Do not print yield figures.
+    - **Verifier (OK):** Correct caution: print no yields.
+31. [OK] **Classical Athens had to import grain.** Demosthenes, *Against Leptines* 20.31–32 (Vince 1930):
     - "For you are aware that we consume more imported corn than any other nation. Now the corn that comes to our ports from the Black Sea is equal to the whole amount from all other places of export."
     - "Now from the Bosporus there come to Athens about four hundred thousand bushels; the figures can be checked by the books of the grain commissioners."
     - Vince's own note: a *medimnus* is "more strictly about a bushel and a half". The Greek unit is the medimnos, so "400,000 medimnoi".
     - — Perseus — **high** for the text.
     - Caution: this is a 355/4 BCE law-court speech, and scholars debate how dependent Athens really was (P. Garnsey's work — `UNVERIFIED`, not opened). Print: "a speech of the 350s BCE claims…".
+    - **Verifier (OK):** Vince text checked in Perseus `perseus-eng2` (printing 1930). The first quotation is at §31 and the Bosporus sentence at §32. Vince's note is confirmed. Keep the "a speech claims" hedge.
 
 ### 1G. Natural resources and their limits
 
-32. **Marble.**
+32. [HEDGE] **Marble.**
     - **Paros:** Pliny (NH 36.4 in Bostock & Riley's chapter numbering; §14 in Loeb numbering) says early sculptors "used nothing but the white marble of the Isle of Paros, a stone which was known as "lychnites" at first, because, according to Varro, it was cut in the quarries by lamplight." — Perseus Bostock & Riley 1855 — **high**. Verifier: confirm the section number.
     - **Naxos:** Dhaskalio's buildings used marble "imported in tonnes from Naxos some 10 km across the water"; Cambridge 2018 says "more than 1000 tons of stone were imported". — Carter, Moir, Milić & Renfrew, *PLoS ONE* 20(9) e0325218 (2025); Cambridge news 2018 — **high**.
     - **Pentelikon (Mount Penteli, 1,109 m, Attica):** the Parthenon's marble source. Not separately verified this session — `UNVERIFIED`; it belongs to Chapter 27.
     - The large Amorgos figure (NAM 3978) is "white Parian marble" (Commons/ArchaiOptix caption). — **medium**.
-33. **Copper and silver inside the Aegean.** "Copper ores are found on Kythnos and, to a lesser extent, on Siphnos (better known for its silver ores), Seriphos, and near the tip of Attica at Laurion. All were worked in the Early Bronze Age". — E. Hendrix, "Painted Early Cycladic Figures", *Hesperia* 72 (2003) 405–446 (ASCSA PDF read; passage in the section on the blue pigment azurite) — **high** as a specialist statement.
-34. **Laurion silver: when did it start? Debated.**
+    - **Verifier (HEDGE):** Pliny: Bostock & Riley NH 36.4 (= Loeb 36.14) confirmed verbatim in the Perseus TEI. Naxos marble: Carter et al. 2025 "imported in tonnes from Naxos some 10 km across the water" confirmed; Cambridge 2018 "more than 1000 tons" confirmed. Pentelikon: still unverified, so CUT here (Chapter 27). NAM 3978 "Parian marble" is a Commons caption only, so keep it out of the text.
+33. [OK] **Copper and silver inside the Aegean.** "Copper ores are found on Kythnos and, to a lesser extent, on Siphnos (better known for its silver ores), Seriphos, and near the tip of Attica at Laurion. All were worked in the Early Bronze Age". — E. Hendrix, "Painted Early Cycladic Figures", *Hesperia* 72 (2003) 405–446 (ASCSA PDF read; passage in the section on the blue pigment azurite) — **high** as a specialist statement.
+    - **Verifier (OK):** Hendrix 2003 PDF opened (ascsa.edu.gr/uploads/media/hesperia/3182012.pdf). The copper-ores sentence is confirmed, including "All were worked in the Early Bronze Age".
+34. [OK] **Laurion silver: when did it start? Debated.**
     - Bronze Age litharge at Thorikos was long taken as evidence of early silver extraction.
     - Wood, Hsu & Bell argue that Laurion's lead ores "only became a valuable source of silver at the time of Classical Greece". Lead isotopes in Bronze Age silver may reflect lead added during refining, not the source of the silver.
     - All agree Laurion was "worked on an industrial scale during the Classical period".
     - J. R. Wood, Y.-T. Hsu & C. Bell, "Sending Laurion Back to the Future", *Internet Archaeology* 56 (2021), DOI 10.11141/ia.56.9.
     - — **high** that the debate exists.
     - Safe wording: "Laurion's silver became Athens' fortune in the 400s BCE; how early it was mined is argued over."
-35. **Tin: none in the Aegean, so it had to be imported.**
+    - **Verifier (OK):** Wood, Hsu & Bell abstract confirmed via Crossref (DOI 10.11141/ia.56.9). Safe wording stands.
+35. [HEDGE] **Tin: none in the Aegean, so it had to be imported.**
     - Uluburun wreck (c. 1320 BCE): lead-isotope, trace-element and tin-isotope analysis of 105 ingots suggests about one-third came from Central Asia (Uzbekistan/Tajikistan) and about two-thirds from the Taurus Mountains of Turkey. — Powell et al., *Science Advances* 8(48) eabq3766 (2022), https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885 — **high** for the paper's claim.
     - A 2023 *Frontiers in Earth Science* paper disputes the Central Asian attribution and suggests south-west England for some ingots (search-result only — `UNVERIFIED`).
     - Third-millennium tin: texts from Ebla show Anatolian tin moving from at least the 24th c. BC (Carter et al. 2025, citing others) — **medium**.
     - *Writer:* "The Aegean has no tin" is the standard view. I found no source to open that says it outright — `UNVERIFIED` wording; say "Greece has almost no tin".
-36. **Copper from Cyprus (Late Bronze Age).** Search summaries of Stos-Gale's work say most oxhide ingots are of Cypriot copper. — `UNVERIFIED` (not opened); Chapter 4 can verify via Uluburun.
+    - **Verifier (HEDGE):** Powell et al. 2022 confirmed in the PMC full text: 105 ingots; c. 1320 BCE; about one-third Central Asian (Uzbekistan/Tajikistan) and about two-thirds Taurus. The Frontiers 2023 rebuttal is still unopened, so call it "disputed". Carter et al. 2025 confirmed: Ebla texts show Anatolian tin moving "from at least the 24th century BC". **Print:** "Greece has almost no tin of its own, so bronze-makers had to import it." Do not print "0 tin mines" in the numbers strip.
+36. [HEDGE] **Copper from Cyprus (Late Bronze Age).** Search summaries of Stos-Gale's work say most oxhide ingots are of Cypriot copper. — `UNVERIFIED` (not opened); Chapter 4 can verify via Uluburun.
     - A fine primary hook: in Od. 1.182–184 Athena, disguised as Mentes, is "sailing over the wine-dark sea to men of strange speech, on my way to Temese for copper" (Murray 1919, Perseus). — **high**.
-37. **Clay.** Clay is everywhere. Pottery is the commonest find on every site. — `UNVERIFIED` (general knowledge, no source opened). Low priority.
-38. **Timber was a strategic shortage by Classical times.**
+    - **Verifier (HEDGE):** Cypriot oxhide copper: still unopened, so CUT it from this chapter (Chapter 4). Od. 1.182–184 is confirmed against the Murray 1919 text (Perseus `eng3` and a 1945 reprint scan of the 1919 edition): "sailing over the wine-dark sea to men of strange speech, on my way to Temese for copper". OK.
+37. [CUT] **Clay.** Clay is everywhere. Pottery is the commonest find on every site. — `UNVERIFIED` (general knowledge, no source opened). Low priority.
+    - **Verifier (CUT):** Unsourced general statement; not needed.
+38. [OK] **Timber was a strategic shortage by Classical times.**
     - Plato: "there are some mountains which now have nothing but food for bees, but they had trees no very long time ago, and the rafters from those felled there to roof the largest buildings are still sound" (*Critias* 111c, Bury 1929).
     - Thucydides on Amphipolis (4.108.1, Crawley): "Not only was the town valuable for the timber it afforded for shipbuilding, and the money that it brought in…"
     - — **high**.
-39. **Scholars qualify the "ruined landscape" reading of *Critias* 111.** Oliver Rackham and Jennifer Moody argue for "the stability of the landscape, against the proponents of what they label 'ruined landscape theory'", and that "deforestation is not the landmark catastrophe in environmental history that so many have made it". Purcell calls *Critias* 111 "that most travestied of all texts about the ancient landscape". — N. Purcell, review of Rackham & Moody, *The Making of the Cretan Landscape* (1996), BMCR 1997.08.15, https://bmcr.brynmawr.edu/?p=21073 — **high**. The debate continues (J. D. Hughes, "Ancient Deforestation Revisited", *J. Hist. Biol.* 2011: search-result only).
+    - **Verifier (OK):** *Critias* 111c (Bury 1929) and Thuc. 4.108.1 (Crawley) both confirmed verbatim in the Perseus TEI.
+39. [OK] **Scholars qualify the "ruined landscape" reading of *Critias* 111.** Oliver Rackham and Jennifer Moody argue for "the stability of the landscape, against the proponents of what they label 'ruined landscape theory'", and that "deforestation is not the landmark catastrophe in environmental history that so many have made it". Purcell calls *Critias* 111 "that most travestied of all texts about the ancient landscape". — N. Purcell, review of Rackham & Moody, *The Making of the Cretan Landscape* (1996), BMCR 1997.08.15, https://bmcr.brynmawr.edu/?p=21073 — **high**. The debate continues (J. D. Hughes, "Ancient Deforestation Revisited", *J. Hist. Biol.* 2011: search-result only).
+    - **Verifier (OK):** BMCR 1997.08.15 re-opened: all three quotations confirmed (Purcell reviewing Rackham & Moody 1996). Hughes 2011 is unopened, so leave it out.
 
 ### 1H. The sea as the road
 
-40. **Hesiod's sailing season (WD 618–694; Evelyn-White 1914).**
+40. [FIXED] **Hesiod's sailing season (WD 618–694; Evelyn-White 1914).**
     - **Winter:** when the Pleiades "plunge into the misty sea" (Loeb note: end of October), "gales of all kinds rage". Haul the ship ashore, pack it with stones, "draw out the bilge-plug", and "hang up the well-shaped rudder over the smoke" (618–629).
     - **Best season:** "Fifty days after the solstice, when the season of wearisome heat is come to an end, is the right time for men to go sailing" (663–665; Loeb note "July-August"). "At that time the winds are steady, and the sea is harmless" (670). Hurry home before "the new wine and autumn rain" (674–677).
     - **Spring:** a second, riskier season, when the fig-tree's top leaves are as big as "the foot-print that a crow makes" (678–681). "Such a sailing is snatched, and you will hardly avoid mischief" (682–683).
@@ -172,35 +212,45 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
     - **His father** "used to sail on shipboard because he lacked sufficient livelihood". He left Aeolian Cyme fleeing "wretched poverty" and settled at Ascra, "bad in winter, sultry in summer, and good at no time" (633–640).
     - **Hesiod's own experience:** he has sailed only from Aulis to Euboea (650–651).
     - — Perseus Evelyn-White — **high**.
-41. **The Etesian winds (meltemi).** Etesian winds are "among the most persistent regional scale wind systems around the globe blowing basically from the north in the lower atmosphere over the Aegean Sea during summer and early autumn". The study analyses May–September.
+    - **Verifier (FIXED):** All English wording is confirmed against the **1914** Heinemann/Macmillan printing (archive.org `hesiodhomerichym00hesi_0`, MCMXIV) and the 1920 reprint (`hesiodhomerichym00hesi`). The researcher's 1936 worry is resolved: the Perseus text matches the 1914 wording. Gutenberg #348 has a typo ("for me to go sailing"); the scans read "for men". Line numbers corrected against the Greek text (Perseus grc2): Pleiades plunge = **619–620** (Loeb note there: "The end of October or beginning of November"); "gales of all kinds" 621; ship ashore 624–626; rudder 629; father 633–640; "small ship" 643; Aulis–Euboea 650–651; "Fifty days" 663–665; "winds are steady" 670; new wine 674; crow's foot 679–681; **"Such a sailing is snatched" = 684** (682–683 is "I do not praise it"); "Do not put all your goods" 689.
+41. [OK] **The Etesian winds (meltemi).** Etesian winds are "among the most persistent regional scale wind systems around the globe blowing basically from the north in the lower atmosphere over the Aegean Sea during summer and early autumn". The study analyses May–September.
     - Dafka, Xoplaki, Toreti, Zanis, González-Rouco & Luterbacher, "The Etesian wind system — Classification and Climatology", *Geophysical Research Abstracts* 16, EGU2014-10877-2 (CC BY 3.0; PDF read).
     - NASA caption (MODIS image, 28 July 2024): Etesians "often reach gale force", 62–74 km/h, a hazard to "small craft navigation". The name comes from Greek *etesios*, "annual"; locally "meltemia".
     - — **high**. Tyrlis & Lelieveld, *J. Atmos. Sci.* 70 (2013) 3374–3396 is the standard climatology (AMS returned 403; not read).
     - Herodotus already knows them by name (2.20, on a theory that they hold back the Nile; Godley) — **high** for the mention.
-42. **How far could a boat go in a day? (Model figures, not measurements.)**
+    - **Verifier (OK):** Dafka et al. EGU2014-10877-2 PDF opened; quotation and May–September confirmed. NASA caption confirmed on the Commons file page (taken 28 July 2024): gale-force gusts "between 39-46 miles per hour (62-74 kilometers per hour)", "can cause difficulty with small craft navigation", "etesios", "meltemia". **Print:** "the meltemi can blow at gale force". Herodotus 2.20 Etesians confirmed (Godley, Perseus).
+42. [OK] **How far could a boat go in a day? (Model figures, not measurements.)**
     - "forty kilometers per day for a paddled Early Bronze Age Cycladic longboat (Broodbank 2000, 287–289)"
     - "100 kilometers per day for a Bronze Age sailing ship (Knappett et al. 2008, 1014)"
     - "a daily range estimate for canoes of twenty kilometers (Broodbank 2000, Table 3)"
     - T. F. Tartaron, "Geography Matters: Defining Maritime Small Worlds of the Aegean Bronze Age", in J. Leidwanger & C. Knappett (eds.), *Maritime Networks in the Ancient Mediterranean World* (Cambridge 2018) 61–92, at 62–63 (PDF read).
     - — **high** that these are the published estimates.
-43. **A real test: the *Papyrella*.** A reconstructed reed canoe was paddled in early October from Lavrion to Melos, "about 120 kilometers as the crow flies". It took "seven days of paddling, but also eight days spent at anchor at Seriphos island" waiting out winds of Beaufort 7–8. "Thus a voyage calculated to take six days … took fifteen." — Tartaron 2018, 62–63 (citing Tzalas 1995) — **high**. My own calculation: Lavrion to Adamas on Melos is about 114 km.
-44. **Islands within sight of each other.** Tartaron describes the Saronic Gulf's "calm waters, short distances, extreme intervisibility" (2018, p. 80s) — **high** for that phrase. Broodbank's book has a figure "Maximum seaward visibility from land in the Mediterranean" (contents list of *An Island Archaeology of the Early Cyclades*, CUP 2000, read). I did **not** find a sourced percentage of the Aegean out of sight of land. — `UNVERIFIED`. Safe wording: "in most of the Aegean, on a clear day, you can see your next island before you lose sight of the last".
-45. **Ship types before the trireme.**
+    - **Verifier (OK):** Tartaron 2018 PDF opened (ancientportsantiques.com copy); all three quotations exact. Tartaron's point is that such figures "typically do not incorporate specific sea characteristics", so label them "ideal" estimates.
+43. [OK] **A real test: the *Papyrella*.** A reconstructed reed canoe was paddled in early October from Lavrion to Melos, "about 120 kilometers as the crow flies". It took "seven days of paddling, but also eight days spent at anchor at Seriphos island" waiting out winds of Beaufort 7–8. "Thus a voyage calculated to take six days … took fifteen." — Tartaron 2018, 62–63 (citing Tzalas 1995) — **high**. My own calculation: Lavrion to Adamas on Melos is about 114 km.
+    - **Verifier (OK):** Confirmed verbatim in Tartaron 2018, 63. My own calculation of Lavrion–Adamas is about 115 km.
+44. [HEDGE] **Islands within sight of each other.** Tartaron describes the Saronic Gulf's "calm waters, short distances, extreme intervisibility" (2018, p. 80s) — **high** for that phrase. Broodbank's book has a figure "Maximum seaward visibility from land in the Mediterranean" (contents list of *An Island Archaeology of the Early Cyclades*, CUP 2000, read). I did **not** find a sourced percentage of the Aegean out of sight of land. — `UNVERIFIED`. Safe wording: "in most of the Aegean, on a clear day, you can see your next island before you lose sight of the last".
+    - **Verifier (HEDGE):** The phrase is confirmed. The safe wording is a generalisation, so add "often": "in much of the Aegean, on a clear day, you can often see the next island before you lose sight of the last".
+45. [HEDGE] **Ship types before the trireme.**
     - **EBA:** paddled longboats, no sail. Broodbank's chapter is titled "Ulysses without sails" (contents of the 2000 book, read). Shown incised on the Chalandriani "frying pans" (Images).
     - **Sails:** spread in the third millennium BCE (BMCR 2014.07.51 summarising Broodbank 2013: "la voile" among innovations of that era). A Minoan seal with a sailing ship is Broodbank 2000, fig. 115 (contents list).
     - **Homeric ships:** Boeotian ships each carried "an hundred and twenty" young men (Il. 2.509–510). Philoctetes' seven ships had "fifty oarsmen" each (Il. 2.719–720). Murray 1924 wording, Perseus; quote only after checking against the 1924 print.
     - **Thucydides:** the early fleets were "principally composed of the old fifty-oars and long-boats" (1.14.1, Crawley). Corinth was "the first place in Hellas where galleys" (i.e. triremes) "were built" (1.13.2).
     - — **high** for the texts.
-46. **Earliest seafaring of all (contested).** Lower Palaeolithic tools near Plakias, Crete, are dated by geological context to "at least 130,000 years ago". Crete has been an island for over 5 million years, so the makers must have crossed open water. — Strasser et al., *Hesperia* 79 (2010) 145–190 (abstract read, ascsa.edu.gr) — **medium**. Many scholars are sceptical; present this as "a claim".
+    - **Verifier (HEDGE):** Homer: Il. 2.509–510 and 2.719–720 confirmed against the Murray 1924 scan (1928 reprint): "an hundred and twenty", "fifty oarsmen". Thuc. 1.13.2 and 1.14.1 confirmed (Crawley). Sails: the BMCR 2014.07.51 mention of "la voile" carries no date, so it does not support "third millennium". **Print:** "Early Cycladic boats were paddled; sails came to the Aegean later in the Bronze Age."
+46. [HEDGE] **Earliest seafaring of all (contested).** Lower Palaeolithic tools near Plakias, Crete, are dated by geological context to "at least 130,000 years ago". Crete has been an island for over 5 million years, so the makers must have crossed open water. — Strasser et al., *Hesperia* 79 (2010) 145–190 (abstract read, ascsa.edu.gr) — **medium**. Many scholars are sceptical; present this as "a claim".
+    - **Verifier (HEDGE):** Strasser et al., *Hesperia* 79 (2010) 145–190 exists (Crossref); the claim is contested. Print only as "some archaeologists argue…".
 
 ### 1I. Ancient voices on their own land
 
-47. **Plato's "frogs about a pond" (*Phaedo* 109a–b, Fowler 1914):** "I believe that the earth is very large and that we who dwell between the pillars of Hercules and the river Phasis live in a small part of it about the sea, like ants or frogs about a pond, and that many other people live in many other such regions." — Perseus (the Stephanus 109b marker falls at "and the river Phasis") — **high**.
+47. [OK] **Plato's "frogs about a pond" (*Phaedo* 109a–b, Fowler 1914):** "I believe that the earth is very large and that we who dwell between the pillars of Hercules and the river Phasis live in a small part of it about the sea, like ants or frogs about a pond, and that many other people live in many other such regions." — Perseus (the Stephanus 109b marker falls at "and the river Phasis") — **high**.
     - Context: Socrates' myth of the "true earth". The "pond" is the whole Mediterranean–Black Sea world from Gibraltar to Georgia, not just Greece. It is not about colonies.
-48. **Plato's eroded Attica (*Critias* 111a–d, Bury 1929).** "And, just as happens in small islands, what now remains compared with what then existed is like the skeleton of a sick man, all the fat and soft earth having wasted away, and only the bare framework of the land being left." (111b). — **high**.
+    - **Verifier (OK):** Fowler text confirmed verbatim; the Perseus [109b] marker falls inside the sentence, so cite "*Phaedo* 109a–b". The context is right: Socrates' myth of the true earth, "pond" = the Mediterranean–Black Sea world, nothing to do with colonies.
+48. [OK] **Plato's eroded Attica (*Critias* 111a–d, Bury 1929).** "And, just as happens in small islands, what now remains compared with what then existed is like the skeleton of a sick man, all the fat and soft earth having wasted away, and only the bare framework of the land being left." (111b). — **high**.
     - Context: this is the Atlantis story, set "9000 years" earlier (111a–b). The "then" is mythical. The "now" observations (bee-pasture mountains, old rafters, lost springs) are Plato's own day.
-49. **Herodotus 7.102.1 (Godley 1922). Demaratus to Xerxes:** "in Hellas poverty is always endemic, but courage is acquired as the fruit of wisdom and strong law; by use of this courage Hellas defends herself from poverty and tyranny." — Perseus — **high**.
-50. **Homer's sea epithets.** My counts were made by script on the Perseus Greek texts; the formulae can be inflected or split across lines, so treat them as minimums.
+    - **Verifier (OK):** Bury text confirmed verbatim; the "9000 years" framing is at 111a–b. How environmental historians read it is in claim 39.
+49. [OK] **Herodotus 7.102.1 (Godley 1922). Demaratus to Xerxes:** "in Hellas poverty is always endemic, but courage is acquired as the fruit of wisdom and strong law; by use of this courage Hellas defends herself from poverty and tyranny." — Perseus — **high**.
+    - **Verifier (OK):** Godley text confirmed. The Perseus file inserts place tags ("Greece [22,39] (nation), Europe") before "Hellas"; the printed Godley reads "Hellas". Quote as given.
+50. [FIXED] **Homer's sea epithets.** My counts were made by script on the Perseus Greek texts; the formulae can be inflected or split across lines, so treat them as minimums.
 
     | Epithet | Meaning | Iliad | Odyssey |
     |---|---|---|---|
@@ -214,19 +264,24 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
     - Example line: Il. 1.34, "along the shore of the loud-resounding sea" (Murray).
     - Il. 1.350 surprise: the Monro–Allen Greek reads ἀπείρονα πόντον ("boundless"), but Murray's English has "wine-dark deep" because he follows the variant οἴνοπα. A neat "how do we know what Homer wrote?" detail. — **high** (both texts read).
     - Chapter 8's dossier already covers "wine-dark" in depth; do not repeat the colour debate.
+    - **Verifier (FIXED):** Counts re-run by my own script on Perseus grc2. Wine-dark sea 5/12, atrygetos 6/12, ichthyoeis 5/11 and polyphloisbos 6/2 are confirmed. **Grey sea (πολιὴ ἅλς, any order or case): Iliad 11, Odyssey 10.** The table's "—" for the Odyssey is wrong. Violet sea (ἰοειδέα πόντον) is Iliad 1 and Odyssey 2. Il. 1.34 "loud-resounding sea" is confirmed in the Murray 1924 scan. Il. 1.350 is confirmed: Greek ἀπείρονα πόντον, while the Murray 1924 scan has "wine-dark deep".
 
 ### 1J. Did mountains + sea make the polis? How scholars qualify it
 
-51. **The standard argument.** Mountains split Greece into pockets; the sea joined the pockets; hence many small independent states rather than one kingdom. The Copenhagen Polis Centre's *Inventory of Archaic and Classical Poleis* (Hansen & Nielsen, OUP 2004) has **1,035** entries for c. 650–325 BCE. — BMCR 2005.02.29 (F. Naerebout), https://bmcr.brynmawr.edu/2005/2005.02.29: "The number of entries in the inventory proper is 1035" — **high**.
-52. **Horden & Purcell, *The Corrupting Sea* (2000).** The Mediterranean is distinctive "due to the unusually high degree of connectivity among its distinctive microecologies". Because these ecologies "were uniquely exposed to swings of prosperity and catastrophe, they needed to maintain close ties". — R. Abrecht, review of Horden & Purcell, *The Boundless Sea* (2020), BMCR 2020.03.55, https://bmcr.brynmawr.edu/?p=49399 — **high** for the summary.
+51. [HEDGE] **The standard argument.** Mountains split Greece into pockets; the sea joined the pockets; hence many small independent states rather than one kingdom. The Copenhagen Polis Centre's *Inventory of Archaic and Classical Poleis* (Hansen & Nielsen, OUP 2004) has **1,035** entries for c. 650–325 BCE. — BMCR 2005.02.29 (F. Naerebout), https://bmcr.brynmawr.edu/2005/2005.02.29: "The number of entries in the inventory proper is 1035" — **high**.
+    - **Verifier (HEDGE):** BMCR 2005.02.29 re-opened: "The number of entries in the inventory proper is 1035". The review says only that the Inventory is limited to "the archaic and classical periods", so the "650–325" range is unconfirmed. **Print:** "over 1,000 city-states are known from the Archaic and Classical periods" or "1,035 in the standard inventory".
+52. [OK] **Horden & Purcell, *The Corrupting Sea* (2000).** The Mediterranean is distinctive "due to the unusually high degree of connectivity among its distinctive microecologies". Because these ecologies "were uniquely exposed to swings of prosperity and catastrophe, they needed to maintain close ties". — R. Abrecht, review of Horden & Purcell, *The Boundless Sea* (2020), BMCR 2020.03.55, https://bmcr.brynmawr.edu/?p=49399 — **high** for the summary.
     - Teen-level gloss: the same fragmented landscape that divides people also makes them depend on trading with neighbours. Geography pushes Greeks together as much as apart.
-53. **Broodbank, *The Making of the Middle Sea* (2013).** It takes from Horden & Purcell "la mobilité et la connectivité", micro-regions and environmental uncertainty, but "sans verser dans le déterminisme" ("without lapsing into determinism"). It runs from 1.8 million years ago to the threshold of the Classical era. — C. Bonnet, BMCR 2014.07.51, https://bmcr.brynmawr.edu/?p=30274 — **high**.
-54. **Counter-evidence to simple determinism.**
+    - **Verifier (OK):** Quotations confirmed. Note that the reviewed book is *The Boundless Sea* (Routledge 2019/2020), summarising the *Corrupting Sea* thesis. The teen gloss is fair.
+53. [FIXED] **Broodbank, *The Making of the Middle Sea* (2013).** It takes from Horden & Purcell "la mobilité et la connectivité", micro-regions and environmental uncertainty, but "sans verser dans le déterminisme" ("without lapsing into determinism"). It runs from 1.8 million years ago to the threshold of the Classical era. — C. Bonnet, BMCR 2014.07.51, https://bmcr.brynmawr.edu/?p=30274 — **high**.
+    - **Verifier (FIXED):** BMCR 2014.07.51 re-opened. The review lists the elements taken from Horden–Purcell as "micro-écologies, connectivité et incertitude"; I could not confirm "la mobilité et la connectivité". "sans verser dans le déterminisme", "1,8 millions d'années" and "la voile" are confirmed.
+54. [HEDGE] **Counter-evidence to simple determinism.**
     - Thessaly and Macedonia had big plains but were not classic polis landscapes.
     - Thucydides 1.2 links *good* land with faction and instability, and poor Attica with stability (claim 11).
     - Hansen's *Inventory* treats regions as loose organising units, some "with more or less basis in geography" (search-result summary of a BMCR review). — **medium**.
     - The Thessaly/Macedonia point is a standard textbook observation that I did not source this session. — `UNVERIFIED` wording.
     - Safe takeaway: "Geography made small states *possible* and the sea made them *connected*; it did not make them inevitable."
+    - **Verifier (HEDGE):** Naerebout's "more or less basis in geography" is confirmed in BMCR 2005.02.29. The Thessaly/Macedonia point stays unsourced, so phrase it as a question, not a fact. The takeaway sentence is fine.
 
 ---
 
@@ -234,101 +289,125 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
 
 ### 2A. Franchthi Cave and Melian obsidian
 
-55. **Franchthi Cave (Argolid) was excavated by T. W. Jacobsen (Indiana University) from 1967 to 1976.** — Wikipedia "Franchthi Cave" (citing Jacobsen 1973, *Hesperia* 42) — **medium**. Jacobsen 1981 confirms he was excavator and author — **high**.
-56. **Obsidian first appears in the Final Palaeolithic levels, "ca. 10,000–12/13,000 years ago".** Jacobsen: "there are, for the first time, clear indications of small-scale fishing" and "the first certified indications of the use of obsidian (Perlès, 1979). If analysis proves the latter to be of Melian origin (as we should expect), we would have evidence of seafaring far earlier than even we had expected." — Jacobsen 1981, 306 — **high**. Note these are *uncorrected* radiocarbon years.
-57. **Later work sourced the early obsidian to Melos and places Melian exploitation from the Upper Palaeolithic onward.** Melian obsidian was "exploited from the Upper Palaeolithic to the end of the Bronze Age". It reached "as far west as the Adriatic, as far south as Crete, as far east as western Anatolia, and as far north as Greek Macedonia". — Carter et al., *PLoS ONE* 2025 — **high**.
+55. [HEDGE] **Franchthi Cave (Argolid) was excavated by T. W. Jacobsen (Indiana University) from 1967 to 1976.** — Wikipedia "Franchthi Cave" (citing Jacobsen 1973, *Hesperia* 42) — **medium**. Jacobsen 1981 confirms he was excavator and author — **high**.
+    - **Verifier (HEDGE):** The excavator and Indiana University are confirmed (Jacobsen 1981). On the years, Indiana University's digital collection lists seasons in 1968, 1969, 1971, 1973, 1974, 1976 and 1979, while other summaries give 1967–1976. **Print:** "excavated by an Indiana University team led by Thomas Jacobsen from the late 1960s to the mid-1970s".
+56. [OK] **Obsidian first appears in the Final Palaeolithic levels, "ca. 10,000–12/13,000 years ago".** Jacobsen: "there are, for the first time, clear indications of small-scale fishing" and "the first certified indications of the use of obsidian (Perlès, 1979). If analysis proves the latter to be of Melian origin (as we should expect), we would have evidence of seafaring far earlier than even we had expected." — Jacobsen 1981, 306 — **high**. Note these are *uncorrected* radiocarbon years.
+    - **Verifier (OK):** Jacobsen 1981, 306, re-opened: all quotations confirmed; the dates are uncorrected radiocarbon years.
+57. [FIXED] **Later work sourced the early obsidian to Melos and places Melian exploitation from the Upper Palaeolithic onward.** Melian obsidian was "exploited from the Upper Palaeolithic to the end of the Bronze Age". It reached "as far west as the Adriatic, as far south as Crete, as far east as western Anatolia, and as far north as Greek Macedonia". — Carter et al., *PLoS ONE* 2025 — **high**.
     - Calendar date: popular sources say "c. 11,000 BCE" or "13,000 BC"; Wikipedia says "as early as 13,000 BC", citing Laskaris et al., *JAS* 38 (2011) 2475–2479 (obsidian hydration). Hydration dating is contested (Inside Science, 2011, quoting E. Frahm: "The OHD method alone is not very reliable").
     - **Safe wording:** "by about 13,000–11,000 years ago — before farming — someone was crossing over 100 km of sea to Melos". The calibrated date is `UNVERIFIED` (Perlès' calibrated figures not opened).
     - Franchthi to Nychia on Melos is about 137 km by my great-circle calculation.
-58. **Two Melian sources: Sta Nychia and Demenegaki.** Sta Nychia "was the preferred Melian source for Late Pleistocene – Early Holocene populations". Mesolithic Livari Skiadi (SE Crete) has "the earliest Melian obsidian on Crete". — T. Carter, *ABSA* 111 (2016) 13–34 (abstract read) — **high**.
-59. **Mesolithic tuna.** In Stage 4 (Upper Mesolithic, "seventh millennium B.C." uncorrected), large fish bones appear suddenly. They are largely bluefin tuna "of sizes which reach nearly 2.5 m. in length and 200 kg. in weight", making up "at least 95% of all the fishbones". Obsidian becomes "more abundant than ever before". Jacobsen links tuna and obsidian cautiously. — Jacobsen 1981, 307–308 — **high**. Teen hook: the earliest Aegean "sailors" may have been fishermen chasing tuna.
-60. **The first burial at Franchthi** is "an adult male (a primary burial without grave goods)" in Stage 3 (Mesolithic). — Jacobsen 1981, 307 — **high**.
+    - **Verifier (FIXED):** Carter et al. 2025 quotations confirmed (PLoS XML). **Correction:** Laskaris et al., *JAS* 38 (2011) 2475–2479 (PDF opened) did **not** date Franchthi obsidian. They say "obsidian hydration dating was not applied to the artifacts recovered" at Franchthi. Their 13th–10th millennium BP hydration dates come from other Aegean sites, and they say Franchthi has obsidian "from the 11th millennium B.P. levels". So Wikipedia's "as early as 13,000 BC" at Franchthi is unsupported. Laskaris also notes two possible routes: "a direct one of c. 120 km with islets in between" or one via Attica with crossings "of c. 15–20 km between islands". "Crossing over 100 km of sea" is therefore wrong as stated. **Print:** "By the end of the Ice Age, about 12,000 years ago and long before farming, obsidian from the island of Melos was reaching Franchthi Cave, so someone was already making sea crossings, probably hopping between islands." Do not give a calendar date more precise than "about 12,000 years ago" or "by about 10,000 BCE". My calculation of Franchthi–Melos (Nychia) is about 145 km in a straight line (the researcher had 137); print "well over 100 km away".
+58. [OK] **Two Melian sources: Sta Nychia and Demenegaki.** Sta Nychia "was the preferred Melian source for Late Pleistocene – Early Holocene populations". Mesolithic Livari Skiadi (SE Crete) has "the earliest Melian obsidian on Crete". — T. Carter, *ABSA* 111 (2016) 13–34 (abstract read) — **high**.
+    - **Verifier (OK):** Abstract confirmed via Crossref (DOI 10.1017/S006824541600006X), including "preferred Melian source" and "earliest Melian obsidian on Crete".
+59. [OK] **Mesolithic tuna.** In Stage 4 (Upper Mesolithic, "seventh millennium B.C." uncorrected), large fish bones appear suddenly. They are largely bluefin tuna "of sizes which reach nearly 2.5 m. in length and 200 kg. in weight", making up "at least 95% of all the fishbones". Obsidian becomes "more abundant than ever before". Jacobsen links tuna and obsidian cautiously. — Jacobsen 1981, 307–308 — **high**. Teen hook: the earliest Aegean "sailors" may have been fishermen chasing tuna.
+    - **Verifier (OK):** Jacobsen 1981, 307–308: tuna sizes, "at least 95%", "seventh millennium B.C." and "more abundant than ever before" are confirmed. The teen comparison to a car is the writer's own; a small car is about 3.5–4 m, so say "longer than a tall man" instead.
+60. [OK] **The first burial at Franchthi** is "an adult male (a primary burial without grave goods)" in Stage 3 (Mesolithic). — Jacobsen 1981, 307 — **high**.
+    - **Verifier (OK):** Confirmed: "an adult male (a primary burial without grave goods)" (Jacobsen 1981, 307). Jacobsen calls it the first clear-cut indication of burial in the cave.
 
 ### 2B. The first farmers (c. 7000–6500 BCE)
 
-61. **Farming arrived as a package, brought by people.** Perlès argues for "a radical break in technical and economic behaviours all over Greece at the dawn of the Neolithic". It was achievable only "by farming groups coming from the Near East", by "a maritime process implemented by small pioneer groups, ultimately deriving from different parts of the Levant and Anatolia" (her "insular model"). — C. Perlès, *The Early Neolithic in Greece* (CUP 2001), Introduction pp. 4–5 (CUP sample PDF read) — **high**.
-62. **Ancient DNA backs migration from the Aegean/NW Anatolia.**
+61. [OK] **Farming arrived as a package, brought by people.** Perlès argues for "a radical break in technical and economic behaviours all over Greece at the dawn of the Neolithic". It was achievable only "by farming groups coming from the Near East", by "a maritime process implemented by small pioneer groups, ultimately deriving from different parts of the Levant and Anatolia" (her "insular model"). — C. Perlès, *The Early Neolithic in Greece* (CUP 2001), Introduction pp. 4–5 (CUP sample PDF read) — **high**.
+    - **Verifier (OK):** CUP sample PDF of Perlès 2001 re-opened; all four quoted phrases are present verbatim.
+62. [OK] **Ancient DNA backs migration from the Aegean/NW Anatolia.**
     - Genomes from Neolithic northern Greece (Revenia, Early Neolithic, c. 6438–6264 cal BCE; Paliambela; Kleitos) and NW Turkey (Barcın, c. 6400–6000 cal BCE) show "an unbroken chain of ancestry" from central and SW Europe "back to Greece and northwestern Anatolia".
     - This undermines the idea that farming spread by ideas alone. The direction of movement *within* the Aegean is not statistically resolved.
     - Hofmanová et al., *PNAS* 113(25) (2016) 6886–6891, https://pmc.ncbi.nlm.nih.gov/articles/PMC4922144/
     - — **high**.
-63. **Date of the start of farming.**
+    - **Verifier (OK):** PMC page opened: "an unbroken chain of ancestry leading from central and southwestern Europe back to Greece and northwestern Anatolia". Revenia (Rev5) 6438–6264 cal BCE; Barcın 6419–6030 cal BCE. Direction within the Aegean: "it is not possible to infer a direction for dispersal within the Aegean with statistical confidence".
+63. [FIXED] **Date of the start of farming.**
     - Jacobsen (1981) puts the Neolithic at Franchthi at "ca. 6000 B.C." in *uncorrected* radiocarbon years (calibrated, roughly a millennium earlier: my gloss, `UNVERIFIED`).
     - Wikipedia "Franchthi Cave" says domesticates appear c. 7000 BC (citing Perlès 2001, p. 91).
     - The Nafplio Museum's labels (via Commons captions) date Franchthi Early Neolithic figurines "6500-5800 BC" and Middle Neolithic "5800-5300 BC".
     - — **medium**. Safe wording: "around 7000–6500 BCE".
     - A paper on dlib.si (search-result only) says a c. 7000 BC start rests on "three doubtful radiocarbon dates from Argissa" — `UNVERIFIED`.
-64. **Sesklo and Dimini (Thessaly).** Sesklo is the classic Early–Middle Neolithic village of Thessaly. Dimini, a few km away near Volos, is a Late Neolithic walled settlement.
+    - **Verifier (FIXED):** The Argissa item and the Wikipedia/Perlès p. 91 item are superseded. Perlès et al., *Antiquity* 87 (2013) 1001–1015, "Early seventh-millennium AMS dates from domestic seeds in the Initial Neolithic at Franchthi Cave" (abstract via Crossref, DOI 10.1017/S0003598X00049826) says cereal cultivation "began during the first half of the seventh millennium BC", earlier than in northern Greece, perhaps by "a maritime, island-hopping connection across the Aegean". The Nafplio labels are confirmed on Commons ("6500-5800 BC", "5800-5300 BC"). **Print:** "Farming reached Greece around 7000–6500 BCE."
+64. [HEDGE] **Sesklo and Dimini (Thessaly).** Sesklo is the classic Early–Middle Neolithic village of Thessaly. Dimini, a few km away near Volos, is a Late Neolithic walled settlement.
     - Commonly quoted dates: Sesklo culture c. 6th millennium BCE; Dimini c. 4800–4500 BCE (or to 3200 BCE).
     - Sources: Wikipedia pointers only, plus Commons captions of NAM displays ("Finds from Sesklo, Neolithic Period, circa 5300 BC").
     - — **low**: `UNVERIFIED` for precise dates; the verifier should open a Ministry of Culture (odysseus.culture.gr returned 503) or excavation source.
     - The "Dimini destroyed Sesklo" story is one interpretation only (search-result summary). Do not print it as fact.
     - Coordinates (Wikidata): Sesklo 39.36 N, 22.84 E; Dimini 39.35 N, 22.89 E — **medium**.
+    - **Verifier (HEDGE):** No official or excavation source could be opened (Wikipedia and news only; odysseus.culture.gr not reached). The Commons NAM caption is confirmed: "Finds from Sesklo, Neolithic Period, circa 5300 BC". **Print only:** "Sesklo, one of Greece's oldest farming villages (from the 7th millennium BCE), and Dimini, a walled village of the 5th millennium BCE." CUT the precise ranges and the "Dimini destroyed Sesklo" story. Coordinates are unchecked (Wikimedia API rate-limited) but plausible; keep them at map scale only.
 
 ### 2C. The Early Bronze Age Cyclades
 
-65. **The Early Bronze Age begins around 3300–3100 BCE**, slightly earlier in northern Greece ("around 3300 BC") than in the south and the Cyclades. In some northern areas it ends around 1900 BC. — Arvaniti & Maniatis, "Tracing the Absolute Time-Frame of the Early Bronze Age in the Aegean", *Radiocarbon* 60(3) (2018) 751–773 (abstract read) — **high** for the abstract.
-66. **Cycladic figurines: the basics.**
+65. [OK] **The Early Bronze Age begins around 3300–3100 BCE**, slightly earlier in northern Greece ("around 3300 BC") than in the south and the Cyclades. In some northern areas it ends around 1900 BC. — Arvaniti & Maniatis, "Tracing the Absolute Time-Frame of the Early Bronze Age in the Aegean", *Radiocarbon* 60(3) (2018) 751–773 (abstract read) — **high** for the abstract.
+    - **Verifier (OK):** Abstract confirmed via Crossref (correct DOI is 10.1017/RDC.2018.28): the EBA "appeared slightly earlier, around 3300 BC, in northern Greece than in southern Greece, and the Cycladic Islands" and ended "at around 1900 BC" in some northern areas.
+66. [HEDGE] **Cycladic figurines: the basics.**
     - Early Cycladic figures "are found almost exclusively in graves" — Hendrix 2003, 409 (ASCSA PDF) — **high**.
     - Early types are schematic ("violin") and Plastiras-type figures (EC I, Grotta-Pelos, c. 3200–2800 BC per the NAM caption on Commons). The classic "folded-arm" figures (Kapsala, Spedos, Dokathismata, Chalandriani varieties) are EC II (Keros-Syros), c. 2700–2300 BC.
     - — **medium** (museum captions via Commons and search summaries; the Met essay "Cycladic art" returned 429 repeatedly — verifier please open it).
     - Sizes range from a few cm to almost life size: NAM 3978 is described as "almost life size, early Spedos type … ca. 2600–2500 BC … white Parian marble" (ArchaiOptix caption on Commons) — **medium**. Its height (about 1.5 m) is `UNVERIFIED`.
-67. **They were painted.** Hendrix examined about 450 figures and "recorded evidence for paint on more than 200 examples". The pigments were red cinnabar (mercuric sulphide) and iron oxide, and blue azurite (a copper mineral). Blue pigment "is often found packed into tiny decorated clay pots or incised bone tubes". Patterns include eyes and facial stripes. Some patterns are common to many islands; others are rare, perhaps marking individual identities or events. — Hendrix, *Hesperia* 72 (2003) 405–446 — **high**.
+    - **Verifier (HEDGE):** The Met essays still return 429. Replacement: Museum of Cycladic Art essay "The human form in Cycladic art" (cycladic.gr, opened). It gives EC I 3200–2800, EC I/II 2800–2700, EC II 2700–2400/2300 and EC III 2300–2000 BC. Violin figurines are the commonest schematic EC I type, "rarely exceeding 15-20 centimeters". Plastiras is EC I. Canonical folded-arm varieties are Kapsala, Spedos, Dokathismata, Chalandriani and Koumasa; most are under 60 cm and some reach "up to 1.50 meters high". Most excavated figurines came from graves, but some came from settlements and other non-funerary contexts. Hendrix's "found almost exclusively in graves" is confirmed in the 2003 PDF, but Keros is the big non-grave exception. **Print:** "Most are palm-sized to forearm-sized; a few are almost life-size (about 1.5 m)."
+67. [HEDGE] **They were painted.** Hendrix examined about 450 figures and "recorded evidence for paint on more than 200 examples". The pigments were red cinnabar (mercuric sulphide) and iron oxide, and blue azurite (a copper mineral). Blue pigment "is often found packed into tiny decorated clay pots or incised bone tubes". Patterns include eyes and facial stripes. Some patterns are common to many islands; others are rare, perhaps marking individual identities or events. — Hendrix, *Hesperia* 72 (2003) 405–446 — **high**.
     - A search summary of the Met essay says the Met counts "clear evidence of paint on thirty of the ninety-five figures" in the Stern collection — `UNVERIFIED` (429).
-68. **What were they for? Nobody knows.**
+    - **Verifier (HEDGE):** Hendrix 2003 PDF opened: "examined approximately 450 such figures … and have recorded evidence for paint on more than 200 examples". Cinnabar (mercuric sulfide), iron oxide and azurite are confirmed. "Blue pigment is often found packed into tiny decorated clay pots or incised bone tubes" is confirmed. The Met "thirty of the ninety-five" figure is unopened (429): CUT. The count is of figures with *visible* traces, so **print:** "Close study has found paint on nearly half the figures examined: red and blue eyes, stripes and dots."
+68. [OK] **What were they for? Nobody knows.**
     - Suggestions: grave goods; images used in life before burial (Hendrix); deities, ancestors, servants, "dolls".
     - Hendrix's abstract: widely shared motifs suggest small communities "wished to acknowledge and confirm cultural unity". — **high**.
     - Safe wording: "We still don't know who they show or what they meant."
-69. **Looting and forgery.**
+    - **Verifier (OK):** Hendrix's "cultural unity" sentence is confirmed. The Museum of Cycladic Art also notes the variety of contexts. The safe wording stands.
+69. [OK] **Looting and forgery.**
     - About 85% of the Early Cycladic funerary record "may have been lost" to illicit digging for figurines (Gill & Chippindale, *AJA* 97 (1993) 601–659, p. 625).
     - Broodbank: "some 90 percent of all figurines now known are without secure context".
     - Of 232 pieces attributed to named "sculptors", only 32 (14%) have a secure archaeological context.
     - Getz-Gentle removed works from her "Stafford Master" as forgeries.
     - All in D. Gill, BMCR 2002.09.24, https://bmcr.brynmawr.edu/2002/2002.09.24 — **high** for the quotations.
-70. **The Keros hoard.**
+    - **Verifier (OK):** BMCR 2002.09.24 re-opened (Gill reviewing Getz-Gentle 2001): "some 85% of the funerary record of the Early Bronze Age Cyclades may have been lost" (Gill & Chippindale 1993, 625). Broodbank's "some 90 percent of all figurines now known are without secure context" is confirmed as quoted by Gill; Broodbank's own page is not opened, so attribute it as "one archaeologist estimates". "Only 32 pieces (14%) of the 232" and the forgery removals are confirmed. The Museum of Cycladic Art independently says most figurines were "unearthed by illicit diggers". **Print:** "About nine in ten known Cycladic figurines have no recorded find-spot."
+70. [OK] **The Keros hoard.**
     - In the 1960s looters dug up a wealth of marble figurines at Kavos on Keros; the "Keros hoard" was dispersed abroad through the illicit trade. The Greek Archaeological Service then excavated, followed by a survey in the late 1980s (1987–88).
     - The Cambridge Keros Project excavated in **2006–08** and **2016–18**.
     - The looted area ("Special Deposit North") is now thought to have been both a cemetery and a focus of ritual deposition.
     - — Carter et al. 2025 — **high**.
     - Renfrew visited in 1963 and saw recent looting (Cambridge news, 10 June 2011, https://www.cam.ac.uk/research/news/island-of-broken-figurines) — **high**.
-71. **Kavos "Special Deposit South" (excavated 2006–08).** It held "550 broken marble figurines, 2236 pieces of stone vessels, 53639 pottery sherds, and 3452 obsidian artifacts". The marble was "deliberately broken prior to deposition", probably on other islands, and carried to Keros (Carter et al. 2025).
+    - **Verifier (OK):** Carter et al. 2025 confirmed: looting in "the 1960's", the Keros hoard dispersed abroad, excavations by the Greek Archaeological Service, survey "in the late 1980's" (Keros I = 1987–88 investigations), and Cambridge excavations 2006−08 and 2016−18. Cambridge 2011 confirms Renfrew's tip-off visit; the year 1963 is from the researcher's reading, and the page I opened mentions the visit without my confirming the year. Print "in the 1960s".
+71. [OK] **Kavos "Special Deposit South" (excavated 2006–08).** It held "550 broken marble figurines, 2236 pieces of stone vessels, 53639 pottery sherds, and 3452 obsidian artifacts". The marble was "deliberately broken prior to deposition", probably on other islands, and carried to Keros (Carter et al. 2025).
     - Renfrew (2011): "hardly any of the fragments … joined together"; "We believe that the breaking of the statues and other goods was a ritual and that Keros was chosen as a sanctuary".
     - — **high**.
-72. **Dates.** The sanctuary was in use "from 2750 to 2300 cal BC", which "precedes any identified worship of gods in the Aegean". Renfrew, Boyd & Bronk Ramsey call it possibly the "oldest maritime sanctuary". — *Antiquity* 86 (331) (2012) 144–160 (abstract read) — **high**.
+    - **Verifier (OK):** All four counts confirmed verbatim in Carter et al. 2025; "deliberately broken prior to deposition" is confirmed. Cambridge 2011 quotation confirmed: "hardly any of the fragments of the 500-odd figurines and 2,500 marble vessels joined together".
+72. [OK] **Dates.** The sanctuary was in use "from 2750 to 2300 cal BC", which "precedes any identified worship of gods in the Aegean". Renfrew, Boyd & Bronk Ramsey call it possibly the "oldest maritime sanctuary". — *Antiquity* 86 (331) (2012) 144–160 (abstract read) — **high**.
     - Dhaskalio phases: A 2750–2550, B 2550–2400, C 2400–2250 cal BCE (Carter et al. 2025).
     - Cambridge (2011): deposits 2800–2300 BC; Dhaskalio abandoned around 2200 BC.
-73. **Dhaskalio, the "stepped pyramid".**
+    - **Verifier (OK):** The 2750–2300 cal BC range and "precedes any identified worship of gods" are confirmed from the abstract listing on cambridge.org (via search). The 2012 title has a question mark, "The oldest maritime sanctuary?", so keep the hedge "possibly". Dhaskalio phases A–C are confirmed in Carter 2025. Cambridge 2011: 2800–2300 BC; Dhaskalio "abandoned around 2200 BC".
+73. [OK] **Dhaskalio, the "stepped pyramid".**
     - Now an islet "less than 100 m opposite Kavos", joined to Keros by a peninsula in the EBA (Carter et al. 2025).
     - The promontory "was naturally shaped like a pyramid", and builders terraced it so it looked like a stepped pyramid.
     - "more than 1000 tons of stone were imported" from Naxos. There were "two metalworking workshops" (Keros has no ores) and "sophisticated systems of drainage". It was "the largest known in the Cyclades at the time", "1000 years before the famous palaces of the Mycenaeans".
     - Co-directors: Colin Renfrew and Michael Boyd.
     - — Cambridge news 18 Jan 2018 — **high**.
     - Carter et al. (2025) add that Keros is "the 'oldest maritime sanctuary' in the world" in its excavator's view, and that the island "has few natural resources of its own and limited agricultural potential".
-74. **Longboats.**
+    - **Verifier (OK):** All quotations confirmed on the Cambridge 18 Jan 2018 page and in Carter 2025. **Print** "about 1,000 years before the Mycenaean palaces" as Cambridge's claim. "Pyramid" means a terraced natural promontory, not a built pyramid: say so.
+74. [HEDGE] **Longboats.**
     - Broodbank calls Dhaskalio-Kavos a "trader site", one of a handful of communities "capable of producing and crewing the longboats that were of such great socio-economic significance". Others include Ayia Irini on Kea and Chalandriani-Kastri on Syros. — Carter et al. 2025 — **high**.
     - Longboats were paddled (Broodbank 2000, chapter "Ulysses without sails"); about 40 km/day (Tartaron 2018).
     - Crew size: often quoted as about 25 paddlers. `UNVERIFIED`, so do not print a number.
-75. **"Frying pans."**
+    - **Verifier (HEDGE):** Broodbank's "trader site" category is confirmed via Carter 2025. Carter names Kastri on Syros (and Grotta on Naxos) as trader sites. He lists Ayia Irini on Kea, Chalandriani-Kastri, Palati-Grotta, Skarkos and others only as communities that "stand out in terms of their size and connectivity". Crew number: still unverified, so print no number.
+75. [FIXED] **"Frying pans."**
     - Flat clay or stone discs with a handle and incised decoration. Some from the Chalandriani cemetery (Syros) show longboats with a high end and a fish emblem.
     - Commons caption: "Early Cycladic II period, Keros-Syros Culture, 2700-2400/2300 BC. Archaeological Museum of Syros, cat. no. 1176A. Finding from grave XI at Chalandriani".
     - Their use is unknown (mirrors filled with water, salt-making pans, drums and fertility symbols have all been suggested).
     - — **medium** for the description (museum caption via Commons); the uses are `UNVERIFIED` (no source opened). Safe: "their use is still a mystery".
-76. **Long-distance contacts.** Keros obsidian includes, besides Melian, rare pieces from Giali (Dodecanese) and East Göllü Dağ in central Anatolia. — Carter et al. 2025 — **high**.
+    - **Verifier (FIXED):** Image check found an error. The Commons file `Cycladic "frying pan" with ship.JPG` (CC BY 3.0 / GFDL, Phso2) is from Chalandriani but is categorised as **NAM Athens 4974**, not the Syros museum. The Syros file is confirmed: Archaeological Museum of Syros cat. 1176A, grave XI at Chalandriani, "excavations from 2002 to 2008", EC II 2700–2300 BC. Uses remain unverified, so print "their use is still a mystery".
+76. [OK] **Long-distance contacts.** Keros obsidian includes, besides Melian, rare pieces from Giali (Dodecanese) and East Göllü Dağ in central Anatolia. — Carter et al. 2025 — **high**.
+    - **Verifier (OK):** Carter 2025 confirmed: "handfuls of much rarer material from Giali A in the Dodecanese and East Göllü Dağ in central Anatolia".
 
 ### 2D. The Early Helladic mainland: Lerna
 
-77. **The House of the Tiles at Lerna (Argolid), Early Helladic II.**
+77. [HEDGE] **The House of the Tiles at Lerna (Argolid), Early Helladic II.**
     - "300 square metres (25X12 metres)". It replaced an earlier "Building BG".
     - It was "destroyed by fire before the completion of the works", leaving "an imposing pile of ruins with thousands of baked roof tiles". Room XI held "143 clay sealings".
     - The community made "a mound of ruins which suggested a tumulus".
     - Foundation of the Hellenic World, https://www.fhw.gr/chronos/02/mainland/en/eh/habitation/organization/lern_s.html — **medium-high**.
     - Excavated by J. L. Caskey (ASCSA) in the 1950s — **medium** (search summary). Date of destruction: end of EH II, c. 2200 BCE (`UNVERIFIED` exact date; use "around 2200 BCE").
     - Coordinates 37.55 N, 22.72 E (Wikipedia) — **medium**.
-78. **Lerna and "the coming of the Greeks".** Caskey read the break between EH II and EH III at Lerna as the arrival of new people, perhaps Greek-speakers. Coleman argued the Lerna discontinuities may reflect gaps in the deposits, not migrations. — search summary of the literature — **medium**. See 2E.
+    - **Verifier (HEDGE):** FHW page re-opened: "300 square metres (25X12 metres)", "destroyed by fire before the completion of the works", "thousands of baked roof tiles", room XI "143 clay sealings" and the tumulus-like mound are all confirmed. Caskey and the ASCSA 1952–1958 are confirmed via search excerpts of the TAP (Hellenic Ministry) site leaflet and Wikipedia. The fire is dated to the 22nd century BC by radiocarbon (Wikipedia, not opened directly). **Print** "around 2200 BCE". "Palace" is too strong; call it a "corridor house" or "great house". Coordinates 37.55 N, 22.72 E are plausible (Lerna lies at the head of the Argolic Gulf), but the Wikimedia API was rate-limited, so map scale only.
+78. [HEDGE] **Lerna and "the coming of the Greeks".** Caskey read the break between EH II and EH III at Lerna as the arrival of new people, perhaps Greek-speakers. Coleman argued the Lerna discontinuities may reflect gaps in the deposits, not migrations. — search summary of the literature — **medium**. See 2E.
+    - **Verifier (HEDGE):** This is still a search summary. Mylonas 1962 (PDF opened) shows that the equation of the first Greeks with the *Middle Helladic* people was "generally accepted" in 1962. Caskey's EH II/III version became prominent afterwards. Give no names beyond Caskey without opening the sources.
 
 ### 2E. When did Greek arrive?
 
-79. **The range of views (state as a debate, no consensus):**
+79. [HEDGE] **The range of views (state as a debate, no consensus):**
 
     | Date proposed | Where Greek-speakers are placed | Who |
     |---|---|---|
@@ -340,20 +419,23 @@ Researcher: first-pass deep research, 11 Dec 2026. Format: **claim** — source 
 
     - The Blegen & Haley and Palmer rows rest on G. E. Mylonas, "The Luvian Invasions of Greece", *Hesperia* 31 (1962) (ASCSA PDF read). Mylonas himself defends Middle Helladic Greeks. — **high** for the historiography.
     - "Most scholars" favoured EH II–III per a search summary — **medium**.
-80. **What ancient DNA adds.**
+    - **Verifier (HEDGE):** Blegen & Haley, *AJA* 32 (1928) 141–154 is confirmed (Crossref, two parts). Mylonas, *Hesperia* 31 (1962) 284ff., is confirmed. Palmer's quotation is confirmed verbatim in Mylonas: "Greece and Crete were twice invaded by IndoEuropean people during the second millennium B.C." Mylonas calls the Middle Helladic equation "generally accepted", so the row "c. 2200–2100 … long the commonest view" should read **"one of the two commonest views (with c. 2000/1900 BCE)"**. Coleman 2000 and Renfrew 1987 are still unopened, so present them as "other scholars have argued for …". Clemente 2021 explicitly names the Anatolian-origin and steppe-origin theories as the two dominant ones.
+80. [FIXED] **What ancient DNA adds.**
     - Early Bronze Age Aegeans (Minoan, Helladic, Cycladic) were genetically "homogeneous" c. 3000 BCE. They derive "most of their ancestry from Neolithic Aegeans" (Anatolian-Neolithic-related about 69–84%) plus Caucasus/Iran-related ancestry (about 16–31%) from "relatively small-scale migration from East of the Aegean".
     - Two Middle Bronze Age people from Elati-Logkas (N. Greece, c. 2000–1830 BCE) had "∼50% Pontic-Caspian Steppe-related ancestry", from gene flow dated about 2,300 BCE (95% interval 2,616–2,003 BCE).
     - "Present-day Greeks are genetically similar to 2,000 BCE Aegeans from Northern Greece".
     - On language, the data "could support both dominant linguistic theories" (Anatolian or Steppe origin); all the migrations "predate the appearance of Linear B script (1,450 BCE)".
     - Clemente et al., "The genomic history of the Aegean palatial civilizations", *Cell* 184 (2021), https://pmc.ncbi.nlm.nih.gov/articles/PMC8127963/ — **high**.
-81. **Lazaridis et al., "The genetic history of the Southern Arc", *Science* 377 (2022) eabm4247.**
+    - **Verifier (FIXED):** PMC full text checked. EBA: Anatolia_N-related "∼69%–84%" and Iran_N/CHG-related "∼16%–31%" are confirmed. **Correction:** the Elati-Logkas individuals are not dated "c. 2000–1830 BCE" anywhere I could find. The paper says the gene flow "ought to have occurred by ∼1,900 BCE, based on the radiocarbon dates of the Logkas individuals". **Print:** "two people buried in northern Greece around 2000–1900 BCE". ∼50% steppe-related; ∼2,300 BCE (2,616–2,003) is confirmed. "Present-day Greeks are genetically similar…" and "could support both dominant linguistic theories" are confirmed.
+81. [OK] **Lazaridis et al., "The genetic history of the Southern Arc", *Science* 377 (2022) eabm4247.**
     - 727 newly sequenced ancient individuals, 1,317 in total.
     - Steppe migrants "admixed with locals"; Greek, Paleo-Balkan and Albanian emerged in this setting.
     - Eastern hunter-gatherer (steppe-marker) ancestry "drops to ~4% in Mycenaean Greece and to negligible levels in Minoan Crete". Minoans and Mycenaeans both carry "~17%" excess Caucasus-related ancestry.
     - Steppe ancestry is documented "in the Aegean" in "the Mycenaean period when the Greek language is first attested, albeit at lower levels".
     - Proposes "the homeland of the Indo-Anatolian language family was in West Asia".
     - https://pmc.ncbi.nlm.nih.gov/articles/PMC10064553/ — **high**.
-82. **Safe summary for the reader:** "DNA shows newcomers with steppe ancestry reached northern Greece by about 2000 BCE, and small amounts reached the Mycenaeans. That fits — but doesn't prove — the idea that Greek arrived during the Bronze Age, sometime between about 2500 and 1600 BCE. Genes are not languages." Coordinate with Chapter 3's DNA box.
+    - **Verifier (OK):** PMC full text checked; all quotations verbatim (727; 1,317; "admixed with locals"; "~4%"; "~17%"; Mycenaean period sentence; West Asia homeland). The ~4% is *Eastern hunter-gatherer* ancestry, a marker of steppe ancestry, not "steppe ancestry" itself; keep the wording precise.
+82. [HEDGE] **Safe summary for the reader:** "DNA shows newcomers with steppe ancestry reached northern Greece by about 2000 BCE, and small amounts reached the Mycenaeans. That fits — but doesn't prove — the idea that Greek arrived during the Bronze Age, sometime between about 2500 and 1600 BCE. Genes are not languages." Coordinate with Chapter 3's DNA box.
 
 ### 2F. Compact chronology of Aegean prehistory
 
@@ -383,6 +465,7 @@ Dates BCE, approximate. Sources:
 - "High" chronology: LM IA ends c. 1600 or earlier, following radiocarbon.
 - "Low" chronology: c. 1500, from Egyptian synchronisms.
 - The detailed high/low numbers are `UNVERIFIED` here; Chapter 2 handles them. For this chapter print only "the dates before 1500 BCE can shift by up to a century or so, depending on how Thera is dated" (`UNVERIFIED` magnitude, so hedge).
+    - **Verifier (HEDGE):** Fair, but add that some geneticists (Lazaridis 2022) place the deeper Indo-European homeland in West Asia and that the older Anatolian-farming hypothesis is not dead. **Print:** "DNA shows newcomers with steppe ancestry reached northern Greece by about 2000 BCE, and smaller amounts are found in Mycenaeans. That fits the idea that Greek arrived during the Bronze Age, but it doesn't prove it. Genes are not languages." Drop the "2500–1600" range, which no source opened gives.
 
 ---
 
