@@ -1,9 +1,20 @@
 {
   "title": "The wanderings of Odysseus, as later ancient writers located them",
   "description": "Odysseus' voyage from Troy to Ithaca in fifteen numbered episodes, placed at the sites that Greek and Roman writers later identified with Homer's places.",
-  "size": [400, 210],
-  "bbox": [8.6, 32.2, 28.6, 42.4],
+  "size": [
+    400,
+    210
+  ],
+  "bbox": [
+    8.6,
+    32.2,
+    28.6,
+    42.4
+  ],
   "accent": "#B9502B",
+  "layers": {
+    "relief": true
+  },
   "cartouche": {
     "title": "The Wanderings of Odysseus",
     "subtitle": "Homer's places, where later Greeks and Romans pinned them",
@@ -13,102 +24,658 @@
     "position": "bottom-right",
     "title": "Key",
     "items": [
-      { "route": 0 },
-      { "badge": "1", "text": "Episode, numbered as in the text" },
-      { "symbol": "ring", "text": "Ancient city or sanctuary" },
-      { "symbol": "triangle", "text": "Mountain" }
+      {
+        "route": 0
+      },
+      {
+        "route": 1
+      },
+      {
+        "badge": "1",
+        "text": "Episode, numbered as in the text"
+      },
+      {
+        "symbol": "ring",
+        "text": "Ancient city or sanctuary"
+      },
+      {
+        "symbol": "triangle",
+        "text": "Mountain"
+      }
     ],
     "note": "Homer's geography cannot be mapped. The places in italics are guesses made by later Greek and Roman writers, not known facts.",
     "width": 76
   },
-  "scalebar": { "position": "bottom-left", "miles": true },
+  "scalebar": {
+    "position": "bottom-left",
+    "miles": true
+  },
   "routes": [
     {
       "legend": "Odysseus' voyage (traditional route)",
       "style": "dashed",
       "color": "route",
       "width": 1.35,
+      "atSea": true,
       "points": [
-        [26.12, 39.97],
-        { "via": [25.75, 40.4] },
-        [25.5, 40.8],
-        { "via": [24.85, 40.05] },
-        { "via": [24.85, 38.75] },
-        { "via": [24.62, 37.98] },
-        { "via": [24.18, 37.48] },
-        { "via": [23.85, 36.75] },
-        [23.32, 36.3],
-        { "via": [20.5, 35.0] },
-        { "via": [15.5, 34.0] },
-        [11.25, 33.88],
-        { "via": [13.2, 34.3] },
-        { "via": [16.0, 35.6] },
-        { "via": [16.0, 36.9] },
-        [15.28, 37.55],
-        { "via": [15.52, 37.95] },
-        { "via": [15.63, 38.26] },
-        { "via": [15.35, 38.52] },
-        [14.95, 38.62],
-        { "via": [14.2, 39.6] },
-        { "via": [13.85, 40.6] },
-        [13.6, 41.17],
-        [13.05, 41.17],
-        { "via": [13.45, 40.85] },
-        [13.98, 40.78],
-        { "via": [14.0, 40.6] },
-        [14.42, 40.52],
-        { "via": [15.05, 39.6] },
-        { "via": [15.5, 38.6] },
-        [15.64, 38.22],
-        { "via": [15.85, 37.6] },
-        { "via": [15.6, 36.85] },
-        [15.2, 36.62],
-        { "via": [14.75, 36.3] },
-        [14.32, 36.15],
-        { "via": [15.3, 35.75] },
-        { "via": [17.2, 36.9] },
-        { "via": [18.9, 38.8] },
-        [19.72, 39.5],
-        { "via": [20.15, 39.05] },
-        [20.8, 38.42]
+        [
+          26.12,
+          39.97
+        ],
+        {
+          "via": [
+            26.08,
+            40.28
+          ]
+        },
+        [
+          25.5,
+          40.8
+        ],
+        {
+          "via": [
+            24.85,
+            40.05
+          ]
+        },
+        {
+          "via": [
+            24.85,
+            38.75
+          ]
+        },
+        {
+          "via": [
+            24.62,
+            37.95
+          ]
+        },
+        {
+          "via": [
+            24.36,
+            37.5
+          ]
+        },
+        {
+          "via": [
+            23.85,
+            36.75
+          ]
+        },
+        [
+          23.32,
+          36.3
+        ],
+        {
+          "via": [
+            20.5,
+            35.0
+          ]
+        },
+        {
+          "via": [
+            15.5,
+            34.0
+          ]
+        },
+        [
+          11.25,
+          33.88
+        ],
+        {
+          "via": [
+            13.2,
+            34.3
+          ]
+        },
+        {
+          "via": [
+            16.0,
+            35.6
+          ]
+        },
+        {
+          "via": [
+            16.0,
+            36.9
+          ]
+        },
+        [
+          15.28,
+          37.55
+        ],
+        {
+          "via": [
+            15.52,
+            37.95
+          ]
+        },
+        {
+          "via": [
+            15.645,
+            38.272
+          ]
+        },
+        {
+          "via": [
+            15.35,
+            38.52
+          ]
+        },
+        [
+          14.95,
+          38.62
+        ],
+        {
+          "via": [
+            14.2,
+            39.6
+          ]
+        },
+        {
+          "via": [
+            13.85,
+            40.6
+          ]
+        },
+        [
+          13.6,
+          41.17
+        ],
+        [
+          13.05,
+          41.17
+        ],
+        {
+          "via": [
+            13.45,
+            40.85
+          ]
+        },
+        [
+          13.98,
+          40.78
+        ],
+        {
+          "via": [
+            14.03,
+            40.64
+          ]
+        },
+        {
+          "via": [
+            14.2,
+            40.5
+          ]
+        },
+        [
+          14.42,
+          40.52
+        ],
+        {
+          "via": [
+            15.05,
+            39.6
+          ]
+        },
+        {
+          "via": [
+            15.5,
+            38.6
+          ]
+        },
+        [
+          15.64,
+          38.22
+        ],
+        {
+          "via": [
+            15.56,
+            37.92
+          ]
+        },
+        {
+          "via": [
+            15.66,
+            37.35
+          ]
+        },
+        {
+          "via": [
+            15.52,
+            36.85
+          ]
+        },
+        [
+          15.2,
+          36.62
+        ],
+        {
+          "via": [
+            14.75,
+            36.3
+          ]
+        },
+        [
+          14.32,
+          36.15
+        ],
+        {
+          "via": [
+            15.3,
+            35.75
+          ]
+        },
+        {
+          "via": [
+            17.2,
+            36.9
+          ]
+        },
+        {
+          "via": [
+            18.9,
+            38.8
+          ]
+        },
+        [
+          19.72,
+          39.5
+        ],
+        {
+          "via": [
+            20.15,
+            39.05
+          ]
+        },
+        {
+          "via": [
+            20.42,
+            38.72
+          ]
+        },
+        {
+          "via": [
+            20.5,
+            38.52
+          ]
+        },
+        [
+          20.61,
+          38.42
+        ]
+      ]
+    },
+    {
+      "legend": "Blown back from within sight of Ithaca",
+      "color": "route",
+      "style": "dotted",
+      "width": 1.0,
+      "opacity": 0.6,
+      "casing": false,
+      "arrowSize": 0.75,
+      "atSea": true,
+      "points": [
+        [
+          14.95,
+          38.62
+        ],
+        {
+          "via": [
+            15.48,
+            38.45
+          ]
+        },
+        {
+          "via": [
+            15.645,
+            38.272
+          ]
+        },
+        {
+          "via": [
+            15.598,
+            38.195
+          ]
+        },
+        {
+          "via": [
+            15.57,
+            38.03
+          ]
+        },
+        {
+          "via": [
+            15.95,
+            37.7
+          ]
+        },
+        {
+          "via": [
+            18.5,
+            37.83
+          ]
+        },
+        [
+          20.25,
+          38.2
+        ],
+        {
+          "via": [
+            18.5,
+            38.12
+          ]
+        },
+        {
+          "via": [
+            16.3,
+            37.82
+          ]
+        },
+        {
+          "via": [
+            15.85,
+            37.82
+          ]
+        },
+        {
+          "via": [
+            15.57,
+            38.03
+          ]
+        },
+        {
+          "via": [
+            15.598,
+            38.195
+          ]
+        },
+        {
+          "via": [
+            15.645,
+            38.272
+          ]
+        },
+        {
+          "via": [
+            15.47,
+            38.5
+          ]
+        },
+        [
+          15.08,
+          38.72
+        ]
       ]
     }
   ],
   "labels": [
-    { "text": "MEDITERRANEAN SEA", "kind": "sea", "lon": 19.2, "lat": 33.45, "size": 9 },
-    { "text": "IONIAN SEA", "kind": "sea", "lon": 18.6, "lat": 37.0, "size": 8.5 },
-    { "text": "TYRRHENIAN SEA", "kind": "sea", "lon": 12.3, "lat": 39.7, "size": 8.5 },
-    { "text": "AEGEAN\nSEA", "kind": "sea", "lon": 25.55, "lat": 39.05, "size": 8.5 },
-    { "text": "ADRIATIC SEA", "kind": "sea", "lon": 16.0, "lat": 42.15, "size": 7.5, "rotate": 30 },
-
-    { "text": "ITALY", "kind": "region", "lon": 15.6, "lat": 40.9, "size": 8.5 },
-    { "text": "SICILY", "kind": "region", "lon": 14.0, "lat": 37.55, "size": 7.5 },
-    { "text": "GREECE", "kind": "region", "lon": 21.9, "lat": 39.6, "size": 8.5 },
-    { "text": "THRACE", "kind": "region", "lon": 24.5, "lat": 41.45, "size": 7.5 },
-    { "text": "ASIA MINOR", "kind": "region", "lon": 28.0, "lat": 38.6, "size": 8.5 },
-    { "text": "LIBYA", "kind": "region", "lon": 13.0, "lat": 32.6, "size": 8.5 },
-    { "text": "CRETE", "kind": "region", "lon": 24.85, "lat": 35.22, "size": 7 },
-    { "text": "SARDINIA", "kind": "region", "lon": 9.05, "lat": 40.0, "size": 6.8, "rotate": -90 },
-
-    { "text": "Mt Etna", "kind": "mountain", "lon": 14.995, "lat": 37.751, "pos": "W" },
-    { "text": "Athens", "kind": "site", "lon": 23.7265, "lat": 37.9715, "size": 6.8, "pos": "W" },
-    { "text": "Sparta", "kind": "site", "lon": 22.4305, "lat": 37.0815, "size": 6.8 },
-    { "text": "Pylos", "kind": "site", "lon": 21.696, "lat": 37.027, "size": 6.8, "pos": "W" },
-
-    { "badge": 1, "text": "Troy", "sub": "the war is over", "kind": "site", "lon": 26.12, "lat": 39.97, "pos": "E" },
-    { "badge": 2, "text": "Ismarus", "sub": "raid on the Cicones", "kind": "site", "lon": 25.5, "lat": 40.8, "pos": "N" },
-    { "badge": 3, "text": "Cape Malea", "sub": "a storm drives them off course", "kind": "site", "lon": 23.32, "lat": 36.3, "pos": "SE" },
-    { "badge": 4, "text": "Lotus-Eaters", "sub": "Djerba", "kind": "site", "lon": 11.25, "lat": 33.88, "pos": "S" },
-    { "badge": 5, "text": "Cyclops", "sub": "near Etna, Sicily", "kind": "site", "lon": 15.28, "lat": 37.55, "pos": "E" },
-    { "badge": 6, "text": "Aeolus, keeper of the winds", "sub": "Aeolian Islands", "kind": "site", "lon": 14.95, "lat": 38.62, "pos": "W" },
-    { "badge": 7, "text": "Laestrygonians", "sub": "Formiae", "kind": "site", "lon": 13.6, "lat": 41.17, "pos": "NE" },
-    { "badge": 8, "text": "Circe's island, Aeaea", "sub": "Monte Circeo", "kind": "site", "lon": 13.05, "lat": 41.17, "pos": "W" },
-    { "badge": 9, "text": "Gate of the Underworld", "sub": "Lake Avernus", "kind": "site", "lon": 13.98, "lat": 40.78, "pos": "W" },
-    { "badge": 10, "text": "Sirens", "sub": "off Sorrento", "kind": "site", "lon": 14.42, "lat": 40.52, "pos": "E" },
-    { "badge": 11, "text": "Scylla and Charybdis", "sub": "Strait of Messina", "kind": "site", "lon": 15.64, "lat": 38.22, "pos": "E" },
-    { "badge": 12, "text": "Thrinacia, cattle of the Sun", "sub": "Sicily", "kind": "site", "lon": 15.2, "lat": 36.62, "pos": "E" },
-    { "badge": 13, "text": "Calypso's isle, Ogygia", "sub": "Gozo", "kind": "site", "lon": 14.32, "lat": 36.15, "pos": "SW" },
-    { "badge": 14, "text": "Scheria, the Phaeacians", "sub": "Corfu", "kind": "site", "lon": 19.72, "lat": 39.5, "pos": "W" },
-    { "badge": 15, "text": "Ithaca", "sub": "home at last", "kind": "site", "lon": 20.8, "lat": 38.42, "pos": "E" }
+    {
+      "text": "MEDITERRANEAN SEA",
+      "kind": "sea",
+      "lon": 19.2,
+      "lat": 33.45,
+      "size": 9
+    },
+    {
+      "text": "IONIAN SEA",
+      "kind": "sea",
+      "lon": 18.6,
+      "lat": 37.0,
+      "size": 8.5
+    },
+    {
+      "text": "TYRRHENIAN SEA",
+      "kind": "sea",
+      "lon": 12.3,
+      "lat": 39.7,
+      "size": 8.5
+    },
+    {
+      "text": "AEGEAN\nSEA",
+      "kind": "sea",
+      "lon": 25.55,
+      "lat": 39.05,
+      "size": 8.5
+    },
+    {
+      "text": "ADRIATIC SEA",
+      "kind": "sea",
+      "lon": 16.0,
+      "lat": 42.15,
+      "size": 7.5,
+      "rotate": 30
+    },
+    {
+      "text": "ITALY",
+      "kind": "region",
+      "lon": 15.6,
+      "lat": 40.9,
+      "size": 8.5
+    },
+    {
+      "text": "SICILY",
+      "kind": "region",
+      "lon": 14.0,
+      "lat": 37.55,
+      "size": 7.5
+    },
+    {
+      "text": "GREECE",
+      "kind": "region",
+      "lon": 21.9,
+      "lat": 39.6,
+      "size": 8.5
+    },
+    {
+      "text": "THRACE",
+      "kind": "region",
+      "lon": 24.5,
+      "lat": 41.45,
+      "size": 7.5
+    },
+    {
+      "text": "ASIA MINOR",
+      "kind": "region",
+      "lon": 28.0,
+      "lat": 38.6,
+      "size": 8.5
+    },
+    {
+      "text": "LIBYA",
+      "kind": "region",
+      "lon": 13.0,
+      "lat": 32.6,
+      "size": 8.5
+    },
+    {
+      "text": "CRETE",
+      "kind": "region",
+      "lon": 24.85,
+      "lat": 35.22,
+      "size": 7
+    },
+    {
+      "text": "SARDINIA",
+      "kind": "region",
+      "lon": 9.05,
+      "lat": 40.0,
+      "size": 6.8,
+      "rotate": -90
+    },
+    {
+      "text": "Mt Etna",
+      "kind": "mountain",
+      "lon": 14.995,
+      "lat": 37.751,
+      "pos": "W"
+    },
+    {
+      "text": "Athens",
+      "kind": "site",
+      "lon": 23.7265,
+      "lat": 37.9715,
+      "size": 6.8,
+      "pos": "W"
+    },
+    {
+      "text": "Sparta",
+      "kind": "site",
+      "lon": 22.4305,
+      "lat": 37.0815,
+      "size": 6.8
+    },
+    {
+      "text": "Pylos",
+      "kind": "site",
+      "lon": 21.696,
+      "lat": 37.027,
+      "size": 6.8,
+      "pos": "W"
+    },
+    {
+      "badge": 1,
+      "text": "Troy",
+      "sub": "the war is over",
+      "kind": "site",
+      "lon": 26.12,
+      "lat": 39.97,
+      "pos": "E"
+    },
+    {
+      "badge": 2,
+      "text": "Ismarus",
+      "sub": "raid on the Cicones",
+      "kind": "site",
+      "lon": 25.5,
+      "lat": 40.8,
+      "pos": "N"
+    },
+    {
+      "badge": 3,
+      "text": "Cape Malea",
+      "sub": "a storm drives them off course",
+      "kind": "site",
+      "lon": 23.32,
+      "lat": 36.3,
+      "pos": "SE"
+    },
+    {
+      "badge": 4,
+      "text": "Lotus-Eaters",
+      "sub": "Djerba",
+      "kind": "site",
+      "lon": 11.25,
+      "lat": 33.88,
+      "pos": "S"
+    },
+    {
+      "badge": 5,
+      "text": "Cyclops",
+      "sub": "near Etna, Sicily",
+      "kind": "site",
+      "lon": 15.28,
+      "lat": 37.55,
+      "pos": "E"
+    },
+    {
+      "badge": 6,
+      "text": "Aeolus, keeper of the winds",
+      "sub": "Aeolian Islands",
+      "kind": "site",
+      "lon": 14.95,
+      "lat": 38.62,
+      "pos": "W"
+    },
+    {
+      "badge": 7,
+      "text": "Laestrygonians",
+      "sub": "Formiae",
+      "kind": "site",
+      "lon": 13.6,
+      "lat": 41.17,
+      "pos": "NE"
+    },
+    {
+      "badge": 8,
+      "text": "Circe's island, Aeaea",
+      "sub": "Monte Circeo",
+      "kind": "site",
+      "lon": 13.05,
+      "lat": 41.17,
+      "pos": "W"
+    },
+    {
+      "badge": 9,
+      "text": "Gate of the Underworld",
+      "sub": "Lake Avernus",
+      "kind": "site",
+      "lon": 13.98,
+      "lat": 40.78,
+      "pos": "NE",
+      "gap": 2
+    },
+    {
+      "badge": 10,
+      "text": "Sirens",
+      "sub": "off Sorrento",
+      "kind": "site",
+      "lon": 14.42,
+      "lat": 40.52,
+      "pos": "E"
+    },
+    {
+      "badge": 11,
+      "text": "Scylla and Charybdis",
+      "sub": "Strait of Messina",
+      "kind": "site",
+      "lon": 15.64,
+      "lat": 38.22,
+      "pos": "E"
+    },
+    {
+      "badge": 12,
+      "text": "Thrinacia, cattle of the Sun",
+      "sub": "Sicily",
+      "kind": "site",
+      "lon": 15.2,
+      "lat": 36.62,
+      "pos": "E"
+    },
+    {
+      "badge": 13,
+      "text": "Calypso's isle, Ogygia",
+      "sub": "Gozo",
+      "kind": "site",
+      "lon": 14.32,
+      "lat": 36.15,
+      "pos": "SW"
+    },
+    {
+      "badge": 14,
+      "text": "Scheria, the Phaeacians",
+      "sub": "Corfu",
+      "kind": "site",
+      "lon": 19.72,
+      "lat": 39.5,
+      "pos": "W"
+    },
+    {
+      "badge": 15,
+      "text": "Ithaca",
+      "sub": "home at last",
+      "kind": "site",
+      "lon": 20.61,
+      "lat": 38.42,
+      "pos": "E"
+    },
+    {
+      "text": "within sight of home —\nand blown back",
+      "kind": "note",
+      "lon": 18.3,
+      "lat": 38.55,
+      "color": "route",
+      "size": 6.8
+    }
   ]
 }

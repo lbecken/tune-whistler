@@ -200,7 +200,7 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .chapter-head .dates {
   font: 600 8pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft);
 }
-.on-image, .on-image .chapter-head h1, .on-image .dates, .on-image .standfirst { color: var(--paper); }
+.on-image, .on-image h1, .on-image .dates, .on-image .standfirst, .on-image .standfirst b { color: var(--paper); }
 .on-image .kicker { color: var(--paper); }
 .on-image .kicker::after { background: var(--paper); }
 .on-image h1 { text-shadow: 0 .4mm 3mm rgba(0,0,0,.35); }
@@ -344,7 +344,11 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
   outline: .35mm solid var(--gold); outline-offset: -1.6mm;
   padding: 4.6mm 5mm 5mm;
 }
-.box.epic::before { content: "\2605\00a0 EPIC connection \00a0\2605"; color: var(--gold); letter-spacing: .22em; }
+.box.epic::before {
+  content: "EPIC connection"; color: var(--gold); letter-spacing: .22em;
+  display: flex; align-items: center; gap: 2.4mm;
+  background: linear-gradient(var(--gold), var(--gold)) right center / calc(100% - 34mm) .3mm no-repeat;
+}
 .box.epic h3 { color: #F6E7C1; font-style: italic; font-weight: 600; font-size: 17pt; line-height: 17pt; }
 .box.epic b, .box.epic strong { color: #F2C66B; }
 .box.epic .song { font-style: italic; color: #F2D9A0; }
@@ -391,7 +395,11 @@ abbr.bce { font-size: .82em; letter-spacing: .04em; }
 .box.greek .meaning { font: 600 8.6pt/11.6pt var(--f-sans); }
 .box.greek .descendants { font-size: 8pt; line-height: 11pt; color: var(--ink-soft); text-align: left; align-self: stretch; border-top: .25mm solid var(--rule); padding-top: 1.8mm; }
 .box.greek .descendants b { color: var(--ink); }
-.box.greek .descendants::before { content: "\2192\2002"; color: var(--accent); font-weight: 700; }
+.box.greek .descendants::before {
+  content: ""; display: inline-block; width: 3mm; height: 2.2mm; margin-right: 1.4mm; vertical-align: -.1mm; background: var(--accent);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 9'%3E%3Cpath d='M0 3.8h8.5L5.6 1 6.6 0l4.6 4.5-4.6 4.5-1-1 2.9-2.8H0z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 9'%3E%3Cpath d='M0 3.8h8.5L5.6 1 6.6 0l4.6 4.5-4.6 4.5-1-1 2.9-2.8H0z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 .box.greek .pron { font: 400 7.6pt/1 var(--f-sans); color: var(--ink-soft); letter-spacing: .04em; }
 
 /* Meanwhile, elsewhere */
@@ -515,7 +523,7 @@ ol.legend.cols-2 > li, ol.legend.cols-3 > li { break-inside: avoid; margin-botto
 
 /* ---------- 19. Numbered steps ------------------------------------------ */
 ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: st; display: flex; flex-direction: column; gap: 2.6mm; font: 400 8.4pt/11.4pt var(--f-sans); }
-ol.steps > li { counter-increment: st; display: grid; grid-template-columns: 8mm 1fr; column-gap: 2.4mm; align-items: start; }
+ol.steps > li { counter-increment: st; display: grid; grid-template-columns: 8mm 1fr; column-gap: 2.4mm; align-items: start; align-content: start; }
 ol.steps > li::before {
   content: counter(st); grid-row: span 2; width: 8mm; height: 8mm; border-radius: 50%;
   border: .5mm solid var(--accent); color: var(--accent);

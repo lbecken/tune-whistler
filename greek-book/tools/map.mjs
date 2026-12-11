@@ -579,6 +579,10 @@ function placeBox(position, w, h, W, H, margin) {
   const y = pos.startsWith('top') ? m : pos.startsWith('bottom') ? H - m - h : (H - h) / 2;
   return { x, y };
 }
+// paper box with the double rule shared by cartouche, key and scale bar
+function furnitureBox(w, h, pal) {
+  return `<rect width="${r1(w)}" height="${r1(h)}" fill="${pal.paper}" stroke="${pal.frame}" stroke-width=".8"/><rect x="2.2" y="2.2" width="${r1(w - 4.4)}" height="${r1(h - 4.4)}" fill="none" stroke="${pal.frame}" stroke-width=".35"/>`;
+}
 function niceKm(target) {
   const nice = [1, 2, 4, 5, 10, 20, 40, 50, 100, 200, 300, 400, 500, 1000, 2000];
   let best = nice[0];
@@ -758,7 +762,8 @@ async function renderMap(spec, name, opt = {}) {
     const dash = rt.style === 'dashed' ? (rt.dash || '4.5 2.6') : rt.style === 'dotted' ? '0.01 2.6' : null;
     const cap = rt.style === 'dotted' ? 'round' : 'butt';
     if (rt.casing !== false) routeSVG.push(`<path d="${d}" fill="none" stroke="${pal.paper}" stroke-width="${r2(width + 1.6)}" stroke-opacity=".55" stroke-linejoin="round" stroke-linecap="round"/>`);
-    routeSVG.push(`<path d="${d}" fill="none" stroke="${c}" stroke-width="${width}" stroke-linejoin="round" stroke-linecap="${cap}"${dash ? ` stroke-dasharray="${dash}"` : ''}/>`);
+    const op = rt.opacity != null ? ` opacity="${rt.opacity}"` : '';
+    routeSVG.push(`<path d="${d}" fill="none" stroke="${c}" stroke-width="${width}" stroke-linejoin="round" stroke-linecap="${cap}"${dash ? ` stroke-dasharray="${dash}"` : ''}${op}/>`);
     // arrows
     const asz = rt.arrowSize ?? Math.max(0.85, width / 1.3);
     const arrows = rt.arrows ?? 'legs';
@@ -769,7 +774,22 @@ async function renderMap(spec, name, opt = {}) {
     }
     if (typeof arrows === 'number') for (let s = arrows * PT / 2; s < total - 6; s += arrows * PT) at.push(s);
     if (arrows === 'end' || arrows === 'both') at.push(total - (rt.endGap ?? 0) - 5.6 * asz * 0.55);
-    for (const s of at) { const { p, ang } = pointAt(poly, L, s); routeSVG.push(arrowHead(p[0], p[1], ang, c, asz)); }
+    for (const s of at) { const { p, ang } = pointAt(poly, L, s); routeSVG.push(rt.opacity != null ? `<g${op}>${arrowHead(p[0], p[1], ang, c, asz)}</g>` : arrowHead(p[0], p[1], ang, c, asz)); }
+    // sea routes: warn where the line crosses land (ignoring the coastal stops themselves)
+    if (rt.atSea) {
+      const stopsXY = raw.map((q, i) => q.stop ? P[i] : null).filter(Boolean);
+      let run = null; const runs = [];
+      for (let s = 0; s <= total; s += 2.5) {
+        const { p } = pointAt(poly, L, s);
+        const nearStop = stopsXY.some((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < 6);
+        const bad = !nearStop && isLand(p);
+        if (bad && !run) run = p; else if (!bad && run) { runs.push([run, p]); run = null; }
+      }
+      for (const [a, b] of runs) {
+        const ga = proj.invert(a), gb2 = proj.invert(b);
+        warn(`route ${ri} crosses land near [${ga.map((v) => v.toFixed(2))}] → [${gb2.map((v) => v.toFixed(2))}]`);
+      }
+    }
     // obstacles along route
     for (let s = 0; s < total; s += 4) { const { p } = pointAt(poly, L, s); obstacles.push({ box: { x0: p[0] - 1.4, y0: p[1] - 1.4, x1: p[0] + 1.4, y1: p[1] + 1.4 }, w: 0.4 }); }
     // label along route
@@ -878,7 +898,7 @@ async function renderMap(spec, name, opt = {}) {
     const h = pad + titleLines.length * tst.size * 0.95 + (subLines.length ? 7 + subLines.length * sst.size * 1.25 : 0) + pad * 0.8;
     const { x, y } = placeBox(ct.position || 'top-left', w, h, W, H, margin);
     const tk = styleClass({ ...tst, color: 'ink' }), sk = styleClass({ ...sst, color: 'inkSoft' });
-    let s = `<g transform="translate(${r1(x)} ${r1(y)})"><rect width="${r1(w)}" height="${r1(h)}" fill="${pal.paper}" stroke="${pal.frame}" stroke-width=".8"/><rect x="2.2" y="2.2" width="${r1(w - 4.4)}" height="${r1(h - 4.4)}" fill="none" stroke="${pal.frame}" stroke-width=".35"/>`;
+    let s = `<g transform="translate(${r1(x)} ${r1(y)})">${furnitureBox(w, h, pal)}`;
     let ty = pad + tst.size * 0.72;
     for (const t of titleLines) { s += `<text class="${tk}" x="${r1(w / 2 + tst.spacing * tst.size / 2)}" y="${r1(ty)}" text-anchor="middle">${esc(t)}</text>`; ty += tst.size * 0.95; }
     if (subLines.length) {
@@ -906,7 +926,7 @@ async function renderMap(spec, name, opt = {}) {
       const ist = { font: 'sans', size: lg.size ?? 7, weight: 400 };
       const tst = { font: 'sans', size: 6.8, weight: 600, spacing: 0.14 };
       const nst = { font: 'serif', italic: true, size: lg.noteSize ?? 6.6, weight: 400 };
-      const sw = 20, gapX = 5, rowH = ist.size * 1.65, pad = 6.5;
+      const sw = 20, gapX = 5, rowH = ist.size * 1.65, pad = 8;
       const rows = items.map((it) => {
         let text = it.text;
         if (it.route != null) text ??= spec.routes[it.route]?.legend;
@@ -921,7 +941,7 @@ async function renderMap(spec, name, opt = {}) {
       let h = pad + (title ? tst.size + 5 : 0) + rows.reduce((a, r) => a + rowH + (r.tl.length - 1) * ist.size * 1.15, 0) + (noteLines.length ? 3 + noteLines.length * nst.size * 1.3 : 0) + pad * 0.55;
       const { x, y } = placeBox(lg.position || 'bottom-left', w, h, W, H, margin);
       const ik = styleClass({ ...ist, color: 'ink' }), tk = styleClass({ ...tst, color: 'inkSoft' }), nk = styleClass({ ...nst, color: 'inkSoft' });
-      let s = `<g transform="translate(${r1(x)} ${r1(y)})"><rect width="${r1(w)}" height="${r1(h)}" fill="${pal.paper}" fill-opacity=".94" stroke="${pal.frame}" stroke-width=".5"/>`;
+      let s = `<g transform="translate(${r1(x)} ${r1(y)})">${furnitureBox(w, h, pal)}`;
       let cy = pad;
       if (title) { s += `<text class="${tk}" x="${pad}" y="${r1(cy + tst.size * 0.72)}">${esc(title.toUpperCase())}</text>`; cy += tst.size + 5; }
       for (const r of rows) {
@@ -932,7 +952,8 @@ async function renderMap(spec, name, opt = {}) {
           s += `<path d="M${pad} ${r1(mid)}H${pad + sw - 3}" stroke="${c}" stroke-width="${wd}"${dash ? ` stroke-dasharray="${dash}"` : ''} stroke-linecap="${rt.style === 'dotted' ? 'round' : 'butt'}"/>` + arrowHead(pad + sw - 3, mid, 0, c, rt.arrowSize ?? Math.max(0.85, wd / 1.3));
         } else if (it.area != null) {
           const a = areaSwatch[it.area];
-          s += `<rect x="${pad + 2}" y="${r1(mid - 4)}" width="${sw - 4}" height="8" ${a.fill}${a.stroke ? ` stroke="${a.stroke}" stroke-width=".8"${a.dash ? ` stroke-dasharray="${a.dash}"` : ''}` : ''}/>`;
+          s += `<rect x="${pad + 2}" y="${r1(mid - 4)}" width="${sw - 4}" height="8" ${a.fill}${a.stroke ? ` stroke="${a.stroke}" stroke-width="${a.band ? 0.5 : 0.8}"${a.dash ? ` stroke-dasharray="${a.dash}"` : ''}` : ''}/>`;
+          if (a.band) s += `<rect x="${pad + 3.2}" y="${r1(mid - 2.8)}" width="${sw - 6.4}" height="5.6" fill="none" stroke="${a.band}" stroke-width="2.4" stroke-opacity=".3"/>`;
         } else if (it.badge != null) {
           s += symbolSVG('badge', sx, mid, pal, { n: it.badge, color: it.color ? color(pal, it.color) : undefined });
         } else if (it.line) {
@@ -961,13 +982,13 @@ async function renderMap(spec, name, opt = {}) {
     const len = km / kmPt;
     const st = { font: 'sans', size: 6.6, weight: 400 };
     const k = styleClass({ ...st, color: 'ink' });
-    const h = 3, pad = 5;
+    const h = 3, pad = 7;
     const tail = textWidth(' km', st);
     const miW = sb.miles ? (niceKm(km * 0.621371) / 0.621371) / kmPt + textWidth(' 0000 miles', st) : 0;
-    const bw = Math.max(len + tail + 4, miW) + pad * 2, bh = 19 + (sb.miles ? 12 : 0);
+    const bw = Math.max(len + tail + 4, miW) + pad * 2, bh = 22 + (sb.miles ? 12 : 0);
     const { x, y } = placeBox(sb.position || 'bottom-right', bw, bh, W, H, margin);
-    let s = `<g transform="translate(${r1(x)} ${r1(y)})"><rect width="${r1(bw)}" height="${r1(bh)}" fill="${pal.paper}" fill-opacity="${sb.box === false ? 0 : 0.88}"${sb.box === false ? '' : ` stroke="${pal.frame}" stroke-width=".5"`}/>`;
-    const by = 13;
+    let s = `<g transform="translate(${r1(x)} ${r1(y)})">${sb.box === false ? '' : furnitureBox(bw, bh, pal)}`;
+    const by = 15;
     const n = 4;
     for (let i = 0; i < n; i++) s += `<rect x="${r1(pad + (len * i) / n)}" y="${by - h}" width="${r1(len / n)}" height="${h}" fill="${i % 2 ? pal.paper : pal.ink}" stroke="${pal.ink}" stroke-width=".4"/>`;
     const lab = (v, xx, anchor = 'middle') => `<text class="${k}" x="${r1(xx)}" y="${by - h - 2}" text-anchor="${anchor}">${v}</text>`;
