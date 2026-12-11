@@ -31,6 +31,8 @@ A knowledgeable older friend: direct, concrete, curious, lightly witty. Short pa
 ## Images, maps and diagrams
 - Source images with `tools/img.mjs` (search, look at the contact sheet, add). Prefer the dossier's verified wishlist. Check `node tools/img.mjs list` first and do not reuse a picture already used elsewhere in the book unless your brief says so. Use the id prefix your brief gives.
 - Images must be sharp at printed size, well lit and uncluttered. Museum photographs on plain backgrounds for objects.
+- Nudity: classical art as it appears in museum displays and school textbooks is approved (statues, vase paintings, frescoes, the standard images of gods and heroes). Choose the best image for the page; do not pick sexually explicit scenes (e.g. symposium erotica, satyr scenes).
+- Add images only with `node tools/img.mjs add` — never hand-edit `assets/images.json` — and confirm with `node tools/img.mjs show <id>` afterwards, re-adding if another writer's save overwrote yours.
 - Maps: write a spec in `maps/`, build it with `tools/map.mjs`, relief on, coordinates only from the dossier's verified table (or checked by you and reported). A map crossing the gutter needs the `gutter` option.
 - Diagrams and cutaways: draw them as inline SVG in the book's palette and fonts, to a professional standard — precise geometry, restrained colour, labels at 7–9 pt, dimensions only from verified figures. If you cannot make a diagram look professionally drawn, use a photograph or plan instead and say so in your report.
 
