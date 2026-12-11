@@ -9,7 +9,7 @@
   12.3,
   36.55,
   17.7,
-  41.0
+  41.12
  ],
  "projection": {
   "type": "conicConformal",
@@ -24,7 +24,10 @@
  },
  "legend": false,
  "scalebar": {
-  "position": "bottom-left",
+  "position": [
+   3,
+   44
+  ],
   "km": 50,
   "miles": true
  },
@@ -54,8 +57,8 @@
   },
   {
    "text": "SICANS",
-   "lon": 13.35,
-   "lat": 37.62,
+   "lon": 13.45,
+   "lat": 37.74,
    "kind": "region",
    "size": 7.6,
    "spacing": 0.22,
@@ -64,7 +67,7 @@
   {
    "text": "ELYMIANS",
    "lon": 12.95,
-   "lat": 38.0,
+   "lat": 37.97,
    "kind": "region",
    "size": 7,
    "spacing": 0.22,
@@ -72,8 +75,8 @@
   },
   {
    "text": "PHOENICIANS",
-   "lon": 12.55,
-   "lat": 38.25,
+   "lon": 12.98,
+   "lat": 38.33,
    "kind": "region",
    "size": 7,
    "spacing": 0.22,
@@ -99,7 +102,7 @@
    "badgeColor": "#2F6CA3",
    "sub": "c. 750–725",
    "subSize": 7,
-   "pos": "NE"
+   "pos": "E"
   },
   {
    "text": "Naxos",
@@ -170,7 +173,7 @@
    "badgeColor": "#B5392F",
    "sub": "trad. 733",
    "subSize": 7,
-   "pos": "E"
+   "pos": "SE"
   },
   {
    "text": "Megara Hyblaia",
@@ -190,7 +193,7 @@
    "kind": "city",
    "badge": "",
    "badgeColor": "#7B4E9E",
-   "sub": "from Megara Hyblaia,\nmid-600s",
+   "sub": "mid-600s, from\nMegara Hyblaia",
    "subSize": 7,
    "pos": "S"
   },
@@ -225,7 +228,7 @@
    "badgeColor": "#5E8C31",
    "sub": "c. 630",
    "subSize": 7,
-   "pos": "W"
+   "pos": "S"
   },
   {
    "text": "Poseidonia",
@@ -236,7 +239,7 @@
    "badgeColor": "#5E8C31",
    "sub": "from Sybaris, c. 600",
    "subSize": 7,
-   "pos": "E"
+   "pos": "W"
   },
   {
    "text": "Taras (Taranto)",
@@ -258,7 +261,7 @@
    "badgeColor": "#8A8178",
    "sub": "trad. 688",
    "subSize": 7,
-   "pos": "S"
+   "pos": "SE"
   },
   {
    "text": "Akragas",
@@ -269,7 +272,7 @@
    "badgeColor": "#8A8178",
    "sub": "from Gela, trad. 580",
    "subSize": 7,
-   "pos": "S"
+   "pos": "N"
   },
   {
    "text": "Lipara",

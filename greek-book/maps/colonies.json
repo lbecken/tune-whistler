@@ -22,7 +22,8 @@
   "at": "center",
   "width_mm": 24
  },
- "legend": {
+ "legend": false,
+ "xlegend": {
   "position": [
    360,
    98
@@ -98,8 +99,8 @@
  },
  "scalebar": {
   "position": [
-   300,
-   160
+   372,
+   158
   ],
   "km": 500,
   "miles": true
@@ -282,8 +283,8 @@
   },
   {
    "text": "TYRRHENIAN\nSEA",
-   "lon": 11.9,
-   "lat": 39.95,
+   "lon": 10.9,
+   "lat": 39.25,
    "kind": "sea",
    "size": 8
   },
@@ -335,8 +336,8 @@
   },
   {
    "text": "CELTS",
-   "lon": 3.4,
-   "lat": 46.55,
+   "lon": 5.9,
+   "lat": 46.35,
    "kind": "region",
    "size": 7.6,
    "spacing": 0.22,
@@ -353,8 +354,8 @@
   },
   {
    "text": "ETRUSCANS",
-   "lon": 12.25,
-   "lat": 42.95,
+   "lon": 11.55,
+   "lat": 43.15,
    "kind": "region",
    "size": 7.6,
    "spacing": 0.22,
@@ -362,8 +363,8 @@
   },
   {
    "text": "SCYTHIANS",
-   "lon": 34.6,
-   "lat": 47.15,
+   "lon": 34.2,
+   "lat": 46.75,
    "kind": "region",
    "size": 7.6,
    "spacing": 0.22,
@@ -371,8 +372,8 @@
   },
   {
    "text": "LIBYANS",
-   "lon": 20.6,
-   "lat": 31.45,
+   "lon": 24.0,
+   "lat": 31.0,
    "kind": "region",
    "size": 7.6,
    "spacing": 0.22,
@@ -380,17 +381,8 @@
   },
   {
    "text": "EGYPTIANS",
-   "lon": 31.25,
-   "lat": 30.05,
-   "kind": "region",
-   "size": 7.6,
-   "spacing": 0.22,
-   "color": "#6B5640"
-  },
-  {
-   "text": "PHOENICIANS",
-   "lon": 36.75,
-   "lat": 34.35,
+   "lon": 28.6,
+   "lat": 30.5,
    "kind": "region",
    "size": 7.6,
    "spacing": 0.22,
@@ -462,7 +454,7 @@
    "lat": 30.9,
    "kind": "city",
    "symbol": "ring",
-   "pos": "W"
+   "pos": "E"
   },
   {
    "text": "Chalcis",
@@ -564,7 +556,7 @@
    "kind": "city",
    "badge": "",
    "badgeColor": "#E07B26",
-   "pos": "W"
+   "pos": "S"
   },
   {
    "text": "Alalia",
@@ -754,9 +746,9 @@
    "pos": "S"
   },
   {
-   "text": "see detail map",
-   "lon": 13.2,
-   "lat": 36.35,
+   "text": "detail map, lower left",
+   "lon": 13.9,
+   "lat": 36.3,
    "kind": "note",
    "size": 7,
    "pos": "C"
