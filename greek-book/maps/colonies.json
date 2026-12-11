@@ -1,0 +1,765 @@
+{
+ "title": "Greek colonies and trading posts, c. 800–500 BCE",
+ "description": "Greek colonies around the Mediterranean and Black Sea, colored by mother city, with mother cities, two trading posts and the neighboring peoples. Coordinates from the Pleiades gazetteer as verified in the Chapter 14 dossier.",
+ "size": [
+  432,
+  178.4
+ ],
+ "bbox": [
+  -7.0,
+  30.35,
+  42.4,
+  47.25
+ ],
+ "projection": {
+  "type": "mercator"
+ },
+ "accent": "#B9502B",
+ "layers": {
+  "relief": true
+ },
+ "gutter": {
+  "at": "center",
+  "width_mm": 24
+ },
+ "legend": {
+  "position": [
+   360,
+   98
+  ],
+  "title": "Colonies, colored by mother city",
+  "width": 66,
+  "items": [
+   {
+    "badge": "",
+    "color": "#2F6CA3",
+    "text": "Euboeans (Chalcis, Eretria)"
+   },
+   {
+    "badge": "",
+    "color": "#B5392F",
+    "text": "Corinth"
+   },
+   {
+    "badge": "",
+    "color": "#7B4E9E",
+    "text": "Megara"
+   },
+   {
+    "badge": "",
+    "color": "#5E8C31",
+    "text": "Achaeans"
+   },
+   {
+    "badge": "",
+    "color": "#C99A1E",
+    "text": "Sparta"
+   },
+   {
+    "badge": "",
+    "color": "#E07B26",
+    "text": "Phocaea"
+   },
+   {
+    "badge": "",
+    "color": "#23887F",
+    "text": "Miletus"
+   },
+   {
+    "badge": "",
+    "color": "#C9668F",
+    "text": "Thera"
+   },
+   {
+    "badge": "",
+    "color": "#8A8178",
+    "text": "Other mother cities"
+   },
+   {
+    "symbol": "star",
+    "color": "#5A4A3C",
+    "text": "Mother city (in its colonies’ color)"
+   },
+   {
+    "symbol": "ring",
+    "text": "Trading post, not a colony"
+   },
+   {
+    "symbol": "dot",
+    "text": "Phoenician city"
+   },
+   {
+    "route": 0
+   }
+  ],
+  "size": 7,
+  "noteSize": 7,
+  "note": "Dates are BCE; c. = about. Only the main dates are shown. Coastlines are modern. Byzantium and Chalcedon, Chalcis and Eretria, are drawn slightly apart."
+ },
+ "scalebar": {
+  "position": [
+   300,
+   160
+  ],
+  "km": 500,
+  "miles": true
+ },
+ "areas": [
+  {
+   "coords": [
+    [
+     12.25,
+     36.5
+    ],
+    [
+     17.75,
+     36.5
+    ],
+    [
+     17.75,
+     41.05
+    ],
+    [
+     12.25,
+     41.05
+    ]
+   ],
+   "color": "#5A4632",
+   "opacity": 0,
+   "clipToLand": false,
+   "edge": "line",
+   "dash": "2.2 1.6",
+   "strokeWidth": 0.7
+  }
+ ],
+ "routes": [
+  {
+   "points": [
+    [
+     25.48,
+     36.36
+    ],
+    {
+     "via": [
+      24.3,
+      35.95
+     ]
+    },
+    {
+     "via": [
+      23.1,
+      35.55
+     ]
+    },
+    {
+     "via": [
+      22.4,
+      33.8
+     ]
+    },
+    [
+     21.86,
+     32.82
+    ]
+   ],
+   "color": "#C9668F",
+   "width": 0.9,
+   "style": "solid",
+   "arrows": "end",
+   "casing": true,
+   "tension": 0.5,
+   "legend": "Founding voyage (schematic)"
+  },
+  {
+   "points": [
+    [
+     26.76,
+     38.67
+    ],
+    {
+     "via": [
+      25.7,
+      38.0
+     ]
+    },
+    {
+     "via": [
+      24.4,
+      37.05
+     ]
+    },
+    {
+     "via": [
+      23.0,
+      36.15
+     ]
+    },
+    {
+     "via": [
+      20.5,
+      36.9
+     ]
+    },
+    {
+     "via": [
+      16.6,
+      37.9
+     ]
+    },
+    {
+     "via": [
+      15.55,
+      38.35
+     ]
+    },
+    {
+     "via": [
+      14.0,
+      39.6
+     ]
+    },
+    {
+     "via": [
+      10.6,
+      41.0
+     ]
+    },
+    {
+     "via": [
+      9.25,
+      41.33
+     ]
+    },
+    {
+     "via": [
+      7.3,
+      42.6
+     ]
+    },
+    [
+     5.38,
+     43.3
+    ]
+   ],
+   "color": "#E07B26",
+   "width": 0.9,
+   "style": "solid",
+   "arrows": "end",
+   "casing": true
+  }
+ ],
+ "labels": [
+  {
+   "text": "MEDITERRANEAN SEA",
+   "lon": 27.6,
+   "lat": 34.05,
+   "kind": "sea",
+   "size": 10,
+   "spacing": 0.34
+  },
+  {
+   "text": "BLACK SEA",
+   "lon": 34.1,
+   "lat": 43.25,
+   "kind": "sea",
+   "size": 11,
+   "spacing": 0.4
+  },
+  {
+   "text": "AEGEAN\nSEA",
+   "lon": 25.15,
+   "lat": 39.35,
+   "kind": "sea",
+   "size": 8.5
+  },
+  {
+   "text": "ADRIATIC SEA",
+   "lon": 14.35,
+   "lat": 43.75,
+   "kind": "sea",
+   "size": 7.6,
+   "rotate": -38
+  },
+  {
+   "text": "TYRRHENIAN\nSEA",
+   "lon": 11.9,
+   "lat": 39.95,
+   "kind": "sea",
+   "size": 8
+  },
+  {
+   "text": "IONIAN SEA",
+   "lon": 19.2,
+   "lat": 37.4,
+   "kind": "sea",
+   "size": 7.6,
+   "rotate": -62
+  },
+  {
+   "text": "ATLANTIC\nOCEAN",
+   "lon": -9.3,
+   "lat": 37.2,
+   "kind": "sea",
+   "size": 8
+  },
+  {
+   "text": "Propontis",
+   "lon": 27.85,
+   "lat": 40.68,
+   "kind": "sea",
+   "size": 7,
+   "upper": false,
+   "spacing": 0.06
+  },
+  {
+   "text": "Pillars of\nHeracles",
+   "lon": -5.6,
+   "lat": 35.95,
+   "kind": "note",
+   "size": 7.6,
+   "italic": true,
+   "font": "serif",
+   "color": "#1D5C85",
+   "pos": "SW",
+   "symbol": "none",
+   "gap": 3
+  },
+  {
+   "text": "IBERIA",
+   "lon": -3.6,
+   "lat": 39.9,
+   "kind": "region",
+   "size": 8.2,
+   "spacing": 0.3,
+   "color": "#6B5640"
+  },
+  {
+   "text": "CELTS",
+   "lon": 3.4,
+   "lat": 46.55,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "LIGURIANS",
+   "lon": 8.6,
+   "lat": 44.35,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "ETRUSCANS",
+   "lon": 12.25,
+   "lat": 42.95,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "SCYTHIANS",
+   "lon": 34.6,
+   "lat": 47.15,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "LIBYANS",
+   "lon": 20.6,
+   "lat": 31.45,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "EGYPTIANS",
+   "lon": 31.25,
+   "lat": 30.05,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "PHOENICIANS",
+   "lon": 36.75,
+   "lat": 34.35,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "LYDIANS",
+   "lon": 29.9,
+   "lat": 38.75,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640",
+   "sub": "ruled by Persia\nfrom c. 546 BCE",
+   "subSize": 7
+  },
+  {
+   "text": "ACHAEA",
+   "lon": 21.65,
+   "lat": 38.05,
+   "kind": "region",
+   "size": 7,
+   "spacing": 0.12,
+   "color": "#5E8C31"
+  },
+  {
+   "text": "Carthage",
+   "sub": "Phoenician",
+   "subSize": 7,
+   "lon": 10.32,
+   "lat": 36.85,
+   "kind": "city",
+   "symbol": "dot",
+   "pos": "S"
+  },
+  {
+   "text": "Tyre",
+   "sub": "Phoenician",
+   "subSize": 7,
+   "lon": 35.2,
+   "lat": 33.27,
+   "kind": "city",
+   "symbol": "dot",
+   "pos": "E"
+  },
+  {
+   "text": "Delphi",
+   "lon": 22.5,
+   "lat": 38.48,
+   "kind": "site",
+   "pos": "NW",
+   "size": 7.2
+  },
+  {
+   "text": "Al Mina",
+   "sub": "trading post\nby c. 800",
+   "subSize": 7,
+   "lon": 35.97,
+   "lat": 36.06,
+   "kind": "city",
+   "symbol": "ring",
+   "pos": "E"
+  },
+  {
+   "text": "Naucratis",
+   "sub": "trading post\nby the late 600s",
+   "subSize": 7,
+   "lon": 30.59,
+   "lat": 30.9,
+   "kind": "city",
+   "symbol": "ring",
+   "pos": "W"
+  },
+  {
+   "text": "Chalcis",
+   "lon": 23.62,
+   "lat": 38.46,
+   "kind": "capital",
+   "symbolColor": "#2F6CA3",
+   "size": 8,
+   "priority": 12,
+   "pos": "N"
+  },
+  {
+   "text": "Eretria",
+   "lon": 23.79,
+   "lat": 38.4,
+   "kind": "capital",
+   "symbolColor": "#2F6CA3",
+   "size": 8,
+   "priority": 12,
+   "pos": "E",
+   "symbolDx": 0.6,
+   "symbolDy": 0.25
+  },
+  {
+   "text": "Corinth",
+   "lon": 22.88,
+   "lat": 37.91,
+   "kind": "capital",
+   "symbolColor": "#B5392F",
+   "size": 8,
+   "priority": 12,
+   "pos": "SW"
+  },
+  {
+   "text": "Megara",
+   "lon": 23.34,
+   "lat": 37.99,
+   "kind": "capital",
+   "symbolColor": "#7B4E9E",
+   "size": 8,
+   "priority": 12,
+   "pos": "SE"
+  },
+  {
+   "text": "Sparta",
+   "lon": 22.42,
+   "lat": 37.08,
+   "kind": "capital",
+   "symbolColor": "#C99A1E",
+   "size": 8,
+   "priority": 12,
+   "pos": "W"
+  },
+  {
+   "text": "Phocaea",
+   "lon": 26.76,
+   "lat": 38.67,
+   "kind": "capital",
+   "symbolColor": "#E07B26",
+   "size": 8,
+   "priority": 12,
+   "pos": "E"
+  },
+  {
+   "text": "Miletus",
+   "lon": 27.28,
+   "lat": 37.53,
+   "kind": "capital",
+   "symbolColor": "#23887F",
+   "size": 8,
+   "priority": 12,
+   "pos": "E"
+  },
+  {
+   "text": "Thera",
+   "lon": 25.48,
+   "lat": 36.36,
+   "kind": "capital",
+   "symbolColor": "#C9668F",
+   "size": 8,
+   "priority": 12,
+   "pos": "E"
+  },
+  {
+   "text": "Massalia (Marseille)",
+   "lon": 5.38,
+   "lat": 43.3,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#E07B26",
+   "sub": "c. 600",
+   "subSize": 7,
+   "pos": "N"
+  },
+  {
+   "text": "Emporion",
+   "lon": 3.11,
+   "lat": 42.13,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#E07B26",
+   "pos": "W"
+  },
+  {
+   "text": "Alalia",
+   "lon": 9.51,
+   "lat": 42.1,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#E07B26",
+   "sub": "c. 560",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Corcyra",
+   "lon": 19.91,
+   "lat": 39.61,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#B5392F",
+   "sub": "c. 730–700",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Epidamnus",
+   "lon": 19.45,
+   "lat": 41.32,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#B5392F",
+   "pos": "E"
+  },
+  {
+   "text": "Apollonia",
+   "lon": 19.47,
+   "lat": 40.72,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#B5392F",
+   "pos": "E"
+  },
+  {
+   "text": "Potidaea",
+   "lon": 23.33,
+   "lat": 40.19,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#B5392F",
+   "pos": "W"
+  },
+  {
+   "text": "Thasos",
+   "lon": 24.72,
+   "lat": 40.78,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#8A8178",
+   "pos": "SW"
+  },
+  {
+   "text": "Abdera",
+   "lon": 24.97,
+   "lat": 40.93,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#8A8178",
+   "pos": "NE"
+  },
+  {
+   "text": "Cyzicus",
+   "lon": 27.88,
+   "lat": 40.39,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "pos": "S"
+  },
+  {
+   "text": "Byzantium (Istanbul)",
+   "lon": 28.97,
+   "lat": 41.01,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#7B4E9E",
+   "sub": "c. 660",
+   "subSize": 7,
+   "pos": "NW",
+   "symbolDx": -0.6,
+   "symbolDy": -0.4
+  },
+  {
+   "text": "Chalcedon",
+   "lon": 29.02,
+   "lat": 41.0,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#7B4E9E",
+   "pos": "E",
+   "symbolDx": 0.7,
+   "symbolDy": 0.5
+  },
+  {
+   "text": "Apollonia Pontica",
+   "lon": 27.69,
+   "lat": 42.42,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "pos": "W"
+  },
+  {
+   "text": "Istros (Histria)",
+   "lon": 28.78,
+   "lat": 44.55,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "pos": "W"
+  },
+  {
+   "text": "Berezan",
+   "lon": 31.41,
+   "lat": 46.59,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "pos": "SW"
+  },
+  {
+   "text": "Olbia",
+   "lon": 31.91,
+   "lat": 46.69,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "sub": "c. 600–575",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Pantikapaion",
+   "lon": 36.47,
+   "lat": 45.35,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "pos": "E"
+  },
+  {
+   "text": "Sinope",
+   "lon": 35.14,
+   "lat": 42.03,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "sub": "late 600s",
+   "subSize": 7,
+   "pos": "S"
+  },
+  {
+   "text": "Trapezus",
+   "lon": 39.72,
+   "lat": 41.0,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "pos": "S"
+  },
+  {
+   "text": "Phasis (approx.)",
+   "lon": 41.69,
+   "lat": 42.14,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#23887F",
+   "pos": "N"
+  },
+  {
+   "text": "Cyrene",
+   "lon": 21.86,
+   "lat": 32.82,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#C9668F",
+   "sub": "c. 631",
+   "subSize": 7,
+   "pos": "S"
+  },
+  {
+   "text": "see detail map",
+   "lon": 13.2,
+   "lat": 36.35,
+   "kind": "note",
+   "size": 7,
+   "pos": "C"
+  }
+ ]
+}

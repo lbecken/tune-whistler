@@ -1,0 +1,274 @@
+<section class="spread p3c19s2" data-part="3" data-chapter="19" data-title="The First Scientists" data-from="-570" data-to="-450" data-dates="Pythagoras to Zeno and Empedocles, c. 570–450 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 19, spread 2 */
+    .p3c19s2 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p3c19s2 .xref::before { content: "\2192\2009"; }
+
+    /* thinker cards */
+    .p3c19s2 .card { --img-h: 62mm; }
+    .p3c19s2 .card > img, .p3c19s2 .card > .p3c19s2-strings { flex: 0 0 var(--img-h); height: var(--img-h); min-height: 0; }
+    .p3c19s2 .card .card-body { display: flex; flex-direction: column; gap: 1.3mm; padding: 2.4mm 3.2mm 2.8mm; font: 400 8pt/10.8pt var(--f-sans); }
+    .p3c19s2 .card .card-body p { margin: 0; }
+    .p3c19s2 .card h4 { margin-bottom: 0; }
+    .p3c19s2 .card .role { margin-bottom: 0; }
+    .p3c19s2 .card .q { font: italic 400 9pt/11.6pt var(--f-serif); color: var(--ink); border-left: .7mm solid var(--accent); padding-left: 2.2mm; }
+    .p3c19s2 .card .q .src { font: normal 400 7pt/9pt var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+    .p3c19s2 .card .pic { margin-top: auto !important; font-size: 7pt; line-height: 9pt; color: var(--ink-soft); border-top: .25mm solid var(--rule); padding-top: 1.2mm; }
+    .p3c19s2 .card .pic b { color: var(--ink); }
+    .p3c19s2 .p3c19s2-strings { background: var(--paper); border: .25mm solid var(--rule); box-sizing: border-box; }
+    .p3c19s2 .p3c19s2-strings svg { display: block; width: 100%; height: 100%; }
+
+    /* SVG type (sizes in mm: the drawings are set 1:1) */
+    .p3c19s2 .p3c19s2-g text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p3c19s2 .p3c19s2-g .lb { font-size: 2.8px; }
+    .p3c19s2 .p3c19s2-g .lbb { font-size: 2.8px; font-weight: 700; }
+    .p3c19s2 .p3c19s2-g .sm { font-size: 2.6px; fill: #5A5048; }
+    .p3c19s2 .p3c19s2-g .cap { font-size: 2.6px; font-weight: 700; letter-spacing: .14em; fill: #B9502B; }
+    .p3c19s2 .p3c19s2-g .rt { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 5.4px; fill: #B9502B; }
+    .p3c19s2 .p3c19s2-g .eq { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: 5.6px; fill: #1E1A17; }
+    .p3c19s2 .p3c19s2-g .eqa { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 5.6px; fill: #B9502B; }
+    .p3c19s2 .p3c19s2-g .str { stroke: #5A5048; stroke-width: .3; }
+    .p3c19s2 .p3c19s2-g .vib { stroke: #B9502B; stroke-width: 1.1; stroke-linecap: round; }
+    .p3c19s2 .p3c19s2-g .trk { stroke: #1E1A17; stroke-width: .45; fill: none; }
+    .p3c19s2 .p3c19s2-g .arc { stroke: #B9502B; stroke-width: .5; fill: none; }
+    .p3c19s2 .p3c19s2-g .thin { stroke: #5A5048; stroke-width: .25; fill: none; }
+    .p3c19s2 .p3c19s2-g .dash { stroke: #5A5048; stroke-width: .25; fill: none; stroke-dasharray: .9 .7; }
+
+    /* Mythbuster with the tablet */
+    .p3c19s2 .box.myth { gap: 2mm; }
+    .p3c19s2 .p3c19s2-mg { flex: 1 1 auto; min-height: 0; display: grid; grid-template-columns: 50mm 1fr; column-gap: 5mm; }
+    .p3c19s2 .p3c19s2-mg figure { margin: 0; display: flex; flex-direction: column; gap: 1.6mm; min-height: 0; }
+    .p3c19s2 .p3c19s2-mg figure img { flex: 1 1 auto; min-height: 0; width: 100%; object-fit: cover; object-position: 50% 50%; background: #111; }
+    .p3c19s2 .p3c19s2-mg figcaption { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    .p3c19s2 .p3c19s2-mg figcaption b { color: var(--ink); }
+    .p3c19s2 .p3c19s2-mg .tx { display: flex; flex-direction: column; gap: 2.4mm; }
+    .p3c19s2 .box.myth .claim { font-size: 11pt; line-height: 14pt; }
+    .p3c19s2 .box.myth .claim::before, .p3c19s2 .box.myth .truth::before { top: .9mm; }
+
+    /* legend check */
+    .p3c19s2 .p3c19s2-lc { display: flex; flex-direction: column; border-top: .6mm solid var(--accent); padding-top: 2.4mm; }
+    .p3c19s2 .p3c19s2-lc h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 2mm; }
+    .p3c19s2 .p3c19s2-lc .it { flex: 1 1 0; display: flex; flex-direction: column; gap: .9mm; border-top: .25mm solid var(--rule); padding: 1.8mm 0 0; }
+    .p3c19s2 .p3c19s2-lc .it:first-of-type { border-top: 0; padding-top: 0; }
+    .p3c19s2 .p3c19s2-lc .cl { font: italic 400 9pt/11.4pt var(--f-serif); color: var(--ink); }
+    .p3c19s2 .p3c19s2-lc .vd { font: 400 7.8pt/10.2pt var(--f-sans); color: var(--ink); margin: 0; }
+    .p3c19s2 .p3c19s2-lc .tag { display: inline-block; font: 800 7pt/1 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--paper); background: var(--terracotta); padding: .7mm 1.3mm .6mm; margin-right: 1.2mm; vertical-align: .2mm; }
+
+    /* what survives + what next */
+    .p3c19s2 .p3c19s2-ws { border-top: .6mm solid var(--accent); padding-top: 2.4mm; display: flex; flex-direction: column; gap: 2mm; }
+    .p3c19s2 .p3c19s2-ws h3, .p3c19s2 .p3c19s2-nx h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
+    .p3c19s2 .p3c19s2-ws .row { display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 0; }
+    .p3c19s2 .p3c19s2-ws .f { padding: 0 2.6mm; border-left: .25mm solid var(--rule); display: flex; flex-direction: column; gap: 1mm; }
+    .p3c19s2 .p3c19s2-ws .f:first-child { padding-left: 0; border-left: 0; }
+    .p3c19s2 .p3c19s2-ws .n { font: 700 21pt/.9 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; white-space: nowrap; }
+    .p3c19s2 .p3c19s2-ws .n small { font-size: .5em; font-weight: 600; }
+    .p3c19s2 .p3c19s2-ws .l { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); }
+    .p3c19s2 .p3c19s2-ws .l b { color: var(--ink); }
+    .p3c19s2 .p3c19s2-ws .bar { height: 1.6mm; background: color-mix(in srgb, var(--accent) 22%, transparent); margin-top: auto; }
+    .p3c19s2 .p3c19s2-ws .bar i { display: block; height: 100%; width: 20%; background: var(--accent); }
+    .p3c19s2 .p3c19s2-nx { border-top: .6mm solid var(--accent); padding-top: 2.4mm; display: flex; flex-direction: column; gap: 1.6mm; font: 400 7.8pt/10.4pt var(--f-sans); }
+    .p3c19s2 .p3c19s2-nx p { margin: 0; }
+    .p3c19s2 .p3c19s2-nx b { color: var(--ink); }
+
+    /* Achilles diagram */
+    .p3c19s2 .p3c19s2-ach { margin: 0; display: flex; flex-direction: column; gap: 1.6mm; border-top: .6mm solid var(--accent); padding-top: 2.4mm; }
+    .p3c19s2 .p3c19s2-ach .subhead { margin: 0; }
+    .p3c19s2 .p3c19s2-ach svg { display: block; width: 100%; height: auto; }
+    .p3c19s2 .p3c19s2-ach figcaption { font: 400 7.8pt/10.4pt var(--f-sans); color: var(--ink-soft); }
+    .p3c19s2 .p3c19s2-ach figcaption b { color: var(--ink); }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c8e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 19 · The First Scientists</div>
+    <h1>Numbers, Rivers<br>and Paradoxes</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c9 / c12e; grid-row: r1 / r2e; align-self: end">After Miletus the argument spread west and grew stranger: <b>everything is fire and change; change is impossible; so is motion.</b></p>
+
+  <div class="gallery" style="grid-column: c1 / c12e; grid-row: r3 / r8e; --cols: 3">
+    <article class="card">
+      <img data-img="c19s2-fossil-fish-bolca" style="--pos: 50% 40%" alt="A fossil fish, its fins and spine clearly printed in pale limestone">
+      <div class="card-body">
+        <h4>Xenophanes</h4>
+        <div class="role">Colophon · c. 570–475 BCE</div>
+        <p>Writing into his 90s, he mocked gods made in our image:</p>
+        <p class="q">“The Ethiopians make their gods black and snub-nosed; the Thracians say theirs have blue eyes and red hair.” <span class="src">tr. Burnet</span></p>
+        <p>Hippolytus (about 230 CE) says he took shells inland and fish imprints in Syracuse’s quarries as signs of an ancient sea.</p>
+        <p class="pic"><b>Fossil fish:</b> the kind of imprint he meant.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="p3c19s2-strings">
+        <svg class="p3c19s2-g" viewBox="0 0 60.67 62" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Four strings of the same tension: the whole string; half its length sounds an octave higher (2:1); two-thirds sounds a fifth (3:2); three-quarters sounds a fourth (4:3).">
+          <text class="cap" x="5" y="7">KNOWN TO EARLY PYTHAGOREANS</text>
+          <!-- row 1: whole -->
+          <text class="lb" x="5" y="17">Whole string</text>
+          <line class="str" x1="5" y1="20" x2="45" y2="20"/><line class="vib" x1="5" y1="20" x2="45" y2="20"/>
+          <path d="M4.6 18.4 V21.6 M45.4 18.4 V21.6" class="str"/>
+          <text class="rt" x="56" y="21.8" text-anchor="end">1</text>
+          <!-- row 2: half -->
+          <text class="lb" x="5" y="28.5"><tspan font-weight="700">Octave:</tspan> half the length</text>
+          <line class="str" x1="5" y1="31.5" x2="45" y2="31.5"/><line class="vib" x1="5" y1="31.5" x2="25" y2="31.5"/>
+          <path d="M4.6 29.9 V33.1 M45.4 29.9 V33.1" class="str"/><path d="M25 31.5 l-1.3 2.2 h2.6 Z" fill="#1E1A17"/>
+          <text class="rt" x="56" y="33.3" text-anchor="end">2:1</text>
+          <!-- row 3: two-thirds -->
+          <text class="lb" x="5" y="40"><tspan font-weight="700">Fifth:</tspan> two-thirds</text>
+          <line class="str" x1="5" y1="43" x2="45" y2="43"/><line class="vib" x1="5" y1="43" x2="31.67" y2="43"/>
+          <path d="M4.6 41.4 V44.6 M45.4 41.4 V44.6" class="str"/><path d="M31.67 43 l-1.3 2.2 h2.6 Z" fill="#1E1A17"/>
+          <text class="rt" x="56" y="44.8" text-anchor="end">3:2</text>
+          <!-- row 4: three-quarters -->
+          <text class="lb" x="5" y="51.5"><tspan font-weight="700">Fourth:</tspan> three-quarters</text>
+          <line class="str" x1="5" y1="54.5" x2="45" y2="54.5"/><line class="vib" x1="5" y1="54.5" x2="35" y2="54.5"/>
+          <path d="M4.6 52.9 V56.1 M45.4 52.9 V56.1" class="str"/><path d="M35 54.5 l-1.3 2.2 h2.6 Z" fill="#1E1A17"/>
+          <text class="rt" x="56" y="56.3" text-anchor="end">4:3</text>
+        </svg>
+      </div>
+      <div class="card-body">
+        <h4>Pythagoras</h4>
+        <div class="role">Samos → Croton · c. 570–490 BCE</div>
+        <p>He wrote nothing. He was famous in his day for teaching that souls are reborn, for rules and a strict community: not mathematics. Xenophanes joked that he heard a beaten puppy and cried:</p>
+        <p class="q">“Stop! … it is the soul of a friend that I recognised when I heard its voice.” <span class="src">tr. Burnet</span></p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c19s2-raphael-heraclitus" style="--pos: 50% 18%" alt="A painted bearded man in boots, leaning on a block of marble and writing, lost in thought">
+      <div class="card-body">
+        <h4>Heraclitus</h4>
+        <div class="role">Ephesus · active c. 500 BCE</div>
+        <p>Over a hundred riddling sayings survive. His one genuine river saying:</p>
+        <p class="q">“On those who step into the same rivers, other and other waters flow.” <span class="src">our translation</span></p>
+        <p>The rivers stay the same; the water changes. He called war “the father of all” and the world “an ever-living Fire” (tr. Burnet).</p>
+        <p class="pic"><b>Raphael’s Heraclitus,</b> about 1510, has Michelangelo’s face.</p>
+      </div>
+    </article>
+  </div>
+
+  <aside class="box myth" style="grid-column: c1 / c8e; grid-row: r9 / r12e">
+    <div class="p3c19s2-mg">
+      <figure>
+        <img data-img="c19s2-ybc7289" alt="A round clay tablet with a square and its two diagonals scratched into it, and wedge-shaped numbers along one diagonal">
+        <figcaption><b>YBC 7289,</b> a school tablet, about 1800 BCE. Yale University.</figcaption>
+      </figure>
+      <div class="tx">
+        <p class="claim">Pythagoras discovered Pythagoras’ theorem.</p>
+        <p class="truth">Babylonian scribes knew the rule over a thousand years earlier. This tablet gives √2 as 1.41421296 (true: 1.41421356): correct to about six decimal places. The earliest surviving proof is Euclid’s, about 300 BCE; no writer of Pythagoras’ time credits him.</p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="p3c19s2-lc" style="grid-column: c9 / c12e; grid-row: r9 / r12e">
+    <h3>Legend check</h3>
+    <div class="it">
+      <div class="cl">Pythagoras heard the ratios in a blacksmith’s hammers.</div>
+      <p class="vd"><span class="tag">Impossible</span>A hammer’s note does not depend simply on its weight.</p>
+    </div>
+    <div class="it">
+      <div class="cl">A Pythagorean was drowned for revealing √2.</div>
+      <p class="vd"><span class="tag">Modern mix-up</span>No ancient writer links Hippasus to irrational numbers by name.</p>
+    </div>
+    <div class="it">
+      <div class="cl">“You cannot step into the same river twice.”</div>
+      <p class="vd"><span class="tag">Plato’s summary</span>“Everything flows” is a slogan from 1,000 years later.</p>
+    </div>
+  </div>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <div class="p3c19s2-ws" style="grid-column: c13 / c20e; grid-row: r1 / r2e">
+    <h3>What survives</h3>
+    <div class="row">
+      <div class="f"><div class="n">0</div><div class="l"><b>Pythagoras</b> wrote nothing</div></div>
+      <div class="f"><div class="n">45</div><div class="l"><b>Xenophanes:</b> fragments</div></div>
+      <div class="f"><div class="n">100<small>+</small></div><div class="l"><b>Heraclitus:</b> sayings</div></div>
+      <div class="f"><div class="n">160</div><div class="l"><b>Parmenides:</b> lines of perhaps 800</div><div class="bar"><i></i></div></div>
+      <div class="f"><div class="n">11</div><div class="l"><b>Philolaus:</b> genuine fragments</div></div>
+    </div>
+  </div>
+
+  <div class="p3c19s2-nx" style="grid-column: c21 / c24e; grid-row: r1 / r2e">
+    <h3>Where it led</h3>
+    <p><b>Philolaus,</b> a later Pythagorean, set the earth circling a central fire; Copernicus named him a forerunner. <span class="xref" data-chapter="40">Chapter 40</span></p>
+    <p>On to Socrates, Plato and Aristotle. <span class="xref" data-chapter="34">Chapter 34</span></p>
+  </div>
+
+  <div class="gallery" style="grid-column: c13 / c24e; grid-row: r3 / r8e; --cols: 3">
+    <article class="card">
+      <img data-img="c19s2-porta-rosa-elea" style="--pos: 50% 30%" alt="A tall stone arch over a path, framing trees and hills beyond">
+      <div class="card-body">
+        <h4>Parmenides</h4>
+        <div class="role">Elea · active c. 475 BCE</div>
+        <p>His poem argued that what <i>is</i> cannot come into being, change or move.</p>
+        <p class="q">“For thou canst not know what is not.” <span class="src">tr. Burnet</span></p>
+        <p>He also explained that the moon shines with light reflected from the sun.</p>
+        <p class="pic"><b>Porta Rosa,</b> Elea, built in the 300s BCE.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c19s2-zeno-escorial" style="--pos: 60% 50%" alt="A painted bald old man in an orange robe points to two doorways">
+      <div class="card-body">
+        <h4>Zeno</h4>
+        <div class="role">Elea · active c. 450 BCE</div>
+        <p>Parmenides’ follower defended him with paradoxes. Aristotle reports four arguments against motion.</p>
+        <p>In one, a flying arrow always fills a space its own size, so it is always at rest.</p>
+        <p class="pic"><b>Zeno at the doors</b> of Truth and Falsehood: fresco, 1588–95.</p>
+      </div>
+    </article>
+    <article class="card">
+      <img data-img="c19s2-empedocles-1580" style="--pos: 50% 30%" alt="Engraving of a bearded man in a soft cap, seen in profile">
+      <div class="card-body">
+        <h4>Empedocles</h4>
+        <div class="role">Akragas, Sicily · 400s BCE</div>
+        <p>Everything is made of four “roots”: fire, air, water and earth, mixed by Love and separated by Strife.</p>
+        <p>In 1992 pieces of his lost poem were recognized on a papyrus from Roman Egypt at Strasbourg; over seventy lines appeared in 1999.</p>
+        <p>His leap into Etna is a later legend.</p>
+        <p class="pic"><b>An imagined Empedocles,</b> engraving, 1580.</p>
+      </div>
+    </article>
+  </div>
+
+  <figure class="p3c19s2-ach" style="grid-column: c13 / c24e; grid-row: r9 / r12e">
+    <h3 class="subhead">Zeno’s Achilles and the tortoise</h3>
+    <svg class="p3c19s2-g" viewBox="0 0 190 52" role="img" aria-label="Diagram: the tortoise starts half a stade ahead and Achilles runs ten times as fast. Stage 1: Achilles runs half a stade while the tortoise crawls one-twentieth. Zoomed in, stage 2 is one-twentieth of a stade, stage 3 one two-hundredth, and so on forever. The stages add up to 5/9 of a stade, where Achilles catches the tortoise.">
+      <!-- main track: x = 8 + 190 * distance (stades) -->
+      <line class="trk" x1="4" y1="31" x2="121" y2="31"/>
+      <path class="thin" d="M8 29.6 V32.4 M103 29.6 V32.4 M113.56 29.6 V32.4"/>
+      <!-- stage 1 arc -->
+      <path class="arc" d="M8 29.5 Q55.5 -1 103 29.5"/>
+      <path d="M103 29.5 l-2.2 -1.5 l.5 2.4 Z" fill="#B9502B"/>
+      <text class="lbb" x="55.5" y="9.5" text-anchor="middle" style="fill:#B9502B">Stage 1: Achilles runs ½ stade</text>
+      <text class="sm" x="55.5" y="13" text-anchor="middle">meanwhile the tortoise crawls on 1/20</text>
+      <!-- runners -->
+      <circle cx="8" cy="31" r="1.7" fill="#B9502B"/>
+      <g transform="translate(103 31)" fill="#5A5048"><ellipse cx="0" cy="-1.1" rx="2.4" ry="1.4"/><circle cx="2.8" cy="-.7" r=".75"/><path d="M-1.6 -.2 v1 M1.4 -.2 v1" stroke="#5A5048" stroke-width=".5"/></g>
+      <text class="lb" x="8" y="37" >Achilles starts here,</text>
+      <text class="sm" x="8" y="40.4">running ten times as fast</text>
+      <text class="lb" x="100" y="37" text-anchor="end">The tortoise starts ½ stade ahead</text>
+      <!-- zoom bracket -->
+      <rect class="dash" x="100.5" y="25" width="15.5" height="9"/>
+      <path class="thin" d="M116 25 L128 4 M116 34 L128 44"/>
+      <!-- zoom box: x = 132 + 900 * (distance - 0.5) -->
+      <rect x="128" y="4" width="60" height="40" fill="#F5EFE2" stroke="#5A5048" stroke-width=".3"/>
+      <text class="cap" x="131" y="9">ZOOMED IN</text>
+      <line class="trk" x1="130" y1="31" x2="186" y2="31"/>
+      <path class="thin" d="M132 29.6 V32.4 M177 29.6 V32.4"/>
+      <path class="arc" d="M132 29.5 Q154.5 6 177 29.5"/>
+      <path d="M177 29.5 l-2.2 -1.4 l.5 2.4 Z" fill="#B9502B"/>
+      <text class="lbb" x="154.5" y="16" text-anchor="middle" style="fill:#B9502B">Stage 2: 1/20</text>
+      <path class="arc" d="M177 29.5 Q179.25 25 181.5 29.5"/>
+      <path class="thin" d="M179.25 26.6 V15.5"/>
+      <text class="lbb" x="179.25" y="13.8" text-anchor="middle" style="fill:#B9502B">3: 1/200</text>
+      <line x1="182" y1="26" x2="182" y2="34.5" stroke="#1E1A17" stroke-width=".45"/>
+      <circle cx="132" cy="31" r="1.4" fill="#B9502B" opacity=".55"/>
+      <g transform="translate(177 31) scale(.8)" fill="#5A5048" opacity=".55"><ellipse cx="0" cy="-1.1" rx="2.4" ry="1.4"/><circle cx="2.8" cy="-.7" r=".75"/></g>
+      <text class="sm" x="131" y="37.5">½ stade</text>
+      <text class="lb" x="186" y="37.5" text-anchor="end">4, 5, 6 … forever</text>
+      <text class="lbb" x="186" y="41" text-anchor="end">caught at 5/9 stade</text>
+      <!-- the sum -->
+      <text class="eq" x="8" y="50">½ + 1/20 + 1/200 + 1/2000 + …  =  0.5555…  = <tspan class="eqa">5/9 of a stade</tspan></text>
+      <text class="sm" x="128" y="49.6">about 100 meters: infinitely many stages,</text>
+      <text class="sm" x="128" y="52">but a finite distance</text>
+    </svg>
+    <figcaption><b>Aristotle’s version has no tortoise:</b> it appears in surviving texts only in Simplicius, about a thousand years later. Mathematicians gave an exact answer to such sums only in the 1800s.</figcaption>
+  </figure>
+
+</section>

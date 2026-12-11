@@ -1,0 +1,284 @@
+{
+ "title": "Greek colonies in southern Italy and Sicily",
+ "description": "Detail of southern Italy and Sicily, colonies colored by mother city, with Thucydides' traditional dates.",
+ "size": [
+  93,
+  101
+ ],
+ "bbox": [
+  12.3,
+  36.55,
+  17.7,
+  41.0
+ ],
+ "projection": {
+  "type": "conicConformal",
+  "parallels": [
+   37.3,
+   40.3
+  ]
+ },
+ "accent": "#B9502B",
+ "layers": {
+  "relief": true
+ },
+ "legend": false,
+ "scalebar": {
+  "position": "bottom-left",
+  "km": 50,
+  "miles": true
+ },
+ "labels": [
+  {
+   "text": "TYRRHENIAN SEA",
+   "lon": 13.6,
+   "lat": 39.55,
+   "kind": "sea",
+   "size": 8.5
+  },
+  {
+   "text": "IONIAN SEA",
+   "lon": 16.85,
+   "lat": 37.55,
+   "kind": "sea",
+   "size": 8.5
+  },
+  {
+   "text": "SICELS",
+   "lon": 14.55,
+   "lat": 37.62,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "SICANS",
+   "lon": 13.35,
+   "lat": 37.62,
+   "kind": "region",
+   "size": 7.6,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "ELYMIANS",
+   "lon": 12.95,
+   "lat": 38.0,
+   "kind": "region",
+   "size": 7,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "PHOENICIANS",
+   "lon": 12.55,
+   "lat": 38.25,
+   "kind": "region",
+   "size": 7,
+   "spacing": 0.22,
+   "color": "#6B5640"
+  },
+  {
+   "text": "Pithekoussai",
+   "lon": 13.88,
+   "lat": 40.76,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "sub": "by c. 750",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "text": "Cumae",
+   "lon": 14.06,
+   "lat": 40.85,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "sub": "c. 750–725",
+   "subSize": 7,
+   "pos": "NE"
+  },
+  {
+   "text": "Naxos",
+   "lon": 15.27,
+   "lat": 37.82,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "sub": "c. 734",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Katane",
+   "lon": 15.09,
+   "lat": 37.5,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "pos": "E"
+  },
+  {
+   "text": "Leontini",
+   "lon": 15.0,
+   "lat": 37.29,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "sub": "trad. 729",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "text": "Zancle",
+   "lon": 15.56,
+   "lat": 38.19,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "pos": "W"
+  },
+  {
+   "text": "Rhegion",
+   "lon": 15.64,
+   "lat": 38.11,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "pos": "E"
+  },
+  {
+   "text": "Himera",
+   "lon": 13.82,
+   "lat": 37.97,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#2F6CA3",
+   "sub": "from Zancle, trad. 648",
+   "subSize": 7,
+   "pos": "N"
+  },
+  {
+   "text": "Syracuse",
+   "lon": 15.28,
+   "lat": 37.07,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#B5392F",
+   "sub": "trad. 733",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Megara Hyblaia",
+   "lon": 15.18,
+   "lat": 37.2,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#7B4E9E",
+   "sub": "trad. 728",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Selinus",
+   "lon": 12.82,
+   "lat": 37.59,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#7B4E9E",
+   "sub": "from Megara Hyblaia,\nmid-600s",
+   "subSize": 7,
+   "pos": "S"
+  },
+  {
+   "text": "Sybaris",
+   "lon": 16.49,
+   "lat": 39.72,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#5E8C31",
+   "sub": "c. 720",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "text": "Croton",
+   "lon": 17.13,
+   "lat": 39.08,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#5E8C31",
+   "sub": "c. 709",
+   "subSize": 7,
+   "pos": "SW"
+  },
+  {
+   "text": "Metapontum",
+   "lon": 16.82,
+   "lat": 40.38,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#5E8C31",
+   "sub": "c. 630",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "text": "Poseidonia",
+   "lon": 15.01,
+   "lat": 40.42,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#5E8C31",
+   "sub": "from Sybaris, c. 600",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Taras (Taranto)",
+   "lon": 17.23,
+   "lat": 40.47,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#C99A1E",
+   "sub": "trad. 706",
+   "subSize": 7,
+   "pos": "N"
+  },
+  {
+   "text": "Gela",
+   "lon": 14.26,
+   "lat": 37.06,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#8A8178",
+   "sub": "trad. 688",
+   "subSize": 7,
+   "pos": "S"
+  },
+  {
+   "text": "Akragas",
+   "lon": 13.59,
+   "lat": 37.29,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#8A8178",
+   "sub": "from Gela, trad. 580",
+   "subSize": 7,
+   "pos": "S"
+  },
+  {
+   "text": "Lipara",
+   "lon": 14.95,
+   "lat": 38.47,
+   "kind": "city",
+   "badge": "",
+   "badgeColor": "#8A8178",
+   "pos": "N"
+  }
+ ]
+}

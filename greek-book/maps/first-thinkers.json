@@ -3,7 +3,7 @@
  "description": "The Greek world from Sicily to the coast of Ionia, with the home cities of the first scientists and philosophers: Miletus (Thales, Anaximander, Anaximenes), Colophon (Xenophanes), Ephesus (Heraclitus), Samos, Croton and Metapontum (Pythagoras), Elea (Parmenides, Zeno) and Akragas (Empedocles). Athens is shown for comparison. Coordinates from the Pleiades gazetteer as verified in the Chapter 19 dossier (Athens: Pleiades 579885, verified in the Chapter 6 dossier).",
  "size": [
   190,
-  81
+  78
  ],
  "bbox": [
   12.5,
@@ -53,7 +53,7 @@
  "scalebar": {
   "position": [
    4,
-   64
+   61
   ],
   "miles": true
  },
@@ -67,8 +67,8 @@
   {
    "text": "SICILY",
    "kind": "region",
-   "lon": 14.2,
-   "lat": 37.55
+   "lon": 14.5,
+   "lat": 37.78
   },
   {
    "text": "ITALY",
@@ -160,7 +160,7 @@
    "lat": 37.29,
    "sub": "Empedocles",
    "subSize": 7,
-   "pos": "S"
+   "pos": "E"
   },
   {
    "text": "Athens",

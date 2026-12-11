@@ -4,6 +4,8 @@ Researcher: first-pass deep research, 11 Dec 2026. Part III, "The Rise of the Po
 
 PLAN.md line: "lyric poetry (Sappho, Archilochus, Pindar), kouroi and korai, black-figure vases; how an art style grows up."
 
+**Verifier pass (11 Dec 2026):** independent fact-check; every item tagged [OK] / [FIXED] / [HEDGE] / [CUT] in place, with Verifier notes; see the Verification log at the end.
+
 **How this was checked.** Every source cited was opened in this session (section 11). Wikipedia and search-engine summaries were used only to find better sources; a claim resting on a search summary alone is marked **low** or UNVERIFIED. Blocked to automated access this session: British Museum collection pages (HTTP 403), Brill/De Gruyter (405), CHS chapter pages intermittently (503), Perseus intermittently (503), Cologne papyrus catalogue (500). Facts that could only come from those are marked.
 
 **Fragment numbering.** Sappho and Alcaeus: Lobel–Page (L-P) = Voigt (V.) for the fragments used here (the Bibliotheca Augustana text prints L-P numbers; the Cambridge Companion cites Campbell's Loeb, whose numbers match L-P/Voigt for frr. 1, 2, 16, 31, 58). Archilochus, Solon: West, *Iambi et Elegi Graeci* (2nd ed. 1989–92). Wharton's and Edmonds' old numbers differ and are given where their translations are quoted.
@@ -11,9 +13,13 @@ PLAN.md line: "lyric poetry (Sappho, Archilochus, Pindar), kouroi and korai, bla
 **Translations used (public-domain status).**
 - H. T. Wharton, *Sappho: Memoir, Text, Selected Renderings and a Literal Translation* (1st ed. 1885). Wharton died 22 August 1895 (memoir in the 1908 edition, Gutenberg #57390, line 432). **Public domain everywhere.** Wording checked in two places: the 2nd edition of 1887 (archive.org `sapphomemoirtext00sappiala`, OCR) and the 1908 edition (Gutenberg #57390, transcribed from HathiTrust page images). The 1885 first edition itself was NOT opened; the literal translations are the same in 1887 and 1908 except as noted.
 - J. M. Edmonds, *Lyra Graeca* vol. 1 (Loeb, 1922; archive.org `lyragraecabeingr01edmouoft` and `lyragraeca0001jmed`). Public domain in the USA (published 1922). Edmonds' death year (1958, per the brief) was NOT checked in a source this session; if 1958, his translations enter the public domain in life+70 countries (UK, EU) only on 1 January 2029. **Treat Edmonds as US-only public domain; for a book sold in the UK/EU, do not print Edmonds before 2029.**
+  - **Verifier [OK]:** Edmonds died 18 March 1958 (Wikidata SPARQL). US-only PD confirmed; UK/EU from 1 January 2029.
 - H. L. Havell, Longinus *On the Sublime* (Macmillan 1890; Gutenberg #17957). Havell's death date not checked: UNVERIFIED for non-US status (published 1890; very likely PD everywhere, but confirm).
+  - **Verifier [FIXED]:** Havell died 1913 (Wikidata): **PD everywhere**.
 - A. D. Godley, Herodotus (Loeb vol. 1 1920, vol. 3 "First Printed, 1922"): archive.org `in.ernet.dli.2015.30896` (vol. 1) and `herodotuswitheng03herouoft` (vol. 3). PD in the USA. Godley's death year (1925) not checked in a source this session (see section 10).
+  - **Verifier [FIXED]:** Godley died 27 June 1925 (Wikidata): **PD everywhere**.
 - H. G. Evelyn-White, *Hesiod, the Homeric Hymns and Homerica* (Loeb 1914), archive.org `hesiodhomerichym00hesi_0`. PD in the USA; Evelyn-White died 1924 (not re-checked here; Ch. 9/10 dossiers).
+  - **Verifier [FIXED]:** Evelyn-White died 9 September 1924 (Wikidata): **PD everywhere**. Also checked: Wharton 1895, Paton 21 Apr 1921, Sandys 1922, Jebb 1905, Symonds 1893, Swinburne 1909 (all PD everywhere); Oldfather 20 Aug 1954 (PD in life+70 countries since 2025); E. M. Cox 9 Apr 1942 (*Poems of Sappho*, 1925: PD in the US and in life+70 countries).
 - Where no good public-domain version exists (Archilochus, Brothers Poem, Tithonus poem, inscriptions), I give the Greek and a version marked **literal, for this book**.
 
 **Chronology followed.** Archaic period c. 700–480 BCE; Orientalizing c. 720–620 BCE; dates for sculptures and vases as given by the holding museum (Met, NAM Athens, Acropolis Museum, Louvre, Beazley Archive), with "c.".
@@ -292,7 +298,7 @@ Sources for heights and museum numbers: the University of Cambridge Museum of Cl
 ### 2B. The Egyptian connection
 
 98. [HEDGE] **Diodorus' story of the two-half statue.** Diodorus says Telecles and Theodorus, sons of Rhoecus, made the wooden (*xoanon*) statue of Pythian Apollo for the Samians; half was made by Telecles on Samos and half by Theodorus at Ephesus, and the halves fitted perfectly. This was the Egyptian method: Egyptian sculptors divide "the structure of the entire body … into twenty-one parts and one-fourth"; the statue "is quite similar to those of the Egyptians, having arms stretched stiffly down the sides and the legs separated in a stride". — Diodorus Siculus 1.98.5–9, C. H. Oldfather (Loeb 1933), LacusCurtius — high — Note: Oldfather (died 1954) — in copyright outside the USA until 2025? (He died 1954 → PD in life+70 countries from 1 Jan 2025.) Death year from memory: UNVERIFIED. A story written 500 years later; treat as legend.
-   - **Verifier [HEDGE]:** LacusCurtius not re-opened in this pass. Oldfather d. 20 Aug 1954 (Wikidata): PD in life+70 countries since 1 Jan 2025; US status of the 1933 Loeb depends on renewal (unchecked). Usable with credit; present as 'a story told by the historian Diodorus, 500 years later'.
+   - **Verifier [HEDGE]:** LacusCurtius Diodorus 1.98 (re-opened in the final pass): 'dividing the structure of the entire body into twenty-one parts and one-fourth in addition'; halves made by Telecles in Samos and Theodorus at Ephesus 'fitted so perfectly'; 'having the arms stretched stiffly down the sides and the legs separated in a stride' (1.98.9). Exact. Oldfather d. 20 Aug 1954 (Wikidata): PD in life+70 countries since 1 Jan 2025; US status of the 1933 Loeb depends on renewal (unchecked). Usable with credit; present as 'a story told by the historian Diodorus, 500 years later'.
 99. [OK] **The Egyptian grid.** Egyptian artists of the 26th Dynasty (664–525 BCE) used a "second canon" grid of 21 squares (to the eye) on a standing figure: eye at 21, mouth 20, neck/shoulder 19, nipples 16, navel 13, buttocks 11, top of knee 7, bottom of knee 6. — J. B. Carter & L. J. Steinberg, "Kouroi and Statistics", *AJA* 114 (2010) 103–128, pp. 104–106 (using Theban Tomb 223) — high — Note: diagram data: overlay grid on the New York Kouros.
    - **Verifier [OK]:** Carter & Steinberg, AJA 114 (2010) (PDF opened) p. 104: second canon in use in the 26th Dynasty (664–525 BCE); Theban Tomb 223: 'the top of the eye is at 21 units, the mouth is at 20 units, the junction of neck and shoulder is at 19 units, the nipples are at 16 units, the navel… at 13 units, the bottom of the buttocks is at 11 units, the top of the knee is at 7 units, and the bottom of the knee is at 6 units.' Exact (note: 'top of the eye').
 100. [OK] **Guralnick vs. the statisticians.** Eleanor Guralnick (1978) argued that the New York, Melos, Tenea and Ptoon 12 kouroi "closely resemble the Egyptian Second Canon in their proportions from the eyes to the top of the knees", i.e. "conscious use of the contemporary Egyptian canon without major modification". Carter & Steinberg (2010) re-tested with new statistics and found the match not significant; regional workshop styles explain the proportions better, and there may be Near Eastern (Syria-Palestine) influence. — Carter & Steinberg 2010 (as above), pp. 104–108, 124–126 — high — Note: say "Greek sculptors probably learned big-stone carving from Egypt (Greeks traded at Naukratis from the 7th century), but they did not copy Egyptian measurements exactly." Naukratis link: Ch. 13/14 pointer; Naukratis facts not opened here.
@@ -535,7 +541,7 @@ Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δ�
 ## 5. STRIKING DETAILS (for captions and boxes)
 
 - Hermes made the first lyre on the day he was born, from a tortoise and seven sheep-gut strings (h.Herm.; claim 6).
-- **[FIXED]** Archilochus boasts of throwing away his shield to save his life: "I saved myself. What do I care about that shield? Let it go: I'll get another just as good" (fr. 5, own literal from West's text; claim 20). Old: "Let the shield go; I'll buy another just as good".
+- **[FIXED]** Archilochus boasts of throwing away his shield to save his life: "I saved myself. What do I care about that shield? Let it go; I'll get another one no worse" (fr. 5, own literal from West's text; claim ~~20~~ 19). Old: "Let the shield go; I'll buy another just as good".
 - **[HEDGE]** A "nothing is unexpected" poem about the sun going dark at noon (fr. 122; claim 15). The speaker is a character (a father), per Aristotle.
 - **[FIXED]** In ~~1897~~ 1898 the editors of the first Sappho papyrus wrote that it was "not very likely that we shall find another poem of Sappho" — dozens followed (claim 53).
 - **[HEDGE]** One Sappho poem (fr. 2) survives because someone copied it on a broken pot (claim ~~44~~ 43). Rayor & Lardinois p. 8 confirm "a potsherd (fr. 2)"; but some lines are also quoted by Hermogenes and Athenaeus, and the 3rd-century-BCE date was not checked: say "Much of one poem survives only because someone copied it onto a broken piece of pottery."
@@ -555,20 +561,22 @@ Example: fr. 1.1 ποι-κι-λό-θρο-ν᾽ ἀ-θα-νάτ᾽ Ἀ-φρό-δ�
 
 | # | Text | Translator, year, locus | PD status |
 |---|---|---|---|
-| Q1 | "Some say the Muses are nine, but how carelessly! Look at the tenth, Sappho from Lesbos." | W. R. Paton, *Greek Anthology* III (Loeb 1917), AP 9.506 | Paton died 1921 (not re-checked) → PD everywhere if correct |
-| Q2 | Sappho fr. 1 (Wharton literal; "weaver of wiles") | H. T. Wharton, *Sappho* (1887 scan; 1908 Gutenberg #57390) | PD everywhere (d. 1895) |
-| Q3 | Sappho fr. 31 (Wharton literal) and Havell verse "I deem that man divinely blest…" | Wharton 1887; Havell 1890 (in Wharton) | Wharton PD; Havell death unchecked |
-| Q4 | Sappho fr. 16, "the most beautiful thing on the black earth is whatever one loves" | literal, for this book (Greek in claim 41) | own |
-| Q5 | Archilochus fr. 5 W shield poem | literal, for this book (Greek in claim 20) | own |
-| Q6 | "Go tell the Spartans, thou that passest by, / That here obedient to their words we lie." | A. D. Godley, Herodotus vol. III (Loeb 1922), 7.228 | Godley died 1925 (not re-checked) → PD everywhere if correct |
-| Q7 | "Creatures of a day… Man is but a dream of a shadow" | J. E. Sandys, Pindar (Loeb 1915), Pyth. 8.95–97 | Sandys died 1922 (not re-checked) |
-| Q8 | "Even as water is most excellent…" | Sandys 1915, Ol. 1.1 | as Q7 |
-| Q9 | "Let us drink; why wait for the lamp-lighting? the day has but a finger' breadth to go." | J. M. Edmonds, *Lyra Graeca* I (1922), Alcaeus fr. 346 V. | **US-only PD** (Edmonds d. 1958) |
-| Q10 | "Stay and mourn at the monument of dead Kroisos…" | Smarthistory wording (not PD; licence CC BY-NC-SA) — make own literal from IG I³ 1240 once Greek is checked | own needed |
-| Q11 | "Tomb of Phrasikleia. Maiden I shall be called forever…" | literal, for this book; Greek UNVERIFIED (claim 90) | own |
-| Q12 | "arms stretched stiffly down the sides and the legs separated in a stride" | C. H. Oldfather, Diodorus I (Loeb 1933), 1.98.9 | US PD (1933, renewal unchecked); Oldfather death 1954 (memory) |
-| Q13 | Herodotus 2.135: Charaxus "was bitterly attacked by Sappho in one of her poems" | Godley 1920, vol. I | as Q6 |
-| Q14 | "On this slender basis has been erected the whole tower of Sappho Schoolmistress." | H. N. Parker, *TAPA* 123 (1993), quoted in Caciagli 2020 | copyright: short quotation only |
+| Q1 | "Some say the Muses are nine, but how carelessly! Look at the tenth, Sappho from Lesbos." | W. R. Paton, *Greek Anthology* III (Loeb 1917), AP 9.506 | [FIXED] Paton d. 21 Apr 1921 (Wikidata) → PD everywhere. Wording exact (scan). Loeb vol. III scan reads "First printed 1915", not 1917. Heading "Plato": say "said to be by Plato" |
+| Q2 | Sappho fr. 1 (Wharton literal; "weaver of wiles") | H. T. Wharton, *Sappho* (1887 scan; 1908 Gutenberg #57390) | [OK] PD everywhere (Wharton d. 1895, Wikidata); wording exact (Gutenberg 1908, "weaver of wiles") |
+| Q3 | Sappho fr. 31 (Wharton literal) and Havell verse "I deem that man divinely blest…" | Wharton 1887; Havell 1890 (~~in Wharton~~ in Havell's own translation of Longinus, *On the Sublime*, ch. X) | [FIXED] Havell d. 1913 (Wikidata): PD everywhere; the verse is in Havell's Longinus, not in Wharton |
+| Q4 | Sappho fr. 16, "the most beautiful thing on the black earth is whatever one loves" | literal, for this book (Greek in claim ~~41~~ 42) | [OK] own literal; checked against the Augustana Greek. Avoid Edmonds here (he drops the horsemen) |
+| Q5 | Archilochus fr. 5 W shield poem | literal, for this book (Greek in claim ~~20~~ 19) | [FIXED] use West's line 3 (αὐτὸν δ᾽ ἐξεσάωσα· τί μοι μέλει ἀσπὶς ἐκείνη;), not Plutarch's variant. Literal (as in claim 19): "Some Saian is delighting in my shield, a blameless weapon, which I left beside a bush, not willingly; but I saved myself. What do I care about that shield? Let it go; I'll get another one no worse." (The Saians were a Thracian tribe.) |
+| Q6 | "Go tell the Spartans, thou that passest by, / That here obedient to their words we lie." | A. D. Godley, Herodotus vol. III (Loeb 1922), 7.228 | [HEDGE] Godley d. 27 Jun 1925 (Wikidata) → PD everywhere; wording exact (scan, 1922). Attribution: "traditionally credited to Simonides" (Herodotus names Simonides only for Megistias' epitaph; Cicero, *Tusc.* 1.101, credits him with this one) |
+| Q7 | "Creatures of a day… Man is but a dream of a shadow" | J. E. Sandys, Pindar (Loeb 1915), Pyth. 8.95–97 | [OK] Sandys d. 1922 (Wikidata): PD everywhere; wording exact (scan) |
+| Q8 | "Even as water is most excellent…" | Sandys 1915, Ol. 1.1 | [OK] as Q7 |
+| Q9 | "Let us drink; why wait for the lamp-lighting? the day has but a finger' breadth to go." | J. M. Edmonds, *Lyra Graeca* I (1922), Alcaeus fr. 346 V. | [HEDGE] **US-only PD**: Edmonds d. 18 Mar 1958 (Wikidata) → in copyright in the UK/EU until 1 Jan 2029. Wording exact (scan). For a UK/EU edition use an own literal |
+| Q10 | "Stay and mourn at the monument of dead Kroisos…" | ~~Smarthistory wording~~ → own literal: "Stand and mourn beside the grave-marker of dead Kroisos, whom raging Ares destroyed as he fought in the front line." Greek (CEG 27; Friedländer & Hoffleit 1948 p. 86): Στῆθι καὶ οἴκτιρον Κροίσου παρὰ σῆμα θανόντος / ὅν ποτ᾽ ἐνὶ προμάχοις ὤλεσε θοῦρος Ἄρης | [FIXED] own literal replaces the CC BY-NC-SA wording |
+| Q11 | "Tomb of Phrasikleia. Maiden I shall be called forever…" | literal, for this book; Greek now from IG I³ 1261 = CEG 24 (via Sententiae Antiquae): σε͂μα Φρασικλείας· κόρε κεκλέσομαι αἰεί, ἀντὶ γάμο παρὰ θεο͂ν τοῦτο λαχο͂σ᾽ ὄνομα. Literal: "Tomb of Phrasikleia. I shall be called maiden (kore) forever, having received this name from the gods instead of marriage." | [FIXED] Greek checked (PHI itself blocked); own literal |
+| Q12 | "arms stretched stiffly down the sides and the legs separated in a stride" | C. H. Oldfather, Diodorus I (Loeb 1933), 1.98.9 | [HEDGE] wording exact (LacusCurtius, re-opened). Oldfather d. 20 Aug 1954 (Wikidata): PD in life+70 countries since 1 Jan 2025; US status of the 1933 Loeb depends on renewal (LacusCurtius states it is PD in the US: not independently checked) |
+| Q13 | Herodotus 2.135: Charaxus "was bitterly attacked by Sappho in one of her poems" | Godley 1920, vol. I, p. 439 | [OK] wording exact (scan); Godley PD everywhere |
+| Q14 | "On this slender basis has been erected the whole tower of Sappho Schoolmistress." | H. N. Parker, *TAPA* 123 (1993), quoted in Caciagli 2020 | [OK] quoted via Caciagli 2020 post-print (Parker 1993 not opened directly); short quotation, credit Parker |
+| Q15 (added by verifier) | "Dic, hospes, Spartae nos te hic vidisse iacentes, / dum sanctis patriae legibus obsequimur" (Cicero's Latin of the Thermopylae epitaph, credited to Simonides) | Cicero, *Tusc.* 1.101 | [OK] ancient text; translation own |
+| Q16 (added by verifier) | Safe-everywhere alternative for Sappho in English verse: E. M. Cox, *The Poems of Sappho* (1925) | Cox d. 9 Apr 1942 (Wikidata) | [HEDGE] PD in the US (1925) and in life+70 countries since 2013; specific passages not re-checked: verify wording from a scan before quoting |
 
 ---
 
@@ -629,49 +637,49 @@ Licences marked **[checked]** were read this session from the Commons API (`prop
 ## 8. CONNECTIONS
 
 **EPIC / Odyssey thread:**
-- Sappho fr. 16 retells Helen leaving husband and child for Troy — lyric answering epic: Homer's war versus "whatever one loves" (claim 41).
-- Sappho fr. 44 (the wedding of Hector and Andromache, from papyrus P. Oxy. 1232 + 2076) describes the bride's arrival at Troy — the happy scene before the *Iliad*'s tragedy (content and papyrus numbers from memory: UNVERIFIED; not opened).
-- Archilochus' shield-throwing reverses the Homeric hero's shame at losing his shield (claim 20).
-- Exekias' Achilles and Ajax at the game board; Dionysus and the pirates (Homeric Hymn 7); Penthesilea; Euthymides' Hector arming (claims 110–115) — vases as epic illustrations.
-- The h.Herm. lyre story (claim 6) and the bard's lyre in the *Odyssey* (Phemius, Demodocus: Ch. 6 pointer).
+- [OK] Sappho fr. 16 retells Helen leaving husband and child for Troy — lyric answering epic: Homer's war versus "whatever one loves" (claim ~~41~~ 42).
+- Sappho fr. 44 (the wedding of Hector and Andromache, from papyrus P. Oxy. 1232 + 2076) describes the bride's arrival at Troy — the happy scene before the *Iliad*'s tragedy (content and papyrus numbers from memory: UNVERIFIED; not opened). **Verifier [HEDGE]:** Augustana (Voigt/L-P 44, opened): P. Oxy. X (1914) 1232 fr. 1 cols. 2–3 and fr. 2; the herald Idaios announces that "Hector and his companions are bringing the quick-glancing, graceful Andromache from holy Thebe… in ships over the salt sea", with gold, purple, silver cups and ivory; the city turns out to meet them. Content [OK]; P. Oxy. 2076 not seen (cite only 1232).
+- [OK] Archilochus' shield-throwing reverses the Homeric hero's shame at losing his shield (claims 19–20).
+- Exekias' Achilles and Ajax at the game board; Dionysus and the pirates (Homeric Hymn 7); Penthesilea; Euthymides' Hector arming (claims 110–115) — vases as epic illustrations. [OK] (Exekias Dionysus cup is already used on the cover: do not reuse; the Penthesilea amphora's BM page was blocked).
+- The h.Herm. lyre story (claim 6) and the bard's lyre in the *Odyssey* (Phemius, Demodocus: Ch. 6 pointer). [OK]
 
-**Meanwhile elsewhere (c. 650–480 BCE)** — not opened this session; offer to the editor as UNVERIFIED suggestions: Assyria falls (Nineveh 612 BCE — same years as Sappho's floruit 612–609); Nebuchadnezzar's Babylon; Egypt's 26th Dynasty (the canon grid, claim 99, and Greek traders at Naukratis); Buddha and Confucius in the 6th–5th centuries; Etruscans buying Athenian vases (claim 118).
+**Meanwhile elsewhere (c. 650–480 BCE)** — not opened this session; offer to the editor as UNVERIFIED suggestions: Assyria falls (Nineveh 612 BCE — same years as Sappho's floruit 612–609); Nebuchadnezzar's Babylon; Egypt's 26th Dynasty (the canon grid, claim 99, and Greek traders at Naukratis); Buddha and Confucius in the 6th–5th centuries; Etruscans buying Athenian vases (claim 118). **Verifier [HEDGE]:** not checked by me either, except: Nineveh's fall in 612 BCE matches Sappho's Suda floruit only loosely (the Suda date is itself a guess): say "around the same time". Do not print the Buddha/Confucius line without a source (dates disputed).
 
-**Cross-references in the book:** Ch. 6 (bards, alphabet; Dipylon); Ch. 7 (Euphronios krater; Troy); Ch. 13–14 (colonies, Naukratis, trade); Ch. 15 (Solon); Ch. 16 (Sparta, Alcman); Ch. 17 (games, Pindar); Ch. 15 (tyrants: Polycrates, Hipparchus; Tyrannicides); Ch. 22 (Thermopylae); Ch. 23 (Athens burned, 480: the Perserschutt); Ch. 24 (Herodotus); Ch. 27 (temples, Classical sculpture); Ch. 29 (A Day in Athens: the symposium) (all checked against PLAN.md).
+**Cross-references in the book:** Ch. 6 (bards, alphabet; Dipylon); Ch. 7 (Euphronios krater; Troy); Ch. 13–14 (colonies, Naukratis, trade); Ch. 15 (Solon); Ch. 16 (Sparta, Alcman); Ch. 17 (games, Pindar); Ch. 15 (tyrants: Polycrates, Hipparchus; Tyrannicides); Ch. 22 (Thermopylae); Ch. 23 (Athens burned, 480: the Perserschutt); Ch. 24 (Herodotus); Ch. 27 (temples, Classical sculpture); Ch. 29 (A Day in Athens: the symposium) (all checked against PLAN.md). **Verifier [HEDGE]:** PLAN.md not re-opened in this pass; Ch. 15 listed twice (Solon; tyrants): writers to confirm the chapter numbers against PLAN.md before cross-referencing. spreads/p3-c00-opener.html already names this chapter "Sappho's Lyre" [OK].
 
 ---
 
 ## 9. SENSITIVE TOPICS
 
-1. **Sappho's love for women.** Say it plainly: many of her poems express desire for women and girls; the Companion speaks of her "openly homosexual orientation"; the words "sapphic" and "lesbian" come from her name and her island. Do not hedge with "friendship" or invent a school (claims 47–51). Avoid explicit language; her poems are not explicit. The age of the girls in her circle is unknown: do not speculate.
-2. **Pederasty.** Anacreon, Alcaeus, Pindar and the symposium vases include love between adult men and adolescent boys. If mentioned at all: one factual sentence ("Greek elite custom accepted relationships between men and teenage boys, which we see very differently today"). Not in images.
-3. **Explicit material.** The Cologne Epode of Archilochus is sexually explicit (claim 22): mention only that it is a long poem about a seduction. Many symposium cups (some by the Brygos Painter, Pedieus Painter etc.) are explicit: the art editor must check every vase image; those in claim 119 are not explicit.
-4. **Nudity.** Kouroi are nude (male), korai clothed; museum-standard nudity approved.
-5. **Papyrus scandal.** State facts with sources: false provenance documents (Sampson 2020), Brill retraction (2021). Allegations against Dirk Obbink (EES statements; he denies wrongdoing; reported arrest in 2024 should be checked against current news before printing — low). Do not say the papyri are forgeries: the texts are generally thought genuine (Companion pp. 6–7). Legal risk: use "has been accused of" and "denies".
-6. **Women's missing voices.** Sappho is almost the only Archaic woman whose words survive in quantity; Nikandre and Phrasikleia "speak" only through inscriptions written for them (claims 84, 90). Make this explicit.
-7. **Looting.** Vulci tombs were dug for collectors in the 19th century; Kroisos was illegally excavated and smuggled; many papyri come from the black market (claims 91, 109, 118, 58–63).
-8. **Mental illness.** The guard who smashed the François Vase: say "a museum guard"; do not sensationalise his illness.
+1. **Sappho's love for women.** Say it plainly: many of her poems express desire for women and girls; the Companion speaks of her "openly homosexual orientation"; the words "sapphic" and "lesbian" come from her name and her island. Do not hedge with "friendship" or invent a school (claims 47–51). Avoid explicit language; her poems are not explicit. The age of the girls in her circle is unknown: do not speculate. **Verifier [OK]** with wording from claim 47: "Many of Sappho's songs speak of her love and desire for women. She also wrote wedding songs and hymns to the gods. The modern words 'lesbian' (from her island, Lesbos) and 'sapphic' (from her name) come from her fame, but the ancient Greeks did not sort people into such categories." Companion p. 2 quotation exact.
+2. **Pederasty.** Anacreon, Alcaeus, Pindar and the symposium vases include love between adult men and adolescent boys. If mentioned at all: one factual sentence ("Greek elite custom accepted relationships between men and teenage boys, which we see very differently today"). Not in images. **Verifier [OK]**.
+3. **Explicit material.** The Cologne Epode of Archilochus is sexually explicit (claim 22): mention only that it is a long poem about a seduction. Many symposium cups (some by the Brygos Painter, Pedieus Painter etc.) are explicit: the art editor must check every vase image; those in claim 119 are not explicit. **Verifier [FIXED]:** per the brief, the Cologne Epode gets no description at all beyond "a long new poem was published in 1974": delete "about a seduction". Euthymides' amphora Munich 2307 side B is a komos of nude revellers: nude but not explicit; side A (Hector arming) is the safe side.
+4. **Nudity.** Kouroi are nude (male), korai clothed; museum-standard nudity approved. **Verifier [OK]**.
+5. **Papyrus scandal.** State facts with sources: false provenance documents (Sampson 2020), Brill retraction (2021). Allegations against Dirk Obbink (EES statements; he denies wrongdoing; reported arrest in 2024 should be checked against current news before printing — low). Do not say the papyri are forgeries: the texts are generally thought genuine (Companion pp. 6–7). Legal risk: use "has been accused of" and "denies". **Verifier [FIXED]:** the brief overrides this: **the book names no living individual accused of wrongdoing**, so neither the editor's name nor "accused"/"denies" wording appears in print. The 2024 arrest report was not checked and must not be used. Print only: "the stories first told about where the papyrus came from turned out to be untrue, and where it really came from is still unknown"; "Most experts think the poem itself is genuine, but nobody knows where the papyrus came from, who owns it, or where it is now." Brill retraction (1 March 2021, Crossref) [OK]; Companion pp. 6–7 [OK].
+6. **Women's missing voices.** Sappho is almost the only Archaic woman whose words survive in quantity; Nikandre and Phrasikleia "speak" only through inscriptions written for them (claims 84, 90). Make this explicit. **Verifier [HEDGE]:** "almost the only" is fair for the Archaic period (Corinna's date is disputed; Telesilla and Praxilla survive in scraps): keep "almost".
+7. **Looting.** Vulci tombs were dug for collectors in the 19th century; Kroisos was illegally excavated and smuggled; many papyri come from the black market (claims 91, 109, 118, 58–63). **Verifier [HEDGE]:** Kroisos 'sawn for export in modern times' (Perseus/Richter) [OK]; Vulci details per Mazet unverified (blocked); claim 109 is the François Vase (found in a regular excavation by Alessandro François): do not list it as looting. "Many papyri come from the black market" is too broad: say "some recently published papyri have no secure record of where they came from".
+8. **Mental illness.** The guard who smashed the François Vase: say "a museum guard"; do not sensationalise his illness. **Verifier [OK]** (acquitted on appeal per Amadori).
 
 ---
 
 ## 10. OPEN QUESTIONS / UNVERIFIED
 
-- "About 650 lines of Sappho survive" — no opened source; find a count (e.g. Campbell Loeb intro or Companion).
-- Death years of Edmonds (1958), Godley (1925), Havell, Paton (1921), Sandys (1922), Oldfather (1954), Evelyn-White (1924): all from memory or unchecked; affect PD status outside the USA.
-- Greek texts not opened: Kroisos (IG I³ 1240), Phrasikleia (IG I³ 1261), Tithonus poem, Brothers Poem, West's line 3 of Archilochus fr. 5, Hdt. 7.228 Greek, Pindar Greek openings, Exekias "four/three" spelling.
-- Elgin lyre: BM record not opened (403); whether any real tortoise shell survives.
-- François Vase: 121 vs 131 inscriptions; date c. 570 vs thesis 560–530.
-- Warsaw hydria: "earliest image of Sappho"; date.
-- Munich 2416, 2301, 2307, 8729: details from search summaries; Munich museum pages not opened.
-- BM Penthesilea amphora: not researched.
-- Met 63.11.6: whether bilingual; the scene.
-- Kleobis and Biton vs Dioskouroi identification; second Delphi inventory number.
-- Kritios Boy head: belongs or not.
-- Aristodikos find-spot (Olympos vs near Keratea).
-- Lady of Auxerre height (0.65 vs 0.75 m).
-- Obbink legal status (check current news before printing).
-- Sappho fr. 44 papyrus numbers.
-- Scansion of fr. 1.1 (claim 67, section 3c): own analysis, check.
+- "About 650 lines of Sappho survive" — no opened source; find a count (e.g. Campbell Loeb intro or Companion). **→ RESOLVED [FIXED]:** Rayor & Lardinois 2014, p. 7.
+- Death years of Edmonds (1958), Godley (1925), Havell, Paton (1921), Sandys (1922), Oldfather (1954), Evelyn-White (1924): all from memory or unchecked; affect PD status outside the USA. **→ RESOLVED [OK]:** all confirmed via Wikidata (Edmonds 18 Mar 1958; Godley 27 Jun 1925; Havell 1913; Paton 21 Apr 1921; Sandys 1922; Oldfather 20 Aug 1954; Evelyn-White 9 Sep 1924).
+- Greek texts not opened: Kroisos (IG I³ 1240), Phrasikleia (IG I³ 1261), Tithonus poem, Brothers Poem, West's line 3 of Archilochus fr. 5, Hdt. 7.228 Greek, Pindar Greek openings, Exekias "four/three" spelling. **→ PARTLY RESOLVED:** Kroisos (CEG 27, via Friedländer & Hoffleit) and Phrasikleia (IG I³ 1261, via Sententiae Antiquae) [FIXED]; Archilochus fr. 5 line 3 (Edmonds/West) [FIXED]; Hdt. 7.228 Greek seen in Godley's facing page [OK]. Still not opened: Tithonus and Brothers Greek, Pindar Greek in a clean text, Exekias letter forms (Vatican page gives only "four" and "three": print the English).
+- Elgin lyre: BM record not opened (403); whether any real tortoise shell survives. **→ STILL OPEN** (BM 403 again).
+- François Vase: 121 vs 131 inscriptions; date c. 570 vs thesis 560–530. **→ HEDGE:** print "more than 200 figures and over 100 inscriptions", "about 570 BCE".
+- Warsaw hydria: "earliest image of Sappho"; date. **→ HEDGE:** "one of the earliest pictures labeled with Sappho's name, c. 500 BCE".
+- Munich 2416, 2301, 2307, 8729: details from search summaries; Munich museum pages not opened. **→ PARTLY:** 2416 via the Angers archive (Brygos Painter, c. 470, Akragas); 2307 via Beazley summary; museum pages still not opened.
+- BM Penthesilea amphora: not researched. **→ STILL OPEN** (BM 403).
+- Met 63.11.6: whether bilingual; the scene. **→ MOOT:** already used in the book (met-herakles-apollo-tripod-amphora); do not reuse.
+- Kleobis and Biton vs Dioskouroi identification; second Delphi inventory number. **→ HEDGE:** MCA "generally thought to represent Kleobis and Biton"; print "probably Cleobis and Biton".
+- Kritios Boy head: belongs or not. **→ HEDGE:** debated; height 1.17 m (Perseus).
+- Aristodikos find-spot (Olympos vs near Keratea). **→ STILL OPEN:** omit find-spot; date 500–490 (Perseus).
+- Lady of Auxerre height (0.65 vs 0.75 m). **→ HEDGE:** "about 65 cm" (MCA; 0.75 m is probably with the base).
+- ~~Obbink legal status (check current news before printing).~~ **→ MOOT:** the book names no living individual accused of wrongdoing.
+- Sappho fr. 44 papyrus numbers. **→ PARTLY RESOLVED:** P. Oxy. X 1232 (Augustana); 2076 not seen.
+- Scansion of fr. 1.1 (claim 67, section 3c): own analysis, check. **→ HEDGE:** pattern OK; syllable breakdown not checked against a commentary.
 
 ---
 

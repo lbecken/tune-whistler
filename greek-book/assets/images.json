@@ -3060,6 +3060,69 @@
       1285
     ]
   },
+  "c14s2-abu-simbel-facade": {
+    "file": "assets/img/c14s2-abu-simbel-facade.jpg",
+    "title": "Abu Simbel, façade of the Great Temple of Ramesses II",
+    "author": "Arian Zwegers from Brussels, Belgium",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abu_Simbel,_fa%C3%A7ade_of_the_Great_Temple_(6201194723).jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Abu_Simbel%2C_fa%C3%A7ade_of_the_Great_Temple_%286201194723%29.jpg",
+    "width": 1736,
+    "height": 1172,
+    "note": "",
+    "ref": "File:Abu Simbel, façade of the Great Temple (6201194723).jpg",
+    "credit": "Abu Simbel, façade of the Great Temple",
+    "sourceSize": [
+      1736,
+      1172
+    ]
+  },
+  "c14s2-coin-lydia-electrum": {
+    "file": "assets/img/c14s2-coin-lydia-electrum.jpg",
+    "title": "Lydian electrum trite (third-stater), lion's head, 600–530 BCE, British Museum 1866,1201.3671",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lydia_-_600-530_BC_-_elektron_trite_-_head_of_lion_-_incusum_-_London_BM_1866-1201-3671.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Lydia_-_600-530_BC_-_elektron_trite_-_head_of_lion_-_incusum_-_London_BM_1866-1201-3671.jpg",
+    "width": 749,
+    "height": 749,
+    "note": "",
+    "ref": "File:Lydia - 600-530 BC - elektron trite - head of lion - incusum - London BM 1866-1201-3671.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.23,
+      0.185,
+      0.56,
+      0.56
+    ],
+    "sourceSize": [
+      1338,
+      1338
+    ]
+  },
+  "c14s2-vix-krater": {
+    "file": "assets/img/c14s2-vix-krater.jpg",
+    "title": "The Vix krater, Greek bronze, c. 570–530 BCE, Musée du Pays Châtillonnais, Châtillon-sur-Seine",
+    "author": "Ivory",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20120817_Vix_krater.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/20120817_Vix_krater.jpg",
+    "width": 1800,
+    "height": 2400,
+    "note": "",
+    "ref": "File:20120817 Vix krater.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      1800,
+      2400
+    ]
+  },
   "c16s1-boreads-cup": {
     "file": "assets/img/c16s1-boreads-cup.jpg",
     "title": "Laconian kylix attributed to the Boreads Painter, c. 570–560 BCE, Met 50.11.7",
@@ -3252,15 +3315,15 @@
     "source": "https://commons.wikimedia.org/wiki/File:Spartan_running_girl.jpg",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Spartan_running_girl.jpg/3840px-Spartan_running_girl.jpg",
-    "width": 2074,
+    "width": 2304,
     "height": 2304,
     "note": "",
     "ref": "File:Spartan running girl.jpg",
     "credit": "Own work",
     "crop": [
-      0.22,
+      0.18,
       0,
-      0.54,
+      0.6,
       0.9
     ],
     "sourceSize": [
