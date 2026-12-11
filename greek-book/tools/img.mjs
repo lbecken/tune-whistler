@@ -334,8 +334,12 @@ async function searchCommons(query, { limit, min, all }) {
   if (!all) {
     recs = recs.filter((r) => r.licOk && /^image\/(jpeg|png|tiff|webp|gif)$/.test(r.mime) && Math.max(r.width, r.height) >= min);
   }
-  const rank = (r) => (r.assessment ? ASSESS_RANK[r.assessment.split(' ')[0]] : 9);
-  recs = recs.map((r, i) => ({ r, i })).sort((a, b) => rank(a.r) - rank(b.r) || a.i - b.i).map((x) => x.r);
+  // Featured/Quality/Valued images move up the list, but relevance still counts: a boost of
+  // a fixed number of places (FP 12, QI 8, VI 4) rather than a hard sort, so an off-topic
+  // Quality image does not outrank exact matches.
+  const BOOST = { FP: 12, QI: 8, VI: 4 };
+  const score = (r, i) => i - (r.assessment ? BOOST[r.assessment.split(' ')[0]] : 0);
+  recs = recs.map((r, i) => ({ r, s: score(r, i), i })).sort((a, b) => a.s - b.s || a.i - b.i).map((x) => x.r);
   return { results: recs.slice(0, limit), skipped: before - recs.length };
 }
 
@@ -515,7 +519,7 @@ async function makeSheet(slug, results) {
     const svg = `<svg width="${CELL}" height="${CAP}" xmlns="http://www.w3.org/2000/svg">
       <rect width="100%" height="100%" fill="#f4f1ea"/>
       <text x="6" y="19" font-family="DejaVu Sans" font-size="17" font-weight="bold" fill="#8b1a1a">${i}${esc(tag)}</text>
-      <text x="${CELL - 6}" y="19" text-anchor="end" font-family="DejaVu Sans" font-size="13" fill="#555">${esc(dims)} ${esc(clip(r.license, 18))}</text>
+      <text x="${CELL - 6}" y="19" text-anchor="end" font-family="DejaVu Sans" font-size="13" fill="#555">${esc(dims)} ${esc(clip(r.license.replace(/^Public domain/i, 'PD'), 18))}</text>
       <text x="6" y="38" font-family="DejaVu Sans" font-size="13" fill="#222">${esc(clip(r.title, 48))}</text></svg>`;
     comps.push({ input: Buffer.from(svg), left: x, top: y + CELL });
   }
@@ -553,7 +557,8 @@ async function resolveSource() {
     if (!rec) die(`Commons file not found: ${OPT.commons}`);
     // thumburl is fitted inside max×max; for smaller originals MediaWiki returns the original
     const big = Math.max(rec.width, rec.height) > max && !/svg|tiff/.test(rec.mime) ? rec.thumb : (/tiff|svg/.test(rec.mime) ? rec.thumb : rec.url);
-    return { ...rec, origin: 'commons', download: big || rec.url, fallback: rec.url };
+    const clean = (u) => u && u.replace(/\?utm_[^#]*$/, '');
+    return { ...rec, origin: 'commons', download: clean(big || rec.url), fallback: rec.url };
   }
   if (OPT.met) {
     const rec = metRecord(await metObject(OPT.met));
