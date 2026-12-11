@@ -1,0 +1,380 @@
+{
+ "title": "Heroes' home towns and journeys",
+ "description": "Home towns of Perseus (Argos), Theseus (Troezen, then Athens), Jason (Iolcus), Bellerophon (Corinth) and Atalanta (Arcadia), with schematic routes of their journeys: Perseus' chest to Seriphos, Theseus' road to Athens and voyage to Knossos, the Argo toward Colchis, Bellerophon to Lycia, Atalanta to the boar hunt at Calydon. Coordinates from Pleiades as verified in the Chapter 10 dossier. Journeys are mythical; Colchis of the Fleece is mythical geography.",
+ "size": [
+  109,
+  80
+ ],
+ "bbox": [
+  21.2,
+  35.1,
+  29.6,
+  40.6
+ ],
+ "fit": "contain",
+ "accent": "#5E2B63",
+ "layers": {
+  "relief": true
+ },
+ "legend": {
+  "position": "bottom-left",
+  "title": null,
+  "width": 34,
+  "items": [
+   {
+    "route": 0
+   },
+   {
+    "symbol": "dot",
+    "text": "Hero's home town"
+   }
+  ],
+  "note": "Routes are schematic; the journeys are myth."
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     22.72,
+     37.63
+    ],
+    {
+     "via": [
+      22.8,
+      37.48
+     ]
+    },
+    {
+     "via": [
+      22.9,
+      37.25
+     ]
+    },
+    {
+     "via": [
+      23.4,
+      37.05
+     ]
+    },
+    {
+     "via": [
+      24.0,
+      37.05
+     ]
+    },
+    [
+     24.4,
+     37.14
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.8,
+   "arrows": "end",
+   "legend": "A hero's journey",
+   "label": {
+    "text": "chest",
+    "at": 0.75,
+    "side": "below"
+   }
+  },
+  {
+   "points": [
+    [
+     23.35,
+     37.5
+    ],
+    {
+     "via": [
+      23.12,
+      37.66
+     ]
+    },
+    {
+     "via": [
+      23.02,
+      37.88
+     ]
+    },
+    {
+     "via": [
+      23.35,
+      38.02
+     ]
+    },
+    [
+     23.7,
+     37.97
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.8,
+   "arrows": "end",
+   "opacity": 0.75
+  },
+  {
+   "points": [
+    [
+     23.62,
+     37.92
+    ],
+    {
+     "via": [
+      23.8,
+      37.6
+     ]
+    },
+    {
+     "via": [
+      24.3,
+      37.0
+     ]
+    },
+    {
+     "via": [
+      24.75,
+      36.25
+     ]
+    },
+    {
+     "via": [
+      25.0,
+      35.75
+     ]
+    },
+    [
+     25.14,
+     35.42
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.8,
+   "arrows": "end"
+  },
+  {
+   "points": [
+    [
+     22.97,
+     39.37
+    ],
+    {
+     "via": [
+      22.95,
+      39.22
+     ]
+    },
+    {
+     "via": [
+      23.12,
+      39.13
+     ]
+    },
+    {
+     "via": [
+      23.45,
+      39.08
+     ]
+    },
+    {
+     "via": [
+      24.3,
+      39.5
+     ]
+    },
+    {
+     "via": [
+      25.3,
+      39.7
+     ]
+    },
+    {
+     "via": [
+      25.85,
+      39.92
+     ]
+    },
+    [
+     26.12,
+     40.02
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.8,
+   "arrows": "end",
+   "label": {
+    "text": "the Argo",
+    "at": 0.6,
+    "side": "above"
+   }
+  },
+  {
+   "points": [
+    [
+     22.95,
+     37.86
+    ],
+    {
+     "via": [
+      23.6,
+      37.55
+     ]
+    },
+    {
+     "via": [
+      25.5,
+      36.8
+     ]
+    },
+    {
+     "via": [
+      27.6,
+      36.5
+     ]
+    },
+    [
+     29.28,
+     36.34
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.8,
+   "arrows": "end"
+  },
+  {
+   "points": [
+    [
+     22.1,
+     37.55
+    ],
+    {
+     "via": [
+      21.95,
+      38.0
+     ]
+    },
+    [
+     21.58,
+     38.32
+    ]
+   ],
+   "style": "dashed",
+   "color": "accent",
+   "width": 0.8,
+   "arrows": "end"
+  }
+ ],
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 26.2,
+   "lat": 38.05
+  },
+  {
+   "text": "ARCADIA",
+   "kind": "region",
+   "lon": 22.25,
+   "lat": 37.28,
+   "size": 7
+  },
+  {
+   "text": "LYCIA",
+   "kind": "region",
+   "lon": 28.75,
+   "lat": 37.0,
+   "size": 7
+  },
+  {
+   "text": "Argos",
+   "kind": "major",
+   "lon": 22.72,
+   "lat": 37.63,
+   "pos": "W",
+   "sub": "Perseus"
+  },
+  {
+   "text": "Corinth",
+   "kind": "major",
+   "lon": 22.87,
+   "lat": 37.89,
+   "pos": "NW",
+   "sub": "Bellerophon"
+  },
+  {
+   "text": "Troezen",
+   "kind": "major",
+   "lon": 23.35,
+   "lat": 37.5,
+   "pos": "SE",
+   "sub": "Theseus"
+  },
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "E"
+  },
+  {
+   "text": "Iolcus",
+   "kind": "major",
+   "lon": 22.97,
+   "lat": 39.37,
+   "pos": "W",
+   "sub": "Jason"
+  },
+  {
+   "text": "Calydon",
+   "kind": "city",
+   "lon": 21.53,
+   "lat": 38.37,
+   "pos": "N",
+   "sub": "boar hunt"
+  },
+  {
+   "text": "Seriphos",
+   "kind": "island",
+   "lon": 24.48,
+   "lat": 37.16,
+   "pos": "E"
+  },
+  {
+   "text": "Skyros",
+   "kind": "island",
+   "lon": 24.57,
+   "lat": 38.9,
+   "pos": "E",
+   "sub": "“Theseus’ bones”"
+  },
+  {
+   "text": "Knossos",
+   "kind": "city",
+   "lon": 25.16,
+   "lat": 35.3,
+   "pos": "E",
+   "sub": "Minotaur"
+  },
+  {
+   "text": "Xanthos",
+   "kind": "city",
+   "lon": 29.32,
+   "lat": 36.36,
+   "pos": "N",
+   "sub": "Chimera"
+  },
+  {
+   "text": "to Colchis, the mythical\nland of the Fleece",
+   "kind": "note",
+   "lon": 27.55,
+   "lat": 40.25,
+   "size": 6.8
+  }
+ ],
+ "scalebar": {
+  "position": "bottom-right"
+ }
+}

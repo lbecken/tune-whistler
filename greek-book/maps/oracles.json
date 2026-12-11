@@ -1,6 +1,6 @@
 {
  "title": "Where Greeks asked the gods",
- "description": "Greece and the Aegean with the oracles of Delphi and Dodona and other great sanctuaries: Olympia, Delos, Epidauros, Eleusis, Lebadeia (Trophonius), Oropos (Amphiaraus), Didyma and Klaros. An inset shows the oasis of Siwa (Ammon) in Egypt. Coordinates from the Pleiades gazetteer as verified in the Chapter 12 dossier.",
+ "description": "Greece and the Aegean with oracles (Delphi, Dodona, Lebadeia, Oropos, Didyma, Klaros) and other great sanctuaries (Olympia, Delos, Epidauros, Eleusis). An inset shows the oasis of Siwa (Ammon) in Egypt. Coordinates from the Pleiades gazetteer as verified in the Chapter 12 dossier.",
  "size": [
   190,
   102
@@ -18,30 +18,29 @@
  },
  "cartouche": {
   "title": "Where Greeks Asked the Gods",
-  "subtitle": "Oracles and great sanctuaries",
   "position": "top-right"
  },
  "legend": {
   "position": [
-   142,
+   156,
    25
   ],
   "title": null,
-  "width": 44,
+  "width": 30,
   "items": [
    {
     "symbol": "star",
-    "text": "Oracle on this spread"
+    "text": "Oracle"
    },
    {
     "symbol": "ring",
-    "text": "Other sanctuary"
+    "text": "Sanctuary"
    }
   ]
  },
  "scalebar": {
   "position": "bottom-left",
-  "miles": true
+  "miles": false
  },
  "inset": {
   "bbox": [
@@ -67,7 +66,7 @@
     "size": 5
    },
    {
-    "text": "●",
+    "text": "★",
     "lon": 25.54,
     "lat": 29.21,
     "kind": "city",
@@ -124,7 +123,8 @@
    "lon": 22.87,
    "lat": 38.43,
    "pos": "E",
-   "sub": "Trophonius"
+   "sub": "Trophonius",
+   "symbol": "star"
   },
   {
    "text": "Oropos",
@@ -132,7 +132,8 @@
    "lon": 23.85,
    "lat": 38.29,
    "pos": "E",
-   "sub": "Amphiaraus"
+   "sub": "Amphiaraus",
+   "symbol": "star"
   },
   {
    "text": "Eleusis",
@@ -142,27 +143,18 @@
    "pos": "W"
   },
   {
-   "text": "Athens",
-   "kind": "city",
-   "lon": 23.72,
-   "lat": 37.97,
-   "pos": "SE"
-  },
-  {
    "text": "Epidauros",
    "kind": "site",
    "lon": 23.07,
    "lat": 37.6,
-   "pos": "S",
-   "sub": "Asklepios"
+   "pos": "S"
   },
   {
    "text": "Delos",
    "kind": "site",
    "lon": 25.27,
    "lat": 37.4,
-   "pos": "E",
-   "sub": "Apollo"
+   "pos": "E"
   },
   {
    "text": "Didyma",
@@ -170,14 +162,17 @@
    "lon": 27.26,
    "lat": 37.38,
    "pos": "W",
-   "sub": "Apollo"
+   "sub": "Apollo",
+   "symbol": "star"
   },
   {
    "text": "Klaros",
    "kind": "site",
    "lon": 27.19,
    "lat": 38.0,
-   "pos": "W"
+   "pos": "W",
+   "sub": "Apollo",
+   "symbol": "star"
   }
  ]
 }
