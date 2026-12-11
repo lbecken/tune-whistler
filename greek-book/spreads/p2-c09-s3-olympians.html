@@ -11,7 +11,8 @@
 
     /* cards */
     .olym .gallery { --cols: 3; }
-    .olym .card { --img-h: 47%; }
+    .olym .card { --img-h: 40mm; }
+    .olym .card > img { flex: 0 0 40mm; height: 40mm; min-height: 0; }
     .olym .card .card-body { display: flex; flex-direction: column; gap: 1.1mm; padding: 2.2mm 3mm 2.6mm; }
     .olym .card .card-body p { margin: 0; }
     .olym .card h4 { margin-bottom: 0; }
@@ -72,9 +73,8 @@
       <div class="card-body">
         <h4>Zeus <span class="gr">Ζεύς</span></h4>
         <div class="role">Sky, thunder, kingship <i>Roman Jupiter</i></div>
-        <p>King of gods and men, guardian of guests and of oaths. In the <i>Iliad</i> he weighs heroes’ fates on golden scales.</p>
+        <p>King of gods and men, guardian of guests and oaths. In the <i>Iliad</i> he weighs heroes’ fates on golden scales.</p>
         <p class="attr">thunderbolt, eagle, sceptre</p>
-        <p class="pic"><b>Berlin Painter,</b> amphora, c. 480–470 BCE. Louvre, Paris.</p>
       </div>
     </article>
     <article class="card">
@@ -82,9 +82,8 @@
       <div class="card-body">
         <h4>Hera <span class="gr">Ἥρα</span></h4>
         <div class="role">Marriage, women <i>Roman Juno</i></div>
-        <p>Queen of the gods. To help the Greeks at Troy, she borrows Aphrodite’s love-charm and lulls Zeus to sleep.</p>
+        <p>Queen of the gods. To help the Greeks at Troy, she lulls Zeus to sleep with a borrowed love-charm.</p>
         <p class="attr">crown, sceptre, veil</p>
-        <p class="pic"><b>Named “HRA”</b> on a white-ground cup, c. 470–460 BCE. Munich.</p>
       </div>
     </article>
     <article class="card">
@@ -92,9 +91,8 @@
       <div class="card-body">
         <h4>Poseidon <span class="gr">Ποσειδῶν</span></h4>
         <div class="role">Sea, earthquakes, horses <i>Roman Neptune</i></div>
-        <p>The “Earth-Shaker”. He built Troy’s walls for King Laomedon, who then cheated him of his wages.</p>
+        <p>The “Earth-Shaker”. He built Troy’s walls for a king who cheated him of his wages.</p>
         <p class="attr">trident; often horses and dolphins</p>
-        <p class="pic"><b>Oltos,</b> cup, c. 520–510 BCE. National Museum of Denmark.</p>
       </div>
     </article>
     <article class="card">
@@ -102,9 +100,8 @@
       <div class="card-body">
         <h4>Demeter <span class="gr">Δημήτηρ</span></h4>
         <div class="role">Grain and harvest <i>Roman Ceres</i></div>
-        <p>When Hades seized her daughter, Persephone, she searched with torches, then let no crops grow until Zeus gave way.</p>
+        <p>When Hades seized her daughter Persephone, she let no crops grow until Zeus gave way.</p>
         <p class="attr">ears of wheat, torch, sceptre</p>
-        <p class="pic"><b>Berlin Painter,</b> krater, c. 490 BCE. Karlsruhe.</p>
       </div>
     </article>
     <article class="card">
@@ -112,9 +109,8 @@
       <div class="card-body">
         <h4>Athena <span class="gr">Ἀθηνᾶ</span></h4>
         <div class="role">Wisdom, crafts, war <i>Roman Minerva</i></div>
-        <p>Born from Zeus’ head in full armor; protector of Athens. In the <i>Odyssey</i> she is Odysseus’ constant helper.</p>
+        <p>Born from Zeus’ head in full armor. Odysseus’ constant helper.</p>
         <p class="attr">helmet, spear, aegis with Gorgon’s head, owl</p>
-        <p class="pic"><b>Brygos Painter,</b> oil flask, c. 490–480 BCE. Met, New York.</p>
       </div>
     </article>
     <article class="card">
@@ -122,9 +118,8 @@
       <div class="card-body">
         <h4>Apollo <span class="gr">Ἀπόλλων</span></h4>
         <div class="role">Prophecy, music, healing <i>Roman Apollo</i></div>
-        <p>His oracle spoke at Delphi. In the <i>Iliad</i> his arrows bring plague to the Greek camp.</p>
+        <p>His oracle spoke at Delphi. His arrows bring plague to the Greeks at Troy.</p>
         <p class="attr">lyre, bow, laurel wreath</p>
-        <p class="pic"><b>White-ground cup,</b> c. 480–470 BCE. Delphi Museum.</p>
       </div>
     </article>
   </div>
@@ -140,8 +135,8 @@
       <div class="chip"><span class="lb">𐀇𐀺𐀝𐀰</span><em>di-wo-nu-so</em><b>Dionysus</b></div>
     </div>
     <div class="notes">
-      <p>Linear B tablets already name these gods; Hermes probably. <span class="k">Maybe:</span> Athena, if she is the “Lady of Atana”. <span class="k no">Not found:</span> Demeter, Aphrodite, Hephaestus, Hestia.</p>
-      <p>A tablet from Khania, Crete, c. 1250 BCE, sends honey to the shrine of Zeus: one amphora for Zeus, two for Dionysus.</p>
+      <p>These names appear on Linear B tablets (Hermes probably). <span class="k">Maybe:</span> Athena, if she is the “Lady of Atana”. <span class="k no">Not found:</span> Demeter, Aphrodite, Hephaestus, Hestia.</p>
+      <p>A tablet from Khania, Crete, c. 1250 BCE: honey for Zeus, and twice as much for Dionysus.</p>
     </div>
   </div>
 
@@ -149,10 +144,10 @@
   <div class="twelve" style="grid-column: c13 / c24e; grid-row: r1 / r2e">
     <div>
       <h3>Who are the Twelve?</h3>
-      <p>The Greeks spoke of “the Twelve Gods”, but who the twelve were varied from place to place.</p>
+      <p>The Greeks spoke of “the Twelve Gods”, but the list varied.</p>
     </div>
     <div>
-      <p><b>An altar for twelve.</b> Around 522 BCE the tyrant Peisistratus’ grandson dedicated an Altar of the Twelve Gods in the Athenian Agora. Athenians measured road distances from it. Most of it now lies under the Athens–Piraeus railway.</p>
+      <p><b>An altar for twelve.</b> Around 522 BCE the tyrant Peisistratus’ grandson dedicated an Altar of the Twelve Gods in the Athenian Agora. Athenians measured road distances from it. Most of it now lies under a railway.</p>
       <p class="src">L. M. Gadbery, <i>Hesperia</i> 61 (1992)</p>
     </div>
     <div>
@@ -167,9 +162,8 @@
       <div class="card-body">
         <h4>Artemis <span class="gr">Ἄρτεμις</span></h4>
         <div class="role">Hunting, wild animals <i>Roman Diana</i></div>
-        <p>Apollo’s twin, goddess of the wild and of childbirth. In the <i>Iliad</i> Hera boxes her ears with her own bow.</p>
+        <p>Apollo’s twin, also goddess of childbirth. In the <i>Iliad</i> Hera boxes her ears with her own bow.</p>
         <p class="attr">bow and quiver, short tunic, deer</p>
-        <p class="pic"><b>Oil flask,</b> c. 480–470 BCE. Munich.</p>
       </div>
     </article>
     <article class="card">
@@ -177,9 +171,8 @@
       <div class="card-body">
         <h4>Ares <span class="gr">Ἄρης</span></h4>
         <div class="role">The violence of war <i>Roman Mars</i></div>
-        <p>Wounded by a mortal, he bellows as loud as nine or ten thousand warriors. Zeus calls him the most hateful of the gods.</p>
+        <p>Wounded by a mortal, he bellows as loud as ten thousand warriors. Zeus calls him the most hateful god.</p>
         <p class="attr">helmet, spear, shield</p>
-        <p class="pic"><b>Fighting Giants,</b> jar, about 400 BCE. Athens.</p>
       </div>
     </article>
     <article class="card">
@@ -187,9 +180,8 @@
       <div class="card-body">
         <h4>Aphrodite <span class="gr">Ἀφροδίτη</span></h4>
         <div class="role">Love, desire, beauty <i>Roman Venus</i></div>
-        <p>Two births: Hesiod has her rise from sea foam; Homer makes her the daughter of Zeus and Dione.</p>
+        <p>Hesiod has her rise from sea foam; Homer makes her Zeus’ daughter.</p>
         <p class="attr">Eros (Desire) at her side; often a dove</p>
-        <p class="pic"><b>Riding a goose,</b> Pistoxenos Painter, c. 460 BCE. British Museum.</p>
       </div>
     </article>
     <article class="card">
@@ -197,9 +189,8 @@
       <div class="card-body">
         <h4>Hephaestus <span class="gr">Ἥφαιστος</span></h4>
         <div class="role">Fire, forge, metalwork <i>Roman Vulcan</i></div>
-        <p>The lame smith of the gods. He made golden handmaidens who think and speak, and tripods that roll by themselves.</p>
+        <p>The lame smith of the gods. He made thinking golden handmaidens and self-moving tripods.</p>
         <p class="attr">hammer, tongs, workman’s cap; a donkey</p>
-        <p class="pic"><b>In a winged chariot,</b> cup, c. 520–500 BCE. Florence.</p>
       </div>
     </article>
     <article class="card">
@@ -207,9 +198,8 @@
       <div class="card-body">
         <h4>Hermes <span class="gr">Ἑρμῆς</span></h4>
         <div class="role">Messenger, travelers, thieves <i>Roman Mercury</i></div>
-        <p>Born at dawn, he played a lyre he had invented by noon and stole Apollo’s cattle by evening. He guides the dead.</p>
+        <p>Born at dawn, playing his own new lyre by noon, stealing Apollo’s cattle by evening.</p>
         <p class="attr">travel hat, winged boots, herald’s staff</p>
-        <p class="pic"><b>Ambrosios Painter,</b> cup, c. 510 BCE. Munich.</p>
       </div>
     </article>
     <article class="card split">
@@ -223,22 +213,22 @@
           <div>
             <h4>Hestia <span class="gr">Ἑστία</span></h4>
             <div class="role">The hearth <i>Roman Vesta</i></div>
-            <p>Gets a share of every sacrifice. In Homer <i>histiē</i> is just the word for “hearth”.</p>
+            <p>Gets a share of every sacrifice. In Homer, just the word for “hearth”.</p>
           </div>
           <div>
             <h4>Dionysus <span class="gr">Διόνυσος</span></h4>
             <div class="role">Wine, theater <i>Roman Bacchus</i></div>
-            <p>The only Olympian with a mortal mother. Look for ivy, a two-handled cup.</p>
+            <p>Only Olympian with a mortal mother. Look for ivy, a two-handled cup.</p>
           </div>
         </div>
-        <p class="pic"><b>Left:</b> so-called Hestia, Roman marble copy. <b>Right:</b> Kleophrades Painter, c. 500–490 BCE.</p>
+        <p class="pic"><b>Left:</b> the so-called Hestia Giustiniani, a Roman marble copy.</p>
       </div>
     </article>
   </div>
 
   <aside class="box epic" style="grid-column: c13 / c18e; grid-row: r11 / r12e">
     <h3>Gods on stage</h3>
-    <p>Zeus, Poseidon, Athena and Hermes all have big parts in EPIC. Homer would know Poseidon’s grudge: Odysseus blinded his son. But in the poem the two never meet face to face. And Aeolus, keeper of the winds, is no god in Homer, just a mortal king.</p>
+    <p>Zeus, Poseidon, Athena and Hermes all have big parts in EPIC. Poseidon’s grudge is Homer’s too: Odysseus blinded his son. But in Homer the two never meet face to face, and Aeolus, keeper of the winds, is a mortal king, not a god.</p>
   </aside>
 
   <aside class="box myth" style="grid-column: c19 / c24e; grid-row: r11 / r12e">
