@@ -15,6 +15,8 @@ Researcher: first-pass deep research, 11 Dec 2026. Part III opener material (sce
 - Thucydides: R. Crawley (1874), Project Gutenberg #7142. This was not checked against a scan of the 1874 print. Crawley's death date (believed 1893) was not confirmed.
 - Dreros law: the English of Meiggs & Lewis 1969 (in copyright) is given for checking only. A literal translation of my own is supplied for printing. The Greek is from De Rossi, *Axon* 1.2 (2017), CC BY 4.0.
 
+**Verifier on the header:** [FIXED] Key sources: the Copenhagen Inventory WAS reachable (full-text copy, the same one the Ch. 14 dossier used) and has now been checked (Introduction p. 72; entry no. 36). [OK] Hansen 2006 chs 4–8 and Hansen 2008 re-read in full. [FIXED] Quotations: Godley d. 1925, Crawley d. 1893, Kenyon d. 1952, Chase d. 1902 (archive.org authority records); Crawley checked in a printed (Dent) scan; the Kenyon Gutenberg text is NOT the 1891 translation (see Q10). [HEDGE] Chronology: the Archaic/Geometric spans are conventional; colony dates per Ch. 14's table.
+
 **Chronology followed.**
 - Archaic period c. 700–480 BCE; Geometric c. 900–700 BCE.
 - Colony foundation dates are Thucydides' (Book 6) as conventionally converted (Syracuse 734/733, Megara Hyblaia 728/727). They are traditional, not firm.
@@ -971,3 +973,162 @@ Optional extras, outside the 36:
 - The Metropolitan Museum of Art Collection API: objects listed in section 7.
 - Wikimedia Commons file pages and the imageinfo API: files listed in section 7. Used for licences and descriptions only, not for facts.
 - Institut Arkaia (Aix-Marseille), Megara Hyblaia fieldwork page.
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1–104), the 36 timeline events, the 10 quotations, the 43 images, the 21 map rows, the numbers table, diagrams, popular errors, striking details, connections, sensitive topics, open questions and the three opener scenes are tagged in place, with a **Verifier** note under each.
+
+**Tally.**
+- Numbered claims (104): **75 OK, 6 FIXED, 22 HEDGE, 1 CUT** (FIXED: 11, 25, 38, 81, 89, 90; CUT: 70).
+- Timeline (36): **24 OK, 5 FIXED, 7 HEDGE, 0 CUT** (FIXED: 2, 4, 7, 19, 20).
+- Quotations (10): **6 OK, 4 FIXED** (Q2 pages; Q3 translator; Q6 "town-hall"; Q10 wrong edition), plus Murray 1919 Odyssey wording added.
+- Images (43): **34 OK, 1 FIXED, 7 HEDGE, 1 CUT** (CUT: 14, the Megara Hyblaia plan; FIXED: 43, the Met *hu* is 5th–4th c. BCE).
+- Map rows (21): **21 OK** (all match Pleiades).
+- Numbers table: 30 rows: about 20 OK, 5 FIXED, 7 HEDGE (annotated row by row).
+- Opener scenes: A HEDGE, B HEDGE, C FIXED.
+- Open questions: 10 resolved, 8 still open or standing.
+
+**Main sources opened by the verifier.** Hansen, *GRBS* 48 (2008) 259–286 (full PDF); Hansen, *Polis* (2006) chs 4–8, pp. 31–61 (full extract); Hansen & Nielsen (eds), *Inventory* (2004), full-text PDF (Introduction p. 72; no. 36 Megara); Demargne & van Effenterre, *BCH* 61 (1937) 5–32 and 333–348 (Persée); De Rossi, *Axon* 1.2 (2017); Whitley, *Gaia* 27 (2024) (OpenEdition); Classicists-list thread (currentepigraphy.org 2007); Agathe.gr records I 5510, I 7039 and 7 monument records; Lang & Camp 2004 (PDF); Boyd & Jameson, *Hesperia* 50 (1981) (PDF); Robinson, *AJA* 36 (1932) (PDF); Raeck, *Forschung Frankfurt* 2/2005 (PDF); Moniz 2014 (PDF); Mège 2013 (HAL); Institut Arkaia Megara page; Akrigg 2019 ch. 4 (PDF); Devereaux 2023 (blog); scans: Jowett 1885 vol. 1, Chase (Everyman [1915]), Godley Loeb I, III, IV, Crawley (Dent [1914]), Kenyon 1891 (Bell), Murray *Odyssey* 1919 vol. 1; Gutenberg #7142, #8438, #26095 (compared with the scans); SEP "Confucius", "Aristotle"; Livius (Psammetichus I, Nebuchadnezzar II, Croesus, Cyrus, Cambyses II, Darius, Carthage); Pleiades JSON (21 places); Commons API/pages (33 files, one thumbnail viewed); Met Collection API (10 objects).
+**Not reachable:** Blok's review (Utrecht repository 403); Hansen 2006 ch. 12 and p. 83 in English; Meiggs & Lewis 1969; De Angelis 2003; Holloway 1991; Auberson–Vallet–Villard 1976; Cahill 2000/2002; BMCR 2002.10.26 (not tried); Greek museum records (Neapoli, Heraklion); Kenyon's 1920 Oxford translation scan.
+
+### Corrections (before → after → source)
+
+1. **Poleis at one time (claim 11; table).** "about 1,000 at any one time (Hansen's working figure)" → Hansen's 2004 figure, revised in 2008 as "probably on the low side ... say, 1,100"; 862 attested c. 400 BCE. Source: Hansen, *GRBS* 48 (2008) 260–262.
+2. **Sparta's territory (claim 22; table).** "8,400: verify / secondary" → confirmed: "Sparta/Lakedaimon (c.8,400 km2 before 371)", Inventory Introduction p. 72; Hansen 2006 p. 55 "more than 8,000 km2".
+3. **Attica (claim 24).** "c. 2,500 km² (Devereaux; Akrigg arithmetic), medium" → confirmed: "Athenai (c.2,500 km2)", Inventory p. 72.
+4. **Poleis over 1,000 km² (claim 25).** low–medium → confirmed "No more than thirteen such poleis are known" (Inventory p. 72), with the list. Cyrene there "c.1,750 km2", conflicting with Hansen 2006's ">4,000": Cyrene's figure now HEDGE (claim 23).
+5. **Hansen's 77,000 for Athens (claims 26, 99).** Implied "urban population" → it is Hansen's estimated TOTAL population derived from the walled area (shotgun method; Shotgun 93–96 tabulated in GRBS 2008 p. 273), a minimum-type model set against 150,000–250,000 from written sources.
+6. **Dreros law find (claim 38; table; claim 81; Scene A).** "found in 1937 on the east wall of the temple" → found in **1936** (campaign 7 Aug–22 Sept 1936; published 1937), 3–4 m deep in a cistern beside the agora; the excavators inferred the 13 inscribed stones (eight inscriptions) had fallen from the Delphinion's east wall. Stone: "sidéropétra" (excavators) = grey schist (Jeffery, De Rossi). Source: *BCH* 61 (1937) 5–6, 333.
+7. **Dreros museum (claim 38).** Unresolved conflict → Neapoli (De Rossi 2017 inv. 239; Whitley 2024 "the small syllogos of the small town of Neapolis"); the "Agios Nikolaos (2009)" claim is a single secondary report.
+8. **"Oldest law / first polis" (claim 37).** Unqualified → "the oldest Greek law that survives on stone, and the earliest inscription known to use the word polis" (Hansen; Whitley; De Rossi). Poets use polis at the same time.
+9. **Q5 (Dreros translation).** "This has been decided by the polis" / "barred from office" / "void" → "So the polis has decided" / "he shall lose his rights for as long as he lives" / "shall be nothing" (closer to ἇδ’ ἔϝαδε πόλι, ἄκρηστον ἦμεν ἆς δοι, μηδὲν ἤμην; De Rossi's Greek).
+10. **Eretria's demes (claim 89; map row).** "more than 50" (Polish translation) → "some sixty" (Hansen 2006 p. 59, English).
+11. **Cleisthenes quotation (claim 90; Q10).** Gutenberg "divided the country into thirty groups of demes" presented as Kenyon 1891 → the 1891 print reads "divided the country by demes into thirty parts" (scan, Bell 1891); the Gutenberg text is Kenyon's later (1920) version.
+12. **Q3 translator.** "believed to be Chase, UNVERIFIED" → D. P. Chase (1820–1902), Everyman edition (Dent), wording identical in the archive.org scan.
+13. **Q6.** "town hall" (Gutenberg) → "town-hall" (printed Crawley, Dent scan).
+14. **Q2 and claims 55, 58, 104 page references.** Jowett 7.4 is pp. 215–216; Lang & Camp's "citadel" and "four times a month" are p. 6.
+15. **Gela (timeline 4).** "forty-five years after Syracuse" (quoted) → "in the forty-fifth year after the foundation of Syracuse" (Crawley's print).
+16. **Syracuse (timeline 2; map row).** "734/733" → "Naxos 734; Syracuse 733 (traditional)" to match Ch. 14 (Thuc. 6.3; Eusebius 733/2).
+17. **Chigi vase (timeline 7; image 31).** "c. 650" → "c. 650–640 BCE", to match Ch. 15 (D'Acunto).
+18. **Alalia (timeline 19).** "c. 540" → "c. 540–535 BCE", to match Ch. 14 (Inventory).
+19. **Altar of the Twelve Gods (timeline 20; image 8).** "550–500 BCE" → "c. 522 BCE", to match the finished spread p2-c09-s3 ("Around 522 BCE"; Thuc. 6.54: dedicated by the younger Pisistratus as archon). Agathe's 550–500 is compatible.
+20. **Scene C.** "a flat stretch of coast north of what will become Syracuse" → "north of the new Corinthian colony of Syracuse" (Syracuse 733 precedes Megara Hyblaia 728 in the traditional dates). Crawley says Hyblon "gave up" the place (not "betrayed").
+21. **Image 43.** Met 2021.259 *hu*: "Eastern Zhou" (implied 8th–6th c.) → dated 5th–4th century BCE in the Met record: outside Part III.
+22. **Solon 594/3 (timeline 13)** "firm" → "traditional"; **Peisistratus 561/0 (timeline 17; claim 60)** "firm-ish" → "traditional" (Kenyon dated Comeas 560).
+
+### Cuts
+
+- Megara Hyblaia first houses "about 4.5 m²" (claim 70): unverifiable and implausible; keep only "single small rooms".
+- Commons "Planimetria di Megara Hyblaea.jpg" (image 14): a photograph of the excavators' printed plan; the CC licence cannot cover the underlying drawing.
+- Boyd & Jameson/Hansen "stress that most Archaic towns were not gridded" (claim 71 note): not found in either.
+- Osborne's "35,000 ha farmed by 25,000 citizens" (claim 88): not on the page read.
+- The ML 1969 English and its "late sixth century" and "stepping-stone to tyranny" remarks (claims 37, 40, 41): secondary transcription only, and copyright.
+- Devereaux's ranking as a source (now replaced by the Inventory), and the "Luxembourg" comparison (unverified).
+- Image 7 (SE Fountain House plan) effectively cut: appears copied from the Hydria Project site; redraw instead.
+
+### Residual risks the writers must hedge
+
+**Spread 1 (What was a polis?)**
+- Number of poleis: "more than 1,000 known; perhaps 1,000–1,100 at any one time". Never "exactly 1,035 at once".
+- "About 1,500 over all antiquity" is Hansen's round figure without derivation.
+- The 5–15 ha town / 90% figures and the 80%/35% population split stand only on a Polish translation or a blog: do not print.
+- Dreros: "oldest SURVIVING law on stone"; date "about 650–600 BCE"; the reason for the law ("to stop one man holding power") is interpretation; the Twenty may or may not be a council.
+- Sparta's 8,400 km² is the extent before 371 BCE (with Messenia); Cyrene's size conflicts (1,750 vs >4,000): omit.
+- Aristotle and Herodotus are 400s–300s BCE writers; Herodotus' Thales/Bias plans (c. 546) are his report.
+- Hansen's "as foreign ... as abolishing slavery" is modern copyright (OUP 2006): one credited sentence at most.
+
+**Spread 2 (Anatomy of a polis)**
+- Megara Hyblaia: foundation "about 728 BCE (traditional)"; whether the regular grid and reserved agora date from the first generation or the late 600s is debated; "empty for about a century" → "for two or three generations".
+- Boundary stones: two different stones (I 5510 at the road fork; I 7039 retrograde with the worn top); "around 500 BCE"; Cleisthenes link only as "perhaps".
+- Athens' population: ranges only (citizens perhaps 30,000–60,000; slaves "tens of thousands", estimates 20,000–115,000; 400,000 rejected). The 480/404 citizen figures were not confirmed from an opened page.
+- Olynthus (432 BCE) and Priene (300s BCE) are Classical/Late Classical: label as "later".
+- Hippodamus "invented city planning" is Aristotle's claim; grids are older.
+- Thasos gate reliefs: dates unverified; caption without a date.
+- Greek-museum and on-site photographs (images 1–3, 21–30): Greek reproduction rules: permissions editor.
+
+**Part III opener**
+- Scene A: whether the law stood on the temple wall or in the agora is inferred; "mason", "new to the world" are invention.
+- Scene B: merges two stones; drop "law-courts" for 500 BCE.
+- Scene C: Syracuse already existed; "nobody builds on it for a century" is softened.
+- Hero images: 10 is too small (968 px); 9 is a narrow strip; 13 (aerial Megara Hyblaia) is the safest large hero.
+
+**Part III timeline**
+- All colony dates, Draco 621, Solon 594/3, Peisistratus 561/0, the Olympic 776 (in Part II) are **traditional**; label them so.
+- First coins: harmonize across Chs 13/15/19 ("about 630 BCE, perhaps earlier"); Meadows 2021 not opened by me.
+- Selinus: 628/7 (Thucydides) vs 651/50 (Diodorus): follow Ch. 14's final choice.
+- Naukratis: "late 600s"; Herodotus credits Amasis (after 570).
+- Altar of the Twelve Gods: use c. 522 to match the printed Ch. 9 spread.
+
+### Consistency with other dossiers and spreads
+
+- **Part II timeline** (spreads/p2-c99-timeline.html): no conflicts; 776, Pithekoussai 775, Cumae 750, Western Zhou to 771 are not repeated; Eastern Zhou from 770 follows on.
+- **Finished spreads:** p2-c09-s3-olympians prints "Around 522 BCE" for the Altar of the Twelve Gods → timeline 20 changed to match. p2-c08-s2 (Peisistratus and Homer) and p2-c12-s2 (Croesus) do not conflict.
+- **Ch. 14 (first pass on disk):** colony dates now match its master table (Naxos 734, Syracuse 733/2, Megara Hyblaia 728, Gela 689/8, Akragas c. 580, Cyrene c. 631, Alalia c. 540–535); Selinus has two dates in Ch. 14 too.
+- **Ch. 15 (first pass):** Draco 621/0, Solon 594/3, Peisistratus 561/0, 528/7, Hippias 511/10, Cleisthenes 508/7, Chigi c. 650–640: all match after the fixes above. Coins: Ch. 15 says "c. 625–585" — needs harmonizing.
+- **Ch. 19:** eclipse 28 May 585 BCE matches.
+- **Ch. 16/17:** no shared dates beyond 776 (Part II) and Sparta's territory; Ch. 16 should use "c. 8,400 km² before 371 BCE" if it gives a figure.
+
+### Verified coordinates (Pleiades JSON, 11 Dec 2026; reprPoint rounded)
+
+| Place | Pleiades ID | Lat | Lon | Place | Pleiades ID | Lat | Lon |
+|---|---|---|---|---|---|---|---|
+| Athens (Athenae) | 579885 | 37.97 | 23.72 | Thasos (settlement) | 501634 | 40.78 | 24.72 |
+| Acropolis of Athens | 638356144 | 37.97 | 23.73 | Archaic agora of Thasos | 851289754 | 40.78 | 24.71 |
+| Agora of Athens | 807514119 | 37.98 | 23.72 | Olynthos | 491678 | 40.30 | 23.35 |
+| Kerameikos | 97294452 | 37.98 | 23.72 | Priene | 599905 | 37.66 | 27.30 |
+| Sparta | 570685 | 37.08 | 22.42 | Agora of Priene | 461987449 | 37.66 | 27.30 |
+| Corinth | 570182 | 37.91 | 22.88 | Miletus | 599799 | 37.53 | 27.28 |
+| Dreros | 589767 | 35.26 | 25.63 | Old Smyrna | 550771 | 38.46 | 27.17 |
+| Megara Hyblaia | 462307 | 37.20 | 15.18 | Zagora (Andros) | 590097 | 37.77 | 24.87 |
+| Syracuse | 462503 | 37.07 | 15.28 | Eretria | 579925 | 38.40 | 23.79 |
+| Halieis | 570274 | 37.32 | 23.15 | Cyrene | 373778 | 32.82 | 21.86 |
+| Pithekoussai | 433026 | 40.76 | 13.88 | | | | |
+
+### Safe-to-print summary (final wording; BCE/CE, American spelling)
+
+1. The Greek word *polis* meant both a town and the community of people who ran it together; "city-state" is a very good translation (Hansen).
+2. The word appears about 11,000 times in Greek writings before about 300 BCE; in about 98 percent of them it means a city, a state, or both.
+3. Originally *polis* meant a fortified place; related words in Old Indian, Lithuanian and Latvian mean the same.
+4. A polis was the town plus its farmland and villages (*chora*); the Greeks named their states after the people — "the Athenians," "the Thebans" — not the land.
+5. In the Classical period only adult male citizens could add their city's name to their own, like a surname: "Aristion, son of Theophilos, of Epidauros."
+6. Scholars have counted 1,035 communities known as poleis in the Archaic and Classical periods; at any one time there were probably about 1,000 or more.
+7. Of those 1,035, 166 cannot be placed on a map.
+8. Most poleis were tiny: of 636 whose territory is known, about 6 in 10 had 100 square kilometers or less — a square about 10 kilometers on a side.
+9. A typical small polis had a few thousand people.
+10. Only about 13 poleis had more than 1,000 square kilometers. Athens controlled all of Attica, about 2,500 square kilometers; Sparta, with Laconia and conquered Messenia, about 8,400 — the largest in old Greece.
+11. Even the giants were exceptions: Syracuse in Sicily controlled more than 10,000 square kilometers only around 400 BCE, under the tyrant Dionysius I.
+12. Self-governing did not always mean independent: some poleis were dependencies of bigger ones, like the towns around Sparta.
+13. No ancient Greek tried to unite all the poleis into one country; that idea, says the historian Mogens Hansen, would have seemed as strange to them as abolishing slavery.
+14. When the date of the first poleis comes up, historians disagree: somewhere between about 900 and 700 BCE. By about 650 BCE poets name poleis at Thasos and Sparta, and a law names one at Dreros on Crete.
+15. Some historians think the polis took shape first in the new colonies, which needed a town, citizens and laws all at once.
+16. Around 650–600 BCE, at Dreros on Crete, a law was cut into a block of grey stone 1.74 meters long. It is the oldest Greek law that survives on stone and the earliest inscription known to use the word *polis*.
+17. It begins "So the polis has decided": a man who had been *kosmos*, the chief official, could not hold the post again for ten years; if he did, he owed double fines, lost his rights for life, and whatever he did as *kosmos* "shall be nothing." Historians think it was meant to stop one man or family holding on to power.
+18. French archaeologists found the stone in 1936 in a cistern beside the temple of Apollo, from whose wall it had probably fallen.
+19. Herodotus said Greeks shared "blood and speech," shrines and sacrifices, and "the likeness of our way of life" (tr. A. D. Godley).
+20. Greek dialects were close enough that soldiers from many cities could talk without interpreters.
+21. Aristotle, writing in the 300s BCE, called man "by nature a political animal" — a creature made to live in a polis — and said someone who needs no community "must be either a beast or a god" (tr. B. Jowett).
+22. Aristotle thought a polis that was too big could not work: "who the herald, unless he have the voice of a Stentor?"
+23. Around 546 BCE, after Persia conquered Ionia, Thales of Miletus proposed one shared council at Teos for all the Ionian cities; Bias of Priene suggested they all sail to Sardinia and found one city. Nobody did either (Herodotus).
+24. The center of a polis was the agora, an open square for markets, festivals and meetings; above many towns stood an acropolis, a fortified hill with temples.
+25. Around 500 BCE Athenians set marble posts at the edges of their Agora. One says, in letters running right to left, "I am the boundary of the agora." Its top is worn smooth by traffic.
+26. Megara Hyblaia in Sicily, founded by settlers from Megara about 728 BCE (traditional date), is one of the earliest Greek towns with planned streets; the settlers kept an open space for the agora and for generations built nothing on it.
+27. The first settlers' houses there were single small rooms.
+28. At Halieis in southern Greece a new town with a regular grid was laid out in the 500s BCE; one block of it was a square 221 meters on a side.
+29. Aristotle says Hippodamus of Miletus "invented the art of planning cities" and laid out Athens' port, the Piraeus — but grids are much older than Hippodamus, who lived in the 400s BCE.
+30. Aristotle also mocks Hippodamus' "flowing hair and expensive ornaments" and the same cheap cloak worn winter and summer.
+31. Aristotle admitted grids were convenient, but said old twisting streets made a town harder for attackers to find their way in.
+32. At Olynthus in northern Greece (from 432 BCE), blocks of ten houses, each about 17 meters square, lined straight streets about 5 meters wide.
+33. By the 300s BCE almost every polis town had walls; 438 known poleis have remains of walls.
+34. Thasos paid for stronger walls with income from its gold mines; in 491 BCE the Persian king ordered the walls torn down (Herodotus).
+35. The dead were buried outside the town, along the roads; Athens' cemetery, the Kerameikos, lay outside its gates.
+36. Temples are the main public buildings found in Greek towns from the late 700s BCE; theaters and gymnasiums came later.
+37. A polis had three kinds of people: citizen families, free foreigners (*metics*) and slaves. Only adult male citizens voted.
+38. From 451/0 BCE an Athenian citizen had to have two citizen parents.
+39. Classical Athens may have had 150,000–250,000 people in all, with perhaps 30,000–60,000 adult male citizens.
+40. Modern estimates of slaves in Attica range from 20,000 to over 100,000; the ancient figure of 400,000 is rejected.
+41. Solon (traditionally 594 BCE) banned loans secured on a debtor's own person, so Athenians could no longer be enslaved for debt.
+42. In 508/7 BCE Cleisthenes reorganized Attica's villages (*demes*) into ten new tribes.
+43. In 561/0 BCE (traditional date) Peisistratus used a bodyguard of "club-bearers" to seize the Acropolis.
+44. Athens' Altar of the Twelve Gods, in the Agora, was dedicated about 522 BCE; Herodotus used it as the starting point when he described a long journey's distance.
+
+**Do not print:** "4.5 m²" houses; the ML 1969 English; "Hansen's urban population of 77,000"; "about 1,000 exactly at any one time"; "found on the temple wall in 1937"; Cyrene ">4,000 km²"; the Commons Megara Hyblaia plan photo; "the first coins c. 660" without harmonizing; "Syracuse 10,000 km² at its founding"; the Gutenberg "thirty groups of demes" as Kenyon 1891; the 80%/35% population split; Old Bouleuterion "c. 500".
