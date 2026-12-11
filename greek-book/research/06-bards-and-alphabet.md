@@ -312,55 +312,57 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ### 2G. "Write your name in Greek": the letter table
 
-Columns:
-- **Phoenician name**: Unicode's official name (U+10900–10915). — https://www.unicode.org/charts/PDF/U10900.pdf — high.
-- **Meaning**: given only where sourced (Haring/Gardiner). All others are UNVERIFIED; do not print them.
-- **Greek**: classical (Ionic) letter and its usual school pronunciation.
-- **Latin**: the Roman letter it led to via Etruscan.
+**Verifier rewrite (whole table) [FIXED].** The researcher's table left 20 meanings and the whole Latin column unsourced. Every cell below was re-checked against these sources, opened by the verifier:
+- **Phoenician names:** Unicode Character Database names U+10900–10915 (checked with Python `unicodedata`, = Unicode chart U10900). These are Unicode's labels (ALF, GAML, LAMD, ROSH...), not ancient spellings. The ancient Phoenician names are not written down anywhere; they are reconstructed from the Hebrew letter names and the Greek borrowed names. Haring (Boyes & Steele 2020, ch. 4, p. 54 and n. 5) says the meanings come from "letter names known from Biblical Hebrew" and that the "precise forms" of the earliest names "are unknown". **Print the familiar Hebrew-style names (aleph, beth, gimel...)** with the note "names as later recorded in Hebrew".
+- **Meanings:** Gesenius' *Hebrew Grammar*, ed. Kautzsch, tr. Cowley (Oxford 1898), §5e–f, archive.org `hebrewgrammar00cowlgoog`: "The most probable meaning of the names of the letters of the alphabet is: ox, house, camel, door, air-hole (?), lattice-window (?), hook, nail, weapon (unless ... olive-tree), fence, barrier, a winding (?), perhaps leather bottle, according to others snake, hand, bent hand, ox-goad, water, fish, prop (?), eye, mouth, fish-hook (?), eye of a needle, according to others back of the head, head, tooth, sign, cross." Haring confirms ox and house and that the method is acrophony. Where Gesenius has "(?)" or alternatives, the table says **"uncertain"**: do not print a meaning there.
+- **Greek letters and sounds:** Smyth, *Greek Grammar* (1920) §§1–3, archive.org `smyth-greek-grammar-for-colleges-1920` OCR (legible for these sections): 24 letters, names, English sound equivalents; "The letters from Α to Τ are derived from Phoenician and have Semitic names. The signs Υ to Ω were invented by the Greeks" (§2); digamma "pronounced like w", "written in Boeotian as late as 200 B.C."; koppa "stood after π" (§3). Vowel re-use: Woodard ch. 6; Steele ch. 8 (Boyes & Steele 2020, re-opened by the verifier).
+- **Unicode code points of the Greek letters:** checked with Python `unicodedata` (Unicode Character Database). Note that Unicode spells U+039B "LAMDA"; print the usual "lambda" (Smyth §1c: "Labda is a better attested ancient name than lambda").
+- **Latin column:** W. M. Lindsay, *The Latin Language* (Oxford 1894), ch. 1 §1, pp. 1–3, archive.org `latinlanguagehis00linduoft`; J. E. Sandys, *Latin Epigraphy* (Cambridge 1919), ch. 3, pp. 34–36, archive.org `cu31924029785759`. Both say the Latin alphabet came from a **Chalcidian (Euboean) colony alphabet in Italy** (Lindsay: "e.g. Cumae"). Modern scholarship (Steele ch. 8; Cambridge news on the A-B-C order) adds that it passed **through the Etruscans**. Safe wording: "from the Greek alphabet of the Euboean settlers in Italy, largely by way of the Etruscans".
 
-Draw letter shapes from: Commons "Phoenician Alphabet.svg" (CC0), "Marsiliana tablet.svg" (PD), and photos of the Dipylon oinochoe and Nestor's Cup. Early Greek shapes vary by region; label them "Euboean, c. 730 BC" or "Attic, c. 740 BC" when traced from those photos.
-
-| # | Phoenician (Unicode) | Meaning | Early Greek note | Classical Greek | Sound | Latin |
+| # | Phoenician (Unicode name; usual name) | Meaning (Hebrew name, Gesenius 1898) | Greek development | Classical Greek (Unicode) | Sound (Smyth's English equivalent) | Latin |
 |---|---|---|---|---|---|---|
-| 1 | ALF (ʾalep, glottal stop) | "ox" (Haring/Gardiner) | consonant → vowel (Woodard) | Α alpha | a | A |
-| 2 | BET | "house" (Haring/Gardiner) | | Β beta | b | B |
-| 3 | GAML | UNVERIFIED | | Γ gamma | g | C (and G) — low |
-| 4 | DELT | UNVERIFIED | | Δ delta | d | D |
-| 5 | HE (/h/) | UNVERIFIED | consonant → vowel (Woodard) | Ε epsilon | e (short) | E |
-| 6 | WAU (/w/) | UNVERIFIED | kept as Ϝ wau/digamma (Woodard; Smyth) | (dropped) | w | F — low |
-| 7 | ZAI | UNVERIFIED | | Ζ zeta | zd/dz | Z — low |
-| 8 | HET (ḥet) | UNVERIFIED | /h/ in some dialects, long ē in East Ionic (Woodard) | Η eta | ē (long e) | H |
-| 9 | TET (ṭet) | UNVERIFIED | used for aspirated /th/ (Woodard n. 12) | Θ theta | th | — |
-| 10 | YOD | UNVERIFIED | consonant → vowel (Woodard) | Ι iota | i | I |
-| 11 | KAF | UNVERIFIED | | Κ kappa | k | K |
-| 12 | LAMD | UNVERIFIED | | Λ lambda | l | L |
-| 13 | MEM | UNVERIFIED | | Μ mu | m | M |
-| 14 | NUN | UNVERIFIED | | Ν nu | n | N |
-| 15 | SEMK (samek) | UNVERIFIED | square "window" form → Ξ (Bourogiannis) | Ξ xi | ks | (Latin X has a different origin) |
-| 16 | AIN (ʿayin) | UNVERIFIED | consonant → vowel (Woodard) | Ο omicron | o (short) | O |
-| 17 | PE | UNVERIFIED | | Π pi | p | P |
-| 18 | SADE | UNVERIFIED | → san (Ϻ) in some alphabets (Steele) | (dropped) | s | — |
-| 19 | QOF | UNVERIFIED | → Ϙ koppa (Smyth; Steele) | (dropped) | k before o/u | Q — low |
-| 20 | ROSH | UNVERIFIED | | Ρ rho | r | R |
-| 21 | SHIN | UNVERIFIED | → Σ sigma (medium, standard view; not stated explicitly in sources opened) | Σ sigma | s | S |
-| 22 | TAU | UNVERIFIED | | Τ tau | t | T |
-| — | (from WAU) | | added after tau (Woodard; Steele) | Υ upsilon | u/ü | V/U, Y — low |
-| — | new Greek | | supplemental (Steele) | Φ phi | ph | — |
-| — | new Greek | | supplemental; in red alphabets X = ks (Steele; Bourogiannis) | Χ chi | kh | X (= ks) |
-| — | new Greek | | supplemental (Steele) | Ψ psi | ps | — |
-| — | new Greek, late | | in the 6th-century Samos abecedarium (Steele) | Ω omega | ō (long o) | — |
+| 1 | ALF; aleph (glottal stop) | ox | consonant → vowel (Woodard) | Α alpha (U+0391) | a | A |
+| 2 | BET; beth | house | | Β beta (U+0392) | b | B |
+| 3 | GAML; gimel | camel | | Γ gamma (U+0393) | g (as in "go") | C, which first stood for both g and k; G was made from C in the 3rd century BCE (Lindsay; Sandys) |
+| 4 | DELT; daleth | door | | Δ delta (U+0394) | d | D |
+| 5 | HE; he (/h/) | uncertain | consonant → vowel e (Woodard) | Ε epsilon (U+0395) | short e ("met") | E |
+| 6 | WAU; waw (/w/) | hook or nail | kept as Ϝ digamma (U+03DC), /w/; dropped from Ionic and Attic; Υ also comes from waw (Woodard; Smyth §3) | (none in classical Ionic) | w | F (Lindsay: from digamma, first written FH for the f-sound) |
+| 7 | ZAI; zayin | uncertain | | Ζ zeta (U+0396) | zd ("daze") | Z: in the oldest Latin alphabet, then dropped (G took its place), and brought back in the 1st century BCE for Greek words (Sandys; Lindsay) |
+| 8 | HET; heth (a throaty h) | uncertain (perhaps "fence") | /h/ in some dialects, long ē in East Ionic (Woodard) | Η eta (U+0397) | long ē (French "fête") | H (Latin kept the western Greek /h/ value) |
+| 9 | TET; teth (emphatic t) | uncertain | aspirated t (Woodard n. 12) | Θ theta (U+0398) | th (ancient: t + puff of air; school: "thin") | none (used only as a numeral; Lindsay) |
+| 10 | YOD; yod (/y/) | hand | consonant → vowel (Woodard) | Ι iota (U+0399) | i | I (also used for the y-sound, later J) |
+| 11 | KAF; kaph | bent hand (palm) | | Κ kappa (U+039A) | k | K (rarely used; C took over) |
+| 12 | LAMD; lamed | ox-goad | | Λ lambda (U+039B) | l | L |
+| 13 | MEM; mem | water | | Μ mu (U+039C) | m | M |
+| 14 | NUN; nun | fish | | Ν nu (U+039D) | n | N |
+| 15 | SEMK; samekh | uncertain | square "window" form → Ξ (Bourogiannis ch. 9) | Ξ xi (U+039E) | ks ("lax") | none (Latin X comes from a different Greek letter: see Χ) |
+| 16 | AIN; ayin (a throat sound) | eye | consonant → vowel o (Woodard) | Ο omicron (U+039F) | short o ("obey") | O |
+| 17 | PE; pe | mouth | | Π pi (U+03A0) | p | P |
+| 18 | SADE; tsade | uncertain | → san Ϻ (U+03FA) in some local alphabets (Steele) | (none in classical Ionic) | s | none |
+| 19 | QOF; qoph | uncertain | → Ϙ koppa (U+03D8), stood after pi (Smyth §3) | (none in classical Ionic) | k | Q (Lindsay: "Koppa, was retained for the q-sound of Latin") |
+| 20 | ROSH; resh | head | | Ρ rho (U+03A1) | r | R |
+| 21 | SHIN; shin | tooth | → Σ (shape; standard view, see note) | Σ sigma (U+03A3; final form ς) | s | S |
+| 22 | TAU; taw | mark | | Τ tau (U+03A4) | t | T |
+| — | (from waw) | — | new letter placed after tau (Woodard; Steele) | Υ upsilon (U+03A5) | French "u" (ü) | V (for both u and w); Y added in the 1st century BCE for Greek words (Sandys) |
+| — | new Greek letter | — | supplemental (Steele) | Φ phi (U+03A6) | ph (ancient: p + puff of air) | none |
+| — | new Greek letter | — | supplemental; in the western ("red") alphabets the same sign = ks (Steele; Bourogiannis; Lindsay) | Χ chi (U+03A7) | kh (German "machen") | X (= ks), from the western Greek value |
+| — | new Greek letter | — | supplemental (Steele) | Ψ psi (U+03A8) | ps | none |
+| — | new Greek letter, latest | — | in the 6th-century Samos abecedarium (Steele) | Ω omega (U+03A9) | long ō ("note") | none |
+
+Verifier notes on single cells:
+- [HEDGE] **Shin → sigma.** Smyth §2 confirms that the letters Α–Τ derive from Phoenician; the sigma shape is standardly traced to shin, but the *name* "sigma" is often linked to samekh. Print only "Σ comes from a Phoenician s-letter". Do not print the name history.
+- [HEDGE] **Koppa sound.** "k before o/u" was not found in a source opened. Print "a k-sound" only.
+- [FIXED] **Unicode labels are not ancient names.** Before: "Phoenician name: Unicode's official name". After: print the familiar names (aleph, beth...) and say they are known from Hebrew; do not print ALF, GAML, LAMD as if ancient.
+- [CUT] **Meanings for he, zayin, heth, teth, samekh, tsade, qoph.** Gesenius marks them "(?)" or gives rival meanings. The table says "uncertain". For a kid-friendly cell print "?".
+- [OK] **Taw = "mark".** Gesenius: "sign, cross". "Mark" is the safe one-word rendering.
+- [OK] **Latin H.** Lindsay/Sandys show Latin H with the h-sound; this matches the western Greek use of H for /h/ (Woodard: /h/ in some dialects).
 
 **Notes for the feature**
-- Classical Greek has 24 letters (Smyth §1).
-- Greek has no letters for English J, Q (classical), V, W or C. Suggest kids use:
-  - Κ for hard c;
-  - Σ for soft c;
-  - Ι for j (no exact match);
-  - Ου for "oo/w".
-  This last point is my design advice, not a claim.
-- Greek has no "h" letter in classical Ionic. It was written with a breathing mark (῾). In the Dipylon and Nestor inscriptions, H still writes /h/ (hos, himeros). Good for kids named Harry or Hannah.
-- Direction: show the name written right to left as an "early Greek" bonus (claim 120).
-- UNVERIFIED for the whole Latin column: the routes C ← Γ (via Etruscan), F ← digamma, Q ← koppa, and Z restored late. These are standard, but not checked in sources opened this session. Mark as "low" until verified.
+- [OK] Classical Greek has 24 letters (Smyth §1, verifier opened).
+- [OK] Greek has no letters for English J, V or W, and no C or Q in the classical alphabet. Suggest kids use: Κ for hard c; Σ for soft c; Ι for j (no exact match); Ου for "oo/w". (Design advice, not a claim.)
+- [OK] Classical Ionic has no "h" letter; the h-sound was written with the rough breathing (῾) in later practice. Smyth §2a: before 403 BCE the official Attic alphabet used H "for the rough breathing". In the Dipylon and Nestor inscriptions H writes /h/ (Cardin; Valerio: hος, hίμερος).
+- [OK] Direction: show the name written right to left as an "early Greek" bonus (claim 120).
+- [FIXED] The Latin column is now sourced (Lindsay 1894; Sandys 1919). Before: "UNVERIFIED for the whole Latin column".
 
 ---
 
