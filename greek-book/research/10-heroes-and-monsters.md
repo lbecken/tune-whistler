@@ -531,7 +531,7 @@ Coordinates are decimal degrees (lat, lon), rounded to 2 decimals. Source key: *
 | 10 | Cattle of Geryon | Erytheia, "near the ocean" ≈ Gadeira (Cádiz) | 36.53 | -6.29 | OSM (PL Erythea island 36.51, -6.49) | Pillars of Heracles at the Strait of Gibraltar (no coordinate fetched — UNVERIFIED point) |
 | 11 | Apples of the Hesperides | (a) Far west: Lixus (Morocco) or (b) Euesperides (Benghazi, Libya) | (a) 35.20 (b) 32.15 | (a) -6.11 (b) 20.10 | OSM; PL | Apollodorus places the garden "not, as some have said, in Libya, but on Atlas among the Hyperboreans" (2.5.11) — show as a dashed arrow off the map edge, not a point |
 | 12 | Cerberus | Cape Tainaron (entrance to Hades) | 36.39 | 22.48 | OSM + PL | Apollod. 2.5.12: "he went to Taenarum… the mouth of the descent to Hades" |
-| — | Base | Tiryns / Mycenae (Eurystheus) | 37.60 / 37.73 | 22.80 / 22.75 | OSM | Eurystheus' city: Mycenae in Apollod. 2.4.12; Tiryns given as Heracles' home there |
+| — | Base | Tiryns / Mycenae (Eurystheus) | 37.60 / 37.73 | 22.80 / 22.75 | OSM | Eurystheus "reigned also over Mycenae" (Apollod. 2.4.5); the lion and boar are carried "to Mycenae" (2.5.1, 2.5.4) |
 | — | Death | Mount Oeta (pyre) | 38.80 | 22.27 | PL (OSM 38.79, 22.25) | Apollod. 2.7.7 |
 | — | Temple with metopes | Olympia | 37.64 | 21.63 | OSM | |
 | — | Birthplace | Thebes | 38.32 | 23.32 | OSM | |
@@ -560,7 +560,7 @@ Design note: labours 1–6 cluster in the Peloponnese (a zoom box), 7–12 reach
 | Mount Etna | 37.75 | 14.99 | OSM | Typhon buried beneath (Pindar Pyth. 1.15–20) |
 | Arezzo | 43.52 | 11.76 | OSM | Chimera of Arezzo found 1553 |
 | Themiscyra | 41.21 | 36.97 | OSM | Amazons |
-| Mycenae | 37.73 | 22.75 | OSM | Perseus founded it (Apollod. 2.4.4) |
+| Mycenae | 37.73 | 22.75 | OSM | Perseus reigned over Tiryns "after fortifying also Midea and Mycenae" (Apollod. 2.4.4) |
 
 ### Diagram C — Family tree: Perseus to Heracles (Apollodorus 2.4.1–2.4.8)
 ```
@@ -590,11 +590,11 @@ Point for the caption: **four of Heracles' twelve opponents are siblings or cous
 ### Diagram E — The Hydra's heads (count by source)
 | Source | Heads |
 |---|---|
-| Alcaeus (via Apollodorus scholia — not opened) | 9 (UNVERIFIED) |
-| Apollodorus 2.5.2 | 9 — eight mortal, "the midmost one immortal" |
-| Simonides (reported) | 50 (UNVERIFIED — not opened) |
-| Euripides, *Heracles* 419–420 (ode) | "hundred-headed" (as in claim 82) |
-| Pausanias 2.37.4 | Thinks it had **one** head; poets added the rest |
+| Hesiod, Th. 313–318 | no number given |
+| Apollodorus 2.5.2 | 9 — "eight mortal, but the middle one immortal" |
+| Diodorus 4.11.5 | 100 necks, "each bearing the head of a serpent" |
+| Pausanias 2.37.4 | thinks it had **one** head; Peisander of Camirus added the rest |
+(Other ancient counts, e.g. 50, are sometimes cited from lost poets — not opened, UNVERIFIED.)
 | Getty Caeretan hydria 83.AE.346 | count heads on the image itself for the caption |
 Graphic idea: a "head counter" dial from 1 to 100.
 
