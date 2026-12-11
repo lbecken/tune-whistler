@@ -185,21 +185,27 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ### 1J. Aristotle's polis
 
-51. **"Man is by nature a political animal" means, literally, "a creature of the polis".** Aristotle argues that the polis exists "by nature" because the household and the village grow into it, and it alone is self-sufficient. — Aristotle, *Politics* 1.2, 1252b–1253a (Jowett 1885, vol. 1, pp. 3–5) — high — Note: *politikon zoon*. Jowett has "political animal". "City-dwelling animal" or "creature of the polis" is a common gloss (my wording).
-52. **The man without a polis "is either above humanity, or below it"; one who cannot live in society "must be either a beast or a god".** — *Politics* 1.2, 1253a (Jowett 1885, vol. 1, pp. 4–5) — high.
-53. **Aristotle wrote in the 330s–320s BCE, about Classical poleis. He is not evidence for 8th-century origins.** — standard (Aristotle 384–322 BCE; dates UNVERIFIED in a source this session; see Chapter 34) — Note: frame him as "a later Greek who thought hard about what the polis was".
-54. **Aristotle's citizen: "He who has the power to take part in the deliberative or judicial administration of any state is said by us to be a citizen of that state."** In practice, he notes, a citizen is usually defined as someone whose parents were both citizens. — *Politics* 3.1–2, 1275b (Jowett 1885) — high.
-55. **Aristotle on the right size (7.4):**
+51. [OK] **"Man is by nature a political animal" means, literally, "a creature of the polis".** Aristotle argues that the polis exists "by nature" because the household and the village grow into it, and it alone is self-sufficient. — Aristotle, *Politics* 1.2, 1252b–1253a (Jowett 1885, vol. 1, pp. 3–5) — high — Note: *politikon zoon*. Jowett has "political animal". "City-dwelling animal" or "creature of the polis" is a common gloss (my wording).
+    - **Verifier [OK]:** Jowett 1885 vol. 1 scan (archive.org politicsofaristo01arisuoft, OCR checked; archive record 'Jowett, Benjamin, 1817-1893'): 1.2 on pp. 3-5, 'man is by nature a political animal'. 'Creature of the polis' is a gloss: label it as such.
+52. [OK] **The man without a polis "is either above humanity, or below it"; one who cannot live in society "must be either a beast or a god".** — *Politics* 1.2, 1253a (Jowett 1885, vol. 1, pp. 4–5) — high.
+    - **Verifier [OK]:** Jowett 1885 pp. 4-5, exact (see Q1).
+53. [OK] **Aristotle wrote in the 330s–320s BCE, about Classical poleis. He is not evidence for 8th-century origins.** — standard (Aristotle 384–322 BCE; dates UNVERIFIED in a source this session; see Chapter 34) — Note: frame him as "a later Greek who thought hard about what the polis was".
+    - **Verifier [OK]:** SEP 'Aristotle' (opened): 'Aristotle (384–322 B.C.E.)'. The Politics is usually dated to his last Athenian period (330s–320s). Frame as the dossier says.
+54. [OK] **Aristotle's citizen: "He who has the power to take part in the deliberative or judicial administration of any state is said by us to be a citizen of that state."** In practice, he notes, a citizen is usually defined as someone whose parents were both citizens. — *Politics* 3.1–2, 1275b (Jowett 1885) — high.
+    - **Verifier [OK]:** Jowett 1885 (3.1, 1275b), exact: 'He who has the power to take part in the deliberative or judicial administration of any state is said by us to be a citizen of that state'; 3.2: 'in practice a citizen is defined to be one of whom both the parents are citizens'.
+55. [OK] **Aristotle on the right size (7.4):**
     - "a very populous city can rarely, if ever, be well governed";
     - a state of too many "is a nation and not a state";
     - "For who can be the general of such a vast multitude, or who the herald, unless he have the voice of a Stentor?";
     - the best limit "is the largest number which suffices for the purposes of life, and can be taken in at a single view".
     — *Politics* 7.4, 1326a–b (Jowett 1885, vol. 1, pp. 214–215) — high — Note: Stentor is the loud-voiced herald of *Iliad* 5.785. Aristotle also says citizens must "know each other's characters" in order to choose officials and judge lawsuits.
+    - **Verifier [OK]:** Jowett 1885 vol. 1 pp. 215-216 (not 214-215): all four phrases exact, incl. 'it is a nation and not a state', 'they must know each other's characters'.
 
-56. **Two Greek "what if" plans for unity, both ignored (c. 546 BCE).** After the Persian conquest of Ionia, Herodotus reports two pieces of advice:
+56. [OK] **Two Greek "what if" plans for unity, both ignored (c. 546 BCE).** After the Persian conquest of Ionia, Herodotus reports two pieces of advice:
     - Bias of Priene told the Ionians "to put out to sea and sail all together to Sardo and then found one city for all Ionians".
     - Earlier, Thales of Miletus advised them to "make one common place of counsel, which should be in Teos … and the state of the other cities should be held to be no other than if they were but townships".
     — Herodotus 1.170 (Godley, Loeb I, scan `herodotus01hero`, pp. 211–212) — high (as Herodotus' report) — Note: a perfect "why didn't they unite?" box. Thales' plan is the first known proposal for a Greek federal state. Devereaux dates the Ionian synoecism attempt to 547/6, citing Hansen's Inventory introduction (medium).
+    - **Verifier [OK]:** Godley Loeb I scan (herodotus01hero, 'First printed 1920, Revised and Reprinted 1926, 1931...'; a later reprint of the same text), 1.170 exact, incl. 'put out to sea and sail all together to Sardo and then found one city for all Ionians' and Thales' plan (given 'before the destruction'). Date c. 546: Herodotus gives no year; it follows Harpagus' conquest of Ionia after the fall of Sardis (c. 547/6). Print 'about 546 BCE'.
 
 ---
 
@@ -209,17 +215,24 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ### 2A. Acropolis ("high city")
 
-57. **Most poleis had an acropolis, the high, fortified part of the town. In early texts *polis* itself could mean the same as *akropolis*.** — Hansen 2006, p. 40 (and pp. 56–57: the "fortified place" sense becomes rare in the Archaic and Classical periods) — high.
-58. **The acropolis was a refuge and a sacred centre. In Athens it was "Athens' citadel, sacred center, and treasury".** — Lang & Camp, *The Athenian Citizen* (Agora Picture Book 4, rev. ed. ASCSA 2004), p. 7, https://warwick.ac.uk/fac/arts/classics/intranets/staff/rowan/bsanumismatics/the_athenian_citizen_picture_gudie_book.pdf — high.
-59. **In Athens before Theseus' synoecism, "the city consisted of the present citadel and the district beneath it looking rather towards the south"; the oldest temples were on or near the citadel.** — Thucydides 2.15 (Crawley) — high (as Thucydides' view).
-60. **The tyrant's move: in 561/0 BCE Peisistratos used a bodyguard of "club-bearers" to seize the Acropolis.** — [Aristotle], *Athenian Constitution* 14 (F. G. Kenyon translation, Gutenberg #26095: "he made an attack with them on the people and seized the Acropolis. This happened in the archonship of Comeas, thirty-one years after the legislation of Solon") — high (text); the year 561/0 is the standard conversion of Comeas' archonship, UNVERIFIED in a source this session — Note: whoever held the acropolis held the city. Chapter 15 tells the story.
-61. **Not every polis had one.** Megara Hyblaia's site "was completely flat" and had "nothing here to resemble an acropolis". Aristotle thought "an acropolis is suited to an oligarchy or a monarchy, but a plain to a democracy". — K. Moniz, McMaster MA thesis 2014, p. 52 (citing De Angelis 2003, p. 14), https://macsphere.mcmaster.ca/bitstream/11375/16340/1/K.%20Moniz-Final%20M.A.%20Thesis.pdf; *Politics* 7.11, 1330b (Jowett 1885) — medium (thesis); high (Aristotle).
+57. [OK] **Most poleis had an acropolis, the high, fortified part of the town. In early texts *polis* itself could mean the same as *akropolis*.** — Hansen 2006, p. 40 (and pp. 56–57: the "fortified place" sense becomes rare in the Archaic and Classical periods) — high.
+    - **Verifier [OK]:** Hansen 2006 pp. 40, 56-57: 'The original sense fortified place (akropolis) is already rare in the Archaic and Classical periods'.
+58. [OK] **The acropolis was a refuge and a sacred centre. In Athens it was "Athens' citadel, sacred center, and treasury".** — Lang & Camp, *The Athenian Citizen* (Agora Picture Book 4, rev. ed. ASCSA 2004), p. 7, https://warwick.ac.uk/fac/arts/classics/intranets/staff/rowan/bsanumismatics/the_athenian_citizen_picture_gudie_book.pdf — high.
+    - **Verifier [OK]:** Lang & Camp, Agora Picture Book 4 (rev. 2004), PDF opened: 'the Acropolis, which was Athens' citadel, sacred center, and treasury' is on p. 6, not p. 7.
+59. [OK] **In Athens before Theseus' synoecism, "the city consisted of the present citadel and the district beneath it looking rather towards the south"; the oldest temples were on or near the citadel.** — Thucydides 2.15 (Crawley) — high (as Thucydides' view).
+    - **Verifier [OK]:** Crawley, checked in the scan of the Dent/Everyman edition (archive.org pelocrawleyr00thucuoft, '[1914]', Crawley 1840-1893): 'Before this the city consisted of the present citadel and the district beneath it looking rather towards the south.' Exact.
+60. [HEDGE] **The tyrant's move: in 561/0 BCE Peisistratos used a bodyguard of "club-bearers" to seize the Acropolis.** — [Aristotle], *Athenian Constitution* 14 (F. G. Kenyon translation, Gutenberg #26095: "he made an attack with them on the people and seized the Acropolis. This happened in the archonship of Comeas, thirty-one years after the legislation of Solon") — high (text); the year 561/0 is the standard conversion of Comeas' archonship, UNVERIFIED in a source this session — Note: whoever held the acropolis held the city. Chapter 15 tells the story.
+    - **Verifier [HEDGE]:** Kenyon's 1891 translation checked in the scan (archive.org aristotleonathen00arisrich, Bell 1891): 'After he had got these "club-bearers," as they were called, he made an attack with them on the people and seized the Acropolis. This happened in the [archonship of Comeas]'. Kenyon's own index dates Comeas to '560 B.C.'; the modern convention (used by the Ch. 15 dossier) is 561/0. Print 'in 561 or 560 BCE' or 'about 560 BCE'. Kenyon died 1952 (archive authority record 1863-1952): public domain in the USA and in life+70 countries since 2023.
+61. [OK] **Not every polis had one.** Megara Hyblaia's site "was completely flat" and had "nothing here to resemble an acropolis". Aristotle thought "an acropolis is suited to an oligarchy or a monarchy, but a plain to a democracy". — K. Moniz, McMaster MA thesis 2014, p. 52 (citing De Angelis 2003, p. 14), https://macsphere.mcmaster.ca/bitstream/11375/16340/1/K.%20Moniz-Final%20M.A.%20Thesis.pdf; *Politics* 7.11, 1330b (Jowett 1885) — medium (thesis); high (Aristotle).
+    - **Verifier [OK]:** Moniz 2014 p. 52 opened: 'As the main site of Megara Hyblaea was completely flat, there is nothing here to resemble an acropolis' (citing De Angelis 2003); Politics 7.11 in Jowett 1885: 'an acropolis is suited to an oligarchy or a monarchy, but a plain to a democracy'. Exact.
 
 ### 2B. Agora (the open square)
 
-62. **The agora was the centre of public life: "a large open square where all the citizens could assemble".** It was used for markets, religious processions, athletic contests, military training, theatrical performances and ostracisms. Around its edges stood the Council House, magistrates' offices, archives, mint and lawcourts. — Lang & Camp 2004, p. 5 — high — Note: in Classical Athens. In 600 BCE the Athenian Agora had few buildings.
-63. **Boundary stones marked the edge of Athens' Agora.** Lang & Camp's caption: "Boundary stone of the Agora, ca. 500 b.c. In letters which run right to left the inscription reads: 'I am the boundary of the Agora.'" — Lang & Camp 2004, p. 5, fig. 4 — high — Note: the Agathe database lists the "Boundary Stones of the Agora" monument as "Ca. 500 B.C." (https://agathe.gr/id/agora/monument/boundary%20stones%20of%20the%20agora).
-64. **The two Agora boundary stones (*horoi*) found in place:**
+62. [OK] **The agora was the centre of public life: "a large open square where all the citizens could assemble".** It was used for markets, religious processions, athletic contests, military training, theatrical performances and ostracisms. Around its edges stood the Council House, magistrates' offices, archives, mint and lawcourts. — Lang & Camp 2004, p. 5 — high — Note: in Classical Athens. In 600 BCE the Athenian Agora had few buildings.
+    - **Verifier [OK]:** Lang & Camp 2004 p. 5, exact.
+63. [OK] **Boundary stones marked the edge of Athens' Agora.** Lang & Camp's caption: "Boundary stone of the Agora, ca. 500 b.c. In letters which run right to left the inscription reads: 'I am the boundary of the Agora.'" — Lang & Camp 2004, p. 5, fig. 4 — high — Note: the Agathe database lists the "Boundary Stones of the Agora" monument as "Ca. 500 B.C." (https://agathe.gr/id/agora/monument/boundary%20stones%20of%20the%20agora).
+    - **Verifier [OK]:** Lang & Camp 2004 p. 5, fig. 4, caption exact. Agathe lists AgoraPicBk 4 (2004) p. 5 fig. 4 under I 7039, so the photo is I 7039 (the retrograde one). Agathe monument record: 'Ca. 500 B.C.', 'displayed in Agora Museum'.
+64. [OK] **The two Agora boundary stones (*horoi*) found in place:**
     - **I 5510** (IG I³ 1087):
       - found in situ on 27 February 1938 at the southwest corner of the square, east of the Tholos, at a fork in the ancient road;
       - coarse-grained white marble;
@@ -232,92 +245,125 @@ Format: **claim** — source (URL + locus) — confidence — note.
       - "Inscription written retrograde" (right to left);
       - its top is "worn smooth by traffic".
     — Agathe.gr records, https://agathe.gr/id/agora/object/i%205510 and https://agathe.gr/id/agora/object/i%207039 — high — Note: IG numbers and the Greek text ΗΟΡΟΣ ΕΙΜΙ ΤΕΣ ΑΓΟΡΑΣ (*horos eimi tes agoras*) are from the Commons file descriptions by Mark Landon (CC BY 4.0) (medium). Both stones are now in the Agora Museum, with copies on site (Commons descriptions). The worn top is a lovely detail: 2,500 years of feet.
-65. **The Agora boundary stones date from the decade or so of Cleisthenes' reforms (508/7 BCE).** This is a common interpretation, but no source opened this session states it. UNVERIFIED — Note: print only "about 500 BCE".
-66. **Building the Archaic Athenian Agora, with dates from the Agathe database:**
+    - **Verifier [OK]:** Agathe records opened (agathe.gr object I 5510, I 7039). I 5510: 'Found in situ at the fork in the ancient road ca. 4.00 m. south of the fork in the Great Drain, to the East of the Tholos'; 'corners of its upper [part] are much rubbed'; coarse white marble with bluish streaks; H. 1.20, W. 0.31, Th. 0.19; letters 0.024-0.043; date field 27 February 1938. ('Southwest corner' is from the Commons description, not Agathe; fine as location.) I 7039: 'Top worn smooth by traffic'; 'Inscription written retrograde across top and along left side'; fine-grained off-white marble; found 'in west end of the Middle Stoa, south of Pier 1, by Road 7'; H. (exposed) 0.68, W. 0.315, Th. 0.135; 27 July 1967. Both in the Agora Museum with copies on site (Commons descriptions by Mark Landon; Agathe monument record 'displayed in Agora Museum'). IG I3 1087/1088 numbers not checked in IG: give only Agora inventory numbers.
+65. [HEDGE] **The Agora boundary stones date from the decade or so of Cleisthenes' reforms (508/7 BCE).** This is a common interpretation, but no source opened this session states it. UNVERIFIED — Note: print only "about 500 BCE".
+    - **Verifier [HEDGE]:** Still no source opened that links the horoi to Cleisthenes. Keep 'around 500 BCE'; if the writer wants the link: 'perhaps set up at the time of the new democracy'.
+66. [OK] **Building the Archaic Athenian Agora, with dates from the Agathe database:**
     - the Altar of the Twelve Gods, 550–500 BCE (patron given as "Peisistratos the Younger");
     - the Panathenaic Way, 6th century BCE onwards;
     - the Royal Stoa, late 6th–5th century BCE;
     - the Southeast Fountain House, late 6th century BCE;
     - later buildings: the Tholos c. 470 BCE and the Bouleuterion 450–400 BCE.
     — https://agathe.gr/id/agora/monument/altar%20of%20the%20twelve%20gods ; …/panathenaic%20way ; …/royal%20stoa ; …/southeast%20fountain%20house ; …/tholos ; …/bouleuterion — high — Note: Thucydides (6.54) says the younger Peisistratos, son of Hippias, dedicated the altar as archon (not checked this session). The Altar of the Twelve Gods was the point from which road distances from Athens were measured (UNVERIFIED this session).
-67. **Megara Hyblaia's agora was planned from the start and left empty for about a century.** "No building was erected in this space during approximately the first century of its existence". It was a trapezoid of roughly 58 m (north), 71 m (south), 44 m (west) and 30 m (east) at the crossing of the main streets. — Moniz 2014, pp. 51–52, citing Auberson, Vallet & Villard, *Mégara Hyblaea* I (1976) 387, and Holloway 1991, 52 — medium (thesis citing the excavation report) — Note: the earliest known example of a city reserving empty public space in its plan. Ideal for the diagram: an empty square first, buildings later.
-68. **Megara Hyblaia's agora buildings (Archaic):**
+    - **Verifier [OK]:** Agathe monument records opened: Altar of the Twelve Gods 550-500 B.C., patron 'Peisistratos the Younger'; Panathenaic Way 6th B.C.-12th A.D.; Royal Stoa 'Late 6th B.C. to 5th B.C.'; SE Fountain House 'Late 6th B.C.'; Tholos ca. 470; Bouleuterion 450-400. Thuc. 6.54 checked in Crawley's scan: the younger Pisistratus, son of Hippias, 'dedicated during his term of office the altar to the twelve gods in the market-place'. Distances: Herodotus 2.7 (Godley I) measures a journey 'from the altar of the twelve gods at Athens to the temple of Olympian Zeus at Pisa', which supports 'a starting point for distances' (say 'Herodotus uses it as a starting point for measuring distances').
+67. [HEDGE] **Megara Hyblaia's agora was planned from the start and left empty for about a century.** "No building was erected in this space during approximately the first century of its existence". It was a trapezoid of roughly 58 m (north), 71 m (south), 44 m (west) and 30 m (east) at the crossing of the main streets. — Moniz 2014, pp. 51–52, citing Auberson, Vallet & Villard, *Mégara Hyblaea* I (1976) 387, and Holloway 1991, 52 — medium (thesis citing the excavation report) — Note: the earliest known example of a city reserving empty public space in its plan. Ideal for the diagram: an empty square first, buildings later.
+    - **Verifier [HEDGE]:** Moniz pp. 51-52 opened: wording exact; dimensions in his n. 124 (58/71/44/30 m) after Auberson, Vallet & Villard 1976 (not opened). But the Copenhagen Inventory (no. 36, Megara, p. c. 213-214) reports two views: districts 'laid out around a central agora' from the start (Vallet et al. 1976), or scattered early habitation areas 'superseded in C7l by a centralised urban layout' (Treziny 1999); and it notes a monumental building of c. 640 on the agora's south side. So 'empty for about a century' is the excavators' reading, and 'earliest known' is too strong. Safe: 'At Megara Hyblaia the settlers seem to have kept an open space for the agora, and for two or three generations nobody built on it.'
+68. [HEDGE] **Megara Hyblaia's agora buildings (Archaic):**
     - a hero shrine (building d), c. 630 BCE;
     - a stoa 41.45 × 5.9 m on the north side (building e), third quarter of the 7th century;
     - a second stoa, 22.5 × 3.8 m, on the east side (building f), end of the 7th century;
     - small temples, 650–600 BCE;
     - a banquet hall (*hestiatorion*, building b), second half of the 6th century.
     — Moniz 2014, pp. 53–55 (after Auberson, Vallet & Villard 1976) — medium.
+    - **Verifier [HEDGE]:** Moniz pp. 53-55 (thesis) only; the Inventory instead mentions a 6th-c. public building near the agora and a monumental structure 'from c.640 on the south side of the agora ... furnished with banquet rooms'. Dates and sizes of individual buildings: use only in a diagram caption with 'about', or omit.
 
 ### 2C. Streets, grids and Hippodamus
 
-69. **Megara Hyblaia (Sicily), founded by Megarians c. 728 BCE (traditional), shows planned streets and house plots from its first generation.**
+69. [HEDGE] **Megara Hyblaia (Sicily), founded by Megarians c. 728 BCE (traditional), shows planned streets and house plots from its first generation.**
     - Thucydides says the Megarians "lived two hundred and forty-five years" at Megara Hyblaia before Gelon expelled them. Since Gelon's attack is put at 483/2, the foundation works out at 728/7 by this count.
     - Settler houses of the second half of the 8th century line up with the streets. The streets run on two axes about 21° apart, both with 8th-century houses.
     — Thucydides 6.4 (Crawley); Moniz 2014, pp. 47–51 (citing De Angelis 2003, Holloway 1991) — high (Thucydides); medium (archaeology via thesis) — Note: hedge "the earliest planned town". Safe: "one of the earliest planned Greek towns known". Ward-Perkins, quoted by Kirkpatrick 2015, p. 53: "a neatly rectilinear, near-orthogonal layout could be applied to a Sicilian Greek colony as early as 650-600 BC" (low, secondary quotation). The French excavators (École française de Rome, from 1949) think the town grew outward from the agora, reaching the western plateau in the first half of the 7th century. — Institut Arkaia (Aix-Marseille), https://institut-arkaia.univ-amu.fr/en/fieldwork/megara — high.
-70. **The first houses at Megara Hyblaia were single rooms, given as "about 4.5 m²".** — Moniz 2014, p. 50 (citing De Angelis 2003, p. 17; Holloway 1991, pp. 50–51) — low — Note: PROBABLY A SLIP for "about 4.5 m square" (about 20 m²). A room of 4.5 m² is the size of a walk-in cupboard. UNVERIFIED: the verifier must check De Angelis 2003 before printing any figure.
-71. **Halieis (southern Argolid) was replanned in the 6th century BCE with an orthogonal grid.** Its acropolis, fortified at least 50 years earlier, was destroyed c. 590–580 BCE (much Laconian pottery in the debris). The lower town was then laid out in two zones of insulae, each with eight parallel equally spaced streets. The eastern zone is based on a great square 221 m on a side. — T. D. Boyd & M. H. Jameson, "Urban and Rural Land Division in Ancient Greece", *Hesperia* 50 (1981) 327–342, pp. 327–329, https://www.ascsa.edu.gr/uploads/media/hesperia/147876.pdf — high — Note: a good "ordinary polis" of Part III's own period. Hansen (2006) and Boyd & Jameson stress that most Archaic towns were *not* gridded.
-72. **Boyd & Jameson: "Greek houses in planned cities tend to be square, or nearly so, measuring about 50 or 60 feet on a side."** — *Hesperia* 50 (1981), p. 331 — high — Note: about 15–18 m square.
-73. **Hippodamus of Miletus, in Aristotle's words: "Hippodamus, the son of Euryphon, a native of Miletus, the same who invented the art of planning cities, and who also laid out the Piraeus".** He was eccentric (long hair, expensive ornaments, the same cheap warm cloak in winter and summer) and "the first person not a statesman who made enquiries about the best form of government". His ideal city had 10,000 citizens in three classes. — *Politics* 2.8, 1267b (Jowett 1885, vol. 1, pp. 46–47) — high — Note: DATE WARNING. Hippodamus worked in the 5th century BCE (he laid out the Piraeus). That is after Part III, and grid plans like Megara Hyblaia's are 200+ years older. So he did not invent the grid: "invented" is Aristotle's claim. Kirkpatrick 2015 (UVic MA thesis, p. 1) gives c. 480–408 BCE (low).
-74. **Aristotle on grids versus mazes.** Private houses are "more agreeable and generally more convenient, if the streets are regularly laid out after the modern fashion which Hippodamus introduced". But for security in war "the antiquated mode of building, which made it difficult for strangers to get out of a town and for assailants to find their way in, is preferable". His solution is to plan only some quarters. — *Politics* 7.11, 1330b (Jowett 1885) — high — Note: a fun pair for the diagram: grid town versus tangle town.
+    - **Verifier [HEDGE]:** Thuc. 6.4 checked in Crawley's scan: Lamis at Trotilus, Leontini, Thapsus; 'founded a place called the Hyblaean Megara; Hyblon, a Sicel king, having given up the place and inviting them thither. Here they lived two hundred and forty-five years', expelled by Gelo. Inventory no. 36: Thucydides' figures give 728; 'Greek presence at Megara from C8m'. Mège (2013, HAL): foundation debated '750 BC or 733 BC', 'anyway in the second half of the 8th century'. Institut Arkaia page opened: founded 'in the second half of the 8th century BC'; growth 'initially grouped around the agora'; western plateau reached 'at the beginning, or more broadly in the first half of the 7th century'. The 8th-century date of the regular grid is debated (Inventory: Treziny dates the centralised layout to the later 7th c.). Safe: 'founded about 728 BCE (traditional date; the archaeology suggests the mid- to late 700s), it is one of the earliest Greek towns with planned streets'. The 21-degree axes: thesis only.
+70. [CUT] **The first houses at Megara Hyblaia were single rooms. [Size figure "about 4.5 m²" CUT: unverifiable.]** — Moniz 2014, p. 50 (citing De Angelis 2003, p. 17; Holloway 1991, pp. 50–51) — low — Note: PROBABLY A SLIP for "about 4.5 m square" (about 20 m²). A room of 4.5 m² is the size of a walk-in cupboard. UNVERIFIED: the verifier must check De Angelis 2003 before printing any figure.
+    - **Verifier [CUT]:** 'About 4.5 m2' (Moniz p. 50, citing De Angelis 2003 and Holloway 1991) could not be checked: De Angelis and Holloway not reachable; no other source with a figure found. A 4.5 m2 house is implausible; do not print any size. Safe: 'The first settlers' houses were single small rooms' (Moniz; Nicholson's Reed College field notes: 'One-room houses were the rule for the first colonists').
+71. [OK] **Halieis (southern Argolid) was replanned in the 6th century BCE with an orthogonal grid.** Its acropolis, fortified at least 50 years earlier, was destroyed c. 590–580 BCE (much Laconian pottery in the debris). The lower town was then laid out in two zones of insulae, each with eight parallel equally spaced streets. The eastern zone is based on a great square 221 m on a side. — T. D. Boyd & M. H. Jameson, "Urban and Rural Land Division in Ancient Greece", *Hesperia* 50 (1981) 327–342, pp. 327–329, https://www.ascsa.edu.gr/uploads/media/hesperia/147876.pdf — high — Note: a good "ordinary polis" of Part III's own period. Hansen (2006) and Boyd & Jameson stress that most Archaic towns were *not* gridded.
+    - **Verifier [OK]:** Boyd & Jameson, Hesperia 50 (1981), PDF opened, pp. 327-329: acropolis 'fortified at least fifty years earlier, suffered destruction ca. 590-580 B.C. with much Lakonian pottery'; 'an orthogonally planned settlement of the 6th century'; 'Each zone consists of eight parallel streets, equally spaced'; 'The length of the side of this square is 221 m.' (centre of Street 1 to centre of Street 8). The closing remark that Hansen and Boyd & Jameson 'stress that most Archaic towns were not gridded' was not found in either: drop it.
+72. [OK] **Boyd & Jameson: "Greek houses in planned cities tend to be square, or nearly so, measuring about 50 or 60 feet on a side."** — *Hesperia* 50 (1981), p. 331 — high — Note: about 15–18 m square.
+    - **Verifier [OK]:** Boyd & Jameson p. 331, exact.
+73. [OK] **Hippodamus of Miletus, in Aristotle's words: "Hippodamus, the son of Euryphon, a native of Miletus, the same who invented the art of planning cities, and who also laid out the Piraeus".** He was eccentric (long hair, expensive ornaments, the same cheap warm cloak in winter and summer) and "the first person not a statesman who made enquiries about the best form of government". His ideal city had 10,000 citizens in three classes. — *Politics* 2.8, 1267b (Jowett 1885, vol. 1, pp. 46–47) — high — Note: DATE WARNING. Hippodamus worked in the 5th century BCE (he laid out the Piraeus). That is after Part III, and grid plans like Megara Hyblaia's are 200+ years older. So he did not invent the grid: "invented" is Aristotle's claim. Kirkpatrick 2015 (UVic MA thesis, p. 1) gives c. 480–408 BCE (low).
+    - **Verifier [OK]:** Jowett 1885 pp. 46-47 checked in the scan: Hippodamus 'invented the art of planning cities, and ... also laid out the Piraeus'; 'flowing hair and expensive ornaments; and yet he dressed himself in the same cheap warm garment both in winter and summer'; 'the first person not a statesman who made enquiries about the best form of government'; 10,000 citizens in three parts. Kirkpatrick's 480-408 dates: not checked; print '400s BCE'.
+74. [OK] **Aristotle on grids versus mazes.** Private houses are "more agreeable and generally more convenient, if the streets are regularly laid out after the modern fashion which Hippodamus introduced". But for security in war "the antiquated mode of building, which made it difficult for strangers to get out of a town and for assailants to find their way in, is preferable". His solution is to plan only some quarters. — *Politics* 7.11, 1330b (Jowett 1885) — high — Note: a fun pair for the diagram: grid town versus tangle town.
+    - **Verifier [OK]:** Jowett 1885 (7.11) checked in the scan: exact.
 
 ### 2D. Walls and gates
 
-75. **Walls were the norm by the 4th century BCE, not always in the Archaic period.**
+75. [OK] **Walls were the norm by the 4th century BCE, not always in the Archaic period.**
     - Of the 869 located poleis, 438 have Archaic and/or Classical walls, and 91 more are called fortified in texts.
     - Hansen presumes "in the fourth century B.C. almost every polis town was fortified".
     - Early walls: Smyrna "was a fortified city already in the ninth century bc"; Miletus by c. 700; Paphos and Salamis in Cyprus had walls in the 8th century.
     — Hansen 2008, p. 259; Hansen 2006, pp. 45–46 — high.
-76. **Walls cost money: Thasos.** Herodotus says the Thasians used their mining wealth to build warships and "encompass themselves with stronger walls". In 491 BCE Darius ordered them to destroy the walls. Their revenue was usually 200 talents a year, up to 300, from the mainland and the mines. Herodotus himself saw the old Phoenician mines on Thasos. — Herodotus 6.46–47 (Godley, Loeb III, 1922; 1938 reprint scan `herodotuswitheng03herouoft`) — high (as Herodotus reports) — Note: Thasos' city gates carry relief sculptures of gods (Commons photos by Mark Landon, CC BY 4.0). Their date (c. 500 BCE and later) is UNVERIFIED this session; the EFA pages give only bibliography.
-77. **Olynthus' North Hill (planned c. 432 BCE) shows what a grid of houses looked like:**
+    - **Verifier [OK]:** Hansen 2008 p. 259 and Hansen 2006 pp. 45-46, exact ('Smyrna was a fortified city already in the ninth century bc, and ... Miletos was c.700').
+76. [OK] **Walls cost money: Thasos.** Herodotus says the Thasians used their mining wealth to build warships and "encompass themselves with stronger walls". In 491 BCE Darius ordered them to destroy the walls. Their revenue was usually 200 talents a year, up to 300, from the mainland and the mines. Herodotus himself saw the old Phoenician mines on Thasos. — Herodotus 6.46–47 (Godley, Loeb III, 1922; 1938 reprint scan `herodotuswitheng03herouoft`) — high (as Herodotus reports) — Note: Thasos' city gates carry relief sculptures of gods (Commons photos by Mark Landon, CC BY 4.0). Their date (c. 500 BCE and later) is UNVERIFIED this session; the EFA pages give only bibliography.
+    - **Verifier [OK]:** Godley Loeb III scan ('First Printed, 1922. Reprinted, 1928, 1938'), 6.46-47: 'encompass themselves with stronger walls'; revenue 'two hundred talents, and three hundred when the revenue was greatest'; 'I myself have seen these mines'; 'The Thasians at the king's command destroyed their walls'; Godley's note gives 491. The gate reliefs' dates remain unverified: caption them 'Thasos city gate (Classical)' only after a check, or 'Thasos city wall gate'.
+77. [OK] **Olynthus' North Hill (planned c. 432 BCE) shows what a grid of houses looked like:**
     - long north–south "avenues" and east–west "streets", most "slightly less than 5 metres" wide, the main avenue about 5.85 m;
     - blocks "of uniform size, 86.6 m. from east to west by 35.5 m. from north to south";
     - "ten houses, each about 17 m. square, to each block, five … on each of the long sides".
     Robinson dated the layout to after "the synoecism of the thirty-two Chalcidic cities in 432 B.C." — D. M. Robinson, "The Residential Districts and the Cemeteries at Olynthos", *AJA* 36 (1932) 118–138, pp. 119–120 (offprint PDF, Bibliothèque Salomon Reinach), https://tpsalomonreinach.mom.fr/files/original/6b68b59f8378cb6835fa6d3edc8f33fd40205cb8.pdf — high (excavator's report) — Note: a house of about 17 × 17 m is about 290 m², including its courtyard. Classical, not Archaic; label it so on the diagram.
-78. **Olynthus' North Hill "encompassed perhaps 360 houses, suggesting a population here on the order of 2000-3000 people".** Philip II captured and destroyed the city in 348 BCE. — Cahill, *CW* 93 (2000) 497, quoted in Kirkpatrick 2015, p. 51; destruction p. 53 — medium (secondary quotation of Cahill) — Note: Westgate's BMCR review of Cahill (2002) adds that the abandonment and looting took years, not a single day.
+    - **Verifier [OK]:** Robinson, AJA 36 (1932) pp. 119-120, offprint opened: 'slightly less than 5 metres', 'about 5.85 m. broad', 'blocks of uniform size, 86.6 m. from east to west by 35.5 m. from north to south', 'ten houses, each about 17 m. square, to each block, five (with common lateral walls) on each of the long sides', 'the synoecism of the thirty-two Chalcidic cities in 432 B.C.'. Note: 432 is Robinson's dating of the expansion; later work (Cahill) is similar.
+78. [HEDGE] **Olynthus' North Hill "encompassed perhaps 360 houses, suggesting a population here on the order of 2000-3000 people".** Philip II captured and destroyed the city in 348 BCE. — Cahill, *CW* 93 (2000) 497, quoted in Kirkpatrick 2015, p. 51; destruction p. 53 — medium (secondary quotation of Cahill) — Note: Westgate's BMCR review of Cahill (2002) adds that the abandonment and looting took years, not a single day.
+    - **Verifier [HEDGE]:** Cahill via Kirkpatrick (secondary, not opened). Destruction by Philip II in 348 confirmed by Hansen 2006 p. 53 (andrapodismos of the Olynthians in 348). Print 'a few hundred houses' rather than 360/2,000-3,000.
 
 ### 2E. Sanctuaries and temples
 
-79. **Temples are "the best-known form of monumental architecture in Greece from the second half of the eighth century onwards"; there were none in the Mycenaean world.** — Hansen 2006, p. 42 — high.
-80. **Every polis had its own festivals and its own set of gods.** — Hansen 2006, p. 50 — high.
-81. **Laws were put up in sanctuaries.** The Dreros law was cut on the east wall of the temple of Apollo Delphinios, one of eight inscriptions there. Gagarin suggests the high, prominent temple was chosen to show the law's importance. — De Rossi 2017, pp. 7–8 and n. 1 — high.
-82. **Dreros' temple also held three small hammered-bronze statues (*sphyrelata*) of the 7th century BCE, Apollo, Artemis and Leto, now in Heraklion.** — Commons category "Apollonian Triad AMH 245-247", and the file "Χάλκινο έλασμα Αθηνάς ΑΜΗ 9032.jpg" (bronze Athena from Dreros, 7th century BCE, Heraklion Museum) — low–medium (Commons descriptions; museum record not opened) — Note: optional image.
+79. [OK] **Temples are "the best-known form of monumental architecture in Greece from the second half of the eighth century onwards"; there were none in the Mycenaean world.** — Hansen 2006, p. 42 — high.
+    - **Verifier [OK]:** Hansen 2006 p. 42, exact.
+80. [OK] **Every polis had its own festivals and its own set of gods.** — Hansen 2006, p. 50 — high.
+    - **Verifier [OK]:** Hansen 2006 p. 50: 'every polis had its own religious festivals and its own pantheon of gods'.
+81. [FIXED] **Laws were put up in sanctuaries.** The Dreros laws were probably displayed on the east wall of the temple of Apollo Delphinios (the stones were found fallen into a nearby cistern), eight inscriptions in all (FIXED from "was cut on the east wall"). Gagarin suggests the high, prominent temple was chosen to show the law's importance. — De Rossi 2017, pp. 7–8 and n. 1 — high.
+    - **Verifier [FIXED]:** The law was not found on the wall: it came from a cistern; the excavators argued the inscribed blocks had fallen from the Delphinion's east wall (BCH 61 (1937) 333; see claim 38). Whitley (Gaia 27, 2024) even suggests the laws were displayed in the small agora. Wording now: 'The Dreros laws were probably displayed on the temple of Apollo (or nearby in the agora)'. Gagarin's view is reported by De Rossi n. 1 as stated.
+82. [HEDGE] **Dreros' temple also held three small hammered-bronze statues (*sphyrelata*) of the 7th century BCE, Apollo, Artemis and Leto, now in Heraklion.** — Commons category "Apollonian Triad AMH 245-247", and the file "Χάλκινο έλασμα Αθηνάς ΑΜΗ 9032.jpg" (bronze Athena from Dreros, 7th century BCE, Heraklion Museum) — low–medium (Commons descriptions; museum record not opened) — Note: optional image.
+    - **Verifier [HEDGE]:** Commons descriptions only (museum records not opened): 'Dreros Medusa 01.jpg' = poros akroterion of Medusa's head, 6th c. BCE, 'from a temple of the agora of Dreros', Heraklion Museum; 'Χάλκινο έλασμα Αθηνάς ΑΜΗ 9032.jpg' = 'A bronze cut-out of Athena ... from Dreros, 7th century BC', Heraklion. The sphyrelata triad category was not opened. Caption with 'from Dreros, 600s BCE (Heraklion Museum)' only after the museum's own label is checked.
 
 ### 2F. Council house, fountain house, gymnasium, theatre
 
-83. **Council (*boule*).** At Dreros "the twenty of the city", perhaps the council, swore to the law (ML p. 3, item 41). In Athens the Council of 500 was chosen by lot (Classical period). Athens' Bouleuterion is dated 450–400 BCE on Agathe; an older council house is often dated c. 500 (UNVERIFIED this session). — Lang & Camp 2004, p. 8; Agathe — high (Agathe and Lang & Camp); UNVERIFIED (the older building's date).
-84. **Fountain houses: public water.** Athens' Southeast Fountain House is "Late 6th B.C." (Agathe). The Commons plan key calls it the SE Fountainhouse, "built c. 525 BC", which Pausanias misidentified as the Enneakrounos. — Agathe monument record; Commons "AgoraAthens5thcentury.png" key — high (Agathe); low (Commons key) — Note: the Met hydria 06.1021.77 (510–500 BCE, tagged "Fountains") shows women at a fountain. Fetching water was women's and slaves' work. Image item I-15.
-85. **Gymnasium and theatre are later additions.** At Priene (4th century BCE) there were two gymnasia and a theatre for about 6,500 people. — W. Raeck, "Vom Main zum Mäander", *Forschung Frankfurt* 2/2005, 9–14, p. 10, https://www.uni-frankfurt.de/36050392/forschung-frankfurt-ausgabe-2-2005-vom-main-zum-maander.pdf — high — Note: for Part III, show the theatre and gymnasium greyed out or dotted ("came later"). For 6th-century Athens, Chapter 28 covers the early Dionysia.
+83. [HEDGE] **Council (*boule*).** At Dreros "the twenty of the city", perhaps the council, swore to the law (ML p. 3, item 41). In Athens the Council of 500 was chosen by lot (Classical period). Athens' Bouleuterion is dated 450–400 BCE on Agathe; an older council house is often dated c. 500 (UNVERIFIED this session). — Lang & Camp 2004, p. 8; Agathe — high (Agathe and Lang & Camp); UNVERIFIED (the older building's date).
+    - **Verifier [HEDGE]:** The Twenty as a council is a guess (De Rossi: offices unknown to us). Agathe Bouleuterion 450-400 confirmed; no Agathe record for an 'Old Bouleuterion' found. Lang & Camp p. 8 not re-checked. Say only 'Classical Athens had a Council of 500 chosen by lot'.
+84. [HEDGE] **Fountain houses: public water.** Athens' Southeast Fountain House is "Late 6th B.C." (Agathe). The Commons plan key calls it the SE Fountainhouse, "built c. 525 BC", which Pausanias misidentified as the Enneakrounos. — Agathe monument record; Commons "AgoraAthens5thcentury.png" key — high (Agathe); low (Commons key) — Note: the Met hydria 06.1021.77 (510–500 BCE, tagged "Fountains") shows women at a fountain. Fetching water was women's and slaves' work. Image item I-15.
+    - **Verifier [HEDGE]:** Agathe: SE Fountain House 'Late 6th B.C.' (confirmed). Commons key 'built c. 525 BC' and the Enneakrounos remark: Commons only (low). Met hydria record not reachable this session (Met search API returns 410; object id unknown): see image 34.
+85. [OK] **Gymnasium and theatre are later additions.** At Priene (4th century BCE) there were two gymnasia and a theatre for about 6,500 people. — W. Raeck, "Vom Main zum Mäander", *Forschung Frankfurt* 2/2005, 9–14, p. 10, https://www.uni-frankfurt.de/36050392/forschung-frankfurt-ausgabe-2-2005-vom-main-zum-maander.pdf — high — Note: for Part III, show the theatre and gymnasium greyed out or dotted ("came later"). For 6th-century Athens, Chapter 28 covers the early Dionysia.
+    - **Verifier [OK]:** Raeck 2005 opened: two gymnasia ('von denen in Priene zwei zu besichtigen sind'); theatre 'mit einem Fassungsvermögen von etwa 6500 Besuchern'.
 
 ### 2G. Cemetery, harbour, chora and villages
 
-86. **The dead were buried outside the town, along the roads.** Thucydides: Athens' war dead "are laid in the public sepulchre in the Beautiful suburb of the city". In the Kerameikos the Sacred Way to Eleusis runs between tombs outside the city wall (Commons, Jebulon, CC0). An Archaic grave marker crowned by a sphinx, 560–550 BCE, was found reused in the Themistoclean wall by the Sacred Gate. — Thucydides 2.34 (Crawley); Commons file descriptions — high (Thucydides); medium (Commons captions) — Note: the 479/8 BCE "Themistoclean" wall reused grave markers, a Part IV link.
-87. **Harbours.** Priene's new town "lay at first directly on the sea" and lost its harbour as the Maeander silted up. Megara Hyblaia had no natural harbour, only a moderately sheltered anchorage, with the best landing at the mouth of the Cantera. — Raeck 2005, p. 9; Moniz 2014, p. 50 (citing Boardman, De Angelis) — high (Raeck); medium (Moniz).
-88. **The chora fed the city.** Hansen: the city was "inextricably linked to its hinterland". Aristotle's best democracy is "where the mass of the people live by agriculture or tending of cattle". In Attica, Osborne's model (reported by Akrigg) has about 50,000 ha under cereals each year, about 35,000 ha of it farmed by roughly 25,000 ordinary citizens. — Hansen 2006, p. 57; *Politics* 6.4, 1318b (Jowett 1885); Akrigg 2019, ch. 4, p. 115 — high (texts); medium (model) — Note: "most citizens were farmers" is safe as "most citizens lived from the land".
-89. **Villages (*komai*) and districts (*demoi*).** Below the polis were smaller settlements: few had more than 1,000 people, most "no more than several hundred". Askra, Hesiod's village in Boeotia, covered about 10 ha and may have had about 1,000 inhabitants. Eretria had more than 50 demes. — Hansen 2006 ch. 12 (Polish translation excerpt) — medium — Note: a nice Hesiod link (Chapter 9).
-90. **Attica's demes.** Cleisthenes "divided the country into thirty groups of demes, ten from the districts about the city, ten from the coast, and ten from the interior. … All who lived in any given deme he declared fellow-demesmen". — *Ath. Pol.* 21 (Kenyon) — high (text) — Note: Chapter 15. The number of demes (139) is UNVERIFIED this session.
-91. **Hansen notes that, unlike medieval kingdoms, the typical polis had only one city, which was also its political centre.** — Hansen 2006, p. 58 — high.
+86. [OK] **The dead were buried outside the town, along the roads.** Thucydides: Athens' war dead "are laid in the public sepulchre in the Beautiful suburb of the city". In the Kerameikos the Sacred Way to Eleusis runs between tombs outside the city wall (Commons, Jebulon, CC0). An Archaic grave marker crowned by a sphinx, 560–550 BCE, was found reused in the Themistoclean wall by the Sacred Gate. — Thucydides 2.34 (Crawley); Commons file descriptions — high (Thucydides); medium (Commons captions) — Note: the 479/8 BCE "Themistoclean" wall reused grave markers, a Part IV link.
+    - **Verifier [OK]:** Thuc. 2.34 in Crawley's scan: 'The dead are laid in the public sepulchre in the Beautiful suburb of the city'. Commons captions confirmed as captions (Jebulon CC0 Street of Tombs; Mollerus CC BY 2.0 sphinx '560-550 BC. From the Themistoclean wall by the Sacred Gate'); not checked against a museum record.
+87. [OK] **Harbours.** Priene's new town "lay at first directly on the sea" and lost its harbour as the Maeander silted up. Megara Hyblaia had no natural harbour, only a moderately sheltered anchorage, with the best landing at the mouth of the Cantera. — Raeck 2005, p. 9; Moniz 2014, p. 50 (citing Boardman, De Angelis) — high (Raeck); medium (Moniz).
+    - **Verifier [OK]:** Raeck 2005: the new town 'lag zunächst unmittelbar am Meer' and lost its harbour role as the Latmian gulf silted up 'in den ersten Jahrhunderten n. Chr.' (so: in the first centuries CE). Moniz p. 49: 'no natural harbour ... an anchorage with moderate shelter ... the more accessible mouth of the Cantera'.
+88. [HEDGE] **The chora fed the city.** Hansen: the city was "inextricably linked to its hinterland". Aristotle's best democracy is "where the mass of the people live by agriculture or tending of cattle". In Attica, Osborne's model (reported by Akrigg) has about 50,000 ha under cereals each year, about 35,000 ha of it farmed by roughly 25,000 ordinary citizens. — Hansen 2006, p. 57; *Politics* 6.4, 1318b (Jowett 1885); Akrigg 2019, ch. 4, p. 115 — high (texts); medium (model) — Note: "most citizens were farmers" is safe as "most citizens lived from the land".
+    - **Verifier [HEDGE]:** Hansen p. 57 exact ('inextricably linked to its hinterland'); Politics 6.4 in Jowett: 'the mass of the people live by agriculture or tending of cattle'; Akrigg p. 115: Osborne assumed 'something like 50,000 ha ... (about 20 per cent of the total land area)'. The '35,000 ha by 25,000 citizens' split was not found on the page read: omit.
+89. [FIXED] **Villages (*komai*) and districts (*demoi*).** Below the polis were smaller settlements: few had more than 1,000 people, most "no more than several hundred". Askra, Hesiod's village in Boeotia, covered about 10 ha and may have had about 1,000 inhabitants. Eretria had some sixty demes (Hansen 2006 p. 59; FIXED from "more than 50"). — Hansen 2006 ch. 12 (Polish translation excerpt) — medium — Note: a nice Hesiod link (Chapter 9).
+    - **Verifier [FIXED]:** Eretria: Hansen 2006 p. 59 (English) says 'some sixty territorial communes (demoi)', not 'more than 50'. The village sizes and Askra figures rest on the Polish translation only: hedge ('most villages had a few hundred people').
+90. [FIXED] **Attica's demes.** Cleisthenes "divided the country into thirty groups of demes, ten from the districts about the city, ten from the coast, and ten from the interior. … All who lived in any given deme he declared fellow-demesmen". — *Ath. Pol.* 21 (Kenyon) — high (text) — Note: Chapter 15. The number of demes (139) is UNVERIFIED this session.
+    - **Verifier [FIXED]:** The Gutenberg wording ('divided the country into thirty groups of demes') is NOT Kenyon's 1891 text: the 1891 scan reads 'Further, he divided the country by demes into thirty parts, ten from the districts about the city, ten from the coast, and ten from the interior. These he called Trittyes ... All who lived in any given deme he declared fellow-demesmen'. The Gutenberg file ('Sir Frederic G. Kenyon') is evidently Kenyon's later Oxford translation (1920). Quote the 1891 wording, or credit 'trans. F. G. Kenyon (Oxford, 1920)' after checking that scan. Number of demes: Kenyon's 1891 note says Herodotus implies 100 and there were 176 in the 3rd century; 139 (the usual modern figure) was not checked: print 'more than a hundred'.
+91. [OK] **Hansen notes that, unlike medieval kingdoms, the typical polis had only one city, which was also its political centre.** — Hansen 2006, p. 58 — high.
+    - **Verifier [OK]:** Hansen 2006 p. 58, exact sense.
 
 ### 2H. Who lived there
 
-92. **Three groups of inhabitants (Hansen's ideal type):**
+92. [OK] **Three groups of inhabitants (Hansen's ideal type):**
     - adult male citizens with their families;
     - free non-citizens (*xenoi*, often *metoikoi*, metics);
     - slaves (*douloi*).
     "Besides citizens and the slaves of citizens there was in every polis a large population of free non-citizens … very seldom admitted to citizenship." — Hansen 2006, pp. 35, 40–41 — high.
-93. **Citizens meant adult males. Women and children of citizen families belonged to the citizen community but did not vote or hold office.** Only adult male citizens used the ethnic as a surname. — Hansen 2006, pp. 40, 60 — high — Note: say plainly that perhaps a quarter or less of a polis's people could vote. That ratio is an inference: Devereaux's footnote estimate is "adult males around a quarter of the population" (low).
-94. **How Athenian citizenship worked:**
+    - **Verifier [OK]:** Hansen 2006 pp. 35-36 and 40-41: 'So besides citizens and the slaves of citizens there was in every polis a large population of free non-citizens who had settled ... and were very seldom admitted to citizenship'.
+93. [OK] **Citizens meant adult males. Women and children of citizen families belonged to the citizen community but did not vote or hold office.** Only adult male citizens used the ethnic as a surname. — Hansen 2006, pp. 40, 60 — high — Note: say plainly that perhaps a quarter or less of a polis's people could vote. That ratio is an inference: Devereaux's footnote estimate is "adult males around a quarter of the population" (low).
+    - **Verifier [OK]:** Hansen 2006 pp. 40, 60. The 'quarter' ratio is an inference (Devereaux): print 'only a minority (perhaps a quarter)'.
+94. [OK] **How Athenian citizenship worked:**
     - **By 451/0 BCE:** "on the motion of Pericles … no one should be admitted to the franchise who was not of citizen birth by both parents".
     - **In the 4th century:** citizens were enrolled in their deme at 18, after the demesmen voted on oath that the candidate was old enough and free-born.
     — *Ath. Pol.* 26.4, 42.1 (Kenyon) — high (text) — Note: both rules are later than Part III. Archaic rules are poorly known. Aristotle (*Politics* 3.2) notes that in practice a citizen was "one of whom both the parents are citizens".
-95. **Athens' adult male citizens (Hansen's figures, accepted by Akrigg):**
+    - **Verifier [OK]:** Kenyon 1891 scan: 26.4 'it was resolved, on the motion of Pericles, that no one should be admitted to the franchise who was not of citizen birth by both parents' (Kenyon dates 451 B.C.); 42.1 'enrolled among the demesmen at the age of eighteen'.
+95. [HEDGE] **Athens' adult male citizens (Hansen's figures, accepted by Akrigg):**
     - c. 30,000 at the time of the Persian invasion (Patterson: 25,000);
     - at least 60,000 on the eve of the Peloponnesian War (431);
     - c. 25,000 at its end (404);
     - c. 30,000 in the 4th century.
     — J. H. Blok, review of Akrigg 2019, *Classical Review* (2019) 1–3, p. 1, https://dspace.library.uu.nl/handle/1874/391227 — high (as a summary of the scholarly view).
-96. **The only ancient "census": Demetrius of Phaleron (317–307 BCE), as reported by Ctesicles in Athenaeus 6.272c, gave 21,000 Athenians, 10,000 metics and 400,000 *oiketai* (slaves, or perhaps "household members").** "It is now generally accepted that the figure of 400,000 for slaves is simply too high to be credible." — Akrigg 2019, ch. 4, pp. 90–91 — high.
-97. **Slaves in Attica: modern estimates range widely.**
+    - **Verifier [HEDGE]:** Blok's review could not be opened (Utrecht repository returns 403). Akrigg ch. 4 (opened) confirms Hansen's 'total of at least 60,000 citizens in 431'. The 480, 404 and 4th-century figures are not confirmed from an opened page; other scholars put 431 lower (Gomme c. 43,000; Rhodes 45,000-60,000, per search summaries). Print: 'perhaps 30,000 adult male citizens around 480 BCE, and perhaps 40,000-60,000 by 431'.
+96. [OK] **The only ancient "census": Demetrius of Phaleron (317–307 BCE), as reported by Ctesicles in Athenaeus 6.272c, gave 21,000 Athenians, 10,000 metics and 400,000 *oiketai* (slaves, or perhaps "household members").** "It is now generally accepted that the figure of 400,000 for slaves is simply too high to be credible." — Akrigg 2019, ch. 4, pp. 90–91 — high.
+    - **Verifier [OK]:** Akrigg 2019 ch. 4 (PDF opened), pp. 90-91: Athenaeus 272c, 21,000 Athenians, 10,000 metics, 400,000 oiketai; 'it is now generally accepted that the figure of 400,000 for slaves is simply too high to be credible'.
+97. [OK] **Slaves in Attica: modern estimates range widely.**
     - Jones: 20,000–30,000;
     - Scheidel: 30,000–50,000 as a maximum;
     - Jameson: 50,000 as a minimum;
@@ -326,14 +372,19 @@ Format: **claim** — source (URL + locus) — confidence — note.
     - Rhodes: about 100,000;
     - Gomme: 115,000 in 431.
     — Akrigg 2019, ch. 4, pp. 92–93 — high (as a list of estimates) — Note: print "tens of thousands, perhaps 60,000–100,000 at the 5th-century peak (estimates range from 20,000 to over 100,000)".
-98. **Metics.** In the 4th century Hansen suggests about 40,000 non-citizen long-term residents against roughly 100,000–120,000 people in citizen families. In the 430s Thucydides' army figures fit anything from 10,000–15,000 to 20,000–30,000 adult metics. — Akrigg 2019, ch. 4, pp. 129–130 — high (as reported) — Note: Akrigg argues many metics were freed slaves, against Whitehead's view. Blok's review disagrees with Akrigg on this. Present it as debated.
-99. **Athens' total population: written sources point to 150,000–250,000 (Classical); Hansen's urban-area method gives only about 77,000.** — Hansen 2008, p. 273 — high — Note: these are Classical figures. Archaic Athens (c. 600) was much smaller, and no reliable number exists (my judgment; see section 10).
-100. **Slaves in Archaic Athens: Solon "decreed that no Athenian would be sold into slavery, even if he were severely indebted" (594/3).** — Livius, "Solon", https://www.livius.org/articles/person/solon/ — medium (Livius, reputable but secondary; Chapter 15 should source it from *Ath. Pol.* 6) — Note: before Solon, poor Athenians could be enslaved for debt.
+    - **Verifier [OK]:** Akrigg pp. 92-93: Jones (and Hanson) 20,000-30,000; Scheidel 30,000-50,000 as a maximum; Jameson 50,000 as a minimum; Hansen 66,000-93,000; Sargent 70,000-100,000 at the peak; Rhodes 'a round figure of 100,000'; Gomme 115,000 in 431.
+98. [OK] **Metics.** In the 4th century Hansen suggests about 40,000 non-citizen long-term residents against roughly 100,000–120,000 people in citizen families. In the 430s Thucydides' army figures fit anything from 10,000–15,000 to 20,000–30,000 adult metics. — Akrigg 2019, ch. 4, pp. 129–130 — high (as reported) — Note: Akrigg argues many metics were freed slaves, against Whitehead's view. Blok's review disagrees with Akrigg on this. Present it as debated.
+    - **Verifier [OK]:** Akrigg pp. 129-130 (opened): Hansen 'about 40,000 non-citizen long-term residents ... citizen families ... roughly 100,000 to 120,000'; Thucydides' figures 'consistent with a population of 10,000 to 15,000 metics', or 20,000-30,000 if 60,000 citizens.
+99. [HEDGE] **Athens' total population: written sources point to 150,000–250,000 (Classical); Hansen's urban-area method gives only about 77,000.** — Hansen 2008, p. 273 — high — Note: these are Classical figures. Archaic Athens (c. 600) was much smaller, and no reliable number exists (my judgment; see section 10).
+    - **Verifier [HEDGE]:** See claim 26: 77,000 is Hansen's shotgun-method total from the walled area (a minimum-type model), not a count; written sources 150,000-250,000.
+100. [OK] **Slaves in Archaic Athens: Solon "decreed that no Athenian would be sold into slavery, even if he were severely indebted" (594/3).** — Livius, "Solon", https://www.livius.org/articles/person/solon/ — medium (Livius, reputable but secondary; Chapter 15 should source it from *Ath. Pol.* 6) — Note: before Solon, poor Athenians could be enslaved for debt.
+    - **Verifier [OK]:** Primary source checked instead of Livius: Ath. Pol. 6.1 in Kenyon's 1891 scan: 'Solon liberated the people once and for all, by prohibiting all loans on the security of the person of the debtor'. 594/3: traditional (Ch. 15 dossier: 'traditional, widely accepted; some argue later').
 
 ### 2I. Public and private space
 
-101. **The grid divided public land from private land.** At Priene each residential block (insula) was, at the city's founding, "as a rule divided into eight equal plots". Excavation showed that the agora's stoa strips were planned from the start, so the blocks to its south were smaller than the standard module. — Raeck 2005, pp. 10–12 — high (my translation from German) — Note: Priene's insulae measured 120 × 160 (Greek) feet (Wiegand & Schrader, *Priene*, 1904, p. 50, cited by Boyd & Jameson 1981, p. 331 n. 43) (medium).
-102. **Priene facts for a model diagram:**
+101. [OK] **The grid divided public land from private land.** At Priene each residential block (insula) was, at the city's founding, "as a rule divided into eight equal plots". Excavation showed that the agora's stoa strips were planned from the start, so the blocks to its south were smaller than the standard module. — Raeck 2005, pp. 10–12 — high (my translation from German) — Note: Priene's insulae measured 120 × 160 (Greek) feet (Wiegand & Schrader, *Priene*, 1904, p. 50, cited by Boyd & Jameson 1981, p. 331 n. 43) (medium).
+    - **Verifier [OK]:** Raeck 2005: insulae 'in der Gründungsphase der Stadt ... in der Regel in je acht gleiche Grundstücke eingeteilt'; Boyd & Jameson n. 43: 'Priene: 120 by 160 feet, T. Wiegand and H. Schrader, Priene, Berlin 1904, p. 50'. The stoa/smaller-blocks detail not re-located in the text extract: minor.
+102. [OK] **Priene facts for a model diagram:**
     - a new city of the 4th century BCE on the south slope of Mount Mykale;
     - inhabited until about 1300 CE;
     - a strict right-angled grid despite the steep site;
@@ -341,8 +392,11 @@ Format: **claim** — source (URL + locus) — confidence — note.
     - the Athena temple was designed by Pytheos;
     - about a third of the city was excavated in 1895–1899 under Theodor Wiegand and Hans Schrader for the Berlin Museums.
     — Raeck 2005, pp. 9–10 — high — Note: CHRONOLOGY. Priene is Late Classical/Hellenistic, about 250 years after Part III. Use it as "what a planned polis looked like at its best", clearly labelled. Population is often given as 4,000–5,000 (UNVERIFIED: UNESCO tentative-list page blocked).
-103. **Private houses opened inward onto courtyards. Public life happened in the agora, sanctuaries and assembly place.** Cahill's study of Olynthus found no clear division of male and female space inside houses. — Westgate, BMCR 2002.10.26 (review of Cahill 2002), https://bmcr.brynmawr.edu/2002/2002.10.26/ — high (as Cahill's finding) — Note: a link to Chapter 29 (house) and Chapter 30 (women).
-104. **In Athens the Assembly met on the Pnyx, not in the Agora.** In the Classical period it met four times a month. — Lang & Camp 2004, p. 7 — high — Note: Classical (Chapter 26).
+    - **Verifier [OK]:** Raeck 2005: founded in the 4th c. BCE on the south slope of Mykale, inhabited 'bis etwa 1300 n. Chr.', the c. 200 m Teloneia cliff inside the wall, Athena temple by Pytheos, excavated 'zu gut einem Drittel' under Wiegand and Schrader for the Berlin Museums, 1895-1899. Population: not printed (correct).
+103. [HEDGE] **Private houses opened inward onto courtyards. Public life happened in the agora, sanctuaries and assembly place.** Cahill's study of Olynthus found no clear division of male and female space inside houses. — Westgate, BMCR 2002.10.26 (review of Cahill 2002), https://bmcr.brynmawr.edu/2002/2002.10.26/ — high (as Cahill's finding) — Note: a link to Chapter 29 (house) and Chapter 30 (women).
+    - **Verifier [HEDGE]:** BMCR 2002.10.26 not opened this session. Keep as 'one study of Olynthus found ...' or omit.
+104. [OK] **In Athens the Assembly met on the Pnyx, not in the Agora.** In the Classical period it met four times a month. — Lang & Camp 2004, p. 7 — high — Note: Classical (Chapter 26).
+    - **Verifier [OK]:** Lang & Camp 2004 p. 6 (not 7): 'Stated meetings were held four times a month'.
 
 ---
 
@@ -400,6 +454,33 @@ Format: **claim** — source (URL + locus) — confidence — note.
 | Olympic victors from outside Greece proper | 177 of 736 | Hansen 2006 p. 37 (48) | |
 | First coins | began c. 660–630 BCE; *terminus ante quem* 640–620 | Meadows 2021 (T-list) | |
 
+**Verifier notes on the numbers table** (tag per row, top to bottom):
+- [OK] 1,035; [OK] 166; [OK] 869; [OK] 438 (+91) — Hansen 2008 p. 259. Change the note "c. 650–323 BCE" to "Archaic and Classical" (span not seen in Hansen's words).
+- [FIXED] "c. 1,000 at one time" → "c. 1,000 or more (Hansen 2008: 1,000 'probably on the low side'; 'say, 1,100')"; 862 attested c. 400 BCE (Hansen 2008 p. 261).
+- [HEDGE] c. 1,500 over antiquity — Hansen 2006 p. 37, no derivation given.
+- [OK] c. 11,000 occurrences (p. 56); [OK] 98% (p. 58); [OK] 733 toponyms (p. 31); [OK] 636 known territories and the five size rows (Hansen 2008 p. 263).
+- [HEDGE] "Typical small polis 5–15 ha" — Polish translation only; do not print.
+- [OK] class averages 3,035 / 5,515 / 15,450 / 27,300 (Hansen 2008 pp. 273–274). [OK] 7–7.5 / 8–10 million (p. 259).
+- [FIXED] Sparta: ">8,000 (often 8,400) — verify" → "c. 8,400 km² before 371 BCE" (Inventory, Introduction p. 72; Hansen 2006 p. 55 ">8,000").
+- [OK] Syracuse >10,000 km² c. 400 BCE (Hansen 2006); Inventory "c. 12,000 km² in C4".
+- [FIXED] Cyrene ">4,000 km²" → conflict: Hansen 2006 p. 55 ">4,000", Inventory p. 72 "c. 1,750": print "over 1,000 km²" or omit.
+- [OK] Athens/Attica c. 2,500 km² (Inventory p. 72). [OK] Poleis >1,000 km²: 13 (Inventory p. 72, "No more than thirteen such poleis are known").
+- [HEDGE] Athens total 150,000–250,000 (written sources) vs 77,000 (Hansen's shotgun TOTAL from the walled area, a model minimum, not an urban population).
+- [HEDGE] Athenian citizens 30,000 (480) / ≥60,000 (431) / 25,000 (404) / 30,000 (4th c.): only "at least 60,000 in 431 (Hansen)" confirmed (Akrigg ch. 4); others unconfirmed (Blok review unreachable). Use ranges.
+- [OK] Demetrius' census 21,000 / 10,000 / 400,000 (Akrigg pp. 90–91); [OK] slave estimates 20,000–115,000, Hansen 66,000–93,000 (pp. 92–93); [OK] metics c. 40,000 vs 100,000–120,000 (pp. 129–130).
+- [OK] Dreros block 1.74 × 0.25 × 0.35 m (BCH 1937; De Rossi). Material: sideropetra/grey schist.
+- [FIXED] Dreros found "1937" → **1936** (excavated 7 Aug–22 Sept 1936; published 1937), in a cistern.
+- [OK] Dreros date c. 650–600 BCE (De Rossi "2nd half 7th c."; Whitley "c. 640"). [OK] 10-year ban (Greek text).
+- [OK] I 5510 H 1.20, W 0.31, 27 Feb 1938; [OK] I 7039 H (exposed) 0.68, W 0.315, 27 Jul 1967 (Agathe). [OK] boundary stones c. 500 BCE.
+- [HEDGE] Megara Hyblaia 728/7 (traditional; archaeology mid/late 8th c.; Mège: "750 BC or 733 BC" debated).
+- [HEDGE] Megara Hyblaia agora sides 58/71/44/30 m; north stoa 41.45 × 5.9 m — thesis after AVV 1976 (not opened); use "about 60 × 40 m".
+- [OK] Halieis 221 m; [OK] houses 50–60 ft (Boyd & Jameson pp. 329, 331).
+- [OK] Olynthus blocks 86.6 × 35.5 m; 10 houses c. 17 m square; streets <5 m, main avenue 5.85 m (Robinson 1932). [HEDGE] Olynthus 360 houses / 2,000–3,000 people (secondary).
+- [OK] Priene 120 × 160 ft insulae, 8 plots (Boyd & Jameson n. 43; Raeck); [OK] theatre c. 6,500 (Raeck).
+- [OK] Thasos revenue 200 talents (300 at most) (Godley scan). [OK] Hippodamus 10,000 citizens, 3 parts (Jowett). [OK] 177 of 736 victors (Hansen p. 37).
+- [HEDGE] First coins "c. 660–630; t.a.q. 640–620" (Meadows 2021, not opened by me). Ch. 15's dossier has "c. 625–585 ... first electrum coins"; the Commons CNG file text says the Artemision hoard "suggests a date closer to 630 BC". Harmonize to "the first coins, of electrum, about 630 BCE (perhaps earlier)" across Chs 13, 15, 19.
+
+
 ## 3. Map and diagram data
 
 ### 3A. Locator map: poleis named in this chapter (Pleiades reprPoint, rounded to 2 decimals; checked via the Pleiades JSON API this session)
@@ -424,11 +505,13 @@ Format: **claim** — source (URL + locus) — confidence — note.
 | Miletus | 599799 | 37.53 | 27.28 | Hippodamus' home |
 | Old Smyrna (Bayraklı) | 550771 | 38.46 | 27.17 | 9th-century walls |
 | Zagora (Andros) | 590097 | 37.77 | 24.87 | Early Iron Age village |
-| Eretria | 579925 | 38.40 | 23.79 | 50+ demes |
+| Eretria | 579925 | 38.40 | 23.79 | some 60 demes |
 | Cyrene | 373778 | 32.82 | 21.86 | colony c. 630; >4,000 km² |
 | Pithekoussai | 433026 | 40.76 | 13.88 | link to Part II |
 
 Warning: the Pleiades IDs 589872 (Knossos), 501638 (Thracia) and 599926 (Samos) were wrong guesses during research. Do not use them for Dreros, Thasos or Priene.
+
+**Verifier [OK] map table:** all 21 rows re-fetched from the Pleiades JSON API (pleiades.stoa.org/places/<id>/json, reprPoint, rounded): every ID, title and coordinate matches exactly (Athenae 37.97/23.72; Acropolis 37.97/23.73; Agora 37.98/23.72; Kerameikos 37.98/23.72; Sparta 37.08/22.42; Corinthus 37.91/22.88; Dreros 35.26/25.63; Megara Hyblaia 37.20/15.18; Syracusae 37.07/15.28; Halieis 37.32/23.15; Thasos 40.78/24.72; Archaic agora of Thasos 40.78/24.71; Olynthos 40.30/23.35; Priene 37.66/27.30; Agora of Priene 37.66/27.30; Miletus 37.53/27.28; Smyrna/Palaia Smyrna 38.46/27.17; Zagora 37.77/24.87; Eretria 38.40/23.79; Cyrene 32.82/21.86; Pithekoussai 40.76/13.88). Row "Why" fixes: Eretria "some 60 demes"; Cyrene "colony c. 630; over 1,000 km²" (not >4,000); Syracuse "colony of 733 (traditional; Ch. 14 uses 733/2)".
 
 ### 3B. Diagrams worth drawing
 
@@ -449,6 +532,8 @@ Warning: the Pleiades IDs 589872 (Knossos), 501638 (Thracia) and 599926 (Samos) 
 4. **Hansen's polis/chora nesting (table 1, p. 58)** as a small concept graphic (4).
 5. **Grid comparison.** Megara Hyblaia (8th–7th century, two axes about 21° apart), Halieis (6th century, 221 m square), Olynthus (432 BCE, blocks 86.6 × 35.5 m), Priene (4th century, 120 × 160 ft blocks) at the same scale (69–77, 101).
 
+**Verifier on diagrams:** [HEDGE] 1: base it on the excavators' published plan only as a reference to redraw; do NOT use the Commons "Planimetria" photo (image 14, CUT). Agora "about 60 × 40 m" fine with "about". [FIXED] 2: Sparta c. 8,400 km² (Inventory) and Attica c. 2,500 km² now sourced; the modern comparison remains unverified. [HEDGE] 3: use "perhaps 30,000–60,000 adult male citizens" (431 figure debated). [OK] 4. [HEDGE] 5: Megara Hyblaia's "8th–7th century" grid is debated (Inventory: Tréziny dates the regular layout to the late 7th c.); label "earliest plan, 700s–600s BCE".
+
 ## 4. Popular errors to avoid
 
 1. **"A polis was a city."** It was a city *and* its farmland, villages and citizens; Greeks named it after its people ("the Athenians"). — claims 1, 4, 5.
@@ -462,6 +547,8 @@ Warning: the Pleiades IDs 589872 (Knossos), 501638 (Thracia) and 599926 (Samos) 
 9. **"Aristotle described how the first poleis worked."** He wrote in the 4th century about the poleis of his own day. — 53.
 10. **"Syracuse covered 10,000 km² when it was founded."** That was under Dionysios I, c. 400 BCE. — 23.
 11. **"The Agora was where Athenians voted on laws."** In the Classical period the Assembly met on the Pnyx; the Agora held offices, courts, markets and festivals. — 62, 104.
+
+**Verifier on popular errors:** [OK] 1, 3, 4, 7, 8, 9, 10, 11. [HEDGE] 2: "about 1,000 or more separate states" (Hansen 2008). [HEDGE] 5: Megara Hyblaia's planned streets are 8th–7th century (debated within that range) — "long before Hippodamus" is safe. [OK] 6 (Hansen 2006 pp. 39–41).
 
 ## 5. Striking details
 
@@ -477,6 +564,8 @@ Warning: the Pleiades IDs 589872 (Knossos), 501638 (Thracia) and 599926 (Samos) 
 10. **Greeks never learned their neighbours' languages.** In mixed colonies "the father's language … became the children's mother-tongue". — 49.
 11. **The Synoecia.** Athenians still held a "Feast of Union" for Theseus, the mythical king who made Attica one state. — 29.
 
+**Verifier on striking details:** [OK] 1 (Agathe: "Top worn smooth by traffic" is I 7039; the right-to-left text is also I 7039). [HEDGE] 2: "the first time a Greek inscription says 'the polis decided'" is fair (De Rossi: first epigraphic attestation of polis and of the ἔϝαδε formula); motive "to stop one man hogging power" is interpretation: "probably to stop". [HEDGE] 3: "for two or three generations" safer than "a century" (see 67). [OK] 4, 5, 6, 7 (Godley 1.170: Bias's plan came after the conquest, Thales' "before"; date c. 546 inferred), 8 (add "in the Classical period"), 9 (Godley 6.46–47; 491 is Godley's note), 10 (Hansen p. 35), 11 (Crawley scan: "Syncecia [Synoecia], or Feast of Union").
+
 ## 6. Quotable passages (public domain, exact wording from the named printed edition)
 
 **Q1. Aristotle, *Politics* 1.2, 1253a.** Translator B. Jowett, *The Politics of Aristotle*, vol. 1 (Oxford 1885), pp. 4–5; archive.org scan `politicsofaristo01arisuoft`. Jowett died 1893: public domain worldwide.
@@ -490,6 +579,8 @@ Notes:
 - Jowett translates *polis* as "state" throughout. Writers may add "[polis]" in brackets.
 - The 1885 text also spaces punctuation in the printed style (e.g. "god : he"). Normalise the spacing only.
 
+**Verifier Q1 [OK]:** Checked in the OCR of the scanned 1885 Jowett vol. 1 (archive.org politicsofaristo01arisuoft; record: Oxford, Clarendon Press, 1885; Jowett 1817–1893): both passages exact (pp. 4–5), incl. "he is the 'Tribeless, lawless, hearthless one,' whom Homer denounces" and "must be either a beast or a god : he is no part of a state." Public domain worldwide.
+
 **Q2. Aristotle, *Politics* 7.4, 1326a–b** (Jowett 1885, vol. 1, pp. 214–215):
 > "a very populous city can rarely, if ever, be well governed"
 
@@ -499,42 +590,60 @@ Notes:
 
 Note: in the scan the last sentence begins "clearly" after a marginal symbol; capitalise it when quoting it alone.
 
+**Verifier Q2 [FIXED]:** All three passages exact in the 1885 scan, but on pp. 215–216 (not 214–215). Add the useful "it is a nation and not a state" (same page).
+
 **Q3. Aristotle, *Nicomachean Ethics* 9.10, 1170b.** Project Gutenberg #8438, an Everyman edition. The translator is believed to be D. P. Chase, but the Gutenberg file does not name him: UNVERIFIED. Not checked against a scan.
 > "I mean, you cannot make one out of ten men, and if you increase the number to one hundred thousand it is not any longer a Community."
 
 Use only after the verifier confirms the translator and checks a scan. Chase died 1902; public domain worldwide if it is Chase.
+
+**Verifier Q3 [FIXED]:** Translator confirmed: D. P. Chase (1820–1902). The Gutenberg file reproduces the Everyman's Library edition (Dent; introduction by J. A. Smith); the archive.org scan nicomacheanethic00arisuoft (London, Dent, [1915], catalogued 'Translated by D.P. Chase') has the identical sentence: "I mean, you cannot make one out of ten men, and if you increase the number to one hundred thousand it is not any longer a Community." Chase's translation goes back to 1847 (archive cu31924028995914). Public domain worldwide. Credit: 'trans. D. P. Chase'.
 
 **Q4. Herodotus 8.144.2** (A. D. Godley, Loeb IV, first printed 1925, scan of the 1930 reprint, pp. 152–153):
 > "the kinship of all Greeks in blood and speech, and the shrines of gods and the sacrifices that we have in common, and the likeness of our way of life, to all which it would ill beseem Athenians to be false."
 
 Copyright: public domain in the USA. UK/EU status depends on Godley's death year (not confirmed this session).
 
+**Verifier Q4 [OK]:** Exact in the scan of Godley Loeb IV (herodotuswitheng04herouoft, 'First Printed 1925 Reprinted 1930'). Godley's dates confirmed by the archive.org authority record: 'Godley, A. D. (Alfred Denis), 1856-1925'. He died in 1925, so the translation is public domain in the USA (published before 1929) and in life+70 countries (since 1996). Safe everywhere.
+
 **Q5. The Dreros law.** The ML 1969 translation is in copyright. A literal translation **of my own (researcher's translation, free to use)** follows, made from De Rossi's Greek and Italian (CC BY 4.0):
 > "This has been decided by the polis: when a man has been *kosmos*, the same man shall not be *kosmos* again for ten years. If he does act as *kosmos*, whatever judgments he gives, he himself shall owe double, and he shall be barred from office for as long as he lives, and whatever he did as *kosmos* shall be void. Those who swear: the *kosmos*, the *damioi* and the Twenty of the polis." (Checked against the sense of ML 2 as given in claim 40. Have the verifier read it against De Rossi's Greek before printing.)
 
 The uncertain phrase θιος ολοιον ("may the god destroy him"?) is omitted. Mark it as a free translation.
 
+**Verifier Q5 [OK, with tweaks]:** Read word by word against De Rossi's Greek (Axon 1.2, 2017, p. 8, CC BY 4.0) and her Italian; also against BCH 61 (1937) for the physical layout. Correct in sense throughout. Literal points: (1) ἇδ’ ἔϝαδε πόλι = 'Thus it pleased the polis' / 'So the polis has decided' — prefer "So the polis has decided:" (closer than "This has been decided by the polis"); (2) 'again' is implied, fine; (3) ὀ(π)ε̃ δικάκσιε = 'whenever (or wherever) he gives judgment' — "whatever judgments he gives" is acceptable (ML-style); (4) ἄκρηστον ἦμεν ἆς δοι = literally 'be useless (without rights) as long as he lives' — "barred from office" is an interpretation; safer: "he shall lose his rights for as long as he lives"; (5) μηδὲν ἤμην = 'shall be nothing' — the scene's "shall be nothing" is the literal version, "void" is fine; (6) ὀμόται ... κόσμος κὀι δάμιοι κὀι ἴκατι οἰ τᾶς πόλιος = 'The swearers: the kosmos and the damioi and the Twenty of the polis' — correct. Suggested print text: "So the polis has decided: when a man has been kosmos, the same man shall not be kosmos again for ten years. If he does act as kosmos, whatever judgments he gives, he himself shall owe double, and he shall lose his rights for as long as he lives, and whatever he does as kosmos shall be nothing. The swearers: the kosmos, the damioi and the Twenty of the polis." Label: 'translation for this book, from the Greek'. The interlinear θιός ὄλοι ὅν ('may the god destroy him'?) may be added in brackets.
+
 **Q6. Thucydides 2.15** (R. Crawley 1874, Gutenberg #7142; not checked against a scan):
 > "Under Cecrops and the first kings, down to the reign of Theseus, Attica had always consisted of a number of independent townships, each with its own town hall and magistrates."
 
+**Verifier Q6 [FIXED]:** Checked in a scan of the printed Crawley text (Dent/Everyman, archive.org pelocrawleyr00thucuoft, [1914]; Crawley 1840–1893, archive record; translation first published 1874). The print reads "town-hall" (hyphenated), not Gutenberg's "town hall": "Under Cecrops and the first kings, down to the reign of Theseus, Attica had always consisted of a number of independent townships, each with its own town-hall and magistrates." Public domain worldwide.
+
 **Q7. Herodotus 1.170** (Godley, Loeb I, scan `herodotus01hero`, pp. 211–212), Thales' plan:
 > "he would have had the Ionians make one common place of counsel, which should be in Teos, for that was the centre of Ionia; and the state of the other cities should be held to be no other than if they were but townships."
+
+**Verifier Q7 [OK]:** Exact in the Godley Loeb I scan (herodotus01hero; 'First printed 1920 Revised and Reprinted 1926, 1931...'). Godley d. 1925: safe everywhere.
 
 **Q8. Aristotle, *Politics* 2.8, 1267b** (Jowett 1885, vol. 1, p. 46):
 > "Hippodamus, the son of Euryphon, a native of Miletus, the same who invented the art of planning cities, and who also laid out the Piraeus".
 
 Note: the OCR contains "a st^n^e man", i.e. "a strange man". Read the scan image before quoting further.
 
+**Verifier Q8 [OK]:** In the 1885 scan p. 46 the OCR is garbled at "the same who" (marginal note overprinted) but the rest matches exactly, and the following words read "— a st[ra]n[g]e man, whose fondness for distinction..." (OCR 'st^n^e'). Quote up to "Piraeus"; to quote further, read the page image (archive.org page 46).
+
 **Q9. Boundary stone inscription (c. 500 BCE).** Lang & Camp's translation, ASCSA 2004 (modern; short quotation):
 > "I am the boundary of the Agora."
 
 The Greek ΗΟΡΟΣ ΕΙΜΙ ΤΕΣ ΑΓΟΡΑΣ is public domain as an ancient text. A fresh translation, "I am the boundary of the agora", is free to use.
+
+**Verifier Q9 [OK]:** Lang & Camp 2004 p. 5 fig. 4 caption confirmed (PDF). The Greek ΗΟΡΟΣ ΕΙΜΙ ΤΕΣ ΑΓΟΡΑΣ is from Commons descriptions/IG; the Agathe records do not transcribe the text. A fresh translation is free; the wording 'I am the boundary of the agora' is a literal rendering anyone may use.
 
 **Q10. [Aristotle], *Athenian Constitution* 21.4** (F. G. Kenyon, 1891 translation, Gutenberg #26095):
 > "he divided the country into thirty groups of demes, ten from the districts about the city, ten from the coast, and ten from the interior."
 
 Copyright: Kenyon died 1952 (not verified this session), so the text would be public domain in life+70 countries from 2023; it is public domain in the USA in any case. Gutenberg text not checked against the 1891 print.
 
+
+**Verifier Q10 [FIXED]:** The Gutenberg #26095 wording is NOT the 1891 translation. The scan of Kenyon's 1891 *Aristotle on the Athenian Constitution* (London, George Bell, 1891; archive.org aristotleonathen00arisrich) reads: "Further, he divided the country by demes into thirty parts, ten from the districts about the city, ten from the coast, and ten from the interior. These he called Trittyes ..." The Gutenberg text (credited to 'Sir Frederic G. Kenyon') matches his later Oxford translation (Works of Aristotle X, 1920), not checked in a scan. Use the 1891 wording. Kenyon's dates: 1863–1952 (archive.org authority record): public domain in the USA, and in life+70 countries since 1 Jan 2023. **Additional PD alternative for Ch. 8 links (Odyssey):** Murray 1919 Loeb scan (odysseymurray01homeuoft) 6.9–10: "About the city he had drawn a wall, he had built houses and made temples for the gods, and divided the ploughlands"; 9.112: "Neither assemblies for council have they, nor appointed laws". (Murray died 1940 per the Ch. 8 dossier: PD in life+70 countries.)
 
 ## 7. Image wishlist
 
@@ -585,6 +694,46 @@ All Commons metadata (author, licence) comes from the Commons imageinfo API or t
 | 41 | Met object 321676, Nebuchadnezzar II cylinder, 604–562 BCE | Met Museum | PD (CC0) | Babylonian building inscription | elsewhere lane |
 | 42 | Met 03.23.1, Etruscan bronze chariot (Monteleone), 2nd quarter of the 6th c. BCE | Met Museum | PD (CC0) | Etruscan parade chariot | elsewhere lane |
 | 43 | Met 2021.259, bronze *hu* wine vessel, Eastern Zhou | Met Museum | PD (CC0) — confirm the `isPublicDomain` flag before use | Chinese ritual vessel | elsewhere lane |
+
+**Verifier notes on the image wishlist** (Commons imageinfo API, extmetadata read for files 1–30 on 11 Dec 2026; files 31–33 read on their Commons pages after the API rate-limited; Met objects read in the Met Collection API v1 object records, IDs resolved with the v1.1 search):
+1. [OK] Exists; CC BY 4.0, Mark Landon; desc: I 7039 "in situ in 1991 near the southwest corner of the square, beneath the western end of the Middle Stoa"; original since moved to the Agora Museum. Caption facts match Agathe (worn top, retrograde). Photo is 1991: caption "photographed in 1991; now replaced by a copy".
+2. [OK] CC BY 4.0, Landon; I 5510 in situ 1991, SW corner, east of the Tholos, in front of the House of Simon. Agathe confirms find-spot.
+3. [OK] CC BY 4.0, Landon; "House of Simon the Cobbler from the northeast", horos I 5510 in foreground. "Simon the Cobbler" identification is traditional: caption "house identified as Simon the cobbler's".
+4. [HEDGE] CC BY-SA 3.0, Dimitsal, "The Agora of Athens in 490 B.C." (own work). A user-drawn plan, sources not stated: reference only; redraw from Camp/ASCSA plans.
+5. [OK] CC BY-SA 2.0, "User:Madmedea, key corrected by User:LlywelynII"; 5th-c. plan. Credit both.
+6. [OK] CC BY-SA 4.0, Tomisti, "Site plan of the Agora of Athens in the Classical period".
+7. [HEDGE] CC BY-SA 4.0, Saralinda90, but "Credit: hydriaproject.info" — the plan appears to be copied from the Hydria Project website, so the CC licence may not be the uploader's to give. Do not use; redraw.
+8. [OK] CC BY-SA 4.0, Tomisti (2011). Caption: Agathe 550–500 BCE; the finished spread p2-c09-s3 prints "around 522 BCE" (archonship of the younger Peisistratus, Thuc. 6.54) — use "about 520 BCE" for consistency.
+9. [OK] CC BY-SA 3.0, Georgios Liakopoulos (500px via Archive Team). Panorama, 2048 × 646 px only: too small for a full spread; fine as a strip.
+10. [HEDGE] CC BY-SA 4.0, Daniel Di Palma; only 968 × 528 px: too small for an opener hero. Use 9 or a larger file.
+11. [OK] CC BY-SA 4.0, Davide Mauro, "Agora Megara Hyblaea" (2016). 12. [OK] same author/licence.
+13. [OK] CC BY-SA 4.0, Mauro, "Megara Hyblaea vista dall'alto" (2018), 2495 × 2577.
+14. [CUT] CC BY-SA 4.0 claimed, but the thumbnail (viewed) is a photograph of a printed excavation plan (a site board or plate: a technical drawing of the walls and insulae). The underlying plan is the excavators' (École française de Rome/Soprintendenza) work; the photographer cannot license it. Do not print; use only as a reference for a redrawn diagram.
+15. [OK] CC BY-SA 2.0, Alun Salt (Flickr), main road looking north (refinery towers visible in the distance: crop).
+16. [HEDGE] Public domain (O. Mustafin, own work 2011): fine to redraw; check the colony list against the Ch. 14 table before using.
+17. [OK] CC BY 4.0, Wellcome Collection, "Plan of Priene" from a German book on Greek town plans. 18. [OK] CC BY 4.0, Wellcome, "Panorama of Priene, according to German excavations of 1895-8". The "after Zippelius" attribution is not in the metadata: caption "reconstruction after the German excavations".
+19. [OK] CC BY-SA 2.0, Balduin (de.wikipedia), "view from SE to NW over the North Hill in Olynthos". 20. [OK] CC BY-SA 4.0, Hermann Hammer.
+21. [OK] CC BY 3.0, Olaf Tausch, Dreros excavation site (2016). 22. [OK] CC BY-SA 2.0, Elisa Triolo (Flickr).
+23. [HEDGE] CC BY 3.0, Tausch; desc: poros akroterion of Medusa's head, 6th c. BCE, "from a temple of the agora of Dreros", Heraklion Museum. Museum record not checked; caption "6th century BCE".
+24. [HEDGE] CC BY-SA 4.0, C messier; desc "A bronze cut-out of Athena ... from Dreros, 7th century BC", Heraklion. Provenance per Commons only.
+25. [OK] CC BY-SA 4.0, Heinz Schmitz (from de.wikipedia), acropolis of Halieis; 1024 × 768 px (small).
+26. [OK] Free Art Licence, A. Savin, Old Smyrna ruins at Bayraklı/Tepekule (2020); extracted from another Savin file: credit "A. Savin (FAL)". Visible remains are mostly later than the 9th-c. wall: caption "Old Smyrna today".
+27. [OK] CC BY 4.0, Landon (1985), "Thasos, circuit wall. Gate of Silenos". 28. [OK] CC BY 4.0, Landon (1990), Gate of Zeus and Hera relief. Dates of the reliefs not in metadata.
+29. [OK] CC0, Jebulon (2015), Street of the Tombs, Kerameikos, "beginning of the Sacred Way".
+30. [OK] CC BY 2.0, Sharon Mollerus (2009); caption as title. Museum (Kerameikos) record not checked.
+31. [HEDGE] Commons page: Public Domain Mark / PD-old / PD-scan; author "Chigi Painter"; derived from "Detail from the Chigi-vase.jpg"; desc "dated to 650 BC", Villa Giulia. A photograph of a 3-D vase is not automatically PD; the photographer of the source file is not identified. Prefer the Ch. 15 image (Sailko, CC BY-SA 4.0) and Ch. 15's date "c. 650–640 BCE".
+32. [OK] CC BY-SA 3.0 / 2.5 / GFDL, © Classical Numismatic Group (VRT permission on file); electrum trite of Alyattes, c. 620/10–564/53 BCE, Sardis. Credit "Classical Numismatic Group, Inc., CC BY-SA 3.0".
+33. [OK] CC BY-SA 4.0, ArchaiOptix; Lydian electrum trite c. 600–530 BCE, BM 1866,1201.3671. (BM's own record not checked.)
+34. [OK] Met 06.1021.77 = objectID 247244, "Terracotta hydria (water jar)", ca. 510–500 BCE, Greek, Attic, Archaic, isPublicDomain true; tags include Fountains (and Battles: the battle scene is a second zone).
+35. [OK] Met 20.51.2 = 250922, "Bronze helmet of Corinthian type", ca. 650–600 BCE, PD.
+36. [OK] Met 32.11.1 = 253370, "Marble statue of a kouros (youth)", ca. 590–580 BCE, PD.
+37. [OK] Met 11.185a–c, f, g = 248500, "Marble stele (grave marker) of a youth and a little girl", ca. 530 BCE, PD.
+38. [OK] Met 26.59.2 = 252454, "Gold stater", ca. 560–546 BCE, Lydian, PD.
+39. [OK] Met 42.11.42 = 254480, "Bronze armorer working on a helmet", late 8th–early 7th century BCE, Greek Geometric, PD.
+40. [OK] Met 322030 = 86.11.413, Ashurbanipal annals fragment, ca. 668–627 BCE, PD. 41. [OK] Met 321676 = 86.11.60, Nebuchadnezzar II cylinder (outer wall of Babylon), ca. 604–562 BCE, PD.
+42. [OK] Met 03.23.1 = 247020, "Bronze chariot inlaid with ivory", 2nd quarter of the 6th century BCE, PD.
+43. [FIXED] Met 2021.259 = 854886, "Wine container (hu)", PD true, but dated **5th–4th century BCE** (Eastern Zhou dynasty 770–256 BCE): outside Part III. Use only with the correct date, or choose an 8th–6th-c. Zhou object.
+**Not checked:** museum records for the Greek-museum objects (Heraklion, Kerameikos, Agora); Greek law restricts commercial reproduction of images of antiquities in Greek state museums — refer 1–3, 23–24, 27–30 to the permissions editor (same caution as Ch. 12).
 
 **Missing:** no free image of the Dreros law stone itself was found on Commons. The Neapoli/Agios Nikolaos museum or the Greek Ministry of Culture (the Odysseus site was down, 503) would need a permission request. Commission a line drawing of the boustrophedon text from De Rossi's published Greek, which as an ancient text is free.
 
