@@ -10,8 +10,8 @@
     .pal1 .diagram figcaption { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); }
     .pal1 .diagram figcaption b { color: var(--ink); }
     .pal1 .scripts { display: flex; flex-direction: column; gap: 2.2mm; }
-    .pal1 .scripts .pics { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3mm; height: 37mm; }
-    .pal1 .scripts .pics img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .pal1 .scripts .pics { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3mm; height: 44mm; }
+    .pal1 .scripts .pics img { width: 100%; height: 44mm; min-height: 0; object-fit: cover; object-position: var(--pos, 50% 50%); display: block; }
     .pal1 .scripts .caps { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3mm; font: 400 7.2pt/9.2pt var(--f-sans); color: var(--ink-soft); }
     .pal1 .scripts .caps b { color: var(--ink); }
     .pal1 .scripts p { font-size: 8.4pt; line-height: 11.2pt; }
@@ -56,6 +56,7 @@
   <p class="map-caption" style="grid-column: c13 / c19e; grid-row: r7 / r7e; align-self: start"><b>An island of palaces.</b> Knossos, Phaistos, Malia, Zakros, Kydonia and Zominthos were listed together as a UNESCO World Heritage Site in 2025. Thera’s volcano, to the north, comes later in this chapter.</p>
 
   <figure class="diagram" style="grid-column: c13 / c19e; grid-row: r7 / r12e; align-self: end">
+    <h3 class="subhead">Inside the palace at Knossos</h3>
 <svg class="knp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 109 86" width="109mm" height="86mm" role="img" aria-labelledby="knp-t knp-d">
 <title id="knp-t">Simplified plan of the palace at Knossos</title>
 <desc id="knp-d">A schematic ground plan, north at the top. A long central court runs north to south. West of it lie the Throne Room complex, cult rooms, a long north-south corridor and a row of narrow storerooms behind the west facade. Outside the west facade is the paved West Court with three round pits. The theatral area with its steps is at the northwest corner; the North Entrance leads into the court from the north; the Grand Staircase and the Residential Quarter are in the southeast quarter.</desc>
@@ -73,8 +74,8 @@
 .knp .ln { stroke: #5A5048; stroke-width: .2; fill: none; }
 </style>
 <path d="M3 27 L30.6 25 L30.6 79 L5 80 Q2.4 60 3 27 Z" fill="url(#knp-pave)" stroke="#BFAE89" stroke-width=".2"/>
-<path d="M5.5 76.6 L31 71.2" stroke="#F7F1E3" stroke-width="1.5" fill="none"/><path d="M5.5 76.6 L31 71.2" stroke="#B9A57E" stroke-width="1.5" fill="none" stroke-dasharray="0" opacity=".25"/>
-<path d="M23 73 L23 24 L28 18.5" stroke="#F7F1E3" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<path d="M5.5 76.6 L31 71.2" stroke="#F7F1E3" stroke-width="1.1" fill="none"/><path d="M5.5 76.6 L31 71.2" stroke="#B9A57E" stroke-width="1.5" fill="none" stroke-dasharray="0" opacity=".25"/>
+<path d="M23 73 L23 24 L28 18.5" stroke="#F7F1E3" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
 <circle cx="9.6" cy="64.5" r="2.5" fill="#CDBB94" stroke="#5A5048" stroke-width=".25"/><circle cx="9.6" cy="64.5" r="1.7" fill="#BCA77E"/>
 <circle cx="15.6" cy="64.5" r="2.5" fill="#CDBB94" stroke="#5A5048" stroke-width=".25"/><circle cx="15.6" cy="64.5" r="1.7" fill="#BCA77E"/>
 <circle cx="21.6" cy="64.5" r="2.5" fill="#CDBB94" stroke="#5A5048" stroke-width=".25"/><circle cx="21.6" cy="64.5" r="1.7" fill="#BCA77E"/>
@@ -215,12 +216,12 @@
 <path class="ln" d="M31.4 71.3 L27.5 78.2"/>
 <circle cx="31.4" cy="71.3" r=".45" fill="#5A5048"/>
 <text class="lb" x="16.0" y="81.2">West Entrance</text>
-<text class="sm" x="0" y="0" text-anchor="middle" transform="translate(45.2 48.6) rotate(-90)" style="fill:#5A5048">shrines</text>
-<path class="ln" d="M46.1 27.0 L46.1 12.2 L40.0 8.6"/>
+<text class="sm" x="0" y="0" text-anchor="middle" transform="translate(45.2 49.6) rotate(-90)" style="fill:#5A5048">cult rooms</text>
+<path class="ln" d="M46.1 27.0 L46.1 10.4"/>
 <circle cx="46.1" cy="27.0" r=".45" fill="#5A5048"/>
-<text class="lb" x="34.5" y="4.1">Throne Room</text>
-<text class="sm" x="34.5" y="6.7">with throne and</text>
-<text class="sm" x="34.5" y="9.1">lustral basin</text>
+<text class="lb" x="37.5" y="4.1">Throne Room</text>
+<text class="sm" x="37.5" y="6.7">with throne,</text>
+<text class="sm" x="37.5" y="9.1">lustral basin</text>
 <path class="ln" d="M60.6 9.6 L84 9.6"/>
 <circle cx="60.6" cy="9.6" r=".45" fill="#5A5048"/>
 <text class="lb" x="84.5" y="8.6">North Entrance</text>
@@ -240,12 +241,10 @@
 <text class="sm" x="84.5" y="27.3">not to scale except</text>
 <text class="sm" x="84.5" y="29.7">the court’s proportions</text>
 <g transform="translate(101.5 39)"><path d="M0 -5 L2 1.6 L0 .4 L-2 1.6 Z" fill="#1E1A17"/><text class="lb" x="0" y="-6.2" text-anchor="middle">N</text></g>
-<rect x="84.50" y="74.00" width="3.60" height="2.60" fill="url(#knp-rec)" stroke="#B9502B" stroke-width="0.25"/>
-<text class="sm" x="89.2" y="76.2">Rebuilt by Evans</text>
-<rect x="84.50" y="78.40" width="3.60" height="2.60" fill="#B9A57E"/>
-<text class="sm" x="89.2" y="80.6">Sunken basin</text>
+<rect x="84.50" y="78.00" width="3.60" height="2.60" fill="url(#knp-rec)" stroke="#B9502B" stroke-width="0.25"/>
+<text class="sm" x="89.2" y="80.2">Rebuilt by Evans</text>
 </svg>
-    <figcaption><b>Knossos, the largest palace,</b> covered about 13,000 m² on one level, with two or more storeys over much of it. Its throne is Europe’s oldest, but the Throne Room as found dates from the later, Mycenaean rulers. Evans’s workmen “spent whole days” in its stone drains.</figcaption>
+    <figcaption><b>Knossos, the largest palace,</b> covered about 13,000 m² on one level, with two or more storeys over much of it. Its throne is often called Europe’s oldest, but the Throne Room as found dates from the later, Mycenaean rulers. Evans’s workmen “spent whole days” in its stone drains.</figcaption>
   </figure>
 
   <aside class="box scripts" data-label="Writing" style="grid-column: c20 / c24e; grid-row: r7 / r12e">

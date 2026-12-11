@@ -18,6 +18,45 @@
       1933
     ]
   },
+  "c01-land-grapes-crete": {
+    "file": "assets/img/c01-land-grapes-crete.jpg",
+    "title": "Grapes on a vine, Margarites, Crete",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kreta_(GR),_Margarites,_Wohnhaus,_Weinranken_--_2023_--_8670.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Kreta_%28GR%29%2C_Margarites%2C_Wohnhaus%2C_Weinranken_--_2023_--_8670.jpg/3840px-Kreta_%28GR%29%2C_Margarites%2C_Wohnhaus%2C_Weinranken_--_2023_--_8670.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Kreta (GR), Margarites, Wohnhaus, Weinranken -- 2023 -- 8670.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      6720,
+      4480
+    ]
+  },
+  "c01-land-olives-rhodes": {
+    "file": "assets/img/c01-land-olives-rhodes.jpg",
+    "title": "Olives on the branch, Archangelos, Rhodes",
+    "author": "Manfred Werner (Tsui)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Archangelos_%CE%91%CF%81%CF%87%CE%AC%CE%B3%CE%B3%CE%B5%CE%BB%CE%BF%CF%82_Rhodes_%CE%A1%CF%8C%CE%B4%CE%BF%CF%82_2019-11-27_07_olive_tree.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Archangelos_%CE%91%CF%81%CF%87%CE%AC%CE%B3%CE%B3%CE%B5%CE%BB%CE%BF%CF%82_Rhodes_%CE%A1%CF%8C%CE%B4%CE%BF%CF%82_2019-11-27_07_olive_tree.jpg/3840px-Archangelos_%CE%91%CF%81%CF%87%CE%AC%CE%B3%CE%B3%CE%B5%CE%BB%CE%BF%CF%82_Rhodes_%CE%A1%CF%8C%CE%B4%CE%BF%CF%82_2019-11-27_07_olive_tree.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Archangelos Αρχάγγελος Rhodes Ρόδος 2019-11-27 07 olive tree.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      6000,
+      4000
+    ]
+  },
   "c01-pre-cycladic-figure": {
     "file": "assets/img/c01-pre-cycladic-figure.jpg",
     "title": "Marble female figure, Early Cycladic II, 2700–2500 BCE (Met 34.11.3)",
@@ -205,18 +244,24 @@
   },
   "c02-art-theseus-minotaur-amphora": {
     "file": "assets/img/c02-art-theseus-minotaur-amphora.jpg",
-    "title": "Theseus and the Minotaur, Attic black-figure amphora signed by Taleides, c. 540–530 BCE",
+    "title": "Theseus and the Minotaur, Attic black-figure amphora signed by Taleides, c. 540–530 BCE (detail)",
     "author": "Signed by Taleides",
     "license": "Public domain (CC0)",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "source": "https://www.metmuseum.org/art/collection/search/254578",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP116930.jpg",
-    "width": 1950,
-    "height": 2600,
+    "width": 2040,
+    "height": 1480,
     "note": "",
     "ref": "254578",
-    "credit": "The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1947 (47.11.5)"
+    "credit": "The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1947 (47.11.5)",
+    "crop": [
+      0.16,
+      0.2,
+      0.68,
+      0.37
+    ]
   },
   "c02-pal-gournia-street": {
     "file": "assets/img/c02-pal-gournia-street.jpg",

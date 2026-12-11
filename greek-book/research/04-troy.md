@@ -511,35 +511,39 @@ Sources: Archaeology magazine interactive map pages "Troy I", "Troy II", "Troy I
 | 10 | Years of war (taken in the tenth) | Il. 2.326–329 | high |
 | 1184/3 BCE | Eratosthenes' date for the fall | Clement *Strom.* 1.21 (summary in Spread 1) | high (that he said it) |
 | c. 1334 BCE | Duris of Samos (1,000 years before Alexander's crossing) | Clement *Strom.* 1.21 | medium |
-| c. 1250 BCE | Herodotus' implied date (800 years before his time) | Hdt 2.145 | medium |
-| 1209/8 BCE | Parian Marble | UNVERIFIED (site blocked) | low |
+| c. 1250 BCE | Herodotus' implied date ("about 800 years" before his time) | Hdt 2.145 (verified) | medium (a calculation) |
+| 1209/8 BCE | Parian Marble (entry A24: 945 years before 264/3 BCE) | **[FIXED]** verified: CHS edition ch. 5; ToposText translation | high (that it says so) |
 | 9 | Main cities (I–IX), with many sub-phases | AIA; Easton et al. 2002 | high |
-| c. 3000 BCE | Founding of Troy I | AIA | medium |
-| c. 1180 BCE | Burning of Troy VIIa | AIA; Korfmann 2004 | medium |
+| c. 3000 BCE | Founding of Troy I (AIA "ca. 3000"; Troy 0 / Kumtepe earlier, c. 3500 per Cline 2021) | AIA | medium |
+| c. 1180 BCE | Burning of Troy VIIa (AIA VIIa 1220–1180; Mountjoy 1190–1180; Cline 2021 c. 1180) | AIA; Cline 2021 | medium |
 | 1873 (31 May) | "Priam's Treasure" found | Schliemann; Spread 1 | high |
 | c. 2400–2300 BCE | Real date of the treasure (Troy II) | Archaeology mag.; AIA | high |
 | 259 | Objects shown at the Pushkin Museum, 1996 | Moscow Times 1996 | high |
-| 98 ft / 65 ft | Width of Schliemann's trench at top / bottom | Schliemann, *Troy and Its Remains* | high |
-| 200 m × <150 m; 31.2 m | Mound size; height above the plain | Wikipedia (pointer) | medium |
+| 98 ft / 65 ft | Width of Schliemann's trench at top / bottom | Schliemann, *Troy and Its Remains*, ch. X (report of 18 June 1872; verified) | high |
+| 200 m × <150 m; 31.2 m | Mound size; height above the plain | **[HEDGE]** Wikipedia only — print "about 200 m across and over 30 m high" or omit | low |
 | c. 2 ha (5 acres) | Troy VI citadel | AIA; Jablonka & Rose (2–3 ha) | high |
-| 25–35 ha | Proposed lower city | Jablonka & Rose 2004; Tübingen ">30 ha"; Korfmann "about 75 acres" | medium |
-| 4,000–10,000 | Population estimates, Troy VI | AIA; J&R 5,000–6,000 | low/medium |
-| c. 3.5–4 m × 1–2 m | Lower-city ditch, width × depth | Korfmann 2004; J&R 2004 | medium |
-| 2–3% | Share of the site excavated | Wikipedia (pointer) | low |
-| c. 6 km (4 miles) | Distance from Troy to today's shore | AIA | medium |
+| 25–35 ha | Proposed lower city | **[HEDGE]** J&R 2004 25–35 ha; Tübingen ">30 ha"; AIA "about 50 acres" (c. 20 ha); Korfmann 2004 "about 75 acres" (c. 30 ha) — print "perhaps 20–35 hectares" | medium |
+| 4,000–10,000 | Population estimates, Troy VI | **[HEDGE]** AIA 4,000–10,000; J&R 5,000–6,000; Kolb at most c. 3,000 (perhaps 1,000) — print "estimates range from about 1,000 to 10,000" | low/medium |
+| c. 3–4 m × 1–2 m | Lower-city ditch, width × depth | **[FIXED]** sources differ: J&R 2004 c. 3.5–4 m wide; Kolb 2004 2–3 m wide, 1–1.5 m deep; print "a few metres wide and 1–2 m deep" | medium |
+| ~~2–3%~~ | **[CUT]** Share of the site excavated — no authoritative source found | — |
+| c. 6 km (4 miles) | Distance from Troy to today's shore | AIA "around four miles" (verified) | medium |
 | 1,000 | Cattle sacrificed by Xerxes | Hdt 7.43 | high |
 | 11 days | Fimbria's capture of Ilium, 85 BCE | Strabo 13.1.27 | high |
 | c. 30 | Ahhiyawa texts | AhT | high |
 | 22 | Lands of the Assuwa league | AhT | high |
 | 35+ years | Piyamaradu's career | AhT | high |
 | 1995 | Luwian seal found | Tübingen | high |
-| 1998 | UNESCO World Heritage listing | UNESCO snippets | medium |
-| 10 Oct 2018 | Troy Museum opened to visitors | Hürriyet; Al-Monitor | high |
-| c. 1320 ± 15 BCE | Uluburun wreck | INA | high |
+| 1998 | UNESCO World Heritage listing | **[HEDGE]** UNESCO site not reachable by verifier; year consistent across secondary sources — print the year only, not criteria | medium |
+| 10 Oct 2018 | Troy Museum opened to visitors | Hürriyet 2018 (verified); print "opened in 2018" | high |
+| c. 1300 BCE | Uluburun wreck sank (**[FIXED]** from "c. 1320 ± 15", INA page unavailable; Pulak 2008 "end of the fourteenth century B.C."; Cline 2021 "approximately 1300 BC") | Pulak 2008; Cline 2021 | high |
 | ~17 t / ~10 t / ~1 t | Uluburun artefacts / copper / tin | Pulak 2008 | high |
 | 354 | Copper slab ingots (317 oxhide) | Pulak 2008 | high |
 | 22,400+ | Uluburun dives, 1984–94 | Pulak 2008 | high |
-| c. 670 BCE | Mykonos vase (earliest certain Horse image) | Commons/museum title | medium |
+| c. 670 BCE | Mykonos vase (one of the earliest known Horse images) | FHW caption "Circa 670 BC"; Commons "675–650" | medium/high |
+| 175 / c. 350 kg | Uluburun glass ingots | Pulak 2008 | high |
+| c. 530 g | Uluburun gold in total | Pulak 2008 | high |
+| 1279–1212 BCE | Ramesses II's reign | Cline 2021 Table 1 (other books 1279–1213) | high |
+| 1177 BCE | Ramesses III's year 8, battle with the Sea Peoples | Cline 2021 | high (as dated by Cline) |
 
 ---
 
@@ -551,7 +555,7 @@ Sources: Archaeology magazine interactive map pages "Troy I", "Troy II", "Troy I
 |---|---|---|---|
 | Troy / Hisarlik (Ilion) | 39.96 | 26.24 | |
 | Troy Museum | 39.96 | 26.25 | W |
-| Kumkale (Scamander mouth area) | 39.98 | 26.23 | W |
+| Kumkale (village; the Ottoman fort at the river mouth is c. 40.00, 26.20) | 39.98 | 26.24 | verified Nominatim |
 | Kumtepe | 39.98 | 26.20 | early prehistoric site |
 | Sigeion (Achilles' tomb tradition) | 39.99 | 26.18 | |
 | Rhoiteion (Ajax's tomb tradition) | 40.01 | 26.30 | |
@@ -559,12 +563,12 @@ Sources: Archaeology magazine interactive map pages "Troy I", "Troy II", "Troy I
 | Abydos | 40.19 | 26.41 | |
 | Çanakkale | 40.15 | 26.41 | W |
 | Dardanelles (strait centre) | 40.20 | 26.40 | W |
-| Gallipoli | 40.35 | 26.45 | W |
+| Gallipoli (Gelibolu town) | 40.41 | 26.67 | **[FIXED]** from 40.35, 26.45 (that point is mid-peninsula); Nominatim |
 | Tenedos (Bozcaada) | 39.82 | 26.04 | where the Greeks hid the fleet (Aen. 2.21) |
 | Beşik Bay | 39.82 | 26.15 | WD |
 | Alexandria Troas | 39.75 | 26.16 | |
 | Lesbos | 39.21 | 26.28 | W; Hittite Lazpa |
-| Mount Ida (Kaz Dağı) | UNVERIFIED | | coordinates not fetched |
+| Mount Ida (Kaz Dağı) | 39.70 | 26.83 | **[FIXED]** supplied; Nominatim (Kazdağı) |
 
 Diagram suggestion: a three-stage "shoreline" map (c. 3000 BCE, c. 1250 BCE, today) after Kraft et al. 2003, figs (redraw, do not copy).
 
@@ -599,9 +603,9 @@ Diagram suggestion: a three-stage "shoreline" map (c. 3000 BCE, c. 1250 BCE, tod
 | Pi-Ramesses | 30.80 | 31.83 | |
 | Memphis | 29.85 | 31.26 | |
 | Amarna | 27.64 | 30.90 | Nefertiti's city |
-| Thebes (Egypt) | 25.66 | 32.63 | |
+| Thebes (Egypt; Luxor) | 25.70 | 32.64 | **[FIXED]** from 25.66, 32.63 |
 
-**Diagram 3 — cross-section of the mound (Spread 2).** Stack I (bottom) to IX (top), heights approximate; Troy I under about 45 ft (c. 14 m) of debris (AIA); the mound top 31.2 m above the plain. Show Schliemann's trench cutting down through everything (98 ft wide at the top). Show that Troy VI walls stood at the edge while later Hellenistic levelling (for the Athena temple terrace) scraped away the centre of VI–VII — **this levelling is standard in site literature but UNVERIFIED here**; check before drawing.
+**Diagram 3 — cross-section of the mound (Spread 2).** Stack I (bottom) to IX (top), heights approximate; Troy I under about 45 ft (c. 14 m) of debris (AIA); the mound top 31.2 m above the plain. Show Schliemann's trench cutting down through everything (98 ft wide at the top). Show that Troy VI walls stood at the edge while later Hellenistic levelling (for the Athena temple terrace) scraped away the centre of VI–VII — **this levelling is now verified**: the AIA Troy VI page says the Hellenistic and Roman builders levelled the top of the mound, destroying the centre of the Troy VI citadel, so VI survives mostly around the edges (verifier). Troy I depth "about 45 ft" not re-checked — print "deep under the mound". **[OK]**
 
 ---
 
@@ -611,16 +615,16 @@ Diagram suggestion: a three-stage "shoreline" map (c. 3000 BCE, c. 1250 BCE, tod
 2. **"Achilles died in the Iliad / the Iliad tells the whole war."** It covers a few weeks of the tenth year.
 3. **"Schliemann discovered Troy."** Calvert identified and dug Hisarlik first; Schliemann's "Priam's Troy" (II) was about 1,000 years too early (Bennet review; Spread 1).
 4. **"Priam's Treasure belonged to King Priam."** It is c. 2400–2300 BCE, from Troy II.
-5. **"Sophia carried the treasure in her shawl."** Traill showed she was in Athens at the time; the story was invented (Spread 1).
-6. **"The treasure was lost in 1945."** It was taken to Moscow; it reappeared in the 1990s and is in the Pushkin Museum.
+5. **"Sophia carried the treasure in her shawl."** She was in Athens at the time (her father had died; Traill; Schliemann-Museum Ankershagen); Schliemann later admitted to inventing her presence (Spread 1). **[FIXED]**
+6. **"The treasure was lost in 1945."** It was taken to Moscow by the Soviet army in 1945; Russia acknowledged holding it in the early 1990s (Yeltsin's statement in Greece, 1993; foreign experts saw it in 1994) and it went on show at the Pushkin Museum in April 1996, where it is displayed today. **[FIXED]**
 7. **"A thousand ships."** Homer's list gives 1,186; "a thousand" is a later round figure.
 8. **"Troy was on the coast."** Today it is about 6 km inland; in the Bronze Age a bay came much closer.
 9. **"Archaeology proved the Trojan War happened"** (or "proved it was a myth"). Neither: see 3D.
 10. **"Troy VIIa is definitely Priam's Troy."** It is one candidate; Troy VI is another; dates and causes are debated.
 11. **"Ahhiyawa texts mention Agamemnon/Achilles/Paris."** They do not; the name Alaksandu only resembles Alexandros.
-12. **"The Trojans were Greeks."** In Homer they share gods and language for poetic purposes; the evidence (Luwian seal, Hittite records) points to an Anatolian people, possibly Luwian-speaking (**medium**).
-13. **"Helen's face launched a thousand ships" is ancient.** It is Marlowe's (*Doctor Faustus*, c. 1592) — UNVERIFIED wording not checked this session.
-14. **"Timeo Danaos et dona ferentes" is Homer.** It is Virgil (Aen. 2.49), and the line reads *ferentis*.
+12. **"The Trojans were Greeks."** In Homer they share gods and language for poetic purposes; the evidence (Luwian seal, Hittite records) points to an Anatolian people, possibly Luwian-speaking (**[HEDGE] medium** — say "probably").
+13. **"Helen's face launched a thousand ships" is ancient.** It is Marlowe's (*Doctor Faustus*, c. 1592): "Was this the face that launch'd a thousand ships" (Gutenberg #779, verified). Aeschylus does call the fleet "thousand-ship" (χιλιοναύτην, *Ag.* 45, verified). **[OK]**
+14. **"Timeo Danaos et dona ferentes" is Homer.** It is Virgil (Aen. 2.49), and the line reads *ferentis* (verified). **[OK]**
 
 ---
 
@@ -630,35 +634,35 @@ Diagram suggestion: a three-stage "shoreline" map (c. 3000 BCE, c. 1250 BCE, tod
 - Herodotus believed Helen was never in Troy at all; she was in Egypt the whole time (Hdt 2.112–120).
 - Thucydides, the first critical historian, argued that Mycenae's small ruins don't disprove its power, using what visitors would think of Sparta's and Athens's ruins (Thuc. 1.10).
 - Schliemann's trench was so big — 98 feet wide at the top — that it destroyed much of the very city he was looking for.
-- Alexander ran naked around Achilles' tomb and said he would rather see Achilles' lyre than Paris's (Plutarch).
+- Alexander anointed Achilles' gravestone and ran a race by it naked with his companions, and said he would rather see Achilles' lyre than Paris's (Plutarch, *Alex.* 15, verified). **[FIXED]**
 - A Roman general took Troy in eleven days, and a Trojan quipped that this time "the city's champion was no Hector" (Strabo).
 - Xerxes sacrificed 1,000 cattle at Troy on the way to invade Greece — the "Asian" side paying respect to Priam (Hdt 7.43).
-- A Hittite king wrote to a Greek king calling him "my brother", and mentioned a quarrel "about Wilusa" (AhT 4).
+- A Hittite king wrote to the king of Ahhiyawa — probably a Mycenaean Greek ruler — calling him "my brother", and mentioned that they had been "hostile" over Wilusa but had made peace (AhT 4). **[HEDGE]** "probably".
 - The king of Wilusa, Walmu, was driven out and the Hittite emperor wanted him back on his throne (AhT 5).
-- The only writing ever found at Bronze Age Troy is a seal about the size of a coin, and it is in Luwian, not Greek.
-- The Uluburun ship carried enough copper and tin to make 11 tons of bronze — the "steel" of the age of heroes — plus a scarab with Nefertiti's name and a folding wooden writing tablet, just like the one in Il. 6.
-- The oldest picture of the Trojan Horse (c. 670 BCE) has wheels and little windows with Greek soldiers' faces peering out.
+- The only Bronze Age writing ever found at Troy is a small bronze seal with Luwian hieroglyphs, not Greek (Tübingen; BAS). **[HEDGE]** ("so far"; "coin-sized" not verified).
+- The Uluburun ship carried enough copper and tin to make 11 tons of bronze — the "steel" of the age of heroes — plus a gold scarab with Nefertiti's name and folding wooden writing boards, like the "folded tablet" in Il. 6.169. **[OK]**
+- One of the oldest pictures of the Trojan Horse (c. 670 BCE) has wheels and little windows with Greek soldiers' faces peering out. **[HEDGE]** "one of the oldest".
 - Pausanias (2nd c. CE) already thought the Horse must really have been a siege engine.
-- Priam's Treasure spent part of WWII in a Berlin anti-aircraft tower and was secretly held in Moscow for nearly 50 years.
+- Priam's Treasure spent part of WWII in a Berlin anti-aircraft tower (Zoo flak tower; SMB 2023) and was secretly held in Moscow for nearly 50 years (1945 to the early 1990s). **[OK]**
 
 ---
 
 ## QUOTABLE PASSAGES (public-domain translations, copied exactly)
 
-1. Hector to Andromache — Iliad 6.447–449, Murray 1924: "For of a surety know I this in heart and soul: the day shall come when sacred Ilios shall be laid low, and Priam, and the people of Priam with goodly spear of ash." (Agamemnon says the same words at 4.163–165.)
-2. Calchas' prophecy — Iliad 2.328–329, Murray: "So shall we war there for so many years, but in the tenth shall we take the broad-wayed city."
-3. Demodocus' song of the Horse — Odyssey 8.500–503, Murray 1919: "while those others led by glorious Odysseus were now sitting in the place of assembly of the Trojans, hidden in the horse; for the Trojans had themselves dragged it to the citadel."
-4. Odyssey 8.509–513, Murray: "for it was their fate to perish when their city should enclose the great horse of wood, wherein were sitting all the best of the Argives, bearing to the Trojans death and fate."
-5. Laocoön — Aeneid 2.48–49, Williams 1910: "Trust not this horse, O Troy, whate'er it bode! I fear the Greeks, though gift on gift they bear." (Latin: "equo ne credite, Teucri. / Quicquid id est, timeo Danaos et dona ferentis.")
-6. Thucydides 1.10, Crawley: "Now Mycenae may have been a small place, and many of the towns of that age may appear comparatively insignificant, but no exact observer would therefore feel justified in rejecting the estimate given by the poets and by tradition of the magnitude of the armament."
-7. Thucydides 1.10, Crawley (on Homer's exaggeration): "if we can here also accept the testimony of Homer's poems, in which, without allowing for the exaggeration which a poet would feel himself licensed to employ, we can see that it was far from equalling ours."
+1. [OK] Hector to Andromache — Iliad 6.447–449, Murray 1924 (exact; the 4.163–165 version differs by a comma): "For of a surety know I this in heart and soul: the day shall come when sacred Ilios shall be laid low, and Priam, and the people of Priam with goodly spear of ash." (Agamemnon says the same words at 4.163–165.)
+2. [FIXED] Calchas' prophecy — Iliad 2.328–329, Murray (lowercase in the original, mid-sentence; capitalise only if set as a standalone quote): "so shall we war there for so many years, but in the tenth shall we take the broad-wayed city."
+3. [FIXED] Demodocus' song of the Horse — Odyssey **8.502–504** (was 8.500–503), Murray 1919, text exact: "while those others led by glorious Odysseus were now sitting in the place of assembly of the Trojans, hidden in the horse; for the Trojans had themselves dragged it to the citadel."
+4. [FIXED] Odyssey **8.511–513** (was 8.509–513), Murray, text exact: "for it was their fate to perish when their city should enclose the great horse of wood, wherein were sitting all the best of the Argives, bearing to the Trojans death and fate."
+5. [OK] Laocoön — Aeneid 2.48–49, Williams 1910: "Trust not this horse, O Troy, whate'er it bode! I fear the Greeks, though gift on gift they bear." (Latin: "equo ne credite, Teucri. / Quicquid id est, timeo Danaos et dona ferentis.")
+6. [OK] Thucydides 1.10, Crawley: "Now Mycenae may have been a small place, and many of the towns of that age may appear comparatively insignificant, but no exact observer would therefore feel justified in rejecting the estimate given by the poets and by tradition of the magnitude of the armament."
+7. [OK] Thucydides 1.10, Crawley (on Homer's exaggeration): "if we can here also accept the testimony of Homer's poems, in which, without allowing for the exaggeration which a poet would feel himself licensed to employ, we can see that it was far from equalling ours."
    - Checked: the sentence ends "far from equalling ours."
-8. Strabo 13.1.27, Jones 1929: "Yes, for the city's champion was no Hector."
-9. Schliemann, *Troy and Its Remains* (1875): "It would, however, have been impossible for me to have removed the Treasure without the help of my dear wife, who stood by me ready to pack the things which I cut out in her shawl and to carry them away." (Pair with the fact that this was untrue.)
-10. Lucan, *Pharsalia* 9, Ridley 1896: "Thou tread'st the dust of Hector" (the guide to Caesar); "even her stones were perished" — check full line context in Gutenberg #602 before setting.
-11. Pausanias 1.23.8, Jones 1918: Epeius' work was "a contrivance to make a breach in the Trojan wall."
-12. Iliad 7.219, Murray: "So Aias drew near, bearing his shield that was like a city wall, a shield of bronze with sevenfold bull's-hide" (checked; Greek πύργον literally "tower").
-13. Plutarch, *Alexander* 15.9, Perrin: "For that lyre … I care very little; but I would gladly see that of Achilles" — confirm the elided words in LacusCurtius before printing.
+8. [OK] Strabo 13.1.27, Jones 1929: "Yes, for the city's champion was no Hector."
+9. [OK] Schliemann, *Troy and Its Remains* (1875), ch. XXIII, exact: "It would, however, have been impossible for me to have removed the Treasure without the help of my dear wife, who stood by me ready to pack the things which I cut out in her shawl and to carry them away." (Pair with the fact that this was untrue.)
+10. [FIXED] Lucan, *Pharsalia* 9, Ridley 1896 (Gutenberg #602, verified): a Phrygian herdsman tells Caesar "Thou tread'st the dust of Hector."; and of Troy: "And even her stones were perished." (capital A, as a line start). The scene is Lucan's poetic setting for Caesar's visit after Pharsalus (48 BCE).
+11. [OK] Pausanias 1.23.8, Jones 1918: "That the work of Epeius was a contrivance to make a breach in the Trojan wall is known to everybody who does not attribute utter silliness to the Phrygians."
+12. [OK] Iliad 7.219, Murray: "So Aias drew near, bearing his shield that was like a city wall, a shield of bronze with sevenfold bull's-hide" (checked; Greek πύργον literally "tower").
+13. [FIXED] Plutarch, *Alexander* 15.9, Perrin 1919 (LacusCurtius, verified full sentence): "For that lyre," said Alexander, "I care very little; but I would gladly see that of Achilles, to which he used to sing the glorious deeds of brave men."
 
 Do not quote: Perseus's Herodotus (modernized Godley) or AhT translations at length (copyright).
 
@@ -675,24 +679,24 @@ All licences checked via the Commons API (`extmetadata` LicenseShortName), 11 De
 | 3 | Schliemann's trench today | File:Troy Schliemann trench 2658.jpg | CC BY-SA 4.0 | Dosseman | 1 |
 | 4 | Troy walls | File:Walls of Troy (2).jpg | CC BY-SA 3.0 | CherryX | 2 |
 | 5 | Troy II gate and ramp (1991) | File:Troy II southwest gate and ramp from W (1991).jpg | CC BY 4.0 | Mark Landon | 2 |
-| 6 | Troy II ramp | File:Troy ramp 2682.jpg | CC BY-SA 4.0 | Dosseman | 2 |
-| 7 | Troy VI east tower | File:Troy VI east tower (VI H) from S (1991).jpg | CC BY 4.0 | Mark Landon | 2 |
-| 8 | Troy VI east gate | File:East Gate Complex of Troy VI, 2012.jpg | CC BY 4.0 | Mosbatho | 2 |
+| 6 | Troy II ramp | File:Troy ramp 2682.jpg | **[HEDGE]** CC BY-SA 4.0 (not confirmed by verifier — Commons API rate-limited; re-check before use) | Dosseman | 2 |
+| 7 | Troy VI east tower | File:Troy VI east tower (VI H) from S (1991).jpg | **[HEDGE]** CC BY 4.0 (not confirmed by verifier; re-check) | Mark Landon | 2 |
+| 8 | Troy VI east gate | File:East Gate Complex of Troy VI, 2012.jpg | **[HEDGE]** CC BY 4.0 (not confirmed by verifier; re-check) | Mosbatho | 2 |
 | 9 | Troy VI palatial residence | File:Troy Palatial Residence (VI M) 2686.jpg | CC BY-SA 4.0 | Dosseman | 2 |
-| 10 | Sophia Schliemann in the "jewels of Helen" | File:Sophia Schliemann wearing gold jewelry.jpg | Public domain | unknown (19th c.) | 1 |
-| 11 | Priam's Treasure (19th-c. photo) | File:Priam's treasure.jpg | Public domain | (none given; check source on file page) | 1 |
+| 10 | Sophia Schliemann wearing the treasure jewellery (c. 1873; caption: do not call them "jewels of Helen" except in quotation marks as Schliemann's name) | File:Sophia Schliemann wearing gold jewelry.jpg | Public domain | unknown (19th c.) | 1 |
+| 11 | Priam's Treasure (19th-c. photo) | File:Priam's treasure.jpg | Public domain | **[HEDGE]** no author/date in Commons metadata — confirm a 19th-c. source before use | 1 |
 | 12 | Treasure earrings (replica) | File:Gold Earrings from the "Treasure of Priam" (replica), original from Troy II, c. 2300 BC (28724879566).jpg | CC0 | Gary Todd | 1 |
 | 13 | Heinrich Schliemann portrait | File:Heinrich Schliemann Kohn BNF Gallica.jpg | Public domain | S. Kohn | 1 |
 | 14 | Frank Calvert | File:Frank Calvert 1866.jpg | Public domain | unknown (check identity on file page) | 1 |
-| 15 | Wilhelm Dörpfeld | File:Wilhelm Dörpfeld.jpg | Public domain | — | 1 |
+| 15 | Wilhelm Dörpfeld | File:Wilhelm Dörpfeld.jpg | Public domain | **[HEDGE]** author field malformed on Commons; confirm photographer/date (pre-1940 portrait) before use | 1 |
 | 16 | Carl Blegen | File:Carl Blegen 1955.jpg | Public domain | Cincinnati Enquirer | 1 |
 | 17 | Uluburun copper oxhide ingot | File:Uluburun copper ingot oxhide shaped.jpg | CC BY-SA 4.0 | Zunkir | 3 |
 | 18 | Uluburun tin ingot | File:Uluburun tin ingot quarter oxhide shaped.jpg | CC BY-SA 4.0 | Zunkir | 3 |
-| 19 | Uluburun ship replica/finds | File:Uluburun14.jpg | CC BY-SA 3.0 | Martin Bahmann | 3 |
-| 20 | Bodrum Museum of Underwater Archaeology | File:Turkey.Bodrum091.jpg | CC BY-SA 3.0 | Georges Jansoone | 3 |
+| 19 | Uluburun ship replica (stern) | File:Uluburun14.jpg | CC BY-SA 3.0 | Martin Bahmann | 3 |
+| 20 | **[FIXED]** Full-size replica of the Uluburun ship, Bodrum Museum of Underwater Archaeology (St Peter's castle) — not the museum building | File:Turkey.Bodrum091.jpg | CC BY-SA 3.0 | Georges Jansoone | 3 |
 | 21 | Boar's-tusk helmet (NAM Athens 6568) | File:Boars's tusk helmet NAMA6568 Athens Greece1.jpg | CC0 | Jebulon | 3 |
 | 22 | Hattusa Lion Gate | File:Lion Gate, Hattusa 01.jpg | CC BY-SA 3.0 | Bernard Gagnon | 3 |
-| 23 | Egyptian–Hittite treaty tablet (Istanbul) | File:Kadesh Treaty, written in Akkadian. 1269 BCE. From Boğazköy, Turkey. Clay tablet. Museum of the Ancient Orient, Istanbul, Turkey.jpg | CC BY-SA 4.0 | Osama Shukir Muhammed Amin | 3 (meanwhile) |
+| 23 | Egyptian–Hittite treaty tablet (Istanbul) — **caption must say 1259 BCE** (AhT); the file title's "1269" is wrong/alternative | File:Kadesh Treaty, written in Akkadian. 1269 BCE. From Boğazköy, Turkey. Clay tablet. Museum of the Ancient Orient, Istanbul, Turkey.jpg | CC BY-SA 4.0 | Osama Shukir Muhammed Amin | 3 (meanwhile) |
 | 24 | Tiepolo, Procession of the Horse | File:Giovanni Domenico Tiepolo - The Procession of the Trojan Horse in Troy - WGA22382.jpg | Public domain | G. D. Tiepolo | 3 |
 | 25 | Tiepolo, Building the Horse | File:Giovanni Domenico Tiepolo - The Building of the Trojan Horse, 1773-1774.jpg | Public domain | G. D. Tiepolo | 3 |
 | 26 | Laocoön group (Vatican) | File:Laocoön and his sons group.jpg | CC0 | Wilfredo Rodríguez | 1 |
@@ -700,7 +704,7 @@ All licences checked via the Commons API (`extmetadata` LicenseShortName), 11 De
 | 28 | Judgement of Paris, Paris Painter | File:Judgement of Paris on the name vase of the Paris Painter, amphora, circa 530 BC.jpg | CC BY-SA 4.0 | Yair Haklai | 1 |
 | 29 | Tabula Iliaca Capitolina | File:Tabula iliaca capitolina, da marino, I sec..JPG | CC BY 3.0 | Sailko | 1 |
 
-**Wanted but not found on Commons (needs museum request or illustration):** Uluburun Nefertiti scarab (INA KW-4052; Bodrum Museum); Uluburun writing diptych; the Luwian seal from Troy (Troy Museum/Çanakkale; Tübingen photo, permission needed); Alaksandu treaty tablet (museum number UNVERIFIED); BM fibula 1898,1118.1 (BM collection online licence is CC BY-NC-SA, **not** acceptable — commission a drawing); Pompeii Horse fresco (not found). British Museum and Met pages blocked this session (403/429).
+**Wanted but not found on Commons (needs museum request or illustration):** Uluburun Nefertiti scarab (INA KW-4052; Bodrum Museum); Uluburun writing diptych; the Luwian seal from Troy (Troy Museum/Çanakkale; Tübingen photo, permission needed); Alaksandu treaty tablet (museum number CUT); BM fibula 1898,1118.1 (claim CUT) (BM collection online licence is CC BY-NC-SA, **not** acceptable — commission a drawing); Pompeii Horse fresco (not found). British Museum and Met pages blocked this session (403/429).
 
 ---
 
@@ -714,12 +718,12 @@ All licences checked via the Commons API (`extmetadata` LicenseShortName), 11 De
 - EPIC begins the morning after the sack; Spread 1 shows the ten years before it.
 
 **Meanwhile, elsewhere (c. 1300–1180 BCE):**
-- Egypt: Ramesses II (reign usually 1279–1213, **UNVERIFIED** here) fights the Hittites at Qadesh, 1274; the Egyptian–Hittite peace treaty, 1259 (AhT chronology). The Akkadian copy of the treaty is in Istanbul (image 23).
+- Egypt: Ramesses II (reign 1279–1212 per Cline 2021; often 1279–1213) **[FIXED]** fights the Hittites at Qadesh, 1274; the Egyptian–Hittite peace treaty, 1259 (AhT chronology). The Akkadian copy of the treaty is in Istanbul (image 23).
 - Hittites at their height under Hattusili III and Tudhaliya IV (dates in claim 66); the Hittite empire collapses soon after 1200.
-- c. 1177: Ramesses III records repelling the "Sea Peoples" in year 8 (search snippet; **medium**).
-- China: the late Shang capital at Anyang (c. 1250–1050 BCE); oracle bones, the earliest surviving Chinese writing; Lady Fu Hao's tomb found 1976 (the-past.com) — **medium**.
+- 1177 BCE: in the eighth year of his reign Ramesses III records repelling the "Sea Peoples" (Cline 2021, verified; Medinet Habu reliefs) **[OK]**.
+- China: the late Shang capital at Anyang; oracle bones, the earliest surviving Chinese writing; Lady Fu Hao's tomb found 1976 (the-past.com) — **[HEDGE] medium**, not re-checked by verifier; dates vary (c. 1250–1050 BCE).
 - Aegean: the Mycenaean palaces (Mycenae, Pylos, Thebes) flourish, then are destroyed c. 1200 (Ch. 5).
-- Uluburun ship sinks c. 1320 — shows the whole interconnected world in one cargo.
+- Uluburun ship sinks c. 1300 **[FIXED]** — shows the whole interconnected world in one cargo.
 
 **PLAN cross-references:**
 - Ch. 3 (Mycenaeans / Age of Heroes): Ahhiyawa, boar's-tusk helmet, Linear B; keep Mycenae details there.
@@ -736,35 +740,37 @@ All licences checked via the Commons API (`extmetadata` LicenseShortName), 11 De
 
 - **Violence against children and women in the sack:** Astyanax thrown from the walls; Polyxena sacrificed; Cassandra dragged from Athena's statue; Trojan women (Andromache, Hecuba, Cassandra) allotted as slaves; Briseis and Chryseis as war captives in the Iliad. EPIC itself dramatises Astyanax's death. Describe plainly but without gore; the Mykonos vase panels show children being killed — choose the Horse panel for the book.
 - **Human remains:** Troy VIIa's unburied bodies and the Beşik Bay graves. Use photographs of remains only if the museum permits and with respect; prefer drawings or no images.
-- **Contested heritage:** Priam's Treasure is claimed by Germany (it was in Berlin), held by Russia under a 1998 law treating it as compensation for wartime losses, and Turkey has asked for it as its country of origin (Turkey's claim: **medium**, mentioned in press; not separately sourced). Schliemann smuggled it out of the Ottoman Empire against his permit. Present all sides neutrally.
+- **Contested heritage:** Priam's Treasure is claimed by Germany (it was in Berlin), held by Russia under a 1998 law treating it as compensation for wartime losses, and voices in Turkey have said it should come home as its country of origin (**[HEDGE]**: verifier found a 1996 statement by a Turkish cultural counsellor, not a formal government claim — do not say "Turkey has formally claimed it"). Schliemann smuggled it out of the Ottoman Empire against his permit. Present all sides neutrally.
 - **Greek/Turkish framing:** Troy lies in modern Turkey; Hittite and Luwian evidence frames the Trojans as Anatolians. Avoid "Greeks vs Turks" anachronism; say "Mycenaean Greeks" and "the people of Wilusa/Troy".
-- **Schliemann's character:** he lied in his diaries and publications (Traill). State evidence, avoid caricature.
+- **Schliemann's character:** he made false statements in his diaries and publications (Traill; he admitted Sophia was not present). State evidence, avoid caricature.
 - **Gallipoli** is across the strait; the 1915 campaign is a national memory for Turkey, Australia and New Zealand. If mentioned in a map caption, keep it neutral.
 
 ---
 
 ## OPEN QUESTIONS / UNVERIFIED
 
-1. UNESCO inscription date (1998) and criteria (ii)(iii)(vi): from search snippets only (whc.unesco.org blocked); verify.
-2. Parian Marble date for the fall (1209/8 BCE) and Ephorus's date: not opened.
-3. Exact date of the end of Troy VI (c. 1300 vs J&R's "VI Late ca. 1300–1250") and of VIIa (1250–1175 vs 1300–1180).
-4. Was the end of Troy VI an earthquake? Contested (Blegen/Rapp vs Easton).
-5. Lower-city size and population: 20–35 ha, 4,000–10,000 people — estimates differ; ditch dimensions differ between Korfmann 2004 and J&R 2004.
-6. The 1993 vs 1994 date for the official confirmation that the treasure was in Moscow (Art Newspaper Dec 1994; general accounts say 1993).
-7. British Museum number for the Alaksandu treaty tablet (1913,1011.22) — snippet only; also unclear if the BM holds this text.
-8. BM fibula 1898,1118.1: is it the Wooden Horse, and is it earlier than the Mykonos vase?
-9. Arrian 1.11 (Alexander swapping armour in Athena's temple) not retrieved.
-10. Constantine and Troy as a possible capital — not checked.
-11. "About 50 building levels" and "2–3% excavated" — Wikipedia-type figures; not checked against excavation reports.
-12. Luwian seal: details of the inscribed names (Hawkins & Easton 1996 not opened); dating (VIIb, "12th c.").
-13. Knobbed Ware in Troy VIIb and its Balkan origin — standard, but not checked this session.
-14. Hellenistic levelling of the mound top (for the cross-section diagram) — not checked.
-15. Full Plutarch lyre sentence (the ellipsis) — confirm before setting. (Il. 7.219 and Thuc. 1.10 now checked.)
-16. Ramesses II's reign dates and the Sea Peoples' year-8 date — snippets only.
-17. The Tübingen symposium date (Feb 2002) — from memory/Easton context, **UNVERIFIED**.
-18. Aslan's 2020–26 finds: only press (Archaeology news 2025; Daily Sabah 2026); no excavation report opened.
-19. Marlowe's "face that launched a thousand ships" wording and Aeschylus *Ag.* 45 "thousand ships" — not checked.
-20. Turkey's formal claim to Priam's Treasure — not sourced.
+*Status added by verifier.*
+
+1. UNESCO inscription (1998) and criteria — **still unverified** (whc.unesco.org not reachable); print year only. [HEDGE]
+2. Parian Marble 1209/8 — **resolved** (CHS edition, ToposText). Ephorus — **resolved by cutting** the year; Clement gives only intervals. [FIXED/CUT]
+3. End of Troy VI / VIIa — **resolved as a range**: VI c. 1300 (some 1250); VIIa c. 1180 (AIA 1220–1180; Mountjoy 1190–1180).
+4. Earthquake at the end of VI — remains contested (present both). [HEDGE]
+5. Lower city size, population, ditch — **resolved as ranges** (see Numbers table). [HEDGE]
+6. 1993 vs 1994 — **resolved**: Yeltsin's statement 1993 (in Greece); experts viewed it 1994; exhibition April 1996. [FIXED]
+7. BM number for the Alaksandu treaty — **cut**.
+8. BM fibula — **cut** (record unreachable).
+9. Arrian 1.11 — **resolved** (verified).
+10. Constantine — **cut**.
+11. "50 levels", "2–3%" — **cut** / hedged.
+12. Luwian seal names — still unverified; omit names.
+13. Knobbed Ware in VIIb — **resolved** (Easton et al. 2002).
+14. Hellenistic levelling — **resolved** (AIA).
+15. Plutarch lyre sentence — **resolved**.
+16. Ramesses II dates and Sea Peoples year 8 — **resolved** (Cline 2021).
+17. Tübingen symposium — **resolved**: 15–16 Feb 2002.
+18. Aslan's 2020–26 finds — press only (Hürriyet, *Archaeology*); hedged.
+19. Marlowe and Aeschylus — **resolved** (verified).
+20. Turkey's claim — hedged (no formal claim sourced).
 
 ---
 

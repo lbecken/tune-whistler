@@ -2,13 +2,13 @@
  "title": "Before the palaces: Franchthi, Melos, Lerna and the Cyclades",
  "size": [
   109.2,
-  81
+  101.9
  ],
  "bbox": [
   22.6,
-  36.35,
+  36.3,
   25.8,
-  38.1
+  38.2
  ],
  "fit": "contain",
  "accent": "#A9772A",
@@ -136,14 +136,14 @@
  "legend": {
   "position": "bottom-left",
   "title": null,
-  "width": 34,
+  "width": 30,
   "items": [
    {
     "route": 0
    },
    {
     "symbol": "ring",
-    "text": "Archaeological site"
+    "text": "Site"
    }
   ],
   "note": "Modern coastline"
