@@ -1,0 +1,33 @@
+<section class="spread single cover cover-b" data-part="0" data-title="Cover" data-furniture="none">
+<style>
+  .cover-b { background: #14191d; --cream: #F5EFE2; --gold: #D2A24C; }
+  .cover-b .cv { grid-column: bleed-l / bleed-r; grid-row: bleed-t / bleed-b; position: relative; }
+  .cover-b .cv > * { position: absolute; }
+  .cover-b .art { inset: 0; margin: 0; }
+  .cover-b .art img { width: 100%; height: 100%; object-fit: cover; object-position: 58% 50%; }
+  .cover-b .scrim { inset: 0; background:
+      linear-gradient(to bottom, rgba(14, 12, 12, .86) 0%, rgba(14, 12, 12, .55) 22%, rgba(14, 12, 12, 0) 36%),
+      linear-gradient(to top, rgba(12, 18, 24, .92) 0%, rgba(12, 18, 24, .6) 13%, rgba(12, 18, 24, 0) 26%); }
+  .cover-b .title { left: 10mm; right: 10mm; top: 15mm; text-align: center; }
+  .cover-b h1 { margin: 0; font: 600 84pt/0.86 var(--f-display); letter-spacing: -.005em; color: var(--cream);
+    text-shadow: 0 .4mm 3mm rgba(0, 0, 0, .55); white-space: nowrap; }
+  .cover-b .sub { margin-top: 5mm; font: 700 10pt/1 var(--f-sans); letter-spacing: .32em; text-transform: uppercase; color: var(--gold);
+    text-shadow: 0 .3mm 2mm rgba(0, 0, 0, .7); }
+  .cover-b .rule { left: 50%; top: 59mm; width: 34mm; transform: translateX(-50%); height: 0; border-top: .35mm solid var(--gold); opacity: .8; }
+  .cover-b .foot { left: 10mm; right: 10mm; bottom: 12mm; text-align: center; }
+  .cover-b .line { font: italic 500 17pt/1.15 var(--f-display); color: var(--cream); text-shadow: 0 .3mm 2mm rgba(0, 0, 0, .7); }
+  .cover-b .imprint { margin-top: 6mm; font: 600 7.8pt/1 var(--f-sans); letter-spacing: .3em; text-transform: uppercase; color: rgba(245, 239, 226, .72); }
+</style>
+<div class="cv">
+  <figure class="art"><img data-img="cover-waterhouse-ulysses-sirens" alt="Odysseus, tied to the mast of his ship, strains towards the bird-winged Sirens while his crew row on with their ears stopped: John William Waterhouse, Ulysses and the Sirens, 1891"></figure>
+  <div class="scrim"></div>
+  <div class="title">
+    <h1>Wine-Dark Sea</h1>
+    <div class="sub">The Epic Story of Ancient Greece</div>
+  </div>
+  <div class="foot">
+    <div class="line">From the heroes of Troy to the heirs of Alexander</div>
+    <div class="imprint">An illustrated history</div>
+  </div>
+</div>
+</section>

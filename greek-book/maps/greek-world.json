@@ -1,65 +1,397 @@
 {
   "title": "The Greek World: the Aegean, mainland Greece, western Anatolia and Crete",
-  "size": [190, 240],
-  "bbox": [19.3, 34.4, 29.4, 41.9],
+  "size": [
+    190,
+    240
+  ],
+  "bbox": [
+    19.3,
+    34.4,
+    29.4,
+    41.9
+  ],
   "accent": "#B9502B",
-  "layers": { "relief": true },
-  "cartouche": { "title": "The Greek World", "subtitle": "Mainland Greece, the Aegean and Ionia", "position": "top-left" },
-  "legend": { "position": "bottom-left" },
-  "scalebar": { "position": "bottom-right", "miles": true },
+  "layers": {
+    "relief": true
+  },
+  "cartouche": {
+    "title": "The Greek World",
+    "subtitle": "Mainland Greece, the Aegean and Ionia",
+    "position": "top-left"
+  },
+  "legend": {
+    "position": "bottom-left"
+  },
+  "scalebar": {
+    "position": "bottom-right",
+    "miles": true
+  },
   "labels": [
-    { "text": "AEGEAN\nSEA", "kind": "sea", "lon": 25.02, "lat": 39.17, "size": 9 },
-    { "text": "IONIAN SEA", "kind": "sea", "lon": 20.1, "lat": 37.35, "rotate": -62 },
-    { "text": "SEA OF CRETE", "kind": "sea", "lon": 24.9, "lat": 35.95, "size": 8 },
-    { "text": "MEDITERRANEAN SEA", "kind": "sea", "lon": 24.6, "lat": 34.45 },
-    { "text": "BLACK SEA", "kind": "sea", "lon": 29.0, "lat": 41.75, "size": 7.5 },
-    { "text": "PROPONTIS", "kind": "sea", "lon": 27.9, "lat": 40.72, "size": 6.6, "spacing": 0.2 },
-
-    { "text": "MACEDONIA", "kind": "region", "lon": 22.0, "lat": 40.95 },
-    { "text": "THRACE", "kind": "region", "lon": 25.4, "lat": 41.3 },
-    { "text": "EPIRUS", "kind": "region", "lon": 20.75, "lat": 39.55 },
-    { "text": "THESSALY", "kind": "region", "lon": 22.15, "lat": 39.45 },
-    { "text": "BOEOTIA", "kind": "region", "lon": 22.97, "lat": 38.44, "size": 6.5, "spacing": 0.14 },
-    { "text": "ATTICA", "kind": "region", "lon": 23.66, "lat": 38.18, "size": 6.5, "spacing": 0.1 },
-    { "text": "PELOPONNESE", "kind": "region", "lon": 22.2, "lat": 37.42, "size": 7.4 },
-    { "text": "EUBOEA", "kind": "region", "lon": 23.78, "lat": 38.6, "size": 6.4, "rotate": 37 },
-    { "text": "IONIA", "kind": "region", "lon": 27.75, "lat": 38.3 },
-    { "text": "ASIA MINOR", "kind": "region", "lon": 28.55, "lat": 39.35, "size": 8.5 },
-    { "text": "CRETE", "kind": "region", "lon": 24.45, "lat": 35.24, "size": 7.4 },
-    { "text": "CYCLADES", "kind": "island", "lon": 24.95, "lat": 37.12, "upper": true, "spacing": 0.2, "size": 6.8, "pos": "C" },
-
-    { "text": "Athens", "kind": "major", "lon": 23.7265, "lat": 37.9715, "pos": "SE", "gap": 1.2 },
-    { "text": "Sparta", "kind": "major", "lon": 22.4305, "lat": 37.0815 },
-    { "text": "Corinth", "kind": "city", "lon": 22.880, "lat": 37.906 },
-    { "text": "Thebes", "kind": "city", "lon": 23.319, "lat": 38.320, "pos": "W" },
-    { "text": "Argos", "kind": "city", "lon": 22.724, "lat": 37.632, "pos": "E" },
-    { "text": "Pella", "kind": "city", "lon": 22.524, "lat": 40.760 },
-    { "text": "Byzantium", "kind": "city", "lon": 28.977, "lat": 41.008 },
-    { "text": "Miletus", "kind": "city", "lon": 27.278, "lat": 37.530 },
-    { "text": "Ephesus", "kind": "city", "lon": 27.341, "lat": 37.941 },
-    { "text": "Delphi", "kind": "site", "lon": 22.501, "lat": 38.482 },
-    { "text": "Olympia", "kind": "site", "lon": 21.630, "lat": 37.638, "pos": "N" },
-    { "text": "Mycenae", "kind": "site", "lon": 22.756, "lat": 37.731, "pos": "W" },
-    { "text": "Pylos", "kind": "site", "lon": 21.696, "lat": 37.027 },
-    { "text": "Knossos", "kind": "site", "lon": 25.163, "lat": 35.298 },
-    { "text": "Troy", "kind": "site", "lon": 26.239, "lat": 39.957, "pos": "E" },
-    { "text": "Delos", "kind": "site", "lon": 25.268, "lat": 37.397 },
-    { "text": "Marathon", "sub": "490 BCE", "kind": "battle", "lon": 23.98, "lat": 38.12, "pos": "E" },
-    { "text": "Thermopylae", "sub": "480 BCE", "kind": "battle", "lon": 22.536, "lat": 38.797, "pos": "W" },
-    { "text": "Salamis", "sub": "480 BCE", "kind": "seabattle", "lon": 23.55, "lat": 37.95, "pos": "SW", "gap": 2.4 },
-    { "text": "Mt Olympus", "kind": "mountain", "lon": 22.358, "lat": 40.086, "pos": "W" },
-
-    { "text": "Ithaca", "kind": "island", "lon": 20.66, "lat": 38.42, "pos": "W", "gap": 24, "dy": -2.2, "leader": true },
-    { "text": "Corcyra", "sub": "Corfu", "kind": "island", "lon": 19.85, "lat": 39.6 },
-    { "text": "Thera", "sub": "Santorini", "kind": "island", "lon": 25.43, "lat": 36.40, "gap": 4 },
-    { "text": "Lesbos", "kind": "island", "lon": 26.2, "lat": 39.2, "pos": "W", "gap": 17 },
-    { "text": "Samos", "kind": "island", "lon": 26.75, "lat": 37.75, "pos": "S", "gap": 6 },
-    { "text": "Chios", "kind": "island", "lon": 25.95, "lat": 38.4, "pos": "W", "gap": 11 },
-    { "text": "Lemnos", "kind": "island", "lon": 25.25, "lat": 39.88, "gap": 9 },
-    { "text": "Naxos", "kind": "island", "lon": 25.45, "lat": 37.05, "gap": 8 },
-    { "text": "Sardis", "kind": "city", "lon": 28.04, "lat": 38.49 },
-    { "text": "Halicarnassus", "kind": "city", "lon": 27.424, "lat": 37.038 },
-    { "text": "Hellespont", "kind": "sea", "lon": 26.4, "lat": 40.2, "size": 6.5, "upper": false, "spacing": 0.04, "path": [[25.62, 39.86], [25.88, 39.98], [26.12, 40.1]] },
-    { "text": "Rhodes", "kind": "island", "lon": 27.95, "lat": 36.2 }
+    {
+      "text": "AEGEAN\nSEA",
+      "kind": "sea",
+      "lon": 24.8,
+      "lat": 39.17,
+      "size": 9
+    },
+    {
+      "text": "IONIAN SEA",
+      "kind": "sea",
+      "lon": 20.1,
+      "lat": 37.35,
+      "rotate": -62
+    },
+    {
+      "text": "SEA OF CRETE",
+      "kind": "sea",
+      "lon": 24.9,
+      "lat": 35.95,
+      "size": 8
+    },
+    {
+      "text": "MEDITERRANEAN SEA",
+      "kind": "sea",
+      "lon": 24.6,
+      "lat": 34.45
+    },
+    {
+      "text": "BLACK SEA",
+      "kind": "sea",
+      "lon": 29.0,
+      "lat": 41.75,
+      "size": 7.5
+    },
+    {
+      "text": "PROPONTIS",
+      "kind": "sea",
+      "lon": 27.9,
+      "lat": 40.72,
+      "size": 6.6,
+      "spacing": 0.2
+    },
+    {
+      "text": "MACEDONIA",
+      "kind": "region",
+      "lon": 22.0,
+      "lat": 40.95
+    },
+    {
+      "text": "THRACE",
+      "kind": "region",
+      "lon": 25.4,
+      "lat": 41.3
+    },
+    {
+      "text": "EPIRUS",
+      "kind": "region",
+      "lon": 20.75,
+      "lat": 39.55
+    },
+    {
+      "text": "THESSALY",
+      "kind": "region",
+      "lon": 22.15,
+      "lat": 39.45
+    },
+    {
+      "text": "BOEOTIA",
+      "kind": "region",
+      "lon": 22.97,
+      "lat": 38.44,
+      "size": 6.5,
+      "spacing": 0.14
+    },
+    {
+      "text": "ATTICA",
+      "kind": "region",
+      "lon": 23.66,
+      "lat": 38.18,
+      "size": 6.5,
+      "spacing": 0.1
+    },
+    {
+      "text": "PELOPONNESE",
+      "kind": "region",
+      "lon": 22.2,
+      "lat": 37.42,
+      "size": 7.4
+    },
+    {
+      "text": "EUBOEA",
+      "kind": "region",
+      "lon": 23.78,
+      "lat": 38.6,
+      "size": 6.4,
+      "rotate": 37
+    },
+    {
+      "text": "IONIA",
+      "kind": "region",
+      "lon": 27.75,
+      "lat": 38.3
+    },
+    {
+      "text": "ASIA MINOR",
+      "kind": "region",
+      "lon": 28.55,
+      "lat": 39.35,
+      "size": 8.5
+    },
+    {
+      "text": "CRETE",
+      "kind": "region",
+      "lon": 24.45,
+      "lat": 35.24,
+      "size": 7.4
+    },
+    {
+      "text": "CYCLADES",
+      "kind": "island",
+      "lon": 24.95,
+      "lat": 37.12,
+      "upper": true,
+      "spacing": 0.2,
+      "size": 6.8,
+      "pos": "C"
+    },
+    {
+      "text": "Athens",
+      "kind": "major",
+      "lon": 23.7265,
+      "lat": 37.9715,
+      "pos": "SE",
+      "gap": 1.2
+    },
+    {
+      "text": "Sparta",
+      "kind": "major",
+      "lon": 22.4305,
+      "lat": 37.0815
+    },
+    {
+      "text": "Corinth",
+      "kind": "city",
+      "lon": 22.88,
+      "lat": 37.906
+    },
+    {
+      "text": "Thebes",
+      "kind": "city",
+      "lon": 23.319,
+      "lat": 38.32,
+      "pos": "W"
+    },
+    {
+      "text": "Argos",
+      "kind": "city",
+      "lon": 22.724,
+      "lat": 37.632,
+      "pos": "E"
+    },
+    {
+      "text": "Pella",
+      "kind": "city",
+      "lon": 22.524,
+      "lat": 40.76
+    },
+    {
+      "text": "Byzantium",
+      "kind": "city",
+      "lon": 28.977,
+      "lat": 41.008
+    },
+    {
+      "text": "Miletus",
+      "kind": "city",
+      "lon": 27.278,
+      "lat": 37.53
+    },
+    {
+      "text": "Ephesus",
+      "kind": "city",
+      "lon": 27.341,
+      "lat": 37.941
+    },
+    {
+      "text": "Delphi",
+      "kind": "site",
+      "lon": 22.501,
+      "lat": 38.482
+    },
+    {
+      "text": "Olympia",
+      "kind": "site",
+      "lon": 21.63,
+      "lat": 37.638,
+      "pos": "N"
+    },
+    {
+      "text": "Mycenae",
+      "kind": "site",
+      "lon": 22.756,
+      "lat": 37.731,
+      "pos": "W"
+    },
+    {
+      "text": "Pylos",
+      "kind": "site",
+      "lon": 21.696,
+      "lat": 37.027
+    },
+    {
+      "text": "Knossos",
+      "kind": "site",
+      "lon": 25.163,
+      "lat": 35.298
+    },
+    {
+      "text": "Troy",
+      "kind": "site",
+      "lon": 26.239,
+      "lat": 39.957,
+      "pos": "E"
+    },
+    {
+      "text": "Delos",
+      "kind": "site",
+      "lon": 25.268,
+      "lat": 37.397
+    },
+    {
+      "text": "Marathon",
+      "sub": "490 BCE",
+      "kind": "battle",
+      "lon": 23.98,
+      "lat": 38.12,
+      "pos": "E"
+    },
+    {
+      "text": "Thermopylae",
+      "sub": "480 BCE",
+      "kind": "battle",
+      "lon": 22.536,
+      "lat": 38.797,
+      "pos": "W"
+    },
+    {
+      "text": "Salamis",
+      "sub": "480 BCE",
+      "kind": "seabattle",
+      "lon": 23.55,
+      "lat": 37.95,
+      "pos": "SW",
+      "gap": 2.4
+    },
+    {
+      "text": "Mt Olympus",
+      "kind": "mountain",
+      "lon": 22.358,
+      "lat": 40.086,
+      "pos": "W"
+    },
+    {
+      "text": "Ithaca",
+      "kind": "island",
+      "lon": 20.66,
+      "lat": 38.42,
+      "pos": "W",
+      "gap": 24,
+      "dy": -2.2,
+      "leader": true
+    },
+    {
+      "text": "Corcyra",
+      "sub": "Corfu",
+      "kind": "island",
+      "lon": 19.85,
+      "lat": 39.6
+    },
+    {
+      "text": "Thera",
+      "sub": "Santorini",
+      "kind": "island",
+      "lon": 25.43,
+      "lat": 36.4,
+      "gap": 4
+    },
+    {
+      "text": "Lesbos",
+      "kind": "island",
+      "lon": 26.2,
+      "lat": 39.2,
+      "pos": "S",
+      "gap": 17
+    },
+    {
+      "text": "Samos",
+      "kind": "island",
+      "lon": 26.75,
+      "lat": 37.75,
+      "pos": "S",
+      "gap": 6
+    },
+    {
+      "text": "Chios",
+      "kind": "island",
+      "lon": 25.95,
+      "lat": 38.4,
+      "pos": "W",
+      "gap": 11
+    },
+    {
+      "text": "Lemnos",
+      "kind": "island",
+      "lon": 25.25,
+      "lat": 39.88,
+      "gap": 9
+    },
+    {
+      "text": "Naxos",
+      "kind": "island",
+      "lon": 25.45,
+      "lat": 37.05,
+      "gap": 8
+    },
+    {
+      "text": "Sardis",
+      "kind": "city",
+      "lon": 28.04,
+      "lat": 38.49
+    },
+    {
+      "text": "Halicarnassus",
+      "kind": "city",
+      "lon": 27.424,
+      "lat": 37.038
+    },
+    {
+      "text": "Hellespont",
+      "kind": "sea",
+      "lon": 26.4,
+      "lat": 40.2,
+      "size": 6.5,
+      "upper": false,
+      "spacing": 0.04,
+      "path": [
+        [
+          25.4,
+          39.7
+        ],
+        [
+          25.78,
+          39.9
+        ],
+        [
+          26.1,
+          40.08
+        ]
+      ]
+    },
+    {
+      "text": "Rhodes",
+      "kind": "island",
+      "lon": 27.95,
+      "lat": 36.2
+    }
   ]
 }

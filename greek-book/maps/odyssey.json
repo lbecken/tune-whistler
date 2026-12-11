@@ -434,8 +434,8 @@
     {
       "text": "AEGEAN\nSEA",
       "kind": "sea",
-      "lon": 25.55,
-      "lat": 39.05,
+      "lon": 25.5,
+      "lat": 38.02,
       "size": 8.5
     },
     {
@@ -672,8 +672,8 @@
     {
       "text": "within sight of home —\nand blown back",
       "kind": "note",
-      "lon": 19.15,
-      "lat": 37.62,
+      "lon": 18.95,
+      "lat": 37.55,
       "color": "route",
       "size": 6.8
     }
