@@ -456,6 +456,53 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ---
 
+## 7. Image wishlist
+
+Licences are as shown on each Commons file page (checked via the Commons API, December 2026). "Public domain" photos of 3-D objects should be double-checked: a photo of a sculpture or vase carries the photographer's own rights, so a PD tag is only safe if the uploader is the photographer and released it. Greek state museums (Ephorate rules) may charge reproduction fees for commercial use of photos of antiquities, even when the photo is CC-licensed; the publisher should check Greek law 3028/2002 rules before print. Museum open-access images (Met, Cleveland) are CC0 with no restriction.
+
+| # | What it shows | Exact file / record | Author | Licence | Notes |
+|---|---|---|---|---|---|
+| 1 | Chigi vase, hoplite battle frieze (detail) | Commons: `File:Chigi vase detail.jpg` | Chigi Painter (photo uncredited) | Public domain (tag) | Villa Giulia 22679; 2250×1380; check photo source |
+| 2 | Chigi vase, piper (aulos player) | `File:Detail of piper from the Chigi Vase.png` | — | CC0 | 348×1150, small; caption: phalanx marching to music |
+| 3 | Chigi vase, whole jug | `File:Pittore chigi, olpe chigi (corinto), formello, tumulo di monte aguzzo, 640 ac ca. 01.jpg` | Sailko | CC BY-SA 4.0 | 2257×3613 |
+| 4 | Chigi vase, high-res frieze with painter's corrections | `File:Chigi Painter - CVPAP 32 A 3 - battle of phalanxes - chariots and riders - judgement of Paris - hunting scenes - Roma MNEVG 22679 - 07.jpg` | ArchaiOptix | CC BY-SA 4.0 | 3164×4821; best for the "nine shields, ten heads" box |
+| 5 | Argos panoply (Kegelhelm + bell cuirass) | `File:Hoplite Armour Argos.jpg` | AlMare | CC BY-SA 3.0 | Argos Museum; late 8th c. |
+| 6 | Early Corinthian helmet | Cleveland Museum of Art 2024.63 (open access) | — | CC0 | c. 625–550; dimensions in claim 12–13 |
+| 7 | Corinthian helmet | Met 20.51.2 (open access) | — | Public domain (CC0) | 650–600 BCE |
+| 8 | Corinthian helmet from Olympia | `File:Corinthian Helmet Olympia.jpg` | AlMare | CC BY-SA 3.0 | Olympia Museum, 700–600 |
+| 9 | Wall of dedicated helmets, Olympia Museum | `File:Corinthian bronze helmets.jpg` | Dottie Day | CC BY 2.0 | 720×540, small |
+| 10 | Miltiades' helmet with inscription | `File:Helmet of Miltiades 050911.jpg` | Oren Rozen | CC BY-SA 3.0 | 4752×3168; Olympia Museum |
+| 11 | Miltiades' helmet (alt., shows label with inscription text) | `File:The helmet of Miltiades at the National Archaeological Museum of Athens on October 6, 2021.jpg` | George E. Koronaios | CC BY-SA 4.0 | taken while on loan to Athens |
+| 12 | Miltiades' helmet (alt., freer licence) | `File:Helmet of Miltiades the Younger.jpg` | Ken Russell Salvador | CC BY 2.0 | 4000×3000 |
+| 13 | Pylos shield (captured Spartan shield) | `File:Bronze spartan shield-loot from the Battle of Pylos (425 BC). Ancient Agora Museum of Athens.jpg` | Dorieo | CC BY-SA 4.0 | 4000×4502 |
+| 14 | Pylos shield (alt.) | `File:3196 - Athens - Stoà of Attalus Museum - Spartan shield (425 BC) - Photo by Giovanni Dall'Orto, Nov 9 2009.jpg` | G. Dall'Orto | "Attribution" (credit required) | description wrongly says "around 510 BC"; ignore |
+| 15 | Bronze shield, Vatican (possibly the Bomarzo shield) | `File:Roman Gallery, Vatican Museum, Bronze Shield (48465852072).jpg` | Gary Todd | Public domain | Does NOT identify the shield; `UNVERIFIED` that it is Bomarzo |
+| 16 | Hoplite c. 510: Aristion stele | `File:Grave stele Hoplite NAMA29.jpg` | Jebulon | CC0 | NAM Athens 29, by Aristokles; shows corslet, greaves, spear — ideal reference for "c. 500" figure |
+| 17 | Aristion stele with painted colours (reconstruction) | `File:Rekonstruction Aristion warrior by Aristokles - Bunte Götter in Berlin.jpg` | Marcus Cyron | CC BY-SA 3.0 | modern reconstruction; label as such |
+| 18 | Greek hoplite statuettes, greaves etc. | Met 1992.180.2; 55.11.10; 1989.281.49/.50 (open access) | — | CC0 | check each object page for exact object type before use |
+| 19 | Tyrannicides group (Roman copy) | `File:National Archaeological Museum of Naples - Tyrannicide group - Harmodius and Aristogeiton.jpg` | Elliott Brown | CC BY 2.0 | 3216×4288; Naples 6009/6010 |
+| 20 | Tyrannicides (alt.) | `File:Harmodius and Aristogeiton group (Naples)-.jpg` | Yair Haklai | CC BY-SA 4.0 | full height |
+| 21 | Tyrannicides, 19th-c. photo | `File:Harmodius and Aristogeiton group (Naples).png` | Giorgio Sommer | Public domain | old photo (Sommer d. 1914) — clean PD |
+| 22 | Draco's homicide law stone | `File:Republication of Draco Law on homicide - 408-409 BC.jpg` | TimeTravelRome | CC BY 2.0 | EM 6602 = IG I³ 104 |
+| 23 | Gortyn code wall | `File:The Law Code of Gortyn dated to the early 5th century BC, Gortyn - 29906650124.jpg` | Carole Raddato | CC BY-SA 2.0 | title's "early 5th c." is the photographer's; text says c. 450 |
+| 24 | Gortyn code, boustrophedon close-up | `File:Crete - law of Gortyn - boustrophedon.JPG` | PRA | CC BY-SA 3.0 | |
+| 25 | Halbherr copying the Gortyn code | `File:Federico Halbherr Gortyn.jpg` | unknown | Public domain | archival photo; nice "discovery" box |
+| 26 | Eupalinos tunnel interior | `File:Tunnel of Eupalinos 07.jpg` | Tomisti | CC BY-SA 4.0 | 2304×1728 |
+| 27 | Eupalinos tunnel interior (alt., PD) | `File:Eupalinian aqueduct.JPG` | Moumouza | Public domain | 1632×1224 |
+| 28 | Eupalinos meeting-point diagrams (plan/section) | `File:Eupalinos horizontal.svg`, `File:Eupalinos vertical.svg` | FocalPoint, after Kienast | CC BY-SA 3.0 | use as reference for our own redrawn diagram |
+| 29 | Heraion of Samos | `File:Heraion of Samos.jpg` | Tomisti | CC BY-SA 4.0 | |
+| 30 | Diolkos paving | `File:Remains of the ancient diolkos of Corinth on 22 May 2019.jpg` | George E. Koronaios | CC0 | 6000×4000 |
+| 31 | Wappenmünzen didrachm (wheel) | `File:Athens 545-510 BC Didrachm.jpg` | CNG (uploaded by Odysses) | CC BY-SA 3.0 | small (325 px); CNG images often allowed CC |
+| 32 | Wappenmünzen gorgon obol | `File:Athens 515-510 BC gorgoneion O.png` | Odysses | CC BY-SA 4.0 | |
+| 33 | Early owl tetradrachm | `File:Greek Silver Tetradrachm of Athens (Attica).jpg` | Exekias | CC BY 2.0 | c. 520–510 per description |
+| 34 | Ostrakon of Themistocles (for Ch. 26 tie-in) | `File:Ostracon with the name of Themistocles.jpg` | Marsyas | CC BY 4.0 | Agora Museum |
+| 35 | Olympieion (begun by Peisistratids) | `File:From Temple of Olympian Zeus to Lycabetus Athens Greece.jpg` | Jebulon | CC0 | columns are Hadrianic; caption accordingly |
+| 36 | Draco "first axon" lettering | `File:Protos Axon (Draco).png` | unknown | Public domain | drawing of text from IG I³ 104 |
+
+Not found on Commons in this session: a clear photo of the Bomarzo shield identified as such; the Pythion altar inscription (IG I³ 948); a photo of the Argos cuirass alone at high resolution (only #5); Tyrtaeus/Solon portraits (none authentic exist — any "bust of Solon" is a later idealized portrait; avoid or label).
+
+---
+
 ## 8. Connections
 
 ### EPIC / Odyssey threads (only where real)
