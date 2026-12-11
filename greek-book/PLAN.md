@@ -203,3 +203,7 @@ Several research items were only verified at headline level. Every chapter gets 
 **Quality gates per chapter.** Facts sourced and double-checked · every image openly licensed and logged · maps and diagrams at professional standard · no text overflow · reads well aloud · passes a visual review of the rendered spreads.
 
 **Repository layout.** Everything lives in `greek-book/`: `spreads/` (content), `styles/`, `tools/`, `assets/` (maps, diagrams, image manifest), `dist/` (PDFs). Downloaded photographs are cached, not committed; the manifest lets them be re-fetched.
+
+## After the book
+
+- Requested by the owner: once the book is finished, write guidelines for running a project like this (different subject, same research depth and professional layout) with an Opus model as lead, aimed at the weaknesses seen here: self-review of rendered pages, staying inside verified facts, cross-chapter consistency, word limits. Do not start before the book is done.
