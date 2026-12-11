@@ -207,3 +207,8 @@ Several research items were only verified at headline level. Every chapter gets 
 ## After the book
 
 - Requested by the owner: once the book is finished, write guidelines for running a project like this (different subject, same research depth and professional layout) with an Opus model as lead, aimed at the weaknesses seen here: self-review of rendered pages, staying inside verified facts, cross-chapter consistency, word limits. Do not start before the book is done.
+
+## Final-pass checks (collected during production)
+
+- Quotations: the Chapter 10 verifier found that Perseus Digital Library English texts (Evelyn-White, Godley, Smyth, Coleridge) are modernized and differ from the printed editions. Re-check every printed quotation in Parts I–II credited to those translators against a scan of the printed book.
+- Translations in copyright outside the US (Murray, Lamb, Gilbert Murray 1903, Jones) and photos carrying museum non-commercial notes: list in the credits page.
