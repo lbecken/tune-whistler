@@ -216,3 +216,4 @@ Several research items were only verified at headline level. Every chapter gets 
 - Pithekoussai: one wording across the book — "by about 750 BCE; its excavator thought as early as about 775" (Ch. 6 text already says "in the excavator's view"; Part II timeline now "c. 775–750 BCE").
 - House style sweep: quotation punctuation (commas/periods outside the closing quote unless part of the quotation) and "grey" — align every spread (several Part III spreads put commas inside).
 - Raphael "Heraclitus" detail (Ch. 19 s2): painting is public domain; confirm the photograph's terms for commercial use (Vatican). Same check for any Vatican/Italian state museum photo.
+- Babbitt's Moralia III (1931) quotations (Ch. 15, Ch. 16 s2 sayings): public domain outside the USA (d. 1935); in the USA only from 1 Jan 2027. Kenyon's Athenian Constitution must be quoted from the printed 1895 second edition everywhere (Ch. 13, 15, 26), not the Gutenberg (1921 revised) text.
