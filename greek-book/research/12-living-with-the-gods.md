@@ -23,6 +23,8 @@ Researcher: first-pass deep research, 11 Dec 2026. Audience: a smart 15-year-old
 - Pausanias: W. H. S. Jones, Loeb 1918 (Perseus). The Perseus file uses American spellings ("center") that Jones would not have used, so it has been edited: **paraphrase Pausanias, or check the scan before quoting.**
 - **Inscriptions.** Attic Inscriptions Online (AIO) translations by S. D. Lambert, R. Osborne, J. Blok — AIO's pages state no licence; treat as copyright of the translators, short quotation with credit, ask AIO before printing. Dodona tablets: E. Eidinow's translations, *Oracles, Curses, and Risk Among the Ancient Greeks* (OUP 2007), © Eidinow/OUP — short quotation with credit or permission. Epidauros cure inscriptions: L. R. LiDonnici's translation (1995) via attalus.org (copyright), and E. J. L. Edelstein's (1945) via ToposText (copyright status not stated) — paraphrase, or seek permission.
 
+*Verifier on the translations list [FIXED in part]:* (1) Hesiod quotations re-checked against the 1914 **first printing** (archive.org `hesiodhomerichym00hesi_0`), not only Perseus. (2) Murray *Odyssey* (1919, scan `murray01`/1945 reprint) and *Iliad* (vol. 1 1924; vol. 2 1925, archive.org `in.ernet.dli.2015.57762`) quotations checked against scans: all exact; *Od.* 22.336 reads 'thighs'. (3) Herodotus vol. 3 scan is 'First Printed, 1922. Reprinted, 1928, 1938' (not a 1921 printing); vol. 1 scan is a 1975 reprint of the 1920/1926 text. (4) **Plutarch, *On the Pythian Responses*:** Babbitt's own Loeb translation (*Moralia* V, 1936, 'The Oracles at Delphi No Longer Given in Verse') is on archive.org (`plutarchs-moralia-vol.-5-loeb-306`) and has the same status as his *De def. or.*: quote Babbitt, not the modified Prickard. (5) **Plutarch, *Greek Questions*:** Babbitt, *Moralia* IV (1936), archive.org `plutarchs-moralia-vol.-4-loeb-305`. (6) **Pausanias Book 10 is Jones's vol. IV (1935)**, not 1918 (Books 1–2 are 1918): the 1935 volume may still be in copyright; paraphrase Book 10. (7) Plato *Apology*: Fowler 1914 scan (`plato01plat`) checked; 'don't' is Fowler's own. (8) Plato *Laws* (Bury): Loeb scans on archive.org are lending-only; scan check still outstanding. (9) Added PD source: H. G. Dakyns, *Polity of the Athenians* (Gutenberg #1178). (10) Theophrastus: Bennett & Hammond's English rearranges *Char.* 16.11–12 (claims 42, 84); checked against the Greek on Perseus.
+
 Format: **claim** — source (URL + locus) — confidence — note.
 
 ---
@@ -420,73 +422,75 @@ Suggested map layers: oracles (Delphi, Dodona, Didyma) in one colour; healing (E
 All checked this session: Wikimedia Commons via the API (file title, licence and description as shown on the file page metadata, ~1 request per 2–6 s with User-Agent `WineDarkSeaBook/0.1 (personal educational book project)`); The Met via its Collection API (`isPublicDomain: true` = Open Access CC0); Cleveland via its Open Access API (`share_license_status: CC0`). Met descriptions could not be read (the website is behind a bot check), so Met scene identifications rest on API tags/search hits and Commons captions — **verify the scene on the object page before captioning**.
 
 **Temples and sanctuaries**
-1. Hephaisteion, Athens — `File:Hephaisteion, Athens, Greece, 20240531 1427 9753.jpg` — CC BY 4.0 (Jakub Hałun). Best candidate for the labelled cutaway reference.
-2. Hephaisteion facade — `File:2007 Greece Athens Hephaisteion facade.jpg` — CC BY-SA 4.0 (Nicholas Hartmann).
-3. Paestum, Temple of Hera II — `File:Hera temple II - Paestum - Poseidonia - July 13th 2013 - 04.jpg` — CC BY-SA 3.0 (Norbert Nagel).
-4. Temple of Aphaia, Aegina — `File:Temple of Aphaia, Aegina, Greece 2016-08-05.jpg` — CC BY-SA 4.0 (Eric C Gardner).
-5. C. R. Cockerell's survey drawing of the Temple of Aphaia — `File:Charles Robert Cockerell - The Temple of Aphaia at Aegina, Survey - B1975.2.840 - Yale Center for British Art.jpg` — CC0 (Yale Center for British Art B1975.2.840). Good for an "architect's view" of a Doric order.
-6. Segesta, Doric temple — `File:Doric temple at Segesta.jpg` — CC0; alt. `File:Segesta Temple, Sicily, 200 (31677844966).jpg` — CC0.
-7. Sounion, Temple of Poseidon — `File:Attica 06-13 Sounion 20 Temple of Poseidon.jpg` — CC BY-SA 3.0 (A. Savin).
-8. Agrigento, Temple of Concordia — `File:Valle dei Templi – Temple of Concordia 2024a.jpg` — CC BY-SA 4.0 (Cayambe).
-9. Bassae, Temple of Apollo Epikourios — `File:Temple of Apollo Bassae 1982.jpg` — CC0 (Mark Landon).
-10. Didyma, Temple of Apollo and its adyton — `File:Temple of Apollo, Didyma 01.jpg` and `File:Temple of Apollo, Didyma - Adyton.jpg` — CC BY-SA 3.0 (Bernard Gagnon).
-11. Delos, Terrace of the Lions — `File:Terrace of the Lions 01.jpg` — CC BY-SA 3.0 (Bernard Gagnon).
+1. [OK] Hephaisteion, Athens — `File:Hephaisteion, Athens, Greece, 20240531 1427 9753.jpg` — CC BY 4.0 (Jakub Hałun). Best candidate for the labelled cutaway reference.
+2. [OK] Hephaisteion facade — `File:2007 Greece Athens Hephaisteion facade.jpg` — CC BY-SA 4.0 (Nicholas Hartmann).
+3. [OK] Paestum, Temple of Hera II — `File:Hera temple II - Paestum - Poseidonia - July 13th 2013 - 04.jpg` — CC BY-SA 3.0 (Norbert Nagel).
+4. [OK] Temple of Aphaia, Aegina — `File:Temple of Aphaia, Aegina, Greece 2016-08-05.jpg` — CC BY-SA 4.0 (Eric C Gardner).
+5. [OK] C. R. Cockerell's survey drawing of the Temple of Aphaia — `File:Charles Robert Cockerell - The Temple of Aphaia at Aegina, Survey - B1975.2.840 - Yale Center for British Art.jpg` — CC0 (Yale Center for British Art B1975.2.840). Good for an "architect's view" of a Doric order.
+6. [OK] Segesta, Doric temple — `File:Doric temple at Segesta.jpg` — CC0 (Kned Wiki); alt. `File:Segesta Temple, Sicily, 200 (31677844966).jpg` — CC0.
+7. [OK] Sounion, Temple of Poseidon — `File:Attica 06-13 Sounion 20 Temple of Poseidon.jpg` — CC BY-SA 3.0 (A. Savin).
+8. [OK] Agrigento, Temple of Concordia — `File:Valle dei Templi – Temple of Concordia 2024a.jpg` — CC BY-SA 4.0 (Cayambe).
+9. [OK] Bassae, Temple of Apollo Epikourios — `File:Temple of Apollo Bassae 1982.jpg` — CC0 (Mark Landon).
+10. [OK] Didyma, Temple of Apollo and its adyton — `File:Temple of Apollo, Didyma 01.jpg` and `File:Temple of Apollo, Didyma - Adyton.jpg` — CC BY-SA 3.0 (Bernard Gagnon).
+11. [OK] Delos, Terrace of the Lions — `File:Terrace of the Lions 01.jpg` — CC BY-SA 3.0 + GFDL (Bernard Gagnon).
 
 **Delphi**
-12. Temple of Apollo and Sacred Way — `File:Delphes. Ruines. Temple d'Apollon. Voie Sacrée.jpg` — CC0 (Jebulon).
-13. Historic photo, 1913 — `File:Ruins of the Temple of Apollo at Delphi (1913).jpg` — Public domain.
-14. The Charioteer, Delphi Archaeological Museum — `File:Aurige. Musée Delphes. Grèce.png` — CC0 (Jebulon); alt. `File:Delphi Charioteer 16.JPG` — CC0 (Karmakolle). (A votive offering: the Charioteer itself is a dedication. Museum inventory number not checked.)
-15. Omphalos, Delphi museum — `File:Omphalos, AM of Delphi, 201425.jpg` — CC BY-SA 4.0 (Zde); alt. `File:Delphi omphalos.jpg` — CC BY-SA 3.0.
-16. Castalian spring, painting by John Fulleylove — `File:John Fulleylove - The Castalian Spring, Delphi - B1975.3.1018 - Yale Center for British Art.jpg` — CC0. Photo alt.: `File:Courtyard of the Castalian spring, Delphi, 201265.jpg` — CC BY-SA 4.0 (Zde).
-17. J. M. W. Turner, *Parnassus and Castalian Spring* (1833, Tate) — `File:(Barcelona) Parnassus and Castalian Spring (Delphi) 1833 - William Turner - Tate Britain.jpg` — Public domain.
-18. Tholos of Athena Pronaia — **search returned no result in two attempts; find manually** (many exist on Commons).
+12. [OK] Temple of Apollo and Sacred Way — `File:Delphes. Ruines. Temple d'Apollon. Voie Sacrée.jpg` — CC0 (Jebulon).
+13. [OK] Historic photo, 1913 (author unknown; PD tag) — `File:Ruins of the Temple of Apollo at Delphi (1913).jpg` — Public domain.
+14. [OK] The Charioteer, Delphi Archaeological Museum — `File:Aurige. Musée Delphes. Grèce.png` — CC0 (Jebulon); alt. `File:Delphi Charioteer 16.JPG` — CC0 (Karmakolle). (A votive offering: the Charioteer itself is a dedication. Museum inventory number not checked.)
+15. [FIXED] Omphalos, Delphi museum — `File:Omphalos, AM of Delphi, 201425.jpg` — CC BY-SA 4.0 (Zde); alt. `File:Delphi omphalos.jpg` — CC BY-SA 3.0 (Helen Simonsson). **Caption must say** the museum stone is 'regarded as a Hellenistic (or Roman) copy' of the omphalos, found north-east of the temple (Zde's Commons description); it is not the stone Pausanias saw.
+16. [FIXED] Castalian spring, painting by John Fulleylove (1895) — `File:John Fulleylove - The Castalian Spring, Delphi - B1975.3.1018 - Yale Center for British Art.jpg` — CC0. Photo alt.: `File:Courtyard of the Castalian spring, Delphi, 201265.jpg` — CC BY-SA 4.0 (Zde); Commons describes it as a '**Cistern near** the Castalian spring': caption accordingly.
+17. [HEDGE] J. M. W. Turner, *Parnassus and Castalian Spring* (1833, Tate) — `File:(Barcelona) Parnassus and Castalian Spring (Delphi) 1833 - William Turner - Tate Britain.jpg` — Public domain (a 2022 photograph by Didier Descouens of the painting on loan in Barcelona; PD tag for a 2-D artwork; the UK permissions editor should confirm).
+18. [HEDGE] Tholos of Athena Pronaia — **search returned no result in two attempts; find manually** (many exist on Commons).
 
 **Dodona**
-19. Plan of the sanctuary — `File:Plan Dodona sanctuary-fr.svg` — CC BY-SA 3.0 (Marsyas); Spanish version `-es.svg`. Relabel in English.
-20. Dodona theatre — `File:Dodona 1990 - theater from S.jpg` — CC BY 4.0 (Mark Landon).
-21. A Dodona lead question tablet — **not found on Commons** in two searches. Request from the Archaeological Museum of Ioannina, or use a drawing; Eidinow 2007 has photographs (copyright).
+19. [OK] Plan of the sanctuary — `File:Plan Dodona sanctuary-fr.svg` — CC BY-SA 3.0 (Marsyas); Spanish version `-es.svg`. Relabel in English.
+20. [OK] Dodona theatre — `File:Dodona 1990 - theater from S.jpg` — CC BY 4.0 (Mark Landon).
+21. [HEDGE] A Dodona lead question tablet — **not found on Commons** (a drawn diagram of a folded lead strip with an English question works: Diagram 4) in two searches. Request from the Archaeological Museum of Ioannina, or use a drawing; Eidinow 2007 has photographs (copyright).
 
 **Sacrifice, libation, procession**
-22. Pitsa painted wooden plaque: procession to sacrifice a lamb, c. 540–530 BC, National Archaeological Museum Athens 16464 — `File:Wooden votive plaque. Procession to altar to sacrifice a lamb. "Corinthian" From the cave Pitsa, Corinthia, 540-530 BC (27852145494).jpg` — CC0 (Gary Todd); alt. `File:Painting on wood panel of sacrificial procession from Pitsa (cave of the Charites) - Athen NAM 16464.jpg` — CC BY-SA 4.0 (ArchaiOptix). Commons caption: dedicated to the Nymphs in a cave near Sicyon, found 1934. **Star image for spread 1.**
-23. Attic red-figure bell-krater, sacrifice scene, c. 420–400 BC (Madrid, Museo Arqueológico Nacional; Nikias Painter) — `File:Bell-krater sacrifice scene MAN n2.jpg` — CC BY 2.5.
-24. Bell-krater with sacrifice, Pothos Painter, Louvre G496 — `File:Bell-krater sacrifice Pothos Painter Louvre G496.jpg` — Public domain (Marie-Lan Nguyen).
-25. The Met 56.171.49, Attic bell-krater, Kekrops Painter, c. 410–400 BC: obverse "bull being sacrificed", reverse torch race — Met Open Access (Public Domain); Commons copy `File:Terracotta bell-krater (bowl for mixing wine and water) MET GR1021.jpg` — CC0.
-26. The Met 41.162.4, Attic bell-krater, Nikias Painter, late 5th c. BC (API tags: Altars, Men; returned by a "sacrifice" search) — Public Domain. Verify scene.
-27. Cleveland 1926.242, fragmentary red-figure kylix: *Warrior Sacrificing Ram*, c. 490–480 BCE — CC0.
-28. Black-figure goat sacrifice, Theseus Painter, Piraeus Museum 7339 — `File:Theseus Painter - ABV extra - sacrifice of a goat - Piraeus AM 7339 - 01.jpg` — CC BY-SA 4.0 (ArchaiOptix).
-29. Black-figure column-krater with a sacrifice to Hermes (at a herm), British Museum 1837,0609.38 — `File:Attic black-figure column-krater - ABV extra - sacrifice to Hermes - fight - London BM 1837-0609-38 - 01.jpg` — CC BY-SA 4.0 (ArchaiOptix). Good for herms + sacrifice together.
-30. Libation bowls: The Met 1972.118.163 silver phiale, 4th c. BC (PD); The Met 62.11.1 gold phiale, 4th–3rd c. BC (PD); Cleveland 1980.296 phiale, c. 500–400 BCE (CC0).
+22. [OK] Pitsa painted wooden plaque (Gary Todd photo: CC0, Flickr review passed; category 'Pitsa Panel, NAMA 16464'; ArchaiOptix photo: a family procession with names in the Corinthian alphabet, e.g. Euthydika): procession to sacrifice a lamb, c. 540–530 BC, National Archaeological Museum Athens 16464 — `File:Wooden votive plaque. Procession to altar to sacrifice a lamb. "Corinthian" From the cave Pitsa, Corinthia, 540-530 BC (27852145494).jpg` — CC0 (Gary Todd); alt. `File:Painting on wood panel of sacrificial procession from Pitsa (cave of the Charites) - Athen NAM 16464.jpg` — CC BY-SA 4.0 (ArchaiOptix). Commons caption: dedicated to the Nymphs in a cave near Sicyon, found 1934. **Star image for spread 1.**
+23. [HEDGE] Attic red-figure bell-krater, sacrifice scene, c. 420–400 BC (Madrid, Museo Arqueológico Nacional; Nikias Painter) — `File:Bell-krater sacrifice scene MAN n2.jpg` — CC BY 2.5 (Commons 'Artist' field gives only 'Nikias Painter': find the photographer's name for the credit line before use).
+24. [OK] Bell-krater with sacrifice, Pothos Painter, Louvre G496 — `File:Bell-krater sacrifice Pothos Painter Louvre G496.jpg` — Public domain (Marie-Lan Nguyen).
+25. [OK] The Met 56.171.49 (API: Kekrops Painter, ca. 410–400 BCE, Public Domain; Commons CC0 copy describes 'Obverse, bull being sacrificed; Reverse, torch race'), Attic bell-krater, Kekrops Painter, c. 410–400 BC: obverse "bull being sacrificed", reverse torch race — Met Open Access (Public Domain); Commons copy `File:Terracotta bell-krater (bowl for mixing wine and water) MET GR1021.jpg` — CC0.
+26. [HEDGE] The Met 41.162.4 (API: Nikias Painter, late 5th c. BCE, PD, tags Altars, Men; scene not verified), Attic bell-krater, Nikias Painter, late 5th c. BC (API tags: Altars, Men; returned by a "sacrifice" search) — Public Domain. Verify scene.
+27. [OK] Cleveland 1926.242 (API: CC0, c. 490–480 BCE), fragmentary red-figure kylix: *Warrior Sacrificing Ram*, c. 490–480 BCE — CC0.
+28. [FIXED] Goat led to sacrifice at an altar and a herm, Theseus Painter, **Attic black-figure white-ground lekythos, c. 500 BCE**, Piraeus Museum 7339 (BK 2752), from Kallithea — `File:Theseus Painter - ABV extra - sacrifice of a goat - Piraeus AM 7339 - 01.jpg` — CC BY-SA 4.0 (ArchaiOptix).
+29. [OK] Black-figure column-krater with a sacrifice to Hermes (Commons: youth roasting meat on an altar, herm; youth at a table with *splanchna*) (at a herm), British Museum 1837,0609.38 — `File:Attic black-figure column-krater - ABV extra - sacrifice to Hermes - fight - London BM 1837-0609-38 - 01.jpg` — CC BY-SA 4.0 (ArchaiOptix). Good for herms + sacrifice together.
+30. [OK] Libation bowls (all three confirmed by the museums' APIs): The Met 1972.118.163 silver phiale, 4th c. BC (PD); The Met 62.11.1 gold phiale, 4th–3rd c. BC (PD); Cleveland 1980.296 phiale, c. 500–400 BCE (CC0).
 
 **Votives, priestesses, household gods**
-31. Votive relief to Asklepios with Demeter and Persephone receiving named doctors — `File:Votive relief for Asclepius NAMA 1332.jpg` — CC BY-SA 4.0 (the caption says "Akropolis Museum" but the file name says NAMA 1332: check).
-32. Votive relief of Asklepios and his daughters, National Archaeological Museum Athens — `File:Votive relief depicting Asclepius and his daughters (4th cent. B.C.) at the National Archaeological Museum.jpg` — CC BY-SA 4.0 (George E. Koronaios).
-33. The Met 57.42, marble votive relief dedicated to a hero, late 4th c. BC, Attic — Public Domain.
-34. Kore (a votive maiden statue): The Met 07.306, marble statue of a kore, late 6th c. BC — Public Domain; Cleveland 1924.538, Head of a Kore, c. 480–460 BCE, Amorgos — CC0.
-35. Cleveland 2023.103, votive plaque (pinax) with Persephone making her bridal bed, Locri, c. 490–450 BCE — CC0 (link to Ch. 11).
-36. The Met 1989.281.56, bronze herm, c. 490 BCE, Arcadian — Public Domain.
-37. Portrait head sometimes identified as Lysimache, priestess of Athena — `File:Lysimache.JPG` — Public domain (DAI Rome photo, 1912); the identification is uncertain (caption must say "sometimes identified"). Another version: `File:Cabeza de retrato de una anciana, British Museum.jpg` — CC BY-SA 4.0.
-38. Panathenaic prize amphora: The Met 56.171.6a, b, c. 366/365 BCE; The Met 14.130.12, c. 530 BCE — both Public Domain (for the festival line; more in Ch. 27).
+31. [FIXED] Votive relief to Asklepios with Demeter and Persephone (Commons: CC BY-SA 4.0, Yair-haklai, 2024; category 'NAMA 1332 = IG II³ 4, 712 = IG II² 4359': it is in the **National Archaeological Museum, Athens**; the 'Akropolis Museum' wording in the description is wrong; the description's date '350-3200 BCE' is a typo — print 'mid-4th century BCE') receiving named doctors — `File:Votive relief for Asclepius NAMA 1332.jpg` — CC BY-SA 4.0 (the caption says "Akropolis Museum" but the file name says NAMA 1332: check).
+32. [FIXED] Votive relief of Asklepios and his daughters (Hygieia and another), **NAMA 1346**, from the Athens Asklepieion, 400–375 BCE — `File:Votive relief depicting Asclepius and his daughters (4th cent. B.C.) at the National Archaeological Museum.jpg` — CC BY-SA 4.0 (George E. Koronaios).
+33. [OK] The Met 57.42, marble votive relief dedicated to a hero, late 4th c. BC, Attic — Public Domain.
+34. [OK] Kore (a votive maiden statue): The Met 07.306, marble statue of a kore, late 6th c. BC — Public Domain; Cleveland 1924.538, Head of a Kore, c. 480–460 BCE, Amorgos — CC0.
+35. [OK] Cleveland 2023.103, votive plaque (pinax) with Persephone making her bridal bed, Locri, c. 490–450 BCE — CC0 (link to Ch. 11).
+36. [OK] The Met 1989.281.56, bronze herm, c. 490 BCE, Arcadian — Public Domain.
+37. [HEDGE] Portrait head sometimes identified as Lysimache, priestess of Athena — `File:Lysimache.JPG` — Public domain (DAI Rome photo, 1912); the identification is uncertain (caption must say "sometimes identified"). Another version: `File:Cabeza de retrato de una anciana, British Museum.jpg` — CC BY-SA 4.0 (Jl FilpoC; British Museum; Commons calls it a Roman copy, from Tarquinia).
+38. [OK] Panathenaic prize amphora: The Met 56.171.6a, b, c. 366/365 BCE; The Met 14.130.12, c. 530 BCE — both Public Domain (for the festival line; more in Ch. 27).
 
 **Curses and magic**
-39. Kerameikos lead box with lead figurine, curse against legal opponents, tomb enclosure of Aristion, 420–410 BC (SEG 21.1093) — `File:SEG 21.1093(1).jpg` — CC0 (Furius). Also `File:1173 - Keramikos Museum, Athens - Curse inscription - Photo by Giovanni Dall'Orto, Nov 12 2009.jpg` (and 1170, 1172) — licence "Attribution" (credit Giovanni Dall'Orto). **Note:** Commons dates it 420–410 BC; Chiarini says "around 400 BCE" for the Mnesimachos coffin. Check whether these are the same object before captioning.
-40. Kerameikos well tablets (folded, nailed, liver-shaped) — photos © DAI Athens (J. Stroszeck), *not* openly licensed: ask DAI.
-41. Anatomical votives (Corinth Asklepieion) — **no openly licensed image found** this session; ask ASCSA Corinth Excavations, or search Commons manually ("Asklepieion Corinth votive").
-42. Painted reconstructions (Brinkmann "Gods in Color"; Aphaia archer; Peplos Kore) — **none found with an open licence**. The Cambridge MoCA painted Peplos Kore cast (1975) is a possibility: ask the museum.
+39. [HEDGE] Kerameikos lead box with lead figurine, curse against legal opponents, tomb enclosure of Aristion, 420–410 BC (SEG 21.1093) — `File:SEG 21.1093(1).jpg` — CC0 (Furius). Also `File:1173 - Keramikos Museum, Athens - Curse inscription - Photo by Giovanni Dall'Orto, Nov 12 2009.jpg` (and 1170, 1172) — licence "Attribution" (credit Giovanni Dall'Orto). **Note:** Commons dates it 420–410 BC; Chiarini says "around 400 BCE" for the Mnesimachos coffin. Check whether these are the same object before captioning. *Verifier:* Commons licences confirmed (SEG 21.1093(1): CC0, Furius; Dall'Orto: 'Attribution'). Jordan 1985 no. 9 puts the Mnesimachos coffin in 'grave 40', not 'the enclosure of Aristion', so these photos may show a **different** curse box: do not caption them as the Mnesimachos coffin without DAI confirmation.
+40. [OK] Kerameikos well tablets (folded, nailed, liver-shaped) — photos © DAI Athens (J. Stroszeck), *not* openly licensed: ask DAI.
+41. [HEDGE] Anatomical votives (Corinth Asklepieion) — **no openly licensed image found** this session; ask ASCSA Corinth Excavations, or search Commons manually ("Asklepieion Corinth votive"). A drawn spread of clay body parts (hand, foot, eye, ear) would serve well.
+42. [HEDGE] Painted reconstructions (Brinkmann "Gods in Color"; Aphaia archer; Peplos Kore) — **none found with an open licence**. The Cambridge MoCA painted Peplos Kore cast (1975) is a possibility: ask the museum. A drawn colour reconstruction of a Doric entablature (blue triglyphs and mutules, red viae, from Aggelakopoulou et al. 2022) is a safe replacement, captioned 'reconstruction'.
+
+*Verifier note on the image list:* Commons metadata re-read for 36 of the 37 files (licences and authors as listed unless noted); Met and Cleveland records re-checked through their APIs. **Greek museum objects** (NAMA, Delphi, Piraeus, Kerameikos): Commons pages (e.g. ArchaiOptix) warn that Greek museums may restrict use of photographs to non-commercial purposes; commercial print use of photos of antiquities in Greek state museums may need a permit from the Hellenic Ministry of Culture — flag for the permissions editor. All CC BY / CC BY-SA images need attribution.
 
 
 ## 8. CONNECTIONS
 
 **EPIC: The Musical and the Odyssey (real links only).**
-- *Odyssey* 3: Telemachus watches Nestor's full sacrifice to Athena at Pylos — the best Homeric "how-to" (claims 4–7). The goddess who guides Odysseus in EPIC is the one honoured here.
-- *Odyssey* 22: the altar of Zeus Herkeios stands in Odysseus' own courtyard during the fight with the suitors; the singer Phemius thinks of taking refuge at it (claims 14, 35). In Greek eyes, killing someone at an altar would be sacrilege — this is why Phemius considers it (the general rule of altar asylum is **UNVERIFIED** this session).
-- Prometheus' trick at Mecone (claim 8) explains why the gods in EPIC's "God Games" get the smoke of burnt bones: Greek gods were thought to enjoy the savour of sacrifice. (Link only; Ch. 9 has Prometheus.)
-- Achilles' libation and prayer to Zeus of Dodona (*Iliad* 16, claims 12, 68) — Ch. 7.
+- [OK] *Odyssey* 3: Telemachus watches Nestor's full sacrifice to Athena at Pylos — the best Homeric "how-to" (claims 4–7). The goddess who guides Odysseus in EPIC is the one honoured here.
+- [HEDGE] *Odyssey* 22: the altar of Zeus Herkeios stands in Odysseus' own courtyard during the fight with the suitors; the singer Phemius thinks of taking refuge at it (claims 14, 35). In Greek eyes, killing someone at an altar would be sacrilege — this is why Phemius considers it (the general rule of altar asylum is **UNVERIFIED** this session). *Verifier:* Homer says only that Phemius weighed sitting at the altar against begging Odysseus directly (*Od.* 22.333–337); cut 'killing someone at an altar would be sacrilege' unless sourced.
+- [HEDGE] Prometheus' trick at Mecone (claim 8; Zeus chose knowingly, Th. 551) explains why the gods in EPIC's "God Games" get the smoke of burnt bones: Greek gods were thought to enjoy the savour of sacrifice. (Link only; Ch. 9 has Prometheus.)
+- [OK] Achilles' libation and prayer to Zeus of Dodona (*Iliad* 16, claims 12, 68) — Ch. 7.
 
 **Meanwhile, elsewhere (sourced in this dossier).**
-- Non-Greeks consulted Greek oracles: Croesus, king of Lydia, tested Delphi and other oracles and loaded Delphi with gifts (Herodotus 1.46–54).
-- Greeks thought their oracles had Egyptian roots: the Dodona priestesses said the founding dove flew from Thebes in Egypt (Herodotus 2.55).
-- Delphi's wisdom went to Afghanistan: the Ai Khanoum maxims, early 3rd century BC (claim 47).
-- Curse tablets were used across the ancient world, in Greek, Latin, Aramaic, Celtic, Coptic, Phoenician and Oscan (Chiarini, CSMC) — curses were not just a Greek habit.
+- [OK] Non-Greeks consulted Greek oracles: Croesus, king of Lydia, tested Delphi and other oracles and loaded Delphi with gifts (Herodotus 1.46–54).
+- [HEDGE] Some Greeks thought their oracles had Egyptian roots (say 'the Dodona priestesses told Herodotus'): the Dodona priestesses said the founding dove flew from Thebes in Egypt (Herodotus 2.55).
+- [OK] Delphi's wisdom went to Afghanistan: the Ai Khanoum maxims, early 3rd century BC (claim 47).
+- [OK] Curse tablets were used across the ancient world, in Greek, Latin, Aramaic, Celtic, Coptic, Phoenician and Oscan (Chiarini, CSMC) — curses were not just a Greek habit.
 
 **Cross-references in PLAN.md.**
 - Ch. 3 (Mycenaeans): burnt thigh-bone offerings may go back to the Mycenaean period (Ekroth, claim 9).
@@ -506,28 +510,28 @@ All checked this session: Wikimedia Commons via the API (file title, licence and
 
 ## 9. SENSITIVE TOPICS
 
-- **Animal sacrifice.** Describe it plainly and accurately, as Homer does (stunning, a cut to the throat, blood collected, the meat shared), without gore. Stress that it was also a community barbecue: most of the meat was eaten by the worshippers (claims 7, 9). Avoid "bloodthirsty gods" framing; Greek texts present it as a gift and a shared meal.
-- **Living religions.** Do not compare Greek sacrifice or "pagan" religion unfavourably with modern faiths, and do not describe modern religions in the "no church, no creed, no holy book" contrast as if they were the norm. Say "unlike many modern religions". The phrase "voodoo doll" refers to a modern stereotype of a living Afro-Caribbean religion: use "so-called 'voodoo doll'" with an explanation, or simply "curse doll" (Chiarini uses quotation marks).
-- **Sexual content.** The Glykera curse tablet (claim 81) and the Pythia story in Diodorus (claim 23: a rape) need care: quote only the first clause of the Glykera tablet, and say the Pythia was "kidnapped" or omit.
-- **Slavery.** The Dodona question of Kittos (claim 71) and other slaves' questions show enslaved people consulting Zeus about freedom; Eidinow notes some questions concern running away. Treat with dignity; link to Ch. 30.
-- **Human remains.** The Kerameikos curse coffin lay in a grave on a skeleton; the Delos purification dug up graves. Mention, no images of bones needed.
-- **Superstition vs belief.** Avoid presenting Greeks as gullible: show the range from devout to sceptical (claims 85–89).
+- [OK] **Animal sacrifice.** Describe it plainly and accurately, as Homer does (stunning, a cut to the throat, blood collected, the meat shared), without gore. Stress that it was also a community barbecue: most of the meat was eaten by the worshippers (claims 7, 9). Avoid "bloodthirsty gods" framing; Greek texts present it as a gift and a shared meal.
+- [OK] **Living religions.** Do not compare Greek sacrifice or "pagan" religion unfavourably with modern faiths, and do not describe modern religions in the "no church, no creed, no holy book" contrast as if they were the norm. Say "unlike many modern religions". The phrase "voodoo doll" refers to a modern stereotype of a living Afro-Caribbean religion: use "so-called 'voodoo doll'" with an explanation, or simply "curse doll" (Chiarini uses quotation marks).
+- [OK] **Sexual content.** The Glykera curse tablet (claim 81) and the Pythia story in Diodorus (claim 23: a rape) need care: quote only the first clause of the Glykera tablet, and say the Pythia was "kidnapped" or omit.
+- [OK] **Slavery.** The Dodona question of Kittos (claim 71) and other slaves' questions show enslaved people consulting Zeus about freedom (Eidinow, Slavery 5–6: freedom and *paramone*); 'running away' was not checked by the verifier — omit it. Treat with dignity; link to Ch. 30.
+- [OK] **Human remains.** The Kerameikos curse coffin lay in a grave on a skeleton; the Delos purification dug up graves. Mention, no images of bones needed.
+- [OK] **Superstition vs belief.** Also avoid overstating 'tolerance': Athens tried people for impiety and executed Socrates (claims 2, 89). Avoid presenting Greeks as gullible: show the range from devout to sceptical (claims 85–89).
 
 ## 10. OPEN QUESTIONS AND UNVERIFIED ITEMS
 
-1. **Number of festival days at Athens** — contested (60? 120+?). Mikalson 1975 not opened. Keep vague (claim 38).
-2. **How often the Pythia prophesied** (once a year on 7 Bysios, later monthly; Plutarch, *Greek Questions* 9) — not opened: **UNVERIFIED** (claim 53).
-3. **What happened in the adyton**: vapours, trance, or neither? Open; summarise both sides fairly (claims 62–66). The full texts of de Boer et al. 2001, Foster & Lehoux 2007 and Lehoux 2007 were not opened.
-4. **Fontenrose's category totals** (75/268/176/16) — seen only in a search summary; the 535 total is confirmed by Kindt. Verify in the book.
-5. **Hephaisteion stylobate** 13.71 × 31.78 m — Wikipedia only. Date of the Hephaisteion debated.
-6. **How Dodona answered** (lot? the rustling oak? doves?) — not established this session (claim 73).
-7. **Modern total of curse tablets** ("about 1,600") — Wikipedia only; Jordan's 1985 "some 1,100" is safe.
-8. **Panathenaia details** (robe, procession route, prizes) — not checked here; Ch. 27.
-9. **Plutarch as a priest at Delphi** — commonly stated; not verified this session.
-10. **Translations' rights**: AIO, Eidinow (OUP), LiDonnici, Edelstein, Fontenrose (NYRB letter), Chiarini — copyright; Babbitt/Sherman PD via US non-renewal (UK/EU status not checked); Murray/Fowler/Jones Perseus files need scan checks.
-11. **Greek word *katadesmos* and *nomizein*** glosses — standard but not confirmed in an opened source.
-12. **Didyma** oracle and Ionian temple sizes; **Thesmophoria** at other cities; **amulets** — no museum records opened.
-13. **Croesus' dates** (fall of Sardis c. 547/546 BC?) — not verified this session; leave undated or "mid-6th century BC".
+1. [OPEN] **Number of festival days at Athens** — contested (60? 120+?). Mikalson 1975 not opened. Keep vague (claim 38).
+2. [RESOLVED] (*Greek Questions* 9 opened: once a year on 7 Bysios, later monthly; the '7th of each month' and the winter break remain inferences) **How often the Pythia prophesied** (once a year on 7 Bysios, later monthly; Plutarch, *Greek Questions* 9) — not opened: **UNVERIFIED** (claim 53).
+3. [PARTLY RESOLVED] (abstracts of de Boer 2001, Spiller 2002, Etiope 2006, Foster & Lehoux 2007 opened) **What happened in the adyton**: vapours, trance, or neither? Open; summarise both sides fairly (claims 62–66). The full texts of de Boer et al. 2001, Foster & Lehoux 2007 and Lehoux 2007 were not opened.
+4. [RESOLVED] (confirmed in Fontenrose 1978) **Fontenrose's category totals** (75/268/176/16) — seen only in a search summary; the 535 total is confirmed by Kindt. Verify in the book.
+5. [RESOLVED: CUT] **Hephaisteion stylobate** 13.71 × 31.78 m — Wikipedia only. Date of the Hephaisteion debated.
+6. [OPEN] **How Dodona answered** (lot? the rustling oak? doves?) — not established this session (claim 73).
+7. [OPEN] **Modern total of curse tablets** ("about 1,600") — Wikipedia only; Jordan's 1985 "some 1,100" is safe.
+8. [OPEN] **Panathenaia details** (robe, procession route, prizes) — not checked here; Ch. 27.
+9. [RESOLVED] (*An seni* 792F) **Plutarch as a priest at Delphi** — commonly stated; not verified this session.
+10. [PARTLY RESOLVED] (scans checked for Murray, Fowler, Godley, Babbitt, Hesiod 1914; Pausanias Book 10 is Jones 1935) **Translations' rights**: AIO, Eidinow (OUP), LiDonnici, Edelstein, Fontenrose (NYRB letter), Chiarini — copyright; Babbitt/Sherman PD via US non-renewal (UK/EU status not checked); Murray/Fowler/Jones Perseus files need scan checks.
+11. [PARTLY RESOLVED] (*nomizein* confirmed in LSJ; *katadesmos* still open) **Greek word *katadesmos* and *nomizein*** glosses — standard but not confirmed in an opened source.
+12. [OPEN] **Didyma** oracle and Ionian temple sizes; **Thesmophoria** at other cities; **amulets** — no museum records opened.
+13. [OPEN] **Croesus' dates** (fall of Sardis c. 547/546 BC?) — not verified this session; leave undated or "mid-6th century BC".
 
 ## 11. BIBLIOGRAPHY (opened this session)
 
@@ -578,13 +582,13 @@ All checked this session: Wikimedia Commons via the API (file title, licence and
 40. E. Partida, "Delphi" — Hellenic Ministry of Culture (odysseus.culture.gr, site description and information pages).
 41. J. Kindt, *Revisiting Delphi* (CUP 2016), ch. 1 excerpt (assets.cambridge.org).
 42. J. Fontenrose and P. Green, "An Exchange on the Oracle", *New York Review of Books*, 27 Sept 1979.
-43. J. Pollard, review of Fontenrose, *JHS* 101 (1981) 182–183 — Cambridge Core page (bibliographic data only).
-44. GSA press release on de Boer et al. 2001, EurekAlert.
+43. [not used] J. Pollard, review of Fontenrose, *JHS* 101 (1981) 182–183 — Cambridge Core page (bibliographic data only).
+44. [403 for the verifier] GSA press release on de Boer et al. 2001, EurekAlert.
 45. *Nature* news, 17 July 2001 (doi 10.1038/news010719-10).
 46. "The Fault of Prophecy", *Wesleyan University Magazine* (2004).
 47. L. A. Curchin, "Breaking the Vapour Barrier", *Labyrinth*, University of Waterloo.
 48. G. Etiope et al., *Geology* 34 (2006) 821–824, abstract on Earth-Prints (INGV).
-49. K. B. Frank, *Oracular inquiries and daily life: the oracle of Dodona* (PhD, UCL 2021).
+49. [403 for the verifier; replaced by Bowden 2026] K. B. Frank, *Oracular inquiries and daily life: the oracle of Dodona* (PhD, UCL 2021).
 50. D. R. Jordan, "A Survey of Greek Defixiones Not Included in the Special Corpora", *GRBS* 26 (1985) 151–197.
 51. S. Chiarini, "A Coffin, a Doll, and a Curse", CSMC Hamburg, Artefact of the Month 12.
 52. B. Leonard, "The Cursing Well", *Archaeology* May/June 2020.
@@ -597,3 +601,149 @@ All checked this session: Wikimedia Commons via the API (file title, licence and
 59. Wikimedia Commons API (file records listed in section 7).
 
 **Opened but unusable / failed** (not counted): UNESCO WHC pages (blocked); Met Chroma pages (bot check); Acropolis Museum "Archaic Colours" (403); Project MUSE (Lehoux, bot check); Plutarch *Greek Questions* (not found); AIO IG II² 2311 (server error); Foster & Lehoux catalogue record (host blocked); geoscienceworld (blocked).
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1–89 and 36a; 90 in all) is tagged in place, with a **Verifier** note under it. The translations list in the header, the numbers table, the map table, the diagrams, popular errors, striking details, quotable passages, image wishlist, connections, sensitive topics and open questions are annotated in place too. Ancient quotations were checked against Loeb or first-edition scans wherever one could be reached (Hesiod 1914 first printing; Murray *Odyssey* 1919 and *Iliad* 1924/1925; Godley Herodotus vols 1 and 3; Babbitt *Moralia* IV and V, 1936; Fowler 1914; Hicks 1925), and Greek loci were checked on Perseus where a translation was in doubt (Pausanias 1.14.6, Theophrastus *Char.* 16).
+
+**Tally.** Numbered claims: **59 OK, 16 FIXED, 15 HEDGE, 0 CUT** as whole claims. Sub-points cut inside claims: the Hephaisteion stylobate figure (16), 'i.e. it was painted' (15), the press-release quotation (65), 'usually sea journeys' (72). Elsewhere:
+- numbers table: 17 OK, 4 FIXED, 3 HEDGE, 1 CUT (plus 4 rows added);
+- map rows: 17 OK (all match Pleiades);
+- diagrams: 2 OK, 2 HEDGE;
+- popular errors: 5 OK, 2 HEDGE;
+- striking details: 9 OK, 3 HEDGE (1 added);
+- quotations: 16 OK, 1 FIXED, 4 added;
+- images: 29 OK, 6 FIXED, 12 HEDGE (per entry; alternates included in the entry's tag);
+- connections: 5 OK, 3 HEDGE;
+- sensitive topics: 6 OK (two notes added);
+- open questions: 4 resolved, 4 partly resolved, 5 still open.
+
+About 60 sources were opened (main ones: Loeb scans named above; Fontenrose 1978 (archive.org copy); Kindt 2016 excerpt; Dodds 1951; Eidinow 2007 catalogue; Eidinow (ed.) 2026, intro and Bowden ch. 3 (CUP open access); NYRB 1979; PubMed abstracts of Spiller et al. 2002 and Foster & Lehoux 2007; OpenAlex abstract of de Boer et al. 2001; Earth-Prints abstract of Etiope et al. 2006; Crossref records; AIO pages for IG I³ 35, IG I³ 1330, IG II² 3453; attalus.org and ToposText iamata; Jordan 1985; Habash 1997; Chiarini (CSMC); *Archaeology* 2020; Aggelakopoulou et al. 2022; Dinsmoor 1976; Kayen et al. 2026; Dinsmoor and Stevens in *Hesperia*; Pirenne-Delforge 2009; Ekroth 2009; Boffo 2017; Partida (Ministry of Culture); ASCSA; Cambridge MoCA; Dakyns (Gutenberg #1178); Crawley (Gutenberg #7142); Burnet; Bennett & Hammond; Adams; LSJ (lsj.gr); Plutarch *An seni* (LacusCurtius); Pleiades places dump; Commons, Met and Cleveland APIs).
+
+### Corrections (before → after → source)
+
+1. **Pythia's consultation days (claim 53).** UNVERIFIED → confirmed: once a year on 7 Bysios (spring), Apollo's birthday; 'only recently' monthly. 'The 7th of each month' and 'no consultations in winter' are **modern inferences** (De E 389C only says the paean gave way to the dithyramb for three winter months). Source: Plutarch, *Greek Questions* 9 (292E–F), Babbitt 1936 scan, pp. 182–183.
+2. **Prometheus (claim 8).** 'Zeus chose the fat, saw the bones and was angry' → Zeus 'saw and failed not to perceive the trick' (Th. 551) and chose knowingly. Matches Ch. 9. Source: Hesiod 1914 first printing, p. 119.
+3. **Dodona corpus (claim 70; numbers table).** '4,216 tablets' → **4,216 inscriptions on 1,242 lead tablets**, c. 550–167 BCE, from Evangelidis' 1929–1935 excavations. Source: Bowden in Eidinow (ed.), *Visiting the Oracle at Dodona* (CUP 2026), p. 58.
+4. **Lysanias/Annyla tablet reference (claim 71).** 'Parke 28; SEG 19.428' → **Parke 11; SGDI 1565a; Karapanos 1878 pl. 36,2; 2nd c. BCE** (Eidinow 2007, Past/Present concerns: Children). Agis' pillows tablet is under 'Crime' no. 4.
+5. **Fontenrose's 'raving Pythia' quotation (claim 63).** 'has its origins in' (Kindt's slip) → Fontenrose 1978: 204 '**has its origin in** Plato's conception of prophetic mania', preceded by 'there is no reliable evidence in ancient literature or art for a frenzied and raving Pythia'.
+6. **Fontenrose's main finding (claim 61).** Unopened UC Press blurb → his own words, 1978: 21–22: 'Not one of the simple commands in the Historical group is ambiguous or unclear'; 'simple commands and statements, none requiring uncommon foresight or cleverness'; half the Historical responses are 'sanctions'. Category totals 75/268/176/16 = 535 confirmed in the book (claim 59).
+7. **De Boer et al. 2001 (claim 65).** Title 'New evidence **of**…' → '**for**'; *Geology* 29(8). The 'ethane, methane, and ethylene in spring water' quotation (press release, 403) replaced by the Spiller, Hale & de Boer 2002 PubMed abstract.
+8. **The 'bones on the altar' Delphic offerings (claim 13).** 'A rich woman's costly incense' → Plutarch's speaker contrasts luxury perfumes (cassia, ladanum, frankincense) with the Pythia's 'laurel and barley meal'. Source: Babbitt, *Oracles at Delphi* 6 (397A). Babbitt's translation of this dialogue is usable (claims 13, 22), replacing the 'modified Prickard'.
+9. **Xenophon (claim 75).** 'bribed the seer' → '**induced** the soothsayer' (Brownson, *Anab.* 6.4.14).
+10. **Odyssey 22.336 (claim 14).** Perseus 'many things of oxen' → Murray 1919 scan '**many thighs of oxen**'.
+11. **Theophrastus (claims 42, 84).** 'goes to the beach monthly' → the Greek puts **'every month'** with his visits **to the Orphic initiators** with his wife and children; Bennett's English rearranges the sentence.
+12. **Athena Nike priestess's pay (claim 11; table).** '50 drachmas a year' → '**fifty drachmas**' (no 'a year' in IG I³ 35 as translated by AIO).
+13. **Croesus' privileges (claim 54).** Truncated line → 'perpetual right of Delphian citizenship to whosoever should wish' (Godley scan).
+14. **Pausanias Book 10 translator date (claims 45–47, 62; header).** 'Jones 1918' → **Jones, Loeb vol. IV, 1935** (possibly in copyright: paraphrase).
+15. **Herodotus vol. 3 scan (claim 57; header).** '1921 printing' → 'First Printed, 1922' (scan = 1938 reprint).
+16. **Herodotus locus (claim 56).** 'quibbling answer' is **1.75**, not 1.6.
+17. **Oesterreich (claim 67).** Kindt's 'Oesterreicher' → **Oesterreich** (Dodds 1951: 'Professor Oesterreich once chewed a large quantity of laurel leaves in the interests of science, and was disappointed to find himself no more inspired than usual').
+18. **Plutarch's Delphic priesthood (claim 22).** UNVERIFIED → confirmed: 'I have been serving the Pythian Apollo for many Pythiads' (*An seni* 17, 792F, Fowler 1936).
+19. **Old Oligarch (claim 37).** Paraphrase of a copyright translation → PD Dakyns: 'these festivals are twice as numerous as those of any other people' (3.8); also 2.9 on the state sacrificing many victims and the People sharing the meat by lot.
+20. **Kerameikos curse coffin (claim 80; table; image 39).** 'c. 400 vs 420–410' → **around 400 BCE** (Chiarini; Jordan 1985: 156 no. 9, 'early 4th c.'); doll found **with, not inside,** the box; the Commons SEG 21.1093 photos ('enclosure of Aristion, 420–410') may show another object.
+21. **Images.** Omphalos photo is a Hellenistic/Roman **copy** (15); 'Courtyard of the Castalian spring' is a cistern near the spring (16); Theseus Painter vase is a **white-ground lekythos**, c. 500 BCE (28); NAMA 1332 is in the **National Archaeological Museum**, not the Acropolis Museum (31); the Asklepios-and-daughters relief is **NAMA 1346** (32).
+
+### Cuts
+
+- Hephaisteion stylobate 13.71 × 31.78 m (Wikipedia only; not in Dinsmoor or Kayen).
+- 'i.e. it was painted' for the Hephaisteion Athena's eyes (Pausanias says only γλαυκοί; paint or inlay unknown).
+- The GSA press-release quotation on spring-water gases (not reachable; replaced).
+- 'Most travellers worried about sea journeys' (Eidinow does not say so).
+- 'A year' in the Athena Nike priestess's pay.
+- 60 / 120+ festival days at Athens (no source reached).
+- 'Killing someone at an altar would be sacrilege' (connections; unsourced) and 'some questions concern running away' (sensitive topics; not checked).
+- UC Press blurb and Frank 2021 as sources (replaced by Fontenrose and Bowden).
+
+### Residual risks the writer must hedge
+
+- **Pythia's schedule.** 'Probably on the 7th of each month' and 'probably not in winter' must stay hedged.
+- **Pythia's age and dress (claim 23).** A late story in Diodorus; Plutarch's Pythia is a 'girl'.
+- **Vapours.** Faults and some gas: yes. An intoxicating gas: not shown. Say 'an open question'.
+- **Fontenrose's view** that real responses were plain is influential but contested (Green 1979): attribute it.
+- **Herodotus' oracles** (Croesus, wooden wall) are stories told by Herodotus, not transcripts.
+- **Dodona.** How answers were given is unknown. Tablet dates are the editors' (Bowden: the editors give no explanation of their dating).
+- **Hephaisteion date** debated: 'mid-400s BCE'.
+- **Peplos Kore burial 'to keep them sacred'** is the museum's interpretation.
+- **Hipparchus' murder in 514 BCE**: traditional date, not stated by Thucydides 1.20.
+- **Theophrastus' date**: 'late 300s BCE'.
+- **Plato *Laws* (claim 36a)** checked only on Perseus; check Bury's scan before quoting.
+- **Pausanias Book 10 (Jones 1935)** and **Fontenrose, Kindt, Dodds, Eidinow, AIO, LiDonnici, Chiarini** are in copyright: short quotations with credit, or paraphrase. Babbitt and Sherman: US non-renewal; UK status unchecked.
+- **Greek-museum photographs** may carry Greek non-commercial restrictions: permissions editor.
+- **Number of festival days** remains unknown: do not print a number.
+- **Mnesimachos coffin photos**: confirm with the Kerameikos Museum/DAI that the Commons photos show this object.
+
+### Consistency with other dossiers
+
+- **Ch. 9 (verified):** claim 8 now agrees with Ch. 9 (Th. 551, Zeus knew; 1914 'were divided at Mecone'). The omphalos is not the Kronos stone (Ch. 9 claim 34; this dossier's claim 45 does not conflate them). Delphi and Dodona coordinates agree (38.48, 22.50; 39.55, 20.79). **This dossier's Prometheus summary was the side in error; Ch. 9 is right.**
+- **Ch. 6 (verified):** Olympia 37.64, 21.63 agrees; this dossier makes no claim about early Olympia offerings, so no conflict. If the writer adds one, use Ch. 6's hedged 'offerings go back to the 10th century BCE'.
+- **Ch. 11 (first pass):** Eleusis coordinates agree (38.04, 23.54). This dossier does not treat the Anthesteria or Mysteries beyond the cross-reference, so no conflict; Ch. 11's Anthesteria dates (11–13 Anthesterion) are not used here. The Thesmophoria (11–13 Pyanopsion, Habash) does not overlap Ch. 11.
+- **Ch. 9 parallel:** the Ch. 9 verifier also found that the Jones Pausanias of 1935 may be in copyright; this dossier now agrees.
+
+### Verified coordinates (Pleiades places dump, 11 Dec 2026; representative points, rounded)
+
+| Site | Pleiades ID | Lat | Lon | Site | Pleiades ID | Lat | Lon |
+|---|---|---|---|---|---|---|---|
+| Delphi (sanctuary) | 540726 | 38.48 | 22.50 | Athens (Athenae) | 579885 | 37.97 | 23.72 |
+| Temple of Apollo, Delphi | 464482219 | 38.48 | 22.50 | Acropolis (Older Parthenon) | 832255771 | 37.97 | 23.73 |
+| Dodona | 530843 | 39.55 | 20.79 | Hephaisteion | 558659669 | 37.98 | 23.72 |
+| Delos, sanctuary of Apollo | 599506 | 37.40 | 25.27 | Isthmia | 570316 | 37.92 | 22.99 |
+| Olympia | 570531 | 37.64 | 21.63 | Nemea | 570504 | 37.81 | 22.71 |
+| Eleusis (sanctuary of Demeter) | 579910 | 38.04 | 23.54 | Lebadeia (Trophonius) | 540907 | 38.43 | 22.87 |
+| Epidauros, Asklepieion | 570127 | 37.60 | 23.07 | Oropos, Amphiareion | 540628 | 38.29 | 23.85 |
+| Didyma | 599593 | 37.38 | 27.26 | Klaros | 599719 | 38.00 | 27.19 |
+| Siwa (Ammon oasis) | 716520 | 29.21 | 25.54 | Samos Heraion | 84509361 | 37.67 | 26.89 |
+| Ephesus, Artemision | 873985034 | 37.95 | 27.36 | Sounion, Temple of Poseidon | 580086 | 37.65 | 24.02 |
+| Paestum, Hera II | 42219804 | 40.42 | 15.01 | Agrigento, Concordia | 943504072 | 37.29 | 13.59 |
+| Bassai | 570148 | 37.43 | 21.90 | | | | |
+
+Note: the Trophonius oracle's exact spot at Lebadeia is not located in Pleiades; use the town point.
+
+### Safe-to-print summary (final wording; BCE/CE, American spelling)
+
+1. Greek religion was mainly something you did — sacrifice, prayer, offerings, festivals — rather than a creed you signed. The Greeks had no word for "religion"; they spoke of "sacred things" and "what is customary."
+2. Unlike many modern religions, Greek religion had no single holy book, no creed, and no full-time trained priesthood; poets told the stories of the gods.
+3. Socrates was charged in 399 BCE with not "recognizing" (or "believing in") the city's gods and with bringing in new divinities; the Greek word *nomizein* means both "to believe in" and "to honor by custom."
+4. Homer's fullest sacrifice scene is Nestor's offering of a heifer to Athena at Pylos, watched by Odysseus' son Telemachus (*Odyssey* 3): gilded horns, hand-washing, barley grains, a lock of hair in the fire, the women's ritual cry, and a feast.
+5. The gods' portion was the thigh bones wrapped in fat, burned with wine; the people roasted and ate the meat.
+6. Hesiod explains this with Prometheus' trick: he hid the meat inside an ox's stomach and dressed the bones in shining fat. Zeus saw through the trick but chose the bones anyway — "and because of this the tribes of men upon earth burn white bones to the deathless gods upon fragrant altars" (tr. Evelyn-White, 1914).
+7. Burnt bones found at sanctuaries agree: sheep and goat thigh bones were the parts most often burned; the custom may go back to Mycenaean times.
+8. In Athens the city sacrificed many animals at public expense and shared out the meat among the people.
+9. Priests could be paid in meat and hides: Athens gave the priestess of Athena Nike fifty drachmas plus the hind legs and skins of public sacrifices (mid-400s BCE).
+10. The altar stood outside, in the open; the temple was the god's house, holding the statue. Worshippers gathered at the altar, not inside.
+11. The Hephaisteion in Athens, from the mid-400s BCE, is the best-preserved Doric temple in Greece: 6 by 13 columns, about 32.5 m long and 14.4 m wide at the cornice.
+12. Greek temples were painted. On the Parthenon, Egyptian blue and red iron-oxide paint have been identified on the cornice and triglyphs; a red-painted snake on one metope became clearer after laser cleaning. (Painted models are modern reconstructions.)
+13. Some priesthoods belonged to old families; Lysimache served as priestess of Athena Polias for 64 years.
+14. Athena Nike's priestess was chosen by lot from all Athenian women — the first such priesthood at Athens. The first, Myrrhine, has a surviving gravestone (c. 410 BCE).
+15. Plutarch, who served for many years as a priest at Delphi, said the Pythia of his day was a farmer's daughter with no special learning.
+16. At Delphi's busiest time two Pythias took turns, with a third in reserve; in Plutarch's day (c. 100 CE) one was enough.
+17. At first the Pythia prophesied on only one day a year, Apollo's birthday, the 7th of the spring month Bysios; later there were monthly consultation days — probably not in the three winter months.
+18. Before a consultation a goat was sprinkled with cold water; unless it trembled all over, the Pythia was not brought in.
+19. Plutarch tells of one consultation that went wrong: the Pythia spoke in a harsh voice "like a labouring ship," shrieked, rushed for the exit and collapsed; she died a few days later. He tells it because it was abnormal.
+20. Visitors to Delphi passed the sanctuary of Athena Pronaia, purified themselves at the Castalian spring, and climbed the Sacred Way past treasuries to Apollo's temple; above were the theater and the stadium.
+21. The Delphians said the omphalos ("navel") marked the center of the earth, where two eagles sent by Zeus from opposite ends of the world met.
+22. "Know thyself" and "Nothing in excess" were inscribed at Apollo's temple; a copy of the Delphic maxims was set up in the early 200s BCE at Ai Khanoum in Afghanistan.
+23. Croesus of Lydia tested the oracles; Delphi guessed he was boiling a tortoise and a lamb in a bronze pot. Told he would "destroy a great empire," he attacked Persia and destroyed his own (Herodotus).
+24. Before the Persian invasion of 480 BCE Delphi told the Athenians to trust a "wood-built wall"; Themistocles said it meant the fleet (Herodotus).
+25. Socrates' friend Chaerephon asked whether anyone was wiser than Socrates; "the Pythia replied that there was no one wiser" (Plato, *Apology*).
+26. Herodotus' famous riddling oracles are stories. In a leading study, Joseph Fontenrose (1978) catalogued 535 responses and found that the ones recorded in their own time were plain instructions or approvals, never riddles.
+27. Ancient writers spoke of a chasm and a vapor. Geologists found faults and gases (methane, ethane, carbon dioxide) at Delphi; a 2001 team argued for intoxicating ethylene, but later surveys found no sign of enough ethylene. Whether gas affected the Pythia is still an open question, and the "raving Pythia" comes mostly from late writers.
+28. One scholar chewed laurel leaves to see if he would prophesy, and was "disappointed to find himself no more inspired than usual" (E. R. Dodds).
+29. At Dodona, Zeus' oracle in northwest Greece, people scratched questions on strips of lead. Over 4,000 questions, from about 550 to 167 BCE, were published in 2013.
+30. They asked about travel, marriage, children, health, work and stolen property: "Agis asks… about the coverings and pillows which he lost, whether someone from outside stole them?"; "Will Kittos get the freedom… that Dionysios promised him?" (tr. Eidinow, 2007). Nobody knows exactly how Zeus' answers were found.
+31. The Dodona priestesses told Herodotus that a black dove from Egyptian Thebes landed on an oak and spoke with a human voice.
+32. At Epidauros, sick people slept in the sanctuary of Asklepios and hoped for a healing dream. Inscribed stories (late 300s BCE) tell of a boy who offered the god ten knucklebones and a woman who mocked the cures and had to give a silver pig.
+33. Grateful patients gave models of healed body parts; up to 900 life-size clay votives were found at the Asklepieion of Corinth.
+34. At home, wine was poured to Hestia, goddess of the hearth, "both first and last" at a feast; Zeus Herkeios had an altar in the courtyard; herms stood at doorways.
+35. In 415 BCE most of the herms in Athens were mutilated in one night, just before the fleet sailed for Sicily — a terrible omen.
+36. Birth and death polluted holy ground: in 426/5 BCE Athens purified Delos, dug up the graves, and ruled that no one could be born or die on the island.
+37. A Hippocratic doctor wrote that epilepsy, the "sacred disease," was "nowise more divine nor more sacred than other diseases."
+38. Athens held so many festivals that a critic complained they were "twice as numerous as those of any other people," and the courts closed for them.
+39. The Thesmophoria, a secret festival of Demeter and Kore for women only, lasted three days in autumn (11–13 Pyanopsion at Athens).
+40. Curse tablets — thin lead sheets cursing rivals in love, law, business and sport — were popular from the 400s BCE; well over a thousand are known. They were put in graves, wells and underground places.
+41. Around 400 BCE someone in Athens buried a tiny lead coffin (about 11 by 6 cm) with a lead doll, cursing a list of men "and anyone else who is an advocate or witness" in a lawsuit — a so-called "voodoo doll," a modern comparison.
+42. In the 500s BCE the thinker Xenophanes mocked the poets' gods: if oxen and horses could paint, they would paint gods like oxen and horses.
+43. Belief and doubt lived side by side: Plutarch defended Delphi but called one Delphic legend "a fable or a fabrication."
+44. Doubting the gods could be dangerous: later writers say Anaxagoras was prosecuted for calling the sun a red-hot mass of metal.
+
+**Do not print:** the 60 or 120 festival-day figures; the Hephaisteion stylobate figure; "the Pythia inhaled ethylene" as fact; "Zeus was fooled"; the Diodorus rape story in detail; the Commons SEG 21.1093 photo as the Mnesimachos coffin; any quotation from Prickard's modified translation, the Perseus Pausanias Book 10, or Kindt's misspelt "Oesterreicher".

@@ -2028,6 +2028,172 @@
       1264
     ]
   },
+  "c11-hades-charon-lekythos": {
+    "file": "assets/img/c11-hades-charon-lekythos.jpg",
+    "title": "Charon, Hermes and a young man: white-ground lekythos, Sabouroff Painter, c. 450 BCE (Met 21.88.17)",
+    "author": "Attributed to the Sabouroff Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/251043",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP102162.jpg",
+    "width": 1647,
+    "height": 2000,
+    "note": "",
+    "ref": "251043",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1921 (21.88.17)"
+  },
+  "c11-hades-ixion-wheel": {
+    "file": "assets/img/c11-hades-ixion-wheel.jpg",
+    "title": "Ixion bound to the wheel, Lucanian red-figure cup, Schwerin Group, c. 400–380 BCE, Tübingen",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Schwerin_Group_-_LCS_I_351a_-_Ixion_bound_to_the_wheel_-_T%C3%BCbingen_MUT_67-6202.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Schwerin_Group_-_LCS_I_351a_-_Ixion_bound_to_the_wheel_-_T%C3%BCbingen_MUT_67-6202.jpg/3840px-Schwerin_Group_-_LCS_I_351a_-_Ixion_bound_to_the_wheel_-_T%C3%BCbingen_MUT_67-6202.jpg",
+    "width": 2600,
+    "height": 2152,
+    "note": "",
+    "ref": "File:Schwerin Group - LCS I 351a - Ixion bound to the wheel - Tübingen MUT 67-6202.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4408,
+      3648
+    ]
+  },
+  "c11-hades-serapis-cerberus": {
+    "file": "assets/img/c11-hades-serapis-cerberus.jpg",
+    "title": "Serapis-Pluto (Hades) with Cerberus, Roman marble, Heraklion Archaeological Museum",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pluto_Serapis_Archmus_Heraklion.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Pluto_Serapis_Archmus_Heraklion.jpg/1920px-Pluto_Serapis_Archmus_Heraklion.jpg",
+    "width": 1532,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Pluto Serapis Archmus Heraklion.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      2705,
+      4592
+    ]
+  },
+  "c11-pers-eleusinian-relief": {
+    "file": "assets/img/c11-pers-eleusinian-relief.jpg",
+    "title": "Great Eleusinian Relief, marble, Athens NAM 126",
+    "author": "Gleb Simonov",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Great_Eleusinian_Relief.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Great_Eleusinian_Relief.jpg/3840px-Great_Eleusinian_Relief.jpg",
+    "width": 2000,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Great Eleusinian Relief.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4964,
+      6455
+    ]
+  },
+  "c11-pers-orpheus-cast": {
+    "file": "assets/img/c11-pers-orpheus-cast.jpg",
+    "title": "Hermes, Eurydice and Orpheus relief, plaster cast, Cambridge Museum of Classical Archaeology",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hermes,_Eurydice_and_Orpheus,_plaster_copy,_Cambridge_Museum_of_Classical_Archaeology,_154244.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Hermes%2C_Eurydice_and_Orpheus%2C_plaster_copy%2C_Cambridge_Museum_of_Classical_Archaeology%2C_154244.jpg/3840px-Hermes%2C_Eurydice_and_Orpheus%2C_plaster_copy%2C_Cambridge_Museum_of_Classical_Archaeology%2C_154244.jpg",
+    "width": 1920,
+    "height": 2227,
+    "note": "",
+    "ref": "File:Hermes, Eurydice and Orpheus, plaster copy, Cambridge Museum of Classical Archaeology, 154244.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.28,
+      0.1,
+      0.5,
+      0.87
+    ],
+    "sourceSize": [
+      4104,
+      2736
+    ]
+  },
+  "c11-pers-petelia-tablet": {
+    "file": "assets/img/c11-pers-petelia-tablet.jpg",
+    "title": "Petelia gold tablet with its later case, British Museum",
+    "author": "Jononmac46",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orphic_Gold_Tablet_(Petelia_-_British_Museum,_London).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Orphic_Gold_Tablet_%28Petelia_-_British_Museum%2C_London%29.jpg/3840px-Orphic_Gold_Tablet_%28Petelia_-_British_Museum%2C_London%29.jpg",
+    "width": 2534,
+    "height": 2246,
+    "note": "",
+    "ref": "File:Orphic Gold Tablet (Petelia - British Museum, London).jpg",
+    "credit": "Own work",
+    "crop": [
+      0.2,
+      0.15,
+      0.66,
+      0.78
+    ],
+    "sourceSize": [
+      4000,
+      3000
+    ]
+  },
+  "c11-pers-prothesis-lekythos": {
+    "file": "assets/img/c11-pers-prothesis-lekythos.jpg",
+    "title": "White-ground lekythos, Sabouroff Painter, c. 450 BCE (Met 07.286.40)",
+    "author": "Attributed to the Sabouroff Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247920",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT11952.jpg",
+    "width": 1244,
+    "height": 1749,
+    "note": "",
+    "ref": "247920",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.40)",
+    "crop": [
+      0.3,
+      0.33,
+      0.42,
+      0.47
+    ]
+  },
+  "c11-pers-return-krater": {
+    "file": "assets/img/c11-pers-return-krater.jpg",
+    "title": "Return of Persephone, Attic red-figure bell-krater, Persephone Painter, c. 440 BCE (Met 28.57.23)",
+    "author": "Attributed to the Persephone Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/252973",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP116943.jpg",
+    "width": 2600,
+    "height": 1949,
+    "note": "",
+    "ref": "252973",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1928 (28.57.23)",
+    "assessment": "highlight",
+    "crop": [
+      0.06,
+      0.2,
+      0.88,
+      0.6
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
