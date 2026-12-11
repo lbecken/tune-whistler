@@ -1,0 +1,125 @@
+{
+ "title": "Laconia and Messenia",
+ "description": "The southern Peloponnese: the Eurotas valley in Laconia with Sparta, Amyklai, the Menelaion and the port of Gytheion; Mount Taygetos to the west; Messenia beyond it, with Messene and Mount Ithome. Coordinates from the Pleiades gazetteer as verified in the Chapter 16 dossier (Verified coordinates).",
+ "size": [
+  109.2,
+  101.85
+ ],
+ "bbox": [
+  21.45,
+  36.3,
+  23.2,
+  37.62
+ ],
+ "fit": "cover",
+ "accent": "#B9502B",
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "Laconia and Messenia",
+  "position": "top-right",
+  "size": 11
+ },
+ "legend": {
+  "position": "bottom-left",
+  "title": null,
+  "width": 37,
+  "items": [
+   {
+    "symbol": "star",
+    "text": "Sparta"
+   },
+   {
+    "symbol": "dot",
+    "text": "Town"
+   },
+   {
+    "symbol": "ring",
+    "text": "Sanctuary"
+   },
+   {
+    "symbol": "triangle",
+    "text": "Mountain"
+   }
+  ],
+  "note": "Sparta’s four villages lay close together around the star; their exact sites are unknown."
+ },
+ "scalebar": {
+  "position": "bottom-right",
+  "miles": true
+ },
+ "labels": [
+  {
+   "text": "Sparta",
+   "lon": 22.42,
+   "lat": 37.08,
+   "kind": "capital",
+   "pos": "W"
+  },
+  {
+   "text": "Menelaion",
+   "lon": 22.45,
+   "lat": 37.07,
+   "kind": "site",
+   "pos": "NE"
+  },
+  {
+   "text": "Amyklai",
+   "lon": 22.45,
+   "lat": 37.04,
+   "kind": "city",
+   "pos": "E"
+  },
+  {
+   "text": "Gytheion",
+   "lon": 22.56,
+   "lat": 36.76,
+   "kind": "city",
+   "pos": "E",
+   "sub": "Sparta’s port"
+  },
+  {
+   "text": "Mt Taygetos",
+   "lon": 22.35,
+   "lat": 36.95,
+   "kind": "mountain",
+   "pos": "W",
+   "sub": "about 2,400 m"
+  },
+  {
+   "text": "Messene",
+   "lon": 21.92,
+   "lat": 37.18,
+   "kind": "city",
+   "pos": "S"
+  },
+  {
+   "text": "Mt Ithome",
+   "lon": 21.92,
+   "lat": 37.19,
+   "kind": "mountain",
+   "pos": "N",
+   "symbol": "none"
+  },
+  {
+   "text": "Eurotas",
+   "lon": 22.54,
+   "lat": 36.9,
+   "kind": "river",
+   "rotate": -58
+  },
+  {
+   "text": "LACONIA",
+   "kind": "region",
+   "lon": 22.75,
+   "lat": 37.2
+  },
+  {
+   "text": "MESSENIA",
+   "kind": "region",
+   "lon": 21.85,
+   "lat": 37.0
+  }
+ ]
+}

@@ -581,7 +581,7 @@ Notes on the table:
 - Battus the stammerer asked Delphi for a cure for his voice and was told to found a city instead [37].
 - Libyan guides led the settlers past the best land by night so they would not see it [38]. *(Verifier [OK]: Hdt. 4.158, Godley.)*
 - A "hole in the sky": the Libyans' description of Cyrene's rainy site [38].
-- Wax dolls melted in a curse ceremony: whoever broke the oath would "melt away and flow down" like them [45]. *(Verifier [FIXED]: "melt away and flow down" is IGCyr's CC BY-NC wording; use the dossier's own translation in claim 45, e.g. "melt and run away like the figures".)*
+- Wax dolls melted in a curse ceremony: whoever broke the oath would "melt away and flow down" like them [45]. *(Verifier [FIXED]: "melt away and flow down" is IGCyr's CC BY-NC wording; use the dossier's own translation in claim 45, "may he melt and flow away like the figures".)*
 - The Oath stele was found reused as a step into a Byzantine bath's cold pool [42].
 - Gyptis chose the Greek stranger Protis as her husband by handing him water at a feast (legend) [51].
 - A Scythian king (Scyles) secretly changed into Greek clothes inside Olbia's walls, and was killed for it [53].
@@ -600,24 +600,26 @@ Notes on the table:
 
 ## 6. Quotable passages (printed public-domain editions; licence status noted)
 
-| # | Passage | Translator, edition | Locus | Licence |
-|---|---|---|---|---|
-| Q1 | "...we who dwell between the pillars of Hercules and the river Phasis live in a small part of it about the sea, like ants or frogs about a pond..." | H. N. Fowler, Loeb *Plato I* (1914) | Phaedo 109b | PD in USA; PD in life+70 countries from 1 Jan 2026 (Fowler d. 1955) |
-| Q1-alt | "...like ants or frogs about a marsh..." | B. Jowett, 3rd edn (1892) | Phaedo 109b | PD everywhere (Jowett d. 1893, recheck) |
-| Q2 | "Battus, thou askest a voice; but the King, ev'n Phoebus Apollo, / Sends thee to make thee a home in Libya, the country of sheepfolds" | A. D. Godley, Loeb vol. II (1921) | Hdt. 4.155 | PD everywhere (Godley d. 1925) |
-| Q3 | "Here, ye Greeks, it befits you to dwell; for here is a hole in the sky" | Godley (1921) | Hdt. 4.158 | PD |
-| Q4 | "About the city he had drawn a wall, he had built houses and made temples for the gods, and divided the ploughlands" | A. T. Murray, Loeb *Odyssey* (1919) | Od. 6.7–10 | PD in USA; PD in life+70 countries since 2011 (Murray d. 1940) |
-| Q5 | "...craftsmen, who would have made of this isle also a fair settlement. For the isle is nowise poor, but would bear all things in season. In it are meadows by the shores of the grey sea, well-watered meadows and soft, where vines would never fail, and in it level ploughland..." | Murray (1919) | Od. 9.130–135 (Murray page headed "IX. 132–160" begins at "all things in season") | as Q4 |
-| Q6 | "...yet it was but a Cadmean victory; for they lost forty of their ships, and the twenty that remained were useless, their rams being twisted awry" | Godley, Loeb vol. I (1920) | Hdt. 1.166 | PD |
-| Q7 | Archias "began by driving out the Sicels from the island upon which the inner city now stands" | R. Crawley (1874) | Thuc. 6.3.2 | PD everywhere (Crawley d. 1893) |
-| Q8 | "Hyblon, a Sicel king, having given up the place and inviting them thither" | Crawley | Thuc. 6.4.1 | PD |
-| Q9 | Gyptis, "turning to the Greeks, held out water to Protis" | J. S. Watson, Bohn (1853) | Justin 43.3 | PD (Watson d. 1884) |
-| Q10 | "They were the first men (known to us) who coined and used gold and silver currency; and they were the first to sell by retail." | Godley (1920) | Hdt. 1.94 | PD |
-| Q11 | Amasis "gave those who came to Egypt the city of Naucratis to dwell in" ... "Naucratis was in old time the only trading port in Egypt" | Godley (1920) | Hdt. 2.178–179 | PD |
-| Q12 | "...saw ships laden with corn sailing out of the Pontus through the Hellespont, voyaging to Aegina and the Peloponnese ... 'And are not we too sailing to the same places as they, with corn among all our other provisions?'" | Godley, Loeb vol. III (1922) | Hdt. 7.147 | PD |
-| Q13 | Abu Simbel graffito, full text [85] | Dossier's own translation from the Greek (Struffolino 2018 edition, CC BY 4.0) | ML 7a | free to use; credit Struffolino's edition |
-| Q14 | Oath: "should melt away and flow down like the figurines" | C. Dobias-Lalou, IGCyr (online) | IGCyr 011000 ll. 44–49 | **CC BY-NC 4.0: needs permission for a commercial book**, or retranslate from the Greek |
-| Q15 | Scyles would "doff his Scythian apparel and don a Greek dress" | Godley (1921) | Hdt. 4.78 | PD |
+*Verifier:* Q2–Q12 and Q15 re-checked word for word in the scans: Godley vol. I "First printed 1920", vol. II "First Printed 1921", vol. III "First Printed, 1922" (Godley d. 1925); Murray *Odyssey* 1919 (`odysseymurray01homeuoft`, 1945 reprint; Murray d. 1940); Crawley via `pelocrawleyr00thucuoft` (Everyman 1914 reprint of the 1874 translation; Crawley d. 1893 not re-checked); Watson's Justin 1853 p. 287 (Watson d. 1884). All translators died before 1956.
+
+| # | Passage | Translator, edition | Locus | Licence | Verifier |
+|---|---|---|---|---|---|
+| Q1 | "...we who dwell between the pillars of Hercules and the river Phasis live in a small part of it about the sea, like ants or frogs about a pond..." | H. N. Fowler, Loeb *Plato I* (1914) | Phaedo 109b | PD in USA; PD in life+70 countries from 1 Jan 2026 (Fowler d. 1955) | [OK] exact in scans `plato01plat` ("First published 1914") and `30081001351083` (title page MCMXIII = 1913 printing date on that copy); Fowler b. 25 Feb 1859, d. 29 Sept 1955 (Wikidata Q20679429): died before 1956, safe |
+| Q1-alt | "...like ants or frogs about a marsh..." | B. Jowett, 3rd edn (1892) | Phaedo 109b | PD everywhere (Jowett d. 1893, recheck) | [OK] exact in `b24750189_0002`; death year not re-confirmed (Wikidata 429), irrelevant for licence (an 1892 printing) |
+| Q2 | [OK] "Battus, thou askest a voice; but the King, ev'n Phoebus Apollo, / Sends thee to make thee a home in Libya, the country of sheepfolds" | A. D. Godley, Loeb vol. II (1921) | Hdt. 4.155 | PD everywhere (Godley d. 1925) |
+| Q3 | [OK] "Here, ye Greeks, it befits you to dwell; for here is a hole in the sky" | Godley (1921) | Hdt. 4.158 | PD |
+| Q4 | [OK] "About the city he had drawn a wall, he had built houses and made temples for the gods, and divided the ploughlands" | A. T. Murray, Loeb *Odyssey* (1919) | Od. 6.7–10 | PD in USA; PD in life+70 countries since 2011 (Murray d. 1940) |
+| Q5 | [OK] "...craftsmen, who would have made of this isle also a fair settlement. For the isle is nowise poor, but would bear all things in season. In it are meadows by the shores of the grey sea, well-watered meadows and soft, where vines would never fail, and in it level ploughland..." | Murray (1919) | Od. 9.130–135 (Murray page headed "IX. 132–160" begins at "all things in season") | as Q4 |
+| Q6 | [OK] "...yet it was but a Cadmean victory; for they lost forty of their ships, and the twenty that remained were useless, their rams being twisted awry" | Godley, Loeb vol. I (1920) | Hdt. 1.166 | PD |
+| Q7 | [OK] Archias "began by driving out the Sicels from the island upon which the inner city now stands" | R. Crawley (1874) | Thuc. 6.3.2 | PD everywhere (Crawley d. 1893) |
+| Q8 | [OK] "Hyblon, a Sicel king, having given up the place and inviting them thither" | Crawley | Thuc. 6.4.1 | PD |
+| Q9 | [OK] Gyptis, "turning to the Greeks, held out water to Protis" | J. S. Watson, Bohn (1853) | Justin 43.3 | PD (Watson d. 1884) |
+| Q10 | [OK] "They were the first men (known to us) who coined and used gold and silver currency; and they were the first to sell by retail." | Godley (1920) | Hdt. 1.94 | PD |
+| Q11 | [OK] Amasis "gave those who came to Egypt the city of Naucratis to dwell in" ... "Naucratis was in old time the only trading port in Egypt" | Godley (1920) | Hdt. 2.178–179 | PD |
+| Q12 | [OK] "...saw ships laden with corn sailing out of the Pontus through the Hellespont, voyaging to Aegina and the Peloponnese ... 'And are not we too sailing to the same places as they, with corn among all our other provisions?'" | Godley, Loeb vol. III (1922) | Hdt. 7.147 | PD |
+| Q13 | [OK] Abu Simbel graffito, full text [85] | Dossier's own translation from the Greek (Struffolino 2018 edition, CC BY 4.0) | ML 7a | free to use; credit Struffolino's edition |
+| Q14 | [FIXED] Oath: was IGCyr's "should melt away and flow down like the figurines"; now the verifier's own translation (claim 45): "may he melt and flow away like the figures, himself, his descendants and his property" | Verifier's translation from the Greek of IGCyr 011000 ll. 44–49 (Greek text facts only) | IGCyr 011000 ll. 44–49 | own translation: free; **no IGCyr English may be printed** |
+| Q15 | [OK] Scyles would "doff his Scythian apparel and don a Greek dress" | Godley (1921) | Hdt. 4.78 | PD |
 
 Note (PLAN final-pass rule): all wording above was checked against archive.org scans or Gutenberg transcriptions of the printed editions, not Perseus. Godley vol. III (Q12) was checked in `herodotuswitheng03herouoft`.
 
@@ -627,38 +629,40 @@ Licences for Commons files were read from the file page in this session unless m
 
 | # | Subject | Exact file / record | Author | Licence (as shown) | Restriction / note |
 |---|---|---|---|---|---|
-| 1 | Vix krater, full view | Commons "File:20120817 Vix krater.jpg" | Ivory | Public Domain Mark 1.0 (uploader's release) | Photo 2012; museum Châtillon-sur-Seine |
-| 2 | Vix krater, neck frieze of hoplites | Commons "File:Vix crater hoplite circa 500 BCE.jpg" | check | check | listed in Category:Vix krater |
-| 3 | Vix krater, lid statuette | Commons "File:20120817 Vix krater lid.jpg" | Ivory (probably) | check | |
-| 4 | Arkesilas cup, tondo | Commons "File:Arkesilas Painter - Arkesilas supervising the silphion trade - Paris BnF CabMed 189 - 01.jpg" | ArchaiOptix | CC BY-SA 4.0 | Laconian, c. 565–560 BCE, from Vulci; BnF 189 |
+| 1 | Vix krater, full view | Commons "File:20120817 Vix krater.jpg" | Ivory | Public Domain Mark 1.0 (uploader's release) | Photo 2012; museum Châtillon-sur-Seine [OK: Commons API "Public domain", Ivory] |
+| 2 | Vix krater, neck frieze of hoplites | Commons "File:Vix crater hoplite circa 500 BCE.jpg" | Oblomov2 | [FIXED: was check] CC0 (Commons API) | the "circa 500 BCE" in the file name is the uploader's; caption krater as c. 570–530 BCE |
+| 3 | Vix krater, lid statuette | Commons "File:20120817 Vix krater lid.jpg" | Ivory | [FIXED: was check] Public domain (Commons API) | |
+| 4 | Arkesilas cup, tondo | Commons "File:Arkesilas Painter - Arkesilas supervising the silphion trade - Paris BnF CabMed 189 - 01.jpg" | ArchaiOptix | CC BY-SA 4.0 | Laconian, c. 565–560 BCE, from Vulci; BnF 189 [OK: API re-read] |
 | 5 | Paestum, "Basilica" (Hera I) | Commons "File:Temple of Hera (Paestum), East view.jpg" | PaestumPaestum | CC BY-SA 4.0 | Quality image, 2023 |
 | 6 | Paestum, "Temple of Neptune" (Hera II) | Commons "File:Paestum temple neptune.jpg" | Velvet | CC BY-SA 3.0 | panorama 3582 × 1100 |
-| 7 | Agrigento, "Temple of Concord" | Commons "File:Tempio della Concordia AG.jpg" | Badadaba / augurgo (page inconsistent) | CC BY-SA 4.0 | credit both or choose another file |
+| 7 | Agrigento, "Temple of Concord" | Commons "File:Tempio della Concordia AG.jpg" | Badadaba / augurgo (page inconsistent) | CC BY-SA 4.0 | credit both or choose another file [Verifier: API metadata gives Artist = Badadaba, CC BY-SA 4.0; still check the page's author line before print] |
 | 8 | Selinunte, Temple E (Hera) | Commons "File:Sicily Selinunte Temple E (Hera).JPG" | AdiJapan | GFDL 1.2 / CC BY-SA 3.0 / CC BY 2.5 (choose) | use CC BY 2.5 |
 | 9 | Naucratis: Chian chalice, procession of men | Commons "File:Chian Wild Goat Style - chalice - Naukratis Painter - Lemos 737 - procession of men - London BM 1888-0601-513.jpg" | ArchaiOptix | CC BY-SA 4.0 | c. 580–570 BCE; BM 1888,0601.513 |
-| 10 | Naucratis: Chian chalice, bearded man | Commons "File:Chian Wild Goat Style - chalice - Naukratis Painter - Lemos 727 - bearded man - London BM 1888-0601-501.jpg" | ArchaiOptix (probably) | check | |
-| 11 | Naucratis: Chian kantharos with inscription | Commons "File:Chian Wild Goat Style - kantharos type B - inscription - London BM 1924-1201-841.jpg" | check | check | shows a dedication graffito, good for [80] |
+| 10 | Naucratis: Chian chalice, bearded man | Commons "File:Chian Wild Goat Style - chalice - Naukratis Painter - Lemos 727 - bearded man - London BM 1888-0601-501.jpg" | ArchaiOptix | [FIXED: was check] CC BY-SA 4.0 (Commons API) | Chian, Naukratis Painter, c. 580–570 |
+| 11 | Naucratis: Chian kantharos with inscription | Commons "File:Chian Wild Goat Style - kantharos type B - inscription - London BM 1924-1201-841.jpg" | ArchaiOptix | [FIXED: was check] CC BY-SA 4.0 (Commons API) | painted (not scratched) inscription naming a Zoilos: a dipinto; caption accordingly |
 | 12 | Lydian electrum trite, lion head | Commons "File:Lydia - 600-530 BC - elektron trite - head of lion - incusum - London BM 1866-1201-3671.jpg" | ArchaiOptix | CC BY-SA 4.0 | 4.71 g; BM 1866,1201.3671 |
-| 13 | Croeseid gold stater | Commons "File:Gold stater. Lydia. ca. 560–546 B.C. The Metropolitan Museum of Art.jpg" | Met (probably) | check (Met OA files are normally CC0) | alt: "File:Lydia - king Kroisos - 561-546 BC - gold stater - ... - München SMS.jpg" |
+| 13 | Croeseid gold stater | [FIXED] Use the Met's own image: Met 26.59.2 "Gold stater", ca. 560–546 BCE, from the 1922 Sardis hoard (https://www.metmuseum.org/art/collection/search/252454; image DP-17994-001) | The Met | Public Domain / CC0 (Met API isPublicDomain = true) | The Commons file of the same name is a visitor photo by Ismoon under **CC BY-SA 4.0**, not CC0: avoid it or credit it. Also Met 26.59.3–5 (staters) and 26.59.6 (the hoard's terracotta jar), all PD |
 | 14 | Miletus electrum stater, crouching lion | Cleveland Museum of Art 2000.203 | — | CC0 | 600–550 BCE |
 | 15 | Phocaea electrum hecte | Cleveland 1917.982 | — | CC0 | 600–350 BCE (broad); Phocaea = mother of Massalia |
 | 16 | Aegina "turtle" stater | Art Institute of Chicago 1923.1124 (also 1923.1125, 1923.1127) | — | AIC public domain (CC0) | AIC date 650–600 conflicts with IACP; caption "6th century BCE" |
-| 17 | Athens owl tetradrachm | Cleveland 1920.267 | — | CC0 | 480–449 BCE (Classical; an Archaic owl c. 520–480 is preferable; search ANS) |
-| 18 | Corinth Pegasus stater | Cleveland 1916.984 | — | CC0 | c. 350–338 (late; an Archaic koppa-Pegasus stater is preferable) |
+| 17 | Athens owl tetradrachm | Cleveland 1920.267 | — | CC0 | 480–449 BCE (Classical) [Verifier: Cleveland record not re-opened] |
+| 17a | **Archaic Athens owl (preferred)** | Art Institute of Chicago 1923.1130, "Tetradrachm (Coin) Depicting the Goddess Athena" | — | AIC public domain (API) | about 490 BCE, Athens; image available. Added by verifier |
+| 18 | Corinth Pegasus stater | Cleveland 1916.984 | — | CC0 | c. 350–338 (late) [OK: Cleveland API re-read, CC0] |
+| 18a | **Archaic Corinth Pegasus stater (preferred)** | Commons "File:Corinth - 555-515 BC - silver stater - Pegasos - swastika - London BM RPK-p5B-3-Cor.jpg" | ArchaiOptix | CC BY-SA 4.0 (API) | c. 555–515, Pegasus with koppa / incuse reverse, 8.60 g, BM. Alt: "File:Corinth stater, 555-515 BC.jpg" (CNG, CC BY-SA 3.0, 8.35 g). No CC0 Archaic Pegasus found at the Met, Cleveland or AIC (AIC has only 4th-century ones; 1922.4921 is a Leukas Pegasus, c. 500–450, PD). Added by verifier |
 | 19 | Croton tripod incuse stater | AIC 1923.1142 | — | CC0 | 500–480 BCE; colony coinage |
 | 20 | Metapontum ear-of-grain coin | AIC 1923.1155 | — | CC0 | 500–473 BCE; diobol |
-| 21 | Cyrene silphium coin | AIC 1923.1144 | — | CC0 | 480–435 BCE |
+| 21 | [FIXED: was "Cyrene silphium coin"] **Barke** silphium coin (Cyrenaica) | AIC 1923.1144 | — | CC0 | 480–435 BCE; AIC place of origin "Al Marj" (= Barke), not Cyrene: caption "coin of Barke, a neighbor of Cyrene" |
 | 22 | Syracuse tetradrachm | Cleveland 1917.987 | — | CC0 | 485–478 BCE |
 | 23 | Kouros torso | Cleveland 1953.125 | — | CC0 | c. 550 BCE; Egypt link [99] |
 | 24 | Protocorinthian aryballos | Cleveland 1915.532 | — | CC0 | c. 650–640 BCE; orientalizing animals |
 | 25 | Corinthian oinochoe | AIC 1892.255 | — | CC0 | 640–625 BCE; trade pottery |
 | 26 | Etruscan oinochoe | AIC 1889.19 | — | CC0 | 550–500 BCE; the rival culture |
 | 27 | Attic black-figure Nikosthenic amphora | Cleveland 1974.10 | — | CC0 | c. 530–510; "made for the Etruscan market" is UNVERIFIED |
-| 28 | Abu Simbel graffito (Archon & Pelekos) | Struffolino, *Axon* 2.1 (2018), image at virgo.unive.it/venicepigraphy/axon/public/upload/000197/immagini/Image.jpg | Venice epigraphy project | article CC BY 4.0; check image licence | no Commons photo found (two searches) |
-| 29 | Abu Simbel facade (context) | Commons search needed | — | — | many free photos exist; not checked |
+| 28 | Abu Simbel graffito (Archon & Pelekos) | Struffolino, *Axon* 2.1 (2018), image at virgo.unive.it/venicepigraphy/axon/public/upload/000197/immagini/Image.jpg | Venice epigraphy project | article CC BY 4.0; check image licence | no Commons photo found (verifier's third search also found none). [HEDGE] the image may be a third-party photo: ask Axon. Fallback: Lepsius, *Denkmäler* drawing (1840s, PD), via the Commons scans of Lepsius's *Discoveries in Egypt* (not checked for the plate) |
+| 29 | Abu Simbel facade (context) | Commons "File:Abu Simbel, façade of the Great Temple (6201194723).jpg" | Arian Zwegers | [FIXED: was not checked] CC BY 2.0 (API) | the graffito is on the second colossus from the south (left leg) |
 | 30 | Oath of the Founders stele | IGCyr 011000 photographs | IGCyr / Univ. Bologna | CC BY-NC 4.0 | **non-commercial**: needs permission |
 | 31 | Pointe Lequin 1A cups | French Ministry of Culture page images | DRASSM | check (probably © Ministry) | ask DRASSM |
-| 32 | Giglio wreck finds (helmet, amphorae) | none found on Commons | — | — | ask Soprintendenza / Museo Archeologico, Florence (location UNVERIFIED) |
+| 32 | Giglio wreck finds (helmet, amphorae) | none found on Commons | — | — | ask Soprintendenza / Museo Archeologico Nazionale, Florence [Verifier: Studi Etruschi 61 says the finds have been displayed there since December 1993] |
 | 33 | Gela 1 ship | not searched | — | — | ask Museo dei Relitti Greci, Gela (UNVERIFIED name) |
 | 34 | Athens Wappenmünze | not found in Cleveland or AIC | — | — | try ANS/MANTIS or BM (blocked here) |
 | 35 | "Meanwhile": Persepolis palace fragment | Cleveland 1943.279 | — | CC0 | 486–465 BCE |
@@ -675,21 +679,21 @@ Licences for Commons files were read from the file page in this session unless m
 - **Tartessus / the far west** (Colaeus, Hdt. 4.152) echoes the Odyssey's world beyond the known sea.
 
 ### Meanwhile, elsewhere (c. 750–500 BCE)
-| Date (BCE) | Event | Source |
-|---|---|---|
-| 814/813 (tradition) | Tyrians found Carthage | Ch. 6 dossier (Livius, Carthage) |
-| 770–475 | Spring and Autumn period of the Zhou dynasty, China | Cleveland 1941.548 record |
-| c. 700 | Kingdom of Kush at Napata; Kushite (25th) dynasty ends 715–656 in Egypt (labels) | Cleveland 1987.1 record |
-| 664–525 | Saite (26th) Dynasty in Egypt (Psammetichus I, Amasis), the pharaohs who hired Greeks | Cleveland 1958.96 record; Hdt. 2.152–154 |
-| 593 | Psamtek II's Nubian campaign reaches deep into Kush (perhaps Napata) | Struffolino 2018 |
-| c. 560–546 | Croesus rules Lydia | IACP/Sardis catalogue (dates as "second quarter of 6th c") |
-| c. 546 | Persia (Cyrus) conquers Lydia and Ionia; Phocaeans flee to Alalia | Hdt. 1.164–165; IACP no. 1 |
-| 550–330 | Achaemenid Persian empire | Cleveland 1985.181 record |
-| 486–465 | Xerxes' palace at Persepolis | Cleveland 1943.279 |
-| c. 900–300 | Olmec culture, Mexico | Cleveland 1941.390 record |
-| 753 (tradition) | Rome founded | UNVERIFIED (Varro's reckoning; not opened) |
-| 587/586 | Nebuchadnezzar destroys Jerusalem | UNVERIFIED (not opened) |
-| c. 563–483 or later | the Buddha | UNVERIFIED; dates debated |
+| Date (BCE) | Event | Source | Verifier |
+|---|---|---|---|
+| 814/813 (tradition) | Tyrians found Carthage | Ch. 6 dossier (Livius, Carthage) | [OK via Ch. 6; outside 750–500, label "tradition"] |
+| 770–475 | Spring and Autumn period of the Zhou dynasty, China | Cleveland 1941.548 record | [OK] Cleveland API re-read |
+| c. 700 | Kingdom of Kush at Napata; Kushite (25th) dynasty ends 715–656 in Egypt (labels) | Cleveland 1987.1 record | [HEDGE] the Cleveland record gives only "Napatan, c. 700 BCE" and "Third Intermediate (1069–715), Dynasty 25"; the 715–656 span is not on the label: print "Kushite kings from Napata ruled Egypt around 700 BCE" |
+| 664–525 | Saite (26th) Dynasty in Egypt (Psammetichus I, Amasis), the pharaohs who hired Greeks | Cleveland 1958.96 record; Hdt. 2.152–154 | [OK] |
+| 593 | Psamtek II's Nubian campaign reaches deep into Kush (perhaps Napata) | Struffolino 2018 | [OK] campaign began 593; graffito 592 |
+| c. 560–546 | Croesus rules Lydia | IACP/Sardis catalogue (dates as "second quarter of 6th c") | [OK] Met 26.59.2 also "ca. 560–546" |
+| c. 546 | Persia (Cyrus) conquers Lydia and Ionia; Phocaeans flee to Alalia | Hdt. 1.164–165; IACP no. 1 | [OK] |
+| 550–330 | Achaemenid Persian empire | Cleveland 1985.181 record | [OK] label "Achaemenid (550–330 BCE)" |
+| 486–465 | Xerxes' palace at Persepolis | Cleveland 1943.279 | [OK]; outside the chapter's period (after 500) |
+| c. 900–300 | Olmec culture, Mexico | Cleveland 1941.390 record | [OK] (an object date range, not a definition of "Olmec culture"; say "Olmec art in Mexico") |
+| 753 (tradition) | Rome founded | UNVERIFIED (Varro's reckoning; not opened) | [HEDGE] Varronian 753 BCE confirmed only at encyclopedia level (Wikipedia "Founding of Rome"); print "753 BCE, by Roman tradition" |
+| 587/586 | Nebuchadnezzar destroys Jerusalem | UNVERIFIED (not opened) | [HEDGE] encyclopedia level: summer 587 or 586 BCE; print "587 or 586 BCE" |
+| c. 563–483 or later | the Buddha | UNVERIFIED; dates debated | [CUT] dates not verified and heavily debated; omit or say "the 6th or 5th century BCE" |
 
 ### Cross-references
 - **Ch. 6 Bards and Alphabet:** Pithekoussai, Al Mina and the Euboeans; the alphabet to the Etruscans (Ch. 6 claims 58–63, 113–121). Conflicts: see section 10.
@@ -776,3 +780,209 @@ Licences for Commons files were read from the file page in this session unless m
 32. Wikimedia Commons file pages: Vix krater (20120817), Arkesilas cup (01), Temple of Hera Paestum East view, Paestum temple neptune, Tempio della Concordia AG, Sicily Selinunte Temple E, Chian chalice BM 1888,0601.513, Lydia electrum trite BM 1866,1201.3671; Commons search pages for further titles.
 33. Cleveland Museum of Art Open Access API and Art Institute of Chicago API (object records listed in section 7).
 34. Ch. 6 dossier, `research/06-bards-and-alphabet.md` (cross-checks).
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1–109) is tagged in place, with a *Verifier* note under it. The numbers table, Pleiades table 3A, settlement table 3B, map guidance 3C, popular errors, striking details, quotable passages, image wishlist and "Meanwhile" table are annotated in place too. Ancient quotations were checked against scans of the printed editions (Fowler 1914; Jowett 1892; Godley Herodotus vols I–III, 1920/1921/1922; Murray *Odyssey* 1919; Crawley 1874 in the Everyman 1914 reprint; Watson's Justin 1853; Bostock & Riley's Pliny 1855; Hicks & Hill 1901). Greek of Phaedo 109b, the Abu Simbel graffito and the Cyrene Oath was read directly. **No IGCyr English wording remains in the dossier** (claims 44–45 and Q14 are now the verifier's own translations from the Greek). The brief said 24 places were marked UNVERIFIED; the file as received had no such markings, so every row of 3B was re-checked from IACP regardless.
+
+**Tally.** Numbered claims: **70 OK, 6 FIXED, 32 HEDGE, 1 CUT** (109). Elsewhere:
+- numbers table: 18 OK, 11 HEDGE (29 rows);
+- 3A Pleiades: all 72 IDs/coordinates OK (70 table rows plus the two "do not confuse" IDs);
+- 3B settlement table: 34 OK, 1 FIXED (Naxos), 3 HEDGE (Pithekoussai, Selinus, Al Mina); Nikaia, Tanais, Apollonia-harbour confirmed post-Archaic; 4 extra 3A points checked in IACP;
+- 3C map guidance: 1 FIXED (Pithekoussai–Cumae distance), rest OK;
+- popular errors: 16 OK, 3 HEDGE (1, 5, 7);
+- striking details: 16 OK, 2 FIXED (Vix "500 km from the sea"; IGCyr wax wording), 1 HEDGE (turnips);
+- quotations: 15 OK, 1 FIXED (Q14);
+- images: 38 entries + 2 added (17a Archaic owl, 18a Archaic Pegasus); 7 FIXED (2, 3, 10, 11, 13, 21, 29), 6 still need permission/check (7 author line, 28, 30, 31, 33, 34), others OK (Cleveland records 14, 15, 17, 22–24, 27, 35–38 re-read via API, all CC0 with the dates given);
+- Meanwhile: 9 OK, 3 HEDGE, 1 CUT.
+
+**Sources opened by the verifier (main):** IACP full PDF (pp. 150–153 and every entry cited in 3B, plus Lipara, Leontinoi, Katane, Apollonia Pontica, Miletos, Aigina, Athenai, Korinthos, Kyrene, Barke, Naukratis, Selinous, Akragas, Poseidonia); Pleiades places dump (11 Dec 2026); the printed-edition scans named above; IGCyr 011000 (Greek text, object data); Struffolino 2018 (Axon, PDF); Vix museum English guide; Getty *Artistry in Bronze* (Gaunt 2017, Vix krater date); French Ministry of Culture Lequin 1 page; Studi Etruschi 55 and 61 (Giglio); Riccardizi et al. 2026 abstract; Sardis Expedition catalogue nos. 19, 28.1–2; Met, Cleveland and AIC APIs; Wikimedia Commons API; Villing & Thomas 2016 (*World Archaeology*); Momrak 2007; Moscati Castelnuovo 2009; BMCR reviews by Hodos and Naerebout; Crossref (Faraone 1993); Normattiva (Law 482/1999 art. 2); Wikidata (Fowler); Wikipedia (Rome 753, Jerusalem 587/586; encyclopedia level only).
+
+**Could not be reached (claims depending on them are HEDGE, never OK):** Pomey & Boetto 2019 on HAL (bot wall) → claims 69–72; Johnston 2014, *Archaeology International* (bot wall at UCL Press and ScienceOpen) → claims 79–82; British Museum collection pages (403); Riccardizi et al. 2026 full text (login); GreekReporter (403); Osborne 1998 and Tsetskhladze 2006–08 (no open copy); Fischer-Bossert 2020; Price 1984; Meiggs & Lewis; Mertens 2006 (no modern temple dimensions reached); Stalfieri report (not re-opened for lack of time) → 108–109; Wikidata for Jowett and Crawley (HTTP 429).
+
+### Corrections (before → after → source)
+
+1. **Claims 44–45, Q14, striking details (Cyrene Oath).** IGCyr English (Dobias-Lalou, CC BY-NC 4.0) → the verifier's own literal translation of ll. 24–49 (e.g. "may he melt and flow away like the figures, himself, his descendants and his property"). Source: Greek text of IGCyr 011000. ἔτη ἐπὶ πέντε ("within/after five years") is ambiguous: do not build a sentence on it.
+2. **Claim 55.** "the Pelasgian arm of the Nile" → "**Pelusian**". Source: Godley vol. I scan, Hdt. 2.154.
+3. **Claim 58 (Vix).** Burial "around 500 BCE" → "**470–460 BCE**" (museum guide: "The Lady of Vix was buried between 470 and 460 B.C.E."); krater "c. 530" → "**c. 570–530 BCE**" (museum c. 530, southern Italy; Gaunt 2017 "Laconian, ca. 570 BC" citing Rolley 2003).
+4. **Claim 88 (Abu Simbel).** "some 650 years old" → "**more than 600 years old**" (Struffolino "più di sei secoli"); "about 1,200 km up the Nile" → "**more than 1,000 km up the Nile**" (haversine Abu Simbel–Mediterranean coast c. 1,030 km).
+5. **Claim 104 (Selinus).** "Temples C, D and F first half of the 6th century" (Baedeker) → **C before c. 550 (disputed; some say c. 530–520), F mid-6th century, D early 5th century (c. 480–450)**. Source: IACP no. 44.
+6. **3B row 3 (Naxos).** "734" → "**735/4 (print c. 734)**". Source: IACP no. 41 ("traditionally 735/4").
+7. **3C inset.** Pithekoussai and Cumae "6 km apart" → "**about 18 km apart**". Source: haversine on Pleiades 433026 and 432808.
+8. **Striking details (Vix).** "a grave 500 km from the sea" → "**about 500 km from Massalia**" (straight line c. 515 km); the nearest coast, the Channel, is c. 335 km away. Source: haversine on Pleiades 609933387, 148127.
+9. **Claim 86.** The clause "591 comes from ML" removed from the safe wording (ML not opened). Date to print: **about 592 BCE**.
+10. **Image 13.** Commons "Gold stater … The Metropolitan Museum of Art.jpg" is a visitor photo under **CC BY-SA 4.0**, not CC0 → use the Met's own image of **26.59.2** (Public Domain, Met API).
+11. **Image 21.** "Cyrene silphium coin" → **Barke** (AIC 1923.1144, place of origin "Al Marj", 480–435 BCE).
+12. **Images 2, 3, 10, 11, 29.** "check" → 2 CC0 (Oblomov2); 3 Public domain (Ivory); 10 and 11 CC BY-SA 4.0 (ArchaiOptix; no. 11 is a painted dipinto naming Zoilos); 29 "Abu Simbel, façade of the Great Temple (6201194723).jpg", CC BY 2.0 (Arian Zwegers).
+13. **Claim 95 (Corinth).** The earliest Pegasus staters had an **incuse reverse**; Athena was added c. 515–500. Source: Commons coin files (BM c. 555–515; CNG 555–515 and 515–450).
+14. **Popular error 1.** "Colonies were independent" → "**most** were; Corinth and Sinope kept some control" (IACP p. 153).
+15. **Meanwhile.** Kushite "715–656" not on the cited label → "Kushite kings from Napata ruled Egypt around 700 BCE".
+
+### Cuts
+
+- **Claim 96:** coin weights (12 g / 17 g) and "a day's wage" equations (no source).
+- **Meanwhile: the Buddha** "c. 563–483" (dates unverified and debated).
+- Within HEDGE claims, not to be printed: Gela 1 dimensions and "64 sewn boats" (70–71); Naucratis figures of 70 museums, 2,700 graffiti and 1,800 stamps (80); the Tell Dafana reinterpretation as fact (81); the Amasis stamp BM number (82); a Giglio discovery year, nationality and cargo list (69); "colts" (95); "St Gregory of the Turnips" (105) until checked.
+
+### Residual risks
+
+**For the Spread 1 writer**
+- **Pithekoussai date:** use the agreed wording below; never "775" alone.
+- **"About 140 colonies"** is Graham's 139 for 800–500 BCE; **279** is the *Inventory*'s total for Archaic and Classical (to c. 323 BCE), which includes later foundations. Do not set them side by side as if they measured the same thing.
+- **Pliny's "more than ninety"** Milesian cities is an ancient boast (Seneca says 75); IACP can list about 37, two of them post-Archaic.
+- **Osborne:** "in stages, not all at once" is Momrak's paraphrase, not Osborne's words; Osborne 1998 was not opened.
+- **Delphi, sacred fire, equal lots** (30, 32, 33): later stories; hedge.
+- **Cyrene Oath:** a 4th-century inscription claiming to copy a 7th-century oath; authenticity debated (Graham 1960, JHS 80). The verifier's translation is literal and may be smoothed, but no IGCyr English may be used.
+- **Vix:** krater c. 570–530, burial 470–460. The grave is about 60 years later than the krater. "Two Greek cups", not "Attic black-figure"; the route from Massalia up the Rhône is only probable.
+
+**For the Spread 2 writer**
+- **Naucratis:** say "by the late 600s BCE" and "an Egyptian town as well as a Greek one". Johnston's figures and the Tell Dafana claim are not verified.
+- **Abu Simbel:** "about 592 BCE", Psammetichus II, left leg of the second colossus from the south. Writers: Archon son of Amoibichus and Pelekos (Peleqos) son of Eudamus. "More than 600 years old", "more than 1,000 km up the Nile".
+- **Coins:** "first struck in Lydia/Ionia in the later 600s BCE (the oldest dated find is before c. 575)"; Aegina "by about 550"; Athens owls "from about 520"; Corinth Pegasus "500s BCE, Athena added later". Croesus attribution debated. No weights or wages.
+- **Wrecks:** Lequin 1A is solid. Giglio: "about 600 BCE or a little later"; no discovery year. Gela 1 and other sewn boats only in general terms.
+- **Temples:** dates from IACP are safe; all sizes are Baedeker 1912, so use "about" and round. Most standing Agrigento and Paestum temples are Classical.
+- **Griko:** keep the hedged "Echo today" box; speaker numbers unverified.
+
+**For the map**
+- Use only the "safe for the map" list below. Omit Nikaia, Tanais and Apollonia-harbour. Al Mina = "trading post". Phasis and Trapezus: label "approx." and/or no date. Crimea labelling per publisher policy.
+
+### Consistency with other dossiers
+
+- **Ch. 6 (spreads and dossier, read only):**
+  - `spreads/p2-c06-s1-out-of-the-dark.html` already prints "Around 775 BCE, in the excavator's view, they settled Pithekoussai … Cumae followed c. 750 BCE".
+  - `spreads/p2-c99-timeline.html` prints "c. 775 BCE — Euboeans settle Pithekoussai" without a hedge.
+  - The Ch. 6 dossier verifier noted that Buchner 1966 contradicts himself ("second half of the eighth century, say about 775").
+  - IACP no. 65 gives c. 750 (Neeft c. 740; Coldstream 1995; d'Agostino 1999).
+  - **Recommended single wording for both chapters:** "**Euboean Greeks had settled on Pithekoussai by about 750 BCE; its excavator, Giorgio Buchner, thought they arrived as early as about 775.**" The Ch. 6 spread sentence is compatible with this. The timeline entry should read "**c. 775–750 BCE**" or "**by c. 750 BCE**" (flag to the timeline owner; not edited).
+- **Al Mina:**
+  - Ch. 6 dossier map table uses 36.08, 35.99 (Wikidata, never re-checked).
+  - Pleiades 658535 gives **36.06, 35.97** (36.0614, 35.9735). Use Pleiades in both chapters.
+  - `maps/early-iron-age.json` does not plot Al Mina as a point, only a route label, so nothing printed needs changing.
+  - Date: "by about 800 BCE" agrees with the Ch. 6 spread and timeline.
+- **Carthage 814/813 (tradition), alphabet to Etruria, Marsiliana tablet:** consistent with the Ch. 6 dossier (claim 98 accepted via Ch. 6).
+- **Ch. 12 (verified):**
+  - Delphi coordinates agree (38.48, 22.50).
+  - Godley vol. III is "First Printed, 1922" in both.
+  - Murray *Odyssey* 1919 and Fowler 1914 are the same editions; the Fowler death year (1955) agrees.
+  - Croesus/Lydia material does not conflict.
+
+### Verified coordinates (Pleiades places dump, 11 Dec 2026; reprLat/reprLong rounded to 2 decimals)
+
+| Site | Pleiades ID | Lat | Lon | Site | Pleiades ID | Lat | Lon |
+|---|---|---|---|---|---|---|---|
+| Pithekoussai | 433026 | 40.76 | 13.88 | Chalcis | 540703 | 38.46 | 23.62 |
+| Cumae | 432808 | 40.85 | 14.06 | Eretria | 579925 | 38.40 | 23.79 |
+| Al Mina | 658535 | 36.06 | 35.97 | Corinth | 570182 | 37.91 | 22.88 |
+| Syracuse | 462503 | 37.07 | 15.28 | Megara | 570468 | 37.99 | 23.34 |
+| Massalia | 148127 | 43.30 | 5.38 | Miletus | 599799 | 37.53 | 27.28 |
+| Cyrene | 373778 | 32.82 | 21.86 | Phocaea | 550823 | 38.67 | 26.76 |
+| Naucratis | 727169 | 30.90 | 30.59 | Thera (city) | 599971 | 36.36 | 25.48 |
+| Byzantium | 520985 | 41.01 | 28.97 | Sparta | 570685 | 37.08 | 22.42 |
+| Sinope | 857321 | 42.03 | 35.14 | Delphi | 540726 | 38.48 | 22.50 |
+| Olbia | 226546 | 46.69 | 31.91 | Carthage | 314921 | 36.85 | 10.32 |
+| Phasis (settlement, approx.) | 857275 | 42.14 | 41.69 | Phasis (river) | 857276 | 42.37 | 42.69 |
+| Mont Lassois (Vix) | 609933387 | 47.91 | 4.53 | Abu Simbel | 721417202 | 22.34 | 31.63 |
+
+(All other 3A rows were also checked and are correct as printed in 3A.)
+
+### Safe for the map (book spelling; mother city; date to print, BCE; lat; lon — all existed by 500 BCE unless flagged)
+
+| Name | Mother city | Date to print | Lat | Lon |
+|---|---|---|---|---|
+| Pithekoussai | Eretria and Chalcis | by c. 750 | 40.76 | 13.88 |
+| Cumae | Chalcis (Euboeans) | c. 750–725 | 40.85 | 14.06 |
+| Naxos | Chalcis | c. 734 | 37.82 | 15.27 |
+| Syracuse | Corinth | 733 | 37.07 | 15.28 |
+| Megara Hyblaia | Megara | 728 | 37.20 | 15.18 |
+| Leontini | Naxos (Chalcidians) | 729 | 37.29 | 15.00 |
+| Katane | Naxos (Chalcidians) | c. 729 | 37.50 | 15.09 |
+| Zancle | Chalcis (with Cumae) | c. 730 | 38.19 | 15.56 |
+| Rhegion | Chalcis | c. 730–720 | 38.11 | 15.64 |
+| Sybaris | Achaea | c. 720 | 39.72 | 16.49 |
+| Croton | Achaea | c. 709 | 39.08 | 17.13 |
+| Taras | Sparta | 706 | 40.47 | 17.23 |
+| Gela | Rhodes and Crete | 688 | 37.06 | 14.26 |
+| Himera | Zancle | 648 | 37.97 | 13.82 |
+| Selinus | Megara Hyblaia | mid-600s (650 or 628) | 37.59 | 12.82 |
+| Metapontum | Achaea | c. 630 | 40.38 | 16.82 |
+| Poseidonia | Sybaris | c. 600 | 40.42 | 15.01 |
+| Akragas | Gela | 580 | 37.29 | 13.59 |
+| Lipara | Cnidus (and Rhodes) | c. 580 | 38.47 | 14.95 |
+| Massalia | Phocaea | c. 600 | 43.30 | 5.38 |
+| Emporion | Massalia / Phocaea | c. 600 | 42.13 | 3.11 |
+| Alalia | Phocaea | c. 560 | 42.10 | 9.51 |
+| Cyrene | Thera | c. 631 | 32.82 | 21.86 |
+| Naucratis | East Greek cities and Aegina (trading town in Egypt) | by the late 600s | 30.90 | 30.59 |
+| Al Mina | — (trading post, not a colony) | by c. 800 | 36.06 | 35.97 |
+| Chalcedon | Megara | c. 685 | 41.00 | 29.02 |
+| Byzantium | Megara | c. 660 | 41.01 | 28.97 |
+| Cyzicus | Miletus | c. 680 | 40.39 | 27.88 |
+| Sinope | Miletus | late 600s | 42.03 | 35.14 |
+| Istros (Histria) | Miletus | c. 650 | 44.55 | 28.78 |
+| Berezan | Miletus | later 600s | 46.59 | 31.41 |
+| Olbia | Miletus | c. 600–575 | 46.69 | 31.91 |
+| Apollonia Pontica | Miletus | c. 610 | 42.42 | 27.69 |
+| Pantikapaion | Miletus | c. 575 | 45.35 | 36.47 |
+| Phasis (approx.) | Miletus | 500s? — **no date; existence by 500 uncertain** | 42.14 | 41.69 |
+| Trapezus | Sinope | **no date** (no reliable foundation date; existence by 500 not proven) | 41.00 | 39.72 |
+| Thasos | Paros | c. 680 | 40.78 | 24.72 |
+| Abdera | Clazomenae; refounded by Teos | c. 650; Teos 544 | 40.93 | 24.97 |
+| Potidaea | Corinth | c. 600 | 40.19 | 23.33 |
+| Corcyra | Corinth | c. 730–700 | 39.61 | 19.91 |
+| Epidamnus | Corcyra with Corinth | c. 625 | 41.32 | 19.45 |
+| Apollonia (Illyria) | Corinth (and Corcyra) | c. 600 | 40.72 | 19.47 |
+
+**Not on the Archaic map:** Nikaia/Nice (c. 260 BCE or later), Tanais (3rd century BCE), Apollonia, Cyrene's harbour (polis only in the 1st century BCE).
+
+### Safe-to-print summary (final wording; BCE/CE, American spelling)
+
+1. Plato has Socrates say that the Greeks live around the sea "like ants or frogs about a pond," from the river Phasis to the Pillars of Heracles (*Phaedo* 109b; Fowler's translation, 1914).
+2. Socrates was describing the shape of the earth, not colonies; the book borrows his image.
+3. A modern inventory of Greek city-states lists 1,035 of them between about 750 and 323 BCE; 279 of these were colonies.
+4. One scholar counts 139 colonies founded between 800 and 500 BCE, or about 140.
+5. Colonies often founded colonies of their own: Gela founded Akragas, Sybaris founded Poseidonia, Megara Hyblaia founded Selinus.
+6. A handful of mother cities did most of the founding: Chalcis and Eretria on Euboea, Corinth, Megara, Miletus and Phocaea.
+7. Pliny called Miletus "the mother of more than ninety cities"; historians can name about 37.
+8. Sparta founded only one overseas colony, Taras (Taranto) in southern Italy, traditionally in 706 BCE.
+9. The Greek word for a colony, *apoikia*, means "a settlement far from home"; the founding city was the *metropolis*, "mother city."
+10. Each new city had a founder (*oikistes*), who was often honored as a hero after his death.
+11. Euboean Greeks had settled on Pithekoussai, an island in the Bay of Naples, by about 750 BCE; its excavator thought they came as early as about 775.
+12. Thucydides dates the Sicilian colonies one after another: Naxos about 734, Syracuse the next year, Megara Hyblaia in 728, Gela in 688 and Akragas in 580 BCE.
+13. Thucydides says the Corinthian founder of Syracuse began "by driving out the Sicels" from the island where the old city stands.
+14. At Megara Hyblaia, by contrast, a Sicel king, Hyblon, gave the Greeks the land.
+15. Most colonies became independent cities, though a few mother cities, such as Corinth, kept some control.
+16. Herodotus says seven years without rain drove the people of Thera to send settlers to Libya.
+17. Their leader Battus, a stammerer, asked Delphi to cure his voice and was told to found a city in Libya instead.
+18. The settlers spent two years on an offshore island and six on the mainland before Libyans guided them to the site of Cyrene, a place with "a hole in the sky" (rain), founded about 631 BCE.
+19. A 4th-century BCE inscription from Cyrene claims to copy the founders' oath. Anyone who broke it would melt away like the wax figures burned in the ceremony.
+20. The stone was found in 1922, reused as a step in a Byzantine bath.
+21. Phocaeans founded Massalia (Marseille) about 600 BCE. A Roman-era story says the local king's daughter chose a Greek, Protis, as her husband by handing him water.
+22. About 540–535 BCE the Phocaeans of Alalia on Corsica fought 60 Etruscan and 60 Carthaginian ships with 60 of their own. Herodotus called it a "Cadmean victory": they lost 40 ships, and the rest had their rams "twisted awry."
+23. Afterward the Phocaeans left Alalia, and the site became an Etruscan town.
+24. The Vix krater, the largest bronze vessel to survive from antiquity, stands 1.64 m high, holds 1,100 liters and weighs 208.6 kg.
+25. It was made by Greeks between about 570 and 530 BCE and buried around 470–460 BCE in the grave of a Celtic woman at Vix in Burgundy, about 500 km from Massalia.
+26. The Lady of Vix wore a 480-gram gold torc. Her wagon's wheels had been removed and leaned against the walls of her grave chamber.
+27. A ship wrecked off Porquerolles, France, about 515 BCE carried about 1,500 Athenian and Ionian cups and about 700 Athenian black-figure vases.
+28. A Samian captain, Colaeus, was blown to Tartessus in Spain; Herodotus says a tenth of his profit (six talents) paid for a huge bronze bowl for Hera's temple on Samos.
+29. In 480 BCE Xerxes saw grain ships sailing from the Black Sea to Aegina and the Peloponnese, and let them pass.
+30. Herodotus says the pharaoh Amasis (570–526 BCE) gave the Greeks Naucratis. Archaeology shows Greeks were trading there before his reign, by the late 600s BCE.
+31. Nine Greek cities shared a sanctuary at Naucratis, the Hellenion. Aegina, Samos and Miletus each had a temple of their own.
+32. Naucratis was an Egyptian town as well as a Greek trading port.
+33. Psammetichus I hired Ionian and Carian "men of bronze from the sea" and gave them land in Egypt. Egyptian boys learned Greek and became interpreters.
+34. About 592 BCE, Greek soldiers of the pharaoh Psammetichus II carved their names on the leg of a colossal statue of Ramesses II at Abu Simbel. The temple was then more than 600 years old, and the site lies more than 1,000 km up the Nile.
+35. The graffito says that the soldiers "came beyond Kerkis, as far as the river let them go up." It ends: "Archon son of Amoibichus and Pelekos son of Eudamus wrote us."
+36. Another signer, Psammetichus son of Theocles, was a Greek named after the pharaoh.
+37. Herodotus says the Lydians were the first people to strike coins. The earliest coins were electrum, a natural mix of gold and silver.
+38. The oldest coins from a datable find, at the temple of Artemis at Ephesus, were buried before about 575 BCE.
+39. Pure gold and silver coins were first struck at Sardis around the time of King Croesus (about 560–546 BCE).
+40. Aegina's "turtle" silver coins were among the first in Greece, by about 550 BCE. Athens struck its owl coins from about 520 BCE, using silver from the mines at Laurion.
+41. Corinth's coins showed the winged horse Pegasus with the letter koppa (Ϙ) for Korinthos.
+42. Paestum's "Basilica," a temple of Hera, dates to the mid-500s BCE. Its neighbor, the "Temple of Neptune" (about 460–450 BCE), was also probably Hera's.
+43. Most of Agrigento's standing temples, and Paestum's best-preserved one, were built in the 400s BCE, after the Archaic age.
+44. Temple G at Selinus was begun in the later 500s BCE and never finished. It was one of the largest Greek temples ever planned.
+45. The name "Great Greece" (*Megale Hellas*, Latin *Magna Graecia*) is first recorded in the historian Polybius. It usually meant southern Italy, not Sicily.
+46. Italy's Law 482 of 1999 protects the language and culture of its Greek-speaking communities, one of twelve minorities.
+
+**Do not print:** "Pithekoussai founded 775 BCE" without the hedge; "Miletus founded 90 colonies" as fact; Nikaia/Nice, Tanais or Apollonia-harbour as Archaic colonies; "Amasis/Miletus founded Naucratis"; Johnston's Naucratis figures (70 museums, 2,700 graffiti, 1,800 stamps); "Tell Dafana was not a fort" as fact; "591 BCE" for Abu Simbel; "650 years old" and "1,200 km"; Vix buried "around 500"; Vix "500 km from the sea"; "Attic black-figure cups" at Vix; any IGCyr English wording (Q14 old text, "melt away and flow down"); Pelasgian (for Pelusian); Baedeker's "C, D and F first half of the 6th century" at Selinus; exact temple sizes; coin weights and "a day's wage"; "colts"; Giglio discovery year, nationality or cargo; Gela 1 dimensions and "64 sewn boats"; "Cyrene silphium coin" for AIC 1923.1144 (it is Barke); the Commons Met-stater photo as CC0; Griko speakers as "direct descendants of the colonists"; the Buddha's dates.

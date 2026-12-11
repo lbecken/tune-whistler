@@ -1,0 +1,156 @@
+<section class="spread p3c16s2" data-part="3" data-chapter="16" data-title="Sparta" data-from="-390" data-to="100" data-dates="Xenophon to Plutarch, c. 390 BCE – 100 CE">
+
+  <style>
+    /* scoped to this spread */
+    .p3c16s2 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p3c16s2 .xref::before { content: "\2192\2009"; }
+    .p3c16s2 .who { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+    .p3c16s2 .who.x { color: var(--aegean); }
+    .p3c16s2 .who.p { color: var(--accent); }
+
+    /* main text */
+    .p3c16s2 .main h3 .who { margin-left: 1.2mm; letter-spacing: .04em; }
+
+    /* ages and stages strip */
+    .p3c16s2 .stages { display: flex; flex-direction: column; gap: 2mm; }
+    .p3c16s2 .stages .top { display: flex; align-items: baseline; justify-content: space-between; gap: 4mm; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
+    .p3c16s2 .stages .top .subhead { margin: 0; }
+    .p3c16s2 .stages .legend { display: flex; gap: 5mm; font: 400 7.4pt/1 var(--f-sans); color: var(--ink-soft); }
+    .p3c16s2 .stages .legend i { display: inline-block; width: 3mm; height: 3mm; border-radius: 50%; margin-right: 1.2mm; vertical-align: -.4mm; }
+    .p3c16s2 .stages .legend .lp i { background: var(--accent); }
+    .p3c16s2 .stages .legend .lx i { background: var(--aegean); }
+    .p3c16s2 .chart { position: relative; flex: 1 1 auto; margin: 0 2mm; }
+    .p3c16s2 .chart .axis { position: absolute; left: 0; right: 0; top: 47%; height: 0; border-top: .5mm solid var(--ink); }
+    .p3c16s2 .chart .age { position: absolute; top: 47%; transform: translate(-50%, -50%); width: 6.4mm; height: 6.4mm; border-radius: 50%; background: var(--accent); color: var(--paper); font: 700 7.6pt/6.4mm var(--f-sans); text-align: center; }
+    .p3c16s2 .chart .age.end { background: var(--paper); color: var(--accent); border: .4mm solid var(--accent); line-height: 5.6mm; }
+    .p3c16s2 .chart .pl { position: absolute; width: 31mm; font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink); padding-left: 2mm; border-left: .3mm solid var(--accent); }
+    .p3c16s2 .chart .pl b { display: block; font-weight: 700; color: var(--accent); }
+    .p3c16s2 .chart .pl.r { padding-left: 0; padding-right: 2mm; border-left: 0; border-right: .3mm solid var(--accent); text-align: right; }
+    .p3c16s2 .chart .t1 { bottom: 53%; padding-bottom: 4.6mm; }
+    .p3c16s2 .chart .t2 { bottom: 53%; padding-bottom: 17mm; }
+    .p3c16s2 .chart .band { position: absolute; top: calc(47% + 5mm); height: 6.4mm; font: 700 7.4pt/6.4mm var(--f-sans); letter-spacing: .03em; color: var(--paper); text-align: center; white-space: nowrap; background: var(--aegean); }
+    .p3c16s2 .chart .band.fz { background: linear-gradient(to right, transparent, var(--aegean) 18%, var(--aegean) 82%, transparent); }
+    .p3c16s2 .chart .band.fz-r { background: linear-gradient(to right, var(--aegean) 80%, transparent); }
+    .p3c16s2 .chart .xn { position: absolute; top: calc(47% + 13.4mm); font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink); }
+    .p3c16s2 .chart .xn em { font-style: italic; color: var(--ink-soft); }
+
+    /* mythbuster */
+    .p3c16s2 .box.myth { display: grid; grid-template-columns: 1fr 39mm; grid-template-rows: auto auto 1fr; column-gap: 4.5mm; row-gap: 1.8mm; }
+    .p3c16s2 .box.myth::before { grid-column: 1 / -1; }
+    .p3c16s2 .box.myth .claim, .p3c16s2 .box.myth .truth { grid-column: 1; }
+    .p3c16s2 .box.myth .claim { font-size: 10pt; line-height: 13pt; }
+    .p3c16s2 .box.myth .evid { grid-column: 1; display: flex; flex-direction: column; gap: 2.4mm; padding-top: 2.6mm; border-top: .25mm solid var(--rule); }
+    .p3c16s2 .box.myth .evid p { margin: 0; }
+    .p3c16s2 .box.myth .evid b { display: block; font: 700 7.2pt/10pt var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--terracotta); }
+    .p3c16s2 .box.myth .cave { grid-column: 2; grid-row: 2 / 4; margin: 0; display: flex; flex-direction: column; gap: 1.6mm; }
+    .p3c16s2 .box.myth .cave img { flex: 1 1 auto; min-height: 0; width: 100%; object-fit: cover; object-position: 40% 55%; }
+    .p3c16s2 .box.myth .cave figcaption { font: 400 7.4pt/9.8pt var(--f-sans); color: var(--ink-soft); }
+    .p3c16s2 .box.myth .cave figcaption b { color: var(--ink); }
+
+    /* right-hand column blocks */
+    .p3c16s2 .blk { display: flex; flex-direction: column; gap: 1.2mm; }
+    .p3c16s2 .blk p { font: 400 8.6pt/11.8pt var(--f-sans); color: var(--ink); margin: 0; }
+    .p3c16s2 .blk .subhead { margin: 0; }
+    .p3c16s2 .box.words blockquote { font-size: 12pt; line-height: 15pt; }
+    .p3c16s2 .box.words .note { margin: 0; }
+    .p3c16s2 .box.words blockquote + .source { margin-top: .6mm; }
+    .p3c16s2 .box.words .note + blockquote { margin-top: 2.4mm; }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <figure class="hero" style="grid-column: bleed-l / c5e; grid-row: bleed-t / r8e; --pos: 55% 40%">
+    <img data-img="c16s2-leonidas-head" alt="Marble head and shoulders of a smiling, bearded warrior in a helmet with a tall crest.">
+    <figcaption class="left"><b>Known as “Leonidas”.</b> Marble warrior, 480–470 BCE, Sparta Museum. Nobody knows whom it shows.</figcaption>
+  </figure>
+
+  <header class="chapter-head sm" style="grid-column: c6 / c12e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 16 · Sparta</div>
+    <h1>Raising a Spartan</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c6 / c12e; grid-row: r3 / r4e; align-self: start">Spartan boyhood is famous for its hardness. Nearly every vivid detail comes from two writers: an Athenian who knew Sparta, and a man writing <b>some five centuries later.</b></p>
+
+  <div class="text cols-2 main" style="grid-column: c6 / c12e; grid-row: r5 / r8e">
+    <h3>The eyewitness <span class="who x">Xenophon</span></h3>
+    <p>Xenophon, an Athenian admirer living under Spartan protection, wrote in the 390s–370s BCE. His boys go barefoot, wear one garment all year and get little food. They may steal more, but whoever is caught is whipped, for stealing badly.</p>
+    <h3>The latecomer <span class="who p">Plutarch</span></h3>
+    <p>Plutarch, writing about 100 CE, adds what everyone remembers: boys taken by the state at seven, beds of rushes broken off by hand. Only he tells of the boy who let a stolen fox tear him apart rather than confess, “as the story goes” (tr. Perrin).</p>
+    <p>As elsewhere in Greece, older youths and men took boys as “lovers” and mentors, an unequal relationship. Xenophon insists that at Sparta it was not sexual, but admits others did not believe him.</p>
+  </div>
+
+  <div class="stages" style="grid-column: c1 / c9e; grid-row: r9 / r12e">
+    <div class="top">
+      <h3 class="subhead">Ages and stages: who says what</h3>
+      <div class="legend"><span class="lp"><i></i>Plutarch, c. 100 CE</span><span class="lx"><i></i>Xenophon, 390s–370s BCE</span></div>
+    </div>
+    <div class="chart">
+      <div class="axis"></div>
+      <div class="pl t1" style="left: 0%"><b>Birth</b>Shown to the elders</div>
+      <div class="pl t2" style="left: 23.3%"><b>Age 7</b>Taken by the state</div>
+      <div class="pl t1" style="left: 40%"><b>Age 12</b>No tunic; one cloak a year</div>
+      <div class="pl t2" style="left: 66.7%"><b>Age 20</b>Now an <i>eiren</i></div>
+      <div class="pl r t1" style="right: 0%"><b>Under 30</b>Barred from the marketplace</div>
+      <div class="age" style="left: 0%">0</div>
+      <div class="age" style="left: 23.3%">7</div>
+      <div class="age" style="left: 40%">12</div>
+      <div class="age" style="left: 66.7%">20</div>
+      <div class="age end" style="left: 100%">30</div>
+      <div class="band fz" style="left: 8%; width: 40%">Boys</div>
+      <div class="band fz" style="left: 44%; width: 26%">Lads</div>
+      <div class="band fz-r" style="left: 66%; width: 34%">Young men in their prime</div>
+      <div class="xn" style="left: 0%; width: 40%"><em>Xenophon gives stages but no ages.</em></div>
+      <div class="xn" style="left: 44%; width: 22%">Hands in cloaks, eyes down, silent</div>
+      <div class="xn" style="left: 68%; width: 32%">Three officers each pick 100: the first “Three Hundred” <span class="xref" data-chapter="22">Chapter 22</span></div>
+    </div>
+  </div>
+
+  <aside class="box" data-label="Word watch" style="grid-column: c10 / c12e; grid-row: r9 / r12e">
+    <h3>Not yet “the <i>agōgē</i>”</h3>
+    <p>The word <i>agōgē</i> for the Spartan upbringing is not found before the 200s BCE. Historians still argue over how much of the famous system was really old.</p>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <figure class="fig" style="grid-column: c13 / c19e; grid-row: r1 / r5e; --pos: 45% 50%">
+    <img data-img="c16s2-orthia-plan-1910" alt="Excavation plan of the sanctuary of Artemis Orthia: a rectangular temple at left, altars in front of it, and the curved foundations of a Roman theater, beside the bed of the river Eurotas.">
+    <figcaption><b>Dug up 1906–10.</b> The British School at Athens’ plan of the sanctuary. The curved foundations are the Roman theater.</figcaption>
+  </figure>
+
+  <div class="blk" style="grid-column: c20 / c24e; grid-row: r1 / r5e">
+    <h3 class="subhead">The whips of Artemis Orthia</h3>
+    <p><span class="who x">Xenophon</span> Boys try to steal cheeses from the goddess’s altar while others whip the thieves. His editor suspects a later insertion.</p>
+    <p><span class="who p">Roman times</span> Cicero, probably visiting in 79 BCE, heard that boys were sometimes whipped to death. Plutarch says he saw boys die. In the 200s CE an arena was built so crowds could watch.</p>
+  </div>
+
+  <aside class="box myth" style="grid-column: c13 / c19e; grid-row: r6 / r12e">
+    <p class="claim">Spartans threw weak babies off a cliff.</p>
+    <p class="truth">Only Plutarch, about 100 CE, says sickly newborns went to the Apothetae, “a chasm-like place at the foot of Mount Taÿgetus” (tr. Perrin, 1914). No earlier writer mentions it.</p>
+    <div class="evid">
+      <p><b>The cave</b>In the Keadas cave, probably where criminals were thrown, scientists identified at least 46 people: mostly men aged 18–35, one woman, no babies.</p>
+      <p><b>The wider picture</b>Historian Debby Sneed (2021) argues that killing disabled babies was neither required by law nor typical in ancient Greece.</p>
+      <p><b>The king</b>Agesilaus II was lame, went through the upbringing and became king.</p>
+    </div>
+    <figure class="cave">
+      <img data-img="c16s2-keadas-cave" alt="A narrow vertical cleft in grey limestone, with a fig tree growing from the rock.">
+      <figcaption><b>Keadas cave,</b> 12 km northwest of Sparta: perhaps Plutarch’s Apothetae, but not certainly.</figcaption>
+    </figure>
+  </aside>
+
+  <div class="stack" style="grid-column: c20 / c24e; grid-row: r6 / r12e; justify-content: space-between">
+    <div class="blk">
+      <h3 class="subhead">Mess-mates</h3>
+      <p>Citizens ate in messes (<i>syssitia</i>) of about 15. Members voted on newcomers with balls of bread; a squashed one meant no (Plutarch). A man who could not pay his dues lost his citizenship (Aristotle). A visiting king hated the black broth: first, he was told, bathe in the Eurotas.</p>
+    </div>
+    <aside class="box words">
+      <blockquote>Come and take them.</blockquote>
+      <p class="source">Leonidas to Xerxes · Plutarch, <i>Sayings of Spartans</i>, tr. F. C. Babbitt, 1931</p>
+      <p class="note">First found about 580 years after Thermopylae.</p>
+      <blockquote>Either this or upon this.</blockquote>
+      <p class="source">A mother handing her son his shield · same collection</p>
+      <p class="note"><i>Laconic</i>, “using few words”, comes from Greek <i>lakōnikos</i>, “Spartan”.</p>
+    </aside>
+    <div class="blk">
+      <h3 class="subhead">Red cloaks, long hair</h3>
+      <p>Xenophon says soldiers wore red cloaks and bronze shields, and grown men grew their hair long to look taller and more terrifying. The Λ on shields rests on one comic poet’s line and a later historian. The leather shorts come from the comic book and film <i>300</i>.</p>
+    </div>
+  </div>
+
+</section>
