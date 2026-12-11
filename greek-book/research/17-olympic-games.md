@@ -932,3 +932,264 @@ Not found on Commons this session: Polydamas base (Olympia), Arrhachion statue (
 
 **Tried but blocked/unavailable**: olympics.com and IOC pages (TLS reset), British Museum collection, Met HTML pages (429/Vercel), Oxford CARC (bot check), Perseus (503), Britannica (403), Wenlock Olympian Society, Spektrum, Olympedia definitions (502), web.archive.org.
 
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 11 Dec 2026. Every numbered claim (1.1–3.71 with 1.33a; 123 in all) is tagged in place with a **Verifier** note under it. The numbers table rows, the event table, the coordinates, the six diagram specs, the 18 popular errors, the 20 striking details, the 16 quotations, the 46 image entries and the open questions are tagged or annotated in place too. Key change of source: the website the dossier called "the Ephorate" (arxaiaolympia.gov.gr) is the **Municipality of Ancient Olympia's** site. The official Ministry of Culture texts (O. Vikatou) are on **odysseus.culture.gr** (Olympia, obj_id 2358, and the monument pages). They were opened for every building, together with the Perseus Building Catalog, the TAP leaflet (2019) and Frazer's Pausanias (1898).
+
+**Tally.** Numbered claims: **72 OK, 15 FIXED, 36 HEDGE, 0 CUT** as whole claims. Sub-points cut inside claims: the golden sickle / boy-with-both-parents story (2.35); halter and discus weights (2.21, 2.23); Cicero *Tusc.* 1.111 (3.4, not opened); the judges' purple robes (2.34); the IG II² 2311 per-event prize numbers; "1,300" for Theagenes; Zeuxo and other later women victors; Diodorus on Milo at Sybaris; the Athenaeus anecdotes; the 2004 doping note; the 1928/1932 tower flames.
+- numbers table: 34 OK, 4 FIXED, 17 HEDGE, 2 CUT (57 rows);
+- event table (2.16): 1 row FIXED (two-foal chariot 268 → 264);
+- map rows: 29 OK, plus Lindos (all match Pleiades);
+- diagrams: 2 OK, 3 FIXED, 1 HEDGE;
+- popular errors: 17 OK, 1 HEDGE;
+- striking details: 14 OK, 1 FIXED, 4 HEDGE, 1 CUT;
+- quotations: 15 OK, 1 HEDGE;
+- images: 10 OK, 3 FIXED, 32 HEDGE (mostly the Greek state museum/site permission flag), 1 CUT. Nine open-access alternatives (#47–55) were added;
+- open questions: 9 resolved, 11 partly resolved, 7 still open, 3 cut.
+
+**All tags: 193 OK, 26 FIXED, 92 HEDGE, 4 CUT.**
+
+### Corrections (before → after → source)
+
+1. **"Ephorate" website.** arxaiaolympia.gov.gr = Ephorate → **municipal site**. Its "Roman" date for the tunnel is wrong. Official texts: Ministry of Culture, odysseus.culture.gr.
+2. **Temple of Zeus (1.6).** Stylobate UNVERIFIED → **27.68 × 64.12 m**; columns 10.43 m; begun c. 470, finished before 456; architect Libon (Perseus, after Mallwitz 1972 and Dinsmoor; Ministry).
+3. **Statue of Zeus (numbers table).** 12–13 m from journalism → **"over 12 m"**, made c. 430 BCE (Ministry). Workshop finds 430–420 BCE.
+4. **Heraion (1.9).** Wooden-to-stone column replacement UNVERIFIED → sourced (Ministry). 6 × 16 columns; stylobate 18.75 × 50.01 m (Perseus).
+5. **Pelopion (1.11).** "5th c." = the enclosure; Early Helladic tumulus beneath; Doric porch late 5th c. (Ministry).
+6. **Treasuries (1.12).** "11 or 12" → **12 foundations excavated, 10 named by Pausanias, 5 identified** (Ministry).
+7. **Workshop of Phidias (1.19).** National Geographic → Ministry: 430–420 BCE; 32 × 18 × 14.50 m (Perseus 14.57 × 32.18 m).
+8. **Leonidaion (1.21).** "A native" (Paus.) → inscription: **Leonidas son of Leotas of Naxos**, c. 330 BCE (Ministry).
+9. **Site plan c. 300 BCE (1.29; Diagram 1).** 16 Zanes → **12** (388 + 332 BCE). Vaulted tunnel on plan → **late 3rd c. BCE, ghost it**. Add the Theokoleon and Greek baths. Echo and South Stoas both c. 350.
+10. **Vaulted tunnel (numbers table; error 16).** "Roman (Ephorate)" vs "late 3rd c." → **late 3rd c. BCE, with a Roman porch**; 32 m long (Ministry; TAP).
+11. **Stadium figures (numbers table; Diagram 2).** 192.27 m, width 28.50 m, 45,000 → **"about 192 m" (600 Olympic feet)**; width 28.50–34 m; **40,000–45,000** (Ministry 192.27 and 45,000; Perseus 191.78 and 40,000; Lee 192.28; TAP 28.50).
+12. **Two-foal chariot (2.16 table; Diagram 4).** Ol. 128 / 268 BCE → **Ol. 129 / 264 BCE** (Eusebius). Belistiche was the first winner (Paus. 5.8.11).
+13. **Hdt. 5.22 (2.12).** "Alexander won" (implied) → **"his lot came out with that of the first"**: do not say he won. Source: Macaulay, in Gutenberg #2456, not #2707.
+14. **Three falls (2.24).** UNVERIFIED → Aeschylus *Eumenides* 589 (Smyth); FHW "triakter".
+15. **Judges (2.34; numbers table).** "25th Olympiad" note → Frazer prints "twenty-fifth" but his note discusses emending the "fiftieth". Spiro's Teubner text reads **95th (400 BCE)**, tenth judge Ol. 97 (392). FHW: nine in 480. Print "by the 300s BCE there were ten judges".
+16. **Water (2.45).** Lucian (unopened) → Ministry: water was short before the Nymphaeum of AD 160.
+17. **Phayllos (3.7).** Jump epigram unsourced → **Suda phi 144** (late). Paus. 10.9.2: two Pythian pentathlon wins and one foot-race win, **no Olympic win**.
+18. **Nero (3.10; striking detail 9).** "Paus. 10.36.9: the Eleans erased Nero's Olympiad" → Pausanias (on a statue of Xenodamus) says **the 211th Olympiad "is the only Olympiad which is omitted in the Elean register"**. He does not name Nero there.
+19. **Much Wenlock (3.61).** UNVERIFIED → **first held 22 Oct 1850** (Olympedia).
+20. **Translators' death years (quotations).** H. L. Jones 1932 → **1954** (Rutgers DBCS); H. E. Butler 1938 → **1951**. A. T. Murray possibly 1940, not 1945. All three still PD under life+70.
+21. **Image #25.** CC BY 2.5 photo → **Met's own CC0 image** of 06.1021.51 (objectID 247223).
+22. **Image #44.** "Opening day" file dated 5 April → **opening day 6 April 1896** (Olympedia).
+23. **Image #38.** "Prizren, Serbia" → Prizren is in Kosovo and the find-spot is queried: write "said to be from Prizren".
+
+### Cuts
+
+- Akmatidas' halter weight (4.629 kg) and the "without dust" story (Commons caption only; Harris 1972 not seen); Asklepiades' discus weight (replica caption).
+- The judges' purple robes; the golden sickle and the boy with both parents alive cutting the olive (no ancient source opened).
+- Per-event figures from IG II² 2311 (AIO HTTP 500; UCL PDF blocked). Keep only "dozens of amphoras of oil, up to about 100" (Kyle; Harvard label: 60 for a boxer).
+- "1,300" victories for Theagenes (Pausanias and Kyle give 1,400).
+- Zeuxo and other later women victors; Diodorus on Milo leading Croton's army; Athenaeus' eating stories.
+- Cicero *Tusc.* 1.111 (Perseus not reachable).
+- The 2004 doping note; the 1928/1932 tower flames (snippets only).
+- Image #28's weight caption.
+
+### Residual risks the writers must hedge
+
+**Spread 1 (Olympia):**
+- Stadium length: print "about 192 m". Published figures run 191.78–192.28 m.
+- Stadium capacity: print "40,000–45,000", a modern estimate.
+- Statue of Zeus: "over 12 m" is an estimate.
+- Hippodrome: the Ministry still says its location is unknown. The Mainz 2008 release contradicts itself (1,200 m vs 200 m), and the 780 × 320 m figures come from a medieval text, not Pausanias.
+- Tunnel date: late 3rd c. BCE (Ministry, TAP) against the municipal site's "Roman".
+- End of the Games: write "probably early 400s CE; 393 has no good evidence". The Ministry/TAP still give 426, and World Athletics repeats 393.
+- Phidias "cup": the Ministry calls it an oinochoe. Say "a little jug or cup".
+
+**Spread 2 (The Games):**
+- 776 and the dates for adding events are traditional, reconstructed c. 400 BCE (Christesen).
+- The judges have a textual problem (25th / 95th Olympiad).
+- The five-day programme is Swaddling's 1980 reconstruction: credit it.
+- Dolichos 720 rests on Eusebius.
+- Alexander I did not clearly win.
+- Panathenaic amphora capacity, about 39 L, comes from search summaries of the Met and Harvard labels.
+
+**Spread 3 (Cheats, champions, women):**
+- Chionis: 22 ft (Eusebius) vs 52 ft. Do not print 52 as fact.
+- Astylos: Pausanias puts his Syracusan victories in two Olympiads; Kyle says 480 only.
+- Milo: some victory dates rest on Eusebius only.
+- Cynisca: 396 and 392 BCE via Kyle; the ancient basis was not opened.
+- Phelps: "13th individual title, 2016" comes from journalism (IOC unreachable).
+- 1896 counts: Olympedia gives 176 athletes and 13 countries; the IOC gives 241 and 14. Give a range or cite one source.
+- The Delphi ring stone: "made for the 1936 Games".
+- 2004 crowd: 10,000–18,000 reported.
+
+**Site-plan diagram:**
+- Base on the Ministry/TAP plan. Not cross-checked against a DAI plan (DAI project page 404).
+- Ash-altar position from Paus. 5.13.8 only (no remains): draw it dashed.
+- Hippodrome hatched, with no dimensions.
+- 12 Zanes, not 16.
+- Palaestra: Perseus dates it c. 400–300, the Ministry 3rd c. Ghost it with a "3rd c. BCE" label.
+- The Bouleuterion's stoa is after 374 BCE (OK for 300 BCE).
+
+**Images:**
+- 26 entries show objects or sites in Greek state museums or sites. Law 3028/2002 permission or fees probably apply to commercial use; this was not verified in a legal text, so the publisher must check.
+- Italian state museum objects (#24, 29, 37, 46) may need checks under Italian rules; Vatican terms (#39).
+- Low resolution: #40 (675 × 506 px) and #41 (789 × 556 px) are too small; #24 (914 × 782 px) is marginal.
+- #8's public-domain claim and #42's Polish PD rationale are unverified.
+
+**Unreachable sources:**
+- IOC / olympics.com;
+- Met HTML pages (HTTP 429; the API was used instead);
+- AIO IG II² 2311 (HTTP 500);
+- UCL Johnston PDF;
+- the OpenLearn torch page;
+- the DAI Olympia project page (404);
+- Cicero on Perseus;
+- the Olympedia Phelps page;
+- British Museum collection pages;
+- Barney 1992 (not opened);
+- the Xenophon *Agesilaus* page (Perseus).
+
+Nothing in these was marked [OK] on the dossier's word alone.
+
+### Consistency with printed spreads and other dossiers
+
+- Printed Ch. 10: "Alpheus"; temple of Zeus "built about 470–456 BCE", six columns over each porch. **Consistent** with the corrected dossier (Ministry: begun c. 470, finished before 456). Keep the printed form.
+- Printed Ch. 6 and timeline: offerings at Olympia from the 10th c.; "776 BCE, a traditional date". **Consistent.**
+- Ch. 16 dossier spells **Cynisca**: keep it (the dossier's Greek form "Kyniska" belongs only in image file titles).
+- Ch. 9/12: Pleiades 570531 for Olympia matches.
+- No Ch. 21 dossier exists yet. The Pheidippides cross-reference is untested.
+- **No conflicts found with printed spreads.**
+
+### Verified coordinates (Pleiades JSON `reprPoint`, re-opened 11 Dec 2026; rounded to 2 decimals)
+
+| Place | Pleiades ID | Pleiades title | Lat | Lon |
+|---|---|---|---|---|
+| Olympia | 570531 | Olympia | 37.64 | 21.63 |
+| Temple of Zeus | 316294900 | Temple of Zeus at Olympia | 37.64 | 21.63 |
+| Elis (city) | 570220 | Elis (city) | 37.89 | 21.37 |
+| Elis (region) | 570221 | Elis (region) | 37.75 | 21.69 |
+| Lepreon | 570423 | Lepreon | 37.44 | 21.72 |
+| Delphi | 540726 | Delphi | 38.48 | 22.50 |
+| Isthmus | 570317 | Isthmos | 37.94 | 22.99 |
+| Temple of Poseidon, Isthmia | 107524051 | Temple of Poseidon at Isthmia | 37.92 | 22.99 |
+| Nemea | 570504 | Nemea | 37.81 | 22.71 |
+| Athens | 579885 | Athenae | 37.97 | 23.72 |
+| Sparta | 570685 | Sparta | 37.08 | 22.42 |
+| Croton | 452317 | Croto(n) | 39.08 | 17.13 |
+| Rhodes (city) | 590030 | Rhodos (settlement) | 36.44 | 28.23 |
+| Ialysos | 589815 | Ialysos | 36.40 | 28.14 |
+| Lindos | 589913 | Lindos | 36.09 | 28.09 |
+| Thasos | 501634 | Thasos (settlement) | 40.78 | 24.72 |
+| Skotoussa | 541107 | Skotoussa (Thessaly) | 39.38 | 22.54 |
+| Phigaleia | 570598 | Phigaleia | 37.40 | 21.84 |
+| Megara | 570468 | Megara | 37.99 | 23.34 |
+| Smyrna (Old Smyrna) | 550771 | Naulochon/Smyrna/Palaia Smyrna | 38.46 | 27.17 |
+| Syracuse | 462503 | Syracusae/Syrakousai | 37.07 | 15.28 |
+| Camarina | 462126 | Camarina | 36.87 | 14.45 |
+| Thurii | 452457 | Sybaris/Thurii/Copia | 39.72 | 16.49 |
+| Mantinea | 570459 | Mantineia/Antigoneia | 37.62 | 22.39 |
+| Heraia | 570287 | Heraia | 37.61 | 21.86 |
+| Sicyon | 570668 | Sicyon/Demetrias | 37.98 | 22.71 |
+| Krannon | 540886 | Krannon/Ephyra | 39.50 | 22.30 |
+| Halicarnassus | 599636 | Halicarnassus/Halikarnassos | 37.04 | 27.42 |
+| Cyzicus | 511218 | Cyzicus | 40.39 | 27.88 |
+| Thebes | 541138 | Thebai/Thebae | 38.32 | 23.32 |
+
+Note: 452457 is one Pleiades place for Sybaris and Thurii (Thurii was founded near Sybaris in 444/3 BCE). Label it "Thurii".
+
+### Safe for the site plan: Olympia as it was about 300 BCE
+
+Sources: Ministry of Culture (odysseus.culture.gr, texts by O. Vikatou); Perseus Building Catalog; TAP leaflet 2019; Pausanias 5.10–6.21 (Frazer).
+
+| Building | Date | Size (excavated) | Position | On a 300 BCE plan? |
+|---|---|---|---|---|
+| Altis (sacred grove) boundary | wall dates not checked: draw simply | — | encloses the sanctuary | yes |
+| Temple of Zeus | c. 470–before 456 BCE | stylobate 27.68 × 64.12 m; 6 × 13 columns, 10.43 m high | centre-south of the Altis | yes |
+| Statue of Zeus (inside) | c. 430 BCE | "over 12 m" (estimate) | west end of the cella | yes (label) |
+| Heraion | c. 600 BCE | stylobate 18.75 × 50.01 m; 6 × 16 columns | NW, at the foot of Kronos hill | yes |
+| Pelopion | enclosure 5th c.; porch late 5th c. | five-sided enclosure | between the Heraion and the temple of Zeus | yes |
+| Great ash altar of Zeus | no remains | Pausanias: 22 ft high, base 125 ft round | "in front of" the Pelopion and Heraion (5.13.8) | yes, dashed |
+| Treasury terrace | 7th–mid-5th c. BCE | 12 foundations | north, on a terrace under Kronos hill | yes |
+| Metroon | early 4th c. BCE | 10.62 × 20.67 m; 6 × 11 columns | below the treasury terrace | yes |
+| Prytaneion | late 6th / early 5th c. BCE | c. 32.80 m square | NW corner of the Altis | yes |
+| Philippeion | 338–after 336 BCE | diameter 15.24 m; 18 Ionic columns | west of the Heraion, near the Prytaneion | yes |
+| Nike of Paionios | c. 420 BCE | statue on a tall triangular pillar | east of the temple of Zeus | yes |
+| Zanes | 388 and 332 BCE | **12 bases** (16 today) | along the foot of the treasury terrace, to the stadium entrance | yes, 12 |
+| Echo Stoa | c. 350 BCE | 98 m long | east side of the Altis | yes |
+| Stadium (Stadium III) | 5th c. BCE | track 212.54 m long, 28.5–34 m wide; course about 192 m | east of the Altis | yes |
+| Stadium entrance | plain passage; vaulted tunnel late 3rd c. BCE | tunnel 32 m | NE corner of the Altis | plain opening only |
+| Judges' stand / Demeter Chamyne altar | Classical | — | south bank / north bank of the stadium | yes |
+| Bouleuterion | north wing early 6th c., south wing early 5th c.; stoa after 374 | two apsidal halls | south of the Altis | yes |
+| South Stoa | c. 360–350 BCE | 80 × 13.5 m | south edge | yes |
+| Leonidaion | c. 330 BCE | 74.82 × 81.08 m | SW, outside the Altis | yes |
+| Workshop of Phidias | 430–420 BCE | 32 × 18 m, 14.50 m high | west, opposite the temple | yes |
+| Theokoleon | mid-5th c. BCE | — | west, beside the workshop | yes |
+| Greek baths and pool | 5th c. BCE | — | west, by the Kladeos | yes |
+| South-east building | 5th c.; colonnade early 4th c. | — | SE of the Altis | yes (optional) |
+| Hippodrome | existed; site unlocated | none safe | south-east, towards the Alpheios | hatched, "location uncertain" |
+| Palaestra | 3rd c. BCE (Perseus: c. 400–300) | — | NW, outside the Altis | ghost, "3rd c." |
+| Gymnasium | 2nd c. BCE | — | NW, beyond the palaestra | ghost |
+| Ptolemaic monument | mid-3rd c. BCE | — | in front of the Echo Stoa | ghost |
+| Nymphaeum of Herodes Atticus | AD 160 | — | below the treasury terrace | ghost |
+| House of Nero | AD 65–67 | — | SE of the Altis | ghost |
+
+Landscape: Kronos hill to the north; the Kladeos to the west; the Alpheios to the south; the stadium to the east. The ash altar and the hippodrome are drawn from Pausanias only.
+
+### The crown games cycle (periodos), verified
+
+Sources: Paus. 10.7.4–5 (Pythian games in year 3 of the Olympiad); FHW (Isthmian games biennial, in spring; Nemean games biennial); Thuc. 8.9–10 (Isthmian games in spring 412, the year of Ol. 92); Kyle 2004 ("at least one festival each year").
+
+| Year BCE | Games | Season |
+|---|---|---|
+| 476 | Isthmian; **Olympic** (Ol. 76, year 1) | spring; mid-summer |
+| 475 | Nemean | summer |
+| 474 | Isthmian; **Pythian** (Ol. year 3) | spring; late summer |
+| 473 | Nemean | summer |
+| 472 | Isthmian; **Olympic** (Ol. 77) | spring; mid-summer |
+
+Hedge: the season of the Nemean Games is less certain than the others; say "every two years". Traditional founding dates: Olympic 776; Pythian (crown games) 582; Isthmian c. 582 (581); Nemean 573.
+
+### Safe-to-print summary (final wording; BCE/CE, American spelling)
+
+1. Olympia was a sanctuary of Zeus, not a city, where the Kladeos stream meets the Alpheus River in the western Peloponnese.
+2. Offerings were left at Olympia from the 900s BCE.
+3. The Altis was the sanctuary's sacred grove; Pausanias explains the name as a form of the word for "grove."
+4. Greeks dated the first Olympics to 776 BCE, but this traditional date was worked out about 400 BCE from a victor list that even Plutarch doubted.
+5. For its first decades, traditionally, the only event was the stadion, a single sprint the length of the stadium.
+6. The stadium course at Olympia is about 192 meters, said to be 600 feet long; stone starting sills with toe grooves survive at both ends.
+7. The stadium had no stone seats: 40,000–45,000 spectators (a modern estimate) sat or stood on earth banks.
+8. The temple of Hera, built about 600 BCE, is one of the oldest Doric temples; its wooden columns were replaced one by one in stone, and Pausanias still saw an oak column there.
+9. The temple of Zeus was built about 470–456 BCE; its platform measures about 28 by 64 meters, with six columns at each end and 13 along each side, each over 10 meters tall.
+10. Phidias' gold-and-ivory Zeus, made about 430 BCE, was over 12 meters tall; Strabo said that if Zeus stood up he would "unroof the temple."
+11. Archaeologists found Phidias' workshop opposite the temple, with clay molds for the statue's robe and a little vessel scratched "I belong to Phidias."
+12. Zeus' great altar was a mound of ash from burnt sacrifices, about 7 meters (22 feet) high; nothing of it survives.
+13. A row of treasuries, small temple-like buildings put up by Greek cities, stood under Kronos hill; 12 foundations have been found.
+14. Philip II of Macedon began the round Philippeion after his victory in 338 BCE.
+15. In Pausanias' list of events added over time (all dates traditional): diaulos (two lengths) 724; long race 720; pentathlon and wrestling 708; boxing 688; four-horse chariot 680; pankration and horse race 648; boys' events 632; race in armor 520.
+16. The pentathlon was discus, javelin, long jump (with hand-held weights), stadion and wrestling; how its winner was decided is still debated.
+17. A wrestler won by throwing his opponent three times.
+18. Only free Greek men and boys could compete; Herodotus tells how Alexander I of Macedon had to prove he was Greek.
+19. Athletes competed naked and oiled, and scraped off oil and dust with a curved strigil.
+20. By the 300s BCE ten judges, the Hellanodikai ("judges of the Greeks"), ran the Games.
+21. The Games lasted five days by Pindar's time; the day-by-day program in books is a modern reconstruction.
+22. The prize at Olympia was a crown of wild olive cut from a sacred tree behind the temple of Zeus.
+23. At home winners could get cash, free meals for life and statues; Solon set an Athenian Olympic victor's reward at 500 drachmas.
+24. At the Panathenaic Games in Athens prizes were painted jars of olive oil, dozens of them for a winner, inscribed "one of the prizes from Athens."
+25. A sacred truce protected people traveling to and from the Games; it did not stop wars, and Sparta was fined and banned in 420 BCE.
+26. False starts were punished with a beating with rods (Herodotus).
+27. Cheats paid fines that bought bronze statues of Zeus, the Zanes; by 300 BCE twelve stood by the stadium entrance.
+28. In the chariot races the owner, not the driver, was the winner.
+29. In the 390s BCE the Spartan princess Cynisca became the first woman to win at Olympia, as owner of a chariot team; her inscription says she was "the only woman in all Greece who won this crown."
+30. Married women were barred from watching, on pain of death, but Pausanias says only one woman, Kallipateira, was ever caught, and she was let go.
+31. Unmarried girls ran their own races for Hera, the Heraia, on a track about one-sixth shorter than the men's.
+32. The priestess of Demeter Chamyne watched the Games from an altar beside the track.
+33. Milo of Croton won six Olympic wrestling crowns; the story that he carried a calf every day until it was a bull comes from much later writers.
+34. Leonidas of Rhodes won three running events at four Olympics in a row (164–152 BCE), a record of 12 titles that stood for more than 2,100 years.
+35. Theagenes of Thasos was said to have won about 1,400 crowns; after his death his statue was tried for murder and thrown into the sea.
+36. In 564 BCE the pankratiast Arrhachion was crowned after he died in the match.
+37. Emperor Nero raced a ten-horse chariot at Olympia in 67 CE, fell, did not finish, and was crowned anyway; Pausanias says the Eleans left that Olympiad out of their records.
+38. The other crown games were the Pythian Games at Delphi (laurel), the Isthmian Games near Corinth (pine or celery) and the Nemean Games (celery); together with Olympia they made a circuit with at least one festival every year.
+39. The ancient Games probably ended in the early 400s CE; the often-quoted date of 393 has no good evidence.
+40. Earthquakes in the 500s CE and floods buried Olympia; French scholars dug there in 1829, and German excavations began in 1875.
+41. Much Wenlock in England held "Olympian Games" from 1850; Pierre de Coubertin visited in 1890.
+42. The first modern Olympics opened in Athens on April 6, 1896, in the restored Panathenaic Stadium; the American James Connolly was the first champion (triple jump) and Spyridon Louis won the first marathon.
+43. Women first competed in the modern Olympics in 1900.
+44. Coubertin designed the five rings in 1913; the Olympic flag first flew at the Games in 1920.
+45. The torch relay from Olympia was invented for the Nazi-hosted Berlin Olympics of 1936, organized by Carl Diem; the first torches were made by the arms company Krupp.
+46. In 2004 the shot put was held in the ancient stadium at Olympia, with thousands of spectators sitting on the grass.
