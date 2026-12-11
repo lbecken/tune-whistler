@@ -18,6 +18,213 @@
       1933
     ]
   },
+  "c01-land-olympus-mytikas": {
+    "file": "assets/img/c01-land-olympus-mytikas.jpg",
+    "title": "Mytikas, the summit of Mount Olympus, seen from Skala",
+    "author": "Olympus_Mytikas_from_Skala_Explained.jpg: Melkov derivative work: Hike395",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Olympus_Mytikas_from_Skala.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Olympus_Mytikas_from_Skala.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Olympus Mytikas from Skala.jpg",
+    "credit": "This file was derived from: Olympus Mytikas from Skala Explained.jpg:",
+    "sourceSize": [
+      3072,
+      2304
+    ]
+  },
+  "c02-art-bull-leaping-fresco": {
+    "file": "assets/img/c02-art-bull-leaping-fresco.jpg",
+    "title": "The Bull-Leaping Fresco from Knossos, c. 1450–1400 BCE, Heraklion Archaeological Museum",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bull_leaping_minoan_fresco_archmus_Heraklion.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bull_leaping_minoan_fresco_archmus_Heraklion.jpg/3840px-Bull_leaping_minoan_fresco_archmus_Heraklion.jpg",
+    "width": 2600,
+    "height": 1454,
+    "note": "",
+    "ref": "File:Bull leaping minoan fresco archmus Heraklion.jpg",
+    "credit": "Own work",
+    "assessment": "FP",
+    "crop": [
+      0.057,
+      0.094,
+      0.886,
+      0.808
+    ],
+    "sourceSize": [
+      4305,
+      2640
+    ]
+  },
+  "c02-art-gold-double-axe": {
+    "file": "assets/img/c02-art-gold-double-axe.jpg",
+    "title": "Votive gold double axe, Arkalochori Cave, 1700–1450 BCE, Heraklion Archaeological Museum",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Votive_double_axes,_gold,_Arkilochori_Cave_(Crete),_1700-1450_BC,_AMH,_145146.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Votive_double_axes%2C_gold%2C_Arkilochori_Cave_%28Crete%29%2C_1700-1450_BC%2C_AMH%2C_145146.jpg/3840px-Votive_double_axes%2C_gold%2C_Arkilochori_Cave_%28Crete%29%2C_1700-1450_BC%2C_AMH%2C_145146.jpg",
+    "width": 1344,
+    "height": 1536,
+    "note": "",
+    "ref": "File:Votive double axes, gold, Arkilochori Cave (Crete), 1700-1450 BC, AMH, 145146.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.26,
+      0.29,
+      0.35,
+      0.6
+    ],
+    "sourceSize": [
+      4941,
+      3294
+    ]
+  },
+  "c02-art-saffron-blue-boy": {
+    "file": "assets/img/c02-art-saffron-blue-boy.jpg",
+    "title": "The Saffron Gatherer as restored by Émile Gilliéron père (the 'Blue Boy'), Heraklion Archaeological Museum",
+    "author": "Zde (photograph); Émile Gilliéron pere (fresco reconstruction)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Boy_collect_saffron,_Minoan_fresco_from_Knossos,_AMH,_145375.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Blue_Boy_collect_saffron%2C_Minoan_fresco_from_Knossos%2C_AMH%2C_145375.jpg/3840px-Blue_Boy_collect_saffron%2C_Minoan_fresco_from_Knossos%2C_AMH%2C_145375.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Blue Boy collect saffron, Minoan fresco from Knossos, AMH, 145375.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4761,
+      3174
+    ]
+  },
+  "c02-art-saffron-blue-monkey": {
+    "file": "assets/img/c02-art-saffron-blue-monkey.jpg",
+    "title": "The Saffron Gatherer restored as a blue monkey, Knossos, Heraklion Archaeological Museum",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Monkeys_collect_saffron,_Minoan_fresco,_1600_-_1450_BC,_145376.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Blue_Monkeys_collect_saffron%2C_Minoan_fresco%2C_1600_-_1450_BC%2C_145376.jpg/3840px-Blue_Monkeys_collect_saffron%2C_Minoan_fresco%2C_1600_-_1450_BC%2C_145376.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Blue Monkeys collect saffron, Minoan fresco, 1600 - 1450 BC, 145376.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5032,
+      3355
+    ]
+  },
+  "c02-art-theseus-minotaur-amphora": {
+    "file": "assets/img/c02-art-theseus-minotaur-amphora.jpg",
+    "title": "Theseus and the Minotaur, Attic black-figure amphora signed by Taleides, c. 540–530 BCE",
+    "author": "Signed by Taleides",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/254578",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP116930.jpg",
+    "width": 1950,
+    "height": 2600,
+    "note": "",
+    "ref": "254578",
+    "credit": "The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1947 (47.11.5)"
+  },
+  "c02-pal-gournia-street": {
+    "file": "assets/img/c02-pal-gournia-street.jpg",
+    "title": "A paved street in the Minoan town of Gournia, eastern Crete",
+    "author": "Shadowgate from Novara, ITALY",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gournia_Minoan_Town_(34035215922).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gournia_Minoan_Town_%2834035215922%29.jpg/3840px-Gournia_Minoan_Town_%2834035215922%29.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Gournia Minoan Town (34035215922).jpg",
+    "credit": "Gournia Minoan Town",
+    "sourceSize": [
+      4272,
+      2848
+    ]
+  },
+  "c02-pal-knossos-north-entrance": {
+    "file": "assets/img/c02-pal-knossos-north-entrance.jpg",
+    "title": "North Entrance bastion of the palace at Knossos, as reconstructed by Arthur Evans",
+    "author": "Cayambe",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Knossos,_Sept._2019e.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Knossos%2C_Sept._2019e.jpg/3840px-Knossos%2C_Sept._2019e.jpg",
+    "width": 2600,
+    "height": 1613,
+    "note": "",
+    "ref": "File:Knossos, Sept. 2019e.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      5975,
+      3707
+    ]
+  },
+  "c02-pal-linear-a-tablet": {
+    "file": "assets/img/c02-pal-linear-a-tablet.jpg",
+    "title": "Linear A clay tablet from Hagia Triada, Heraklion Archaeological Museum",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Minoan_Linear_A,_Crete,_AMH,_145099.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Minoan_Linear_A%2C_Crete%2C_AMH%2C_145099.jpg/1920px-Minoan_Linear_A%2C_Crete%2C_AMH%2C_145099.jpg",
+    "width": 1733,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Minoan Linear A, Crete, AMH, 145099.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3456,
+      5184
+    ]
+  },
+  "c02-pal-phaistos-disc": {
+    "file": "assets/img/c02-pal-phaistos-disc.jpg",
+    "title": "The Phaistos Disc, side A, c. 1700–1650 BCE, Heraklion Archaeological Museum",
+    "author": "C messier",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%CE%94%CE%AF%CF%83%CE%BA%CE%BF%CF%82_%CF%84%CE%B7%CF%82_%CE%A6%CE%B1%CE%B9%CF%83%CF%84%CE%BF%CF%8D_%CF%80%CE%BB%CE%B5%CF%85%CF%81%CE%AC_%CE%91_6380.JPG",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%CE%94%CE%AF%CF%83%CE%BA%CE%BF%CF%82_%CF%84%CE%B7%CF%82_%CE%A6%CE%B1%CE%B9%CF%83%CF%84%CE%BF%CF%8D_%CF%80%CE%BB%CE%B5%CF%85%CF%81%CE%AC_%CE%91_6380.JPG/3840px-%CE%94%CE%AF%CF%83%CE%BA%CE%BF%CF%82_%CF%84%CE%B7%CF%82_%CE%A6%CE%B1%CE%B9%CF%83%CF%84%CE%BF%CF%8D_%CF%80%CE%BB%CE%B5%CF%85%CF%81%CE%AC_%CE%91_6380.JPG",
+    "width": 2600,
+    "height": 2379,
+    "note": "",
+    "ref": "File:Δίσκος της Φαιστού πλευρά Α 6380.JPG",
+    "credit": "Own work",
+    "assessment": "QI",
+    "crop": [
+      0.15,
+      0.09,
+      0.7,
+      0.86
+    ],
+    "sourceSize": [
+      4557,
+      3394
+    ]
+  },
   "c03-atreus-dome": {
     "file": "assets/img/c03-atreus-dome.jpg",
     "title": "The corbelled vault of the Treasury of Atreus, Mycenae, seen from below",
@@ -1025,6 +1232,31 @@
     "ref": "255154",
     "credit": "The Metropolitan Museum of Art, Purchase, Joseph Pulitzer Bequest, 1963 (63.11.6)",
     "assessment": "highlight"
+  },
+  "p1-opener-mycenae-citadel": {
+    "file": "assets/img/p1-opener-mycenae-citadel.jpg",
+    "title": "The citadel of Mycenae on its hill, seen from the Treasury of Atreus, March 2019",
+    "author": "George E. Koronaios",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_the_citadel_of_Mycenae_from_the_Tomb_of_Agamemnon_on_26_March_2019.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_the_citadel_of_Mycenae_from_the_Tomb_of_Agamemnon_on_26_March_2019.jpg/3840px-View_of_the_citadel_of_Mycenae_from_the_Tomb_of_Agamemnon_on_26_March_2019.jpg",
+    "width": 2458,
+    "height": 2556,
+    "note": "",
+    "ref": "File:View of the citadel of Mycenae from the Tomb of Agamemnon on 26 March 2019.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.06,
+      0,
+      0.64,
+      1
+    ],
+    "sourceSize": [
+      5991,
+      3987
+    ]
   },
   "parthenon-west": {
     "file": "assets/img/parthenon-west.jpg",

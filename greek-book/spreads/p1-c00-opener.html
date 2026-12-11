@@ -1,0 +1,54 @@
+<section class="spread opener p1-opener" data-part="1" data-title="The Age of Heroes" data-from="-3200" data-to="-1100" data-furniture="none">
+
+  <style>
+    /* a shorter fade than .fade-left, so the citadel on its hill stays bright */
+    .p1-opener .hero.p1-fade::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(to right, var(--black-glaze) 0%, rgba(27,23,20,.7) 7%, rgba(27,23,20,0) 22%); }
+    .p1-opener .part-num { font-size: 240pt; }
+    .p1-opener .part-title { font-size: 58pt; white-space: nowrap; }
+    .p1-opener .col { display: flex; flex-direction: column; gap: 4.5mm; }
+    .p1-opener .col .part-label { margin-bottom: -1.5mm; }
+    .p1-opener .col .strip { margin-top: auto; }
+    .p1-opener .in-part { display: grid; grid-template-columns: 6mm 52mm 1fr; column-gap: 3mm; row-gap: 3mm;
+      padding-top: 3.2mm; border-top: .35mm solid rgba(245,239,226,.55); align-items: baseline; }
+    .p1-opener .in-part h4 { grid-column: 1 / -1; font: 700 7pt/1.3 var(--f-sans); letter-spacing: .18em;
+      text-transform: uppercase; color: var(--paper); margin-bottom: .6mm; }
+    .p1-opener .in-part .n { font: 600 italic 13pt/1 var(--f-display); color: var(--accent-light, #E3C27A); }
+    .p1-opener .in-part .t { font: 600 10.5pt/1.2 var(--f-display); color: var(--paper); }
+    .p1-opener .in-part .d { font: 400 7.8pt/10.4pt var(--f-sans); color: rgba(245,239,226,.86); }
+  </style>
+
+  <!-- the citadel photograph fills the right page and runs a little past the spine -->
+  <figure class="hero p1-fade z-back" style="grid-column: c11 / bleed-r; grid-row: bleed-t / bleed-b; --pos: 50% 50%">
+    <img data-img="p1-opener-mycenae-citadel" alt="The ruined walls of the citadel of Mycenae on a low green hill, with a tall bare mountain rising behind it">
+    <figcaption><b>The citadel of Mycenae</b> on its hill, seen from the Treasury of Atreus, a great stone tomb nearby. Most of the walls visible today were built c. 1350–1200 BCE.</figcaption>
+  </figure>
+
+  <div class="col" style="grid-column: c1 / c10e; grid-row: r1 / r12e">
+    <div class="part-label">Part</div>
+    <div class="part-num">I</div>
+    <h1 class="part-title">The Age of Heroes</h1>
+    <div class="part-dates">c. 3200 – 1100 BCE</div>
+
+  <div class="scene" style="max-width: 142mm">
+    <p>Mycenae, around 1200 BCE. You pass under a gate where two stone lions stand guard, in walls of boulders so huge that later Greeks said the giant Cyclopes built them. Behind the walls, craftsmen work in the palace’s workshops; scribes press records into damp clay. A dark passage of steps leads down to hidden water, so the citadel can hold out if enemies come. Far to the west, at Pylos, scribes list rowers for ships, share out bronze to smiths and send gold cups to the gods. Within a few years both palaces will burn, and the fire will bake their clay records hard enough to survive for us to read.</p>
+  </div>
+
+  <div class="in-part">
+    <h4>In this part</h4>
+    <span class="n">1</span><span class="t">A Land Made of Sea</span><span class="d">Four-fifths mountain, with thousands of islands: a land the mountains divided and the sea connected.</span>
+    <span class="n">2</span><span class="t">The Minoans: Palaces of the Bull</span><span class="d">Who were the Minoans, and what did their palaces have to do with a bull?</span>
+    <span class="n">3</span><span class="t">The Mycenaeans: Lords of Gold</span><span class="d">Walls of giant stones, gold masks in the graves, and clay tablets that turned out to be written in Greek.</span>
+    <span class="n">4</span><span class="t">Troy: The War Behind the Song</span><span class="d">Was there a real war behind the song, and how could anyone find out?</span>
+    <span class="n">5</span><span class="t">The Great Collapse</span><span class="d">Around 1200 BCE the palaces burned. None was ever rebuilt, and writing vanished from Greece for centuries.</span>
+  </div>
+
+  <div class="strip" style="--n: 3">
+    <h4>Meanwhile, elsewhere in the world</h4>
+    <div><time>1792–1750 BCE</time><b>Babylon</b>Hammurabi rules Babylon.</div>
+    <div><time>1336–1327 BCE</time><b>Egypt</b>Tutankhamun is pharaoh.</div>
+    <div><time>1274 BCE</time><b>Egypt and Hatti</b>Ramesses II fights the Hittites at the battle of Qadesh.</div>
+  </div>
+  </div>
+
+</section>
