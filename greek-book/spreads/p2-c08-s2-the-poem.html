@@ -1,0 +1,285 @@
+<section class="spread c08s2" data-part="2" data-chapter="8" data-title="The Odyssey" data-from="-800" data-to="-600" data-dates="The Odyssey takes shape, c. 800–600 BCE">
+
+  <style>
+    /* scoped to this spread */
+    /* --- the shape-of-the-story diagram --- */
+    .c08s2 .diagram { display: flex; flex-direction: column; gap: 2.2mm; margin: 0; }
+    .c08s2 .diagram .lead { display: flex; align-items: baseline; gap: 4mm; }
+    .c08s2 .diagram .lead .subhead { margin: 0; white-space: nowrap; }
+    .c08s2 .diagram .lead p { font: 400 8pt/10.5pt var(--f-sans); color: var(--ink-soft); }
+    .c08s2 .diagram figcaption { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); border-top: .25mm solid var(--rule); padding-top: 1.8mm; }
+    .c08s2 .diagram figcaption b { color: var(--ink); }
+    .c08s2 svg { display: block; overflow: visible; }
+    .c08s2 svg text { font-family: var(--f-sans); fill: var(--ink); }
+    .c08s2 svg .trk { font-size: 2.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; fill: var(--accent); }
+    .c08s2 svg .sm { font-size: 2.5px; fill: var(--ink-soft); }
+    .c08s2 svg .r { text-anchor: end; }
+    .c08s2 svg .sc, .c08s2 svg .tk { stroke: var(--ink-soft); stroke-width: .25; }
+    .c08s2 svg .br { fill: none; stroke: var(--ink); stroke-width: .3; }
+    .c08s2 svg .ph { font-size: 2.82px; font-weight: 700; }
+    .c08s2 svg .pl { font-size: 2.6px; fill: var(--ink-soft); }
+    .c08s2 svg .bn { font-size: 2.65px; font-weight: 700; text-anchor: middle; }
+    .c08s2 svg .in { font-size: 2.6px; font-weight: 600; text-anchor: middle; fill: var(--ink-soft); }
+    .c08s2 svg .in.w { fill: #fff; }
+    .c08s2 svg .in.a { fill: var(--accent); }
+    .c08s2 svg .yl { font-size: 2.5px; fill: var(--ink-soft); text-anchor: middle; }
+    .c08s2 svg .yl.s { text-anchor: start; }
+    .c08s2 svg .brk { stroke: var(--paper); stroke-width: 1.6; }
+    .c08s2 svg .ld { stroke: var(--ink); stroke-width: .25; }
+    .c08s2 svg .cn { font-size: 2.6px; font-weight: 700; fill: var(--paper); text-anchor: middle; }
+    .c08s2 svg .ch { font-size: 2.82px; font-weight: 700; }
+    .c08s2 svg .cl { font-size: 2.65px; fill: var(--ink-soft); }
+
+    /* --- the scansion strip --- */
+    .c08s2 .scan { border-top: .25mm solid var(--rule); padding-top: 1.6mm; }
+    .c08s2 .scan text { font-family: var(--f-sans); fill: var(--ink); }
+    .c08s2 .scan .syl { font-family: var(--f-serif); font-style: italic; font-size: 3.2px; text-anchor: middle; }
+    .c08s2 .scan .mk { font-size: 4.2px; font-weight: 700; text-anchor: middle; fill: var(--accent); }
+    .c08s2 .scan .ft { font-size: 2.5px; fill: var(--ink-soft); text-anchor: middle; letter-spacing: .08em; text-transform: uppercase; }
+    .c08s2 .scan .lab { font-size: 2.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; fill: var(--accent); }
+    .c08s2 .scan .key { font-size: 2.5px; fill: var(--ink-soft); }
+    .c08s2 .scan .sep { stroke: var(--rule); stroke-width: .25; }
+
+    /* --- wine-dark feature --- */
+    .c08s2 .wine { display: grid; grid-template-columns: 62mm 1fr; column-gap: 7mm; padding: 0; color: #EFE6D8;
+      background: linear-gradient(100deg, #3E1028 0%, #4A1834 30%, #2A2540 62%, #12324A 100%); border-top: none; }
+    .c08s2 .wine::before { content: none; }
+    .c08s2 .wine .word-side { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2.2mm; text-align: center;
+      padding: 5mm 0 5mm 6mm; }
+    .c08s2 .wine .glabel { font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: #E7B7CF; }
+    .c08s2 .wine .word { font: 400 31pt/1.05 var(--f-greek); color: #FBEFE3; }
+    .c08s2 .wine .translit { font: italic 400 11pt/1.2 var(--f-serif); color: #EFE6D8; }
+    .c08s2 .wine .meaning { font: 600 8.4pt/11pt var(--f-sans); color: #EFE6D8; }
+    .c08s2 .wine .count { margin-top: 1.5mm; font: 400 7.6pt/10pt var(--f-sans); color: #D9CBD6; }
+    .c08s2 .wine .count b { display: block; font: 600 26pt/1 var(--f-display); color: #F2C66B; }
+    .c08s2 .wine .text-side { padding: 5mm 6mm 5mm 0; display: flex; flex-direction: column; gap: 2.2mm; border-left: .25mm solid rgba(239,230,216,.28); padding-left: 6mm; }
+    .c08s2 .wine h3 { font: 600 19pt/19pt var(--f-display); color: #FBEFE3; }
+    .c08s2 .wine p { font: 400 9pt/12.2pt var(--f-sans); color: #EFE6D8; }
+    .c08s2 .wine .ref { font: 600 7pt/1 var(--f-sans); color: #C9B3C2; white-space: nowrap; }
+    .c08s2 .wine ul { list-style: none; margin: .4mm 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+    .c08s2 .wine li { margin: 0; font: 400 8.2pt/10.8pt var(--f-sans); color: #E4D9CC; }
+    .c08s2 .wine li b { display: flex; align-items: center; gap: 1.6mm; font: 700 7.4pt/1.2 var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: #F2C66B; margin-bottom: 1mm; }
+    .c08s2 .wine li b i { flex: 0 0 auto; width: 4.2mm; height: 4.2mm; border-radius: 50%; box-shadow: 0 0 0 .3mm rgba(239,230,216,.6); }
+    .c08s2 .wine .sw1 { background: linear-gradient(135deg, #5B1A3A, #1A3F5C); }
+    .c08s2 .wine .sw2 { background: #7A1530; }
+    .c08s2 .wine .sw3 { background: radial-gradient(circle at 35% 35%, #FFF6E0, #8FB3C7 70%); }
+    .c08s2 .wine .foot { font: italic 400 8.4pt/11pt var(--f-serif); color: #D9CBD6; margin-top: auto; }
+
+    /* --- four ideas --- */
+    .c08s2 .ideas { display: grid; grid-template-columns: subgrid; grid-template-rows: auto 1fr; row-gap: 2.4mm; }
+    .c08s2 .idea { background: var(--paper-deep); border-top: 1.2mm solid var(--accent); padding: 2.6mm 3mm 3mm; display: flex; flex-direction: column; gap: 1.2mm; }
+    .c08s2 .idea .gw { display: flex; align-items: baseline; gap: 2mm; }
+    .c08s2 .idea .gw span[lang] { font: 400 16pt/1 var(--f-greek); color: var(--accent); }
+    .c08s2 .idea .gw i { font: italic 400 10pt/1 var(--f-serif); }
+    .c08s2 .idea .mean { font: 700 8.2pt/10.8pt var(--f-sans); color: var(--ink); }
+    .c08s2 .idea p { font: 400 8.2pt/10.8pt var(--f-sans); color: var(--ink); }
+    .c08s2 .idea p b { font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: 7pt; color: var(--accent); }
+    .c08s2 .ref { font: 600 7pt/1 var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 8 · The Odyssey</div>
+    <h1>How to Build an Epic</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">The Odyssey starts near the end, lets its hero tell his own adventures, and was <b>made to be sung</b> long before it was a book.</p>
+
+  <figure class="diagram" style="grid-column: c1 / c12e; grid-row: r3 / r8e">
+    <div class="lead"><h3 class="subhead">The shape of the story</h3><p>Top: the poem as you read it. Bottom: the story as it happened.</p></div>
+    <svg class="shape" viewBox="0 0 190.0 101" width="190.0mm" height="101mm" role="img" aria-label="Diagram: the 24 books of the Odyssey in reading order, linked to the twenty years of the story in time order. Books 9 to 12 drop back to years 10 to 12; all the other books are set in year 20.">
+<defs><pattern id="c08hatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="1.6" fill="var(--paper-deep)"/><line x1="0" y1="0" x2="0" y2="1.6" stroke="#B8AC98" stroke-width=".45"/></pattern><linearGradient id="c08fade" x1="0" x2="1"><stop offset="0" stop-color="#5E2B63"/><stop offset="1" stop-color="#5E2B63" stop-opacity="0"/></linearGradient></defs>
+<text class="trk" x="0" y="2.6">The poem: 24 books, in the order you read them</text>
+<line class="sc" x1="182.16" y1="1.8" x2="190.00" y2="1.8"/><line class="sc" x1="182.16" y1="0.9" x2="182.16" y2="2.7"/><line class="sc" x1="190.00" y1="0.9" x2="190.00" y2="2.7"/>
+<text class="sm r" x="180.56" y="2.6">Block width = length · 500 lines</text>
+<path class="br" d="M0.40 17.6V16.4H34.46V17.6"/>
+<text class="ph" x="0.40" y="7.4">Books 1–4</text>
+<text class="pl" x="0.40" y="10.60">Telemachus seeks</text>
+<text class="pl" x="0.40" y="13.60">news of his father</text>
+<path class="br" d="M35.26 17.6V16.4H62.03V17.6"/>
+<text class="ph" x="35.26" y="7.4">Books 5–8</text>
+<text class="pl" x="35.26" y="10.60">From Calypso’s island</text>
+<text class="pl" x="35.26" y="13.60">to the Phaeacians</text>
+<path class="br" d="M62.83 17.6V16.4H97.06V17.6"/>
+<text class="ph" x="62.83" y="7.4">Books 9–12</text>
+<text class="pl" x="62.83" y="10.60">Odysseus tells his</text>
+<text class="pl" x="62.83" y="13.60">own story: a flashback</text>
+<path class="br" d="M97.86 17.6V16.4H189.60V17.6"/>
+<text class="ph" x="97.86" y="7.4">Books 13–24</text>
+<text class="pl" x="97.86" y="10.60">Home to Ithaca: disguise, revenge, reunion</text>
+<path d="M97.46 29.5C97.46 48.8 167.69 48.8 167.69 68H190.00C190.00 48.8 190.00 48.8 190.00 29.5Z" fill="#86608C" fill-opacity="0.42"/>
+<path d="M62.43 29.5C62.43 48.8 75.79 48.8 75.79 68H87.92C87.92 48.8 97.46 48.8 97.46 29.5Z" fill="#5E2B63" fill-opacity="0.55"/>
+<path d="M0.00 29.5C0.00 48.8 150.50 48.8 150.50 68H158.79C158.79 48.8 34.86 48.8 34.86 29.5Z" fill="#B79DB9" fill-opacity="0.55"/>
+<path d="M34.86 29.5C34.86 48.8 158.79 48.8 158.79 68H167.09C167.09 48.8 62.43 48.8 62.43 29.5Z" fill="#9A76A0" fill-opacity="0.5"/>
+<rect x="0.18" y="19.5" width="6.61" height="10.0" fill="#D9CADA"/>
+<text class="bn" x="3.48" y="25.7" style="fill:var(--ink)">1</text>
+<rect x="7.15" y="19.5" width="6.45" height="10.0" fill="#D9CADA"/>
+<text class="bn" x="10.37" y="25.7" style="fill:var(--ink)">2</text>
+<rect x="13.96" y="19.5" width="7.44" height="10.0" fill="#D9CADA"/>
+<text class="bn" x="17.67" y="25.7" style="fill:var(--ink)">3</text>
+<rect x="21.75" y="19.5" width="12.93" height="10.0" fill="#D9CADA"/>
+<text class="bn" x="28.22" y="25.7" style="fill:var(--ink)">4</text>
+<rect x="35.04" y="19.5" width="7.37" height="10.0" fill="#B293B5"/>
+<text class="bn" x="38.73" y="25.7" style="fill:var(--ink)">5</text>
+<rect x="42.78" y="19.5" width="4.83" height="10.0" fill="#B293B5"/>
+<text class="bn" x="45.19" y="25.7" style="fill:var(--ink)">6</text>
+<rect x="47.97" y="19.5" width="5.08" height="10.0" fill="#B293B5"/>
+<text class="bn" x="50.51" y="25.7" style="fill:var(--ink)">7</text>
+<rect x="53.41" y="19.5" width="8.83" height="10.0" fill="#B293B5"/>
+<text class="bn" x="57.83" y="25.7" style="fill:var(--ink)">8</text>
+<rect x="62.61" y="19.5" width="8.52" height="10.0" fill="var(--accent)"/>
+<text class="bn" x="66.87" y="25.7" style="fill:#fff">9</text>
+<rect x="71.49" y="19.5" width="8.65" height="10.0" fill="var(--accent)"/>
+<text class="bn" x="75.81" y="25.7" style="fill:#fff">10</text>
+<rect x="80.49" y="19.5" width="9.68" height="10.0" fill="var(--accent)"/>
+<text class="bn" x="85.34" y="25.7" style="fill:#fff">11</text>
+<rect x="90.54" y="19.5" width="6.75" height="10.0" fill="var(--accent)"/>
+<text class="bn" x="93.91" y="25.7" style="fill:#fff">12</text>
+<rect x="97.64" y="19.5" width="6.54" height="10.0" fill="#86608C"/>
+<text class="bn" x="100.91" y="25.7" style="fill:#fff">13</text>
+<rect x="104.55" y="19.5" width="8.00" height="10.0" fill="#86608C"/>
+<text class="bn" x="108.55" y="25.7" style="fill:#fff">14</text>
+<rect x="112.91" y="19.5" width="8.38" height="10.0" fill="#86608C"/>
+<text class="bn" x="117.10" y="25.7" style="fill:#fff">15</text>
+<rect x="121.65" y="19.5" width="7.19" height="10.0" fill="#86608C"/>
+<text class="bn" x="125.24" y="25.7" style="fill:#fff">16</text>
+<rect x="129.19" y="19.5" width="9.15" height="10.0" fill="#86608C"/>
+<text class="bn" x="133.77" y="25.7" style="fill:#fff">17</text>
+<rect x="138.70" y="19.5" width="6.36" height="10.0" fill="#86608C"/>
+<text class="bn" x="141.88" y="25.7" style="fill:#fff">18</text>
+<rect x="145.42" y="19.5" width="9.12" height="10.0" fill="#86608C"/>
+<text class="bn" x="149.98" y="25.7" style="fill:#fff">19</text>
+<rect x="154.89" y="19.5" width="5.82" height="10.0" fill="#86608C"/>
+<text class="bn" x="157.81" y="25.7" style="fill:#fff">20</text>
+<rect x="161.08" y="19.5" width="6.45" height="10.0" fill="#86608C"/>
+<text class="bn" x="164.30" y="25.7" style="fill:#fff">21</text>
+<rect x="167.89" y="19.5" width="7.50" height="10.0" fill="#86608C"/>
+<text class="bn" x="171.64" y="25.7" style="fill:#fff">22</text>
+<rect x="175.75" y="19.5" width="5.48" height="10.0" fill="#86608C"/>
+<text class="bn" x="178.48" y="25.7" style="fill:#fff">23</text>
+<rect x="181.58" y="19.5" width="8.24" height="10.0" fill="#86608C"/>
+<text class="bn" x="185.70" y="25.7" style="fill:#fff">24</text>
+<rect x="0" y="68" width="75.39" height="10" fill="url(#c08hatch)"/>
+<text class="in" x="37.89" y="74.1">The Trojan War, years 1–10: only remembered in the poem</text>
+<rect x="75.79" y="68" width="12.13" height="10" fill="var(--accent)"/>
+<rect x="87.92" y="68" width="4" height="10" fill="url(#c08fade)"/>
+<text class="in w" x="81.85" y="74.1">9–12</text>
+<rect x="90.95" y="68" width="53.05" height="10" fill="none" stroke="var(--accent)" stroke-width=".3" stroke-dasharray="1 .8"/>
+<text class="in a" x="117.47" y="74.1">Seven years with Calypso</text>
+<path class="brk" d="M145.65 79.2L147.05 66.8M147.45 79.2L148.85 66.8"/>
+<rect x="150.50" y="68" width="8.29" height="10" fill="#B79DB9"/>
+<text class="in" x="154.65" y="74.1" style="fill:#fff">1–4</text>
+<rect x="158.79" y="68" width="8.30" height="10" fill="#9A76A0"/>
+<text class="in" x="162.94" y="74.1" style="fill:#fff">5–8</text>
+<rect x="167.69" y="68" width="22.31" height="10" fill="#86608C"/>
+<text class="in" x="178.84" y="74.1" style="fill:#fff">13–24</text>
+<rect x="150.50" y="68" width="39.50" height="10" fill="none" stroke="var(--ink)" stroke-width=".3"/>
+<line class="tk" x1="0.00" y1="78" x2="0.00" y2="79.1"/>
+<line class="tk" x1="7.58" y1="78" x2="7.58" y2="79.1"/>
+<line class="tk" x1="15.16" y1="78" x2="15.16" y2="79.1"/>
+<line class="tk" x1="22.74" y1="78" x2="22.74" y2="79.1"/>
+<line class="tk" x1="30.32" y1="78" x2="30.32" y2="79.1"/>
+<line class="tk" x1="37.89" y1="78" x2="37.89" y2="79.1"/>
+<line class="tk" x1="45.47" y1="78" x2="45.47" y2="79.1"/>
+<line class="tk" x1="53.05" y1="78" x2="53.05" y2="79.1"/>
+<line class="tk" x1="60.63" y1="78" x2="60.63" y2="79.1"/>
+<line class="tk" x1="68.21" y1="78" x2="68.21" y2="79.1"/>
+<line class="tk" x1="75.79" y1="78" x2="75.79" y2="79.1"/>
+<line class="tk" x1="83.37" y1="78" x2="83.37" y2="79.1"/>
+<line class="tk" x1="90.95" y1="78" x2="90.95" y2="79.1"/>
+<line class="tk" x1="98.53" y1="78" x2="98.53" y2="79.1"/>
+<line class="tk" x1="106.11" y1="78" x2="106.11" y2="79.1"/>
+<line class="tk" x1="113.68" y1="78" x2="113.68" y2="79.1"/>
+<line class="tk" x1="121.26" y1="78" x2="121.26" y2="79.1"/>
+<line class="tk" x1="128.84" y1="78" x2="128.84" y2="79.1"/>
+<line class="tk" x1="136.42" y1="78" x2="136.42" y2="79.1"/>
+<text class="yl s" x="0" y="82.1">Year 1</text>
+<text class="yl" x="34.11" y="82.1">5</text>
+<text class="yl" x="72.00" y="82.1">10</text>
+<text class="yl" x="109.89" y="82.1">15</text>
+<text class="yl" x="170.25" y="82.1">Year 20, enlarged</text>
+<line class="ld" x1="75.79" y1="77.8" x2="75.79" y2="86.0"/><circle cx="75.79" cy="87.7" r="1.9" fill="var(--ink)"/><text class="cn" x="75.79" y="88.65">1</text><text class="ch" x="78.79" y="88.60">The story starts: Odysseus sails from Troy.</text><text class="cl" x="78.79" y="91.80">He tells this part himself, in Books 9–12.</text>
+<line class="ld" x1="150.50" y1="77.8" x2="150.50" y2="86.0"/><circle cx="150.50" cy="87.7" r="1.9" fill="var(--ink)"/><text class="cn" x="150.50" y="88.65">2</text><text class="ch" x="153.50" y="88.60">The poem starts here,</text><text class="cl" x="153.50" y="91.80">in the hero’s 20th year away.</text><text class="cl" x="153.50" y="95.00">All but four books are set</text><text class="cl" x="153.50" y="98.20">in this one year.</text>
+<text class="trk" x="0" y="65.8">The story: 20 years, in the order they happened</text>
+</svg>
+    <figcaption><b>About 12,100 lines in all,</b> from 331 in Book 6 to 847 in Book 4. EPIC tells the story in time order: Homer’s opening books feed its seventh saga, <i>Wisdom</i>.</figcaption>
+  </figure>
+
+  <div class="text cols-2" style="grid-column: c1 / c8e; grid-row: r9 / r11e">
+    <h3>Sung before it was written</h3>
+    <p>Oral poets needed no script. They built lines from ready-made phrases that fit the rhythm, called formulas. The whole line “Soon as early Dawn appeared, the rosy-fingered” <span class="ref">2.1</span> comes back 20 times. Yet Odysseus is <i>polytropos</i>, “of many turns”, only twice: in line 1, and when Circe recognizes him <span class="ref">10.330</span>.</p>
+    <p>In 1933–35 Milman Parry of Harvard tested the idea on living singers in Yugoslavia. One, Avdo Međedović, could not read or write, yet sang songs of 15,000–16,000 lines. After Parry’s death in 1935, his student Albert Lord published <i>The Singer of Tales</i> (1960).</p>
+  </div>
+
+  <figure class="scan" style="grid-column: c1 / c12e; grid-row: r12 / r12e; margin: 0; align-self: end">
+    <svg viewBox="0 0 190 15.5" width="190mm" height="15.5mm" role="img" aria-label="Scansion of Odyssey line 1: five dactyls, long-short-short, then a final foot of two syllables"><text class="lab" x="0" y="4.6">Line 1, scanned</text><text class="key" x="0" y="9.4"><tspan>— long</tspan><tspan dx="2.2">◡ short</tspan><tspan dx="2.2">× either</tspan></text><text class="key" x="0" y="13">Odyssey 1.1, in Latin letters</text><line class="sep" x1="34.00" y1="0.5" x2="34.00" y2="15.0"/><text class="mk" x="39.20" y="5.2">—</text><text class="syl" x="39.20" y="10.4">an</text><text class="mk" x="47.00" y="5.2">◡</text><text class="syl" x="47.00" y="10.4">dra</text><text class="mk" x="54.80" y="5.2">◡</text><text class="syl" x="54.80" y="10.4">moi</text><text class="ft" x="47.00" y="14.6">Foot 1</text><line class="sep" x1="60.00" y1="0.5" x2="60.00" y2="15.0"/><text class="mk" x="65.20" y="5.2">—</text><text class="syl" x="65.20" y="10.4">en</text><text class="mk" x="73.00" y="5.2">◡</text><text class="syl" x="73.00" y="10.4">ne</text><text class="mk" x="80.80" y="5.2">◡</text><text class="syl" x="80.80" y="10.4">pe</text><text class="ft" x="73.00" y="14.6">Foot 2</text><line class="sep" x1="86.00" y1="0.5" x2="86.00" y2="15.0"/><text class="mk" x="91.20" y="5.2">—</text><text class="syl" x="91.20" y="10.4">mou</text><text class="mk" x="99.00" y="5.2">◡</text><text class="syl" x="99.00" y="10.4">sa</text><text class="mk" x="106.80" y="5.2">◡</text><text class="syl" x="106.80" y="10.4">po</text><text class="ft" x="99.00" y="14.6">Foot 3</text><line class="sep" x1="112.00" y1="0.5" x2="112.00" y2="15.0"/><text class="mk" x="117.20" y="5.2">—</text><text class="syl" x="117.20" y="10.4">ly</text><text class="mk" x="125.00" y="5.2">◡</text><text class="syl" x="125.00" y="10.4">tro</text><text class="mk" x="132.80" y="5.2">◡</text><text class="syl" x="132.80" y="10.4">pon</text><text class="ft" x="125.00" y="14.6">Foot 4</text><line class="sep" x1="138.00" y1="0.5" x2="138.00" y2="15.0"/><text class="mk" x="143.20" y="5.2">—</text><text class="syl" x="143.20" y="10.4">hos</text><text class="mk" x="151.00" y="5.2">◡</text><text class="syl" x="151.00" y="10.4">ma</text><text class="mk" x="158.80" y="5.2">◡</text><text class="syl" x="158.80" y="10.4">la</text><text class="ft" x="151.00" y="14.6">Foot 5</text><line class="sep" x1="164.00" y1="0.5" x2="164.00" y2="15.0"/><text class="mk" x="171.80" y="5.2">—</text><text class="syl" x="171.80" y="10.4">pol</text><text class="mk" x="179.60" y="5.2">×</text><text class="syl" x="179.60" y="10.4">la</text><text class="ft" x="177.00" y="14.6">Foot 6</text></svg>
+  </figure>
+
+  <aside class="box words" style="grid-column: c9 / c12e; grid-row: r9 / r11e">
+    <blockquote>Tell me, O Muse, of the man of many devices, who wandered full many ways after he had sacked the sacred citadel of Troy.</blockquote>
+    <p class="source">Homer, <i>Odyssey</i> 1.1–2 (trans. A. T. Murray, 1919)</p>
+    <p class="note">“Of many devices” is <i>polytropos</i>. The beat, scanned below, is dactylic hexameter: six “feet” of long and short syllables, not stresses.</p>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <aside class="box wine" style="grid-column: c13 / c24e; grid-row: r1 / r4e">
+    <div class="word-side">
+      <div class="glabel">Greek word</div>
+      <div class="word" lang="el">οἶνοψ πόντος</div>
+      <div class="translit">oinops pontos</div>
+      <p class="meaning">“Wine” + “look”: the wine-faced sea</p>
+      <p class="count"><b>12</b>times in the Odyssey, and once for a pair of oxen <span class="ref">13.32</span></p>
+    </div>
+    <div class="text-side">
+      <h3>Nobody knows what “wine-dark” means</h3>
+      <p>Our title is pure Homer, but what color did he mean? His wine is usually “gleaming”, sometimes red or black. Three ideas:</p>
+      <ul>
+        <li><b><i class="sw1"></i>Real color</b>The sea really looks like that at certain times of day (R. Rutherfurd-Dyer, 1983).</li>
+        <li><b><i class="sw2"></i>Borrowed word</b>A Hebrew relative meaning “wine-red” (C. Gordon, 1978).</li>
+        <li><b><i class="sw3"></i>The beat</b>A phrase that fit the rhythm in place of “bright-looking sea” (P. Gainsford).</li>
+      </ul>
+      <p class="foot">One thing it does not prove: that the Greeks could not see blue.</p>
+    </div>
+  </aside>
+
+  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r5 / r9e; --pos: 52% 45%">
+    <img data-img="c08-bronze-lyre-player" alt="Small bronze figure of a bearded man in a long robe, playing a lyre">
+    <figcaption><b>A man with a lyre.</b> Greek bronze, c. 550–525 BCE, Metropolitan Museum, New York. He is just 7.9 cm tall, and nothing tells us what he sang.</figcaption>
+  </figure>
+
+  <div class="text" style="grid-column: c17 / c20e; grid-row: r5 / r9e">
+    <h3>From voice to page</h3>
+    <p>The poem probably took shape between about 800 and 600 BCE; exactly when and how is still argued over. Cicero says the Athenian ruler Peisistratus was “said to be the first” to arrange Homer’s books “as we now have them”.</p>
+    <p>The 24 books, each labeled with a letter of the Greek alphabet, are probably the work of scholars in Alexandria around 200 BCE: papyri show no book divisions before the 1st century BCE. The oldest complete medieval manuscript, in Florence, dates from the late 10th century.</p>
+  </div>
+
+  <figure class="fig" style="grid-column: c21 / c24e; grid-row: r5 / r9e; --pos: 50% 22%">
+    <img data-img="c08-harley-odyssey-opening" alt="Manuscript page in Greek, with a red heading, a flowered border and a large gold letter A">
+    <figcaption><b>Book alpha.</b> The Odyssey’s first page, copied by hand in 1450–1474, British Library. The red heading names Book Α; the gold A starts <i>andra</i>, “man”.</figcaption>
+  </figure>
+
+  <div class="ideas sub" style="grid-column: c13 / c24e; grid-row: r10 / r12e">
+    <h3 class="subhead" style="grid-column: c13 / c24e; margin: 0">Four ideas that drive the story</h3>
+    <article class="idea" style="grid-column: c13 / c15e">
+      <div class="gw"><span lang="el">ξενία</span><i>xenia</i></div>
+      <div class="mean">Guest-friendship, guarded by “Zeus, the strangers’ god” <span class="ref">9.270–271</span></div>
+      <p><b>Good hosts</b> Nestor, Menelaus, the Phaeacians, the enslaved swineherd Eumaeus.</p>
+      <p><b>Bad hosts</b> The Cyclops, whose “gift” is to eat Odysseus last <span class="ref">9.369–370</span>; 108 suitors.</p>
+    </article>
+    <article class="idea" style="grid-column: c16 / c18e">
+      <div class="gw"><span lang="el">νόστος</span><i>nostos</i></div>
+      <div class="mean">Homecoming</div>
+      <p>The goal, from line 5: “the return of his comrades”. Only he gets home, and the poem blames the crew <span class="ref">1.5–9</span>.</p>
+    </article>
+    <article class="idea" style="grid-column: c19 / c21e">
+      <div class="gw"><span lang="el">κλέος</span><i>kleos</i></div>
+      <div class="mean">Fame</div>
+      <p>“My fame reaches unto heaven” <span class="ref">9.20</span>. But shouting his name at the blinded Cyclops brings Poseidon’s curse <span class="ref">9.502–535</span>.</p>
+    </article>
+    <article class="idea" style="grid-column: c22 / c24e">
+      <div class="gw"><span lang="el">μῆτις</span><i>mētis</i></div>
+      <div class="mean">Cunning intelligence</div>
+      <p>The Cyclopes hear “no one” (<i>mē tis</i>) is hurting Polyphemus, and Odysseus laughs: his “name and cunning device” worked <span class="ref">9.410–414</span>.</p>
+    </article>
+  </div>
+
+</section>

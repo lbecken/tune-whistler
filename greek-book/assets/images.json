@@ -18,6 +18,174 @@
       1933
     ]
   },
+  "c08-bronze-lyre-player": {
+    "file": "assets/img/c08-bronze-lyre-player.jpg",
+    "title": "Statuette of a lyre player, bronze, Greek, 3rd quarter of the 6th century BCE (Met 08.258.5)",
+    "author": "Greek, Archaic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248077",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP21022.jpg",
+    "width": 1968,
+    "height": 1976,
+    "note": "",
+    "ref": "248077",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1908 (08.258.5)"
+  },
+  "c08-cape-malea-iss": {
+    "file": "assets/img/c08-cape-malea-iss.jpg",
+    "title": "Cape Malea and Elafonisos island in the Bay of Vatika, Greece, photographed from the International Space Station, 21 May 2007 (ISS015-E-9024)",
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cape_Malea_and_Elafonissos_island_in_the_Bay_of_Vatika.ISS015-E-9024.JPG",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Cape_Malea_and_Elafonissos_island_in_the_Bay_of_Vatika.ISS015-E-9024.JPG",
+    "width": 2600,
+    "height": 1723,
+    "note": "",
+    "ref": "File:Cape Malea and Elafonissos island in the Bay of Vatika.ISS015-E-9024.JPG",
+    "credit": "http://eol.jsc.nasa.gov/scripts/sseop/photo.pl?mission=ISS015&roll=E&frame=9024&QueryResultsFile=136000025055921.tsv",
+    "sourceSize": [
+      3032,
+      2009
+    ]
+  },
+  "c08-circe-krater": {
+    "file": "assets/img/c08-circe-krater.jpg",
+    "title": "Odysseus pursuing Circe among his half-transformed men, Attic red-figure calyx-krater attributed to the Persephone Painter, c. 440 BCE, Metropolitan Museum of Art 41.83",
+    "author": "Attributed to the Persephone Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253627",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT2982.jpg",
+    "width": 2229,
+    "height": 931,
+    "note": "",
+    "ref": "253627",
+    "credit": "The Metropolitan Museum of Art, Gift of Amelia E. White, 1941 (41.83)",
+    "crop": [
+      0.13,
+      0.24,
+      0.76,
+      0.25
+    ]
+  },
+  "c08-eurycleia-skyphos": {
+    "file": "assets/img/c08-eurycleia-skyphos.jpg",
+    "title": "Odysseus' feet washed by his old nurse, Attic red-figure skyphos by the Penelope Painter, c. 440 BCE, Chiusi, Museo Archeologico Nazionale 1831",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_06.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_06.jpg/3840px-Penelope_Painter_-_ARV_1300_2_-_Telemachos_leaving_Penelope_-_Odysseus_recognized_by_his_nurse_-_Chiusi_MAN_1831_-_06.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "ArchaiOptix photo; museum notes restrictions on commercial use of photos (CC BY-SA 4.0 applies)",
+    "ref": "File:Penelope Painter - ARV 1300 2 - Telemachos leaving Penelope - Odysseus recognized by his nurse - Chiusi MAN 1831 - 06.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.1,
+      0.1,
+      0.85,
+      0.85
+    ],
+    "sourceSize": [
+      5472,
+      3648
+    ]
+  },
+  "c08-harley-odyssey-opening": {
+    "file": "assets/img/c08-harley-odyssey-opening.jpg",
+    "title": "Opening page of Homer's Odyssey, Greek manuscript, 3rd quarter of the 15th century (British Library, Harley MS 6325, f. 1r)",
+    "author": "[1] (uploaded by Odysses)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Odyssey_manuscript.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Odyssey_manuscript.jpg/3840px-Odyssey_manuscript.jpg",
+    "width": 1317,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Odyssey manuscript.jpg",
+    "credit": "http://www.bl.uk/manuscripts/Viewer.aspx?ref=harley_ms_6325_f001r",
+    "crop": [
+      0,
+      0.09,
+      0.6,
+      0.89
+    ],
+    "sourceSize": [
+      4688,
+      6241
+    ]
+  },
+  "c08-helen-krater": {
+    "file": "assets/img/c08-helen-krater.jpg",
+    "title": "Menelaus drops his sword at the sight of Helen, Attic red-figure krater by the Menelaus Painter, c. 450–440 BCE, Louvre G424",
+    "author": "Menelaus Painter (name vase)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Helen_Menelaus_Louvre_G424.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Helen_Menelaus_Louvre_G424.jpg",
+    "width": 1985,
+    "height": 1830,
+    "note": "",
+    "ref": "File:Helen Menelaus Louvre G424.jpg",
+    "credit": "Jastrow (2006)",
+    "sourceSize": [
+      1985,
+      1830
+    ]
+  },
+  "c08-ithaki-vathy": {
+    "file": "assets/img/c08-ithaki-vathy.jpg",
+    "title": "The Bay of Vathy, Ithaki, from the air, with the Gulf of Molos in the foreground",
+    "author": "auteur",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ithaki-Vathy.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ithaki-Vathy.jpg",
+    "width": 2257,
+    "height": 1218,
+    "note": "",
+    "ref": "File:Ithaki-Vathy.jpg",
+    "credit": "originally posted to Flickr as Vathi from above",
+    "crop": [
+      0,
+      0.28,
+      1,
+      0.72
+    ],
+    "sourceSize": [
+      2257,
+      1692
+    ]
+  },
+  "c08-nausicaa-amphora": {
+    "file": "assets/img/c08-nausicaa-amphora.jpg",
+    "title": "Odysseus, Athena and a Phaeacian girl, Attic red-figure neck-amphora by the Nausicaa Painter, c. 450–440 BCE, Munich, Staatliche Antikensammlungen 2322",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nausicaa_Painter_ARV_1107_2_Odysseus_and_Nausicaa_(03).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Nausicaa_Painter_ARV_1107_2_Odysseus_and_Nausicaa_%2803%29.jpg/3840px-Nausicaa_Painter_ARV_1107_2_Odysseus_and_Nausicaa_%2803%29.jpg",
+    "width": 2600,
+    "height": 1575,
+    "note": "ArchaiOptix photo; museum permits photography for non-commercial purposes; CC BY-SA 4.0 applies",
+    "ref": "File:Nausicaa Painter ARV 1107 2 Odysseus and Nausicaa (03).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5472,
+      3315
+    ]
+  },
   "c08-penelope-loom-skyphos": {
     "file": "assets/img/c08-penelope-loom-skyphos.jpg",
     "title": "Penelope at her loom with Telemachus, Attic red-figure skyphos by the Penelope Painter, c. 440 BCE, Chiusi, Museo Archeologico Nazionale 1831",
@@ -35,6 +203,31 @@
     "sourceSize": [
       4872,
       3576
+    ]
+  },
+  "c08-polyphemus-eleusis-amphora": {
+    "file": "assets/img/c08-polyphemus-eleusis-amphora.jpg",
+    "title": "Odysseus and his men blind Polyphemus: neck of the Proto-Attic Eleusis Amphora by the Polyphemus Painter, c. 670–660 BCE, Archaeological Museum of Eleusis 2630",
+    "author": "Davide Mauro",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Polyphemus_amphora.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Polyphemus_amphora.jpg/3840px-Polyphemus_amphora.jpg",
+    "width": 2600,
+    "height": 2358,
+    "note": "",
+    "ref": "File:Polyphemus amphora.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.05,
+      0.04,
+      0.9,
+      0.89
+    ],
+    "sourceSize": [
+      4044,
+      3708
     ]
   },
   "c08-polyphemus-laconian-cup": {
@@ -56,6 +249,21 @@
       1828
     ]
   },
+  "c08-siren-terracotta": {
+    "file": "assets/img/c08-siren-terracotta.jpg",
+    "title": "Terracotta statuette of a siren, ca. 550–500 BCE",
+    "author": "Greek, Archaic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/257513",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT4671.jpg",
+    "width": 2600,
+    "height": 2080,
+    "note": "",
+    "ref": "257513",
+    "credit": "The Metropolitan Museum of Art, Purchase, Renée E. and Robert A. Belfer Gift, 2000 (2000.276)"
+  },
   "c08-sirens-stamnos": {
     "file": "assets/img/c08-sirens-stamnos.jpg",
     "title": "Odysseus and the Sirens, Attic red-figure stamnos by the Siren Painter, c. 480–470 BCE, British Museum E440",
@@ -75,6 +283,44 @@
       2100
     ]
   },
+  "c08-sirens-stamnos-detail": {
+    "file": "assets/img/c08-sirens-stamnos-detail.jpg",
+    "title": "Odysseus bound to the mast as the Sirens fly round his ship: Attic red-figure stamnos by the Siren Painter, c. 480–470 BCE, British Museum E 440 (detail)",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Siren_Painter_ARV_289_1_Odysseus_and_the_Sirens_-_three_erotes_(04).jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Siren_Painter_ARV_289_1_Odysseus_and_the_Sirens_-_three_erotes_%2804%29.jpg",
+    "width": 2093,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Siren Painter ARV 289 1 Odysseus and the Sirens - three erotes (04).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3282,
+      4077
+    ]
+  },
+  "c08-strait-of-messina-iss": {
+    "file": "assets/img/c08-strait-of-messina-iss.jpg",
+    "title": "The Strait of Messina, photographed from the International Space Station, 9 Aug 2017 (ISS052-E-43700)",
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Strait_of_Messina_-_NASA.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Strait_of_Messina_-_NASA.jpg/3840px-Strait_of_Messina_-_NASA.jpg",
+    "width": 2600,
+    "height": 1731,
+    "note": "",
+    "ref": "File:Strait of Messina - NASA.jpg",
+    "credit": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=ISS052&roll=E&frame=43700",
+    "sourceSize": [
+      4000,
+      2662
+    ]
+  },
   "c08-suitors-skyphos": {
     "file": "assets/img/c08-suitors-skyphos.jpg",
     "title": "Odysseus shoots the suitors, Attic red-figure skyphos by the Penelope Painter, c. 440 BCE, Altes Museum, Berlin F 2588",
@@ -84,11 +330,17 @@
     "source": "https://commons.wikimedia.org/wiki/File:Attic_Red-figure_Skyphos_depicting_the_slaughter_of_the_suitors_of_Penelope_by_Odysseus,_by_the_Penelope_Painter,_c._440_BC_(28123411913).jpg",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Attic_Red-figure_Skyphos_depicting_the_slaughter_of_the_suitors_of_Penelope_by_Odysseus%2C_by_the_Penelope_Painter%2C_c._440_BC_%2828123411913%29.jpg/3840px-Attic_Red-figure_Skyphos_depicting_the_slaughter_of_the_suitors_of_Penelope_by_Odysseus%2C_by_the_Penelope_Painter%2C_c._440_BC_%2828123411913%29.jpg",
-    "width": 2600,
-    "height": 1733,
+    "width": 1766,
+    "height": 1485,
     "note": "",
     "ref": "File:Attic Red-figure Skyphos depicting the slaughter of the suitors of Penelope by Odysseus, by the Penelope Painter, c. 440 BC (28123411913).jpg",
     "credit": "Ancient Greece Ceramic Skyphos",
+    "crop": [
+      0.3,
+      0.22,
+      0.46,
+      0.58
+    ],
     "sourceSize": [
       5184,
       3456
@@ -496,21 +748,27 @@
   },
   "prologue-mykonos-horse": {
     "file": "assets/img/prologue-mykonos-horse.jpg",
-    "title": "The Trojan Horse on the Mykonos relief pithos, c. 675 BCE, Archaeological Museum of Mykonos 2240",
-    "author": "Travelling Runes",
-    "license": "CC BY-SA 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mykonos_vase.jpg",
+    "title": "The Trojan Horse on the neck of the Mykonos relief pithos, c. 675 BCE, Archaeological Museum of Mykonos 2240",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mykonos_relief_pithos_2240,_capture_of_Troy,_670_BC,_AM_Mykonos,_224890.jpg",
     "origin": "commons",
-    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Mykonos_vase.jpg",
-    "width": 2600,
-    "height": 1950,
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Mykonos_relief_pithos_2240%2C_capture_of_Troy%2C_670_BC%2C_AM_Mykonos%2C_224890.jpg/3840px-Mykonos_relief_pithos_2240%2C_capture_of_Troy%2C_670_BC%2C_AM_Mykonos%2C_224890.jpg",
+    "width": 2304,
+    "height": 2044,
     "note": "",
-    "ref": "File:Mykonos vase.jpg",
-    "credit": "https://www.flickr.com/photos/travellingrunes/2949254926/",
+    "ref": "File:Mykonos relief pithos 2240, capture of Troy, 670 BC, AM Mykonos, 224890.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.17,
+      0,
+      0.6,
+      0.8
+    ],
     "sourceSize": [
-      3264,
-      2448
+      5880,
+      3912
     ]
   },
   "prologue-odyssey-papyrus": {
@@ -611,6 +869,21 @@
       0.46,
       0.48
     ]
+  },
+  "prologue-return-of-odysseus": {
+    "file": "assets/img/prologue-return-of-odysseus.jpg",
+    "title": "Odysseus returns to Penelope, watched by Laertes, Telemachus and Eumaeus: Melian terracotta relief plaque, c. 460–450 BCE, Metropolitan Museum of Art 30.11.9",
+    "author": "Greek, Melian, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253053",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/gr30.11.9.R.jpg",
+    "width": 2016,
+    "height": 1544,
+    "note": "",
+    "ref": "253053",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1930 (30.11.9)"
   },
   "prologue-rhapsode-amphora": {
     "file": "assets/img/prologue-rhapsode-amphora.jpg",
