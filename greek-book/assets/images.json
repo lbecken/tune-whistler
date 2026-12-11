@@ -2194,6 +2194,83 @@
       0.6
     ]
   },
+  "c12-gift-asklepios-relief": {
+    "file": "assets/img/c12-gift-asklepios-relief.jpg",
+    "title": "Votive relief depicting Asclepius and his daughters (4th cent. B.C.) at the National Archaeological Museum",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Votive_relief_depicting_Asclepius_and_his_daughters_(4th_cent._B.C.)_at_the_National_Archaeological_Museum.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Votive_relief_depicting_Asclepius_and_his_daughters_%284th_cent._B.C.%29_at_the_National_Archaeological_Museum.jpg",
+    "width": 1950,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Votive relief depicting Asclepius and his daughters (4th cent. B.C.) at the National Archaeological Museum.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3508,
+      4678
+    ]
+  },
+  "c12-gift-goat-lekythos": {
+    "file": "assets/img/c12-gift-goat-lekythos.jpg",
+    "title": "Theseus Painter - ABV extra - sacrifice of a goat - Piraeus AM 7339 - 01",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Theseus_Painter_-_ABV_extra_-_sacrifice_of_a_goat_-_Piraeus_AM_7339_-_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Theseus_Painter_-_ABV_extra_-_sacrifice_of_a_goat_-_Piraeus_AM_7339_-_01.jpg/1280px-Theseus_Painter_-_ABV_extra_-_sacrifice_of_a_goat_-_Piraeus_AM_7339_-_01.jpg",
+    "width": 1261,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Theseus Painter - ABV extra - sacrifice of a goat - Piraeus AM 7339 - 01.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      1989,
+      4103
+    ]
+  },
+  "c12-gift-hephaisteion": {
+    "file": "assets/img/c12-gift-hephaisteion.jpg",
+    "title": "Hephaisteion, Athens, Greece, 20240531 1427 9753",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hephaisteion,_Athens,_Greece,_20240531_1427_9753.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Hephaisteion%2C_Athens%2C_Greece%2C_20240531_1427_9753.jpg",
+    "width": 2600,
+    "height": 2305,
+    "note": "",
+    "ref": "File:Hephaisteion, Athens, Greece, 20240531 1427 9753.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      3791,
+      3361
+    ]
+  },
+  "c12-gift-pitsa": {
+    "file": "assets/img/c12-gift-pitsa.jpg",
+    "title": "Painting on wood panel of sacrificial procession from Pitsa (cave of the Charites) - Athen NAM 16464",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Painting_on_wood_panel_of_sacrificial_procession_from_Pitsa_(cave_of_the_Charites)_-_Athen_NAM_16464.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Painting_on_wood_panel_of_sacrificial_procession_from_Pitsa_%28cave_of_the_Charites%29_-_Athen_NAM_16464.jpg/3840px-Painting_on_wood_panel_of_sacrificial_procession_from_Pitsa_%28cave_of_the_Charites%29_-_Athen_NAM_16464.jpg",
+    "width": 2600,
+    "height": 1299,
+    "note": "",
+    "ref": "File:Painting on wood panel of sacrificial procession from Pitsa (cave of the Charites) - Athen NAM 16464.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5075,
+      2535
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",

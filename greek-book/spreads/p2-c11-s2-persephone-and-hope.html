@@ -7,14 +7,19 @@
     .c11p .ln { font: 400 7.4pt/1 var(--f-sans); color: var(--ink-soft); white-space: nowrap; font-style: normal; }
 
     /* seeds comparison */
-    .c11p .seeds { display: grid; grid-template-columns: repeat(4, 1fr); column-gap: 0; margin-top: 2.4mm; }
-    .c11p .seeds > div { padding: 0 2.6mm; display: flex; flex-direction: column; gap: 1.2mm; font: 400 7.8pt/10.2pt var(--f-sans); color: var(--ink); }
+    .c11p .box.how .cap { font: 400 7.4pt/9.8pt var(--f-sans); color: var(--ink-soft); margin-top: 1.4mm; }
+    .c11p .box.how .cap b { color: var(--ink); }
+    .c11p .box.myth { display: flex; flex-direction: column; }
+    .c11p .seeds { flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); margin-top: 2.6mm; padding-top: 2.6mm; border-top: .25mm solid var(--rule); align-items: start; }
+    .c11p .seeds > div { display: flex; flex-direction: column; gap: 1mm; padding: 0 2.4mm; font: 400 7.6pt/9.8pt var(--f-sans); color: var(--ink); }
     .c11p .seeds > div + div { border-left: .25mm solid var(--rule); }
-    .c11p .seeds .src { font: 700 7.2pt/9.4pt var(--f-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+    .c11p .seeds .top { display: flex; align-items: center; gap: 2.4mm; }
+    .c11p .seeds .pie { width: 12mm; height: 12mm; display: block; flex: none; }
+    .c11p .seeds .src { display: block; font: 700 7pt/9pt var(--f-sans); letter-spacing: .04em; text-transform: uppercase; color: var(--accent); }
     .c11p .seeds .n { font: 600 22pt/1 var(--f-display); color: var(--ink); }
-    .c11p .seeds .n small { font: 400 8pt/1 var(--f-sans); color: var(--ink-soft); margin-left: 1mm; }
-    .c11p .seeds svg { display: block; width: 100%; height: auto; }
-    .c11p .seeds .none .n { color: var(--terracotta); }
+    .c11p .seeds .n small { font: 400 7.6pt/1 var(--f-sans); color: var(--ink-soft); margin-left: 1mm; }
+    .c11p .seeds .dots { display: block; width: 100%; max-width: 25mm; height: auto; }
+    .c11p .seeds .none .n, .c11p .seeds .none .src { color: var(--terracotta); }
 
     /* telesterion plan */
     .c11p .plan { display: flex; flex-direction: column; gap: 1.6mm; margin: 0; }
@@ -34,6 +39,126 @@
     .c11p .box.words blockquote { font-size: 10.5pt; line-height: 14pt; }
   </style>
 
-@@BODY@@
+  <!-- ===================== LEFT PAGE: Persephone ===================== -->
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 11 · The Underworld</div>
+    <h1>Persephone’s Return</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Hades seized Demeter’s daughter; her grief nearly starved the world. The settlement brought a yearly return and a secret rite promising <b>a better lot after death.</b></p>
+
+  <figure class="hero" style="grid-column: bleed-l / c12e; grid-row: r3 / r7e; --pos: 50% 38%">
+    <img data-img="c11-pers-return-krater" alt="Red-figure mixing bowl: a young woman rises from the ground beside Hermes in his winged hat; a woman holding two torches turns toward her, and a woman with a sceptre waits on the right.">
+    <figcaption class="left"><b>Persephone comes back.</b> She rises beside Hermes; a torch-bearing goddess, probably Hecate, leads her to Demeter (right). Persephone Painter, c. 440 BCE; Metropolitan Museum, New York.</figcaption>
+  </figure>
+
+  <div class="text dropcap" style="grid-column: c1 / c5e; grid-row: r8 / r12e">
+    <p>The fullest telling is the <i>Homeric Hymn to Demeter</i>, around 600 BCE. Hades carries Persephone off in his golden chariot, against her will and with Zeus’ consent <span class="xref" data-chapter="9">Chapter 9</span></p>
+    <p>Demeter searches nine days, then stops every seed from sprouting until Zeus gives way. But Hades has secretly fed Persephone one pomegranate seed <span class="ln">(372)</span>: for a third of every year she must live below.</p>
+    <p>Greeks themselves linked the story to the farming year, but scholars still argue over which season she spends below. In the Hymn the great famine happens once; the yearly part is Persephone’s return with the spring flowers.</p>
+  </div>
+
+  <aside class="box myth" style="grid-column: c6 / c12e; grid-row: r8 / r10e">
+    <p class="claim">Persephone ate six seeds, so she spends six months below.</p>
+    <p class="truth">No ancient source has six seeds. Black shows her time below.</p>
+    <div class="seeds">
+      <div class=""><div class="top"><svg class="pie" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#E3D6BE" stroke="var(--ink-soft)" stroke-width=".3"/><path d="M10 10 L10 1 A9 9 0 0 1 17.79 14.5 Z" fill="var(--black-glaze)"/></svg><span class="n">1<small>seed</small></span></div><span class="src">Hymn to Demeter</span><svg class="dots" viewBox="0 0 30 5"><ellipse cx="2.0" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/></svg><span class="lab">A third of the year below</span></div>
+      <div class=""><div class="top"><svg class="pie" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#E3D6BE" stroke="var(--ink-soft)" stroke-width=".3"/><path d="M10 10 L10 1 A9 9 0 0 1 10 19 Z" fill="var(--black-glaze)"/></svg><span class="n">7<small>seeds</small></span></div><span class="src">Ovid, <i>Metamorphoses</i></span><svg class="dots" viewBox="0 0 30 5"><ellipse cx="2.0" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="6.2" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="10.4" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="14.6" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="18.8" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="23.0" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="27.2" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/></svg><span class="lab">The year split equally</span></div>
+      <div class=""><div class="top"><svg class="pie" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="#E3D6BE" stroke="var(--ink-soft)" stroke-width=".3"/><path d="M10 10 L10 1 A9 9 0 0 1 10 19 Z" fill="var(--black-glaze)"/></svg><span class="n">3<small>seeds</small></span></div><span class="src">Ovid, <i>Fasti</i></span><svg class="dots" viewBox="0 0 30 5"><ellipse cx="2.0" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="6.2" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/><ellipse cx="10.4" cy="2.4" rx="1.3" ry="1.9" fill="#A3243B"/></svg><span class="lab">“Twice three months” above</span></div>
+      <div class="none"><div class="top"><svg class="pie" viewBox="0 0 20 20"><circle cx="10" cy="10" r="9" fill="none" stroke="var(--terracotta)" stroke-width=".5" stroke-dasharray="1.6 1.1"/><text x="10" y="13.2" text-anchor="middle" style="font: 600 9px var(--f-display); fill: var(--terracotta)">?</text></svg><span class="n">6<small></small></span></div><span class="src">Six seeds</span><svg class="dots" viewBox="0 0 30 5"><ellipse cx="2.0" cy="2.4" rx="1.3" ry="1.9" fill="none" stroke="var(--terracotta)" stroke-width=".35" stroke-dasharray=".8 .6"/><ellipse cx="6.2" cy="2.4" rx="1.3" ry="1.9" fill="none" stroke="var(--terracotta)" stroke-width=".35" stroke-dasharray=".8 .6"/><ellipse cx="10.4" cy="2.4" rx="1.3" ry="1.9" fill="none" stroke="var(--terracotta)" stroke-width=".35" stroke-dasharray=".8 .6"/><ellipse cx="14.6" cy="2.4" rx="1.3" ry="1.9" fill="none" stroke="var(--terracotta)" stroke-width=".35" stroke-dasharray=".8 .6"/><ellipse cx="18.8" cy="2.4" rx="1.3" ry="1.9" fill="none" stroke="var(--terracotta)" stroke-width=".35" stroke-dasharray=".8 .6"/><ellipse cx="23.0" cy="2.4" rx="1.3" ry="1.9" fill="none" stroke="var(--terracotta)" stroke-width=".35" stroke-dasharray=".8 .6"/></svg><span class="lab">A modern retelling</span></div>
+    </div>
+  </aside>
+
+  <aside class="box words" style="grid-column: c6 / c12e; grid-row: r11 / r12e; align-self: end">
+    <blockquote>Happy is he among men upon earth who has seen these mysteries; but he who is uninitiate and who has no part in them, never has lot of like good things once he is dead, down in the darkness and gloom.</blockquote>
+    <p class="source"><i>Hymn to Demeter</i> 480–482 · tr. H. G. Evelyn-White, 1914</p>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE: hope after death ===================== -->
+  <figure class="fig" style="grid-column: c13 / c17e; grid-row: r1 / r6e; --pos: 50% 40%">
+    <img data-img="c11-pers-eleusinian-relief" alt="Tall marble relief: a goddess on the left and another on the right, holding a torch, stand on either side of a nude boy.">
+    <figcaption><b>Gifts of the goddesses.</b> Demeter (left) and Persephone with young Triptolemus, among the first taught the rites. Marble, c. 440–430 BCE; National Archaeological Museum, Athens.</figcaption>
+  </figure>
+
+  <div class="text cols-2" style="grid-column: c18 / c24e; grid-row: r1 / r3e">
+    <h3>The Mysteries at Eleusis</h3>
+    <p>The Hymn ends with Demeter teaching her rites at Eleusis. Any Greek who wished could be initiated; non-Greeks were excluded. Each autumn initiates walked the Sacred Way from Athens, about 20 km, entering the sanctuary by torchlight.</p>
+    <p>What was shown inside stayed so secret that we still do not know it. Around 200 BCE two young Acarnanians who wandered in uninitiated were put to death <span class="ln">(Livy 31.14)</span>. <span class="xref" data-chapter="12">Chapter 12</span></p>
+  </div>
+
+  <figure class="plan" style="grid-column: c18 / c21e; grid-row: r4 / r6e">
+    <svg viewBox="0 0 64 50" role="img" aria-label="Simplified plan of the Telesterion: a square hall with steps on all four sides, 42 columns in rows, the Anaktoron near the centre, pairs of doors on three sides and a portico on the east.">
+      <rect x="6" y="3" width="40" height="40" fill="#EFE6D4" stroke="var(--ink)" stroke-width=".9"/>
+      <g fill="none" stroke="var(--ink-soft)" stroke-width=".18">
+        <rect x="7" y="4" width="38" height="38"/><rect x="7.6" y="4.6" width="36.8" height="36.8"/>
+        <rect x="8.2" y="5.2" width="35.6" height="35.6"/><rect x="8.8" y="5.8" width="34.4" height="34.4"/>
+        <rect x="9.4" y="6.4" width="33.2" height="33.2"/><rect x="10" y="7" width="32" height="32"/>
+        <rect x="10.6" y="7.6" width="30.8" height="30.8"/><rect x="11.2" y="8.2" width="29.6" height="29.6"/>
+      </g>
+      <g fill="#EFE6D4">
+        <rect x="18" y="2.4" width="3" height="7"/><rect x="31" y="2.4" width="3" height="7"/>
+        <rect x="18" y="36.6" width="3" height="7"/><rect x="31" y="36.6" width="3" height="7"/>
+        <rect x="39.6" y="15" width="7" height="3"/><rect x="39.6" y="28" width="7" height="3"/>
+      </g>
+      <g fill="var(--accent)" id="c11p-cols">
+        <circle cx="14.5" cy="12.5" r=".75"/><circle cx="18.33" cy="12.5" r=".75"/><circle cx="22.17" cy="12.5" r=".75"/><circle cx="26" cy="12.5" r=".75"/><circle cx="29.83" cy="12.5" r=".75"/><circle cx="33.67" cy="12.5" r=".75"/><circle cx="37.5" cy="12.5" r=".75"/>
+        <circle cx="14.5" cy="16.7" r=".75"/><circle cx="18.33" cy="16.7" r=".75"/><circle cx="22.17" cy="16.7" r=".75"/><circle cx="26" cy="16.7" r=".75"/><circle cx="29.83" cy="16.7" r=".75"/><circle cx="33.67" cy="16.7" r=".75"/><circle cx="37.5" cy="16.7" r=".75"/>
+        <circle cx="14.5" cy="20.9" r=".75"/><circle cx="18.33" cy="20.9" r=".75"/><circle cx="22.17" cy="20.9" r=".75"/><circle cx="26" cy="20.9" r=".75"/><circle cx="29.83" cy="20.9" r=".75"/><circle cx="33.67" cy="20.9" r=".75"/><circle cx="37.5" cy="20.9" r=".75"/>
+        <circle cx="14.5" cy="25.1" r=".75"/><circle cx="18.33" cy="25.1" r=".75"/><circle cx="22.17" cy="25.1" r=".75"/><circle cx="26" cy="25.1" r=".75"/><circle cx="29.83" cy="25.1" r=".75"/><circle cx="33.67" cy="25.1" r=".75"/><circle cx="37.5" cy="25.1" r=".75"/>
+        <circle cx="14.5" cy="29.3" r=".75"/><circle cx="18.33" cy="29.3" r=".75"/><circle cx="22.17" cy="29.3" r=".75"/><circle cx="26" cy="29.3" r=".75"/><circle cx="29.83" cy="29.3" r=".75"/><circle cx="33.67" cy="29.3" r=".75"/><circle cx="37.5" cy="29.3" r=".75"/>
+        <circle cx="14.5" cy="33.5" r=".75"/><circle cx="18.33" cy="33.5" r=".75"/><circle cx="22.17" cy="33.5" r=".75"/><circle cx="26" cy="33.5" r=".75"/><circle cx="29.83" cy="33.5" r=".75"/><circle cx="33.67" cy="33.5" r=".75"/><circle cx="37.5" cy="33.5" r=".75"/>
+      </g>
+      <rect x="23" y="18.2" width="6" height="9.6" fill="var(--black-glaze)"/>
+      <rect x="46" y="3" width="4" height="40" fill="none" stroke="var(--ink)" stroke-width=".4"/>
+      <g fill="var(--ink)">
+        <circle cx="49" cy="4.6" r=".55"/><circle cx="49" cy="8.0" r=".55"/><circle cx="49" cy="11.4" r=".55"/><circle cx="49" cy="14.8" r=".55"/><circle cx="49" cy="18.2" r=".55"/><circle cx="49" cy="21.6" r=".55"/>
+        <circle cx="49" cy="25.0" r=".55"/><circle cx="49" cy="28.4" r=".55"/><circle cx="49" cy="31.8" r=".55"/><circle cx="49" cy="35.2" r=".55"/><circle cx="49" cy="38.6" r=".55"/><circle cx="49" cy="41.6" r=".55"/>
+      </g>
+      <line x1="29" y1="19" x2="51" y2="8.4" stroke="var(--ink)" stroke-width=".2"/>
+      <text class="lab" x="51.5" y="7.4">Anakto-</text>
+      <text class="lab" x="51.5" y="10.4">ron</text>
+      <text class="lab" x="51.5" y="20.5">Portico</text>
+      <text class="lab" x="51.5" y="23.5">of Philo</text>
+      <text class="sm" x="51.5" y="26.5">12 columns</text>
+      <line x1="6" y1="46.5" x2="46" y2="46.5" stroke="var(--ink)" stroke-width=".35"/>
+      <line x1="6" y1="45.5" x2="6" y2="47.5" stroke="var(--ink)" stroke-width=".35"/>
+      <line x1="46" y1="45.5" x2="46" y2="47.5" stroke="var(--ink)" stroke-width=".35"/>
+      <text class="sm" x="26" y="49.6" text-anchor="middle">about 51.5 m</text>
+      <text class="lab" x="57" y="47.4" text-anchor="middle">E →</text>
+    </svg>
+    <figcaption><b>The Telesterion,</b> simplified: eight rows of steps on all sides; 42 columns. Only the high priest entered the Anaktoron.</figcaption>
+  </figure>
+
+  <aside class="box greek" style="grid-column: c22 / c24e; grid-row: r4 / r6e">
+    <div class="word" lang="el">κυκεών</div>
+    <div class="translit">kykeōn <span class="pron">· kee-keh-OHN</span></div>
+    <p class="meaning">Barley meal and water with “soft mint”: grieving Demeter’s drink at Eleusis <span class="ln">(Hymn 206–210)</span>. Initiates probably copied her fast and her drink.</p>
+  </aside>
+
+  <aside class="box how" style="grid-column: c13 / c16e; grid-row: r7 / r12e">
+    <h3>Did Orpheus fail?</h3>
+    <img data-img="c11-pers-orpheus-cast" style="--pos: 50% 30%; height: 52mm; width: 100%; object-fit: cover" alt="Relief cast: Hermes on the left holds the wrist of a veiled woman, who touches the shoulder of a young man in a cap on the right.">
+    <p class="cap"><b>Hermes, Eurydice and Orpheus.</b> Cast of a Roman copy of a later-5th-century BCE Greek relief; Cambridge.</p>
+    <p>In Euripides’ <i>Alcestis</i>, Admetus speaks as if Orpheus’ song had worked. Plato’s gods give him only a phantom of his wife <span class="xref" data-chapter="34">Chapter 34</span>. The fatal look back is told fully by the Romans Virgil (29 BCE) and Ovid (c. 8 CE), who name her Eurydice.</p>
+  </aside>
+
+  <div class="panel3" style="grid-column: c17 / c20e; grid-row: r7 / r12e">
+    <h3 class="subhead">Gold for the journey</h3>
+    <figure class="fig" style="flex: 1 1 auto; min-height: 0">
+      <img data-img="c11-pers-petelia-tablet" style="--pos: 50% 30%" alt="A small sheet of gold foil inscribed in Greek, above a gold chain with a small tubular case.">
+      <figcaption><b>Petelia tablet,</b> southern Italy, 4th century BCE, with its later gold case; British Museum.</figcaption>
+    </figure>
+    <p>Some Greeks were buried with gold sheets of directions: avoid the first spring, by a white cypress; ask the guardians for water from the Lake of Memory. Linked to Dionysus’ mysteries, they are often called “Orphic”.</p>
+    <blockquote class="tab">Say: ‘I am a child of Earth and of Starry Heaven; But my race is of Heaven (alone).’</blockquote>
+    <p class="cite">Petelia tablet · tr. Gilbert Murray, 1903</p>
+  </div>
+
+  <div class="panel3" style="grid-column: c21 / c24e; grid-row: r7 / r12e">
+    <h3 class="subhead">What most Greeks did</h3>
+    <figure class="fig" style="flex: 1 1 auto; min-height: 0">
+      <img data-img="c11-pers-prothesis-lekythos" style="--pos: 50% 35%" alt="White-ground oil flask: a woman in red tears at her hair beside a draped bier; another mourner raises her hands to her head.">
+      <figcaption><b>Grief at the bier.</b> Oil flask made for a grave; Sabouroff Painter, c. 450 BCE; Metropolitan Museum.</figcaption>
+    </figure>
+    <p>Burial mattered: Elpenor’s ghost begs Odysseus for a grave <span class="xref" data-chapter="8">Chapter 8</span>. Athenian law had the dead laid out at home and carried out before sunrise the next day. At the Anthesteria festival, Athenians believed the spirits of the dead walked the city.</p>
+  </div>
 
 </section>
