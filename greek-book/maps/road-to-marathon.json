@@ -401,7 +401,7 @@
    "kind": "major",
    "badge": "3",
    "badgeColor": "#1D5C85",
-   "sub": "20 ships, 498",
+   "sub": "sends 20 ships",
    "pos": "SW"
   },
   {
@@ -411,7 +411,7 @@
    "kind": "major",
    "badge": "10",
    "badgeColor": "#A3232E",
-   "sub": "5 ships, 498; taken, 490",
+   "sub": "sends 5 ships; taken, 490",
    "pos": "W"
   },
   {

@@ -22,11 +22,11 @@
 
     .p4c24s1 .p4c24s1-herocap { margin: 2.2mm 0 0; font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); }
     .p4c24s1 .p4c24s1-herocap b { color: var(--ink); }
-    .p4c24s1 .p4c24s1-left .p4c24s1-rule { margin-top: auto; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
+    .p4c24s1 .p4c24s1-left .p4c24s1-rule { border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
     .p4c24s1 .p4c24s1-left .p4c24s1-rule .p4c24s1-lbl { margin-bottom: 2mm; }
-    .p4c24s1 .p4c24s1-customs { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; flex-direction: column; gap: 1.4mm; }
+    .p4c24s1 .p4c24s1-customs { margin-top: auto; border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; flex-direction: column; gap: 1.4mm; }
     .p4c24s1 .p4c24s1-customs p { margin: 0; font: 400 9pt/12.4pt var(--f-sans); color: var(--ink); }
-    .p4c24s1 .p4c24s1-customs .p4c24s1-big { margin: 1mm 0 .6mm; font: italic 400 21pt/25pt var(--f-serif); white-space: nowrap; color: var(--ink); }
+    .p4c24s1 .p4c24s1-customs .p4c24s1-big { margin: 1mm 0 .6mm; font: italic 400 19pt/22pt var(--f-serif); white-space: nowrap; color: var(--ink); }
     .p4c24s1 .p4c24s1-customs .p4c24s1-src { font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); }
     .p4c24s1 .p4c24s1-next { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; flex-direction: column; gap: 1.4mm; }
     .p4c24s1 .p4c24s1-next p { margin: 0; font: 400 8.4pt/11.4pt var(--f-sans); color: var(--ink); }
@@ -40,7 +40,7 @@
     .p4c24s1 .p4c24s1-method { display: grid; grid-template-columns: 109.3mm 1fr; column-gap: 6mm; align-content: start; }
     .p4c24s1 .p4c24s1-method .p4c24s1-lbl { grid-column: 1 / -1; margin-bottom: 2.4mm; }
     .p4c24s1 .p4c24s1-rule { margin: 0; }
-    .p4c24s1 .p4c24s1-rule blockquote { margin: 0; font: italic 400 17pt/21pt var(--f-serif); color: var(--ink); text-indent: -2.6mm; padding-left: 2.6mm; }
+    .p4c24s1 .p4c24s1-rule blockquote { margin: 0; font: italic 400 15.5pt/19pt var(--f-serif); color: var(--ink); text-indent: -2.6mm; padding-left: 2.6mm; }
     .p4c24s1 .p4c24s1-rule cite { display: block; margin-top: 1.6mm; padding-left: 2.4mm; font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); font-style: normal; }
     .p4c24s1 .p4c24s1-tools { display: flex; flex-direction: column; gap: 2mm; border-left: .25mm solid var(--rule); padding-left: 4mm; }
     .p4c24s1 .p4c24s1-tools p { margin: 0; font: 400 7.9pt/10.6pt var(--f-sans); color: var(--ink); }
@@ -76,7 +76,7 @@
     .p4c24s1 .p4c24s1-card .p4c24s1-cap { margin: auto 0 0; font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
     .p4c24s1 .p4c24s1-card .p4c24s1-cap b { color: var(--ink); }
     .p4c24s1 .p4c24s1-stamp { display: block; transform: rotate(-5deg); transform-origin: left center; }
-    .p4c24s1 .p4c24s1-pic .p4c24s1-stamp { position: absolute; left: 2.2mm; bottom: 2.4mm; }
+    .p4c24s1 .p4c24s1-pic .p4c24s1-stamp { position: absolute; left: 2.2mm; top: 3mm; }
     .p4c24s1 .p4c24s1-body > .p4c24s1-stamp { position: absolute; top: -2.6mm; right: 2.4mm; transform: rotate(4deg); transform-origin: center; }
     .p4c24s1 .p4c24s1-card:not(:has(.p4c24s1-pic)) .p4c24s1-body { padding-top: 6.4mm; }
     .p4c24s1 svg.p4c24s1-stamp text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 2.9px; letter-spacing: .2px; text-anchor: middle; fill: currentColor; }
@@ -87,6 +87,9 @@
     .p4c24s1 .p4c24s1-bad { color: var(--c24-bad); }
     .p4c24s1 .p4c24s1-doubt { color: var(--c24-doubt); }
 
+    .p4c24s1 .p4c24s1-rbot { display: flex; flex-direction: column; gap: 4mm; min-height: 0; }
+    .p4c24s1 .p4c24s1-row2 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; flex: 0 0 auto; }
+    .p4c24s1 .p4c24s1-rbot .p4c24s1-chart { flex: 1 1 auto; justify-content: flex-start; }
     /* Babylon bars */
     .p4c24s1 svg.p4c24s1-bars { display: block; width: 100%; height: auto; margin-top: .4mm; }
     .p4c24s1 svg.p4c24s1-bars text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-size: 2.6px; fill: #1E1A17; }
@@ -98,11 +101,11 @@
     .p4c24s1 .p4c24s1-chart h3 { font: 600 15pt/1 var(--f-display); color: #14425F; margin: 0 0 .6mm; }
     .p4c24s1 .p4c24s1-chart table { width: 100%; border-collapse: collapse; table-layout: fixed; }
     .p4c24s1 .p4c24s1-chart th { font: 700 7pt/1.2 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: #14425F; text-align: left; padding: 0 2mm 1.2mm 0; border-bottom: .35mm solid #14425F; }
-    .p4c24s1 .p4c24s1-chart td { font: 400 7.6pt/9.8pt var(--f-sans); color: var(--ink); vertical-align: top; padding: 2.5mm 2mm 2.5mm 0; border-bottom: .25mm solid #A9C2CC; }
+    .p4c24s1 .p4c24s1-chart td { font: 400 7.6pt/9.8pt var(--f-sans); color: var(--ink); vertical-align: top; padding: 2.8mm 2mm 2.8mm 0; border-bottom: .25mm solid #A9C2CC; }
     .p4c24s1 .p4c24s1-chart tr:last-child td { border-bottom: 0; }
     .p4c24s1 .p4c24s1-chart td:first-child { font-weight: 700; }
     .p4c24s1 .p4c24s1-chart td.p4c24s1-ag { padding-left: 4.2mm; position: relative; }
-    .p4c24s1 .p4c24s1-chart td.p4c24s1-ag::before { content: ""; position: absolute; left: 0; top: 3.1mm; width: 2.6mm; height: 2.6mm; border-radius: 50%; background: var(--c24-ok); }
+    .p4c24s1 .p4c24s1-chart td.p4c24s1-ag::before { content: ""; position: absolute; left: 0; top: 3.4mm; width: 2.6mm; height: 2.6mm; border-radius: 50%; background: var(--c24-ok); }
     .p4c24s1 .p4c24s1-chart td.p4c24s1-ag.p4c24s1-mid::before { background: var(--c24-mid); }
     .p4c24s1 .p4c24s1-chart td.p4c24s1-see { text-align: right; padding-right: 0; }
   </style>
@@ -130,10 +133,10 @@
   </svg>
 
   <!-- ===================== LEFT PAGE ===================== -->
-  <figure class="hero p4c24s1-hero" style="grid-column: bleed-l / c6e; grid-row: bleed-t / r7e; --pos: 50% 40%">
+  <figure class="hero p4c24s1-hero" style="grid-column: bleed-l / c6e; grid-row: bleed-t / r9e; --pos: 45% 40%">
     <img data-img="c24s1-herodotus-bust" alt="A white marble bust of a bearded man with thick wavy hair and a long curling beard, Greek letters carved across the chest.">
   </figure>
-  <p class="p4c24s1-herocap" style="grid-column: c1 / c6e; grid-row: r8 / r8e"><b>No portrait from life survives.</b> This Roman copy, 2nd century CE, is labelled ΗΡΟΔΟΤΟϹ. The Met, New York.</p>
+  <p class="p4c24s1-herocap" style="grid-column: c1 / c6e; grid-row: r10 / r10e"><b>No portrait from life survives.</b> This Roman copy, 2nd century CE, is labelled ΗΡΟΔΟΤΟϹ. The Met, New York.</p>
 
   <div class="p4c24s1-left" style="grid-column: c7 / c12e; grid-row: r1 / r8e">
     <header class="chapter-head">
@@ -150,13 +153,11 @@
       <blockquote>“though it be my business to set down that which is told me, to believe it is none at all of my business”</blockquote>
       <cite>7.152 · trans. A. D. Godley, 1922</cite>
     </figure>
-  </div>
-
-  <div class="p4c24s1-customs" style="grid-column: c1 / c6e; grid-row: r9 / r10e">
-    <div class="p4c24s1-lbl">Customs differ</div>
-    <p class="p4c24s1-big">“use and wont is lord of all”</p>
-    <p>So ends a story of opposite customs: words he credits to Pindar.</p>
-    <p class="p4c24s1-src">Herodotus 3.38 · trans. A. D. Godley, 1921</p>
+    <div class="p4c24s1-customs">
+      <div class="p4c24s1-lbl">Customs differ</div>
+      <p class="p4c24s1-big">“use and wont is lord of all”</p>
+      <p class="p4c24s1-src">3.38, crediting the poet Pindar · trans. A. D. Godley, 1921</p>
+    </div>
   </div>
 
   <aside class="box epic" style="grid-column: c7 / c12e; grid-row: r9 / r10e">
@@ -171,7 +172,7 @@
 
   <div class="p4c24s1-next" style="grid-column: c7 / c12e; grid-row: r11 / r12e">
     <div class="p4c24s1-lbl">Before and after</div>
-    <p>Met him already? <span class="xref" data-chapter="12">Chapter 12</span>, <span class="xref" data-chapter="14">14</span>, <span class="xref" data-chapter="15">15</span>, <span class="xref" data-chapter="16">16</span>, <span class="xref" data-chapter="18">18</span>. Thucydides, a generation later, wanted to write</p>
+    <p>Met him already? <span class="xref" data-chapter="12">Chapter 12</span>, <span class="xref" data-chapter="14">14</span>, <span class="xref" data-chapter="15">15</span>, <span class="xref" data-chapter="16">16</span>, <span class="xref" data-chapter="18">18</span>. Thucydides, a generation later, wanted his work to be</p>
     <p class="p4c24s1-big">“a possession for all time”</p>
     <p class="p4c24s1-src">trans. Crawley <span class="xref" data-chapter="33">Chapter 33</span></p>
   </div>
@@ -236,7 +237,9 @@
       <p class="p4c24s1-cap"><b>Himalayan marmot,</b> Ladakh, India.</p>
     </div>
   </article>
-  <article class="p4c24s1-card" style="grid-column: c13 / c16e; grid-row: r7 / r8e">
+  <div class="p4c24s1-rbot" style="grid-column: c13 / c24e; grid-row: r7 / r12e">
+  <div class="p4c24s1-row2">
+  <article class="p4c24s1-card">
     <div class="p4c24s1-body">
       <svg class="p4c24s1-stamp p4c24s1-ok" viewBox="0 0 32.6 7.4" width="32.6mm" height="7.4mm" role="img" aria-label="Probably true"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="32.0" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="30.6" height="5.4" rx=".5"/><text x="16.30" y="4.8">PROBABLY TRUE</text></g></svg>
       <h4>Around Africa</h4>
@@ -244,7 +247,7 @@
       <p class="p4c24s1-now">Many historians think that very detail shows the voyage happened. Unproved.</p>
     </div>
   </article>
-  <article class="p4c24s1-card" style="grid-column: c17 / c20e; grid-row: r7 / r8e">
+  <article class="p4c24s1-card">
     <div class="p4c24s1-body">
       <svg class="p4c24s1-stamp p4c24s1-bad" viewBox="0 0 32.6 7.4" width="32.6mm" height="7.4mm" role="img" aria-label="Wrong in size"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="32.0" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="30.6" height="5.4" rx=".5"/><text x="16.30" y="4.8">WRONG IN SIZE</text></g></svg>
       <h4>Babylon’s walls</h4>
@@ -257,17 +260,18 @@
       </svg>
     </div>
   </article>
-  <article class="p4c24s1-card" style="grid-column: c21 / c24e; grid-row: r7 / r8e">
+  <article class="p4c24s1-card">
     <div class="p4c24s1-body">
       <svg class="p4c24s1-stamp p4c24s1-doubt" viewBox="0 0 32.6 7.4" width="32.6mm" height="7.4mm" role="img" aria-label="He doubted it"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="32.0" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="30.6" height="5.4" rx=".5"/><text x="16.30" y="4.8">HE DOUBTED IT</text></g></svg>
       <h4>The phoenix</h4>
       <p class="p4c24s1-said">“I myself have never seen it, but only pictures of it” <span class="p4c24s1-loc">2.73</span></p>
-      <p class="p4c24s1-now">A priests’ tale he did not believe.</p>
+      <p class="p4c24s1-now">He reports a priests’ tale and does not believe it.</p>
     </div>
   </article>
+  </div>
 
   <!-- evidence chart -->
-  <div class="p4c24s1-chart" style="grid-column: c13 / c24e; grid-row: r9 / r12e">
+  <div class="p4c24s1-chart">
     <div class="p4c24s1-lbl">How do we know?</div>
     <h3>Checking him</h3>
     <table>
@@ -282,6 +286,7 @@
         <tr><td>“Themistocles Decree”</td><td>Inscription carved c. 3rd century BCE</td><td>claims 480 BCE</td><td class="p4c24s1-ag p4c24s1-mid">Disputed: perhaps a true core</td><td class="p4c24s1-see"><span class="xref" data-chapter="23">23</span></td></tr>
       </tbody>
     </table>
+  </div>
   </div>
 
 </section>
