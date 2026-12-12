@@ -15,7 +15,7 @@
  "projection": {
   "type": "conicEqualArea",
   "offset": [
-   1.2,
+   -0.8,
    0
   ]
  },
@@ -56,8 +56,8 @@
  "legend": false,
  "scalebar": {
   "position": [
-   358,
-   158
+   362,
+   161
   ],
   "km": 500,
   "miles": true,
@@ -907,10 +907,10 @@
   },
   {
    "text": "BLACK SEA",
-   "lon": 37.6,
-   "lat": 42.7,
+   "lon": 39.6,
+   "lat": 41.75,
    "kind": "sea",
-   "size": 8.5,
+   "size": 8,
    "spacing": 0.3
   },
   {
@@ -976,8 +976,8 @@
   },
   {
    "text": "MEDIA",
-   "lon": 50.6,
-   "lat": 35.4,
+   "lon": 46.4,
+   "lat": 36.1,
    "kind": "region",
    "sub": "Māda",
    "subSize": 7.2,
@@ -1009,8 +1009,8 @@
   },
   {
    "text": "EGYPT",
-   "lon": 29.2,
-   "lat": 26.6,
+   "lon": 30.9,
+   "lat": 28.3,
    "kind": "region",
    "sub": "Mudrāya",
    "subSize": 7.2,
@@ -1321,7 +1321,7 @@
    "lon": 28.97,
    "lat": 41.01,
    "kind": "city",
-   "pos": "NE",
+   "pos": "S",
    "sub": "bridge of boats, c. 513",
    "subSize": 7
   },
@@ -1372,8 +1372,8 @@
   },
   {
    "text": "Nile",
-   "lon": 32.1,
-   "lat": 26.6,
+   "lon": 32.55,
+   "lat": 25.3,
    "kind": "river",
    "rotate": -75
   },
@@ -1386,10 +1386,10 @@
   },
   {
    "text": "Tigris",
-   "lon": 45.6,
-   "lat": 33.6,
+   "lon": 46.1,
+   "lat": 32.6,
    "kind": "river",
-   "rotate": -55
+   "rotate": -50
   },
   {
    "text": "Indus",
