@@ -1,0 +1,231 @@
+<section class="spread p4c22s1" data-part="4" data-chapter="22" data-title="Thermopylae" data-from="-481" data-to="-480" data-dates="Xerxes invades, 481–480 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 22, spread 1 (Xerxes' route map) */
+    .p4c22s1 .panel-paper { background: color-mix(in srgb, var(--paper) 95%, transparent); box-shadow: .4mm .4mm 3mm rgba(30,26,23,.2); }
+    .p4c22s1 .head-panel { padding: 13mm 5mm 4.5mm 12mm; display: flex; flex-direction: column; gap: 3mm; border-bottom: .6mm solid var(--accent); }
+    .p4c22s1 .head-panel .standfirst { font-size: 10.6pt; line-height: 14pt; }
+    .p4c22s1 .head-panel .source { padding-left: 0; }
+    /* the map tool sets scale-bar text at 6.6 pt; lift it to the 7 pt minimum */
+    .p4c22s1 #map-xerxes-route .map-xerxes-route-t0 { font-size: 7px; }
+    /* map key */
+    .p4c22s1 .key { padding: 2.6mm 3mm 2.4mm 12mm; font: 400 7.2pt/9.2pt var(--f-sans); color: var(--ink); }
+    .p4c22s1 .key h4 { font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); margin: 0 0 1.6mm; }
+    .p4c22s1 .key ul { list-style: none; margin: 0; padding: 0; }
+    .p4c22s1 .key li { margin: 0 0 .6mm; display: flex; align-items: center; gap: 1.6mm; }
+    .p4c22s1 .key .ln { flex: none; width: 6mm; height: 0; border-top: .5mm solid #A3232E; }
+    .p4c22s1 .key .ln.dash { border-top-style: dashed; }
+    .p4c22s1 .key .ln.sea { border-top: .4mm dashed #2F6CA3; }
+    .p4c22s1 .key .ln.dot { border-top: .4mm dotted #A3232E; }
+    .p4c22s1 .key .bd { flex: none; width: 3.2mm; height: 3.2mm; border-radius: 50%; background: #A3232E; color: #fff; font: 700 6.4pt/3.2mm var(--f-sans); text-align: center; }
+    .p4c22s1 .key .bd.sea { background: #2F6CA3; }
+    .p4c22s1 .key .sw { flex: none; width: 3.2mm; height: 3.2mm; border-radius: .6mm; background: var(--c); }
+    .p4c22s1 .key .note { margin-top: 1.2mm; padding-top: 1.1mm; border-top: .25mm solid var(--rule); font: italic 400 7pt/9pt var(--f-serif); color: var(--ink-soft); }
+    /* engineering insets */
+    .p4c22s1 .works { padding: 3mm 3.4mm; display: flex; flex-direction: column; gap: 2mm; }
+    .p4c22s1 .works h4 { font: 700 7.5pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
+    .p4c22s1 .works h4 span { font: italic 400 7.4pt/1 var(--f-serif); letter-spacing: 0; text-transform: none; color: var(--ink-soft); margin-left: 1.4mm; }
+    .p4c22s1 .works p { margin: 0; font: 400 7.6pt/9.8pt var(--f-sans); color: var(--ink); }
+    .p4c22s1 .works .rule { border-top: .3mm solid var(--rule); margin: .6mm 0; }
+    .p4c22s1 .works svg { display: block; width: 100%; height: auto; }
+    .p4c22s1 .dg text { font-family: var(--f-sans); font-size: 7.2px; fill: #2B2622; }
+    .p4c22s1 .dg .it { font-family: var(--f-serif); font-style: italic; fill: #5A5048; }
+    .p4c22s1 .dg .b { font-weight: 700; }
+    .p4c22s1 .dg .ldr { stroke: #5A5048; stroke-width: .35; fill: none; }
+    /* lower band */
+    .p4c22s1 .subhead { font: 700 7.5pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); padding-bottom: 1.6mm; border-bottom: .3mm solid var(--rule); margin: 0 0 2.4mm; }
+    .p4c22s1 .pull blockquote { font-size: 16pt; line-height: 18.5pt; }
+    .p4c22s1 .nums p { margin: 0 0 1.6mm; font: 400 8pt/10.6pt var(--f-sans); }
+    .p4c22s1 .nums p b { color: var(--accent); }
+    .p4c22s1 .src { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    /* parade of nations */
+    .p4c22s1 .parade { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; }
+    .p4c22s1 .nation { background: color-mix(in srgb, var(--accent) 7%, var(--paper)); border-top: .6mm solid var(--accent); padding: 2.4mm 2.4mm 2.2mm; display: flex; flex-direction: column; gap: 1.2mm; }
+    .p4c22s1 .nation svg { width: 13mm; height: 13mm; display: block; }
+    .p4c22s1 .nation h4 { margin: 0; font: 600 10.5pt/1.1 var(--f-display); color: var(--ink); }
+    .p4c22s1 .nation p { margin: 0; font: 400 7.4pt/9.4pt var(--f-sans); color: var(--ink); }
+    .p4c22s1 .ico { fill: none; stroke: #A3232E; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+    .p4c22s1 .ico .f { fill: #A3232E; stroke: none; }
+    .p4c22s1 .ico .w { fill: #F4EEE2; }
+  </style>
+
+  <!-- ===== the route map, full width ===== -->
+  <figure class="map z-back" data-svg="assets/maps/xerxes-route.svg" style="grid-column: bleed-l / bleed-r; grid-row: bleed-t / r7e"></figure>
+
+  <!-- ===== chapter head ===== -->
+  <div class="head-panel panel-paper" style="grid-column: bleed-l / c4e; grid-row: bleed-t / r5e; align-self: start">
+    <header class="chapter-head sm">
+      <div class="kicker">Chapter 22 · Thermopylae</div>
+      <h1>The Great King Comes</h1>
+    </header>
+    <p class="standfirst">Ten years after Marathon, Xerxes came in person, with what Herodotus called “by much the greatest” armament ever known. He cut a canal through one peninsula and bridged the sea between Asia and Europe. <b>Many Greeks gave in. Some swore to fight.</b></p>
+    <p class="source">Herodotus 7.20 · trans. A. D. Godley, 1922</p>
+  </div>
+
+  <!-- ===== key ===== -->
+  <div class="key panel-paper" style="grid-column: bleed-l / c4e; grid-row: r6 / r7e; align-self: end">
+    <h4>The march of 480 BCE</h4>
+    <ul>
+      <li><span class="ln"></span>Persian army; <span class="ln dash"></span>route approximate</li>
+      <li><span class="ln sea"></span>Persian fleet; <span class="ln dot"></span>on to Athens (<span class="xref" data-chapter="23">Chapter 23</span>)</li>
+      <li><span class="bd">1</span>Army stages <span class="bd sea">A</span>Fleet stages</li>
+      <li><span class="sw" style="--c:#1E6E68"></span>Resisted <span class="sw" style="--c:#6A4C93"></span>Sided with Persia <span class="sw" style="--c:#7D746B"></span>Stayed out</li>
+    </ul>
+    <p class="note">Modern coastline. Food depots at the White Headland and Tyrodiza: sites unknown.</p>
+  </div>
+
+  <!-- ===== the two engineering works ===== -->
+  <div class="works panel-paper" style="grid-column: c19 / c24e; grid-row: r1 / r7e">
+    <h4>Bridging the Hellespont <span>reconstruction after Herodotus</span></h4>
+    <svg class="dg" viewBox="0 0 250 132" role="img" aria-label="Cross-section of a pontoon bridge: a ship at anchor carrying six cables, planks, brushwood and earth, with a fence on each side; beside it a plan of the two bridges across the strait">
+      <defs>
+        <pattern id="p4c22s1-earth" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#B98F62"/><circle cx="1" cy="1" r=".45" fill="#7A5634"/><circle cx="3" cy="3" r=".45" fill="#7A5634"/></pattern>
+        <pattern id="p4c22s1-water" width="10" height="4" patternUnits="userSpaceOnUse"><rect width="10" height="4" fill="#D3E2E6"/><path d="M0 2 q2.5 -1.4 5 0 t5 0" fill="none" stroke="#9DBBC6" stroke-width=".5"/></pattern>
+      </defs>
+      <!-- water -->
+      <rect x="4" y="74" width="136" height="54" fill="url(#p4c22s1-water)"/>
+      <!-- anchors and anchor lines -->
+      <path class="ldr" d="M30 80 L10 124 M110 80 L132 124" stroke-dasharray="1.6 1.2"/>
+      <path d="M6 124 h8 M10 120 v6 M7 126 q3 3 6 0" fill="none" stroke="#3B3530" stroke-width=".9"/>
+      <path d="M128 124 h8 M132 120 v6 M129 126 q3 3 6 0" fill="none" stroke="#3B3530" stroke-width=".9"/>
+      <!-- hull, end view -->
+      <path d="M26 62 L114 62 L106 86 Q70 98 34 86 Z" fill="#8A5A36" stroke="#3B3530" stroke-width=".8"/>
+      <path d="M30 70 H110" stroke="#6E4628" stroke-width=".6"/>
+      <!-- six cables: 2 flax (dark), 4 papyrus (light) -->
+      <g stroke="#3B3530" stroke-width=".6">
+        <circle cx="37" cy="58" r="4" fill="#5B4A34"/><circle cx="103" cy="58" r="4" fill="#5B4A34"/>
+        <circle cx="53" cy="58" r="4" fill="#E2CF8F"/><circle cx="64" cy="58" r="4" fill="#E2CF8F"/>
+        <circle cx="76" cy="58" r="4" fill="#E2CF8F"/><circle cx="87" cy="58" r="4" fill="#E2CF8F"/>
+      </g>
+      <!-- planks -->
+      <rect x="22" y="47" width="96" height="7" fill="#C9A26E" stroke="#3B3530" stroke-width=".6"/>
+      <path d="M38 47v7M54 47v7M70 47v7M86 47v7M102 47v7" stroke="#8C6A40" stroke-width=".5"/>
+      <!-- brushwood -->
+      <rect x="22" y="40" width="96" height="7" fill="#9AA36A"/>
+      <path d="M22 46 l4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5 4 -5 4 5" fill="none" stroke="#5E6A33" stroke-width=".55"/>
+      <!-- earth -->
+      <rect x="22" y="32" width="96" height="8" fill="url(#p4c22s1-earth)" stroke="#3B3530" stroke-width=".5"/>
+      <!-- fences -->
+      <g fill="#E8DCC4" stroke="#3B3530" stroke-width=".6">
+        <rect x="20" y="10" width="4" height="30"/><rect x="116" y="10" width="4" height="30"/>
+      </g>
+      <!-- labels (right) -->
+      <path class="ldr" d="M120 14 H146"/><text x="148" y="16.5">fence on each side, so the</text><text x="148" y="25">horses “should not be affrighted”</text>
+      <path class="ldr" d="M112 36 H146"/><text x="148" y="38.5">earth, stamped down</text>
+      <path class="ldr" d="M112 43.5 H146"/><text x="148" y="46">brushwood</text>
+      <path class="ldr" d="M112 50.5 H146"/><text x="148" y="53">planks</text>
+      <path class="ldr" d="M107 58 H146"/><text x="148" y="60.5"><tspan class="b">2 cables of flax</tspan> (dark;</text><text x="148" y="69">perhaps esparto grass, says Godley)</text>
+      <path class="ldr" d="M87 62 L92 78 H146"/><text x="148" y="80.5"><tspan class="b">4 of papyrus</tspan> (light)</text>
+      <path class="ldr" d="M108 82 L146 92"/><text x="148" y="94.5">ship at anchor</text>
+      <path class="ldr" d="M136 124 H146"/><text x="148" y="126.5">anchors up- and downstream</text>
+      <text class="it" x="4" y="7">one ship in the line, seen end on (not to scale)</text>
+    </svg>
+    <p>Herodotus says the new bridges rested on <b>360 and 314 ships</b> anchored side by side, across a strait he puts at seven stades (about 1.3 km). The army took seven days and seven nights to cross.</p>
+    <div class="rule"></div>
+    <h4>The Athos canal <span>about 2 km long</span></h4>
+    <svg class="dg" viewBox="0 0 250 92" role="img" aria-label="Cross-section of the buried Athos canal: a trench about 30 metres wide at the top, about 3 metres of water, buried under 15 to 18 metres of later sand and silt">
+      <defs>
+        <pattern id="p4c22s1-silt" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#E3D3B2"/><circle cx="1.2" cy="1.5" r=".45" fill="#A88F66"/><circle cx="3.7" cy="3.8" r=".4" fill="#A88F66"/></pattern>
+      </defs>
+      <!-- scale: 1 m = 2.6 units; ground today at y=10, canal floor 18 m down at y=56.8 -->
+      <rect x="4" y="10" width="170" height="74" fill="url(#p4c22s1-silt)"/>
+      <rect x="4" y="58" width="170" height="26" fill="#CDB78F"/>
+      <path d="M4 10 H174" stroke="#5E6A33" stroke-width="1.4"/>
+      <!-- trench: top 30 m = 78 units, sloping sides (outline approximate) -->
+      <path d="M50 44 L128 44 L114 57 L64 57 Z" fill="#D3E2E6" stroke="none"/>
+      <path d="M38 40 L64 57 L114 57 L140 40" fill="none" stroke="#3B3530" stroke-width=".9" stroke-dasharray="2 1.2"/>
+      <rect x="64" y="49.2" width="50" height="7.8" fill="#9DBBC6"/>
+      <path d="M57 49.2 H121" stroke="#2F6CA3" stroke-width=".7"/>
+      <!-- dimensions -->
+      <path class="ldr" d="M50 35 H128 M50 32 v6 M128 32 v6"/><text x="89" y="31" text-anchor="middle" class="b">about 30 m at the top</text>
+      <path class="ldr" d="M16 10.5 V57 M13 10.5 h6 M13 57 h6"/>
+      <text x="22" y="22">15–18 m of</text><text x="22" y="30">sand and silt</text>
+      <text x="6" y="7" class="it">ground today</text>
+      <path class="ldr" d="M114 53 H178"/><text x="180" y="51">water, probably</text><text x="180" y="59.5">about 3 m deep</text>
+      <path class="ldr" d="M136 42 L178 30"/><text x="180" y="27">sides sloped, the</text><text x="180" y="35.5">Phoenicians’ trick</text>
+      <text x="180" y="76" class="it">to scale; outline</text><text x="180" y="84" class="it">of the trench approximate</text>
+    </svg>
+    <p>Herodotus says gangs dug it in shifts for about three years, “under the lash”, and thought it pure show. A British–Greek team (Isserlin and colleagues) traced it by seismic survey and boreholes in the 1990s and early 2000s. It seems to have silted up quickly.</p>
+  </div>
+
+  <!-- ===== main text ===== -->
+  <div class="text cols-2 dropcap" style="grid-column: c1 / c8e; grid-row: r8 / r12e">
+    <p>Darius died in 486 BCE. His son Xerxes first crushed a revolt in Egypt; Babylonia rebelled too, probably in 484 BCE. Then, Herodotus says, he spent four years preparing. A Persian fleet had been wrecked off Mount Athos in 492 BCE (<span class="xref" data-chapter="21">Chapter 21</span>), so Xerxes had a canal cut behind it.</p>
+    <h3>Whipping the sea</h3>
+    <p>When a storm broke the first bridges, Herodotus says, Xerxes had the Hellespont given 300 lashes and a pair of fetters thrown in, and scolded as “Thou bitter water” (tr. Godley, 1922). He had also heard that it was branded. The builders were beheaded. This is Herodotus’ picture of a king without limits.</p>
+    <h3>The Greek side</h3>
+    <p>Late in 481 BCE the Greeks who meant to resist met at the Isthmus of Corinth and shelved their own wars, above all Athens against Aegina. Their spies at Sardis were caught, shown the whole army and sent home, so that the news would make the Greeks give in. Xerxes even let Greek-bound grain ships pass: what harm, he asked, in carrying food where he was going himself?</p>
+    <p>Help was scarce. Argos stayed neutral. Crete stayed out on Delphi’s advice. Corcyra’s 60 ships waited to see who would win. Gelon of Syracuse offered 200 warships if he could command; refused, he said the Greeks’ year “has lost its spring” (tr. Godley). At Tempe about 10,000 hoplites held the pass for a few days, then withdrew, and Thessaly joined Persia.</p>
+  </div>
+
+  <!-- ===== Demaratus and the mythbuster ===== -->
+  <div class="stack" style="grid-column: c9 / c12e; grid-row: r8 / r12e">
+    <figure class="pull">
+      <blockquote>Free they are, yet not wholly free; for law is their master, whom they fear much more than your men fear you.</blockquote>
+      <cite>Demaratus, an exiled Spartan king, to Xerxes · Herodotus 7.104 · trans. A. D. Godley, 1922</cite>
+    </figure>
+    <aside class="box myth grow">
+      <p class="claim">All Greece rose against the invader.</p>
+      <p class="truth">Herodotus lists those who gave Xerxes earth and water: the Thessalians, Dolopes, Enienes, Perrhaebians, Locrians, Magnesians, Malians, Achaeans of Phthia, and the Thebans with all Boeotia except Thespiae and Plataea. Who fought: <span class="xref" data-chapter="23">Chapter 23</span>.</p>
+    </aside>
+  </div>
+
+  <!-- ===== how big was the army? ===== -->
+  <div class="nums" style="grid-column: c13 / c16e; grid-row: r8 / r9e">
+    <h3 class="subhead">How big was the army?</h3>
+    <p>Herodotus says it was counted at Doriscus in a pen that held 10,000 men, refilled again and again: <b>1,700,000</b> soldiers. With crews and followers he reaches <b>5,283,220</b> people, and 1,207 warships. No modern historian believes it.</p>
+  </div>
+  <figure style="grid-column: c17 / c24e; grid-row: r8 / r9e; margin: 0; align-self: center">
+    <svg class="dg" viewBox="0 0 360 100" style="width:100%; height:auto; display:block" role="img" aria-label="Bar chart: Herodotus 1,700,000 soldiers; Diodorus over 800,000; modern estimates from about 40,000 to 400,000">
+      <!-- scale: 0 at x=118, 1,700,000 at x=352 (1 unit = 7,265 men) -->
+      <g stroke="#D8CDB9" stroke-width=".4">
+        <path d="M118 6 V92 M186.8 6 V92 M255.6 6 V92 M324.4 6 V92"/>
+      </g>
+      <text x="118" y="99" text-anchor="middle" class="it">0</text>
+      <text x="186.8" y="99" text-anchor="middle" class="it">500,000</text>
+      <text x="255.6" y="99" text-anchor="middle" class="it">1 million</text>
+      <text x="324.4" y="99" text-anchor="middle" class="it">1.5 million soldiers</text>
+      <!-- rows -->
+      <text x="0" y="13" class="b">Herodotus</text><rect x="118" y="6" width="234" height="9" fill="#A3232E"/><text x="348" y="13.2" text-anchor="end" fill="#fff" class="b" style="fill:#fff">1,700,000</text>
+      <text x="0" y="27">Diodorus, 1st century BCE</text><rect x="118" y="20" width="110" height="9" fill="#C97A6E"/><text x="232" y="27">over 800,000</text>
+      <text x="0" y="41">Matthew, 2013</text><rect x="159.3" y="34" width="13.8" height="9" fill="#1E6E68"/><path d="M159.3 38.5 H118" stroke="#1E6E68" stroke-width=".5" stroke-dasharray="1 1"/><text x="177" y="41">300,000–400,000</text>
+      <text x="0" y="55">Greek Ministry of Culture</text><rect x="127.6" y="48" width="31.7" height="9" fill="#1E6E68"/><text x="163" y="55">70,000–300,000</text>
+      <text x="0" y="69">Taylor, 2014</text><rect x="118" y="62" width="10.3" height="9" fill="#1E6E68"/><text x="132" y="69">no more than 75,000</text>
+      <text x="0" y="83">von Fischer, 1932; Manning, 2019</text><rect x="118" y="76" width="5.5" height="9" fill="#1E6E68"/><text x="127" y="83">about 40,000</text>
+    </svg>
+  </figure>
+
+  <!-- ===== the parade of nations ===== -->
+  <div style="grid-column: c13 / c24e; grid-row: r10 / r12e; display: flex; flex-direction: column; gap: 2.4mm">
+    <h3 class="subhead" style="margin:0">The parade of nations <span class="src" style="text-transform:none; letter-spacing:0; font-weight:400">· Herodotus 7.61–89, trans. A. D. Godley, 1922</span></h3>
+    <p class="src" style="color:var(--ink); font-size:8pt; line-height:10.4pt; margin:0">Herodotus lists dozens of peoples. At their head marched 10,000 picked Persians, the “Immortals”: whenever one died or fell sick, he says, another took his place, so they were never more or fewer.</p>
+    <div class="parade" style="flex:1">
+      <article class="nation">
+        <svg class="ico" viewBox="0 0 40 40"><path d="M10 24 Q20 6 30 24 Z" class="w"/><path d="M8 24 H32"/><path d="M14 30 h12 M12 34 h16"/><path d="M15 30 q5 -4 10 0" /></svg>
+        <h4>Persians</h4>
+        <p>“Loose caps called tiaras”, tunics “with scales of iron”, wicker shields and long bows.</p>
+      </article>
+      <article class="nation">
+        <svg class="ico" viewBox="0 0 40 40"><path d="M20 4 L29 30 H11 Z" class="w"/><path d="M9 30 H31"/><path d="M14 22 H26"/></svg>
+        <h4>Sacae (Scythians)</h4>
+        <p>“Tall caps, erect and stiff and tapering to a point”, and axes called <i>sagaris</i>.</p>
+      </article>
+      <article class="nation">
+        <svg class="ico" viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" class="w"/><path d="M20 7 A13 13 0 0 1 20 33 Z" class="f"/><circle cx="20" cy="20" r="13"/></svg>
+        <h4>Ethiopians</h4>
+        <p>From beyond Egypt: leopard and lion skins, and bodies painted half with gypsum, half with vermilion.</p>
+      </article>
+      <article class="nation">
+        <svg class="ico" viewBox="0 0 40 40"><ellipse cx="22" cy="15" rx="11" ry="8"/><path d="M13 20 Q9 27 6 35"/><path d="M15 21 q-2 1 -3 3"/></svg>
+        <h4>Sagartians</h4>
+        <p>Nomad horsemen who fought with “ropes of twisted leather”: lassoes.</p>
+      </article>
+      <article class="nation">
+        <svg class="ico" viewBox="0 0 40 40"><path d="M5 22 H35 L31 29 H9 Z" class="w"/><path d="M20 22 V7 M20 8 L29 18 H20"/><path d="M8 32 q3 -2 6 0 t6 0 t6 0 t6 0"/></svg>
+        <h4>Phoenicians</h4>
+        <p>At sea: helmets “well-nigh of Greek fashion”, linen breastplates and javelins.</p>
+      </article>
+    </div>
+  </div>
+
+</section>
