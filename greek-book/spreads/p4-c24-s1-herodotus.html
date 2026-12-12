@@ -25,12 +25,12 @@
     .p4c24s1 .p4c24s1-left .p4c24s1-rule { margin-top: auto; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
     .p4c24s1 .p4c24s1-left .p4c24s1-rule .p4c24s1-lbl { margin-bottom: 2mm; }
     .p4c24s1 .p4c24s1-customs { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; flex-direction: column; gap: 1.4mm; }
-    .p4c24s1 .p4c24s1-customs p { margin: 0; font: 400 8.4pt/11.4pt var(--f-sans); color: var(--ink); }
-    .p4c24s1 .p4c24s1-customs .p4c24s1-big { font: italic 400 17pt/20pt var(--f-serif); color: var(--ink); }
+    .p4c24s1 .p4c24s1-customs p { margin: 0; font: 400 9pt/12.4pt var(--f-sans); color: var(--ink); }
+    .p4c24s1 .p4c24s1-customs .p4c24s1-big { margin: 1mm 0 .6mm; font: italic 400 21pt/25pt var(--f-serif); white-space: nowrap; color: var(--ink); }
     .p4c24s1 .p4c24s1-customs .p4c24s1-src { font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); }
     .p4c24s1 .p4c24s1-next { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; flex-direction: column; gap: 1.4mm; }
     .p4c24s1 .p4c24s1-next p { margin: 0; font: 400 8.4pt/11.4pt var(--f-sans); color: var(--ink); }
-    .p4c24s1 .p4c24s1-next .p4c24s1-big { font: italic 400 17pt/20pt var(--f-serif); color: var(--ink); }
+    .p4c24s1 .p4c24s1-next .p4c24s1-big { margin: .8mm 0 .4mm; font: italic 400 21pt/24pt var(--f-serif); color: var(--ink); }
     .p4c24s1 .p4c24s1-next .p4c24s1-src { font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); }
     /* section labels */
     .p4c24s1 .p4c24s1-lbl { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
@@ -51,7 +51,8 @@
     .p4c24s1 .box.myth .claim { font-size: 10.5pt; line-height: 13pt; }
     .p4c24s1 .box.myth .truth { font-size: 8.4pt; line-height: 11.4pt; }
     .p4c24s1 .box.epic::before { content: "Odyssey connection"; background-size: calc(100% - 38mm) .3mm; }
-    .p4c24s1 .box.epic p { font-size: 8.4pt; line-height: 11.6pt; }
+    .p4c24s1 .box.epic p { font-size: 9.4pt; line-height: 13.4pt; }
+    .p4c24s1 .box.epic h3 { font-size: 20pt; line-height: 21pt; }
 
     /* gallery header and key */
     .p4c24s1 .p4c24s1-ghead { display: flex; align-items: flex-end; justify-content: space-between; gap: 4mm; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
@@ -74,7 +75,7 @@
     .p4c24s1 .p4c24s1-card .p4c24s1-now b { font-weight: 700; }
     .p4c24s1 .p4c24s1-card .p4c24s1-cap { margin: auto 0 0; font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
     .p4c24s1 .p4c24s1-card .p4c24s1-cap b { color: var(--ink); }
-    .p4c24s1 .p4c24s1-stamp { display: block; height: 7.4mm; width: auto; transform: rotate(-5deg); transform-origin: left center; }
+    .p4c24s1 .p4c24s1-stamp { display: block; transform: rotate(-5deg); transform-origin: left center; }
     .p4c24s1 .p4c24s1-pic .p4c24s1-stamp { position: absolute; left: 2.2mm; bottom: 2.4mm; }
     .p4c24s1 .p4c24s1-body > .p4c24s1-stamp { position: absolute; top: -2.6mm; right: 2.4mm; transform: rotate(4deg); transform-origin: center; }
     .p4c24s1 .p4c24s1-card:not(:has(.p4c24s1-pic)) .p4c24s1-body { padding-top: 6.4mm; }
@@ -132,7 +133,7 @@
   <figure class="hero p4c24s1-hero" style="grid-column: bleed-l / c6e; grid-row: bleed-t / r7e; --pos: 50% 40%">
     <img data-img="c24s1-herodotus-bust" alt="A white marble bust of a bearded man with thick wavy hair and a long curling beard, Greek letters carved across the chest.">
   </figure>
-  <p class="p4c24s1-herocap" style="grid-column: c1 / c6e; grid-row: r8 / r8e"><b>No portrait from life survives.</b> This Roman copy, 2nd century CE, is labelled ΗΡΟΔΟΤΟϹ. Metropolitan Museum of Art, New York.</p>
+  <p class="p4c24s1-herocap" style="grid-column: c1 / c6e; grid-row: r8 / r8e"><b>No portrait from life survives.</b> This Roman copy, 2nd century CE, is labelled ΗΡΟΔΟΤΟϹ. The Met, New York.</p>
 
   <div class="p4c24s1-left" style="grid-column: c7 / c12e; grid-row: r1 / r8e">
     <header class="chapter-head">
@@ -154,7 +155,7 @@
   <div class="p4c24s1-customs" style="grid-column: c1 / c6e; grid-row: r9 / r10e">
     <div class="p4c24s1-lbl">Customs differ</div>
     <p class="p4c24s1-big">“use and wont is lord of all”</p>
-    <p>So ends a story of opposite customs. He credits the words to Pindar.</p>
+    <p>So ends a story of opposite customs: words he credits to Pindar.</p>
     <p class="p4c24s1-src">Herodotus 3.38 · trans. A. D. Godley, 1921</p>
   </div>
 
@@ -164,13 +165,13 @@
   </aside>
 
   <aside class="box myth" style="grid-column: c1 / c6e; grid-row: r11 / r12e">
-    <p class="claim">The ancients called him the Father of Lies.</p>
+    <p class="claim">Ancient writers called him the Father of Lies.</p>
     <p class="truth">Cicero called him “the Father of History”, and in the same sentence spoke of his “innumerable fabulous tales” (trans. Keyes, 1928). “Father of Lies” came later. Plutarch, a Boeotian, called him a “barbarian-lover” for telling how Thebes sided with Persia.</p>
   </aside>
 
   <div class="p4c24s1-next" style="grid-column: c7 / c12e; grid-row: r11 / r12e">
     <div class="p4c24s1-lbl">Before and after</div>
-    <p>Met him already? <span class="xref" data-chapter="12">Chapter 12</span>, <span class="xref" data-chapter="14">14</span>, <span class="xref" data-chapter="15">15</span>, <span class="xref" data-chapter="16">16</span>, <span class="xref" data-chapter="18">18</span>. Thucydides, a generation later, wanted his work to be</p>
+    <p>Met him already? <span class="xref" data-chapter="12">Chapter 12</span>, <span class="xref" data-chapter="14">14</span>, <span class="xref" data-chapter="15">15</span>, <span class="xref" data-chapter="16">16</span>, <span class="xref" data-chapter="18">18</span>. Thucydides, a generation later, wanted to write</p>
     <p class="p4c24s1-big">“a possession for all time”</p>
     <p class="p4c24s1-src">trans. Crawley <span class="xref" data-chapter="33">Chapter 33</span></p>
   </div>
@@ -204,7 +205,7 @@
   </article>
   <article class="p4c24s1-card" style="grid-column: c16 / c18e; grid-row: r2 / r6e">
     <div class="p4c24s1-pic"><img data-img="c24s1-scythian-stag" style="--pos: 50% 55%" alt="A small gold plaque of a crouching stag with long branching antlers made of looped curls.">
-      <svg class="p4c24s1-stamp p4c24s1-ok" viewBox="0 0 47.0 7.4" width="47.0mm" height="7.4mm" role="img" aria-label="Confirmed in outline"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="46.4" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="45.0" height="5.4" rx=".5"/><text x="23.50" y="4.8">CONFIRMED IN OUTLINE</text></g></svg>
+      <svg class="p4c24s1-stamp p4c24s1-ok" viewBox="0 0 26.5 11.0" width="26.5mm" height="11.0mm" role="img" aria-label="Confirmed in outline"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="25.9" height="10.4" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="24.5" height="9.0" rx=".5"/><text x="13.25" y="4.8">CONFIRMED</text><text x="13.25" y="8.4">IN OUTLINE</text></g></svg>
     </div>
     <div class="p4c24s1-body">
       <h4>The hemp bath</h4>

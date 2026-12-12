@@ -7,12 +7,14 @@
     .p4c21s1 .text.cols-2 { column-fill: balance; }
     .p4c21s1 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
     .p4c21s1 .xref::before { content: "\2192\2009"; }
-    .p4c21s1 .box.words::before { content: "In Herodotus\2019 words"; }
+    .p4c21s1 .box.words::before { content: "In Herodotus’ words"; }
     .p4c21s1 .box.words .lead { font: 400 8.4pt/11.4pt var(--f-sans); color: var(--ink); margin: 0 0 1.2mm; }
     .p4c21s1 .box.words .source { margin-top: 1.2mm; letter-spacing: .02em; white-space: nowrap; }
     .p4c21s1 .box.myth .claim { margin-bottom: 1.4mm; }
-    /* the map tool sets the key title and scale-bar text under 7 pt: lift them to the book minimum */
-    .p4c21s1 #map-road-to-marathon text { font-size: max(7px, 1em); }
+    /* the map tool sets the key title, scale-bar text and badge numerals under 7 pt: lift them to the book minimum */
+    .p4c21s1 #map-road-to-marathon .map-road-to-marathon-t1,
+    .p4c21s1 #map-road-to-marathon .map-road-to-marathon-t3,
+    .p4c21s1 #map-road-to-marathon text[font-size] { font-size: 7px; }
   </style>
 
   <!-- ===== right page: the campaign map, bleeding off top, right and spine ===== -->
@@ -32,7 +34,7 @@
     <figcaption><b>The Great King’s archers.</b> Glazed bricks from Darius’ palace at Susa, c. 510 BCE; Louvre, Paris.</figcaption>
   </figure>
 
-  <div class="text cols-2 dropcap" style="grid-column: c1 / c8e; grid-row: r5 / r12e">
+  <div class="text cols-2 dropcap" style="grid-column: c1 / c8e; grid-row: r5 / r12e; padding-top: 3.5mm">
     <p>In 499 BCE Aristagoras, deputy ruler of Miletus, talked the Persians into attacking Naxos <span class="num sea">1</span>. The siege failed after four months, and Aristagoras, fearing punishment, led the Ionian Greek cities in revolt. Herodotus says Histiaeus, kept at the Persian court, urged him on in secret: he shaved a trusted slave’s head, tattooed it, waited for the hair to grow back and sent the man to Miletus.</p>
     <h3>Sparta says no</h3>
     <p>At Sparta <span class="num sea">2</span>, King Cleomenes sent Aristagoras and his bronze map “of all the earth” away when he learned that the Persian capital lay “three months’ journey inland” (<span class="xref" data-chapter="16">Chapter 16</span>). Athens <span class="num sea">3</span> said yes: it was easier, Herodotus remarks, to deceive “thirty thousand Athenians” than one Spartan. Athens sent 20 warships and Eretria 5.</p>
@@ -57,7 +59,7 @@
   <!-- ===== right page, below the map ===== -->
   <aside class="box how" style="grid-column: c13 / c16e; grid-row: r11 / r12e">
     <h3>Datis in the Persian files</h3>
-    <p>A tablet from the Persian archives, dated 494 BCE, records wine for a traveler named Datiya coming from Sardis: probably the same Datis.</p>
+    <p>A clay tablet from the Persian archives, dated 494 BCE, records wine for a traveler named Datiya coming from Sardis. He was probably the same Datis.</p>
   </aside>
 
   <aside class="box myth" style="grid-column: c17 / c20e; grid-row: r11 / r12e">

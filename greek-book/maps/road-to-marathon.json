@@ -21,7 +21,10 @@
   "width_mm": 26
  },
  "legend": {
-  "position": "top-right",
+  "position": [
+   138,
+   6
+  ],
   "title": "Key",
   "width": 64,
   "size": 7,
@@ -180,8 +183,8 @@
   {
    "points": [
     [
-     27.35,
-     35.85
+     27.85,
+     35.35
     ],
     {
      "via": [
@@ -378,7 +381,8 @@
    "badgeColor": "#1D5C85",
    "sub": "499: siege fails",
    "pos": "E",
-   "dy": 1.6
+   "dy": 1.6,
+   "size": 8.2
   },
   {
    "text": "Sparta",
@@ -416,7 +420,8 @@
    "lat": 37.94,
    "kind": "city",
    "sub": "Greeks beaten, 498",
-   "pos": "SE"
+   "pos": "SE",
+   "size": 8.2
   },
   {
    "text": "Sardis",
@@ -438,7 +443,8 @@
    "sub": "battle, 494",
    "pos": "S",
    "color": "#1D5C85",
-   "dx": -2.5
+   "dx": -2.5,
+   "size": 8.2
   },
   {
    "text": "Miletus",
@@ -447,7 +453,8 @@
    "kind": "city",
    "sub": "taken, 494",
    "pos": "SE",
-   "dx": 1.5
+   "dx": 1.5,
+   "size": 8.2
   },
   {
    "text": "to the Persian Gulf",
@@ -475,7 +482,8 @@
    "badge": "7",
    "badgeColor": "#A3232E",
    "sub": "fleet sails, 490",
-   "pos": "NW"
+   "pos": "NW",
+   "size": 8.2
   },
   {
    "text": "Delos",
@@ -485,14 +493,16 @@
    "badge": "9",
    "badgeColor": "#A3232E",
    "sub": "spared, 490",
-   "pos": "E"
+   "pos": "E",
+   "size": 8.2
   },
   {
    "text": "Carystus",
    "lon": 24.43,
    "lat": 38.03,
    "kind": "town",
-   "pos": "E"
+   "pos": "E",
+   "size": 7.2
   },
   {
    "text": "Marathon",
@@ -503,12 +513,13 @@
    "sub": "landing, 490",
    "pos": "W",
    "color": "#A3232E",
-   "dy": -1
+   "dy": -1,
+   "size": 8.2
   },
   {
    "text": "from Cilicia",
-   "lon": 27.75,
-   "lat": 36.3,
+   "lon": 27.15,
+   "lat": 36.02,
    "kind": "note",
    "size": 7
   }

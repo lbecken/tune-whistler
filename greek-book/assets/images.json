@@ -4861,6 +4861,25 @@
       3024
     ]
   },
+  "c23s2-iss-straits": {
+    "file": "assets/img/c23s2-iss-straits.jpg",
+    "title": "The straits of Salamis from the International Space Station, 22 August 2026 (ISS075-E-73933, cropped)",
+    "author": "Earth Science and Remote Sensing Unit, Lyndon B. Johnson Space Center",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:ISS075-E-73933_-_View_of_Greece_-_Aegean_Sea_(Saronic_Gulf)_-_Kynosoura_peninsula_(Salamis)_-_island_Psyttaleia_-_Perama_-_Keratsini_-_Port_of_Piraeus_(cropped).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/ISS075-E-73933_-_View_of_Greece_-_Aegean_Sea_%28Saronic_Gulf%29_-_Kynosoura_peninsula_%28Salamis%29_-_island_Psyttaleia_-_Perama_-_Keratsini_-_Port_of_Piraeus_%28cropped%29.jpg/3840px-thumbnail.jpg",
+    "width": 2600,
+    "height": 1377,
+    "note": "",
+    "ref": "File:ISS075-E-73933 - View of Greece - Aegean Sea (Saronic Gulf) - Kynosoura peninsula (Salamis) - island Psyttaleia - Perama - Keratsini - Port of Piraeus (cropped).jpg",
+    "credit": "JSC Gateway to Astronaut Photography of Earth",
+    "sourceSize": [
+      4511,
+      2389
+    ]
+  },
   "c23s3-achaemenid-gold-vessel": {
     "file": "assets/img/c23s3-achaemenid-gold-vessel.jpg",
     "title": "Vessel terminating in the forepart of a fantastic leonine creature, Achaemenid, ca. 5th century BCE, gold (Met 54.3.3)",
