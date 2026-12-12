@@ -3,11 +3,11 @@
  "description": "Numbered chain of events: the failed siege of Naxos (499), Aristagoras at Sparta, the Athenian and Eretrian ships, Sardis burned (498), the sea battle off Lade and the fall of Miletus (494), Mardonius' fleet wrecked off Athos (492), and the island-hopping route of Datis and Artaphernes from Samos by Naxos, Delos, Carystus and Eretria to Marathon (490). Coordinates from the Pleiades gazetteer as verified in the Chapter 21 dossier (Verified coordinates; Safe for the campaign map). Sea lanes and Mardonius' coastal route are reconstructed. Modern coastline.",
  "size": [
   216,
-  199.5
+  220.7
  ],
  "bbox": [
   21.95,
-  36.2,
+  35.85,
   29.0,
   41.0
  ],
@@ -41,7 +41,7 @@
    {
     "badge": "6",
     "color": "#6B5440",
-    "text": "Mardonius, 492 BCE"
+    "text": "Mardonius’ expedition, 492 BCE"
    },
    {
     "route": 2
@@ -175,7 +175,7 @@
    "style": "dashed",
    "arrows": "legs",
    "atSea": true,
-   "legend": "Mardonius' fleet, 492 (route approximate)"
+   "legend": "Mardonius’ fleet, 492 (route approximate)"
   },
   {
    "points": [
@@ -252,17 +252,31 @@
     [
      24.43,
      37.99
+    ]
+   ],
+   "color": "#A3232E",
+   "width": 1.7,
+   "style": "solid",
+   "arrows": "legs",
+   "atSea": true,
+   "legend": "Persian fleet, 490 (sea lanes approximate)"
+  },
+  {
+   "points": [
+    [
+     24.43,
+     37.99
     ],
     {
      "via": [
       24.17,
-      38.03
+      38.04
      ]
     },
     {
      "via": [
-      24.08,
-      38.13
+      24.07,
+      38.15
      ]
     },
     {
@@ -272,32 +286,38 @@
      ]
     },
     [
-     23.81,
-     38.38
-    ],
-    {
-     "via": [
-      23.92,
-      38.27
-     ]
-    },
-    {
-     "via": [
-      24.04,
-      38.14
-     ]
-    },
-    [
-     24.0,
-     38.12
+     23.83,
+     38.37
     ]
    ],
    "color": "#A3232E",
    "width": 1.7,
    "style": "solid",
-   "arrows": "legs",
-   "atSea": true,
-   "legend": "Persian fleet, 490 (sea lanes approximate)"
+   "arrows": "none",
+   "atSea": true
+  },
+  {
+   "points": [
+    [
+     23.8,
+     38.36
+    ],
+    {
+     "via": [
+      23.88,
+      38.27
+     ]
+    },
+    [
+     23.99,
+     38.14
+    ]
+   ],
+   "color": "#A3232E",
+   "width": 1.7,
+   "style": "solid",
+   "arrows": "end",
+   "atSea": false
   }
  ],
  "labels": [
@@ -353,7 +373,7 @@
    "text": "Naxos",
    "lon": 25.48,
    "lat": 37.06,
-   "kind": "island",
+   "kind": "city",
    "badge": "1",
    "badgeColor": "#1D5C85",
    "sub": "499: siege fails",
@@ -415,9 +435,10 @@
    "kind": "seabattle",
    "badge": "5",
    "badgeColor": "#1D5C85",
-   "sub": "sea battle, 494",
-   "pos": "W",
-   "color": "#1D5C85"
+   "sub": "battle, 494",
+   "pos": "S",
+   "color": "#1D5C85",
+   "dx": -2.5
   },
   {
    "text": "Miletus",
@@ -425,7 +446,8 @@
    "lat": 37.53,
    "kind": "city",
    "sub": "taken, 494",
-   "pos": "SE"
+   "pos": "SE",
+   "dx": 1.5
   },
   {
    "text": "to the Persian Gulf",
@@ -449,7 +471,7 @@
    "text": "Samos",
    "lon": 26.84,
    "lat": 37.73,
-   "kind": "island",
+   "kind": "city",
    "badge": "7",
    "badgeColor": "#A3232E",
    "sub": "fleet sails, 490",
@@ -459,7 +481,7 @@
    "text": "Delos",
    "lon": 25.27,
    "lat": 37.39,
-   "kind": "island",
+   "kind": "city",
    "badge": "9",
    "badgeColor": "#A3232E",
    "sub": "spared, 490",
@@ -498,8 +520,8 @@
    "lat": 37.06,
    "n": "8",
    "color": "#A3232E",
-   "dx": -4.2,
-   "dy": 0
+   "dx": 0,
+   "dy": 4.4
   },
   {
    "type": "badge",

@@ -8,17 +8,19 @@
     .p4c21s1 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
     .p4c21s1 .xref::before { content: "\2192\2009"; }
     .p4c21s1 .box.words::before { content: "In Herodotus\2019 words"; }
-    .p4c21s1 .box.words .lead { font: 400 8.4pt/11.4pt var(--f-sans); color: var(--ink); margin: 0 0 2mm; }
+    .p4c21s1 .box.words .lead { font: 400 8.4pt/11.4pt var(--f-sans); color: var(--ink); margin: 0 0 1.2mm; }
+    .p4c21s1 .box.words .source { margin-top: 1.2mm; letter-spacing: .02em; white-space: nowrap; }
+    .p4c21s1 .box.myth .claim { margin-bottom: 1.4mm; }
     /* the map tool sets the key title and scale-bar text under 7 pt: lift them to the book minimum */
     .p4c21s1 #map-road-to-marathon text { font-size: max(7px, 1em); }
   </style>
 
   <!-- ===== right page: the campaign map, bleeding off top, right and spine ===== -->
-  <figure class="map natural" data-svg="assets/maps/road-to-marathon.svg" style="grid-column: spine / bleed-r; grid-row: bleed-t / r9e"></figure>
+  <figure class="map natural" data-svg="assets/maps/road-to-marathon.svg" style="grid-column: spine / bleed-r; grid-row: bleed-t / r10e"></figure>
 
   <!-- ===== left page ===== -->
   <div class="stack" style="grid-column: c1 / c8e; grid-row: r1 / r4e">
-    <header class="chapter-head">
+    <header class="chapter-head xl">
       <div class="kicker">Chapter 21 · Marathon</div>
       <h1>From Naxos to Marathon</h1>
     </header>
@@ -34,7 +36,7 @@
     <p>In 499 BCE Aristagoras, deputy ruler of Miletus, talked the Persians into attacking Naxos <span class="num sea">1</span>. The siege failed after four months, and Aristagoras, fearing punishment, led the Ionian Greek cities in revolt. Herodotus says Histiaeus, kept at the Persian court, urged him on in secret: he shaved a trusted slave’s head, tattooed it, waited for the hair to grow back and sent the man to Miletus.</p>
     <h3>Sparta says no</h3>
     <p>At Sparta <span class="num sea">2</span>, King Cleomenes sent Aristagoras and his bronze map “of all the earth” away when he learned that the Persian capital lay “three months’ journey inland” (<span class="xref" data-chapter="16">Chapter 16</span>). Athens <span class="num sea">3</span> said yes: it was easier, Herodotus remarks, to deceive “thirty thousand Athenians” than one Spartan. Athens sent 20 warships and Eretria 5.</p>
-    <p>Sardis burned in 498 <span class="num sea">4</span>, as told at the start of this part, and after a defeat near Ephesus the Athenians sailed home for good. In 494 the Ionian fleet was crushed off Lade <span class="num sea">5</span>; Herodotus says 353 Greek ships faced 600. Miletus fell (<span class="xref" data-chapter="19">Chapter 19</span>); Darius settled its captives near the mouth of the Tigris, and Athens banned Phrynichus’ play about its fall forever.</p>
+    <p>Sardis burned in 498 <span class="num sea">4</span> (see the start of this part), and after a defeat near Ephesus the Athenians sailed home for good. In 494 the Ionian fleet was crushed off Lade <span class="num sea">5</span>; Herodotus says 353 Greek ships faced 600. Miletus fell (<span class="xref" data-chapter="19">Chapter 19</span>); Darius settled its captives near the mouth of the Tigris, and Athens banned Phrynichus’ play about its fall forever.</p>
     <h3>Punishment</h3>
     <p>In 492 Mardonius surprised the Greeks by replacing Ionia’s tyrants with democracies. Then a north wind wrecked his fleet off Mount Athos <span class="num br">6</span>: Herodotus heard that 300 ships and more than 20,000 men were lost. In 491 Darius’ heralds demanded “earth and water”, signs of surrender.</p>
     <p>In 490 Datis and Artaphernes sailed from Samos <span class="num">7</span> with orders “to enslave Athens and Eretria”. Avoiding Athos, they island-hopped, burning Naxos <span class="num">8</span> but sparing holy Delos <span class="num">9</span>, where Datis burned 300 talents of incense for Apollo. Eretria <span class="num">10</span> held out for six days. On the seventh, two leading citizens betrayed it, and the Persians burned its temples in revenge for Sardis.</p>
@@ -53,18 +55,18 @@
   </figure>
 
   <!-- ===== right page, below the map ===== -->
-  <aside class="box how" style="grid-column: c13 / c16e; grid-row: r10 / r12e">
+  <aside class="box how" style="grid-column: c13 / c16e; grid-row: r11 / r12e">
     <h3>Datis in the Persian files</h3>
-    <p>A clay tablet from the Persian archives (<span class="xref" data-chapter="20">Chapter 20</span>), dated 494 BCE, records wine for a traveler named Datiya coming from Sardis: probably the same Datis.</p>
+    <p>A tablet from the Persian archives, dated 494 BCE, records wine for a traveler named Datiya coming from Sardis: probably the same Datis.</p>
   </aside>
 
-  <aside class="box myth" style="grid-column: c17 / c20e; grid-row: r10 / r12e">
+  <aside class="box myth" style="grid-column: c17 / c20e; grid-row: r11 / r12e">
     <p class="claim">Athens threw Darius’ heralds into a pit, Sparta into a well.</p>
-    <p class="truth">Herodotus says one city used a pit and the other a well, telling the heralds to fetch earth and water from there. He never says which city did which.</p>
+    <p class="truth">Herodotus says one city used a pit, the other a well, telling the heralds to fetch earth and water from there. He never says which.</p>
   </aside>
 
-  <aside class="box words" style="grid-column: c21 / c24e; grid-row: r10 / r12e">
-    <p class="lead">Darius settled the Eretrian captives near Susa.</p>
+  <aside class="box words" style="grid-column: c21 / c24e; grid-row: r11 / r12e">
+    <p class="lead">Darius settled the Eretrians near Susa.</p>
     <blockquote>they dwelt in that place till my time, keeping their ancient language</blockquote>
     <p class="source">Herodotus 6.119 · trans. A. D. Godley, 1922</p>
   </aside>
