@@ -1019,14 +1019,14 @@ Sub-points cut inside claims:
 - "1991–2001" and "nine boreholes" for the canal survey (1.10).
 
 Tables and lists:
-- numbers table: 52 OK, 1 FIXED, 9 HEDGE, 1 CUT;
+- numbers table: 53 OK, 1 FIXED, 7 HEDGE, 1 CUT (62 rows);
 - quotations: 16 OK, 1 HEDGE;
 - images: 14 OK, 2 FIXED, 6 HEDGE on the original list; additions #23–26 are 1 OK and 3 HEDGE;
 - popular errors: 13 OK, 1 FIXED;
 - striking details: 18 OK, 2 HEDGE;
 - maps and diagrams: Map 1 OK with additions, Map 2 FIXED (it is replaced by the table below), Diagrams 3–5 OK, Diagram 6 HEDGE;
 - coordinates: 28 OK;
-- open questions: 7 resolved, 4 partly resolved, 4 open, 2 cut (two of those cut belong to Ch. 23 or are not to be printed).
+- open questions: 6 resolved, 4 partly resolved, 4 open, 3 cut (one of the cut items belongs to Ch. 23).
 
 ### 1. Corrections (before → after → source)
 
