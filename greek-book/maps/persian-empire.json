@@ -12,6 +12,13 @@
   44.6
  ],
  "fit": "cover",
+ "projection": {
+  "type": "conicEqualArea",
+  "offset": [
+   1.2,
+   0
+  ]
+ },
  "accent": "#A3232E",
  "layers": {
   "relief": true,
@@ -49,11 +56,12 @@
  "legend": false,
  "scalebar": {
   "position": [
-   300,
-   160
+   358,
+   158
   ],
   "km": 500,
-  "miles": true
+  "miles": true,
+  "box": false
  },
  "areas": [
   {
@@ -838,7 +846,12 @@
    "arrows": "none",
    "casing": true,
    "tension": 0.5,
-   "legend": "Royal Road (route approximate)"
+   "legend": "Royal Road (route approximate)",
+   "label": {
+    "text": "ROYAL ROAD",
+    "at": 0.62,
+    "side": "above"
+   }
   },
   {
    "points": [
@@ -894,11 +907,11 @@
   },
   {
    "text": "BLACK SEA",
-   "lon": 34.0,
-   "lat": 43.2,
+   "lon": 37.6,
+   "lat": 42.7,
    "kind": "sea",
-   "size": 9.5,
-   "spacing": 0.4
+   "size": 8.5,
+   "spacing": 0.3
   },
   {
    "text": "CASPIAN\nSEA",
@@ -941,8 +954,8 @@
   },
   {
    "text": "PERSIA",
-   "lon": 54.3,
-   "lat": 29.6,
+   "lon": 55.4,
+   "lat": 28.9,
    "kind": "region",
    "sub": "Pārsa",
    "subSize": 7.2,
@@ -996,8 +1009,8 @@
   },
   {
    "text": "EGYPT",
-   "lon": 30.3,
-   "lat": 27.0,
+   "lon": 29.2,
+   "lat": 26.6,
    "kind": "region",
    "sub": "Mudrāya",
    "subSize": 7.2,
@@ -1150,8 +1163,8 @@
   },
   {
    "text": "BACTRIA",
-   "lon": 67.0,
-   "lat": 36.6,
+   "lon": 65.0,
+   "lat": 35.9,
    "kind": "region",
    "sub": "Bāxtriš",
    "subSize": 7.2,
@@ -1161,8 +1174,8 @@
   },
   {
    "text": "SOGDIANA",
-   "lon": 66.5,
-   "lat": 39.5,
+   "lon": 64.4,
+   "lat": 38.9,
    "kind": "region",
    "sub": "Suguda",
    "subSize": 7.2,
@@ -1205,8 +1218,8 @@
   },
   {
    "text": "IONIANS",
-   "lon": 27.75,
-   "lat": 37.35,
+   "lon": 28.6,
+   "lat": 37.5,
    "kind": "region",
    "sub": "Yauna",
    "subSize": 7.2,
@@ -1230,7 +1243,8 @@
    "lon": 52.89,
    "lat": 29.94,
    "kind": "capital",
-   "symbolColor": "#A3232E"
+   "symbolColor": "#A3232E",
+   "pos": "SE"
   },
   {
    "text": "Pasargadae",
@@ -1240,21 +1254,24 @@
    "symbolColor": "#A3232E",
    "size": 7.6,
    "sub": "Cyrus’ tomb",
-   "subSize": 7
+   "subSize": 7,
+   "pos": "NE"
   },
   {
    "text": "Susa",
    "lon": 48.25,
    "lat": 32.19,
    "kind": "capital",
-   "symbolColor": "#A3232E"
+   "symbolColor": "#A3232E",
+   "pos": "W"
   },
   {
    "text": "Ecbatana",
    "lon": 48.52,
    "lat": 34.81,
    "kind": "capital",
-   "symbolColor": "#A3232E"
+   "symbolColor": "#A3232E",
+   "pos": "NW"
   },
   {
    "text": "Babylon",
@@ -1273,7 +1290,8 @@
    "text": "Miletus",
    "lon": 27.28,
    "lat": 37.53,
-   "kind": "city"
+   "kind": "city",
+   "pos": "W"
   },
   {
    "text": "Memphis",
@@ -1295,13 +1313,17 @@
    "lat": 34.39,
    "kind": "site",
    "sub": "Darius’ inscription",
-   "subSize": 7
+   "subSize": 7,
+   "pos": "SW"
   },
   {
    "text": "Byzantium",
    "lon": 28.97,
    "lat": 41.01,
-   "kind": "city"
+   "kind": "city",
+   "pos": "NE",
+   "sub": "bridge of boats, c. 513",
+   "subSize": 7
   },
   {
    "text": "Doriskos",
@@ -1321,7 +1343,8 @@
    "text": "Marakanda",
    "lon": 66.95,
    "lat": 39.66,
-   "kind": "city"
+   "kind": "city",
+   "pos": "N"
   },
   {
    "text": "Cyropolis",
@@ -1349,16 +1372,17 @@
   },
   {
    "text": "Nile",
-   "lon": 31.3,
-   "lat": 26.8,
-   "kind": "river"
+   "lon": 32.1,
+   "lat": 26.6,
+   "kind": "river",
+   "rotate": -75
   },
   {
    "text": "Euphrates",
-   "lon": 40.8,
-   "lat": 35.3,
+   "lon": 41.7,
+   "lat": 34.4,
    "kind": "river",
-   "rotate": -30
+   "rotate": -35
   },
   {
    "text": "Tigris",
@@ -1379,6 +1403,16 @@
    "lon": 33.7,
    "lat": 39.4,
    "kind": "river"
+  },
+  {
+   "text": "Darius’ canal",
+   "lon": 32.75,
+   "lat": 30.75,
+   "kind": "note",
+   "size": 7,
+   "color": "#1D5C85",
+   "pos": "NE",
+   "symbol": "none"
   }
  ]
 }

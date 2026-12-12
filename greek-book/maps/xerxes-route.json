@@ -1,0 +1,556 @@
+{
+ "title": "The invasion of 480 BCE: Xerxes' march from Sardis to Thermopylae",
+ "description": "The Persian army's route from Sardis over the Hellespont bridges, past Doriscus, the Athos canal and Therma, by the hill road to Gonnus and on to Thermopylae; the fleet's course through the Athos canal to Therma, Cape Sepias and Aphetae; the Greek fleet at Artemisium; Greek states colored by the side they took. Coordinates from the Pleiades gazetteer as verified in the Chapter 22 dossier (Verified coordinates); Sparta, Corinth, Argos, Thebes and Corcyra from the book's earlier verified maps (greek-world.json).",
+ "size": [
+  432,
+  157.2
+ ],
+ "bbox": [
+  17.0,
+  36.75,
+  33.0,
+  41.45
+ ],
+ "fit": "cover",
+ "accent": "#A3232E",
+ "layers": {
+  "relief": true
+ },
+ "gutter": {
+  "at": "center",
+  "width_mm": 24
+ },
+ "legend": false,
+ "scalebar": {
+  "position": [
+   96,
+   140
+  ],
+  "km": 100,
+  "miles": true
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     28.04,
+     38.49
+    ],
+    {
+     "via": [
+      27.2,
+      39.25
+     ]
+    },
+    {
+     "via": [
+      26.35,
+      39.98
+     ]
+    },
+    [
+     26.41,
+     40.19
+    ],
+    [
+     26.39,
+     40.21
+    ],
+    {
+     "via": [
+      26.75,
+      40.55
+     ]
+    },
+    [
+     26.16,
+     40.87
+    ],
+    {
+     "via": [
+      25.0,
+      41.0
+     ]
+    },
+    [
+     23.87,
+     40.79
+    ],
+    [
+     23.89,
+     40.39
+    ],
+    {
+     "via": [
+      23.4,
+      40.62
+     ]
+    },
+    [
+     22.94,
+     40.58
+    ]
+   ],
+   "color": "#A3232E",
+   "width": 1.6,
+   "style": "solid",
+   "arrows": "legs",
+   "legend": "Persian army"
+  },
+  {
+   "points": [
+    [
+     22.94,
+     40.58
+    ],
+    {
+     "via": [
+      22.62,
+      40.25
+     ]
+    },
+    [
+     22.5,
+     39.86
+    ]
+   ],
+   "color": "#A3232E",
+   "width": 1.6,
+   "style": "dashed",
+   "arrows": "end",
+   "legend": "Hill road (route approximate)"
+  },
+  {
+   "points": [
+    [
+     22.5,
+     39.86
+    ],
+    {
+     "via": [
+      22.6,
+      39.45
+     ]
+    },
+    [
+     22.83,
+     39.16
+    ],
+    {
+     "via": [
+      22.62,
+      38.95
+     ]
+    },
+    [
+     22.54,
+     38.8
+    ]
+   ],
+   "color": "#A3232E",
+   "width": 1.6,
+   "style": "solid",
+   "arrows": "end"
+  },
+  {
+   "points": [
+    [
+     22.54,
+     38.8
+    ],
+    {
+     "via": [
+      23.1,
+      38.35
+     ]
+    },
+    [
+     23.72,
+     37.97
+    ]
+   ],
+   "color": "#A3232E",
+   "width": 1.0,
+   "style": "dotted",
+   "arrows": "end",
+   "opacity": 0.7,
+   "casing": false
+  },
+  {
+   "points": [
+    [
+     26.33,
+     40.12
+    ],
+    {
+     "via": [
+      26.1,
+      40.02
+     ]
+    },
+    {
+     "via": [
+      25.6,
+      40.08
+     ]
+    },
+    {
+     "via": [
+      25.65,
+      40.35
+     ]
+    },
+    [
+     25.95,
+     40.62
+    ],
+    {
+     "via": [
+      25.3,
+      40.6
+     ]
+    },
+    {
+     "via": [
+      24.7,
+      40.5
+     ]
+    },
+    {
+     "via": [
+      24.15,
+      40.43
+     ]
+    },
+    [
+     23.92,
+     40.37
+    ],
+    {
+     "via": [
+      24.0,
+      40.2
+     ]
+    },
+    {
+     "via": [
+      24.02,
+      39.93
+     ]
+    },
+    {
+     "via": [
+      23.62,
+      39.87
+     ]
+    },
+    {
+     "via": [
+      23.3,
+      39.9
+     ]
+    },
+    {
+     "via": [
+      22.88,
+      40.25
+     ]
+    },
+    [
+     22.9,
+     40.56
+    ],
+    {
+     "via": [
+      22.92,
+      40.15
+     ]
+    },
+    {
+     "via": [
+      23.15,
+      39.78
+     ]
+    },
+    [
+     23.2,
+     39.5
+    ],
+    {
+     "via": [
+      23.36,
+      39.34
+     ]
+    },
+    [
+     23.31,
+     39.17
+    ]
+   ],
+   "color": "#2F6CA3",
+   "width": 1.2,
+   "style": "dashed",
+   "arrows": "legs",
+   "atSea": true,
+   "legend": "Persian fleet"
+  }
+ ],
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "lon": 25.0,
+   "lat": 38.15,
+   "kind": "sea",
+   "size": 10,
+   "spacing": 0.34
+  },
+  {
+   "text": "IONIAN SEA",
+   "lon": 19.6,
+   "lat": 37.4,
+   "kind": "sea",
+   "size": 8.5
+  },
+  {
+   "text": "EUROPE",
+   "lon": 25.2,
+   "lat": 41.3,
+   "kind": "region",
+   "size": 10,
+   "spacing": 0.4
+  },
+  {
+   "text": "ASIA",
+   "lon": 28.9,
+   "lat": 39.9,
+   "kind": "region",
+   "size": 10,
+   "spacing": 0.4
+  },
+  {
+   "text": "THRACE",
+   "lon": 24.4,
+   "lat": 41.2,
+   "kind": "region"
+  },
+  {
+   "text": "MACEDONIA",
+   "lon": 22.0,
+   "lat": 40.95,
+   "kind": "region"
+  },
+  {
+   "text": "THESSALY",
+   "lon": 22.15,
+   "lat": 39.45,
+   "kind": "region",
+   "color": "#6A4C93"
+  },
+  {
+   "text": "Hellespont",
+   "lon": 26.55,
+   "lat": 40.28,
+   "kind": "note",
+   "pos": "E"
+  },
+  {
+   "text": "Sardis",
+   "lon": 28.04,
+   "lat": 38.49,
+   "kind": "major",
+   "badge": "1",
+   "badgeColor": "#A3232E",
+   "sub": "winter 481/480; sets out spring 480",
+   "pos": "S"
+  },
+  {
+   "text": "Abydos",
+   "lon": 26.41,
+   "lat": 40.19,
+   "kind": "major",
+   "badge": "2",
+   "badgeColor": "#A3232E",
+   "sub": "the bridges",
+   "pos": "SE"
+  },
+  {
+   "text": "Sestos",
+   "lon": 26.39,
+   "lat": 40.21,
+   "kind": "town",
+   "pos": "W"
+  },
+  {
+   "text": "Doriscus",
+   "lon": 26.16,
+   "lat": 40.87,
+   "kind": "major",
+   "badge": "3",
+   "badgeColor": "#A3232E",
+   "sub": "the army is counted",
+   "pos": "E"
+  },
+  {
+   "text": "Eion",
+   "lon": 23.87,
+   "lat": 40.79,
+   "kind": "town",
+   "sub": "food depot",
+   "pos": "N"
+  },
+  {
+   "text": "Athos canal",
+   "lon": 23.92,
+   "lat": 40.37,
+   "kind": "major",
+   "badge": "4",
+   "badgeColor": "#A3232E",
+   "sub": "dug 483–481",
+   "pos": "E"
+  },
+  {
+   "text": "Acanthus",
+   "lon": 23.89,
+   "lat": 40.39,
+   "kind": "town",
+   "pos": "NW",
+   "symbol": "none"
+  },
+  {
+   "text": "Therma",
+   "lon": 22.94,
+   "lat": 40.58,
+   "kind": "major",
+   "badge": "5",
+   "badgeColor": "#A3232E",
+   "sub": "army camps, fleet waits",
+   "pos": "NE"
+  },
+  {
+   "text": "Mt Olympus",
+   "lon": 22.36,
+   "lat": 40.09,
+   "kind": "mountain",
+   "pos": "W"
+  },
+  {
+   "text": "Tempe",
+   "lon": 22.57,
+   "lat": 39.88,
+   "kind": "major",
+   "badge": "6",
+   "badgeColor": "#A3232E",
+   "sub": "Greeks pull back",
+   "pos": "E"
+  },
+  {
+   "text": "Gonnus",
+   "lon": 22.5,
+   "lat": 39.86,
+   "kind": "town",
+   "pos": "W"
+  },
+  {
+   "text": "Halus",
+   "lon": 22.83,
+   "lat": 39.16,
+   "kind": "town",
+   "pos": "E"
+  },
+  {
+   "text": "Thermopylae",
+   "lon": 22.54,
+   "lat": 38.8,
+   "kind": "battle",
+   "badge": "7",
+   "sub": "late summer 480",
+   "pos": "W"
+  },
+  {
+   "text": "Cape Sepias",
+   "lon": 23.1,
+   "lat": 39.5,
+   "kind": "major",
+   "badge": "A",
+   "badgeColor": "#2F6CA3",
+   "sub": "the storm",
+   "pos": "E"
+  },
+  {
+   "text": "Aphetae?",
+   "lon": 23.31,
+   "lat": 39.15,
+   "kind": "town",
+   "sub": "Persian fleet",
+   "pos": "E"
+  },
+  {
+   "text": "Sciathus",
+   "lon": 23.45,
+   "lat": 39.17,
+   "kind": "island",
+   "pos": "NE"
+  },
+  {
+   "text": "Artemisium",
+   "lon": 23.22,
+   "lat": 39.01,
+   "kind": "seabattle",
+   "badge": "B",
+   "badgeColor": "#2F6CA3",
+   "sub": "Greek fleet",
+   "pos": "SE"
+  },
+  {
+   "text": "Athens",
+   "lon": 23.7265,
+   "lat": 37.9715,
+   "kind": "major",
+   "color": "#1E6E68",
+   "pos": "E"
+  },
+  {
+   "text": "Corinth",
+   "lon": 22.88,
+   "lat": 37.906,
+   "kind": "major",
+   "color": "#1E6E68",
+   "sub": "Isthmus: allies meet, late 481",
+   "pos": "W"
+  },
+  {
+   "text": "Sparta",
+   "lon": 22.4305,
+   "lat": 37.0815,
+   "kind": "major",
+   "color": "#1E6E68",
+   "pos": "E"
+  },
+  {
+   "text": "Argos",
+   "lon": 22.724,
+   "lat": 37.632,
+   "kind": "city",
+   "color": "#7D746B",
+   "sub": "neutral",
+   "pos": "W"
+  },
+  {
+   "text": "Thebes",
+   "lon": 23.319,
+   "lat": 38.32,
+   "kind": "major",
+   "color": "#6A4C93",
+   "pos": "N"
+  },
+  {
+   "text": "Corcyra",
+   "lon": 19.85,
+   "lat": 39.6,
+   "kind": "city",
+   "color": "#7D746B",
+   "sub": "waited to see",
+   "pos": "W"
+  }
+ ]
+}

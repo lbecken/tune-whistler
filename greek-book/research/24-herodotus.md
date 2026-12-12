@@ -799,3 +799,295 @@ Wanted but not found: a CC photo of a hippo's foot (to show four toes); a photo 
 - Commons file pages (titles in section 7), checked with `node tools/img.mjs info`.
 
 **Blocked or unavailable this session:** Encyclopaedia Iranica (403); papyri.info/DCLP (bot check); CHS Harvard; Smithsonian (verification page); Morgan Library.
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 12 Dec 2026. Every source below was opened by the verifier. Sources were downloaded fresh, without relying on the researcher's scratch files. Tally for the 70 numbered claims: **OK 28 · FIXED 23 · HEDGE 19 · CUT 0**. One sub-claim was cut: the Rageot *kedria* reading in 4.9. Table 8.1 is tagged HEDGE, with one row fixed and one cell flagged.
+
+### 1. Corrections (before → after, source)
+
+1. **Godley vol. I edition.** Before: "first printing of 1920" (DLI scan). After: the DLI scan is a revised printing. Its editors' list has † T. E. Page (died 1936), and its advertisements list titles from 1937 on. Every vol. I scan the verifier could open has the 1926 revised text. Credit "trans. A. D. Godley, 1920", and say in the credits that the wording was checked against the 1926 revision. Sources: archive.org `in.ernet.dli.2015.30896`, `bwb_C0-AWL-834_1`, `herodotus01hero` (versos and ad pages viewed).
+2. **Godley Introduction p. viii.** Before: "visited Egypt after 440 B.C." After: "after 460 B.C.". Source: page images of both printings.
+3. **Iliad and Odyssey comparison.** Before: "longer than the Iliad and Odyssey together". After: "almost as long as the Iliad and Odyssey put together". Source: verifier's word counts of the Perseus grc2 texts (Herodotus 184,922; Iliad 111,895; Odyssey 87,181).
+4. **2.143.** Before: "345 wooden statues… Piromis = gentleman". After: Godley's "wooden figures"; "Piromis" is "one who is in all respects a good man". Source: Godley I pp. 449–451.
+5. **Gellius 15.23.** Before: "eleventh book of Pamphila." After: "…of Pamphilas." Source: Rolfe, Loeb III, 1927.
+6. **8.98.** Before: "angareion". After: "angareïon". Source: Godley IV p. 97.
+7. **2.73.** Before: "ball of myrrh". After: "egg of myrrh". Source: Godley I p. 361.
+8. **Tunnug 1.** Before: "about 100 horses" (journalism). After: "at least 18 horses and one human". Source: Caspari et al., *Antiquity* 98 (2024), doi:10.15184/aqy.2024.145.
+9. **Tunnug 1 *Science* paper.** Before: "Meduza; paper not opened". After: Caspari et al., *Science* 394 (6824): 649–653, 5 Nov 2026, doi:10.1126/science.aeg3800. Metadata and abstract come from Crossref; the full text was blocked (403). Details come from the AAAS press release.
+10. **Persepolis Fortification tablets.** Before: "506–497 BCE; 20,000–25,000 tablets". After: "509–493 BCE; 15,000 or more documents". Source: Ch. 20 claim 2.10 (Tamerus 2017).
+11. **Brandt 2023.** Before: "CONFIRMED". After: "tests suggest human skin". ZooMS cannot rule out chimpanzee or bonobo; LC-MS/MS gives Homininae. Source: Brandt et al., *PLOS ONE* 2023.
+12. **Carian family.** Before: UNVERIFIED. After: sourced. The father's non-Greek name points to Carian–Greek intermarriage. Source: Dewald & Munson, CUP, Introduction (ML 32).
+13. **Troezen founding.** Before: UNVERIFIED. After: founded about 900 BCE from Troezen. Source: Dewald & Munson.
+14. **Publication date.** Before: open. After: "probably 430–424; some argue 415 or later". Source: Dewald & Munson, citing Fornara 1971.
+15. **"Father of lies".** Before: origin unknown. After: a Renaissance label. Source: Dewald & Munson, citing Momigliano.
+16. **Plutarch's motive.** Before: UNVERIFIED. After: Plutarch ch. 1 ("I think myself obliged to defend our ancestors") and Dewald & Munson. Source: Goodwin 1874 scan.
+17. **Porphyry's plagiarism charge.** Before: Eusebius not opened. After: quoted from Gifford's translation of *Praeparatio Evangelica* 10.3.
+18. **Aristotle.** Before: Rhys Roberts, page not seen. After: Jebb 1909, "the inquiry of Herodotos of Thurii". Source: archive.org scan text.
+19. **Keyes.** Before: death date unknown and a reprint scan. After: died 1943; the 1928 first edition was read (p. 301). Source: `derepublicadeleg0000cice`; Rutgers DBCS.
+20. **Plutarch and Thucydides.** Before: Gutenberg, no scan. After: checked against scans (Goodwin 1874, vol. IV; Crawley Everyman 1910 printing, pp. 14–15).
+21. **Nile flood cause.** Before: UNVERIFIED. After: summer rain in the Ethiopian Highlands. Source: Williams, *The Nile Basin* (CUP 2019), ch. 1.
+22. **Necho's voyage.** Before: no scholar opened. After: Godley's 1921 note ("Most authorities now accept…") and Valente, *Rivista di Studi Fenici* ("many consider it proof").
+23. **Ukrainian royal burials.** Before: no source. After: the Chertomlyk horse-and-human deposits. Source: Caspari et al. 2024, citing Alekseev et al. 1991.
+24. **Muse names.** Before: unverified. After: Lucian, *Herodotus* 1 (Fowler 1905); the order from Macaulay's 1890 book titles; the Aldine 1502 title "libri novem quibus Musarum indita sunt nomina".
+25. **Greek *editio princeps*.** Before: UNVERIFIED. After: Venice, Aldus, September 1502. Source: Grolier Club record.
+26. **Postal motto.** Before: UNVERIFIED. After: USPS PDF (New York General Post Office, 8th Avenue; Kendall, adapting Palmer; the USPS has no official motto).
+27. **Printed Homer date.** Before: file p2-c08-s3. After: p2-c08-s2, with the prologue wording quoted. Source: grep of spreads/.
+28. **Spread p2-c06-s2** (report only; not edited). The 5.58 credit "Godley 1920" should be "Godley 1922", because vol. III was first printed in 1922.
+29. **Measuring example.** Added 2.127: "I have myself measured it" (Chephren's pyramid). Source: Godley I, OCR.
+
+### 2. Cuts
+
+- 4.9: the *kedria*-as-juniper reading attributed to Rageot 2023. The paper does not say it.
+- 2.4: "the longest prose work to survive from Greece up to his time". No source.
+- 2.3: "the Ionian scientists used *historiē*". LSJ's evidence for "inquiry into nature" is Plato.
+- 2.7: "about four hours per *logos*". A hypothesis; do not print.
+- 1.2: the *akmē*-at-40 explanation. No source.
+- Do not print the Livius plague guess (1.11), Valla's date c. 1452–57, any count of Herodotus papyri, the Bubastis excavation claim, hippo-hide whips, the *benu* or the "reborn from ashes" phoenix, the Baltic and Cornish gloss on 3.115, or "Tenos is legible on the column".
+
+### 3. Residual risks
+
+- **No true 1920 printing of Godley vol. I was seen.** The 1926 revision could differ from 1920 somewhere. Every passage this spread uses was checked in the 1926 text and in the DLI copy, and they agree.
+- **Wade & Nelson 2013 was not opened** (the paper is behind a paywall). Its figures (150 mummies, 7 CT scans, about 25% of hearts left in place) come from press summaries.
+- **Only the abstract and press release of the *Science* 2026 paper were seen.** The seed count and the hair chemistry come from the press release, and a toxicologist has called the hair evidence weak.
+- **Peissel's marmots** rest only on journalism.
+- **Devitsa V** rests on magazine reporting of an Institute of Archaeology (Russian Academy of Sciences) statement.
+- **Koldewey's 18 km (1914)** is old, though it is the excavator's figure.
+- **Not reopened by the verifier:** IACP nos. 74 and 886, BMCR 1994.04.10, BMCR 2015.12.05, the Livius Herodotus pages, Jones 2000, Isserlin 2008, visitgreece, P.Oxy. 2099, Glasgow H10, and King & Thompson §68. The claims that rest on them are tagged HEDGE, or are owned by Ch. 20–23.
+- **Acharnians date.** The convention is the Lenaia of 425; one place in Dewald & Munson gives 424. Print "about 425".
+- **Images.** Only two were viewed. The licences of photos taken in Italian, Greek, Iranian and Russian state museums need house review.
+
+### 4. Verified coordinates (Pleiades JSON reprPoint, fetched 12 Dec 2026)
+
+| Place | Pleiades | Lat | Lon | Matches dossier? |
+|---|---|---|---|---|
+| Halicarnassus | 599636 | 37.04 | 27.42 | yes |
+| Samos (town) | 599925 | 37.69 | 26.94 | yes |
+| Athens | 579885 | 37.97 | 23.72 | yes |
+| Thurii (Sybaris/Thurii/Copia) | 452457 | 39.72 | 16.49 | yes |
+| Sardis | 550867 | 38.49 | 28.04 | yes |
+| Tyre | 678437 | 33.27 | 35.20 | yes |
+| Memphis | 736963 | 29.85 | 31.26 | yes |
+| Bubastis | 727088 | 30.57 | 31.51 | yes |
+| Thebes (Diospolis Magna) | 786017 | 25.66 | 32.63 | yes |
+| Elephantine | 786021 | 24.09 | 32.89 | yes |
+| Cyrene | 373778 | 32.82 | 21.86 | yes |
+| Olbia (Borysthenes) | 226546 | 46.69 | 31.91 | yes |
+| Exampaeus | 229549 | — | — | no coordinates in Pleiades: do not plot |
+| Babylon | 893951 | 32.54 | 44.42 | yes |
+| Susa | 912936 | 32.19 | 48.25 | yes |
+
+### 5. Safe for the map
+
+**Main map, "The world Herodotus knew"**
+
+| Element | Status | Basis |
+|---|---|---|
+| Halicarnassus, birthplace | attested | 1.1; Suda |
+| Samos, lived there (exile) | attested (late source) | Suda; knowledge in 3.60 |
+| Thurii, citizen, c. 444/3 | attested | Aristotle *Rhet.* 3.9 (Jebb); Dewald & Munson |
+| Athens, readings | reconstructed (tradition) | Eusebius; Godley Intro p. viii |
+| Sardis | reconstructed | inference |
+| Tyre | attested by him | 2.44 |
+| Memphis, Bubastis, Thebes | attested by him | Book 2; 2.67; 2.143 |
+| Elephantine, his farthest point | attested by him | 2.29 |
+| Cyrene | reconstructed | Godley II Intro |
+| Olbia | reconstructed | probable base |
+| Exampaeus | attested by him; location unknown | 4.81; no coordinates |
+| Babylon | disputed | 1.178–183; Dewald & Munson; Koldewey |
+| Susa, end of the Royal Road | heard of | 5.52–54 |
+| Route line | **do not draw** | none known |
+| India, the Arabian spice lands | **do not mark as visited** | hearsay (3.98ff., 3.107) |
+
+**Inset, "The world according to Herodotus"**
+
+| Element | Status | Basis |
+|---|---|---|
+| Three continents named after women | attested in text | 4.45 |
+| Nile and Phasis as boundaries | attested in text | 4.45 |
+| Libya ringed by sea except at Suez | attested in text | 4.42 |
+| No Ocean river | attested in text | 2.23; 4.36 |
+| Nile parallel to the Ister | reconstructed from text | 2.33–34 |
+| Coastline shapes | reconstructed (modern) | — |
+| Round disc with Ocean | **do not show as his** | the view he rejects (4.36) |
+
+**Diagrams**
+
+| Diagram | Status |
+|---|---|
+| 3C, Nile–Ister symmetry | reconstructed |
+| 3D, the sun on the right | modern explanation (correct geometry) |
+| 3E, the toolkit icons | attested words (2.99); "akoē" is our label |
+
+### 6. Already-printed overlaps (spreads/ grep for "Herodotus" and "Godley", checked against the Godley page or OCR)
+
+| Spread | Printed | Check |
+|---|---|---|
+| p2-c12-s2 | 1.53, "trans. A. D. Godley, 1920" | wording OK (I p. 61) |
+| p2-c12-s2 | 7.141, "Godley, 1922" | OK (III p. 447) |
+| p3-c14-s2 | 1.166, "tr. Godley, 1920" | OK (I p. 209) |
+| p2-c10-s3 | 3.116, "tr. Godley 1921" | OK (II p. 143) |
+| p3-c16-s3 | 5.51 | OK (III p. 57) |
+| p3-c15-s2 | 3.60; "Hippoclides cares nought for that!" | OK (II p. 77; III p. 285). The text spells the man "Hippocleides" but quotes Godley's "Hippoclides": harmless |
+| p3-c15-s2 | Phye (1.60) | quotation OK (I p. 69); Godley spells the name "Phya"; the book's "Phye" outside the quotation is fine |
+| p3-c16-s1 | 1.65, "the worst governed of well nigh all the Greeks…" | wording OK. Godley's sentence continues with a comma where the spread closes with a full stop (house style) |
+| p3-c18-s1 | 2.135 (Sappho), 7.228 (epitaph) | OK (I p. 439; III p. 545) |
+| p3-c13-s1 | 8.144, "blood and speech… the likeness of our way of life" | OK (IV OCR, about p. 153) |
+| p2-c06-s2 | 5.58, "who came with Cadmus", "trans. Godley 1920" | wording OK (III p. 63); **year wrong: should be 1922** |
+| p3-c14-s1 | 4.150–158, "Godley, 1921" | year OK (vol. II) |
+| p1-c04-s1 | Helen in Egypt; "Herodotus implies a date before about 1250" (Troy) | consistent with 2.120 and 2.145 |
+| p2-c08-s2; prologue-s1 | Homer: "between about 800 and 600 BCE"; "around the 8th or 7th century BCE" | the Odyssey box must present 2.53 as Herodotus' own guess |
+| Ch. 17, Ch. 19 | Macaulay wording | fine as printed; this spread uses Godley |
+
+No contradictions with this dossier's facts, apart from the 5.58 year.
+
+### 7. Safe to print (Ch. 24, one spread)
+
+1. Herodotus came from Halicarnassus (modern Bodrum), a Greek city with Carian neighbours.
+2. A later writer worked out that he was born about 484 BCE.
+3. His father had a non-Greek (Carian) name, so his family may have been part Carian.
+4. A late source says a poet in his family, Panyassis, was killed by the tyrant Lygdamis, and that Herodotus went into exile on Samos.
+5. He became a citizen of Thurii, a new colony in southern Italy founded about 444 BCE. Aristotle quotes his book as beginning "Herodotos of Thurii".
+6. The latest event he mentions is from 430 BCE. He probably died in the 420s; where is unknown.
+7. A later story claims Athens paid him ten talents. Modern scholars think the sum is too high to be true.
+8. His book is about 185,000 Greek words, almost as long as the Iliad and Odyssey put together.
+9. He wrote in Ionic Greek prose, though his home city was Dorian.
+10. The nine books were later named after the nine Muses, Clio to Calliope. The first printed Greek edition (Venice, 1502) uses the names in its title.
+11. Opening (1.1): "What Herodotus the Halicarnassian has learnt by inquiry is here set forth…" (Godley, 1920).
+12. His word *historiē* meant "inquiry". It came from *histōr*, "one who knows" or "a judge", and is related to English *wit*. He did not invent the word, but his book gave us "history".
+13. Earlier, Hecataeus of Miletus (born about 550 BCE) wrote about the lands of the world and drew a map.
+14. Herodotus tells how Egyptian priests showed Hecataeus 345 wooden figures of high priests, each the son of the one before, to answer his boast of a god for an ancestor 16 generations back.
+15. He also says Hecataeus was the one leader who advised Miletus not to rebel against Persia (5.36).
+16. An ancient critic, Porphyry, accused him of copying the phoenix and hippopotamus passages from Hecataeus.
+17. "And I laugh to see how many have ere now drawn maps of the world…" (4.36).
+18. His rule (7.152): "though it be my business to set down that which is told me, to believe it is none at all of my business".
+19. 2.99: "my own sight and judgment and inquiry", as against what he had only heard.
+20. He weighed three Greek theories of the Nile flood. He rejected melting snow and offered his own, wrong theory. The real cause is heavy summer rain on the mountains of Ethiopia.
+21. He measured things himself. Of one pyramid he says: "I have myself measured it" (2.127).
+22. The Callatiae story ends: "use and wont is lord of all", which he credits to Pindar (3.38).
+23. He thought Homer lived "not more than four hundred years before my own" time (2.53), so about 850 BCE at the earliest. This book follows scholars who date the poems to about 800–600 BCE.
+24. He argued that Helen spent the Trojan War in Egypt and that Homer knew this version (2.116–120).
+25. Cicero called him "the Father of History", and in the same sentence spoke of his "innumerable fabulous tales" (Keyes, 1928).
+26. "Father of Lies" was a later nickname, not an ancient one.
+27. Plutarch, from Boeotia, attacked him as a "barbarian-lover" because he told how Thebes sided with Persia.
+28. Thucydides, a generation later, criticised writers "attractive at truth's expense" and wanted his own work to be "a possession for all time".
+29. Egyptians mummified cats in huge numbers (true). Cats leaping into fires is unproved.
+30. His hippopotamus has hooves and a mane, which is wrong. He probably never saw one.
+31. He says of the phoenix: "I myself have never seen it, but only pictures of it" (2.73).
+32. Of the Phoenicians' voyage around Africa, he refused to believe that "they had the sun on their right hand". That detail is exactly what makes many historians think the voyage really happened, though it cannot be proved.
+33. He gave Babylon a circuit of more than 80 km. Excavation found about 18 km.
+34. His figure of 5,283,220 for Xerxes' host is impossible.
+35. Tests on Scythian leather in 2023 suggest two quiver covers were made of human skin, as he claimed. Most were sheep, goat, cattle or horse.
+36. Archaeologists have found burnt hemp seeds in steppe tombs, matching his Scythian "vapour-bath".
+37. Around a royal mound in Ukraine (Chertomlyk), archaeologists found horse and human bones laid out in a ring, much as he describes royal funerals.
+38. Steppe women were buried with bows and arrows: real armed women, though not a nation of Amazons.
+39. Darius' Bisitun inscription names his helpers. Five of the six match Herodotus' list.
+40. A New York post office carries "Neither snow nor rain nor heat nor gloom of night…", adapted from his description of Persian couriers (8.98). The US Postal Service has no official motto.
+41. The best manuscript of his book was copied in the 10th century and is in Florence.
+42. No portrait from life survives. The busts are Roman copies, and the Met's is labelled "ΗΡΟΔΟΤΟϹ".
+
+**Safe for the gallery** (his words are Godley's)
+
+| Tale | Locus | His words | Verdict | Source checked | Class |
+|---|---|---|---|---|---|
+| Cat mummies | 2.66–67 | "Dead cats are taken away into sacred buildings, where they are embalmed and buried, in the town of Bubastis" | mummified cats survive in great numbers | Met 15.6.50; 12.182.27 | CONFIRMED |
+| Cats leaping into fires | 2.66 | "spring into the fire" | no evidence either way | — | UNEXPLAINED |
+| Hippopotamus | 2.71 | "cloven hoofs like oxen… maned like horses" | hippos have four toes and no mane | standard anatomy; Porphyry (copied) | WRONG |
+| Phoenix | 2.73 | "I myself have never seen it, but only pictures of it" | he reports a priests' tale and does not believe it | Godley I p. 359 | HE DOUBTED IT |
+| Winged serpents | 2.75; 3.107 | "I saw innumerable bones and backbones of serpents" | no accepted explanation | — | UNEXPLAINED |
+| Gold-digging ants | 3.102 | "ants not so big as dogs but bigger than foxes" | marmots suggested by 1921; unproved | Godley II p. 129 n. 2; NYT 1996 | UNPROVEN |
+| Arion and the dolphin | 1.23–24 | "a dolphin (so the story goes) took Arion on his back" | folk tale; he says "so the story goes" | Godley I | FOLK TALE |
+| Embalming | 2.86 | "through the nostrils with an iron hook… seventy days" | right in outline; practice varied | Rageot 2023 (*Nature*); Wade & Nelson 2013 (summaries) | HALF RIGHT |
+| Skin quivers | 4.64 | "coverings for their quivers" | 2 of 45 leather samples human (probably) | Brandt 2023 (*PLOS ONE*) | PROBABLY RIGHT |
+| Hemp "vapour-bath" | 4.75 | "no Greek vapour-bath could surpass it" | burnt hemp seeds in steppe tombs | Ren 2019 (*Sci. Adv.*); Caspari 2026 (*Science*) | CONFIRMED IN OUTLINE |
+| Royal funerals | 4.71–72 | "fifty of these squires and fifty of their best horses" | horse and human remains ringed round Chertomlyk | Caspari 2024 (*Antiquity*) | BROADLY MATCHED |
+| Amazons | 4.110–117 | "go to war, and wear the same dress as the men" | armed women's graves exist | Devitsa V (*Archaeology* 2019) | HALF RIGHT |
+| Babylon's walls | 1.178 | "four hundred and eighty furlongs make the complete circuit" | about 18 km excavated | Koldewey 1914 | WRONG IN SIZE |
+| Africa voyage | 4.42 | "what some may believe, though I do not… the sun on their right hand" | the doubted detail fits the southern hemisphere | Godley II p. 241 n.; Valente | PROBABLY TRUE |
+| Nile flood | 2.22–27 | "most plausible by far, yet is of all the most in error" | rain in Ethiopia; he was wrong | Williams 2019 (CUP) | WRONG |
+| Persian couriers | 8.98 | "stayed neither by snow nor rain nor heat nor darkness" | the tablets record express couriers | Ch. 20 (PFT) | CONFIRMED IN SUBSTANCE |
+| Army total | 7.186 | "five millions, two hundred and eighty-three thousand, two hundred and twenty" | impossible | Ch. 22 | WRONG |
+
+**Evidence chart, final wording**
+
+| # | Evidence | Type | Date | What it tells us | Agrees with Herodotus? |
+|---|---|---|---|---|---|
+| 1 | Bisitun inscription | Persian royal inscription | c. 520 BCE | Darius' own account; names his six helpers | Yes: 5 of 6 names; calls the Magian Gaumata |
+| 2 | Persepolis Fortification tablets | Elamite clay tablets | 509–493 BCE | Rations for travellers and express couriers | Supports his couriers (8.98) |
+| 3 | Miltiades' helmet, Olympia | Inscribed helmet | c. 490 BCE | A dedication by Miltiades | The man is real (as Ch. 21 prints) |
+| 4 | The Soros, Marathon | Burial mound | 490 BCE | A mass grave of cremated Athenians | Consistent with his account (as Ch. 21 prints) |
+| 5 | Aeschylus, *Persians* | Play by a veteran | 472 BCE | Ship numbers; the defeat seen from Persia | Partly: same Persian total (1,207), different Greek total |
+| 6 | Athos canal | Drilling and geophysics | 483–480 BCE | The canal existed | Yes (as Ch. 22 prints) |
+| 7 | Arrowheads on Kolonos | Excavated finds | 480 BCE | Eastern-type arrowheads on the hillock | Consistent with his last stand (as Ch. 22 prints) |
+| 8 | Serpent Column | Inscribed bronze, now in Istanbul | 479 BCE | 31 Greek states on 11 coils | Yes in outline |
+| 9 | "Themistocles Decree", Troezen | Inscription carved c. 3rd century BCE | claims 480 BCE | An evacuation order | Disputed: a later version, perhaps with a true core |
+
+### 8. Do not print
+
+- "Herodotus was the first historian" or "invented the word history".
+- "The Histories are longer than the Iliad and Odyssey together".
+- "Published in 425 BCE".
+- "Cicero called him the Father of History" without the "fabulous tales".
+- "Custom is king of all" as a Godley quotation.
+- "Bound to report, not bound to believe" in quotation marks.
+- "Ants solved: they were marmots".
+- "Five million Persians" as fact.
+- "Scythians made everything from human skin".
+- The *kedria* = juniper claim.
+- "About 100 horses at Tunnug 1".
+- "The Persepolis tablets date 506–497 BCE".
+- "He saw Babylon" as fact.
+- The plague as his cause of death.
+- "Four hours per reading".
+- "Longest prose work of its time".
+- Any count of Herodotus papyri.
+- "Tenos can be read on the Serpent Column".
+- The breastless-Amazon etymology.
+- 2.89, 2.119, 2.126, 3.109.
+- Close detail of the skin, scalps and strangling.
+- Lyrics or a link to EPIC.
+- Livius, SOL or Gutenberg-*Acharnians* translations in quotation marks.
+- Godley's "Phya" or "Hippoclides" outside quotation marks (use the book's Phye and Hippocleides).
+- "Herodotus of Thurii" from Rhys Roberts. Use Jebb.
+
+### 9. Images
+
+None of these is in the registry. No. 1 and no. 9 were viewed; the rest are **[NOT checked visually]** (metadata only, via the Commons API or museum APIs).
+
+| # | Suggested id | Source | Licence (verified) | Flags |
+|---|---|---|---|---|
+| 1 | c24-herodotus-bust-met | Commons "Marble bust of Herodotos MET DT11742 (cropped).jpg" = Met 91.8 | CC0 / Met Public Domain; 2232×2978 | **Hero.** Viewed: inscribed ΗΡΟΔΟΤΟϹ |
+| 2 | c24-herm-naples | "Herodotus and Thucydides.jpg" (Naples, Farnese double herm) | CC BY-SA 4.0 (Yair-haklai); 866×1256 | Italian state museum: flag |
+| 3 | — | "Herodot und Thukydides.jpg" | "Public domain" tag; 400×441 | Too small; doubtful tag: avoid |
+| 4 | c24-head-agora | "Portrait head of Herodotus, Ancient Agora Museum S 270" | CC BY-SA 4.0 (Zde) | The description says "probably of Herodotus". Greek state museum: flag |
+| 5 | — | "Bust of Herodotus in Palazzo Massimo (Rome).JPG" | CC BY-SA 4.0 | Italian state museum: flag |
+| 6 | — | "Herodotos recategorised.jpg" (Bodrum castle) | "Attribution" (Ad Meskens) | Modern or uncertain bust: avoid |
+| 7 | — | "Bodrum, sochy Hérodota, Artemísie a Mausóla.jpg" | CC BY-SA 4.0 | Modern copies; panorama rule unverified: avoid |
+| 8 | c24-reading-engraving | "Herodotus Reading his HIstory at a Public Festival op164.jpg" | PD (Ward, Lock, 1881–84) | Caption "an imagined scene" |
+| 9 | c24-laurentianus | "Plut 70 3 Cassiterides.jpg" (BML Plut. 70.3) | CC BY-SA 4.0 (Mellangoose); 1641×1031 | Viewed. **Shows 3.115, not "Book 5"**; the red highlights look added by the uploader. Italian state library: flag |
+| 10 | c24-poxy-2099 | "POxy v0017 n2099 a 01 hires.jpg" | "Public domain" tag | Egypt Exploration Society rights: flag |
+| 11 | c24-map-herodotus-svg | "Herodotus world map-en.svg" | PD (Bibi Saint-Pol, 2006) | Modern reconstruction |
+| 12 | c24-map-hall | "Orbis Herodoti.jpg" | PD (S. Hall, c. 1860) | 19th-century reconstruction |
+| 13 | c24-map-butler | "Butler Orbis Herodoti.jpg" | PD; Butler atlas, 1907 printing | 19th-century reconstruction (Butler died 1839) |
+| 14 | — | "Map of the world according to Herodotus. Wellcome M0000909.jpg" | CC BY 4.0 | No date or author in the metadata |
+| 15 | c24-map-1897 | "HERODOTUS(1897) p2.387 THE WORLD ACCORDING TO HERDOTUS.jpg" | PD (1897) | Edition not named in the metadata (not confirmed as Rawlinson) |
+| 16 | c24-map-slatter | "SLATTER(1835) The World of Herodotus.jpg" | PD (1835, published 1837) | **Recommended 19th-century map:** dated, PD, 3515×2538 |
+| 17 | c24-cat-mummy | Met 15.6.50 | Public Domain (Met API) | — |
+| 18 | c24-cat-box | Met 12.182.27 | Public Domain (Met API) | — |
+| 19 | c24-marmot | "Himalayan Marmot in North Gorkha.jpg" | CC BY-SA 4.0 | — |
+| 20 | c24-marmot-ladakh | "Himalayan marmot near Pangong Lake Ladakh.jpg" | CC BY 4.0 | Preferred (Ladakh is the region of Peissel's claim) |
+| 21 | c24-dolphin-riders | Met 1989.281.69 (psykter, ca. 520–510 BCE) | Public Domain | Caption "dolphin riders", not Arion |
+| 22 | c24-arion-print | Met **17.80.2(1)**, design for a plate with Arion, ca. 1600 | Public Domain | Accession number corrected |
+| 23 | — | "Pazyryk carpet (10169022503).jpg" | CC BY 2.0 | Hermitage; context only |
+| 24 | c24-solokha-comb | "Scythian gold comb… Solokha kurgan, 430-390 BC (47362587962).jpg" | "Public domain" tag (Flickr) | Hermitage photo; tag doubtful: flag |
+| 25 | c24-solokha-replica | "Replica of Scythian Comb from Solokha curgan - Zaporizhzhia Museum.jpg" | CC BY-SA 2.0 (Adam Jones) | The Commons description dates the original "6th-5th Cent. BCE"; use 430–390 BCE |
+| 26 | c24-stag-cleveland | Cleveland 1985.77, Stag Plaque, 400–300 BCE | CC0 (Cleveland API) | **Safest Scythian gold** |
+| 27 | c24-bisitun-relief | "Behistun inscription reliefs.jpg" | PD tag; 2892×1780 | Iran: flag; check whether the photographer is named |
+| 28 | c24-bisitun-darius | "Darius (Behistun relief).jpg" | CC0 (Leen van Dorp); 802×1200 | Iran: flag |
+| 29 | c24-bisitun-intaphernes | "Behistun relief Intaphrenes.jpg" | CC BY-SA 2.0 (Patrick C) | Iran: flag |
+
+**Open-access additions:**
+- *PLOS ONE* (Brandt 2023), *Antiquity* (Caspari 2024) and *Nature* (Rageot 2023) are CC BY 4.0, so their figures (sample photos, the Tunnug 1 plan, Saqqara vessels) are reusable with credit.
+- The *Science* 2026 paper is not open access.

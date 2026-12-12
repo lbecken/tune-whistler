@@ -978,6 +978,8 @@ Not found as open images: the Brescia relief (fighting at the ships), the trophy
 - p3-c14-s2: Athens owl coin about 490.
 - The Ch. 15 dossier: Miltiades' helmet Olympia B 2600; first ostracism 488/7.
 
+**Verifier (overlaps) [OK]:** spreads/ grepped again for each item above: all quoted wording matches the printed pages. No contradiction with this dossier as corrected. House forms: **Aristogeiton** (p3-c15-s2), *The Capture of Miletus* (p3-c19-s1), "Spyridon Louis" (p3-c17-s3). The Ch. 15 dossier's Miltiades helmet is Olympia B 2600; the "Persian" helmet in 2.55 is B 5100: different objects.
+
 **Cross-references for later chapters:**
 - Ch. 22 (Xerxes): heralds and the Spartan expiation (7.133–137); the Athos canal; the Tyrannicide statues.
 - Ch. 23 / 24 (Herodotus): his hedges ("within my knowledge", "who did it I know not"); the Alcmaeonid defence.
@@ -998,6 +1000,8 @@ Not found as open images: the Brescia relief (fighting at the ships), the trophy
 8. **Slaves fighting at Marathon (Paus. 1.32.3).** It is worth one line: freed or enslaved men fought and were buried with the Plataeans.
 9. **Miltiades' gangrene (6.136).** "He died of an infected wound."
 10. **Epizelus.** Modern ideas of "battle trauma" should be framed carefully: "Some historians wonder whether this was what we now call psychological trauma."
+
+**Verifier (sensitive topics) [OK]:** the suggested wordings agree with the verified texts. Item 1: "near the Persian Gulf" matches Godley 6.20 ("the sea called Red… river Tigris"). Item 2 correctly keeps both cities without assigning pit or well. Item 4: the Persian grave has not been found securely (Vanderpool 1966 reports only Eschenburg's bones). Add to item 8: Pausanias 10.20.2 also says slaves were counted among the Athenians. Add an 11th: Timo was "a Parian slave woman" (Godley 6.134); if she is mentioned, call her "a captive woman who served as an under-priestess".
 
 ---
 
@@ -1024,7 +1028,7 @@ Not found as open images: the Brescia relief (fighting at the ships), the trophy
 - **Treasury date:** late 6th century vs post-490. Unresolved.
 - **The Loukou stele's date:** about 490 for the list (Proietti) vs the 470s.
 
-**Verifier (open questions):** 21 items. **11 resolved, 5 partly resolved, 4 still open, 1 cut.**
+**Verifier (open questions):** 20 items. **10 resolved, 5 partly resolved, 4 still open, 1 cut.**
 - Battle date: **still open** (the Nature report and a library record for *Sky & Telescope* were seen; print "August or September").
 - Persian army size: **partly resolved**: three named estimates (Lendering 25,000; How & Wells 40,000; Duncker 60,000); no consensus. The "20,000–30,000" consensus stays unverified.
 - Herakleion: **still open** (Vrana vs Valaria).
