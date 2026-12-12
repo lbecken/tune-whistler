@@ -357,7 +357,7 @@ ${spreads.map(s => s.html).join('\n')}
 // ---------------------------------------------------------------- browser work
 async function openBook(browser, htmlPath, scale = 1) {
   const page = await browser.newPage({ viewport: { width: 1700, height: 1100 }, deviceScaleFactor: scale });
-  await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'load' });
+  await page.goto(pathToFileURL(htmlPath).href, { waitUntil: 'load', timeout: 300000 });
   await page.waitForFunction(() => document.documentElement.dataset.ready === '1', null, { timeout: 120000 });
   return page;
 }
