@@ -5473,6 +5473,65 @@
       7506
     ]
   },
+  "p4tl-hoplite-amphora": {
+    "file": "assets/img/p4tl-hoplite-amphora.jpg",
+    "title": "Terracotta Nolan amphora (jar), Greek, Attic, ca. 480–470 BCE: hoplite fighting a warrior in patterned trousers (Met 06.1021.117)",
+    "author": "Greek, Attic, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247283",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP229735.jpg",
+    "width": 1680,
+    "height": 1280,
+    "note": "",
+    "ref": "247283",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1021.117)",
+    "crop": [
+      0.22,
+      0.355,
+      0.56,
+      0.32
+    ]
+  },
+  "p4tl-ostrakon-themistocles": {
+    "file": "assets/img/p4tl-ostrakon-themistocles.jpg",
+    "title": "Ostrakon with the name of Themistocles son of Neocles, Ancient Agora Museum, Athens",
+    "author": "Marsyas",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ostracon_with_the_name_of_Themistocles.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ostracon_with_the_name_of_Themistocles.jpg",
+    "width": 2559,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Ostracon with the name of Themistocles.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:AGMA_Ostrakon_Th%C3%A9mistocle_2.jpg",
+    "sourceSize": [
+      3125,
+      3175
+    ]
+  },
+  "p4tl-xerxes-guard": {
+    "file": "assets/img/p4tl-xerxes-guard.jpg",
+    "title": "Fragment of a wall decoration from the Palace of Xerxes: guardsman in procession, Persepolis, 486–465 BCE (Cleveland 1943.279)",
+    "author": "Iran, Achaemenid (550–330 BCE), Persepolis",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1943.279",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1943.279/1943.279_print.jpg",
+    "width": 2012,
+    "height": 2600,
+    "note": "",
+    "ref": "123022",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund (1943.279)",
+    "sourceSize": [
+      2631,
+      3400
+    ]
+  },
   "parthenon-west": {
     "file": "assets/img/parthenon-west.jpg",
     "title": "The west front of the Parthenon, Acropolis of Athens",

@@ -1,0 +1,219 @@
+<section class="spread p4c99" data-part="4" data-title="The Persian Wars at a Glance" data-runfoot="Part IV · The Persian Wars at a Glance" data-from="-499" data-to="-479" data-dates="Part IV, 499–479 BCE">
+
+  <style>
+    /* scoped to this spread: the Part IV closing timeline (same system as the Part I–III timelines).
+       Greeks above the line in Aegean blue, Persians below in the part's crimson, the wider world in grey. */
+    .p4c99 > .ev, .p4c99 > .bar, .p4c99 > .tick, .p4c99 > .band, .p4c99 > .lane, .p4c99 > .dot, .p4c99 > .brk, .p4c99 > .lnk, .p4c99 > .note, .p4c99 > .pic { position: absolute; z-index: 3; }
+    .p4c99 .xref { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .p4c99 .xref::before { content: "\2192\2009"; }
+    .p4c99 .fwd { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p4c99 .fwd::before { content: "\2192\2009"; }
+
+    /* event cards: the pole is the card's own border */
+    .p4c99 .ev { box-sizing: border-box; display: flex; flex-direction: column; gap: .9mm;
+      padding: 0 0 0 1.9mm; border-left: .3mm solid var(--aegean);
+      font: 400 8pt/10.2pt var(--f-serif); color: var(--ink); }
+    .p4c99 .ev.r { border-left: 0; border-right: .3mm solid var(--aegean); padding: 0 1.9mm 0 0; text-align: right; align-items: flex-end; }
+    .p4c99 .ev time { display: block; font: 700 7.2pt/1 var(--f-sans); letter-spacing: .03em; color: var(--aegean); }
+    .p4c99 .ev p { margin: 0; }
+    .p4c99 .ev .thumb { display: block; width: 100%; height: var(--h); object-fit: cover; object-position: var(--pos, 50% 50%); }
+    .p4c99 .ev .cap { margin: -.3mm 0 .4mm; font: italic 400 7pt/8.4pt var(--f-sans); color: var(--ink-soft); }
+    .p4c99 .ev .it { display: flex; flex-direction: column; gap: .5mm; }
+    .p4c99 .ev.grp { gap: 1.6mm; }
+    .p4c99 .ev.up::after, .p4c99 .ev.lo::after { content: ""; position: absolute; width: 1.9mm; height: 1.9mm; border-radius: 50%;
+      background: var(--aegean); box-shadow: 0 0 0 .45mm var(--paper); left: -1.1mm; }
+    .p4c99 .ev.up::after { bottom: -1mm; }
+    .p4c99 .ev.up.r::after, .p4c99 .ev.lo.r::after { left: auto; right: -1.1mm; }
+    /* the Persian side */
+    .p4c99 .ev.lo { justify-content: flex-start; border-color: var(--accent); }
+    .p4c99 .ev.lo::after { top: -1mm; background: var(--accent); }
+    .p4c99 .ev.lo time { color: var(--accent); }
+    /* the wider world */
+    .p4c99 .ev.lo.el { border-color: var(--ink-soft); }
+    .p4c99 .ev.lo.el::after { background: var(--ink-soft); }
+    .p4c99 .ev.lo.el.td::after { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--ink-soft), 0 0 0 .45mm var(--paper); }
+    .p4c99 .ev.lo.el time { color: var(--ink); }
+
+    .p4c99 .dot { width: 1.9mm; height: 1.9mm; border-radius: 50%; background: var(--aegean); box-shadow: 0 0 0 .45mm var(--paper); transform: translate(-50%, -50%); }
+    .p4c99 .dot.lo { background: var(--accent); }
+
+    .p4c99 .pic { margin: 0; display: flex; flex-direction: column; gap: 1.2mm; }
+    .p4c99 .pic img { display: block; width: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
+    .p4c99 .pic figcaption { font: 400 7pt/8.8pt var(--f-sans); color: var(--ink-soft); }
+    .p4c99 .pic figcaption b { color: var(--ink); }
+
+    /* the axis */
+    .p4c99 .bar { background: var(--black-glaze); }
+    .p4c99 .bar.open { background: #5E4B3C; }
+    .p4c99 .bar.go { background: var(--accent); }
+    .p4c99 .lnk { border-top: .35mm dashed var(--ink-soft); }
+    .p4c99 .tick { font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .03em; transform: translateX(-50%); white-space: nowrap; }
+    .p4c99 .tick.l { transform: none; }
+    .p4c99 .tick.rt { transform: translateX(-100%); }
+
+    /* phase bands */
+    .p4c99 .band { box-sizing: border-box; padding: 0 1.6mm; display: flex; align-items: center; gap: 1.4mm;
+      font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
+    .p4c99 .band.bpre { background: #7C6A55; }
+    .p4c99 .band.brev { background: #4A6F8A; }
+    .p4c99 .band.binv { background: var(--accent); }
+    .p4c99 .band.bpau { background: #4F5B66; }
+    .p4c99 .band.bend { background: var(--aegean); }
+
+    .p4c99 .standfirst b { color: var(--aegean); }
+    .p4c99 .standfirst b.per { color: var(--accent); }
+
+    /* lane labels and notes */
+    .p4c99 .lane { font: 700 7pt/8.6pt var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--aegean); }
+    .p4c99 .lane.per { color: var(--accent); }
+    .p4c99 .lane.el { color: var(--ink-soft); }
+    .p4c99 .note { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink); }
+    .p4c99 .note h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; }
+    .p4c99 .note p { margin: 0; }
+    .p4c99 .note.hand p { font: italic 400 9pt/12pt var(--f-serif); }
+    .p4c99 .note.hand p b { font-style: normal; color: var(--accent); }
+  </style>
+
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Part IV · The Persian Wars</div>
+    <h1>The Persian Wars at a Glance</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r3e; align-self: start; font-size: 11.5pt; line-height: 15pt">Twenty years that turned a revolt on the far edge of an empire into a war for Greece. The Ionian Greeks rose against Persia; Darius sent an army and lost at Marathon; ten years later his son Xerxes came in person. Above the line, <b>the Greeks</b>; below it, <b class="per">the Persians</b>.</p>
+
+  <!-- lane labels -->
+  <div class="lane" style="left: 12mm; top: 146mm; width: 30mm">The<br>Greeks ▲</div>
+  <div class="lane per" style="left: 12mm; top: 173.5mm; width: 30mm">▼ The<br>Persians</div>
+  <div class="lane el" style="left: 12mm; top: 212mm; width: 32mm">▼ Meanwhile,<br>elsewhere</div>
+
+  <!-- the axis. Left page: 516–500 squeezed (1.5 mm a year), then 500–481 at 1 cm = 2 years, with 490 opened out.
+       Right page: 480 and 479 opened out, events in order. -->
+  <div class="bar" style="left: 46mm; width: 79mm; top: 165mm; height: 5mm"></div>
+  <div class="bar open" style="left: 125mm; width: 25mm; top: 165mm; height: 5mm"></div>
+  <div class="bar" style="left: 150mm; width: 45mm; top: 165mm; height: 5mm"></div>
+  <svg class="brk" style="position: absolute; z-index: 4; left: 71.4mm; top: 163.8mm; width: 3.2mm; height: 7.4mm" viewBox="0 0 3.2 7.4"><path d="M0.6 7.4 L1.4 0 M1.8 7.4 L2.6 0" stroke="var(--ink-soft)" stroke-width=".35" fill="none"/></svg>
+  <div class="lnk" style="left: 195mm; width: 38mm; top: 167.33mm"></div>
+  <div class="bar open" style="left: 233mm; width: 90mm; top: 165mm; height: 5mm"></div>
+  <div class="bar open" style="left: 324mm; width: 59mm; top: 165mm; height: 5mm"></div>
+  <div class="bar go" style="left: 383mm; width: 31mm; top: 165mm; height: 5mm"></div>
+  <svg class="brk" style="position: absolute; z-index: 3; left: 414mm; top: 163.5mm; width: 6mm; height: 8mm" viewBox="0 0 6 8"><path d="M0 0 L6 4 L0 8 Z" fill="var(--accent)"/></svg>
+  <div class="tick l" style="left: 47.4mm; top: 166.25mm">515 BCE</div>
+  <div class="tick l" style="left: 76.4mm; top: 166.25mm">500</div>
+  <div class="tick" style="left: 100mm; top: 166.25mm">495</div>
+  <div class="tick" style="left: 137.5mm; top: 166.25mm">490</div>
+  <div class="tick" style="left: 170mm; top: 166.25mm">485</div>
+  <div class="tick rt" style="left: 193.6mm; top: 166.25mm">481</div>
+  <div class="tick l" style="left: 234.4mm; top: 166.25mm">480 BCE</div>
+  <div class="tick l" style="left: 325.4mm; top: 166.25mm">479</div>
+  <div class="tick l" style="left: 386mm; top: 166.25mm">To Part V</div>
+
+  <!-- phase bands -->
+  <div class="band bpre" style="left: 46mm; width: 34mm; top: 160.3mm; height: 4mm">Ionia under Persia</div>
+  <div class="band brev" style="left: 80mm; width: 30mm; top: 160.3mm; height: 4mm">Ionian Revolt</div>
+  <div class="band binv" style="left: 115mm; width: 35mm; top: 160.3mm; height: 4mm">First invasion</div>
+  <div class="band bpau" style="left: 150mm; width: 45mm; top: 160.3mm; height: 4mm">The ten-year pause</div>
+  <div class="band binv" style="left: 233mm; width: 90mm; top: 160.3mm; height: 4mm">Xerxes’ invasion</div>
+  <div class="band bend" style="left: 324mm; width: 59mm; top: 160.3mm; height: 4mm">The end</div>
+
+  <!-- ============ The Greeks: left page ============ -->
+  <div class="ev up grp" style="left: 82.5mm; width: 38mm; top: 60mm; height: 100.3mm">
+    <div class="it"><time>499 BCE</time><p><b>Aristagoras</b> of Miletus leads the Ionian Greek cities in revolt.</p></div>
+    <div class="it"><time>498 BCE</time><p><b>Ionians and Athenians</b> burn Sardis, temple of Cybebe and all.</p></div>
+    <div class="it"><time>494 BCE</time><p><b>Battle of Lade:</b> Persia crushes the Ionian fleet. <span class="xref" data-chapter="21">Chapter 21</span></p></div>
+  </div>
+  <div class="dot" style="left: 87.5mm; top: 160.3mm"></div>
+  <div class="dot" style="left: 107.5mm; top: 160.3mm"></div>
+
+  <div class="ev up r" style="left: 92.5mm; width: 30mm; top: 128mm; height: 32.3mm">
+    <time>491 BCE</time><p><b>Darius’ heralds</b> demand earth and water. Athens and Sparta throw them into a pit and a well. <span class="xref" data-chapter="21">Chapter 21</span></p>
+  </div>
+
+  <div class="ev up" style="left: 141mm; width: 47mm; top: 75mm; height: 85.3mm">
+    <time>Late summer 490 BCE</time><p><b>Marathon:</b> the Athenians and Plataeans defeat the Persians. Herodotus counts 192 Athenian dead. <span class="xref" data-chapter="21">Chapter 21</span></p>
+  </div>
+
+  <div class="ev up r grp" style="left: 147mm; width: 48mm; top: 100mm; height: 60.3mm">
+    <div class="it"><time>c. 484 BCE</time><p><b>Herodotus</b> is born at Halicarnassus, by a later writer’s reckoning. <span class="xref" data-chapter="24">Chapter 24</span></p></div>
+    <div class="it"><time>483/2 BCE</time><p><b>Themistocles</b> talks Athens into spending Laurion silver on warships. <span class="xref" data-chapter="23">Chapter 23</span></p></div>
+    <div class="it"><time>Late 481 BCE</time><p><b>Greeks who mean to resist</b> meet at the Isthmus of Corinth. <span class="xref" data-chapter="22">Chapter 22</span></p></div>
+  </div>
+  <div class="dot" style="left: 177.5mm; top: 160.3mm"></div>
+  <div class="dot" style="left: 185mm; top: 160.3mm"></div>
+
+  <!-- ============ The Greeks: right page ============ -->
+  <figure class="pic" style="left: 233mm; top: 13mm; width: 58mm">
+    <img data-img="p4tl-hoplite-amphora" style="height: 44mm; --pos: 50% 50%" alt="Vase painting of a Greek hoplite with a round shield fighting a man in patterned sleeves and trousers">
+    <figcaption><b>Face to face.</b> A hoplite fights a man in patterned sleeves and trousers, on an Athenian jar of about 480–470 BCE. Met, New York.</figcaption>
+  </figure>
+
+  <div class="ev up r" style="left: 230mm; width: 32mm; top: 100mm; height: 60.3mm">
+    <time>Late summer 480 BCE</time><p><b>Thermopylae:</b> about 7,000 Greeks hold the pass for two days. At sea, the fleet fights off Artemisium. <span class="xref" data-chapter="22">Chapter 22</span></p>
+  </div>
+
+  <div class="ev up" style="left: 296mm; width: 50mm; top: 40mm; height: 120.3mm">
+    <time>Late September 480 BCE</time><p><b>Salamis:</b> an outnumbered Greek fleet lures Xerxes’ ships into the narrows and wins. <span class="xref" data-chapter="23">Chapter 23</span></p>
+  </div>
+
+  <div class="ev up grp" style="left: 352mm; width: 62mm; top: 60mm; height: 100.3mm">
+    <div class="it"><time>Summer 479 BCE, probably August</time><p><b>Plataea:</b> a Greek army led by Sparta defeats the Persians; Mardonius is killed.</p></div>
+    <div class="it"><time>The same day, says Herodotus</time><p><b>Mycale:</b> the Greek fleet burns the Persian ships, and Ionia revolts again.</p></div>
+    <div class="it"><time>479 BCE</time><p><b>The Athenians</b> take Sestos and carry home the cables of Xerxes’ bridges. <span class="xref" data-chapter="23">Chapter 23</span></p></div>
+  </div>
+  <div class="dot" style="left: 362mm; top: 160.3mm"></div>
+  <div class="dot" style="left: 374mm; top: 160.3mm"></div>
+
+  <div class="note" style="left: 302mm; top: 112mm; width: 44mm">
+    <h3>Reading the line</h3>
+    <p>1 cm = 2 years. Before 500 BCE the line is squeezed; 490, 480 and 479 are opened out to show events in order. “c.” = about.</p>
+  </div>
+
+  <!-- ============ The Persians: left page ============ -->
+  <div class="ev lo" style="left: 50.5mm; width: 32mm; top: 170.5mm; padding-top: 7.5mm">
+    <time>c. 513 BCE</time><p><b>Mandrocles of Samos</b> bridges the Bosporus: the first Persian army crosses into Europe. <span class="xref" data-chapter="20">Chapter 20</span></p>
+  </div>
+
+  <div class="ev lo grp" style="left: 117.5mm; width: 44mm; top: 170.5mm; padding-top: 7.5mm">
+    <div class="it"><time>492 BCE</time><p><b>A north wind</b> wrecks Mardonius’ fleet off Mount Athos.</p></div>
+    <div class="it"><time>490 BCE</time><p><b>Datis and Artaphernes</b> burn Naxos, spare Delos and take Eretria. <span class="xref" data-chapter="21">Chapter 21</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 132mm; top: 170mm"></div>
+
+  <div class="ev lo el r td" style="left: 75.5mm; width: 32mm; top: 170.5mm; padding-top: 42mm">
+    <time>494 BCE, traditional date</time><p><b>Rome:</b> the plebeians walk out of the city to the Sacred Mount.</p>
+  </div>
+
+  <div class="ev lo grp" style="left: 167.5mm; width: 34.5mm; top: 170.5mm; padding-top: 7.5mm">
+    <img data-img="p4tl-xerxes-guard" class="thumb" style="--h: 22mm; --pos: 50% 30%" alt="Limestone relief of a bearded Persian guard in a fluted headdress">
+    <p class="cap">Xerxes’ guard, Persepolis.</p>
+    <div class="it"><time>486 BCE</time><p><b>Darius dies.</b> His son Xerxes crushes revolts in Egypt and, probably in 484, Babylonia. <span class="xref" data-chapter="22">Chapter 22</span></p></div>
+    <div class="it"><time>483–480 BCE</time><p><b>Gangs dig a canal</b> about 2 km long across the Athos peninsula.</p></div>
+  </div>
+  <div class="dot lo" style="left: 177.5mm; top: 170mm"></div>
+  <div class="dot lo" style="left: 180mm; top: 170mm"></div>
+
+  <figure class="pic" style="left: 117.5mm; top: 216mm; width: 44mm">
+    <img data-img="p4tl-ostrakon-themistocles" style="height: 26mm; --pos: 50% 50%" alt="Base of a black-glazed cup scratched with the name Themistocles">
+    <figcaption><b>A vote to exile.</b> “Themistocles son of Neocles”, scratched on a broken cup. Agora Museum, Athens. <span class="xref" data-chapter="26">Chapter 26</span></figcaption>
+  </figure>
+
+  <!-- ============ The Persians: right page ============ -->
+  <div class="ev lo grp" style="left: 238mm; width: 44mm; top: 170.5mm; padding-top: 7.5mm">
+    <div class="it"><time>480 BCE</time><p><b>Xerxes’ army</b> crosses the Hellespont on bridges of ships, in seven days and nights, says Herodotus. <span class="xref" data-chapter="22">Chapter 22</span></p></div>
+    <div class="it"><time>After Thermopylae</time><p><b>The Persians</b> take Athens, emptied of its families, and burn the Acropolis.</p></div>
+  </div>
+  <div class="dot lo" style="left: 278mm; top: 170mm"></div>
+
+  <div class="ev lo grp" style="left: 312mm; width: 48mm; top: 170.5mm; padding-top: 7.5mm">
+    <div class="it"><time>After Salamis</time><p><b>Xerxes goes home.</b> Mardonius stays in Thessaly with a picked army.</p></div>
+    <div class="it"><time>Summer 479 BCE</time><p><b>Mardonius</b> burns Athens a second time. <span class="xref" data-chapter="23">Chapter 23</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 333mm; top: 170mm"></div>
+
+  <div class="ev lo el" style="left: 296mm; width: 46mm; top: 170.5mm; padding-top: 48mm">
+    <time>480 BCE</time><p><b>Sicily:</b> Gelon of Syracuse defeats a Carthaginian army at Himera, on the same day as Salamis, Herodotus says.</p>
+  </div>
+
+  <div class="note hand" style="left: 366mm; top: 182mm; width: 54mm">
+    <h3>What came next</h3>
+    <p>After Mycale, Samians, Chians, Lesbians and other islanders swore to join the Greek alliance. In 472 BCE Aeschylus, a veteran of the war, staged his <i>Persians</i>. <span class="fwd">Part V: The Golden Age</span> <span class="xref" data-chapter="25">Chapter 25</span> <span class="xref" data-chapter="28">Chapter 28</span></p>
+  </div>
+</section>
