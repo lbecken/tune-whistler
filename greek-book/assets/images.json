@@ -4903,6 +4903,27 @@
       2577
     ]
   },
+  "p4-opener-gate-all-nations": {
+    "file": "assets/img/p4-opener-gate-all-nations.jpg",
+    "title": "The Gate of All Nations, Persepolis, Iran, built by Xerxes",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pers%C3%A9polis,_Ir%C3%A1n,_2016-09-24,_DD_76.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pers%C3%A9polis%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_76.jpg/3840px-Pers%C3%A9polis%2C_Ir%C3%A1n%2C_2016-09-24%2C_DD_76.jpg",
+    "width": 2649,
+    "height": 4000,
+    "note": "",
+    "ref": "File:Persépolis, Irán, 2016-09-24, DD 76.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "max": 4000,
+    "sourceSize": [
+      4970,
+      7506
+    ]
+  },
   "parthenon-west": {
     "file": "assets/img/parthenon-west.jpg",
     "title": "The west front of the Parthenon, Acropolis of Athens",
