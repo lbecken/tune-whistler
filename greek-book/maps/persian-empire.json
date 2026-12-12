@@ -1,0 +1,1384 @@
+{
+ "title": "The Persian Empire under Darius I, about 500 BCE",
+ "description": "Lands ruled by Darius I about 500 BCE, from the Aegean and Egypt to the Indus, with Old Persian land names, capitals, the Royal Road and Darius' canal. Coordinates from Pleiades as verified in the Chapter 20 dossier.",
+ "size": [
+  432,
+  178.4
+ ],
+ "bbox": [
+  19.3,
+  22.3,
+  82.0,
+  44.6
+ ],
+ "fit": "cover",
+ "accent": "#A3232E",
+ "layers": {
+  "relief": true,
+  "rivers": {
+   "detail": "50m",
+   "names": [
+    "Nile",
+    "Euphrates",
+    "Tigris",
+    "Indus",
+    "Amu  Darya",
+    "Amu Darya",
+    "Syr Darya",
+    "Kizil Irmak",
+    "Kızıl Irmak",
+    "Shatt al Arab",
+    "Firat",
+    "Dicle",
+    "Al Furat",
+    "Rosetta Branch",
+    "Damietta Branch",
+    "Panj",
+    "Kabul",
+    "Chenab",
+    "Jhelum",
+    "Sutlej",
+    "Helmand"
+   ]
+  }
+ },
+ "gutter": {
+  "at": "center",
+  "width_mm": 24
+ },
+ "legend": false,
+ "scalebar": {
+  "position": [
+   300,
+   160
+  ],
+  "km": 500,
+  "miles": true
+ },
+ "areas": [
+  {
+   "coords": [
+    [
+     26.15,
+     40.0
+    ],
+    [
+     26.7,
+     40.4
+    ],
+    [
+     27.5,
+     40.33
+    ],
+    [
+     28.8,
+     40.38
+    ],
+    [
+     29.0,
+     41.05
+    ],
+    [
+     29.4,
+     41.3
+    ],
+    [
+     31,
+     41.5
+    ],
+    [
+     33,
+     42.15
+    ],
+    [
+     35,
+     42.15
+    ],
+    [
+     36.5,
+     41.6
+    ],
+    [
+     38.5,
+     41.25
+    ],
+    [
+     40,
+     41.2
+    ],
+    [
+     41.5,
+     41.5
+    ],
+    [
+     42.6,
+     41.25
+    ],
+    [
+     44.5,
+     41.2
+    ],
+    [
+     46.5,
+     41.5
+    ],
+    [
+     48.6,
+     41.9
+    ],
+    [
+     50.5,
+     41.2
+    ],
+    [
+     53.0,
+     41.0
+    ],
+    [
+     55.2,
+     41.6
+    ],
+    [
+     56.6,
+     42.4
+    ],
+    [
+     58.4,
+     43.6
+    ],
+    [
+     60.3,
+     43.7
+    ],
+    [
+     61.6,
+     43.1
+    ],
+    [
+     63,
+     41.9
+    ],
+    [
+     65.5,
+     41.0
+    ],
+    [
+     67.5,
+     40.75
+    ],
+    [
+     69.0,
+     41.0
+    ],
+    [
+     70.4,
+     40.7
+    ],
+    [
+     70.4,
+     39.6
+    ],
+    [
+     71.3,
+     38.8
+    ],
+    [
+     71.7,
+     37.7
+    ],
+    [
+     72.6,
+     36.6
+    ],
+    [
+     72.9,
+     35.5
+    ],
+    [
+     73.6,
+     34.4
+    ],
+    [
+     73.4,
+     33.1
+    ],
+    [
+     72.6,
+     32.0
+    ],
+    [
+     71.9,
+     30.5
+    ],
+    [
+     71.1,
+     29.0
+    ],
+    [
+     70.6,
+     27.5
+    ],
+    [
+     69.9,
+     26.0
+    ],
+    [
+     69.3,
+     24.8
+    ],
+    [
+     68.4,
+     23.6
+    ],
+    [
+     67.0,
+     24.2
+    ],
+    [
+     64.0,
+     24.9
+    ],
+    [
+     61.0,
+     24.8
+    ],
+    [
+     58.6,
+     25.2
+    ],
+    [
+     57.0,
+     26.2
+    ],
+    [
+     56.0,
+     26.7
+    ],
+    [
+     54.0,
+     26.3
+    ],
+    [
+     52.0,
+     27.3
+    ],
+    [
+     50.5,
+     28.6
+    ],
+    [
+     49.1,
+     29.5
+    ],
+    [
+     48.0,
+     29.4
+    ],
+    [
+     47.0,
+     29.7
+    ],
+    [
+     46.0,
+     30.4
+    ],
+    [
+     44.6,
+     31.3
+    ],
+    [
+     43.2,
+     32.1
+    ],
+    [
+     42.1,
+     33.2
+    ],
+    [
+     40.6,
+     34.4
+    ],
+    [
+     39.0,
+     34.6
+    ],
+    [
+     38.0,
+     33.8
+    ],
+    [
+     37.2,
+     32.4
+    ],
+    [
+     36.4,
+     31.0
+    ],
+    [
+     35.4,
+     29.5
+    ],
+    [
+     34.9,
+     29.4
+    ],
+    [
+     33.7,
+     27.9
+    ],
+    [
+     32.6,
+     29.6
+    ],
+    [
+     31.9,
+     27.6
+    ],
+    [
+     33.2,
+     26.0
+    ],
+    [
+     33.3,
+     23.9
+    ],
+    [
+     32.5,
+     23.9
+    ],
+    [
+     32.1,
+     25.4
+    ],
+    [
+     30.8,
+     27.4
+    ],
+    [
+     30.6,
+     29.2
+    ],
+    [
+     29.6,
+     30.6
+    ],
+    [
+     29.3,
+     31.1
+    ],
+    [
+     31.0,
+     31.8
+    ],
+    [
+     34.0,
+     31.8
+    ],
+    [
+     34.6,
+     33.0
+    ],
+    [
+     35.0,
+     34.2
+    ],
+    [
+     34.6,
+     34.35
+    ],
+    [
+     33.4,
+     34.35
+    ],
+    [
+     32.0,
+     34.55
+    ],
+    [
+     32.0,
+     35.4
+    ],
+    [
+     31.4,
+     36.6
+    ],
+    [
+     30.0,
+     36.1
+    ],
+    [
+     28.6,
+     36.5
+    ],
+    [
+     27.9,
+     36.6
+    ],
+    [
+     27.35,
+     36.65
+    ],
+    [
+     27.22,
+     37.0
+    ],
+    [
+     27.28,
+     37.4
+    ],
+    [
+     27.15,
+     37.8
+    ],
+    [
+     26.6,
+     38.05
+    ],
+    [
+     26.25,
+     38.3
+    ],
+    [
+     26.6,
+     38.6
+    ],
+    [
+     26.62,
+     39.2
+    ],
+    [
+     26.05,
+     39.5
+    ],
+    [
+     26.1,
+     39.8
+    ]
+   ],
+   "clipToLand": true,
+   "color": "#B5452F",
+   "opacity": 0.17,
+   "edge": "both",
+   "band": 5,
+   "smooth": 0.5,
+   "dash": "2.4 1.6",
+   "strokeWidth": 0.7,
+   "stroke": "#B5452F",
+   "legend": "Darius' lands"
+  },
+  {
+   "coords": [
+    [
+     26.05,
+     40.05
+    ],
+    [
+     26.0,
+     40.75
+    ],
+    [
+     24.4,
+     40.85
+    ],
+    [
+     24.0,
+     41.6
+    ],
+    [
+     25.5,
+     42.7
+    ],
+    [
+     27.6,
+     42.9
+    ],
+    [
+     28.3,
+     41.7
+    ],
+    [
+     29.1,
+     41.25
+    ],
+    [
+     28.95,
+     40.98
+    ],
+    [
+     27.5,
+     40.98
+    ],
+    [
+     26.6,
+     40.45
+    ]
+   ],
+   "clipToLand": true,
+   "color": "#9A4A30",
+   "hatch": 45,
+   "opacity": 0.55,
+   "hatchWidth": 0.6,
+   "edge": "line",
+   "dash": "1.6 1.4",
+   "strokeWidth": 0.5,
+   "stroke": "#9A4A30"
+  },
+  {
+   "coords": [
+    [
+     21.6,
+     40.3
+    ],
+    [
+     22.9,
+     40.45
+    ],
+    [
+     23.9,
+     40.75
+    ],
+    [
+     24.0,
+     41.6
+    ],
+    [
+     22.6,
+     41.6
+    ],
+    [
+     21.6,
+     41.1
+    ]
+   ],
+   "clipToLand": true,
+   "color": "#9A4A30",
+   "hatch": -45,
+   "opacity": 0.55,
+   "hatchWidth": 0.6,
+   "edge": "line",
+   "dash": "1.6 1.4",
+   "strokeWidth": 0.5,
+   "stroke": "#9A4A30"
+  },
+  {
+   "coords": [
+    [
+     19.0,
+     30.2
+    ],
+    [
+     19.8,
+     31.4
+    ],
+    [
+     20.1,
+     32.3
+    ],
+    [
+     21.8,
+     33.1
+    ],
+    [
+     23.3,
+     32.8
+    ],
+    [
+     25.2,
+     31.9
+    ],
+    [
+     29.3,
+     31.1
+    ],
+    [
+     29.6,
+     30.6
+    ],
+    [
+     29.3,
+     29.6
+    ],
+    [
+     25,
+     29.4
+    ],
+    [
+     21,
+     29.6
+    ]
+   ],
+   "clipToLand": true,
+   "color": "#9A4A30",
+   "hatch": 45,
+   "opacity": 0.55,
+   "hatchWidth": 0.6,
+   "edge": "line",
+   "dash": "1.6 1.4",
+   "strokeWidth": 0.5,
+   "stroke": "#9A4A30"
+  },
+  {
+   "coords": [
+    [
+     31.0,
+     23.9
+    ],
+    [
+     33.3,
+     23.9
+    ],
+    [
+     34.6,
+     23.0
+    ],
+    [
+     35.0,
+     21.0
+    ],
+    [
+     30.5,
+     21.0
+    ]
+   ],
+   "clipToLand": true,
+   "color": "#9A4A30",
+   "hatch": 45,
+   "opacity": 0.55,
+   "hatchWidth": 0.6,
+   "edge": "line",
+   "dash": "1.6 1.4",
+   "strokeWidth": 0.5,
+   "stroke": "#9A4A30"
+  },
+  {
+   "coords": [
+    [
+     34.9,
+     29.4
+    ],
+    [
+     35.4,
+     29.5
+    ],
+    [
+     36.4,
+     31.0
+    ],
+    [
+     37.2,
+     32.4
+    ],
+    [
+     38.0,
+     33.8
+    ],
+    [
+     39.0,
+     34.6
+    ],
+    [
+     40.6,
+     34.4
+    ],
+    [
+     42.1,
+     33.2
+    ],
+    [
+     43.2,
+     32.1
+    ],
+    [
+     42.0,
+     30.4
+    ],
+    [
+     39.0,
+     28.6
+    ],
+    [
+     36.4,
+     28.0
+    ],
+    [
+     35.0,
+     28.3
+    ]
+   ],
+   "clipToLand": true,
+   "color": "#9A4A30",
+   "hatch": 45,
+   "opacity": 0.55,
+   "hatchWidth": 0.6,
+   "edge": "line",
+   "dash": "1.6 1.4",
+   "strokeWidth": 0.5,
+   "stroke": "#9A4A30"
+  },
+  {
+   "coords": [
+    [
+     61.6,
+     43.1
+    ],
+    [
+     63,
+     41.9
+    ],
+    [
+     65.5,
+     41.0
+    ],
+    [
+     67.5,
+     40.75
+    ],
+    [
+     69.0,
+     41.0
+    ],
+    [
+     70.4,
+     40.7
+    ],
+    [
+     71.6,
+     41.4
+    ],
+    [
+     73.2,
+     42.4
+    ],
+    [
+     74.3,
+     43.3
+    ],
+    [
+     70.0,
+     44.2
+    ],
+    [
+     66.0,
+     44.0
+    ],
+    [
+     62.6,
+     43.9
+    ]
+   ],
+   "clipToLand": true,
+   "color": "#9A4A30",
+   "hatch": 45,
+   "opacity": 0.55,
+   "hatchWidth": 0.6,
+   "edge": "line",
+   "dash": "1.6 1.4",
+   "strokeWidth": 0.5,
+   "stroke": "#9A4A30"
+  }
+ ],
+ "routes": [
+  {
+   "points": [
+    [
+     28.04,
+     38.49
+    ],
+    {
+     "via": [
+      31.98,
+      39.65
+     ]
+    },
+    {
+     "via": [
+      32.86,
+      39.94
+     ]
+    },
+    {
+     "via": [
+      34.62,
+      40.02
+     ]
+    },
+    {
+     "via": [
+      36.32,
+      38.33
+     ]
+    },
+    {
+     "via": [
+      37.68,
+      38.44
+     ]
+    },
+    {
+     "via": [
+      44.01,
+      36.19
+     ]
+    },
+    {
+     "via": [
+      44.7,
+      33.18
+     ]
+    },
+    [
+     48.25,
+     32.19
+    ]
+   ],
+   "color": "#7A2A1E",
+   "width": 1.2,
+   "style": "dashed",
+   "dash": "3.2 1.8",
+   "arrows": "none",
+   "casing": true,
+   "tension": 0.5,
+   "legend": "Royal Road (route approximate)"
+  },
+  {
+   "points": [
+    [
+     48.25,
+     32.19
+    ],
+    {
+     "via": [
+      50.5,
+      31.0
+     ]
+    },
+    [
+     52.89,
+     29.94
+    ]
+   ],
+   "color": "#7A2A1E",
+   "width": 0.8,
+   "style": "dotted",
+   "arrows": "none",
+   "casing": false,
+   "opacity": 0.8
+  },
+  {
+   "points": [
+    [
+     31.51,
+     30.57
+    ],
+    [
+     32.55,
+     29.95
+    ]
+   ],
+   "smooth": false,
+   "color": "#1D5C85",
+   "width": 1.4,
+   "style": "solid",
+   "arrows": "none",
+   "casing": true
+  }
+ ],
+ "labels": [
+  {
+   "text": "MEDITERRANEAN SEA",
+   "lon": 26.0,
+   "lat": 33.6,
+   "kind": "sea",
+   "size": 9,
+   "spacing": 0.3
+  },
+  {
+   "text": "BLACK SEA",
+   "lon": 34.0,
+   "lat": 43.2,
+   "kind": "sea",
+   "size": 9.5,
+   "spacing": 0.4
+  },
+  {
+   "text": "CASPIAN\nSEA",
+   "lon": 51.0,
+   "lat": 42.0,
+   "kind": "sea",
+   "size": 8
+  },
+  {
+   "text": "PERSIAN\nGULF",
+   "lon": 51.6,
+   "lat": 26.9,
+   "kind": "sea",
+   "size": 7.6,
+   "rotate": -28
+  },
+  {
+   "text": "RED SEA",
+   "lon": 37.0,
+   "lat": 24.0,
+   "kind": "sea",
+   "size": 7.6,
+   "rotate": -58
+  },
+  {
+   "text": "ARABIAN SEA",
+   "lon": 62.5,
+   "lat": 23.3,
+   "kind": "sea",
+   "size": 8.5
+  },
+  {
+   "text": "Aegean",
+   "lon": 25.0,
+   "lat": 39.0,
+   "kind": "sea",
+   "size": 7,
+   "upper": false,
+   "spacing": 0.06
+  },
+  {
+   "text": "PERSIA",
+   "lon": 54.3,
+   "lat": 29.6,
+   "kind": "region",
+   "sub": "Pārsa",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "ELAM",
+   "lon": 49.3,
+   "lat": 31.3,
+   "kind": "region",
+   "sub": "Ūvja",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "MEDIA",
+   "lon": 50.6,
+   "lat": 35.4,
+   "kind": "region",
+   "sub": "Māda",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "BABYLONIA",
+   "lon": 45.3,
+   "lat": 31.2,
+   "kind": "region",
+   "sub": "Bābiruš",
+   "subSize": 7.2,
+   "size": 7.2,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "ASSYRIA",
+   "lon": 40.0,
+   "lat": 36.1,
+   "kind": "region",
+   "sub": "Athurā",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "EGYPT",
+   "lon": 30.3,
+   "lat": 27.0,
+   "kind": "region",
+   "sub": "Mudrāya",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "LIBYA",
+   "lon": 23.3,
+   "lat": 31.0,
+   "kind": "region",
+   "sub": "Putāyā",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "KUSH",
+   "lon": 32.4,
+   "lat": 22.9,
+   "kind": "region",
+   "sub": "Kūšiyā",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "ARABIA",
+   "lon": 39.4,
+   "lat": 30.2,
+   "kind": "region",
+   "sub": "Arabāya",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "ARMENIA",
+   "lon": 42.6,
+   "lat": 39.6,
+   "kind": "region",
+   "sub": "Armina",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "CAPPADOCIA",
+   "lon": 35.4,
+   "lat": 39.0,
+   "kind": "region",
+   "sub": "Katpatuka",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "LYDIA",
+   "lon": 29.7,
+   "lat": 38.6,
+   "kind": "region",
+   "sub": "Sparda",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "THRACE",
+   "lon": 26.4,
+   "lat": 41.9,
+   "kind": "region",
+   "sub": "Skudra",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "PARTHIA",
+   "lon": 57.4,
+   "lat": 37.3,
+   "kind": "region",
+   "sub": "Parthava",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "ARIA",
+   "lon": 61.6,
+   "lat": 34.6,
+   "kind": "region",
+   "sub": "Haraiva",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "DRANGIANA",
+   "lon": 61.9,
+   "lat": 31.0,
+   "kind": "region",
+   "sub": "Zranka",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "ARACHOSIA",
+   "lon": 66.4,
+   "lat": 31.6,
+   "kind": "region",
+   "sub": "Harauvatiš",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "GANDHARA",
+   "lon": 71.0,
+   "lat": 34.9,
+   "kind": "region",
+   "sub": "Gandāra",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "INDUS LAND",
+   "lon": 69.6,
+   "lat": 28.0,
+   "kind": "region",
+   "sub": "Hinduš",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "BACTRIA",
+   "lon": 67.0,
+   "lat": 36.6,
+   "kind": "region",
+   "sub": "Bāxtriš",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "SOGDIANA",
+   "lon": 66.5,
+   "lat": 39.5,
+   "kind": "region",
+   "sub": "Suguda",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "CHORASMIA",
+   "lon": 59.6,
+   "lat": 41.7,
+   "kind": "region",
+   "sub": "Uvārazmiš",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "SAKA",
+   "lon": 69.0,
+   "lat": 42.9,
+   "kind": "region",
+   "sub": "Sakā",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "MAKA",
+   "lon": 61.5,
+   "lat": 26.3,
+   "kind": "region",
+   "sub": "Maciyā",
+   "subSize": 7.2,
+   "size": 7.6,
+   "spacing": 0.18,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "IONIANS",
+   "lon": 27.75,
+   "lat": 37.35,
+   "kind": "region",
+   "sub": "Yauna",
+   "subSize": 7.2,
+   "size": 7.2,
+   "spacing": 0.14,
+   "color": "#6E3B26"
+  },
+  {
+   "text": "GREEK CITY-STATES",
+   "lon": 22.4,
+   "lat": 39.2,
+   "kind": "region",
+   "sub": "independent",
+   "subSize": 7,
+   "size": 7,
+   "spacing": 0.12,
+   "color": "#3E4F58"
+  },
+  {
+   "text": "Persepolis",
+   "lon": 52.89,
+   "lat": 29.94,
+   "kind": "capital",
+   "symbolColor": "#A3232E"
+  },
+  {
+   "text": "Pasargadae",
+   "lon": 53.17,
+   "lat": 30.2,
+   "kind": "capital",
+   "symbolColor": "#A3232E",
+   "size": 7.6,
+   "sub": "Cyrus’ tomb",
+   "subSize": 7
+  },
+  {
+   "text": "Susa",
+   "lon": 48.25,
+   "lat": 32.19,
+   "kind": "capital",
+   "symbolColor": "#A3232E"
+  },
+  {
+   "text": "Ecbatana",
+   "lon": 48.52,
+   "lat": 34.81,
+   "kind": "capital",
+   "symbolColor": "#A3232E"
+  },
+  {
+   "text": "Babylon",
+   "lon": 44.42,
+   "lat": 32.54,
+   "kind": "capital",
+   "symbolColor": "#A3232E"
+  },
+  {
+   "text": "Sardis",
+   "lon": 28.04,
+   "lat": 38.49,
+   "kind": "major"
+  },
+  {
+   "text": "Miletus",
+   "lon": 27.28,
+   "lat": 37.53,
+   "kind": "city"
+  },
+  {
+   "text": "Memphis",
+   "lon": 31.26,
+   "lat": 29.85,
+   "kind": "major"
+  },
+  {
+   "text": "Elephantine",
+   "lon": 32.89,
+   "lat": 24.09,
+   "kind": "city",
+   "sub": "garrison",
+   "subSize": 7
+  },
+  {
+   "text": "Bisitun",
+   "lon": 47.43,
+   "lat": 34.39,
+   "kind": "site",
+   "sub": "Darius’ inscription",
+   "subSize": 7
+  },
+  {
+   "text": "Byzantium",
+   "lon": 28.97,
+   "lat": 41.01,
+   "kind": "city"
+  },
+  {
+   "text": "Doriskos",
+   "lon": 26.16,
+   "lat": 40.87,
+   "kind": "city",
+   "sub": "Persian fort",
+   "subSize": 7
+  },
+  {
+   "text": "Bactra",
+   "lon": 66.9,
+   "lat": 36.77,
+   "kind": "major"
+  },
+  {
+   "text": "Marakanda",
+   "lon": 66.95,
+   "lat": 39.66,
+   "kind": "city"
+  },
+  {
+   "text": "Cyropolis",
+   "lon": 69.26,
+   "lat": 40.14,
+   "kind": "city"
+  },
+  {
+   "text": "Taxila",
+   "lon": 72.82,
+   "lat": 33.74,
+   "kind": "city"
+  },
+  {
+   "text": "Athens",
+   "lon": 23.73,
+   "lat": 37.98,
+   "kind": "town"
+  },
+  {
+   "text": "Sparta",
+   "lon": 22.42,
+   "lat": 37.08,
+   "kind": "town"
+  },
+  {
+   "text": "Nile",
+   "lon": 31.3,
+   "lat": 26.8,
+   "kind": "river"
+  },
+  {
+   "text": "Euphrates",
+   "lon": 40.8,
+   "lat": 35.3,
+   "kind": "river",
+   "rotate": -30
+  },
+  {
+   "text": "Tigris",
+   "lon": 45.6,
+   "lat": 33.6,
+   "kind": "river",
+   "rotate": -55
+  },
+  {
+   "text": "Indus",
+   "lon": 70.2,
+   "lat": 30.2,
+   "kind": "river",
+   "rotate": -62
+  },
+  {
+   "text": "Halys",
+   "lon": 33.7,
+   "lat": 39.4,
+   "kind": "river"
+  }
+ ]
+}

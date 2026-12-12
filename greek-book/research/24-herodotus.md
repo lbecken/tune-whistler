@@ -456,6 +456,8 @@ Verdict key: CONFIRMED / HALF RIGHT / WRONG / UNEXPLAINED. Each first gives Hero
 
 Each row must be printed only as its own dossier allows. **Do not show** "Herodotus confirmed" stamped over the army numbers: no evidence confirms them (claim 5.8).
 
+**Verifier [HEDGE] on 8.1 (evidence chart):** Checked against the Ch. 20–23 dossiers. Row 1: Ch. 20 claim 1.20 says "five of six names": same fact; keep "5 of 6 helpers". Row 2: date **FIXED** to 509–493 BCE (Ch. 20 claim 2.10). Row 3: owned by Ch. 21 and already printed (c15s1); not re-checked here. Row 4: visitgreece page not reopened; print only as Ch. 21 does. Row 5: Aeschylus wording confirmed (Smyth 1922); "472 BCE" is the standard production date. Row 6: canal "about 2 km" is the isthmus width per Jones 2000 (not reopened). Row 7: journalism only: "consistent with" is the strongest allowed wording. Row 8: **flag** — 31 names on 11 coils confirmed (Godley 9.81 note; Ch. 23 claim 3.27), but "Tenos" on the surviving coils is unverified: drop "(Tenos, 8.82)" from the printed cell. Row 9: Ch. 23 owns it; keep "disputed". Final wording is in the Verification log, part 7.
+
 ---
 
 ## 2. NUMBERS TABLE
@@ -495,6 +497,8 @@ Each row must be printed only as its own dossier allows. **Do not show** "Herodo
 | First printed (Latin) | 1474, Venice | Glasgow H10 | high | |
 | Met bust | H 47 cm; 2nd c. CE | Met 91.8 | high | |
 
+**Verifier on the numbers table:** [FIXED] Length: 184,922 (verifier's count; researcher 184,935): print "about 185,000". [FIXED] Thurii 444/3 (Dewald & Munson: 444). [HEDGE] Reading unit 4 hours: do not print. [HEDGE] Embalming study figures: press summaries only. [OK] Phoenix 500 years (2.73 p. 359), 70 days (2.86), 345 figures (2.143), 1,207 (7.89), 378/380, 5,283,220, 192/6,400, 31 cities/11 coils, P.Oxy. 2099 (not reopened), 1474, Met bust 47 cm (Met API). [FIXED] add: Fortification tablets 509–493 BCE; Aldine Greek *editio princeps* September 1502; Tunnug 1: at least 18 horses + 1 human (Antiquity 2024), Arzhan 1: at least 160 horses; Iliad + Odyssey ≈ 199,000 words. [OK] Babylon ~86 km vs ~18 km: Koldewey 1914; 480 stades at roughly 180–185 m each ≈ 86–89 km (verifier's arithmetic) — print "more than 80 km".
+
 ---
 
 ## 3. MAP AND DIAGRAM DATA
@@ -522,6 +526,8 @@ Each row must be printed only as its own dossier allows. **Do not show** "Herodo
 - **Must NOT show:** a confident "route of Herodotus' travels" line. No route is known. Use separate dots only.
 - **Must NOT show:** a visit to India or Arabia's spice lands.
 
+**Verifier [OK] on 3A:** All 14 coordinates re-fetched from the Pleiades JSON (reprPoint) and match to 2 decimals (table in the Verification log, part 4). Exampaeus (229549) has no coordinates in Pleiades: do not plot a precise dot. Susa locus checked: the Royal Road "from Sardis to Susa" is 5.52–54 (Godley III, note on 5.52). Sardis and Athens rest on inference/tradition, as marked. No route line.
+
 **3B. Inset: "The world according to Herodotus" (his ideas, reconstructed).** He drew **no map** that survives, and none is attested. Everything is reconstructed from the text:
 - three continents named after women (4.45: "Nor can I guess for what reason the earth, which is one, has three names, all of women");
 - boundaries at the Nile and the Phasis (some say the Tanais) (4.45);
@@ -532,11 +538,15 @@ Each row must be printed only as its own dossier allows. **Do not show** "Herodo
 - unknown edges: the far north and west (3.115) and India's desert east (3.98ff).
 - **Must NOT show:** a round disc with Ocean (that is the view he rejects), or the Victorian maps' crisp coastlines presented as his. If a 19th-century "Herodotus map" (e.g. Hall, Butler) is used, caption it "a 19th-century reconstruction".
 
+**Verifier [OK] on 3B:** 4.45 "three names, all of women" confirmed (Godley II OCR); 2.23 and 4.36 confirmed; Nile–Ister parallel (2.33–34) and Godley's "interrupted parallelogram" remark not re-read by the verifier (medium). Everything in the inset must carry "reconstructed". If a Victorian map is used, the verified candidates are listed in part 9 of the log.
+
 **3C. Diagram: "The Nile–Danube symmetry".** Two rivers face each other across the Mediterranean, the Danube flowing west to east and the Nile assumed to flow likewise in its upper course (2.33–34). Status: reconstructed from the text.
 
 **3D. Diagram: "The sun on the right" (4.42).** A globe with a ship rounding southern Africa westward and the noon sun to the north. Status: modern explanation (geometry). Label it "why Herodotus' doubt is the clue".
 
 **3E. Diagram: "Herodotus' toolkit".** Four icons from 2.99: eye (*opsis*), ear (heard; *akoē*), mind (*gnōmē*), questioning (*historiē*). Status: attested words (2.99).
+
+**Verifier on 3C–3E:** [OK] 3C reconstructed (2.33–34). [OK] 3D: geometry correct (south of the equator, sailing west, the noon sun is to the north, on the right); label "modern explanation". [OK] 3E: the four words are attested in 2.99 (ὄψις, γνώμη, ἱστορίη) plus "according to that which I have heard" (ἀκοή is the Greek word there, ἤκουον; the noun *akoē* itself is the conventional label: mark as "our label").
 
 ---
 
@@ -557,6 +567,8 @@ Each row must be printed only as its own dossier allows. **Do not show** "Herodo
 13. **"Herodotus called foreigners barbarians, meaning savages."** *Barbaros* meant non-Greek speaker. He praises their deeds in his first sentence, and Plutarch attacked him as a "barbarian-lover" (claims 2.2, 3.17).
 14. **"He died at Thurii."** Possible; the Suda gives Pella as an alternative, and Jacoby rejected the tomb story (claim 1.10).
 
+**Verifier on popular errors:** All 14 [OK] as corrections, with these adjustments: no. 1 [OK] (Hecataeus confirmed via Livius and 5.36/6.137); no. 2 [OK] (LSJ: ἱστορέω in Aeschylus; Homeric ἵστωρ); no. 7 [HEDGE] — say "probably later"; the Aldine 1502 title already carries the Muse names; no. 9 [OK] (Godley's note confirmed on the page); no. 10 [OK]; no. 14 [OK] (Suda gives Pella; IACP's Jacoby point not reopened). Add no. 15: **"The Histories are longer than Homer's two epics together."** False: about 185,000 vs about 199,000 Greek words.
+
 ---
 
 ## 5. STRIKING DETAILS
@@ -573,6 +585,8 @@ Each row must be printed only as its own dossier allows. **Do not show** "Herodo
 - His relative, a poet, was killed by a tyrant (Suda pi 248).
 - The best manuscript, 10th century, was read by Budé in 1505 (Pinakes).
 - A US Postal motto adapts his description of Persian couriers (8.98; the inscription is UNVERIFIED).
+
+**Verifier on striking details:** [OK] 2.143 (but "figures", not "statues"); [OK] Thurian opening (quote Jebb); [OK] phoenix; [OK] sun on the right; [OK] Cicero; [HEDGE] Brandt: "tests suggest… human"; [OK] Godley's 1921 footnote (p. 129 n. 2); [OK] Babylon 86 vs 18 km; [HEDGE] Acharnians "seems to parody"; [OK] Panyassis ("it is said"); [OK] Budé 1505 (Pinakes); [FIXED] postal motto now sourced (USPS PDF; New York General Post Office, 8th Avenue, opened 1914).
 
 ---
 
@@ -593,6 +607,8 @@ The exact wording, edition and page of each passage are given in the claim cited
 11. Godley on Plutarch, "only establishes his own": claim 3.17.
 12. Homer "not more than four hundred years before my own", 2.53: claim 3.16.
 13. Hecataeus and the 345 statues, 2.143: claim 3.2 (good to quote at length).
+
+**Verifier on quotable passages:** all 13 [OK]; every Herodotus passage was checked against a Godley page image (1.1 p. 3; 7.152 III p. 463; 2.99 I p. 385; 4.36 II p. 235; 2.73 I pp. 359–361; 4.42 II p. 241; 3.38 II p. 51; 1.5 I p. 9; 2.53 I p. 341; 2.143 I pp. 449–451). No. 9 Keyes p. 301 (1928 first edition). No. 10 Crawley Everyman p. 15. No. 11 Godley Intro p. xiv. Copyright: all translators died before 1955 (Godley 1925, Keyes 1943, Rolfe 1943, Crawley 1893, Goodwin 1912, Jebb 1905, the Fowlers 1933/1918, Smyth 1937, Gifford 1905); all editions were published before 1930. Extra usable lines: 2.127 "I have myself measured it"; 8.98 with "angareïon".
 
 Do not quote: Livius' own translations (Hecataeus), the SOL Suda translation, the Gutenberg *Acharnians* or the Wikipedia translations.
 
@@ -641,6 +657,8 @@ Licences are as shown on the file page or by `node tools/img.mjs info`. **None o
 
 Wanted but not found: a CC photo of a hippo's foot (to show four toes); a photo of the Athos canal line; Saqqara embalming vessels (*Nature* 2023 figures are under the article's licence: **UNVERIFIED** whether CC BY).
 
+**Verifier on images:** All 24 Commons files exist (Commons API, 12 Dec 2026); licences as listed, with the corrections in the Verification log part 9. The five Met objects and Cleveland 1985.77 confirmed via the museums' APIs (all Public Domain/CC0). Viewed by the verifier: no. 1 (Met bust, inscribed ΗΡΟΔΟΤΟϹ) and no. 9 (Plut. 70.3: shows 3.115 — the red highlighting of the words looks like an overlay added by the uploader: flag). All others [NOT checked visually]: metadata only. None is in the registry (`node tools/img.mjs list`, 12 Dec 2026: no Herodotus, Scythian, Bisitun or marmot entries).
+
 ---
 
 ## 8. CONNECTIONS
@@ -668,6 +686,8 @@ Wanted but not found: a CC photo of a hippo's foot (to show four toes); a photo 
 - The book prints Homer's poems as taking shape "between about 800 and 600 BCE" (p2-c08-s2; the prologue says "around the 8th or 7th century BCE"). So the box should read: "Herodotus guessed about 850 BCE; scholars today say 800–600."
 - **EPIC: The Musical:** I found no real link to Herodotus. It retells the Odyssey; the Helen-in-Egypt version is not part of its story as far as I could check (**UNVERIFIED**; I did not open EPIC material). Do not invent a link, and never quote lyrics.
 
+**Verifier on connections:** [OK] All printed overlaps checked against Godley page images or OCR (see Verification log part 6). [FIXED] p2-c06-s2 credits 5.58 to "Godley 1920": vol. III is 1922. [OK] 8.144 (p3-c13-s1) wording confirmed. [OK] Homer dates quoted with correct file names (p2-c08-s2; prologue-s1). EPIC: no link: [OK] to leave out.
+
 **Chapter links.**
 - Ch. 10 (Amazons).
 - Ch. 14 (Halicarnassus, Naucratis).
@@ -690,6 +710,8 @@ Wanted but not found: a CC photo of a hippo's foot (to show four toes); a photo 
 - **3.109** (the winged snakes' mating and the female killing the male) and other sexual material in Books 1–4 (e.g. 1.199): avoid.
 - **"Barbarians":** explain that it means "non-Greek speakers".
 - **The cannabis smoke:** factual and neutral; no drug humour.
+
+**Verifier [OK] on sensitive topics:** agreed. Add 2.119 (Menelaus' child sacrifice) and 2.126 (Cheops' daughter) to the avoid list.
 
 ---
 
@@ -722,6 +744,9 @@ Wanted but not found: a CC photo of a hippo's foot (to show four toes); a photo 
 25. Was IACP explicit that Halicarnassus was founded from Troizen? (2.6)
 26. Livius gives Hecataeus' birth both as 560–550 and as 550–490 (range of life): choose "born about 550".
 27. The scholarly debate over whether Herodotus visited Babylon beyond Lendering (Rollinger 1993 cited on Livius herodotus-7; not opened).
+
+**Verifier status of open questions:** resolved — 1 (Dewald & Munson), 3 (Renaissance; Dewald & Munson citing Momigliano), 4 (Williams 2019), 5 (Godley note; Valente), 7 (Plutarch ch. 1; Dewald & Munson), 8 (Lucian; Macaulay; Aldine title), 9 (counted), 10 (Aldine 1502 confirmed; Valla date still open), 14 (Caspari 2024 Antiquity on Chertomlyk), 15 (Science 2026 identified via Crossref), 17 (2.127), 20 (Keyes d. 1943), 21 (use Jebb 1909), 22 (USPS), 25 (Dewald & Munson), 26 ("born about 550"). Still open — 2, 6, 11, 12, 13, 16 (paper not opened), 18, 19, 23, 24, 27.
+**Verifier:** all items in the next line are now resolved: Plutarch (Goodwin 1874 scan), Thucydides (Crawley Everyman scan), Aristotle (use Jebb 1909 scan text), Keyes (1928 first edition read). *Acharnians* and Barham remain unscanned: paraphrase only.
 
 **Printed editions not seen as scans:** Plutarch (Goodwin 1898, via Gutenberg); Thucydides (Crawley, via Gutenberg); Aristotle *Rhetoric* (MIT); *Acharnians* (anonymous Gutenberg: paraphrase only); Barham's Cicero (ToposText transcription); Keyes was read in a later reprint scan, not the 1928 first edition.
 
