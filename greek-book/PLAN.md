@@ -209,6 +209,8 @@ Several research items were only verified at headline level. Every chapter gets 
 - Ch17 s1 Olympia plan: building sizes and dates are from the verified table, but the spacing between buildings is approximated (no surveyed plan was opened); check against a published plan (DAI / Mallwitz) before print. Its four photos show Greek state sites/objects (permission flag).
 - Ch18 s2: registry author fields to tidy for credits (Kritios Boy "Ismoon"; Euthymides vase photographer Bibi Saint-Pol); Vatican/Florence/Greek museum objects need permission check.
 
+- Ch15 s1 points to Chapter 33 for Pylos/Sphacteria (425 BCE): make sure Chapter 33 covers it. The hoplite figure is an original drawing in black-figure style; the generator is not in the repo (scratch only): the SVG in the spread is the source of record.
+
 ## After the book
 
 - Requested by the owner: once the book is finished, write guidelines for running a project like this (different subject, same research depth and professional layout) with an Opus model as lead, aimed at the weaknesses seen here: self-review of rendered pages, staying inside verified facts, cross-chapter consistency, word limits. Do not start before the book is done.

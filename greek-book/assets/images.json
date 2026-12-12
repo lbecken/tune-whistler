@@ -3298,40 +3298,6 @@
       3400
     ]
   },
-  "c15s1-departing-warriors": {
-    "file": "assets/img/c15s1-departing-warriors.jpg",
-    "title": "Black-figure neck-amphora: departing warriors, c. 520–510 BCE, Cleveland Museum of Art 1926.241",
-    "author": "Greek, Attic",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://clevelandart.org/art/1926.241",
-    "origin": "cma",
-    "originalUrl": "https://openaccess-cdn.clevelandart.org/1926.241/1926.241_print.jpg",
-    "width": 1944,
-    "height": 2600,
-    "note": "",
-    "ref": "108535",
-    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund (1926.241)",
-    "sourceSize": [
-      2542,
-      3400
-    ]
-  },
-  "c15s1-greave": {
-    "file": "assets/img/c15s1-greave.jpg",
-    "title": "Bronze greave (shin guard), 5th century BCE, Metropolitan Museum 06.1076",
-    "author": "Greek, Classical",
-    "license": "Public domain (CC0)",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://www.metmuseum.org/art/collection/search/247494",
-    "origin": "met",
-    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/sf061076.jpg",
-    "width": 1364,
-    "height": 2600,
-    "note": "",
-    "ref": "247494",
-    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1076)"
-  },
   "c15s1-miltiades-helmet": {
     "file": "assets/img/c15s1-miltiades-helmet.jpg",
     "title": "Corinthian helmet inscribed with the name of Miltiades, c. 490 BCE, Archaeological Museum of Olympia",
