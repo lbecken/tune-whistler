@@ -1,0 +1,636 @@
+# Research dossier: Chapter 24, Herodotus Invents History (1 spread)
+
+Researcher: first-pass deep research, 12 Dec 2026. Brief (PLAN.md line 121): "Herodotus Invents History (1) — the first historian, his method, his tall tales." This closes Part IV, "The Persian Wars (499–479 BCE)". It must **not** narrate the wars. Ch. 20 covers the empire, Ch. 21 Marathon, Ch. 22 Thermopylae and Ch. 23 Salamis and Plataea; their dossiers exist and are cross-referenced below. Ch. 33 owns Thucydides; this chapter makes only one contrast with him.
+
+**How this was checked.** Every source cited was opened in this session; section 11 lists them. Wikipedia was used only to find other sources. Anything not checked is marked **UNVERIFIED**. Search-result snippets are never cited as evidence.
+
+**Quotation editions (public domain; wording checked against scans of the printed edition unless stated):**
+- **Herodotus: A. D. Godley, Loeb, 4 vols.** Godley died in 1925, so the translation is PD in the USA and in life+70 countries.
+  - Vol. I (Books 1–2): first printing of 1920, archive.org `in.ernet.dli.2015.30896`, was read for 1.1, 1.5, 2.53, 2.99, 2.116, 2.120, 2.123 and 2.143. The revised printing (`herodotus01hero`: "First printed 1920; Revised and Reprinted 1926, 1931") was also opened. Ch. 20 quotes from the revised printing. Where the two differ, writers should follow one printing.
+  - Vol. II (Books 3–4): `herodotuswitheng02herouoft` ("First Printed 1921, Reprinted 1928").
+  - Vol. III (Books 5–7): `herodotuswitheng03herouoft` ("First Printed 1922; Reprinted 1928, 1938").
+  - Vol. IV (Books 8–9): `herodotuswitheng04herouoft` ("First Printed 1925, Reprinted 1930").
+  - Godley's own General Introduction (vol. I pp. vii–xvii) and his vol. II Introduction are also PD and quotable.
+  - Page numbers are given where I saw the printed page number in the OCR; "p. ~" means the page was found from nearby page numbers.
+  - This dossier uses Godley, as Chapters 20, 22 and 23 do. Ch. 17 used Macaulay (1890). **Use Godley throughout this spread.**
+- **Cicero, *De legibus* 1.5:** Latin from The Latin Library. English from C. W. Keyes, Loeb 1928. I read archive.org `cicero-in-28-volumes.-vol.-16-loeb-213`, a scan of a later reprint. The 1928 first edition is PD in the USA. Keyes' death date was not found (**UNVERIFIED**), so his life+70 status is unknown. As a fallback, the Barham 1841 translation (ToposText) is PD everywhere, but I saw it only as a transcription.
+- **Aulus Gellius 15.23:** J. C. Rolfe, Loeb vol. III 1927, archive.org `atticnightsofaul0003unse`. Rolfe died in 1943.
+- **Lucian, *Herodotus or Aetion*:** H. W. and F. G. Fowler, *The Works of Lucian of Samosata*, Oxford 1905, vol. II, archive.org `worksoflucianofs02luciuoft`. H. W. Fowler died in 1933 and F. G. Fowler in 1918, so the translation is PD.
+- **Aeschylus, *Persians*:** H. W. Smyth, Loeb 1922 ("MCMXXII"), archive.org `aeschyluswithan00smytgoog`. Smyth died in 1937.
+- **Plutarch, *On the Malice of Herodotus*:** Goodwin edition, *Plutarch's Essays and Miscellanies* vol. 4 (Boston 1898), from Project Gutenberg #79588. **I did not see a page scan**, so confidence in the exact wording is medium. The Greek is from Perseus canonical-greekLit tlg0007.tlg123.
+- **Thucydides:** Richard Crawley 1874 (Crawley died in 1893), from Gutenberg #7142. **No page scan**, so confidence in the exact punctuation is medium. This matches Ch. 17's practice.
+- **Bisitun (Behistun):** L. W. King and R. C. Thompson, *The Sculptures and Inscription of Darius the Great on the Rock of Behistûn*, British Museum 1907, archive.org `sculpturesinscri00brituoft`. Both editors died before 1950. Per the brief, Bisitun is given only as a **paraphrase** plus King & Thompson's wording.
+- **Aristotle, *Rhetoric* 3.9:** W. Rhys Roberts, via the MIT Internet Classics Archive. **Printed page not seen.** Use as a reference only, or check against the 1924 Oxford scan before quoting.
+- ***Acharnians* 524–529:** the Gutenberg #3012 translation is anonymous, so its date and translator are unknown. **Paraphrase only.**
+
+**Names (checked against spreads/ by grep):**
+- **Halicarnassus** is printed once (alongside Bodrum). Godley prints "Halicarnassian". Ch. 14 uses "Halicarnassus". Use **Halicarnassus (modern Bodrum)**.
+- **Thurii**: not yet printed. Godley says "Thurium" and IACP "Thourioi". Recommend **Thurii**.
+- **Hecataeus**: not printed. Godley's form; IACP and Livius also use Hecataeus/Hekataios. Recommend **Hecataeus of Miletus**.
+- **Bisitun (Behistun)**: Ch. 20's agreed first-mention form.
+- **Scythians**: not yet printed in spreads; Ch. 20 uses the name.
+- **Arion, Polycrates, Samos, Babylon, Thucydides, Plutarch and Cicero** are already printed.
+- Ch. 20 spells the conspirator "Intaphrenes" (Godley) and King & Thompson have "Intaphernes": choose one.
+
+**Chronology.**
+- Herodotus' birth "484 BCE" is an ancient calculation, not a record (claim 1.2). Print "born about 484 BCE" or "born in the 480s".
+- His death is unknown, after 430 (claim 1.11). Print "died about 425 or later" or "in the 420s (probably)".
+
+**Format:** **claim** — source (URL + locus) — confidence — note.
+
+---
+
+## 1. CLAIMS
+
+### 1A. His life: what we know and how little
+
+1.1 **Almost everything about Herodotus' life comes from his own book plus late, unreliable sources.** Lendering: "Not much is known about Herodotus' life. The only reliable source we have is the book he wrote". — Livius, "Herodotus' Life", https://www.livius.org/articles/person/herodotus/herodotus-2/ — high — This is the frame for the whole life box: say "it is said" for anything from the Suda.
+
+1.2 **"Born about 484 BCE" is a calculation by a Roman-era scholar.** Gellius, quoting the 1st-century CE scholar Pamphila: "Hellanicus seems to have been sixty-five years old at the beginning of the Peloponnesian war, Herodotus fifty-three, Thucydides forty. This is stated in the eleventh book of Pamphila." — Aulus Gellius, *Attic Nights* 15.23, Rolfe Loeb III (1927), archive.org/details/atticnightsofaul0003unse — high for the text; **low–medium for the date itself** — The war began in 431, and 431 + 53 = 484. Godley: "if we are to believe Aulus Gellius, he was born in 484 B.C." (vol. I, Introduction p. vii). Lendering thinks he was born "between 500 and 470" (Livius herodotus-2). Ancient biographers often placed a writer's prime (*akmē*) at age 40, so the figure may be a schematic calculation. That point is **UNVERIFIED** for Herodotus specifically. Print: "born about 484 BCE, or so a later writer worked out".
+
+1.3 **Halicarnassus: a Greek city with many Carians, where Greek and Carian families married.** IACP: Halikarnassos had a mixed Greek and Karian population. Herodotus' relative Panyassis bears a Karian name, and the name also occurs with a Greek-named father ("Πανύασσις Δημητρίου", SEG 43 713 l. 50). — Hansen & Nielsen, *An Inventory of Archaic and Classical Poleis* (2004) no. 886 Halikarnassos, pp. ~1116–1117 (PDF via ancientportsantiques.com) — high — The Suda says his father was "Lyxes" and his mother "Dryo" (claim 1.4). The common statement that Lyxes is a **Carian** name is **UNVERIFIED** here: no source opened confirms it. Print "his family may have been part Carian" only once the verifier finds a source.
+
+1.4 **The Suda entry (10th century CE) is the main "life".** It says he was the "Son of Lyxes and Dryo; of Halicarnassus… brother Theodoros". He "resettled in Samos because of Lygdamis… third tyrant" of Halicarnassus. "In Samos he practised the Ionian dialect and wrote a history in nine books". He later "drove out the tyrant", then "voluntarily went to Thurii" and was "buried in the agora. But some say that he died in Pella. His books bear the inscription of the Muses." — Suda eta 536, Suda On Line, https://www.cs.uky.edu/~raphael/sol/sol-entries/eta/536 — high for what the Suda says; **low** for the facts — The SOL translation is modern, so **paraphrase**, or quote Godley's summary from his PD vol. I Introduction ("returned to Halicarnassus and expelled the tyrant (Lygdamis)… he died and lies buried in the market-place" at Thurium).
+
+1.5 **His relative, the epic poet Panyassis, was killed by the tyrant Lygdamis.** The Suda gives two versions: Panyassis was Herodotus' cousin (the son of Polyarchus, brother of Herodotus' father Lyxes), or Herodotus' mother was Panyassis' sister. — Suda pi 248, https://www.cs.uky.edu/~raphael/sol/sol-entries/pi/248 — medium (late source) — A good human detail for a 15-year-old: a poet in the family, murdered by a tyrant, followed by exile.
+
+1.6 **Exile and failed revolt are supported by IACP.** "In C5m a faction joined by Herodotos was exiled after an abortive attempt to overthrow Lygdamis (Suda Η536)". — IACP no. 886, p. ~1117 — medium (IACP reports the Suda without challenging it).
+
+1.7 **Samos: he knew it well.** Herodotus calls the Eupalinos tunnel, the great mole and the temple "the three greatest works to be seen in any Greek land". This is already printed in Ch. 15 s2 (Hdt. 3.60, Godley). — spreads/p3-c15-s2 — high — His detailed knowledge of Samos fits the Suda's story of his exile there, but does not prove it.
+
+1.8 **Travels he claims (examples).**
+- Egypt, south to Elephantine: "by my own travel and sight as far as the city of Elephantine, and beyond that by question and hearsay" (2.29, Godley I).
+- Tyre: "ship to Tyre in Phoenice… I saw it" (2.44).
+- Scythia: "they made me to see for myself" the great bronze vessel at Exampaeus (4.81, Godley II p. 283). He names an informant, "Tymnes, the deputy for Ariapithes" (4.76).
+- Arabia near Buto (the winged-serpent bones, 2.75).
+- Godley's summary: he saw "Egypt, as far south as Assuan; Cyrene… Syria, and eastern lands perhaps as far as Mesopotamia; and the northern coast of the Black Sea" (vol. I Intro).
+- Godley also says "he must have visited Egypt after 440 B.C."
+- Source: Godley Loeb I–II, loci as given — high for the claims as Herodotus' own; medium that every trip happened (see 1.9).
+
+1.9 **The great debate: did he really go?**
+- Detlev Fehling (*Die Quellenangaben bei Herodot*, 1971; English *Herodotus and his 'Sources'*, 1989, tr. J. G. Howie) argued that Herodotus' named sources and eyewitness claims are often literary inventions.
+- W. K. Pritchett answered in *The Liar School of Herodotos* (1993). His targets are the "liar school": Fehling, S. West and O. K. Armayor. He argues that archaeology and topography repeatedly confirm Herodotus; the reviewer cites the Darius canal as an example.
+- Sources: BMCR 1994.04.10 (review of Pritchett), https://bmcr.brynmawr.edu/1994/1994.04.10/ ; Livius herodotus-5, https://www.livius.org/articles/person/herodotus/herodotus-5/ — high for the shape of the debate.
+- Note: Lendering sides partly with Fehling: "it is almost certain that Herodotus did not go to Babylon" (Livius herodotus-5). Print the debate as open: "Some scholars think he invented some of his trips; most think he travelled widely but not everywhere he implies."
+
+1.10 **Athens, Thurii and the ten talents.**
+- **Thurii:** a new pan-Greek colony in southern Italy, founded under Athenian sponsorship. IACP: "The foundation proper of Thourioi followed in 444/3 (in the archonship of Praxiteles…)". On Herodotus, IACP continues: "there can be no doubt that Herodotos was a citizen of Thourioi (Arist. Rh. 1409a28) and probably moved to Thourioi in 444/3 (Plut. Mor. 604F)". It adds that "the tradition that Herodotos was buried there is rejected outright by Jacoby". — IACP no. 74 Thourioi, pp. 305–307 — high.
+- **Aristotle** quotes the work's opening as "Herein is set forth the inquiry of Herodotus the Thurian" (Rhetoric 3.9, 1409a, tr. Rhys Roberts, classics.mit.edu/Aristotle/rhetoric.3.iii.html — print not seen). So some ancient copies called him "of Thurii", not "of Halicarnassus". This makes a lovely detail.
+- **Ten talents:** Plutarch reports that "Diyllus the Athenian… says, that he received from Athens a present of ten talents, Anytus proposing the decree". — Plutarch, *De malignitate* 26 (862a–b), Goodwin 1898, Gutenberg #79588 — the text is high; **the fact is low**. The report comes from a hostile essay and a 4th-century source. Print "a later story claims Athens paid him ten talents".
+- **Readings:** Godley says he may have recited at Athens "about the year 445" (vol. I Intro) — low (tradition).
+
+1.11 **Death: after 430, probably in the 420s.**
+- 7.137 mentions events "in the war between the Peloponnesians and Athenians" (the Spartan envoys executed in 430). Godley III p. 439 has the text: "long after that it awoke to life again in the war between the Peloponnesians and Athenians".
+- Lendering: "he must have died before 413" because 9.73 says Decelea was never plundered by the Spartans, which happened in 413 (Thuc. 6.93). He suggests a death between 429 and 413, perhaps from the plague of 429 (a guess). — Livius herodotus-2 — high for the reasoning.
+- The place is unknown: the Suda says Thurii, or Pella (claim 1.4). Print "He probably died in the 420s BCE; where is unknown."
+
+### 1B. The book
+
+2.1 **The opening sentence (Godley, quotable):** "WHAT Herodotus the Halicarnassian has learnt by inquiry is here set forth: in order that so the memory of the past may not be blotted out from among men by time, and that great and marvellous deeds done by Greeks and foreigners and especially the reason why they warred against each other may not lack renown." — Hdt. 1.1 (proem), Godley Loeb I (1920 first printing) p. 3, archive.org/details/in.ernet.dli.2015.30896 — high.
+
+2.2 **The Greek key words.** "Ἡροδότου Ἁλικαρνησσέος **ἱστορίης ἀπόδεξις** ἥδε… ἔργα **μεγάλα τε καὶ θωμαστά**, τὰ μὲν **Ἕλλησι** τὰ δὲ **βαρβάροισι** ἀποδεχθέντα, **ἀκλεᾶ** γένηται… δι' ἣν **αἰτίην** ἐπολέμησαν ἀλλήλοισι." — Godley Loeb I p. 2 (Greek facing page), same scan — high. Glosses:
+- *historiēs apodexis*: "display / showing-forth of inquiry";
+- *erga megala te kai thōmasta*: "great and wondrous deeds";
+- *Hellēsi… barbaroisi*: "by Greeks… by non-Greeks" (Godley "foreigners");
+- *akléa*: "without fame (*kleos*)", an echo of Homeric *kleos* (my gloss; a standard point, so medium);
+- *aitiē*: "cause; blame".
+
+Note: *barbaros* here means "non-Greek speaker". Herodotus praises "foreigners'" deeds in the same breath (connection to claim 3.9).
+
+2.3 **"History" comes from his word *historiē*, "inquiry". He did not coin it.** Skeat: "HISTORY… Englished directly from Lat. historia… Gk. ἱστορία, a learning by enquiry, information, history.—Gk. ἱστορ-, stem of ἵστωρ… knowing, learned… from the base ἰδ- of εἰδέναι, to know." — W. W. Skeat, *An Etymological Dictionary of the English Language* (Oxford 1888 ed.), s.v. History, archive.org/details/etymologicaldict00skeauoft — high — Etymology box: *histōr* = "one who knows / a witness", from *wid- "see, know" (as in Latin *videre* and English *wit*). The cognates beyond Skeat's own entry are **UNVERIFIED** here. The word existed before him; what was new was making "inquiry" into the past the title of a big prose book. The Ionian scientists used *historiē* for inquiry into nature (Ch. 19), but that claim is **UNVERIFIED** here: no source opened.
+
+2.4 **Size: about 185,000 Greek words.** My own count of the Perseus Greek text (tlg0016.tlg001.perseus-grc2, Godley's Greek) gave 184,935 words. — https://github.com/PerseusDL/canonical-greekLit (tlg0016) — medium — Count method: whitespace tokens of the Greek text without notes. Print "about 185,000 words, the longest prose work to survive from Greece up to his time" (the second half is **UNVERIFIED**). Safer: "longer than the Iliad and Odyssey together" (Iliad plus Odyssey ≈ 200,000 Greek words? **UNVERIFIED; do not print without a count**).
+
+2.5 **Nine books named after the nine Muses: a later arrangement.** The Suda says "His books bear the inscription of the Muses" (eta 536). The SOL note says editors divided the work and named the books after the Muses after his death. Lucian (2nd century CE) tells the opposite tale: at Olympia he "bewitched his hearers; nothing would do but each book must be named after one of the Muses" (Lucian, *Herodotus or Aetion* 1–2, Fowler 1905 vol. II pp. 90–91, archive.org/details/worksoflucianofs02luciuoft). — medium for "later"; Lucian's story is low — The book division probably belongs to Alexandrian editors (this is standard, but no scholarly source opened says so: **UNVERIFIED**). Lendering: "In Antiquity, nine scrolls were needed" (Livius herodotus-3). Book 1 is *Clio*, 2 *Euterpe*, 3 *Thalia*, 4 *Melpomene*, 5 *Terpsichore*, 6 *Erato*, 7 *Polymnia*, 8 *Urania*, 9 *Calliope*. The order is from the manuscripts and is standard; the assignment is **UNVERIFIED** against an edition. The verifier should check a Loeb title page or the Godley running heads.
+
+2.6 **Written in Ionic Greek, in prose.** Godley's Introduction notes the Ionic dialect, and the Suda says "In Samos he practised the Ionian dialect" (both opened) — high. He came from a Dorian-founded city (IACP no. 886: Halikarnassos was founded from Troizen — **UNVERIFIED** that IACP states the Troizen link; I did not note it) but wrote in Ionic, the language of Ionian science and prose.
+
+2.7 **Performed aloud, in sections: about four hours per unit.** Lendering, after Silvana Cagnazzi, divides each book into three *logoi*; reading one aloud takes "about four hours", "and it is likely that this is how Herodotus first 'published' the results of his inquiries: as a lecture." — Livius herodotus-3 — medium (a hypothesis). Kanavou's n. 13 cites Bakker (2002) for public readings. Print "probably first heard as readings".
+
+2.8 **Published (as a whole) around 430–425? Disputed.**
+- Most scholars think Aristophanes' *Acharnians* (425 BCE), lines 524–529, parodies the opening chapters (1.1–5). In that passage the war starts because Megarians and Athenians steal each other's prostitutes, mocking Herodotus' chain of stolen women (Io, Europa, Medea, Helen). Mash: these parallels have "drawn most scholars to regard Acharnians 524–9 as a parody of Herodotus" (M. C. Mash, *Histos* Suppl. 6 (2017) 67–97, at the passage near n. on Ach. 524–9, https://histos.org/index.php/histos/article/download/102/96/105). He notes sceptics (Fornara; MacDowell) and Pelling's view that both writers were "working in parallel", parodying popular tales.
+- Kanavou: Fornara (JHS 91 [1971] 25–34) "argues convincingly that a date prior to Acharnians is unsustainable"; but the proem might have been known from readings (Bakker). — N. Kanavou, *GRBS* 51 (2011) 382–400, n. 13, https://grbs.library.duke.edu/index.php/grbs/article/download/12931/6353/16677
+- Confidence: high that the date is disputed.
+- **Print:** "finished in the 420s BCE" or "by about 425". Never "published in 425" as fact.
+
+2.9 **The *Acharnians* passage (paraphrase only; no PD translation scan opened).** Some young Athenians steal a Megarian courtesan, Simaetha. The Megarians retaliate by stealing "two harlots of the house of Aspasia", and so the whole Greek world goes to war. — Aristophanes, *Acharnians* 524–529, Gutenberg #3012 (anonymous translation) — high for content — **Sensitive**: see section 9. For a 15-year-old: "a comedy joked that the war started over three kidnapped dancing-girls, poking fun at Herodotus' story of stolen princesses."
+
+### 1C. Before Herodotus: Hecataeus and the first prose writers
+
+3.1 **He was not the first Greek prose writer, nor the first to write about distant lands.** Hecataeus of Miletus (born about 560–550, per Livius' Hecataeus page; the Herodotus page gives 550–490) wrote a *Periodos gēs* ("Journey round the world"), which survives in about 330 fragments. He also wrote the *Genealogies* and drew a map. The *Genealogies* begins (paraphrase of Livius' translation): "I write what I think is true, because the Greeks' stories are many and, in my view, ridiculous." — Livius, Hecataeus of Miletus, https://www.livius.org/articles/person/hecataeus-of-miletus/ — medium — Anaximander's earlier prose book and map are in Ch. 19.
+
+3.2 **Herodotus pokes fun at Hecataeus, once.** "Hecataeus the historian was once at Thebes, where he made for himself a genealogy which connected him by lineage with a god in the sixteenth generation. But the priests did for him what they did for me (who had not traced my own lineage)…" The priests showed him 345 wooden statues of high priests, each the son of the one before ("Piromis" = "gentleman"), to prove that no man descended from a god so recently. — Hdt. 2.143, Godley I pp. 449–451 — high — This is a great story for the spread. Godley's footnote: "Hecataeus died soon after the Persian war."
+
+3.3 **…and respects him elsewhere.** In 499, at the start of the Ionian Revolt, all the Milesian leaders voted for revolt "save only Hecataeus the historian; he advised them that they would be best guided not to make war on the king of Persia". — Hdt. 5.36, Godley III p. 39 — high — Connects to Ch. 21. Correct the cliché "Herodotus mocked Hecataeus": he did both.
+
+3.4 **He also borrowed from him (an ancient charge).** Lendering: "in his second book, Herodotus sometimes plagiarized his predecessor", citing Eusebius, *Praeparatio Evangelica* 10.3. Eusebius reports Porphyry's claim that the phoenix, hippopotamus and crocodile-hunt passages were taken from Hecataeus (the detail is **UNVERIFIED**: Eusebius not opened). — Livius herodotus-5; Livius Hecataeus page — medium.
+
+3.5 **The famous laugh at round world maps is probably aimed at Hecataeus (and Anaximander).** "And I laugh to see how many have ere now drawn maps of the world, not one of them showing the matter reasonably; for they draw the world as round as if fashioned by compasses, encircled by the river of Ocean, and Asia and Europe of a like bigness." — Hdt. 4.36, Godley II p. 235 — high for the text. Livius' Hecataeus page says "most scholars agree" the target is Hecataeus — medium.
+
+### 1D. His method, in his own words
+
+3.6 **"Report, not believe" (the most quoted rule).** Godley: "For myself, though it be my business to set down that which is told me, to believe it is none at all of my business; let that saying hold good for the whole of my history." Greek (quoted in Godley's Introduction): "ἐγὼ ὀφείλω λέγειν τὰ λεγόμενα, πείθεσθαί γε μὴν παντάπασιν οὐκ ὀφείλω". — Hdt. 7.152, Godley III p. 463 — high — **The brief's wording "bound to report… not bound to believe" is a modern paraphrase, not Godley's.** If the writer wants it, label it "in other words".
+
+3.7 **His second statement of the same rule:** "These Egyptian stories are for the use of whosoever believes such tales: for myself, it is my rule throughout this history that I record whatever is told me as I have heard it." — Hdt. 2.123, Godley I p. 425 — high.
+
+3.8 **He separates sight, judgement, inquiry and hearsay.** "Thus far all I have said is the outcome of my own sight and judgment and inquiry. Henceforth I will record Egyptian chronicles, according to that which I have heard, adding thereto somewhat of what I myself have seen." Greek: "ὄψις τε ἐμὴ καὶ γνώμη καὶ ἱστορίη". — Hdt. 2.99, Godley I p. 385 — high — The diagram idea "Herodotus' toolkit" uses these four tools: *opsis* (seeing), *akoē* (hearing), *gnōmē* (judgement) and *historiē* (asking).
+
+3.9 **Even-handed about great and small, and about change.** "…speak of small and great cities alike. For many states that were once great have now become small: and those that were great in my time were small formerly. Knowing therefore that human prosperity never continues in one stay, I will make mention alike of both kinds." — Hdt. 1.5, Godley I (1920) p. ~7–9 — high (text; the page is from nearby page numbers).
+
+3.10 **Weighing theories: the Nile flood (2.19–27).**
+- He lists three Greek theories: (1) the etesian winds hold the river back; (2) the Nile flows from Ocean; (3) "The third opinion is the most plausible by far, yet is of all the most in error… According to this, the Nile flows from where snows melt".
+- He dismisses Ocean: "I know of no river of Ocean; and I suppose that Homer or some older poet invented this name" (2.23).
+- He then proposes his own theory: storms drive the winter sun south over inland Libya, drying the river (2.24–26).
+- Source: Godley I p. ~299–305 — high for the text.
+- **Irony:** the third theory, which he rejected, was closest to right. The Nile flood comes from summer rains (not snow) on the Ethiopian highlands. That modern explanation is **UNVERIFIED** here: no hydrological source opened, so the verifier should add one (e.g. a USGS or encyclopedia page). Good for a "method in action" panel: he reasoned carefully and still got it wrong.
+
+3.11 **Measuring and counting.** Examples:
+- Babylon's walls: "each side an hundred and twenty furlongs… four hundred and eighty furlongs… fifty royal cubits' thickness and two hundred cubits' height" (1.178).
+- The Scythian bronze vessel: "five thousand and four hundred gallons… six fingers' thickness" (4.81).
+- The Persian army total (7.186).
+- The brief's suggested example "pacing the pyramids" is **UNVERIFIED**: 2.124 gives the measurements of Khufu's pyramid but I did not check whether he claims to have measured them himself.
+- Source: Godley I and II as cited — high (text).
+- Note: his measurements are often wrong (claim 4.14); his method of giving numbers is the point.
+
+3.12 **Custom is king: the Callatiae story.** Darius asked Greeks what price would make them eat their dead fathers, and Indians "called Callatiae, who eat their parents" what would make them burn theirs; each was horrified. Herodotus concludes: "it is, I think, rightly said in Pindar's poem that use and wont is lord of all." — Hdt. 3.38, Godley II p. 51 — high — **Godley does not say "custom is king of all"**: that is a popular paraphrase (of Greek *nomos… basileus*). Quote Godley exactly, or label the paraphrase. Ch. 20 also uses this passage (its claim 1.17c), so coordinate. **Sensitive** (funeral cannibalism; section 9).
+
+3.13 **Persians debating democracy (3.80–82): he insists it really happened.** "words were uttered which to some Greeks seem incredible; but there is no doubt that they were spoken. Otanes was for giving the government to the whole body of the Persian people." — Hdt. 3.80, Godley II — high (text) — Note: modern scholars widely regard the "Constitutional Debate" as Greek political thought put into Persian mouths. That view is **UNVERIFIED** here: no scholar opened on it. Present it as "Herodotus insists… many historians doubt it".
+
+3.14 **He gives rival versions and lets readers choose.** Example: the Corinthian and Athenian versions of Corinth's role at Salamis (8.94: "the Corinthians deny it… and all Hellas bears them witness likewise"). — Ch. 23 dossier claim 2.32 (Godley IV p. ~93) — high — Herodotus' favoured "same day" coincidences also belong here: Plataea and Mycale "falling on the same day" were "clear proofs of the divine ordering of things" (9.100, Godley IV, scan text opened). The gods and fate are part of his explanation; Thucydides drops them (claim 6.1).
+
+3.15 **Herodotus and Homer: he argues with the epic.** On Helen: "to my thinking, Homer too knew this story; but seeing that it suited not so well with epic poetry as the tale of which he made use, he rejected it of set purpose, showing withal that he knew it" (2.116, Godley I p. 407). He proves it by quoting Iliad 6.289–292 and Odyssey 4.227–230 (Polydamna, "the wife of Thon", giving Helen drugs "in the land of Nile"). His reasoning: "had Helen been in Ilion, then with or without the will of Alexandrus she would have been given back to the Greeks… This is my own belief and thus I declare it" (2.120). — Godley I pp. ~405–413 — high — Godley's note: Stein brackets the Odyssey lines as out of place (p. 408). See the box in section 8.
+
+3.16 **Homer's date, by Herodotus.** "for I suppose that the time of Hesiod and Homer was not more than four hundred years before my own" (2.53, Godley I p. ~341) — high — That puts Homer at roughly 850 BCE or later. **The book already prints Homer's date as "The poem probably took shape between about 800 and 600 BCE" (p2-c08-s3) and "8th–7th c. BCE" (p0-c01-s1).** So present 2.53 as **Herodotus' own estimate**, not the book's date. The brief's "and no more" is not Godley's wording.
+
+3.17 **Plutarch called him *philobarbaros*, "a barbarian-lover".** Goodwin's version: "Nay, he is so favorable to the barbarians, that, acquitting Busiris…". Greek: "οὕτω δὲ φιλοβάρβαρός ἐστιν, ὥστε Βούσιριν…". Plutarch's opening: "those who would detect all his other lies and fictions would have need of many books." — Plutarch, *De malignitate Herodoti* 12 (857a) and 1, Goodwin 1898 (Gutenberg #79588); Greek, Perseus tlg0007.tlg123 grc2 — high for the text — Plutarch (from Boeotia) was angry that Herodotus told how the Thebans sided with Persia. Godley's verdict, quotable: "Plutarch's treatise on Herodotus' 'malignity' only establishes his own" (vol. I Introduction). Plutarch's Boeotian motive is a standard view, **UNVERIFIED** from a scholar here; the treatise itself complains about the Thebans (not checked in detail).
+
+### 1E. The two nicknames
+
+4.1 **"Father of History" is Cicero's phrase, and it comes with a sting.** Latin: "quamquam et apud Herodotum patrem historiae et apud Theopompum sunt innumerabiles fabulae." Keyes: "for in history the standard by which everything is judged is the truth, while in poetry it is generally the pleasure one gives; however, in the works of Herodotus, the Father of History, and in those of Theopompus, one finds innumerable fabulous tales." — Cicero, *De legibus* 1.5; Latin: https://www.thelatinlibrary.com/cicero/leg1.shtml ; Keyes Loeb 1928 (reprint scan), archive.org/details/cicero-in-28-volumes.-vol.-16-loeb-213 — high — Cicero wrote about 52 BCE (the date of *De legibus* is **UNVERIFIED**, often given as begun in 52). Fallback PD wording: Barham 1841, "Yet even in Herodotus, the father of Greek history, and in Theopompus, we find fables scarcely less numerous than those which appear in the works of the poets" (ToposText, https://topostext.org/work/752) — medium.
+
+4.2 **"Father of Lies":** a later nickname. Lendering: "to some, he was the Father of History, but to others, he was the Father of Lies." — Livius herodotus-3 — medium — **Who first used "father of lies" for Herodotus is UNVERIFIED.** In the New Testament, "father of lies" is the devil (John 8:44), so the phrase was available, but I found no ancient source applying it to him. Godley: the "parcel of lies" criticism is now "extinct" (vol. I Intro). Print "later critics nicknamed him the 'Father of Lies'".
+
+### 1F. Gallery of tall tales: what modern research says
+
+Verdict key: CONFIRMED / HALF RIGHT / WRONG / UNEXPLAINED. Each first gives Herodotus' own words (Godley), then the check.
+
+4.3 **Cats leaping into fires; cat mummies at Bubastis.**
+- Herodotus: "when a fire breaks out very strange things happen to the cats… spring into the fire… great mourning". Households shave "their eyebrows" when a cat dies. "Dead cats are taken away into sacred buildings, where they are embalmed and buried, in the town of Bubastis". — Hdt. 2.66–67, Godley I pp. 353–355 — high (text).
+- Check: cat mummies and cat-mummy boxes survive in great numbers (Met 15.6.50, "Sacred animal mummy of a cat"; Met 12.182.27, a box for a cat mummy inscribed for Bastet). — https://www.metmuseum.org/art/collection/search/552443 and /566488 — high for the objects.
+- **Verdict: mummified cats CONFIRMED; cats leaping into fires UNEXPLAINED** (no modern source).
+- That cat cemeteries at Bubastis itself have been excavated is **UNVERIFIED** here: no excavation report opened.
+
+4.4 **The hippopotamus: WRONG in detail.**
+- Herodotus: "four-footed, with cloven hoofs like oxen; their noses are blunt; they are maned like horses, with tusks showing, and have a horse's tail and a horse's neigh; their bigness is that of the biggest oxen. Their hide is so thick that when it is dried spearshafts are made of it." — Hdt. 2.71, Godley I p. 359 — high.
+- Check: hippos have feet with "four-webbed toes" and are "virtually hairless except for… bristle-like hair on their heads and tails". — African Wildlife Foundation, hippopotamus page, https://www.awf.org/wildlife-conservation/hippopotamus — medium (NGO).
+- **Verdict: no hooves, no mane.** He probably copied it rather than seeing one (claim 3.4).
+- The "spearshafts" from hide is the oddest part: dried hippo hide was made into whips and shields (**UNVERIFIED**).
+
+4.5 **The phoenix: he says himself he never saw it.** "I myself have never seen it, but only pictures of it; for the bird comes but seldom into Egypt, once in five hundred years, as the people of Heliopolis say… The Egyptians tell a tale of this bird's devices which I do not believe." — Hdt. 2.73, Godley I pp. 359–361 — high. The Egyptian sacred *benu* bird of Heliopolis lies behind it (standard; **UNVERIFIED** here). **Verdict:** he reports, and disbelieves, a priestly tale: a good example of 7.152 in action. **Mythbuster:** the "phoenix reborn from the ashes" is later; Herodotus' phoenix carries its dead father in a ball of myrrh (2.73; the ashes version is **UNVERIFIED** as later; no source opened).
+
+4.6 **Winged serpents: UNEXPLAINED.** "Not far from the town of Buto, there is a place in Arabia to which I went to learn about the winged serpents. When I came thither, I saw innumerable bones and backbones of serpents". The spice trees in Arabia are "guarded by small winged snakes" (3.107). — Hdt. 2.75; 3.107–109, Godley I and II — high (text). Modern explanations (locust swarms; fossil bones) are **UNVERIFIED**: no source opened. Leave as a mystery. **Avoid 3.109** (mating story; sensitive and gruesome).
+
+4.7 **Gold-digging ants: the marmot theory, unproven.**
+- Herodotus: "ants not so big as dogs but bigger than foxes; the Persian king has some of these"; "Such is the tale… (say the Persians)" (3.102–105, Godley II p. 129).
+- **Godley's own footnote (1921): "It is suggested that the 'ants' may have been really marmots. But even this does not seem to make the story much more probable."** So the marmot idea is older than Michel Peissel.
+- Peissel (1996) reported that Minaro villagers on the Dansar plain (Ladakh/Pakistan border) collected gold dust thrown up by marmots digging burrows. Peissel: "I think it vindicates Herodotus." Stephanie West (Oxford) was quoted as sceptical: "He traveled to Egypt but not to India." — Marlise Simons, *New York Times*, 25 Nov 1996, reprinted at http://marmotburrow.ucla.edu/goldants.html — medium (journalism).
+- The claim that a Persian word for marmot meant "mountain ant" is Peissel's and is **UNVERIFIED** linguistically.
+- **Verdict: plausible but unproven.** Never print "solved".
+
+4.8 **Arion and the dolphin: a story he reports, with a monument as "proof".** "a dolphin (so the story goes) took Arion on his back"; "Such is the story told by the Corinthians and Lesbians… a little bronze monument to Arion on Taenarus, the figure of a man riding upon a dolphin." — Hdt. 1.23–24, Godley I — high. Pritchett's critics used this as an example of credulity (BMCR 1994.04.10). **Verdict:** folk tale; the statue is real evidence only of the belief. Image: Met 1989.281.69 (dolphin riders on a psykter) shows dolphin riding as a Greek theme, **not Arion**.
+
+4.9 **Egyptian embalming: HALF RIGHT.**
+- Herodotus describes three grades. The brain is drawn "through the nostrils with an iron hook". The body is cut "with a sharp knife of Ethiopian stone", then laid "seventy days, embalmed in saltpetre". The middle grade uses "syringes with cedar oil". (2.86–88, Godley I pp. 371–373 — high.)
+- Wade and Nelson (HOMO 2013) studied 150 mummies plus 7 CT scans. The abdominal incision was common, not only for the rich; there was "almost no evidence of the eviscerating oil"; the heart was left in place in only about 25%. — *Archaeology* magazine, July/Aug 2013, https://archaeology.org/issues/july-august-2013/digs-discoveries/herodotus-egypt-mummification-wrong/ — medium (magazine summary; the HOMO paper itself was not opened).
+- Rageot et al. 2023 analysed residues in 31 labelled vessels from a 26th-Dynasty (664–525 BCE) embalming workshop at Saqqara. Cedar or juniper products were common and the head had its own recipes; the paper uses Herodotus as a starting point. — *Nature* 614: 287–293, https://doi.org/10.1038/s41586-022-05663-4 — high.
+- My reading of Rageot: the Greek *kedria* ("cedar oil") may have been juniper or cypress oil, as the paper discusses. Medium; check the exact sentence before printing.
+- **Avoid 2.89** (sensitive).
+
+4.10 **Scythian quivers covered in human skin: CONFIRMED (2023).**
+- Herodotus: they "take off the skin, nails and all, from their dead enemies' hands, and make thereof coverings for their quivers"; scalps are used as napkins; skulls are made into cups. — Hdt. 4.64–65, Godley II pp. 261–263 — high (text).
+- Brandt et al. 2023 used palaeoproteomics on 45 leather samples and 2 fur objects from 18 burials at 14 Scythian sites in southern Ukraine (the methods section says 13), mostly 4th century BCE. Most were sheep, goat, cattle or horse, but "two human skin samples… for the first time provide direct evidence of… Herodotus' claim" (quiver covers). — L. Ø. Brandt et al., *PLOS ONE* 18(12): e0294129 (2023), https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0294129 (CC BY) — high.
+- Most quivers were animal leather, so "Scythians made everything from human skin" is wrong.
+- **Sensitive:** see section 9.
+
+4.11 **Scythian hemp "vapour-bath": CONFIRMED in outline.**
+- Herodotus: "They have hemp growing in their country". Seeds are thrown on red-hot stones inside a felt tent; "no Greek vapour-bath could surpass it. The Scythians howl in joy for the vapour-bath." — Hdt. 4.73–75, Godley II pp. 273–275 — high.
+- Pazyryk barrow 2 (Altai) contained "a small wooden tent frame… copper containers contained stones with evidence of burning and carbonized… hemp seeds". — Ren et al. 2019, *Science Advances* 5: eaaw1391, citing Rudenko 1970 — high. That paper wrongly puts the Altai in "the Tuva Republic"; Pazyryk is in the Altai Republic (my note; medium).
+- Meduza (30 Nov 2026) reports a new study of the Tunnug-1 tomb in Tuva: more than 1,400 cannabis seeds, and cannabinol in human hair about 2,800 years old. Meduza says the paper was published in *Science* in November 2026; I did not open it. — https://meduza.io/en/feature/2026/11/30/... — low–medium (journalism; paper not opened).
+- **Verdict: confirmed** for the Iron Age steppe, though Pazyryk is Altai, not the Scythians Herodotus met. For a 15-year-old: "they breathed the smoke of burning hemp seeds".
+
+4.12 **Royal Scythian burials with strangled attendants and horses: broadly matched.**
+- Herodotus: after the king's funeral at Gerrhi "they bury, after strangling, one of the king's concubines, his cup-bearer, his cook, his groom…"; after a year they "strangle fifty of these squires and fifty of their best horses", set up as riders round the tomb. — Hdt. 4.71–72, Godley II pp. 269–271 — high (text).
+- Siberian kurgans (Arzhan-1 with "at least 160 horses"; Tunnug-1 with about 100 horses) show mass horse sacrifice. — Meduza 30 Nov 2026 — low–medium (journalism).
+- A scholarly source for human attendant burials in Ukrainian royal kurgans (e.g. Chertomlyk, Solokha) is **UNVERIFIED**: none opened. The verifier should add one.
+- **Sensitive.**
+
+4.13 **Amazons and Sauromatian women warriors: real armed women, but not a nation of Amazons.**
+- Herodotus: Amazons "whom the Scythians call Oiorpata, a name signifying in our tongue killers of men" (4.110). Sauromatian women "ride a-hunting… go to war, and wear the same dress as the men… no virgin weds till she has slain a man of the enemy" (4.116–117, Godley II) — high (text).
+- Devitsa V (Voronezh region, Russia; IA RAS, V. Guliaev): four women buried together, late 4th century BCE, ages about 12–13, 20–35 (two) and 45–50, with weapons including more than 30 arrowheads, and a headdress. — *Archaeology* magazine news, 21 Dec 2019, https://archaeology.org/news/2019/12/21/191226-russia-scythian-women/ — medium.
+- Mayor's *The Amazons* (2014) argues that the legends reflect real steppe women warriors. Boliaki's review finds parts of the thesis "without solid evidence"; Mayor replies, citing about 30 mapped sites. — BMCR 2015.12.05 — high for the debate.
+- **Verdict: HALF RIGHT.** Armed women's graves exist; Greek Amazon myths are older (see Ch. 10).
+- The Greek folk etymology "a-mazos" ("breastless") is **not** in Herodotus. Do not use it: it is gruesome and false.
+
+4.14 **Babylon's walls: WRONG in size, right in outline.**
+- Herodotus gives a square city with sides of 120 furlongs (480 in all) and walls 50 royal cubits thick and 200 high (1.178, Godley I).
+- Koldewey: "The circuit extended for about 18 kilometres. Instead of this, Herodotus gives about 86 kilometres and Ctesias about 65 kilometres… Generally speaking, the measurements given are not in accordance with those actually preserved, while the general description, on the contrary, is usually accurate." — R. Koldewey, *The Excavations at Babylon*, tr. A. S. Johns (1914), Gutenberg #71398 — high.
+- Lendering: walls "100 meters high", which "if he had indeed seen the town himself, he would not have written down" (Livius herodotus-5) — medium.
+- He also distances himself: "These same Chaldaeans say (but I do not believe them)…"; of the gold statue, "I myself have not seen it, but I tell what is told by the Chaldeans" (1.182–183) — high.
+
+4.15 **Sailing round Africa (4.42): the detail he disbelieved is the best evidence for it.**
+- Herodotus: Libya "is encompassed by the sea, save only where it borders on Asia; and this was proved first (as far as we know) by Necos king of Egypt". The Phoenician crews took "after two years… in the third" to return. "There they said (what some may believe, though I do not) that in sailing round Libya they had the sun on their right hand." — Hdt. 4.42, Godley II pp. 239–241 — high (text).
+- Sailing west round the southern tip, the noon sun would be to the north, on the right. This astronomical point is standard, and correct by geometry (my reasoning; high). Whether the voyage happened is debated among scholars (**UNVERIFIED**: no scholar opened).
+- **Print: "Herodotus didn't believe the one detail that suggests the sailors really did it."**
+
+4.16 **Tin Islands, amber river, the far north: he admits ignorance.** "I do not believe that there is a river called by foreigners Eridanus… nor have I any knowledge of Tin-islands… nor… a sea beyond Europe" (3.115, Godley II). — high — A good "honest ignorance" example. Amber came from the Baltic and tin from Cornwall/Brittany: **UNVERIFIED** here (common knowledge; no source opened).
+
+4.17 **Persian couriers: CONFIRMED in substance.** "there is nothing mortal that accomplishes a course more swiftly than do these messengers… these are stayed neither by snow nor rain nor heat nor darkness… This riding-post is called in Persia, angareion." — Hdt. 8.98, Godley IV — high (text). The Persepolis Fortification tablets (506–497 BCE; Elamite; 20,000–25,000 tablets) record rations for travellers carrying sealed travel authorisations. — Livius, Persepolis Fortification Tablets, https://www.livius.org/sources/about/persepolis-fortification-tablets/ — medium — Ch. 20 owns this: one sentence only. **Mythbuster:** the US Postal Service motto ("Neither snow nor rain…") adapts this sentence. The inscription on the New York General Post Office is **UNVERIFIED** here: no source opened.
+
+### 1G. Scorecard: confirmed / half right / wrong
+
+5.1 **The Bisitun names: 6 of 7 conspirators match (counting Darius).** King & Thompson: "(Thus) saith Darius, the king: These are the men who were there when I slew Gaumata, the Magian, who was called Smerdis; then these men helped me as my followers. Intaphernes, the son of Vayaspara, a Persian; Otanes, the son of Thukhra, a Persian; Gobryas, the son of Mardonius, a Persian; Hydarnes, the son of Bagabigna, a Persian; Megabyzus, the son of Daduhya, a Persian; Ardumanish, the son of Vahauka, a Persian." Herodotus (3.70): "Otanes… Aspathines… Gobryas… Intaphrenes… Megabyzus… Hydarnes", with Darius as the seventh. — DB IV §68 (lines ~80–86), King & Thompson 1907, archive.org/details/sculpturesinscri00brituoft (page not identified in OCR; Ch. 20 gives "p. 75 approx."); Hdt. 3.70, Godley II — high (my comparison). Lendering: "the only detail that Herodotus has wrong is the name of one of seven conspirators" (Livius herodotus-5). Details:
+- Aspathines in Herodotus vs Ardumanish at Bisitun;
+- Otanes' father: Pharnaspes (Hdt. 3.68) vs Thukhra (Bisitun);
+- the Magian: Herodotus calls him "Smerdis" and gives him a brother, Patizeithes (3.61); Bisitun calls him Gaumata.
+- **Paraphrase rule:** present Bisitun as "paraphrase" plus the King & Thompson words. Ch. 20 says "five of six names", which is the same fact (Darius' six helpers).
+
+5.2 **Persian names generally match cuneiform.** Lendering: "Comparison with cuneiform texts learns that almost every Persian name that he mentions, matches" (Livius herodotus-5) — medium.
+
+5.3 **Xerxes' Athos canal: CONFIRMED.**
+- Herodotus says it was dug "wide enough to float two triremes rowed abreast… out of pride" (7.24, Godley III) — high (text).
+- Geophysics and boreholes gave "decisive evidence for the canal's existence in the central sector… depth there is 14–15 m below the present ground surface, with top and bottom widths of 25–35 and at most 20 m" across an isthmus about 2 km wide. — R. E. Jones et al., *Archaeological Prospection* 7(3) (2000) 147–170, https://eprints.gla.ac.uk/92260 — high.
+- Isserlin et al. (2008) judge Herodotus' account "very probably correct". — https://eprints.whiterose.ac.uk/5387 — high.
+- Ch. 22 also uses this, so coordinate.
+
+5.4 **The Serpent Column: CONFIRMED in outline.**
+- Herodotus: after Plataea the Greeks dedicated "that tripod that rests upon the bronze three-headed serpent" (9.81). The men of Tenos "were engraved on the tripod at Delphi" (8.82) — Godley IV — high.
+- The Delphi site's official page says 31 cities are named, from 479 BC. The Phocians melted down the gold tripod, and Constantine moved the column to Constantinople in 330 AD. — https://delphi.culture.gr/the-tripod-of-plataea/ — high (official).
+- That Tenos actually appears on the surviving coils is **UNVERIFIED** from the inscription itself; it is widely stated. Ch. 23 owns the column.
+
+5.5 **Marathon's 192 Athenian dead and the Soros mound: consistent.** Herodotus: about 6,400 Persians and 192 Athenians died (6.117, Godley III). The Greek National Tourism Organisation says the tumulus was excavated in 1890 by Valerios Stais, who found cremated remains; it is about 50 m across and 10 m high. — https://www.visitgreece.gr/ (Marathon tumulus page) — medium (official tourism) — The 192 is a count of Athenian citizens (plausible); the 6,400 is the kind of figure to treat with caution. Ch. 21 owns this.
+
+5.6 **Thermopylae's last stand on Kolonos: consistent.** Herodotus: "the hillock that is at the mouth of the pass, where now stands the stone lion in honour of Leonidas"; they fought "with fists and teeth" (7.225, Godley III) — high (text). Marinatos (1939) found on Kolonos "numerous iron and bronze spearheads and arrowheads dating to the 5th century BC, many of which are of eastern types". — Protothema (English), 2 Nov 2026 — medium (journalism reporting the Ministry). Ch. 22 claims 2.7–2.8.
+
+5.7 **Ship numbers: Aeschylus, an eyewitness, vs Herodotus.** Aeschylus: "the whole number of the ships of Hellas amounted to ten times thirty, and, apart from these, there was a chosen squadron of ten. But Xerxes, this I know, had under his command a thousand, while those excelling in speed were twice a hundred, and seven more." — Aeschylus, *Persians* c. 337–343, Smyth Loeb 1922, archive.org/details/aeschyluswithan00smytgoog — high. Herodotus: Xerxes' triremes "twelve hundred and seven" (7.89); the Greeks 378 (8.48) or 380 (8.82). — Godley III–IV — high (text). The two agree on 1,207 (if Aeschylus' 207 are extra to the 1,000) and differ on the Greeks (310 vs 378/380). Whether Herodotus drew on Aeschylus is a scholarly guess (**UNVERIFIED**). Ch. 23 owns this; Ch. 22 notes 1,207.
+
+5.8 **Army totals: WRONG.** Herodotus' grand total for Xerxes' force (army, navy and camp followers) is "five millions, two hundred and eighty-three thousand, two hundred and twenty" (7.186, Godley III) — high (text). No modern historian accepts it; Ch. 22 claim 1.28 gives named modern estimates. **Never print an ancient army number as fact.** Use 7.186 only as an example of an impossible number.
+
+5.9 **Egypt "half right": the Labyrinth.** "I have myself seen it, and indeed no words can tell its wonders" (2.148). Godley places it near the pyramid of Hawara (note). — Godley I — high (text). The archaeology of Hawara (Petrie) is **UNVERIFIED** here.
+
+5.10 **Lydian, Naucratis and coin points are already printed** in "Herodotus versus the spade" (Ch. 14 s2). Do not repeat that box; refer to it.
+
+### 1H. One contrast: Thucydides (Ch. 33 owns him)
+
+6.1 **Thucydides, a generation younger, criticises careless writers, probably including Herodotus.**
+- Crawley: "the Lacedaemonian kings have two votes each… company of Pitane". He writes against "the compositions of the chroniclers that are attractive at truth's expense". "The absence of romance in my history will, I fear, detract somewhat from its interest… I have written my work, not as an essay which is to win the applause of the moment, but as a possession for all time." — Thuc. 1.20–22, Crawley 1874, Gutenberg #7142 — high (text; medium for punctuation).
+- The "two votes" and "Pitanate company" match Herodotus 6.57 and 9.53, so most readers take this as a jab at him. That is my inference plus the common view; medium. Thucydides never names him.
+- **Use one contrast only:** Herodotus reports the gods, rival tales and wonders; Thucydides wants "a possession for all time" without "romance".
+
+### 1I. How the text survived; the busts
+
+7.1 **About nine main medieval manuscripts, the best from the 10th–11th centuries.** Godley: "The text of Herodotus rests mainly on the authority of nine MSS., of which a 'Laurentianus' and a 'Romanus' of the tenth and eleventh centuries respectively are considered the best." His text follows Stein. — Godley I, Introduction — high (as of 1920).
+
+7.2 **The Laurentianus is Florence, Biblioteca Medicea Laurenziana, Plut. 70.03.** It is a 10th-century parchment with 374 leaves. Later readers include the Byzantine scholar Nikephoros Gregoras (1290–1360) and the French humanist Guillaume Budé (who consulted it in 1505). It came to the library from San Marco (Niccolò Niccoli). — Pinakes (IRHT) diktyon 16568, https://pinakes.irht.cnrs.fr/notices/cote/getPdf/16568 — high. Image: File:Plut 70 3 Cassiterides.jpg (section 7). **Warning:** the Commons caption says "5.115"; the Tin Islands passage is **3.115**.
+
+7.3 **Papyri: Herodotus was read in Roman Egypt.** P.Oxy. XVII 2099 contains "Herodotus, Book viii [22–23]. 7.7 × 8.5 cm. Early second century." — A. S. Hunt, *The Oxyrhynchus Papyri* XVII (1927), no. 2099, archive.org/download/p.-oxy.-16/ (P. Oxy. 17 text PDF) — high — The count of all Herodotus papyri is **UNVERIFIED** (papyri.info blocked by a bot check). Hunt groups manuscripts into a Florentine family (A, B) and a Roman family (R, S, V) (P.Oxy. XVII text) — medium (my reading of the OCR).
+
+7.4 **Back to the West: Valla's Latin translation, printed 1474.** "Herodotus, Historiae. Translated by Laurentius Valla… Venice: Jacobus Rubeus, [before Dec.] 1474", ISTC ih00088000. — Glasgow Incunabula Project, entry H10 — high — Valla made the translation around 1452–1457 (**UNVERIFIED**; seen only in a snippet). The first printed Greek text (Aldus, Venice 1502) is **UNVERIFIED** here.
+
+7.5 **No portrait from life survives.** The busts are Roman copies of the 2nd century CE, probably after a 4th-century BCE Greek original. The Met bust (acc. 91.8, 2nd century CE, marble, H 47 cm, Gift of George F. Baker 1891) is one example; the Naples double herm (MANN inv. 6239) pairs him with Thucydides. — Met object 245829 (via Commons file description/Met API), https://www.metmuseum.org/art/collection/search/245829 — high for the Met data — The "4th-century BCE original" is **UNVERIFIED** (standard view). Print: "Roman copy; what he really looked like is unknown."
+
+### 1J. "How do we know?" evidence chart for Chapters 20–23
+
+8.1 Suggested 9 items. Each needs a type, a date and what it shows, and each says whether it supports Herodotus.
+
+| # | Evidence | Type | Date | What it tells us | Agrees with Herodotus? | Owner / dossier |
+|---|---|---|---|---|---|---|
+| 1 | Bisitun (Behistun) inscription | Persian royal text | c. 520 BCE | Darius' own account of 522; names his six helpers | Yes, 5 of 6 helpers (6 of 7 with Darius); differs on the Magian's name | Ch. 20; claim 5.1 |
+| 2 | Persepolis Fortification Tablets | Elamite admin. tablets | 506–497 BCE | Travel rations, road system | Supports 8.98 (couriers) in substance | Ch. 20; claim 4.17 |
+| 3 | Miltiades' helmet at Olympia | Inscribed object | c. 490s | "Miltiades dedicated [me] to Zeus" | Shows the man is real | Ch. 21 (already printed, c15s1) |
+| 4 | The Soros at Marathon | Burial mound | 490 | Cremated Athenian dead | Consistent with 6.117 | Ch. 21; claim 5.5 |
+| 5 | Aeschylus, *Persians* | Play by a veteran | 472 | Ship numbers and the defeat seen from Susa | Partly (1,207; Greek ships differ) | Ch. 23; claim 5.7 |
+| 6 | Athos canal | Geophysics, boreholes | 483–480 | The canal existed, 2 km long | Yes | Ch. 22; claim 5.3 |
+| 7 | Arrowheads on Kolonos | Excavated finds (Marinatos 1939) | 480 | Eastern-type arrowheads on the hillock | Consistent with 7.225 | Ch. 22; claim 5.6 |
+| 8 | Serpent Column | Inscribed bronze, now Istanbul | 479 | 31 cities that fought | Yes in outline (Tenos, 8.82) | Ch. 23; claim 5.4 |
+| 9 | "Themistocles Decree" (Troezen) | Inscription | Copy carved c. 3rd century BCE | Claims to be the evacuation order of 480 | Disputed: a later version, maybe with a true core | Ch. 23 claim 1.26 (Jameson 1962; Livius) |
+
+Each row must be printed only as its own dossier allows. **Do not show** "Herodotus confirmed" stamped over the army numbers: no evidence confirms them (claim 5.8).
+
+---
+
+## 2. NUMBERS TABLE
+
+| Figure | Value | Source | Confidence | Note |
+|---|---|---|---|---|
+| Birth | c. 484 BCE | Gellius 15.23 (Pamphila) | low–medium | Calculated; print "about" |
+| Thurii founded | 444/3 BCE | IACP no. 74 | high | |
+| Latest event mentioned | 430 BCE (7.137) | Godley III p. 439; Livius | high | |
+| Death | after 430; before 413? | Livius herodotus-2 | medium | Print "probably 420s" |
+| Books | 9 | Suda; manuscripts | high | Division probably later (claim 2.5) |
+| Length | ~185,000 Greek words | my count of the Perseus Greek | medium | Say "about" |
+| Reading unit | ~4 hours per *logos* | Livius herodotus-3 (Cagnazzi) | low–medium | Hypothesis |
+| Ten-talent reward | 10 talents | Plutarch *De mal.* 26 (Diyllus) | low | Late, hostile source |
+| *Acharnians* | 425 BCE | Mash 2017; Kanavou 2011 | high (date of the play) | Parody disputed |
+| Hecataeus' priests' statues | 345 | Hdt. 2.143 | high (text) | A story |
+| Phoenix visit | every 500 years | Hdt. 2.73 | high (text) | Heliopolitan tale |
+| Embalming time | 70 days | Hdt. 2.86 | high (text) | Wade & Nelson: practice varied |
+| Babylon circuit | Hdt ~86 km vs ~18 km excavated | Koldewey 1914 | high | |
+| Babylon wall height | 200 royal cubits (~100 m) | Hdt. 1.178; Livius | high (text) | Impossible |
+| Africa voyage | "in the third" year | Hdt. 4.42 | high (text) | |
+| Scythian bronze bowl | "five thousand and four hundred gallons" (Godley's conversion) | Hdt. 4.81 | high (text) | The Greek unit was not checked |
+| Royal burial | 50 squires + 50 horses | Hdt. 4.72 | high (text) | Sensitive |
+| Human-skin samples | 2 of 45 leather samples | Brandt et al. 2023 | high | |
+| Embalming study | 150 mummies + 7 CT scans | Archaeology 2013 (Wade & Nelson) | medium | |
+| Saqqara vessels | 31 | Rageot et al. 2023 | high | |
+| Athos canal | ~2 km; 14–15 m deep; ≤20 m wide at bottom | Jones et al. 2000 | high | |
+| Xerxes' triremes | 1,207 | Hdt. 7.89; Aesch. *Pers.* 341–343 | high (text) | Ancient figure |
+| Greek ships | 378 / 380 (Hdt.) vs 310 (Aesch.) | Hdt. 8.48, 8.82; Aesch. | high (text) | Ancient figures |
+| Xerxes' host | 5,283,220 | Hdt. 7.186 | high (text) | Impossible; never as fact |
+| Marathon dead | 192 Athenians; ~6,400 Persians | Hdt. 6.117 | high (text) | 6,400 doubtful |
+| Bisitun helpers | 6 (+Darius); 5 match | K&T 1907 §68; Hdt. 3.70 | high | |
+| Serpent Column cities | 31 | delphi.culture.gr | high | |
+| Main manuscripts | 9 (Godley); best 10th c. | Godley Intro; Pinakes | high | |
+| Laurentianus | 374 folios, 10th c. | Pinakes 16568 | high | |
+| P.Oxy. 2099 | 7.7 × 8.5 cm; early 2nd c. CE | Hunt 1927 | high | |
+| First printed (Latin) | 1474, Venice | Glasgow H10 | high | |
+| Met bust | H 47 cm; 2nd c. CE | Met 91.8 | high | |
+
+---
+
+## 3. MAP AND DIAGRAM DATA
+
+**3A. Map: "The world Herodotus knew" (main map).** Show two layers: places he says he visited (solid dots) and places he only heard about (hollow).
+
+| Place | Pleiades | Lat, lon | Status | Note |
+|---|---|---|---|---|
+| Halicarnassus | 599636 | 37.04, 27.42 | attested (birthplace: 1.1; Suda) | |
+| Samos | 599925 | 37.69, 26.94 | attested (Suda: exile; knowledge in Bk 3) | "lived" |
+| Athens | 579885 | 37.97, 23.72 | reconstructed (readings: tradition) | Dashed |
+| Thurii | 452457 | 39.72, 16.49 | attested (Aristotle; IACP) | "moved 444/3?" |
+| Sardis | 550867 | 38.49, 28.04 | reconstructed (probably visited) | |
+| Tyre | 678437 | 33.27, 35.20 | attested by him (2.44) | |
+| Memphis | 736963 | 29.85, 31.26 | attested by him (Bk 2) | |
+| Bubastis | 727088 | 30.57, 31.51 | attested by him (2.67; other Bubastis chapters not checked) | cats |
+| Thebes (Egypt) | 786017 | 25.66, 32.63 | attested by him (2.143) | |
+| Elephantine | 786021 | 24.09, 32.89 | attested by him (2.29: farthest point) | "as far as I went" |
+| Cyrene | 373778 | 32.82, 21.86 | reconstructed (Godley II: "no real evidence") | Hollow |
+| Olbia | 226546 | 46.69, 31.91 | reconstructed (probable base in Scythia) | Hollow with ? |
+| Exampaeus | 229549 | — (Pleiades gives no coordinates) | attested by him (4.81) | Do not plot exactly |
+| Babylon | 893951 | 32.54, 44.42 | **disputed** (claim 4.14) | Hollow with ? |
+| Susa | 912936 | 32.19, 48.25 | heard of (end of the Royal Road; the locus 5.52–54 is from memory, so check it) | Hollow |
+
+- **Must NOT show:** a confident "route of Herodotus' travels" line. No route is known. Use separate dots only.
+- **Must NOT show:** a visit to India or Arabia's spice lands.
+
+**3B. Inset: "The world according to Herodotus" (his ideas, reconstructed).** He drew **no map** that survives, and none is attested. Everything is reconstructed from the text:
+- three continents named after women (4.45: "Nor can I guess for what reason the earth, which is one, has three names, all of women");
+- boundaries at the Nile and the Phasis (some say the Tanais) (4.45);
+- Europe longer than Asia and Libya together (4.42; Godley II Intro);
+- Libya surrounded by sea except at Suez (4.42);
+- no encircling Ocean river (2.23; 4.36);
+- the Nile parallel to the Danube (Ister), which rises in "Pyrene" (2.33–34; Godley II Intro: "a sort of interrupted parallelogram");
+- unknown edges: the far north and west (3.115) and India's desert east (3.98ff).
+- **Must NOT show:** a round disc with Ocean (that is the view he rejects), or the Victorian maps' crisp coastlines presented as his. If a 19th-century "Herodotus map" (e.g. Hall, Butler) is used, caption it "a 19th-century reconstruction".
+
+**3C. Diagram: "The Nile–Danube symmetry".** Two rivers face each other across the Mediterranean, the Danube flowing west to east and the Nile assumed to flow likewise in its upper course (2.33–34). Status: reconstructed from the text.
+
+**3D. Diagram: "The sun on the right" (4.42).** A globe with a ship rounding southern Africa westward and the noon sun to the north. Status: modern explanation (geometry). Label it "why Herodotus' doubt is the clue".
+
+**3E. Diagram: "Herodotus' toolkit".** Four icons from 2.99: eye (*opsis*), ear (heard; *akoē*), mind (*gnōmē*), questioning (*historiē*). Status: attested words (2.99).
+
+---
+
+## 4. POPULAR ERRORS
+
+1. **"Herodotus was the first historian / first to write prose history."** Hecataeus wrote about places and genealogies before him (claims 3.1–3.5); Anaximander wrote prose earlier (Ch. 19). Safer: "the first to write a large inquiry into the causes of a war, which gave us the word 'history'."
+2. **"He invented the word history."** *Historiē* already meant "inquiry" (Skeat; claim 2.3).
+3. **"He believed everything he wrote."** He repeatedly says he does not (2.73, 4.42, 1.182, 2.123, 7.152).
+4. **"He said 'custom is king of all'"** (as a direct quote in English). Godley: "use and wont is lord of all", quoting Pindar (claim 3.12).
+5. **"Cicero called him the Father of History"** without the rest. Cicero said this in the same sentence as "innumerable fabulous tales" (claim 4.1).
+6. **"The Histories were published in 425."** Disputed (claim 2.8).
+7. **"He named his books after the Muses."** Probably later editors (claim 2.5).
+8. **"He saw Babylon."** Doubtful; his wall figures are wildly wrong (claim 4.14).
+9. **"Ants as big as foxes — solved: they were marmots."** Unproven; the idea was in Godley's footnote by 1921 (claim 4.7).
+10. **"Five million Persians."** The 5,283,220 figure includes camp followers and is impossible (claim 5.8).
+11. **"His portrait busts show his face."** Roman copies; no portrait from life (claim 7.5).
+12. **"Herodotus mocked Hecataeus."** He also praised his wisdom at 5.36 (claim 3.3).
+13. **"Herodotus called foreigners barbarians, meaning savages."** *Barbaros* meant non-Greek speaker. He praises their deeds in his first sentence, and Plutarch attacked him as a "barbarian-lover" (claims 2.2, 3.17).
+14. **"He died at Thurii."** Possible; the Suda gives Pella as an alternative, and Jacoby rejected the tomb story (claim 1.10).
+
+---
+
+## 5. STRIKING DETAILS
+
+- Hecataeus boasted of a god as his 16th-generation ancestor; the priests replied with 345 statues of ordinary men (2.143).
+- Some ancient copies began "Herodotus the Thurian" (Aristotle, Rhet. 3.9).
+- He says he never saw the phoenix, "only pictures of it" (2.73).
+- He did not believe the one detail (sun on the right) that convinces modern readers the Africa voyage happened (4.42).
+- A dictionary-worthy irony: the "Father of History" label comes with "innumerable fabulous tales" in the same sentence (Cicero).
+- In 2023, protein analysis found human skin on Scythian leather, just as he said (Brandt 2023).
+- The marmot answer was in a footnote of his Loeb translator in 1921 (Godley II p. 129 n.).
+- He measured Babylon at about 86 km round; the excavator found about 18 km (Koldewey).
+- A comedy of 425 BCE seems to parody his opening (Acharnians 524–529).
+- His relative, a poet, was killed by a tyrant (Suda pi 248).
+- The best manuscript, 10th century, was read by Budé in 1505 (Pinakes).
+- A US Postal motto adapts his description of Persian couriers (8.98; the inscription is UNVERIFIED).
+
+---
+
+## 6. QUOTABLE PASSAGES (PD; wording checked against the named scan)
+
+The exact wording, edition and page of each passage are given in the claim cited; that wording is not repeated here.
+
+1. Opening, 1.1: claim 2.1 (Godley I p. 3, 1920). **First choice.**
+2. "to believe it is none at all of my business", 7.152: claim 3.6 (Godley III p. 463).
+3. "my own sight and judgment and inquiry", 2.99: claim 3.8 (Godley I p. 385).
+4. "And I laugh to see how many have ere now drawn maps of the world", 4.36: claim 3.5 (Godley II p. 235).
+5. "I myself have never seen it, but only pictures of it", 2.73: claim 4.5.
+6. "what some may believe, though I do not… the sun on their right hand", 4.42: claim 4.15.
+7. "use and wont is lord of all", 3.38: claim 3.12.
+8. "human prosperity never continues in one stay", 1.5: claim 3.9.
+9. Cicero, "the Father of History… innumerable fabulous tales": claim 4.1 (Keyes).
+10. Thucydides, "a possession for all time": claim 6.1 (Crawley; no page scan).
+11. Godley on Plutarch, "only establishes his own": claim 3.17.
+12. Homer "not more than four hundred years before my own", 2.53: claim 3.16.
+13. Hecataeus and the 345 statues, 2.143: claim 3.2 (good to quote at length).
+
+Do not quote: Livius' own translations (Hecataeus), the SOL Suda translation, the Gutenberg *Acharnians* or the Wikipedia translations.
+
+## 7. IMAGE WISHLIST
+
+Licences are as shown on the file page or by `node tools/img.mjs info`. **None of these is in the registry** (`node tools/img.mjs list`, saved to scratch). Already used elsewhere: c15s1-miltiades-helmet (an evidence-chart cross-reference only), c08-harley-odyssey-opening, c18s1-sappho-papyrus-poxy7, prologue-odyssey-papyrus.
+
+**Portraits**
+1. File:Marble bust of Herodotos MET DT11742 (cropped).jpg — Met 91.8 (object 245829) — CC0 — **Hero image.**
+2. File:Herodotus and Thucydides.jpg — Naples MANN inv. 6239 (double herm) — CC BY-SA 4.0 (Yair-haklai) — **Italian state museum: flag** (image-reproduction rules).
+3. File:Herodot und Thukydides.jpg — same herm, older photo — tagged PD; 400×441 (small) — flag the Italian museum.
+4. File:Portrait head of Herodotus, Ancient Agora Museum S 270, 225329.jpg — Athens Agora S 270 — CC BY-SA 4.0 (Zde) — **Greek state museum: flag.**
+5. File:Bust of Herodotus in Palazzo Massimo (Rome).JPG — Museo Nazionale Romano — CC BY-SA 4.0 — **Italian state museum: flag.**
+6. File:Herodotos recategorised.jpg — Bodrum castle bust (modern?) — "Attribution" (Ad Meskens) — check the licence text.
+7. File:Bodrum, sochy Hérodota, Artemísie a Mausóla.jpg — modern statues at Bodrum castle — CC BY-SA 4.0 (Mickapr) — Turkey; modern work (freedom of panorama in Turkey **UNVERIFIED**).
+
+**Reception**
+8. File:Herodotus Reading his HIstory at a Public Festival op164.jpg — 19th-century engraving — PD — Caption: "an imagined scene".
+
+**Text and manuscripts**
+9. File:Plut 70 3 Cassiterides.jpg — Florence BML Plut. 70.03 — CC BY-SA 4.0 (Mellangoose) — **Fix the caption: 3.115, not 5.115.** Italian state library: flag.
+10. File:POxy v0017 n2099 a 01 hires.jpg — P.Oxy. 2099 (Sackler Library credit) — tagged "Public domain" — **flag** (Egypt Exploration Society rights).
+
+**Maps**
+11. File:Herodotus world map-en.svg — modern reconstruction — PD — Best base for inset 3B (check it against section 3B).
+12. File:Orbis Herodoti.jpg — S. Hall engraving — PD.
+13. File:Butler Orbis Herodoti.jpg — Samuel Butler's atlas — PD (date to check).
+14. File:Map of the world according to Herodotus. Wellcome M0000909.jpg — Wellcome — CC BY 4.0.
+15. File:HERODOTUS(1897) p2.387 THE WORLD ACCORDING TO HERDOTUS.jpg — 1897 edition (probably Rawlinson; verify) — PD.
+16. File:SLATTER(1835) The World of Herodotus.jpg — PD.
+
+**Tall tales and checks**
+17. Met 552443, "Sacred animal mummy of a cat", acc. 15.6.50 — CC0.
+18. Met 566488, box for a cat mummy, acc. 12.182.27 — CC0.
+19. File:Himalayan Marmot in North Gorkha.jpg — CC BY-SA 4.0 (gold ants).
+20. File:Himalayan marmot near Pangong Lake Ladakh.jpg — CC BY 4.0.
+21. Met 255946, Oltos psykter with dolphin riders, acc. 1989.281.69, c. 520–510 BCE — CC0 — Caption "dolphin riders", **not Arion**.
+22. Met 425871, Collaert print, Arion on a dolphin — CC0 (Renaissance image).
+23. File:Pazyryk carpet (10169022503).jpg — Hermitage — CC BY 2.0 — **Russia (Hermitage): flag**; context for the Pazyryk finds.
+24. File:Scythian gold comb with the image of a battle scene, from the Solokha kurgan, 430-390 BC (47362587962).jpg — Hermitage — tagged PD — **flag**; shows Scythian warriors, quivers and dress.
+25. File:Replica of Scythian Comb from Solokha curgan - Zaporizhzhia Museum.jpg — CC BY-SA 2.0.
+26. Cleveland 1985.77, Stag Plaque, Scythian gold, 400–300 BCE — CC0.
+27. File:Behistun inscription reliefs.jpg (exact title to confirm; PD tag) — **Iran: flag.**
+28. File:Darius (Behistun relief).jpg — CC0 (Leen van Dorp) — **Iran: flag.**
+29. File:Behistun relief Intaphrenes.jpg — CC BY-SA 2.0 — **Iran: flag.** Ideal for the "names match" box.
+
+Wanted but not found: a CC photo of a hippo's foot (to show four toes); a photo of the Athos canal line; Saqqara embalming vessels (*Nature* 2023 figures are under the article's licence: **UNVERIFIED** whether CC BY).
+
+---
+
+## 8. CONNECTIONS
+
+**"You have met him already."** These Herodotus quotations and details are already printed in spreads. A strip could show 6–8 of them with page references:
+- Helen in Egypt and his Troy date (p1-c04-s1);
+- Phoenicians "who came with Cadmus" (alphabet, p2-c06-s2, 5.58);
+- one-eyed men disbelieved (p2-c10-s3, 3.116);
+- Croesus' oracle and the "wood-built wall" (p2-c12-s2, 1.53, 7.141);
+- "blood and speech" (p3-c13-s1; 8.144, a locus from memory, so check it);
+- Thera and the founding of Cyrene (p3-c14-s1);
+- the Alalia "Cadmean victory", Colaeus, the "men of bronze", and "Herodotus versus the spade" (p3-c14-s2);
+- Hippoclides, Phye, the Eupalinos tunnel and Polycrates' ring (p3-c15-s2);
+- the Spartan helots at Plataea (p3-c16-s1);
+- Gorgo (p3-c16-s3, 5.51);
+- Alexander I at Olympia (p3-c17-s2);
+- Sappho's brother Charaxus and Simonides' epitaph (p3-c18-s1);
+- Cleobis and Biton (p3-c18-s2);
+- Thales' eclipse and Miletus "the ornament of Ionia" (p3-c19-s1).
+- **Caution:** Ch. 17 and Ch. 19 printed Herodotus in **Macaulay's** wording ("beaten with rods", "the ornament of Ionia"). Fine to show as is.
+
+**EPIC / Odyssey box (Part II consistency).**
+- Herodotus quotes the *Odyssey* (4.227–230: Helen's Egyptian drugs from Polydamna, wife of Thon) to prove Homer knew Helen went to Egypt (2.116).
+- He dates Homer "not more than four hundred years before my own" (2.53).
+- The book prints Homer's poems as taking shape "between about 800 and 600 BCE" (p2-c08-s3). So the box should read: "Herodotus guessed about 850 BCE; scholars today say 800–600."
+- **EPIC: The Musical:** I found no real link to Herodotus. It retells the Odyssey; the Helen-in-Egypt version is not part of its story as far as I could check (**UNVERIFIED**; I did not open EPIC material). Do not invent a link, and never quote lyrics.
+
+**Chapter links.**
+- Ch. 10 (Amazons).
+- Ch. 14 (Halicarnassus, Naucratis).
+- Ch. 19 (Hecataeus' predecessors Anaximander and Thales; the word *historiē*).
+- Ch. 20 (Bisitun, couriers, 3.38, the Constitutional Debate).
+- Ch. 21 (Hecataeus at 5.36; Marathon 192).
+- Ch. 22 (Athos canal, 7.186, Kolonos).
+- Ch. 23 (rival versions 8.94; Artemisia of Halicarnassus, whom Herodotus may favour as a fellow citizen; the Serpent Column).
+- Ch. 33 (Thucydides).
+
+---
+
+## 9. SENSITIVE TOPICS (for a 15-year-old)
+
+- **Scythian scalps, skin and skull cups (4.64–65)** and **human-skin quivers (Brandt 2023):** state plainly without gore. Suggested: "Herodotus claimed Scythian warriors covered their quivers with skin taken from enemies. In 2023 scientists testing ancient leather found that two samples were human." Avoid "flayed", "nails and all" and close-up descriptions.
+- **Strangled attendants at royal funerals (4.71–72):** "servants and horses were killed and buried with the king." No method details.
+- **Callatian funeral cannibalism (3.38):** "a people who honoured their dead fathers by eating them." Keep the point (respect for different customs) central.
+- **Embalming:** the brain hook is a classic and can be printed. **Avoid 2.89** entirely.
+- **Acharnians 524–529:** prostitutes. Use "dancing-girls" or "women from a famous household". Do not name Aspasia's "harlots".
+- **3.109** (the winged snakes' mating and the female killing the male) and other sexual material in Books 1–4 (e.g. 1.199): avoid.
+- **"Barbarians":** explain that it means "non-Greek speakers".
+- **The cannabis smoke:** factual and neutral; no drug humour.
+
+---
+
+## 10. OPEN QUESTIONS / UNVERIFIED
+
+1. Lyxes as a Carian name; the "partly Carian family" (claim 1.3).
+2. The ages-at-40 (*akmē*) basis of the 484 birth date (1.2).
+3. Who first called Herodotus "Father of Lies" (4.2).
+4. The modern explanation of the Nile flood (Ethiopian monsoon rains): add a hydrology source (3.10).
+5. A scholarly view on whether Necos' voyage happened (4.15).
+6. Scholarship on the Constitutional Debate's authenticity (3.13).
+7. Plutarch's Boeotian motive (3.17).
+8. Muse names per book from a printed edition; date of the book division (2.5).
+9. Comparison word count: Iliad + Odyssey (2.4); "longest prose work" claim.
+10. Valla's translation date c. 1452–57; Aldine *editio princeps* 1502 (7.4).
+11. Total number of Herodotus papyri (7.3; papyri.info blocked).
+12. The "4th-century original" of the busts (7.5).
+13. Tenos on the surviving Serpent Column coils (5.4).
+14. Human attendant burials in Ukrainian royal kurgans: add a scholarly source (4.12).
+15. The *Science* (Nov 2026) Tunnug-1 cannabis paper: open it (4.11).
+16. Wade & Nelson 2013 HOMO paper itself (4.9).
+17. Hdt. 2.124: did he claim to measure the pyramid himself? (3.11).
+18. Hippo-hide whips and shields (4.4); the *benu* behind the phoenix and the later "ashes" phoenix (4.5).
+19. Explanations of the winged serpents (4.6).
+20. Keyes' death date (Cicero translation licence outside the USA).
+21. Aristotle *Rhet.* 1409a: check against a printed Rhys Roberts scan (Oxford 1924).
+22. The New York post office inscription (4.17).
+23. Ch. 20's request: "no trace of" Darius' horse relief (3.88) is known. I could not confirm this. **UNVERIFIED**; do not print.
+24. Dating of *De legibus* (4.1).
+25. Was IACP explicit that Halicarnassus was founded from Troizen? (2.6)
+26. Livius gives Hecataeus' birth both as 560–550 and as 550–490 (range of life): choose "born about 550".
+27. The scholarly debate over whether Herodotus visited Babylon beyond Lendering (Rollinger 1993 cited on Livius herodotus-7; not opened).
+
+**Printed editions not seen as scans:** Plutarch (Goodwin 1898, via Gutenberg); Thucydides (Crawley, via Gutenberg); Aristotle *Rhetoric* (MIT); *Acharnians* (anonymous Gutenberg: paraphrase only); Barham's Cicero (ToposText transcription); Keyes was read in a later reprint scan, not the 1928 first edition.
+
+---
+
+## 11. BIBLIOGRAPHY (all opened this session)
+
+**Ancient texts and PD translations**
+- Herodotus, tr. A. D. Godley, Loeb, 4 vols., 1920–25: archive.org `in.ernet.dli.2015.30896`, `herodotus01hero`, `herodotuswitheng02herouoft`, `herodotuswitheng03herouoft`, `herodotuswitheng04herouoft`.
+- Herodotus, Greek: Perseus canonical-greekLit tlg0016.tlg001.perseus-grc2 (GitHub).
+- Cicero, *De legibus*: The Latin Library, https://www.thelatinlibrary.com/cicero/leg1.shtml ; C. W. Keyes, Loeb 1928 (reprint scan) archive.org `cicero-in-28-volumes.-vol.-16-loeb-213`; Barham 1841, https://topostext.org/work/752.
+- Aulus Gellius, tr. J. C. Rolfe, Loeb III (1927), archive.org `atticnightsofaul0003unse`.
+- Lucian, tr. H. W. and F. G. Fowler (1905), vol. II, archive.org `worksoflucianofs02luciuoft`.
+- Plutarch, *De malignitate Herodoti*, Goodwin ed. (1898), Gutenberg #79588; Greek, Perseus tlg0007.tlg123.perseus-grc2.
+- Thucydides, tr. R. Crawley (1874), Gutenberg #7142.
+- Aristotle, *Rhetoric*, tr. W. Rhys Roberts, http://classics.mit.edu/Aristotle/rhetoric.3.iii.html
+- Aristophanes, *Acharnians*, Gutenberg #3012 (anonymous).
+- Aeschylus, *Persians*, tr. H. W. Smyth, Loeb 1922, archive.org `aeschyluswithan00smytgoog`.
+- Suda eta 536, pi 248: Suda On Line, https://www.cs.uky.edu/~raphael/sol/
+- L. W. King and R. C. Thompson, *The Sculptures and Inscription of Darius the Great on the Rock of Behistûn* (London 1907), archive.org `sculpturesinscri00brituoft`.
+- A. S. Hunt, *The Oxyrhynchus Papyri* XVII (1927), no. 2099, archive.org `p.-oxy.-16` (P. Oxy. 17 text PDF).
+
+**Modern scholarship and reference**
+1. M. H. Hansen and T. H. Nielsen (eds.), *An Inventory of Archaic and Classical Poleis* (Oxford 2004), nos. 74 (Thourioi) and 886 (Halikarnassos).
+2. W. K. Pritchett, *The Liar School of Herodotos* (1993), reviewed in BMCR 1994.04.10, https://bmcr.brynmawr.edu/1994/1994.04.10/ (with D. Fehling, *Herodotus and his 'Sources'*, 1989).
+3. M. C. Mash, "Humour, Ethnography, and Embassy: Herodotus, Histories 3.17–25 and Aristophanes, Acharnians 61–133", *Histos* Suppl. 6 (2017) 67–97, https://histos.org/index.php/histos/article/download/102/96/105
+4. N. Kanavou, "Political Myth in Aristophanes: Another Form of Comic Satire?", *GRBS* 51 (2011) 382–400, n. 13 (citing C. W. Fornara, JHS 91 (1971) 25–34), https://grbs.library.duke.edu/index.php/grbs/article/download/12931/6353/16677
+5. L. Ø. Brandt et al., "Human and animal skin identified by palaeoproteomics in Scythian leather objects from Ukraine", *PLOS ONE* 18(12): e0294129 (2023).
+6. M. Ren et al., "The origins of cannabis smoking: Chemical residue evidence from the first millennium BCE in the Pamirs", *Science Advances* 5: eaaw1391 (2019).
+7. L. Rageot et al., "Biomolecular analyses enable new insights into ancient Egyptian embalming", *Nature* 614 (2023) 287–293.
+8. R. E. Jones et al., Athos canal survey, *Archaeological Prospection* 7(3) (2000) 147–170, https://eprints.gla.ac.uk/92260
+9. B. S. J. Isserlin et al., Athos canal (2008), https://eprints.whiterose.ac.uk/5387
+10. R. Koldewey, *The Excavations at Babylon*, tr. A. S. Johns (London 1914), Gutenberg #71398.
+11. W. W. Skeat, *An Etymological Dictionary of the English Language* (1888), archive.org `etymologicaldict00skeauoft`.
+12. BMCR 2015.12.05, review of A. Mayor, *The Amazons* (2014), with the author's reply.
+13. Pinakes (IRHT), diktyon 16568 (Florence, BML Plut. 70.03).
+14. Glasgow Incunabula Project, H10 (Herodotus, Latin, Venice 1474).
+15. J. Lendering, Livius.org: Herodotus pages 2 (Life), 3 (Originality), 5 (Sources), 6 (Topographer), 7 (Moralist); Hecataeus of Miletus; Persepolis Fortification Tablets; Troezen Decree. https://www.livius.org/articles/person/herodotus/
+16. Delphi archaeological site (Ministry of Culture), "The tripod of Plataea", https://delphi.culture.gr/the-tripod-of-plataea/
+
+**Journalism and other (low–medium)**
+- *Archaeology* (AIA), July/Aug 2013 (Wade & Nelson, embalming); 21 Dec 2019 (Devitsa V).
+- M. Simons, *New York Times*, 25 Nov 1996, via http://marmotburrow.ucla.edu/goldants.html
+- Meduza, 30 Nov 2026 (Tunnug-1).
+- Protothema (English), 2 Nov 2026 (Phocian Wall; Marinatos).
+- visitgreece.gr (Marathon tumulus).
+- African Wildlife Foundation, hippopotamus page.
+- The Metropolitan Museum of Art collection pages (245829, 552443, 566488, 255946, 425871); Cleveland Museum of Art 1985.77.
+- Pleiades place pages (IDs in section 3).
+- Commons file pages (titles in section 7), checked with `node tools/img.mjs info`.
+
+**Blocked or unavailable this session:** Encyclopaedia Iranica (403); papyri.info/DCLP (bot check); CHS Harvard; Smithsonian (verification page); Morgan Library.
