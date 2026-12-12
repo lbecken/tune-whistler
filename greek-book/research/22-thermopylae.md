@@ -257,7 +257,7 @@ Pausanias' list (10.20.2) repeats the same figures and estimates the Locrians at
 
 ### 2C. The three days
 
-2.25 **The scout: Xerxes sent "a mounted watcher"; he could not see the men inside the wall but saw the Lacedaemonians outside: "There he saw some of the men at exercise, and others combing their hair." He counted them and rode back "unmolested, none pursuing nor at all regarding him".** — Hdt. 7.208, Godley III p. 525 — high (the hair-combing line already verified in Ch. 16, claim 109; Ch. 16 printed it? It is NOT in the printed Ch. 16 spreads: grep found no "combing") — Note: Demaratus explains: "it is their custom to dress their hair whensoever they are about to put their lives in jeopardy" (7.209, p. 527).
+2.25 **The scout: Xerxes sent "a mounted watcher"; he could not see the men inside the wall but saw the Lacedaemonians outside: "There he saw some of the men at exercise, and others combing their hair." He counted them and rode back "unmolested, none pursuing nor at all regarding him".** — Hdt. 7.208, Godley III p. 525 — high (wording also verified in the Ch. 16 dossier; not printed in any Ch. 16 spread) — Note: Demaratus explains: "it is their custom to dress their hair whensoever they are about to put their lives in jeopardy" (7.209, p. 527).
 
 2.26 **Xerxes waited four days, expecting flight, and attacked on the fifth.** — Hdt. 7.210, Godley III p. 527 ("For the space of four days the king waited") — high.
 
@@ -542,7 +542,7 @@ From the table in 2.15, with the Locrians shown as a hatched bar "number unknown
 13. The diver Scyllias supposedly swam 80 stades underwater; Herodotus thought he took a boat (8.8).
 14. Themistocles carved messages on rocks for the Ionians (8.22).
 15. Xerxes hid 19,000 of his dead in trenches before inviting his sailors to see the battlefield (8.24).
-16. Persian deserters were amazed the Greeks competed at Olympia for an olive wreath (8.26; printed? Ch. 17 dossier claim 2.10 verified with Macaulay's wording).
+16. Persian deserters were amazed the Greeks competed at Olympia for an olive wreath (8.26; the Ch. 17 dossier verified this in Macaulay's wording).
 17. Aristodemus, shunned as "the coward", died fighting at Plataea and was still refused honours (7.231; 9.71).
 18. Corcyra's 60 ships waited off the Peloponnese to see who would win (7.168).
 19. Gelon told the Greeks their year "has lost its spring" (7.162).
@@ -603,7 +603,7 @@ Already used in the book (from `node tools/img.mjs list`): the marble "Leonidas"
 | 21 | Thermopylae view (panoramio) | `File:Thermopylae, Greece - panoramio (1).jpg` (3712×2088) | | CC BY-SA 3.0, tamara semina | |
 | 22 | Hellespont | none suitable found (NASA file is cropped to Lesbos) | — | — | writer to search NASA "Dardanelles" |
 
-Searched but **not found** this session: the Persian helmet from Olympia inscribed by the Athenians (search interrupted by rate limits: results pending in scratch file `cs3.out`); the Thespian monument (1997); a public-domain Grundy (1901) map.
+Searched but **not found** on Commons this session: the Persian helmet from Olympia inscribed by the Athenians (no hits); the Thespian monument (1997) (no hits); a public-domain Grundy (1901) map. Found for Ch. 23 (pointer only, licence from the search listing, details not opened): `File:Serpent Column (8394621182).jpg` (4288×2848, CC BY 2.0, Jorge Láscar).
 
 ---
 
@@ -660,7 +660,7 @@ Searched but **not found** this session: the Persian helmet from Olympia inscrib
 13. Pausanias 3.14.1 "forty years": which Pausanias; Macan's "four" emendation (via West).
 14. Serpent Column count (31): Ch. 23 to verify.
 15. Plutarch, *On the Malice of Herodotus*, on the Thebans: not opened.
-16. Commons search for the Olympia "Persian helmet" and the Thespian monument: incomplete (rate-limited).
+16. Commons search for the Olympia "Persian helmet" and the Thespian monument returned nothing; a museum source is needed.
 17. Hdt. 7.97 "3,000" small craft: read only via 7.185 and Godley's note.
 
 ---
