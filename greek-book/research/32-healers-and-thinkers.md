@@ -334,7 +334,7 @@ Ch19 has printed: Thales, Anaximander (drum-shaped earth with a flat top), Anaxi
 | Epidauros temple | 13.21 × 24.30 m, 6 × 11 cols, 380–375 | argolisculture 2016 | medium | |
 | Tholos | 26 outer + 14 inner columns, 365–335 | same | medium | 40 columns total |
 | Abaton | ~74 m; 17 → 31 Ionic columns | same | medium | |
-| Katagogion | 76 × 76 m; 160 rooms | same | medium | 4 × 40 = 160 if four equal courts (plan not checked; do not print the 4×40 breakdown) |
+| Katagogion | 76 × 76 m; 160 rooms | same | medium | room count as given by the guide |
 | Kos Asklepieion | altar mid-4th c.; temples 3rd and 2nd c. | TAP leaflet | high | 3.5 km NW of town |
 | Anaxagoras | born Ol. 70, died Ol. 88.1, aged 72 | DL 2.7 | medium | 500 − 72 = 428 ✓ |
 | Meteorite | Ol. 78.2 = 467/6 | Pliny 2.149 | medium | SEP 466 |
