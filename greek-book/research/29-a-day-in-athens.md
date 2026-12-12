@@ -2,12 +2,12 @@
 
 Researcher: first-pass deep research, 12 Dec 2026. Brief (Part V): one imagined ordinary day, dawn to night, with composite people; every detail sourced and labeled by place and date.
 
-**How this was checked.** Every source cited below was opened in this session (URL plus locus given). Search snippets and memory were not used as sources. Anything not checked is marked **UNVERIFIED**. Wikipedia was not used.
+**How this was checked.** Every source cited was opened in this session; snippets, memory and Wikipedia were not used. Anything not checked is marked **UNVERIFIED**.
 
 **Evidence labels.** [ATH-5] Athens c. 450–400 BCE; [ATH-early] Athens before 450; [ATH-4] Athens after 400 (including the *Athenian Constitution*, 330s–320s); [ELSEWHERE] not Athens, chiefly Olynthus (laid out after 432, sacked 348); [LIT] a literary picture (Plato, Xenophon, comedy), not statistics.
 
 **Quotation editions.** All are public domain, and each was read in a scan or transcription of the printed edition:
-- **Plato:** B. Jowett, *The Dialogues of Plato*, 3rd ed., Oxford 1892. Vol. I = archive.org `b24750189_0001`, vol. III = `b24750189_0003`, vol. IV = `b24750189_0004`. Jowett died 1893. Page numbers come from the OCR page heads. Where the OCR head was unclear, the page is marked "c.".
+- **Plato:** B. Jowett, *The Dialogues of Plato*, 3rd ed., Oxford 1892. Vol. I = archive.org `b24750189_0001`, vol. III = `b24750189_0003`, vol. IV = `b24750189_0004`. Jowett died 1893. Pages from OCR page heads; unclear ones marked "c.".
 - **Xenophon:** H. G. Dakyns, *The Works of Xenophon*, vol. III part 1, Macmillan 1897 (*Memorabilia*, *Oeconomicus*). archive.org `worksxenophonvo00dakygoog`. Dakyns died 1911.
 - **Herodotus:** A. D. Godley, Loeb vol. III, first printed 1922. archive.org `herodotuswitheng03herouoft`. Godley died 1925. Published before 1929, so PD in the USA.
 - **Thucydides:** Richard Crawley, 1874. Wording checked in Project Gutenberg #7142 and in an Everyman printing (Crawley revised by R. Feetham, 1903; scan archive.org `in.ernet.dli.2015.36976`). The two agree for every passage quoted. Crawley died 1893.
@@ -41,7 +41,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 1.4 **House C (Industrial District, SW of the Agora).** Ten ground-floor rooms; a small court on the south, with the main room facing it from the north; entered by a passage. A west room with its own street door, well and cistern was "probably" let as a shop. A small east room with a drain was probably a bathroom; loomweights in another suggest the women's workroom. No stairs found, but an upper storey is "probable" (wall socles about 0.45 m thick). — Agora XIV pp. 174–176 — high for the plan; medium for room uses — [ATH-5]
 
-1.5 **House D, next door, was a workshop-home.** Its court had a one-column shed, a hearth, scraps of iron and bronze, and marble chips. A lead curse tablet against bronze founders was found. Houses E–L belonged to marble workers and figurine makers, and one (L) had a balcony. — Agora XIV pp. 174–177 — high — [ATH-5]. Good for "home and work were the same place".
+1.5 **House D, next door, was a workshop-home.** Its court had a one-column shed, a hearth, scraps of iron and bronze, and marble chips. A lead curse tablet against bronze founders was found. Houses E–L belonged to marble workers and figurine makers, and one (L) had a balcony. — Agora XIV pp. 174–177 — high — [ATH-5].
 
 1.6 **The House of Simon.** At the acute angle of two streets SW of the Agora, beside a horos found in place. Courtyard about 5.40 × 5.30 m; a posthole suggests an open workshop shed on the north; floors of yellowish clay, renewed again and again. Finds: hobnails and bone eyelets (IL 1861); outside, with pottery of the third quarter of the 5th century, a cup foot inscribed "Simon's" (P 22998, diam. 0.073 m). The excavators: "This ramshackle establishment was probably typical of many at Athens." — Agora XIV p. 174 — high — [ATH-5]
 
@@ -83,7 +83,7 @@ Sum check: 5 × 17 = 85 m against a block length of 86.6 m; 2 × 17 = 34 m again
 
 1.23 **The "standard" ration: 1 choinix of wheat a day (0.839 kg),** a generous distribution allowance, not a minimum. — Foxhall & Forbes p. 73 — high. S. O'Connor, *Chiron* 43 (2013), pp. 327–356 (https://publications.dainst.org/journals/chiron/article/download/483/5091) corrects their barley figure: use wheat.
 
-1.24 **Barley meal, wine and meat as a ration.** The Spartans on Sphacteria were allowed "two quarts of barley meal, one pint of wine, and a piece of meat for each man, and half the same quantity for a servant." — Thucydides 4.16, Crawley — high — [ELSEWHERE] (a Spartan ration agreed at Pylos, 425). Useful as a real ration list.
+1.24 **Barley meal, wine and meat as a ration.** The Spartans on Sphacteria were allowed "two quarts of barley meal, one pint of wine, and a piece of meat for each man, and half the same quantity for a servant." — Thucydides 4.16, Crawley — high — [ELSEWHERE] (Spartan ration at Pylos, 425).
 
 1.25 **Bread and "relish" (opson).** In Plato's simple city, people eat "barley-meal and flour of wheat… noble cakes and loaves". The relish is "salt, and olives, and cheese… roots and herbs", with a dessert of "figs, and peas, and beans… myrtle-berries and acorns". Glaucon calls it "a city of pigs". — Plato *Republic* 372a–d, Jowett 1892 vol. III, pp. 53–54 — high for the wording — [LIT]. An imagined city, but it shows what counted as plain food. Dakyns renders opson "dainty" at *Mem.* 3.14.
 
@@ -108,7 +108,7 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 ### 1C. Wine
 
-1.32 **Wine was mixed with water.** Athenaeus quotes Hesiod: "To pour three parts of water in the cup, / And let the fourth part be the vinous juice." — Athenaeus 10.426c, Yonge vol. II, p. 672 — high — [early Greek, quoted]. Hesiod is c. 700 BCE: label the ratio as advice, not an Athenian rule.
+1.32 **Wine was mixed with water.** Athenaeus quotes Hesiod: "To pour three parts of water in the cup, / And let the fourth part be the vinous juice." — Athenaeus 10.426c, Yonge vol. II, p. 672 — high — [early Greek, quoted]. Hesiod (c. 700 BCE) gives advice, not an Athenian rule.
 
 1.33 **Other mixing ratios.** Alcaeus' "one and two" is explained as one cup of wine to two of water. — Athenaeus 10.430d, Yonge vol. II, p. 680 — high — [LIT, Lesbos]
 
@@ -130,7 +130,7 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 1.41 **Spinning and weaving at home.** Loomweights in House C (1.4) and 98 at Olynthus (1.16). Images: the wool-working knee guard (onos) Met 10.210.13; spindle whorl Met 27.25. — high — [ATH-5] and [ELSEWHERE]
 
-1.42 **Sandals and hobnails.** Hobnails and bone eyelets were found in Simon's shop (1.6). A vase in the shape of a sandaled foot (Met 21.88.31) shows the strap pattern. — Agora XIV p. 174; Met API record — high — [ATH-5]
+1.42 **Sandals.** Hobnails and eyelets in Simon's shop (1.6); a sandaled-foot vase, Met 21.88.31, shows the straps. — high — [ATH-5]
 
 ### 1E. Water, light and bedtime
 
@@ -138,7 +138,7 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 1.44 **Thucydides on the Nine Spouts.** The fountain "Enneacrounos, or Nine Pipes… Callirhoe, or Fairwater" was used "before marriage and for other sacred purposes". — Thucydides 2.15, Crawley — high — [ATH-5]. Thucydides seems to place it away from the Agora, hence the dispute. Do not write "the Enneakrounos in the Agora".
 
-1.45 **Fetching water was women's and slaves' work in the pictures.** Hydria Met 06.1021.77 (510–500) shows women at a fountain. — Met API record — high for the image — [ATH-early]
+1.45 **Women at the fountain:** hydria Met 06.1021.77 (510–500). — Met API record — high — [ATH-early]
 
 1.46 **A clay lamp gave about a candle's light for about four hours.** A Type 16B Athenian lamp gave "About the same intensity as a modern candle" and held oil for "approximately four hours". Type 16B is dated from the last quarter of the 6th century to c. 480. — R. H. Howland, *Greek Lamps and Their Survivals* (Agora IV, 1958), p. 37 n. 4: https://www.ascsa.edu.gr/pdf/uploads/oa_ebooks/oa_agora/Agora_IV.pdf — high (a modern test) — [ATH-early type], typical of open clay lamps.
 
@@ -288,9 +288,6 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 | N18 | 6–8 dr | Pair of shoes | Pritchett 1956 | high | ATH-4 |
 | N19 | ~7⅓ dr | Exomis, Eleusis 327/6 | Pritchett 1956 | high | ATH-4 |
 | N24 | ~17 × 17 m | Olynthus house plot | Robinson 1932 p. 120 | high | ELSEWHERE |
-| N27 | ~10 m average (2 to 30+ m) | Well depth | Agora XIV p. 197 | high | ATH |
-| N28 | ~4 hours | Lamp oil, like a candle | Agora IV p. 37 n. 4 | high | ATH-early type |
-| N29 | 7 | Diners per standard dining room | Agora XIV p. 77 | high | ATH-5 (public) |
 | N30 | 3 : 1 | Water to wine (Hesiod) | Athenaeus 10.426c | high | early |
 | N31 | 2 : 1 | Water to wine ("one and two") | Athenaeus 10.430d | high | LIT |
 
@@ -307,7 +304,6 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 **The Greek, where a figure matters.**
 - Herodotus 6.84: Godley's "strong wine" stands for unmixed wine (*akratos*). Print "unmixed".
-- "Choinix" and "medimnos" are the Greek unit names in Agora X. "Kotyle" is literally "cup".
 - Opson: Dakyns renders it "dainty"; it means relish, especially fish (1.25, 1.28).
 
 ---
@@ -318,7 +314,7 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 **Follows:** Agora House C, Industrial District, SW of the Agora (Agora XIV pp. 174–176), [ATH-5]. Put a small inset of an Olynthus plot (17 × 17 m, Robinson 1932) labeled "Olynthus, northern Greece, about 400 BCE: a planned town, for comparison".
 
-**Overall:** irregular four-sided plot. House C's overall dimensions were not given in the pages read. Draw it about the size of a good Olynthus house: Agora XIV p. 180 says House C is "comparable in size to good Olynthos houses" (roughly 17 × 17 m). Mark the scale "approx." **The exact outline must be traced from Agora XIV's plan of Houses C and D before drawing. UNVERIFIED.**
+**Overall:** an irregular plot "comparable in size to good Olynthos houses" (Agora XIV p. 180), so roughly 17 × 17 m; mark the scale "approx." **Trace the outline from Agora XIV's plan of Houses C and D before drawing (UNVERIFIED).**
 
 **Elements:**
 
@@ -342,19 +338,11 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 | Herm at the door | ATTESTED in Athens generally (Chapter 12) | Ch. 12 |
 | Courtyard altar of Zeus Herkeios | ATTESTED in text (Ath. Pol. 55.3); the location in the court is RECONSTRUCTED | Kenyon |
 
-**Must NOT be shown:**
-- Chimneys or flues.
-- Glass windows (no source for window glass; keep openings small with wooden shutters, marked reconstructed).
-- Marble walls or columns.
-- An Olynthian pastas or a full colonnaded court in the Athenian house. House C had "no pastas or colonnade", XIV p. 180.
-- A regular square plan.
-- Separate labeled "women's quarters" with a door unless the label reads "upper floor or back rooms? (Xenophon)". The dig cannot locate one.
-- Mosaic floors (late 5th–4th century, and found in richer houses or at Olynthus).
-- Bathrooms with running water.
+**Must NOT be shown:** chimneys or flues; glass windows (keep openings small, shuttered, marked reconstructed); marble; an Olynthian pastas or colonnaded court (House C had "no pastas or colonnade", XIV p. 180); a regular square plan; a labeled "women's quarters" behind a door (at most "upper floor or back rooms? (Xenophon)"); mosaic floors; running water.
 
 ### D2. CENTERPIECE 2: the Agora c. 400 BCE
 
-**Base:** trace from the ASCSA's published state plans (Agora XIV plates; ASCSA Agora excavation plans) for "end of 5th century". **The positions below are relative, from Agora XIV's text. They were not measured by me. Check every footprint against the plan before print.**
+**Base:** trace from the ASCSA's published plans (Agora XIV plates) for the end of the 5th century. **Positions below are relative, from Agora XIV's text, not measured: check every footprint against the plan.**
 
 | Building | Position | Date | Dimensions | Status |
 |---|---|---|---|---|
@@ -376,14 +364,7 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 | House of Simon and Industrial District houses | just outside the SW boundary | 5th c. | court 5.40 × 5.30 m | ATTESTED |
 | Shops (perfumers, barbers, cobblers) | around the edges | 5th–4th c. | — | ATTESTED in texts; positions RECONSTRUCTED |
 
-**Must NOT be shown:**
-- The Stoa of Attalos (2nd century BCE).
-- The Middle Stoa and South Stoa II (Hellenistic).
-- The Metroon's Hellenistic façade ("not quite 39 m", 14 Ionic columns, XIV p. 37).
-- The Odeion of Agrippa and the Temple of Ares (Roman).
-- Paved streets everywhere.
-- Marble pavements in the square.
-- The "Heliaia" label without a question mark.
+**Must NOT be shown:** the Stoa of Attalos (2nd c. BCE); the Middle Stoa and South Stoa II (Hellenistic); the Metroon's Hellenistic façade (XIV p. 37); the Odeion of Agrippa and the Temple of Ares (Roman); paved streets or marble paving; "Heliaia" without a question mark.
 
 **Captions:** "Plan after the American School of Classical Studies' excavation plans. Some building names are educated guesses."
 
@@ -432,17 +413,13 @@ Show the slave bar with a neutral label ("price of an enslaved person at a state
 
 ## STRIKING DETAILS (sourced)
 
-- The excavators call Simon's shop a "ramshackle establishment… probably typical of many at Athens" (Agora XIV p. 174). Its rubbish pit held ostraka of Aristides and Themistocles.
-- One cup foot with "Simon's" scratched on it is the best evidence for a shoemaker Socrates is said to have visited (P 22998, diam. 7.3 cm).
+- Simon's "ramshackle establishment" (Agora XIV p. 174) sat over a pit full of ostraka of Aristides and Themistocles.
+- A cup foot scratched "Simon's" is the evidence for Socrates' shoemaker (P 22998).
 - A Carian goldsmith sold for 360 dr in 414; a Carian boy for 72 (IG I³ 421, AIO).
-- The median house sold at the 414 state auction cost 410 dr, about a year and a half of a builder's wages (Pritchett p. 275).
-- A clay lamp burned about four hours with the light of a candle (Agora IV p. 37 n. 4).
-- Wells ran up to 30 m deep (Agora XIV p. 197).
-- In a curse tablet from House D, someone cursed the bronze founders (Agora XIV p. 175).
-- The official dining rooms of South Stoa I were built for seven men reclining on their left sides (Agora XIV p. 77).
-- The Spartan habit of drinking unmixed wine was nicknamed "a Cleomenes" (Herodotus 6.84).
-- Boys walked to the music teacher in the snow "though the snow peppered down" (*Clouds* 965).
-- The old rich men gave up linen and gold cicada hair clips "only lately" (Thucydides 1.6).
+- The median state-auction house of 414 cost 410 dr, about 1.4 years of a builder's pay (Pritchett p. 275).
+- A clay lamp gave a candle's light for about four hours (Agora IV p. 37 n. 4).
+- Someone in House D cursed the bronze founders on a lead tablet (Agora XIV p. 175).
+- Spartans called a neat drink "a Cleomenes" (Herodotus 6.84).
 - City rules capped a flute-girl's fee at two drachmas (Ath. Pol. 50.2, 4th century).
 
 ---
@@ -469,17 +446,9 @@ The full wording of each is given in the claim cited; quote from there.
 
 Legend: (a) museum record opened (official API or site); (b) Commons page only; (c) could not open. Licence as shown on the record.
 
-**Already used in the book (avoid):**
-- Met 14.105.2 (strigil, Ch. 17).
-- Met 21.88.17 and 07.286.40 (white-ground lekythoi, Ch. 11).
-- AIC 1923.1130 (owl tetradrachm, Ch. 14).
-- Agora I 7039 (horos, Ch. 13).
-- Penelope skyphos (Ch. 8).
-- c12-gift-hephaisteion photo (Ch. 12).
+**Already used in the book (avoid):** Met 14.105.2 (Ch. 17); Met 21.88.17 and 07.286.40 (Ch. 11); AIC 1923.1130 (Ch. 14); Agora I 7039 (Ch. 13); the Penelope skyphos (Ch. 8); the c12-gift-hephaisteion photo (Ch. 12). Check `node tools/img.mjs list` before the final choice.
 
-Check `node tools/img.mjs list` (scratch copy taken) before final choice.
-
-**All candidates below were viewed as thumbnails or contact sheets: none shows nudity beyond athletic norm, sex or violence**, except where noted.
+**All candidates were viewed (thumbnails or contact sheets): no sex or violence; no nudity except as noted.**
 
 | # | Item | Accession / Commons title | Shows | Date | Licence | Record |
 |---|---|---|---|---|---|---|
@@ -544,17 +513,12 @@ Check `node tools/img.mjs list` (scratch copy taken) before final choice.
 
 ## SENSITIVE TOPICS (suggested wording for a 15-year-old reader)
 
-- **Slave prices (2.19–2.20).** Use "enslaved people" and the facts.
-  - Suggested: "When the city sold the property of men convicted of sacrilege in 414 BCE, the lists included people. An enslaved goldsmith from Caria fetched 360 drachmas; a Carian boy, 72."
-  - Avoid making prices a game or a quiz.
-- **Exposure of infants (3.12).**
-  - Suggested: "A family decided in the first days whether to raise a baby. Some unwanted babies were abandoned." Do not dwell.
-- **Flute-girls and hetairai (3.2, 3.3, 2.27).**
-  - Suggested: "Hosts sometimes hired women musicians and dancers. Some were enslaved; the city even set a maximum fee." No further detail.
-  - Choose vases without sexual scenes; the list above was checked.
-- **Pederasty:** do not raise. Avoid kylix interiors with courting scenes; the Penthesilea Painter cup AIC 1889.27 (youth before a woman) is acceptable but not needed.
-- **The brooch-pin killing (1.37):** say "a grim story", without the method in detail.
-- **The bride "not quite fifteen" (1.19):** "Girls usually married young, often in their mid-teens, to older men." Chapter 30 owns this.
+- **Slave prices (2.19–2.20).** Use "enslaved people" and the facts, never a quiz. Suggested: "When the city sold the property of men convicted of sacrilege in 414 BCE, the lists included people. An enslaved goldsmith from Caria fetched 360 drachmas; a Carian boy, 72."
+- **Exposure of infants (3.12).** Suggested: "A family decided in the first days whether to raise a baby. Some babies were abandoned." Do not dwell.
+- **Flute-girls and hetairai (3.2, 3.3, 2.27).** Suggested: "Hosts sometimes hired women musicians and dancers; the city even set a maximum fee." No further detail. Use only vases without sexual scenes (the list above was checked).
+- **Pederasty:** do not raise; avoid cup interiors with courting scenes.
+- **The brooch-pin killing (1.37):** "a grim story", without the method.
+- **The bride "not quite fifteen" (1.19):** state Xenophon's figure plainly; Chapter 30 owns marriage.
 
 ---
 
@@ -581,7 +545,6 @@ Check `node tools/img.mjs list` (scratch copy taken) before final choice.
 - Boegehold, A. L. *The Lawcourts at Athens* (Agora XXVIII). 1995. pp. 22, 29. https://www.ascsa.edu.gr/pdf/uploads/oa_ebooks/oa_agora/Agora_XXVIII.pdf
 - Lang, M., & Crosby, M. *Weights, Measures and Tokens* (Agora X). 1964. pp. 1, 6, 44–47. https://www.ascsa.edu.gr/pdf/uploads/oa_ebooks/oa_agora/Agora_X.pdf
 - Howland, R. H. *Greek Lamps and Their Survivals* (Agora IV). 1958. p. 37. https://www.ascsa.edu.gr/pdf/uploads/oa_ebooks/oa_agora/Agora_IV.pdf
-- Wycherley, R. E. *Literary and Epigraphical Testimonia* (Agora III). 1957. Consulted for testimonia. https://www.ascsa.edu.gr/pdf/uploads/oa_ebooks/oa_agora/Agora_III.pdf
 - Pritchett, W. K. "The Attic Stelai, Part I." *Hesperia* 22 (1953). pp. 225–226. https://www.ascsa.edu.gr/uploads/media/hesperia/146961.pdf
 - Pritchett, W. K. "The Attic Stelai, Part II." *Hesperia* 25 (1956). pp. 196–207, 275–278. https://www.ascsa.edu.gr/uploads/media/hesperia/147037.pdf
 - Foxhall, L., & Forbes, H. A. "Sitometreia." *Chiron* 12 (1982). pp. 41–90 (pp. 72–74 used). https://publications.dainst.org/journals/chiron/article/download/1295/5644
@@ -594,15 +557,7 @@ Check `node tools/img.mjs list` (scratch copy taken) before final choice.
 - IG I³ 476 (Erechtheion accounts), AIO, trans. S. D. Lambert & R. Osborne. https://www.atticinscriptions.com/inscription/IGI3/476
 - IG I³ 421 (Attic Stelai), AIO, trans. S. D. Lambert & R. Osborne. https://www.atticinscriptions.com/inscription/IGI3/421
 
-**Ancient texts (editions listed in the header)**
-- Plato: *Protagoras*, *Symposium*, *Republic*, *Theaetetus*.
-- Xenophon: *Oeconomicus*, *Memorabilia*.
-- Herodotus 5.87–88, 6.84.
-- Thucydides 1.6, 2.15, 2.34, 2.38, 4.16.
-- Ath. Pol. 27.3, 28.3, 41.3, 50–51, 55.3, 62.2.
-- Athenaeus Book 8 (fish-eaters), 10.426c–430d, 15.666b.
-- Aristophanes, *Clouds* 877–881, 961–966.
-- Plutarch, *Cimon* 13.8, *Solon* 21.
+**Ancient texts** (editions in the header): Plato, Xenophon, Herodotus, Thucydides, *Athenian Constitution*, Athenaeus, Aristophanes, Plutarch, at the loci cited.
 
 **Museum records**
 - Met Open Access API (collectionapi.metmuseum.org, v1 objects).
