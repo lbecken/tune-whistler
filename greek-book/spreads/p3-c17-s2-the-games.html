@@ -51,16 +51,16 @@
     .p3c17s2 .p3c17s2-pan figure img { flex: 1 1 auto; min-height: 0; width: 100%; object-fit: cover; }
     .p3c17s2 .p3c17s2-pan figcaption { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
     .p3c17s2 .p3c17s2-pan figcaption b { color: var(--ink); }
-    .p3c17s2 .p3c17s2-pan .tx { display: flex; flex-direction: column; gap: 1.6mm; font: 400 8pt/10.6pt var(--f-sans); }
+    .p3c17s2 .p3c17s2-pan .tx { display: flex; flex-direction: column; justify-content: center; gap: 2.4mm; font: 400 8.6pt/11.4pt var(--f-sans); }
     .p3c17s2 .p3c17s2-pan .tx p { margin: 0; }
-    .p3c17s2 .p3c17s2-five { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .9mm; counter-reset: p3c17s2f; }
+    .p3c17s2 .p3c17s2-five { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.8mm; counter-reset: p3c17s2f; }
     .p3c17s2 .p3c17s2-five li { counter-increment: p3c17s2f; position: relative; padding-left: 6mm; }
     .p3c17s2 .p3c17s2-five li::before { content: counter(p3c17s2f); position: absolute; left: 0; top: .2mm; width: 4.2mm; height: 4.2mm; border-radius: 50%;
       background: var(--accent); color: var(--paper); font: 700 7pt/4.2mm var(--f-sans); text-align: center; }
     .p3c17s2 .p3c17s2-kt { margin: 0; font: 400 8pt/10.6pt var(--f-sans); }
-    .p3c17s2 .p3c17s2-k1, .p3c17s2 .p3c17s2-k2 { flex: 1 1 0; }
+    .p3c17s2 .p3c17s2-k1 { flex: .8 1 0; } .p3c17s2 .p3c17s2-k2 { flex: 1.2 1 0; }
     .p3c17s2 .p3c17s2-k1 img { object-fit: cover; object-position: 50% 50%; background: #ececea; }
-    .p3c17s2 .p3c17s2-k2 img { object-fit: cover; object-position: 50% 30%; }
+    .p3c17s2 .p3c17s2-k2 img { object-fit: cover; object-position: 50% 45%; }
 
     .p3c17s2 .box.myth .claim { font-size: 10.5pt; line-height: 13.4pt; }
   </style>
@@ -70,9 +70,9 @@
     <div class="kicker">Chapter 17 · The Olympic Games</div>
     <h1>Oil, Dust and Olive</h1>
   </header>
-  <p class="standfirst" style="grid-column: c1 / c6e; grid-row: r4 / r4e; align-self: center">A festival of Zeus, with familiar sports and unfamiliar rules: <b>no weight classes, no time limits, no clothes, and a crown of leaves for a prize.</b></p>
+  <p class="standfirst" style="grid-column: c1 / c6e; grid-row: r3 / r4e; align-self: end">A festival of Zeus, with familiar sports and unfamiliar rules: <b>no weight classes, no time limits, no clothes, and a crown of leaves for a prize.</b></p>
 
-  <div class="text cols-2 dropcap" style="grid-column: c1 / c6e; grid-row: r5 / r8e">
+  <div class="text cols-2 dropcap" style="grid-column: c1 / c6e; grid-row: r5 / r8e; align-self: center">
     <p>Greeks dated the first Games to 776 BCE, but this traditional date was worked out about 400 BCE from a victor list that even Plutarch doubted. For the first decades, traditionally, there was one event: the stadion sprint.</p>
     <h3>Greeks only</h3>
     <p>Only free Greek men and boys could compete. Herodotus tells how Alexander I of Macedon had to prove he was Greek.</p>
@@ -97,13 +97,13 @@
       <div class="d"><div class="dn" data-d>2</div><p>Chariot and horse races. Pentathlon.</p></div>
       <div class="d key"><div class="dn" data-d>3</div><p>100 oxen for Zeus <span class="xref" data-chapter="12">Chapter 12</span>. Foot races.</p></div>
       <div class="d"><div class="dn" data-d>4</div><p>Wrestling, boxing, pankration, race in armor.</p></div>
-      <div class="d"><div class="dn" data-d>5</div><p>Crowning at the temple of Zeus.</p></div>
+      <div class="d"><div class="dn" data-d>5</div><p>Crowns at Zeus’ temple.</p></div>
     </div>
   </div>
 
   <aside class="box myth" style="grid-column: c1 / c6e; grid-row: r11 / r12e">
     <p class="claim">During the Olympic truce all wars stopped.</p>
-    <p class="truth">It protected people traveling to and from the Games; it did not stop wars. In 420 BCE Sparta was fined and banned for sending troops into Elean land during the truce.</p>
+    <p class="truth">It protected people traveling to and from the Games; it did not stop wars. In 420 BCE Sparta was fined for sending troops into Elean land during the truce, then banned for not paying.</p>
   </aside>
 
   <aside class="box epic" style="grid-column: c7 / c12e; grid-row: r11 / r12e">
@@ -121,7 +121,7 @@
         <div class="card-body">
           <h4>Foot races</h4>
           <div class="role">776 · 724 · 720 BCE</div>
-          <p>Stadion: one length, about 192 m. Diaulos: two. Long race: up to about 4.8 km.</p>
+          <p>Stadion: one length, about 192&nbsp;m. Diaulos: two. Long race: up to about 4.8&nbsp;km.</p>
           <p class="pic"><b>Prize jar,</b> c. 530 BCE · Met</p>
         </div>
       </article>
@@ -131,7 +131,7 @@
         <div class="card-body">
           <h4>Wrestling</h4>
           <div class="role">708 BCE</div>
-          <p>Three throws won. A judge or trainer holds a rod.</p>
+          <p>Three falls won. A judge or trainer holds a rod.</p>
           <p class="pic"><b>Prize jar,</b> c. 490 BCE · Munich</p>
         </div>
       </article>
@@ -212,9 +212,9 @@
 
   <div class="p3c17s2-pan" style="grid-column: c13 / c20e; grid-row: r9 / r12e">
     <h3 class="p3c17s2-lab">Pentathlon <span>· 708 BCE</span></h3>
-    <div class="in" style="grid-template-columns: 1fr 38mm">
+    <div class="in" style="grid-template-columns: 1fr 35mm">
       <figure>
-        <img data-img="c17s2-pentathlon-bm" style="--pos: 50% 50%" alt="Black-figure painting of naked athletes: a jumper swinging weights, javelin throwers and a discus thrower">
+        <img data-img="c17s2-pentathlon-bm" style="object-position: 12% 50%" alt="Black-figure painting of naked athletes: a jumper swinging weights, javelin throwers and a discus thrower">
         <figcaption><b>Jumper, javelin and discus throwers,</b> c. 530–520 BCE. British Museum.</figcaption>
       </figure>
       <div class="tx">
