@@ -158,17 +158,17 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 2.5 **The Douris school cup (Berlin F 2285).** Signed by Douris; 500–476 BCE (the DDB record dates the interior 485–481). Diameter 28.5 cm, depth 11.5 cm; found at Cerveteri. Outside: lyre, singing or recitation and writing lessons, with teachers and a paidagogos. Inside: a youth tying his sandal after exercise. — Staatliche Museen zu Berlin, Antikensammlung, record via museum-digital: https://smb.museum-digital.de/object/9103 ("Schale, Schule") — high — **[ATH-early]**: a generation or more before the chapter's date. Caption it "about 485 BCE". The museum photo is CC BY-NC-SA (not usable). See the Image wishlist for usable Commons photos.
 
-2.6 **Homer by heart.** Chapter 7 already prints Xenophon *Symposium* 3.5 (Niceratus memorized all of Homer). Protagoras 325e–326a gives the school version (2.1). **EPIC link:** the EPIC "Odyssey" connection is legitimate here because boys learned the poems by heart in school. Never quote lyrics.
+2.6 **Homer by heart.** Chapter 7 prints Xenophon *Symposium* 3.5 (Niceratus). *Protagoras* 325e–326a gives the school version (2.1). The EPIC "Odyssey" link is legitimate here. No lyrics.
 
-2.7 **Girls were taught at home.** The opened evidence shows no school for girls. Xenophon's bride was trained at home in wool work (1.19). A pyxis in Chicago shows "a seated woman with a book roll" among women "presumably in the gynaikeion". — Art Institute of Chicago 1892.126 (API record text) — medium — [ATH-5, 430–420]. Some women could read. How many is **UNVERIFIED**. Chapter 30 owns this.
+2.7 **Girls were taught at home.** No school for girls appears in the evidence opened; Xenophon's bride learned wool work at home (1.19). A Chicago pyxis shows "a seated woman with a book roll" among women "presumably in the gynaikeion". — Art Institute of Chicago 1892.126 (API record) — medium — [ATH-5, 430–420]. How many women read: **UNVERIFIED**. Chapter 30 owns this.
 
 ### 2B. Gymnasium and palaestra
 
 2.8 **Cimon planted the Agora and the Academy.** He planted the Agora with plane trees and turned the Academy into a watered grove with running tracks and shady walks. — Plutarch *Cimon* 13.8, Perrin 1914, LacusCurtius: https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Cimon — high — [ATH-early, 470s–460s]
 
-2.9 **The Lyceum and Kynosarges.** No source for the other gymnasia was opened this session. **UNVERIFIED**: the writer may name the Academy (2.8) with confidence and the other two only after checking.
+2.9 **The Lyceum and Kynosarges:** not opened, **UNVERIFIED**. Name the Academy (2.8) only.
 
-2.10 **The paidotribes (trainer).** Protagoras 326b–c places the "master of gymnastic" after letters and music (2.1). Chapter 17 printed strigils and oil (Met 14.105.2 already used). The interior of the Douris cup shows the after-exercise moment (2.5). — high — [LIT/ATH-early]
+2.10 **The trainer (paidotribes).** "The master of gymnastic" comes after letters and music (2.1); the Douris cup interior shows the after-exercise moment (2.5); Chapter 17 printed strigils. — high — [LIT/ATH-early]
 
 ### 2C. Money and prices
 
@@ -416,32 +416,17 @@ Show the slave bar with a neutral label ("price of an enslaved person at a state
 
 ## POPULAR ERRORS
 
-1. **"Athenians wore togas."**
-   - Correction: the toga is Roman. Athenian men and women wore the himation, a rectangle of wool "seven or eight feet long" (Pritchett 1956 p. 204), over an undergarment (Thucydides 1.6), or a short exomis for work. No Roman-dress source was opened; the Greek side is sourced.
-2. **"Greek houses were marble."**
-   - Correction: walls were sun-dried brick on a stone socle, with clay floors (Agora XIV p. 179). Marble was for temples and some public buildings.
-   - **Spread 1 Mythbuster (recommended).**
-3. **"Every boy went to school."**
-   - Correction: schools were private and paid. Plato: "those who have the means are the rich; their children begin to go to school soonest and leave off latest" (*Protagoras* 326c). Girls learned at home.
-   - **Spread 2 Mythbuster (recommended).**
-4. **"Greeks drank their wine neat."**
-   - Correction: the reverse. Mixing with water was the rule. Hesiod's 3:1 (Athenaeus 10.426c); drinking neat wine was "the Scythian fashion" (10.427b; Herodotus 6.84).
-   - **Spread 3 Mythbuster (recommended).**
-5. **"Greek dinners were lavish banquets."**
-   - Correction: grain gave about 70–75% of calories (Foxhall & Forbes). Even rich men's houses were "relatively empty" (Pritchett, quoted in Agora XIV p. 181). The fish-lovers were mocked in comedy precisely because fish was a luxury (Athenaeus Book 8).
-6. **"Greeks dressed only in white."**
-   - Correction: a yellow woollen cloth appears in the 414 sale lists (Pritchett 1956). Painted sculpture shows patterned color (Chapter 18).
-7. **"They ate with forks."**
-   - Correction: no fork appears in the opened house inventories or finds. **UNVERIFIED** as a positive statement: no source on eating implements was opened. Use only with a source (Agora XII, *Black and Plain Pottery*, or an Agora picture book), or drop.
-8. **"Women never left the house."**
-   - Correction: Solon's rules (Plutarch *Solon* 21.4–5) regulate what women wore and carried when they went out. Women fetched water (Met 06.1021.77) and worked at festivals.
-   - **Chapter 30 owns this.** Here, one sentence and a pointer.
-9. **"The Enneakrounos (Nine Spouts) has been found in the Agora."**
-   - Correction: the SE Fountain House is only "the strongest candidate", with problems (Agora XIV pp. 197–198). Thucydides 2.15 seems to place it elsewhere.
-10. **"Athenians were paid to attend the Assembly in Pericles' day."**
-    - Correction: Assembly pay began after 403 and reached 3 ob c. 392 (Ath. Pol. 41.3, Kenyon's note). Jury pay is the 5th-century one.
-11. **"Olynthus shows us the Athenian house."**
-    - Correction: Olynthus was a planned northern town laid out after 432 (Robinson 1932). Athens had irregular plots and "no such thing as a typical Athenian house" (Agora XIV p. 179).
+1. **"Athenians wore togas."** The toga is Roman. Athenians wore the himation, a woollen rectangle "seven or eight feet long" (Pritchett 1956 p. 204), over an undergarment (Thucydides 1.6), or a short exomis for work.
+2. **"Greek houses were marble."** Walls were sun-dried brick on a stone socle, with clay floors (Agora XIV p. 179). **Spread 1 Mythbuster.**
+3. **"Every boy went to school."** Schools were private and paid: "those who have the means are the rich" (*Protagoras* 326c). Girls learned at home. **Spread 2 Mythbuster.**
+4. **"Greeks drank their wine neat."** The reverse: mixing was the rule (Hesiod's 3:1, Athenaeus 10.426c); neat wine was "the Scythian fashion" (10.427b; Herodotus 6.84). **Spread 3 Mythbuster.**
+5. **"Greek dinners were lavish banquets."** Grain gave about 70–75% of calories (Foxhall & Forbes); rich houses were "relatively empty" (Pritchett in Agora XIV p. 181); comedy mocked fish-lovers because fish was a luxury (Athenaeus Book 8).
+6. **"Greeks dressed only in white."** A yellow woollen cloth appears in the 414 sale lists (Pritchett 1956); painted sculpture shows color (Chapter 18).
+7. **"They ate with forks."** No fork appears in the sources opened, but no source on eating tools was opened: **UNVERIFIED**. Do not use without a source (e.g. Agora XII).
+8. **"Women never left the house."** Solon's rules regulate what women wore and carried when they went out (Plutarch *Solon* 21.4–5); vases show women at fountains (Met 06.1021.77). **Chapter 30 owns this:** one sentence and a pointer.
+9. **"The Enneakrounos has been found in the Agora."** The SE Fountain House is only "the strongest candidate" (Agora XIV pp. 197–198); Thucydides 2.15 seems to place it elsewhere.
+10. **"Athenians were paid to attend the Assembly in Pericles' day."** Assembly pay began after 403 (Ath. Pol. 41.3). Jury pay is the 5th-century one.
+11. **"Olynthus shows the Athenian house."** Olynthus was a planned northern town laid out after 432 (Robinson 1932); Athens had "no such thing as a typical Athenian house" (Agora XIV p. 179).
 
 ---
 
