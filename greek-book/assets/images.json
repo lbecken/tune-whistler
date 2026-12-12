@@ -3541,6 +3541,231 @@
       4000
     ]
   },
+  "c17s2-armed-race-munich": {
+    "file": "assets/img/c17s2-armed-race-munich.jpg",
+    "title": "Four runners in armor (hoplitodromoi), black-figure neck-amphora, Group E, c. 540 BCE (Munich, Staatliche Antikensammlungen 1471)",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Group_E_-_ABV_137_60_-_Herakles_and_the_lion_-_hoplitodromoi_-_runners_-_M%C3%BCnchen_AS_1471_-_02.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Group_E_-_ABV_137_60_-_Herakles_and_the_lion_-_hoplitodromoi_-_runners_-_M%C3%BCnchen_AS_1471_-_02.jpg/1920px-Group_E_-_ABV_137_60_-_Herakles_and_the_lion_-_hoplitodromoi_-_runners_-_M%C3%BCnchen_AS_1471_-_02.jpg",
+    "width": 1805,
+    "height": 1469,
+    "note": "",
+    "ref": "File:Group E - ABV 137 60 - Herakles and the lion - hoplitodromoi - runners - München AS 1471 - 02.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.06,
+      0.25,
+      0.94,
+      0.54
+    ],
+    "sourceSize": [
+      3611,
+      5118
+    ]
+  },
+  "c17s2-aryballos-cockleshell": {
+    "file": "assets/img/c17s2-aryballos-cockleshell.jpg",
+    "title": "Cockleshell aryballos (oil flask), Athens, late 500s–early 400s BCE (Cleveland 1932.199)",
+    "author": "Greek, Attic",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1932.199",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1932.199/1932.199_print.jpg",
+    "width": 2600,
+    "height": 2303,
+    "note": "",
+    "ref": "113184",
+    "credit": "Cleveland Museum of Art, Bequest of Samuel L. Mather (1932.199)",
+    "sourceSize": [
+      3400,
+      3012
+    ]
+  },
+  "c17s2-boxers-oinochoe": {
+    "file": "assets/img/c17s2-boxers-oinochoe.jpg",
+    "title": "Boxers, black-figure oinochoe (wine jug), Athens, c. 550–540 BCE (Cleveland 1916.1062)",
+    "author": "attributed to Class of London B 524",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1916.1062",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1916.1062/1916.1062_print.jpg",
+    "width": 1816,
+    "height": 1360,
+    "note": "",
+    "ref": "95292",
+    "credit": "Cleveland Museum of Art, Gift of Amadio Canessa (1916.1062)",
+    "crop": [
+      0.12,
+      0.36,
+      0.78,
+      0.4
+    ],
+    "sourceSize": [
+      2328,
+      3400
+    ]
+  },
+  "c17s2-chariot-kleophrades": {
+    "file": "assets/img/c17s2-chariot-kleophrades.jpg",
+    "title": "Four-horse chariot on a Panathenaic prize amphora, attributed to the Kleophrades Painter, c. 525–500 BCE (Met 07.286.79)",
+    "author": "Attributed to the Kleophrades Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247959",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT5495.jpg",
+    "width": 2472,
+    "height": 1638,
+    "note": "",
+    "ref": "247959",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.79)",
+    "crop": [
+      0.15,
+      0.17,
+      0.83,
+      0.44
+    ]
+  },
+  "c17s2-horse-race-eucharides": {
+    "file": "assets/img/c17s2-horse-race-eucharides.jpg",
+    "title": "Horse race with jockeys, Panathenaic prize amphora attributed to the Eucharides Painter, c. 490 BCE (Met 56.171.3)",
+    "author": "Attributed to the Eucharides Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/254861",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP104352.jpg",
+    "width": 2080,
+    "height": 1520,
+    "note": "",
+    "ref": "254861",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1956 (56.171.3)",
+    "crop": [
+      0.25,
+      0.23,
+      0.52,
+      0.38
+    ]
+  },
+  "c17s2-pankration-kleophrades": {
+    "file": "assets/img/c17s2-pankration-kleophrades.jpg",
+    "title": "Pankration with a judge, Panathenaic prize amphora attributed to the Kleophrades Painter, c. 500 BCE (Met 16.71)",
+    "author": "Attributed to the Kleophrades Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/249067",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT5498.jpg",
+    "width": 1906,
+    "height": 1861,
+    "note": "",
+    "ref": "249067",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1916 (16.71)",
+    "crop": [
+      0.16,
+      0.18,
+      0.64,
+      0.5
+    ]
+  },
+  "c17s2-pentathlon-bm": {
+    "file": "assets/img/c17s2-pentathlon-bm.jpg",
+    "title": "Pentathlon: jumper with halteres, javelin and discus throwers, Panathenaic prize amphora by the Euphiletos Painter, c. 530–520 BCE (British Museum B 134)",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Euphiletos_Painter_-_ABV_322_1_-_Athena_promachos_-_athletes_-_London_BM_1842-0314-1_-_03.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Euphiletos_Painter_-_ABV_322_1_-_Athena_promachos_-_athletes_-_London_BM_1842-0314-1_-_03.jpg/1920px-Euphiletos_Painter_-_ABV_322_1_-_Athena_promachos_-_athletes_-_London_BM_1842-0314-1_-_03.jpg",
+    "width": 1498,
+    "height": 1035,
+    "note": "",
+    "ref": "File:Euphiletos Painter - ABV 322 1 - Athena promachos - athletes - London BM 1842-0314-1 - 03.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.16,
+      0.2,
+      0.78,
+      0.38
+    ],
+    "sourceSize": [
+      2935,
+      4164
+    ]
+  },
+  "c17s2-prize-jar-athena": {
+    "file": "assets/img/c17s2-prize-jar-athena.jpg",
+    "title": "Athena on the front of a Panathenaic prize amphora, attributed to the Euphiletos Painter, Athens, c. 530 BCE (Met 14.130.12)",
+    "author": "The Metropolitan Museum of Art",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248902",
+    "origin": "url",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP245712.jpg",
+    "width": 2027,
+    "height": 2600,
+    "note": "",
+    "ref": "https://images.metmuseum.org/CRDImages/gr/original/DP245712.jpg"
+  },
+  "c17s2-runners-euphiletos": {
+    "file": "assets/img/c17s2-runners-euphiletos.jpg",
+    "title": "Runners, detail of a Panathenaic prize amphora attributed to the Euphiletos Painter, Athens, c. 530 BCE (Met 14.130.12)",
+    "author": "Attributed to the Euphiletos Painter; photo The Metropolitan Museum of Art",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248902",
+    "origin": "url",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP244583.jpg",
+    "width": 2080,
+    "height": 2600,
+    "note": "",
+    "ref": "https://images.metmuseum.org/CRDImages/gr/original/DP244583.jpg"
+  },
+  "c17s2-strigil-bronze": {
+    "file": "assets/img/c17s2-strigil-bronze.jpg",
+    "title": "Bronze strigil (scraper), Greek, 5th–4th century BCE (Met)",
+    "author": "Greek, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248881",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP20519.jpg",
+    "width": 1904,
+    "height": 1488,
+    "note": "",
+    "ref": "248881",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1914 (14.105.2)"
+  },
+  "c17s2-wrestlers-munich": {
+    "file": "assets/img/c17s2-wrestlers-munich.jpg",
+    "title": "Two wrestlers between a judge or trainer and a waiting athlete, Panathenaic prize amphora by the Painter of Berlin 1833, c. 490 BCE (Munich, Staatliche Antikensammlungen 1455)",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Painter_of_Berlin_1833_-_ABV_407_2_-_Athena_Promachos_-_wrestlers_-_M%C3%BCnchen_AS_1455_-_06.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Painter_of_Berlin_1833_-_ABV_407_2_-_Athena_Promachos_-_wrestlers_-_M%C3%BCnchen_AS_1455_-_06.jpg/3840px-Painter_of_Berlin_1833_-_ABV_407_2_-_Athena_Promachos_-_wrestlers_-_M%C3%BCnchen_AS_1455_-_06.jpg",
+    "width": 2600,
+    "height": 2237,
+    "note": "",
+    "ref": "File:Painter of Berlin 1833 - ABV 407 2 - Athena Promachos - wrestlers - München AS 1455 - 06.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.17,
+      0.36,
+      0.78,
+      0.5
+    ],
+    "sourceSize": [
+      5339,
+      7166
+    ]
+  },
   "c17s3-athens-1896-stadium": {
     "file": "assets/img/c17s3-athens-1896-stadium.jpg",
     "title": "The Panathenaic Stadium, Athens, during the 1896 Olympic Games, seen from the top of the tiers",
@@ -3564,6 +3789,109 @@
     "sourceSize": [
       2160,
       1600
+    ]
+  },
+  "c17s3-boxer-marble": {
+    "file": "assets/img/c17s3-boxer-marble.jpg",
+    "title": "Small marble statue of an athlete (statuette of a boxer), Greek, Hellenistic, 3rd or 2nd century BCE (Met 17.230.3)",
+    "author": "Greek, Hellenistic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/250541",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP104338.jpg",
+    "width": 2600,
+    "height": 2600,
+    "note": "",
+    "ref": "250541",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1917 (17.230.3)"
+  },
+  "c17s3-nero-aureus": {
+    "file": "assets/img/c17s3-nero-aureus.jpg",
+    "title": "Gold aureus of Nero, 66–67 CE (Met 99.35.142)",
+    "author": "Roman, Early Imperial, Neronian",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/246875",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/SF9935142f.jpg",
+    "width": 715,
+    "height": 701,
+    "note": "",
+    "ref": "246875",
+    "credit": "The Metropolitan Museum of Art, Gift of Joseph H. Durkee, 1899 (99.35.142)",
+    "crop": [
+      0.3,
+      0.27,
+      0.44,
+      0.46
+    ]
+  },
+  "c17s3-pankration-skyphos": {
+    "file": "assets/img/c17s3-pankration-skyphos.jpg",
+    "title": "Pankratiasts on a terracotta skyphos attributed to the Theseus Painter, c. 500 BCE (Met 06.1021.49)",
+    "author": "Attributed to the Theseus Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247221",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP104331.jpg",
+    "width": 2600,
+    "height": 1548,
+    "note": "",
+    "ref": "247221",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1021.49)",
+    "crop": [
+      0.08,
+      0.25,
+      0.84,
+      0.5
+    ]
+  },
+  "c17s3-runner-bronze": {
+    "file": "assets/img/c17s3-runner-bronze.jpg",
+    "title": "Bronze statuette of a runner, Greek, Hellenistic, 2nd–1st century BCE (Met 1972.118.93)",
+    "author": "Greek, Hellenistic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/255406",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP21020.jpg",
+    "width": 1186,
+    "height": 1220,
+    "note": "",
+    "ref": "255406",
+    "credit": "The Metropolitan Museum of Art, Bequest of Walter C. Baker, 1971 (1972.118.93)",
+    "crop": [
+      0.22,
+      0.02,
+      0.6,
+      0.62
+    ]
+  },
+  "c17s3-wrestlers-lekythos": {
+    "file": "assets/img/c17s3-wrestlers-lekythos.jpg",
+    "title": "Wrestlers on a black-figure lekythos (oil flask), c. 550–525 BCE, from tomb T 243 in the Kerameikos, Athens; Kerameikos Museum",
+    "author": "Furius",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:T_243-VII,_no._1.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/T_243-VII%2C_no._1.jpg",
+    "width": 1426,
+    "height": 1021,
+    "note": "",
+    "ref": "File:T 243-VII, no. 1.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.02,
+      0.3,
+      0.96,
+      0.45
+    ],
+    "sourceSize": [
+      1485,
+      2268
     ]
   },
   "c17s3-zanes-bases": {
@@ -3627,6 +3955,157 @@
     "sourceSize": [
       1667,
       2030
+    ]
+  },
+  "c18s2-aristodikos": {
+    "file": "assets/img/c18s2-aristodikos.jpg",
+    "title": "Aristodikos, grave kouros, c. 500 BCE, National Archaeological Museum, Athens",
+    "author": "Zde",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kouros_from_Mesogeia_Aristodikos_NAMA_3938_102578.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Kouros_from_Mesogeia_Aristodikos_NAMA_3938_102578.jpg/1920px-Kouros_from_Mesogeia_Aristodikos_NAMA_3938_102578.jpg",
+    "width": 1732,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Kouros from Mesogeia Aristodikos NAMA 3938 102578.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2260,
+      3393
+    ]
+  },
+  "c18s2-cleobis-biton": {
+    "file": "assets/img/c18s2-cleobis-biton.jpg",
+    "title": "Two marble youths, probably Cleobis and Biton, c. 580 BCE, Archaeological Museum of Delphi",
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleobis_and_Biton_-_Delphi_Archaeological_Museum_by_Joy_of_Museums.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kleobis_and_Biton_-_Delphi_Archaeological_Museum_by_Joy_of_Museums.jpg/1920px-Kleobis_and_Biton_-_Delphi_Archaeological_Museum_by_Joy_of_Museums.jpg",
+    "width": 1869,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Kleobis and Biton - Delphi Archaeological Museum by Joy of Museums.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2687,
+      3738
+    ]
+  },
+  "c18s2-kritios": {
+    "file": "assets/img/c18s2-kritios.jpg",
+    "title": "The Kritios Boy, marble, around 480 BCE, Acropolis Museum, Athens",
+    "author": "Ismoon (talk) 18:57, 5 August 2022 (UTC)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:ACMA_698_Kritios_boy_2-3.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/ACMA_698_Kritios_boy_2-3.jpg",
+    "width": 1134,
+    "height": 2048,
+    "note": "",
+    "ref": "File:ACMA 698 Kritios boy 2-3.jpg",
+    "credit": "File:ACMA_698_Kritios_boy_2-2.jpg with Photoshop",
+    "sourceSize": [
+      1134,
+      2048
+    ]
+  },
+  "c18s2-kroisos": {
+    "file": "assets/img/c18s2-kroisos.jpg",
+    "title": "Kroisos (the Anavyssos kouros), grave statue, 530–520 BCE, National Archaeological Museum, Athens",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Kouros_NAMA_3851_Athens_Greece.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kouros_NAMA_3851_Athens_Greece.jpg/1920px-Kouros_NAMA_3851_Athens_Greece.jpg",
+    "width": 1537,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Kouros NAMA 3851 Athens Greece.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      2714,
+      4591
+    ]
+  },
+  "c18s2-nikandre": {
+    "file": "assets/img/c18s2-nikandre.jpg",
+    "title": "Statue of a woman dedicated by Nikandre of Naxos, from Delos, mid-600s BCE, National Archaeological Museum, Athens",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Nicandre_NAMA1_Athens_Greece.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Statue_of_Nicandre_NAMA1_Athens_Greece.jpg/1280px-Statue_of_Nicandre_NAMA1_Athens_Greece.jpg",
+    "width": 1010,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Statue of Nicandre NAMA1 Athens Greece.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      1717,
+      4419
+    ]
+  },
+  "c18s2-ny-kouros": {
+    "file": "assets/img/c18s2-ny-kouros.jpg",
+    "title": "Marble statue of a kouros (the New York kouros), Attic, c. 590–580 BCE, Metropolitan Museum of Art 32.11.1",
+    "author": "Greek, Attic, Archaic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253370",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-23263-005.jpg",
+    "width": 1746,
+    "height": 2600,
+    "note": "",
+    "ref": "253370",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1932 (32.11.1)",
+    "assessment": "highlight"
+  },
+  "c18s2-peplos-watercolor": {
+    "file": "assets/img/c18s2-peplos-watercolor.jpg",
+    "title": "The Peplos Kore (Acropolis 679), watercolor by Émile Gilliéron recording its paint traces, 1887",
+    "author": "Émile Gilliéron",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Watercolor_of_Acropolis_kore_679_by_%C3%89mile_Gilli%C3%A9ron_(ArchEph_1887,_pl_9)_-_crop_2.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Watercolor_of_Acropolis_kore_679_by_%C3%89mile_Gilli%C3%A9ron_%28ArchEph_1887%2C_pl_9%29_-_crop_2.jpg/1920px-Watercolor_of_Acropolis_kore_679_by_%C3%89mile_Gilli%C3%A9ron_%28ArchEph_1887%2C_pl_9%29_-_crop_2.jpg",
+    "width": 1305,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Watercolor of Acropolis kore 679 by Émile Gilliéron (ArchEph 1887, pl 9) - crop 2.jpg",
+    "credit": "V. Stais, \"Ἀρχαικὸν ἄγαλμα ἐξ Ἀκροπόλεως, Ἀρχαιολογικὴ Ἐφημερίς 1887, cols. 129–134, plate 9.",
+    "sourceSize": [
+      2124,
+      4230
+    ]
+  },
+  "c18s2-phrasikleia": {
+    "file": "assets/img/c18s2-phrasikleia.jpg",
+    "title": "Phrasikleia, grave statue by Aristion of Paros, c. 550–540 BCE, National Archaeological Museum, Athens",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phrasikleia_Kore.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Phrasikleia_Kore.jpg/1280px-Phrasikleia_Kore.jpg",
+    "width": 1230,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Phrasikleia Kore.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      1908,
+      4032
     ]
   },
   "c19s1-didyma-temple": {
