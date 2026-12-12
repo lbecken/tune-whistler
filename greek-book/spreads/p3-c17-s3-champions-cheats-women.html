@@ -12,7 +12,8 @@
     .p3c17s3 .sec h2 { font: 600 19pt/1 var(--f-display); color: var(--ink); margin: 0 0 2mm; }
     .p3c17s3 .sec p { font: 400 8.6pt/12pt var(--f-serif); color: var(--ink); margin: 0; }
     .p3c17s3 .sec p + p { text-indent: 4mm; }
-    .p3c17s3 .sec .pq { font: italic 400 11pt/14pt var(--f-serif); text-indent: 0 !important; margin-top: 3mm; padding-left: 3mm; border-left: .8mm solid var(--accent); }
+    .p3c17s3 .sec.cheat { display: flex; flex-direction: column; }
+    .p3c17s3 .sec .pq { font: italic 400 13pt/16.4pt var(--f-serif); text-indent: 0 !important; margin-top: auto; margin-bottom: 0; padding-left: 3mm; border-left: .8mm solid var(--accent); }
     .p3c17s3 .sec .pqs { font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); text-indent: 0 !important; margin-top: 1.2mm; padding-left: 3.8mm; }
     .p3c17s3 .sec .cols { column-count: 2; column-gap: 4mm; }
 
@@ -30,11 +31,11 @@
     /* Nero box */
     .p3c17s3 .nero { display: grid; grid-template-columns: 22mm 1fr; column-gap: 4mm; }
     .p3c17s3 .nero::before { grid-column: 1 / -1; }
-    .p3c17s3 .nero .coin { display: flex; flex-direction: column; gap: 1.2mm; }
-    .p3c17s3 .nero .coin img { width: 22mm; height: 22mm; object-fit: cover; border-radius: 50%; display: block; }
+    .p3c17s3 .nero .coin { display: flex; flex-direction: column; justify-content: flex-start; gap: 1.6mm; }
+    .p3c17s3 .nero .coin img { flex: 0 0 auto; width: 22mm; height: 22mm; object-fit: cover; border-radius: 50%; display: block; }
     .p3c17s3 .nero .coin p { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); margin: 0; }
     .p3c17s3 .nero .coin b { color: var(--ink); }
-    .p3c17s3 .nero .tx p { font: 400 8pt/10.8pt var(--f-sans); margin: 0; }
+    .p3c17s3 .nero .tx p { font: 400 8.6pt/12pt var(--f-serif); margin: 0; }
     .p3c17s3 .nero .tx p + p { margin-top: 1.2mm; }
     .p3c17s3 .nero .tx i.qq { font-family: var(--f-serif); }
 
@@ -66,7 +67,7 @@
     <div class="kicker">Chapter 17 · The Olympic Games</div>
     <h1>Champions, Cheats and Women</h1>
   </header>
-  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Olympia made <b>superstars, and legends about them</b>. It fined cheats and barred married women. Then came almost 1,500 years of silence.</p>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Olympia made <b>superstars, and legends about them</b>. It fined cheats and barred married women, then fell silent for almost 1,500 years.</p>
 
   <div class="gallery" style="grid-column: c1 / c12e; grid-row: r3 / r7e; --cols: 4">
     <article class="card">
@@ -74,7 +75,7 @@
       <div class="card-body">
         <h4>Milo</h4>
         <div class="role">Croton · wrestling</div>
-        <p>Six Olympic wrestling crowns in the later 500s BCE. The calf he carried daily until it was a bull is a tale of much later writers.</p>
+        <p>Six Olympic wrestling crowns in the later 500s BCE, and six at Delphi. The calf he carried daily until it was a bull is a tale of much later writers.</p>
         <p class="pic"><b>Wrestlers,</b> oil flask, about 550–525 BCE. Kerameikos Museum.</p>
       </div>
     </article>
@@ -82,8 +83,9 @@
       <img data-img="c17s3-runner-bronze" style="--pos: 50% 30%" alt="A small dark bronze of a naked young man running, one leg kicked up behind.">
       <div class="card-body">
         <h4>Leonidas</h4>
-        <div class="role">Rhodes · running · 164–152 BCE</div>
-        <p>Three running events at four Olympics in a row: 12 titles, a record that stood for more than 2,100 years.</p>
+        <div class="role">Rhodes · running</div>
+        <p>Three running events at four Olympics in a row, 164–152 BCE: 12 titles, a record that stood for more than 2,100 years.</p>
+        <p class="q">“fleetness of foot unabated” <span class="src">Pausanias 6.13.4, tr. Frazer</span></p>
         <p class="pic"><b>Runner,</b> bronze, 2nd–1st century BCE. Met, New York.</p>
       </div>
     </article>
@@ -108,17 +110,17 @@
     </article>
   </div>
 
-  <div class="sec" style="grid-column: c1 / c4e; grid-row: r8 / r12e">
+  <div class="sec cheat" style="grid-column: c1 / c4e; grid-row: r8 / r12e">
     <div class="lbl">Cheats</div>
     <h2>Fined in bronze</h2>
-    <p>Cheats’ fines bought bronze statues of Zeus, the Zanes, set by the stadium entrance for every athlete to pass. The first six followed a boxing bribe in 388 BCE. In 332 BCE Athens paid a fine only when Delphi’s oracle refused to answer it. By 300 BCE twelve stood there. One verse said victory came</p>
+    <p>Cheats’ fines bought bronze statues of Zeus, the Zanes, by the stadium entrance, passed by every athlete. The first six followed a boxing bribe in 388 BCE. In 332 BCE Athens paid a fine only when Delphi’s oracle refused to answer it. By 300 BCE twelve stood there. One verse said victory came</p>
     <p class="pq">“not by money, but by fleetness of foot and strength of body.”</p>
     <p class="pqs">Pausanias 5.21.4 · tr. Frazer, 1898</p>
   </div>
 
   <figure class="fig" style="grid-column: c5 / c12e; grid-row: r8 / r10e">
     <img data-img="c17s3-zanes-bases" style="--pos: 50% 60%" alt="A row of squared stone blocks along a low stone wall, leading to an arched tunnel.">
-    <figcaption><b>Where the Zanes stood.</b> Sixteen bases survive by the stadium entrance (right), some from later fines.</figcaption>
+    <figcaption><b>Where the Zanes stood.</b> Sixteen bases, some from later fines, survive by the stadium entrance (right).</figcaption>
   </figure>
 
   <aside class="box nero" data-label="Crowned anyway" style="grid-column: c5 / c12e; grid-row: r11 / r12e">
@@ -136,7 +138,7 @@
     <div class="lbl">Women</div>
     <h2>Shut out, and let in</h2>
     <div class="cols">
-      <p>Married women faced death if caught watching, but Pausanias knew of only one: Kallipateira, daughter of the boxer Diagoras. Disguised as a trainer, she leapt the barrier when her son won, and was let go. Since then trainers came naked.</p>
+      <p>Married women caught watching faced death, but Pausanias knew of only one: Kallipateira, daughter of the boxer Diagoras. Disguised as a trainer, she leapt the barrier when her son won, and was let go. Since then trainers came naked.</p>
       <p>Unmarried girls could watch, and raced for Hera at the Heraia in three age groups. The priestess of Demeter Chamyne watched from an altar by the track. Cynisca of Sparta won in the 390s BCE as a chariot owner. <span class="xref" data-chapter="16">Chapter 16</span></p>
     </div>
     <svg class="track" viewBox="0 0 93 15" width="93mm" height="15mm" role="img" aria-label="The men's stadium race was about 192 meters; the girls' Heraia course was about one-sixth shorter, about 160 meters.">
@@ -190,8 +192,8 @@
       <li><time>early 400s CE</time><div><b>The last Games,</b>probably. The often-quoted 393 has no good evidence.</div></li>
       <li><time>1850</time><div><b>Much Wenlock</b>English “Olympian Games”; Pierre de Coubertin visits in 1890.</div></li>
       <li class="key"><time>April 6, 1896</time><div><b>Athens</b>First modern Olympics; James Connolly (USA) is first champion (triple jump). <span class="xref" data-chapter="45">Chapter 45</span></div></li>
-      <li><time>1900</time><div><b>Women compete</b>for the first time.</div></li>
-      <li><time>1913</time><div><b>Five rings</b>designed by Coubertin; the flag first flies at the 1920 Games.</div></li>
+      <li><time>1900</time><div><b>First women competitors</b></div></li>
+      <li><time>1913</time><div><b>Five rings</b>by Coubertin; the flag first flies at the 1920 Games.</div></li>
     </ol>
   </div>
 
