@@ -7,18 +7,18 @@
 
     /* horizontal Mythbuster */
     .p3c15s2 .p3c15s2-myth { display: grid; grid-template-columns: 70mm 1fr; grid-template-rows: auto 1fr; column-gap: 6mm; row-gap: 0; align-items: center; }
-    .p3c15s2 .p3c15s2-myth::before { grid-column: 1 / -1; }
+    .p3c15s2 .p3c15s2-myth::before { grid-column: 1 / -1; justify-self: start; }
     .p3c15s2 .p3c15s2-myth .claim { font: italic 500 17pt/19pt var(--f-display); color: var(--ink); }
     .p3c15s2 .p3c15s2-myth .truth { font: 400 10pt/14pt var(--f-sans); color: var(--ink); }
     .p3c15s2 .p3c15s2-myth .claim::before { top: 1.6mm; } .p3c15s2 .p3c15s2-myth .truth::before { top: 1.2mm; }
 
     /* tyrant cards */
     .p3c15s2 .card { border-top: .9mm solid var(--accent); }
-    .p3c15s2 .card .card-body { display: flex; flex-direction: column; gap: 1.2mm; padding: 2.6mm 3mm 3mm; font: 400 7.8pt/10.4pt var(--f-sans); }
+    .p3c15s2 .card .card-body { height: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 1.2mm; padding: 2.6mm 3mm 3mm; font: 400 7.8pt/10.4pt var(--f-sans); }
     .p3c15s2 .card .card-body p { margin: 0; }
     .p3c15s2 .card h4 { margin: 0; font-size: 14pt; line-height: 15pt; }
     .p3c15s2 .card .role { margin: 0; }
-    .p3c15s2 .p3c15s2-n { display: flex; align-items: baseline; gap: 2mm; border-bottom: .25mm solid var(--rule); padding-bottom: 1.2mm; }
+    .p3c15s2 .p3c15s2-n { order: 9; margin-top: auto; display: flex; align-items: baseline; gap: 2mm; border-top: .25mm solid var(--rule); padding-top: 1.6mm; }
     .p3c15s2 .p3c15s2-n span { font: 700 22pt/1 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; }
     .p3c15s2 .p3c15s2-n small { font: 600 7.2pt/9pt var(--f-sans); color: var(--ink-soft); }
     .p3c15s2 .card .q { font-style: italic; }
@@ -47,12 +47,12 @@
     .p3c15s2 .p3c15s2-rh p { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); margin: 0; text-align: right; }
     .p3c15s2 .timeline > li { font-size: 7.8pt; line-height: 10.2pt; }
     .p3c15s2 .timeline > li b { font-size: 8.2pt; line-height: 10.2pt; }
-    .p3c15s2 .p3c15s2-solon { display: flex; flex-direction: column; gap: 2mm; }
+    .p3c15s2 .p3c15s2-solon { display: flex; flex-direction: column; gap: 2mm; justify-content: space-between; }
     .p3c15s2 .p3c15s2-solon svg { display: block; width: 100%; height: auto; }
     .p3c15s2 .p3c15s2-solon .lb { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); margin: 0; }
     .p3c15s2 .p3c15s2-solon .lb b { color: var(--ink); }
-    .p3c15s2 .p3c15s2-solon .box.words { margin-top: auto; }
-    .p3c15s2 .p3c15s2-solon .box.words blockquote { font-size: 10pt; line-height: 13.4pt; }
+    
+    .p3c15s2 .p3c15s2-solon .box.words blockquote { font-size: 11.5pt; line-height: 15pt; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -64,27 +64,27 @@
 
   <aside class="box myth p3c15s2-myth" style="grid-column: c1 / c12e; grid-row: r3 / r4e">
     <p class="claim">A Greek tyrant was a cruel dictator.</p>
-    <p class="truth">At first a <i>tyrannos</i> was simply a man who ruled alone without a hereditary right, in a word the Greeks probably borrowed from a language of Anatolia (modern Turkey). Many tyrants were popular builders.</p>
+    <p class="truth">At first a <i>tyrannos</i> was simply a man who ruled alone without a hereditary right, a word probably borrowed from a language of Anatolia (modern Turkey). Many tyrants were popular builders.</p>
   </aside>
 
   <div class="gallery" style="--cols: 4; grid-column: c1 / c12e; grid-row: r5 / r7e">
     <article class="card"><div class="card-body">
       <h4>Cypselus</h4>
-      <div class="role">Corinth · from c. 655 BCE (traditional date)</div>
-      <div class="p3c15s2-n"><span>30</span><small>years he ruled, says Herodotus</small></div>
-      <p>Herodotus says he was named after the chest (<i>kypselē</i>) where his mother hid him as a baby from assassins. His son Periander ruled after him.</p>
+      <div class="role">Corinth · c. 655 BCE (traditional date)</div>
+      <div class="p3c15s2-n"><span>30</span><small>years he ruled</small></div>
+      <p>Herodotus says he was named after the chest (<i>kypselē</i>) where his mother hid him as a baby from assassins. His son Periander followed.</p>
     </div></article>
     <article class="card"><div class="card-body">
       <h4>Cleisthenes</h4>
       <div class="role">Sicyon · early 500s BCE</div>
-      <div class="p3c15s2-n"><span>60</span><small>years his joke tribe names outlived him</small></div>
+      <div class="p3c15s2-n"><span>60</span><small>years the joke names outlived him</small></div>
       <p>He renamed the other tribes “Swinites”, “Assites” and “Porkites”. Wooing his daughter, Hippocleides danced on a table, rested his head on it and waved his legs: “Hippoclides cares nought for that!” (Herodotus, tr. Godley).</p>
     </div></article>
     <article class="card"><div class="card-body">
       <h4>Polycrates</h4>
       <div class="role">Samos · c. 535–522 BCE</div>
       <div class="p3c15s2-n"><span>100</span><small>fifty-oared ships, and a thousand archers</small></div>
-      <p>In Herodotus’ tale, he threw his emerald seal-ring into the sea and got it back inside a fish. A Persian governor killed him.</p>
+      <p>In Herodotus’ tale his emerald ring, thrown into the sea, came back inside a fish. A Persian governor killed him.</p>
     </div></article>
     <article class="card"><div class="card-body">
       <h4>Peisistratus</h4>
@@ -176,12 +176,12 @@
     </svg>
   </figure>
 
-  <figure class="fig" style="grid-column: c9 / c12e; grid-row: r8 / r9e">
+  <figure class="fig" style="grid-column: c9 / c12e; grid-row: r8 / r10e">
     <img data-img="c15s2-eupalinos-tunnel" style="--pos: 50% 50%" alt="A narrow passage cut through pale rock, lit by lamps, with metal grilles along one side of the floor.">
   </figure>
-  <div class="p3c15s2-tt" style="grid-column: c9 / c12e; grid-row: r10 / r12e">
-    <h3>A tunnel through a mountain</h3>
-    <p>On Samos, the engineer Eupalinos of Megara cut a water tunnel through a mountain in the 500s BCE, digging from both ends at once. Herodotus counted it among “the three greatest works to be seen in any Greek land” (tr. Godley).</p>
+  <div class="p3c15s2-tt" style="grid-column: c9 / c12e; grid-row: r11 / r12e; justify-content: flex-end">
+    <h3>Eupalinos’ tunnel</h3>
+    <p>On Samos, Eupalinos of Megara cut a water tunnel through a mountain in the 500s BCE, digging from both ends. Herodotus counted it among “the three greatest works to be seen in any Greek land” (tr. Godley).</p>
   </div>
 
   <!-- ===================== RIGHT PAGE ===================== -->
@@ -191,47 +191,48 @@
   </div>
 
   <ol class="timeline" style="grid-column: c13 / c24e; grid-row: r2 / r4e">
-    <li><time>c. 630 BCE*</time><div><b>A failed coup</b>Cylon, an Olympic victor, fails to seize power. His followers are killed at the altars, and the killers are called accursed.</div></li>
-    <li class="key"><time>621/0 BCE*</time><div><b>Draco</b>writes down Athens’ laws.</div></li>
+    <li><time>c. 630 BCE*</time><div><b>A failed coup</b>Cylon fails to seize power. His followers are killed at the altars; the killers are called accursed.</div></li>
+    <li class="key"><time>621/0 BCE*</time><div><b>Draco</b>writes down Athens’ laws. His homicide law survives on stone.</div></li>
     <li class="key"><time>594 BCE</time><div><b>Solon</b>cancels debts and bans loans secured on a person’s body: the <i>seisachtheia</i>, “shaking off of burdens”.</div></li>
     <li><time>561/0 BCE</time><div><b>Peisistratus</b>first seizes power; secure from about 546 BCE until his death in 528/7.</div></li>
     <li><time>514 BCE</time><div><b>Murder at a festival</b>Harmodius and Aristogeiton kill Hipparchus, the ruler’s younger brother. Hippias rules on, more harshly, until Sparta drives him out in 511/10.</div></li>
     <li class="key"><time>508/7 BCE</time><div><b>Cleisthenes</b>creates ten new tribes, a Council of 500 (50 per tribe) and about 140 demes; men are known by their deme.</div></li>
-    <li><time>488/7 BCE</time><div><b>First ostracism</b>The first man voted into exile is Hipparchus son of Charmus, a relative of the tyrants. <span class="xref" data-chapter="26">Chapter 26</span></div></li>
+    <li><time>488/7 BCE</time><div><b>First ostracism</b>Hipparchus son of Charmus, a relative of the tyrants, is voted into exile. <span class="xref" data-chapter="26">Chapter 26</span></div></li>
   </ol>
 
   <figure class="fig" style="grid-column: c13 / c16e; grid-row: r5 / r9e">
     <img data-img="c15s2-draco-law-stone" style="--pos: 50% 8%" alt="A tall slab of pale orange stone covered in faint rows of Greek letters, with larger letters near the top.">
-    <figcaption><b>Draco’s law, on stone.</b> Athens recopied his homicide law in 409/8 BCE (the large letters at the top read “Diokles was archon”). It punishes unintentional killing with exile, not death. “Written not with ink, but blood” was a later joke by Demades (Plutarch, tr. Perrin). Epigraphic Museum, Athens.</figcaption>
+    <figcaption><b>Draco’s law, on stone.</b> Athens recopied his homicide law in 409/8 BCE. It punishes unintentional killing with exile, not death. “Written not with ink, but blood” was a later joke by Demades (Plutarch, tr. Perrin). Epigraphic Museum, Athens.</figcaption>
   </figure>
 
   <figure class="fig" style="grid-column: c13 / c16e; grid-row: r10 / r12e">
     <img data-img="c15s2-gortyn-code" style="--pos: 50% 40%" alt="Close-up of large stone blocks in a wall, covered in rows of carved Greek letters.">
-    <figcaption><b>Gortyn, Crete, about 450 BCE.</b> A law code in 12 columns, about 9 m long, treated free people and slaves differently. <span class="xref" data-chapter="13">Chapter 13</span></figcaption>
+    <figcaption><b>Gortyn, Crete, about 450 BCE.</b> A code of 12 columns, about 9 m long, treated free people and slaves differently. For an older law, see Dreros <span class="xref" data-chapter="13">Chapter 13</span></figcaption>
   </figure>
 
   <div class="p3c15s2-solon" style="grid-column: c17 / c20e; grid-row: r5 / r12e">
     <h3 class="subhead">Solon’s four classes</h3>
-    <svg class="p3c15s2-g" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.7 66" role="img" aria-label="Four steps: 500 measures, 300 measures, 200 measures, and the rest, the thetes.">
-      <text class="sm" x="0" y="2.6">measures a year, “liquid or solid”</text>
-      <rect x="0" y="5" width="60.7" height="12.4" fill="#B9502B"/>
-      <text class="big" x="2.4" y="13.6" style="fill:#F5EFE2; font-size:8px">500</text>
-      <text x="17.6" y="10.4" style="fill:#F5EFE2; font-style:italic">pentakosiomedimnoi</text>
-      <text x="17.6" y="13.8" style="fill:#F5EFE2">“500-measure men”</text>
-      <rect x="0" y="20" width="36.4" height="12.4" fill="#C9805F"/>
-      <text class="big" x="2.4" y="28.6" style="fill:#F5EFE2; font-size:8px">300</text>
-      <text x="17.6" y="25.4" style="fill:#F5EFE2; font-style:italic">hippeis</text>
-      <text x="17.6" y="28.8" style="fill:#F5EFE2">knights</text>
-      <rect x="0" y="35" width="24.3" height="12.4" fill="#DDB59E"/>
-      <text class="big" x="2.4" y="43.6" style="font-size:8px">200</text>
-      <text x="26.6" y="40.4" style="font-style:italic">zeugitai</text>
-      <text x="26.6" y="43.8" class="sm">the third class</text>
-      <rect x="0" y="50" width="12" height="12.4" fill="none" stroke="#B9502B" stroke-width=".35" stroke-dasharray="1 .7"/>
-      <text x="14.4" y="55.4" class="b">the rest: <tspan font-style="italic">thetes</tspan></text>
-      <text x="14.4" y="58.8" class="sm">no office, but a seat in the</text>
-      <text x="14.4" y="62.2" class="sm">Assembly and the juries</text>
+    <svg class="p3c15s2-g" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.7 79" role="img" aria-label="Four steps: 500 measures, 300 measures, 200 measures, and the rest, the thetes.">
+      <text class="sm" x="0" y="2.6">measures a year from a man’s own land,</text>
+      <text class="sm" x="0" y="5.8">“liquid or solid”</text>
+      <rect x="0" y="9" width="60.7" height="15" fill="#B9502B"/>
+      <text class="big" x="2.6" y="19.4" style="fill:#F5EFE2; font-size:9px">500</text>
+      <text x="19" y="15.6" style="fill:#F5EFE2; font-style:italic">pentakosiomedimnoi</text>
+      <text x="19" y="19.2" style="fill:#F5EFE2">“500-measure men”</text>
+      <rect x="0" y="26.5" width="36.4" height="15" fill="#C9805F"/>
+      <text class="big" x="2.6" y="36.9" style="fill:#F5EFE2; font-size:9px">300</text>
+      <text x="19" y="33.1" style="fill:#F5EFE2; font-style:italic">hippeis</text>
+      <text x="19" y="36.7" style="fill:#F5EFE2">knights</text>
+      <rect x="0" y="44.0" width="24.3" height="15" fill="#DDB59E"/>
+      <text class="big" x="2.6" y="54.4" style="fill:#B9502B; font-size:9px">200</text>
+      <text x="26.7" y="50.6" style="fill:#1E1A17; font-style:italic">zeugitai</text>
+      <text x="26.7" y="54.2" style="fill:#1E1A17">the third class</text>
+      <rect x="0" y="61.5" width="12" height="15" fill="none" stroke="#B9502B" stroke-width=".35" stroke-dasharray="1 .7"/>
+      <text x="14.4" y="66.1" class="b">the rest: <tspan font-style="italic">thetes</tspan></text>
+      <text x="14.4" y="69.7" class="sm">no office, but a seat in the</text>
+      <text x="14.4" y="73.3" class="sm">Assembly and the juries</text>
     </svg>
-    <p class="lb"><b>Classes by yearly harvest</b> from a man’s own land; office depended on class. Solon freed Athenians from debt-slavery, but slavery itself stayed.</p>
+    <p class="lb"><b>Office depended on class.</b> Solon freed Athenians from debt-slavery, but slavery itself stayed.</p>
     <aside class="box words">
       <blockquote>So I stood with my shield outstretched, and both were safe in its sight.</blockquote>
       <p class="source">Solon, in the <i>Athenian Constitution</i> 12, tr. Kenyon, 1895</p>

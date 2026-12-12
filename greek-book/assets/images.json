@@ -3254,6 +3254,31 @@
     "ref": "247113",
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1904 (04.27.3)"
   },
+  "c15s1-chigi-phalanx": {
+    "file": "assets/img/c15s1-chigi-phalanx.jpg",
+    "title": "Chigi vase (olpe), hoplite battle frieze with piper, Corinth, c. 650–640 BCE, Villa Giulia, Rome 22679",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chigi_Painter_-_CVPAP_32_A_3_-_battle_of_phalanxes_-_chariots_and_riders_-_judgement_of_Paris_-_hunting_scenes_-_Roma_MNEVG_22679_-_23.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Chigi_Painter_-_CVPAP_32_A_3_-_battle_of_phalanxes_-_chariots_and_riders_-_judgement_of_Paris_-_hunting_scenes_-_Roma_MNEVG_22679_-_23.jpg/3840px-Chigi_Painter_-_CVPAP_32_A_3_-_battle_of_phalanxes_-_chariots_and_riders_-_judgement_of_Paris_-_hunting_scenes_-_Roma_MNEVG_22679_-_23.jpg",
+    "width": 2600,
+    "height": 1122,
+    "note": "",
+    "ref": "File:Chigi Painter - CVPAP 32 A 3 - battle of phalanxes - chariots and riders - judgement of Paris - hunting scenes - Roma MNEVG 22679 - 23.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.08,
+      0.33,
+      0.9,
+      0.6
+    ],
+    "sourceSize": [
+      5306,
+      3434
+    ]
+  },
   "c15s1-corinthian-helmet": {
     "file": "assets/img/c15s1-corinthian-helmet.jpg",
     "title": "Corinthian helmet, bronze, c. 625–550 BCE, Cleveland Museum of Art 2024.63",
@@ -3273,6 +3298,25 @@
       3400
     ]
   },
+  "c15s1-departing-warriors": {
+    "file": "assets/img/c15s1-departing-warriors.jpg",
+    "title": "Black-figure neck-amphora: departing warriors, c. 520–510 BCE, Cleveland Museum of Art 1926.241",
+    "author": "Greek, Attic",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1926.241",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1926.241/1926.241_print.jpg",
+    "width": 1944,
+    "height": 2600,
+    "note": "",
+    "ref": "108535",
+    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund (1926.241)",
+    "sourceSize": [
+      2542,
+      3400
+    ]
+  },
   "c15s1-greave": {
     "file": "assets/img/c15s1-greave.jpg",
     "title": "Bronze greave (shin guard), 5th century BCE, Metropolitan Museum 06.1076",
@@ -3287,6 +3331,50 @@
     "note": "",
     "ref": "247494",
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1076)"
+  },
+  "c15s1-miltiades-helmet": {
+    "file": "assets/img/c15s1-miltiades-helmet.jpg",
+    "title": "Corinthian helmet inscribed with the name of Miltiades, c. 490 BCE, Archaeological Museum of Olympia",
+    "author": "Oren Rozen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Helmet_of_Miltiades_050911.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Helmet_of_Miltiades_050911.jpg/3840px-Helmet_of_Miltiades_050911.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Helmet of Miltiades 050911.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4752,
+      3168
+    ]
+  },
+  "c15s1-pylos-shield": {
+    "file": "assets/img/c15s1-pylos-shield.jpg",
+    "title": "Bronze shield captured from the Spartans at Pylos, 425 BCE, Ancient Agora Museum, Athens (B 262)",
+    "author": "Dorieo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bronze_spartan_shield-loot_from_the_Battle_of_Pylos_(425_BC)._Ancient_Agora_Museum_of_Athens.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Bronze_spartan_shield-loot_from_the_Battle_of_Pylos_%28425_BC%29._Ancient_Agora_Museum_of_Athens.jpg/3840px-Bronze_spartan_shield-loot_from_the_Battle_of_Pylos_%28425_BC%29._Ancient_Agora_Museum_of_Athens.jpg",
+    "width": 2600,
+    "height": 2162,
+    "note": "",
+    "ref": "File:Bronze spartan shield-loot from the Battle of Pylos (425 BC). Ancient Agora Museum of Athens.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.05,
+      0,
+      0.9,
+      0.665
+    ],
+    "sourceSize": [
+      4000,
+      4502
+    ]
   },
   "c15s2-draco-law-stone": {
     "file": "assets/img/c15s2-draco-law-stone.jpg",

@@ -1,0 +1,244 @@
+<section class="spread p3c17s2" data-part="3" data-chapter="17" data-title="The Olympic Games" data-from="-776" data-to="-520" data-dates="Events added, by tradition, 776–520 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 17, spread 2 (the Games) */
+    .p3c17s2 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p3c17s2 .xref::before { content: "\2192\2009"; }
+    .p3c17s2 .p3c17s2-lab { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
+    .p3c17s2 .p3c17s2-lab span { font-weight: 400; letter-spacing: .04em; text-transform: none; color: var(--ink-soft); font-size: 7.6pt; }
+
+    /* hero prize jar */
+    .p3c17s2 .p3c17s2-hero { margin: 0; display: flex; flex-direction: column; gap: 1.8mm; min-height: 0; }
+    .p3c17s2 .p3c17s2-hero img { flex: 1 1 auto; min-height: 0; width: 100%; object-fit: cover; object-position: 50% 45%; background: #d9d9d7; }
+    .p3c17s2 .p3c17s2-hero figcaption { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); }
+    .p3c17s2 .p3c17s2-hero figcaption b { color: var(--ink); }
+
+    /* event cards */
+    .p3c17s2 .p3c17s2-ev { display: flex; flex-direction: column; gap: 2.4mm; min-height: 0; }
+    .p3c17s2 .p3c17s2-ev .gallery { flex: 1 1 auto; min-height: 0; --cols: 4; }
+    .p3c17s2 .card { position: relative; --img-h: 45mm; }
+    .p3c17s2 .card > img, .p3c17s2 .card > .p3c17s2-blank { flex: 0 0 var(--img-h); height: var(--img-h); min-height: 0; }
+    .p3c17s2 .card .n { position: absolute; left: 0; top: 0; width: 7mm; height: 7mm; background: var(--accent); color: var(--paper);
+      font: 700 11pt/7mm var(--f-display); text-align: center; font-variant-numeric: lining-nums; z-index: 2; }
+    .p3c17s2 .card .card-body { display: flex; flex-direction: column; gap: 1mm; padding: 2mm 2.6mm 2.2mm; font: 400 7.6pt/9.9pt var(--f-sans); }
+    .p3c17s2 .card .card-body p { margin: 0; }
+    .p3c17s2 .card h4 { font-size: 13pt; margin: 0; }
+    .p3c17s2 .card .role { margin: 0; font-size: 7pt; letter-spacing: .08em; }
+    .p3c17s2 .card .pic { margin-top: auto !important; font-size: 7pt; line-height: 9pt; color: var(--ink-soft); border-top: .25mm solid var(--rule); padding-top: 1mm; }
+    .p3c17s2 .card .pic b { color: var(--ink); }
+    .p3c17s2 .p3c17s2-blank { background: var(--paper); border-bottom: .25mm solid var(--rule); }
+    .p3c17s2 .p3c17s2-blank svg { display: block; width: 100%; height: 100%; }
+    .p3c17s2 .p3c17s2-g text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; font-variant-numeric: lining-nums; }
+    .p3c17s2 .p3c17s2-g .big { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 15px; fill: #B9502B; }
+    .p3c17s2 .p3c17s2-g .sm { font-size: 2.6px; fill: #5A5048; }
+
+    /* five days strip */
+    .p3c17s2 .p3c17s2-days { display: flex; flex-direction: column; gap: 2mm; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
+    .p3c17s2 .p3c17s2-days .row { flex: 1 1 auto; display: grid; grid-template-columns: repeat(5, 1fr); column-gap: 0; }
+    .p3c17s2 .p3c17s2-days .d { padding: 0 2.6mm; border-left: .25mm solid var(--rule); display: flex; flex-direction: column; gap: 1.4mm; font: 400 8.4pt/11pt var(--f-sans); }
+    .p3c17s2 .p3c17s2-days .d:first-child { padding-left: 0; border-left: 0; }
+    .p3c17s2 .p3c17s2-days .d p { margin: 0; }
+    .p3c17s2 .p3c17s2-days .dn { font: 700 26pt/.9 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; }
+    .p3c17s2 .p3c17s2-days .dn small { font: 700 7pt/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; margin-right: 1mm; vertical-align: .9mm; }
+    .p3c17s2 .p3c17s2-days .d.key { background: color-mix(in srgb, var(--accent) 10%, transparent); padding-top: 1.4mm; padding-bottom: 1.4mm; }
+
+    /* pentathlon and kit panels */
+    .p3c17s2 .p3c17s2-pan { display: flex; flex-direction: column; gap: 2mm; border-top: .6mm solid var(--accent); padding-top: 2.2mm; min-height: 0; }
+    .p3c17s2 .p3c17s2-pan .in { flex: 1 1 auto; min-height: 0; display: grid; column-gap: 4mm; }
+    .p3c17s2 .p3c17s2-pan figure { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; min-height: 0; }
+    .p3c17s2 .p3c17s2-pan figure img { flex: 1 1 auto; min-height: 0; width: 100%; object-fit: cover; }
+    .p3c17s2 .p3c17s2-pan figcaption { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    .p3c17s2 .p3c17s2-pan figcaption b { color: var(--ink); }
+    .p3c17s2 .p3c17s2-pan .tx { display: flex; flex-direction: column; gap: 1.6mm; font: 400 8pt/10.6pt var(--f-sans); }
+    .p3c17s2 .p3c17s2-pan .tx p { margin: 0; }
+    .p3c17s2 .p3c17s2-five { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .9mm; counter-reset: p3c17s2f; }
+    .p3c17s2 .p3c17s2-five li { counter-increment: p3c17s2f; position: relative; padding-left: 6mm; }
+    .p3c17s2 .p3c17s2-five li::before { content: counter(p3c17s2f); position: absolute; left: 0; top: .2mm; width: 4.2mm; height: 4.2mm; border-radius: 50%;
+      background: var(--accent); color: var(--paper); font: 700 7pt/4.2mm var(--f-sans); text-align: center; }
+    .p3c17s2 .p3c17s2-kt { margin: 0; font: 400 8pt/10.6pt var(--f-sans); }
+    .p3c17s2 .p3c17s2-k1, .p3c17s2 .p3c17s2-k2 { flex: 1 1 0; }
+    .p3c17s2 .p3c17s2-k1 img { object-fit: cover; object-position: 50% 50%; background: #ececea; }
+    .p3c17s2 .p3c17s2-k2 img { object-fit: cover; object-position: 50% 60%; }
+
+    .p3c17s2 .box.myth .claim { font-size: 10.5pt; line-height: 13.4pt; }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 17 · The Olympic Games</div>
+    <h1>Oil, Dust and Olive</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c1 / c7e; grid-row: r3 / r3e; align-self: center">A festival of Zeus every four years, with sport we would recognize and rules we would not: <b>no weight classes, no time limits, no clothes, and a crown of leaves for a prize.</b></p>
+
+  <div class="text cols-2 dropcap" style="grid-column: c1 / c7e; grid-row: r4 / r8e">
+    <p>Greeks dated the first Games to 776 BCE, but this traditional date was worked out about 400 BCE from a victor list that even Plutarch doubted. For the first decades, traditionally, there was one event: the stadion, a sprint the length of the stadium.</p>
+    <h3>Greeks only</h3>
+    <p>Only free Greek men and boys could compete. Herodotus tells how Alexander I of Macedon had to prove he was Greek before he was allowed to run.</p>
+    <h3>Judges and rods</h3>
+    <p>By the 300s BCE ten judges, the Hellanodikai (“judges of the Greeks”), ran the Games. Athletes swore “that they will be guilty of no foul play” (Pausanias, tr. Frazer). Runners who started early were “beaten with rods” (Herodotus, tr. Macaulay).</p>
+  </div>
+
+  <figure class="p3c17s2-hero" style="grid-column: c8 / c12e; grid-row: r1 / r6e">
+    <img data-img="c17s2-prize-jar-athena" alt="A black-figure amphora: the goddess Athena strides forward with spear and round shield between two columns">
+    <figcaption><b>A prize from Athens:</b> Athena on a jar of olive oil from the Panathenaic Games, c. 530 BCE. Its back is card 1. Met, New York.</figcaption>
+  </figure>
+
+  <div class="text" style="grid-column: c8 / c12e; grid-row: r7 / r8e">
+    <h3>Prizes</h3>
+    <p>At Olympia the prize was a crown of wild olive from a sacred tree behind the temple of Zeus. At home came cash, free meals for life and statues; Solon set an Athenian victor’s reward at 500 drachmas. Athens paid in oil: dozens of jars inscribed “one of the prizes from Athens”.</p>
+  </div>
+
+  <div class="p3c17s2-days" style="grid-column: c1 / c12e; grid-row: r9 / r10e">
+    <h3 class="p3c17s2-lab">Five days at Olympia <span>· the length of the Games by Pindar’s time. One modern reconstruction, after Judith Swaddling (1980):</span></h3>
+    <div class="row">
+      <div class="d"><div class="dn"><small>Day</small>1</div><p>Oaths before Zeus of Oaths. Boys’ events.</p></div>
+      <div class="d"><div class="dn"><small>Day</small>2</div><p>Chariot and horse races. Pentathlon.</p></div>
+      <div class="d key"><div class="dn"><small>Day</small>3</div><p>100 oxen sacrificed to Zeus <span class="xref" data-chapter="12">Chapter 12</span>. Foot races.</p></div>
+      <div class="d"><div class="dn"><small>Day</small>4</div><p>Wrestling, boxing, pankration, race in armor.</p></div>
+      <div class="d"><div class="dn"><small>Day</small>5</div><p>Crowning at the temple of Zeus. Feasting.</p></div>
+    </div>
+  </div>
+
+  <aside class="box myth" style="grid-column: c1 / c6e; grid-row: r11 / r12e">
+    <p class="claim">During the Olympic truce all wars stopped.</p>
+    <p class="truth">The truce protected people traveling to and from the Games; it did not stop wars. In 420 BCE Sparta was fined for sending troops into Elean land during the truce, then banned.</p>
+  </aside>
+
+  <aside class="box epic" style="grid-column: c7 / c12e; grid-row: r11 / r12e">
+    <h3>Sport in Homer</h3>
+    <p>Homer’s heroes compete in funeral games for Patroclus <span class="xref" data-chapter="7">Chapter 7</span>, and Odysseus hurls a stone discus at the Phaeacians’ games <span class="xref" data-chapter="8">Chapter 8</span>. EPIC’s contest is the bow, in <i>The Ithaca Saga</i>.</p>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <div class="p3c17s2-ev" style="grid-column: c13 / c24e; grid-row: r1 / r8e">
+    <h3 class="p3c17s2-lab">The events <span>· in the order they were added, all dates by tradition</span></h3>
+    <div class="gallery">
+      <article class="card">
+        <span class="n">1</span>
+        <img data-img="c17s2-runners-euphiletos" style="--pos: 50% 52%" alt="Black-figure painting of bearded runners in full stride, arms pumping">
+        <div class="card-body">
+          <h4>Foot races</h4>
+          <div class="role">776 · 724 · 720 BCE</div>
+          <p>Stadion: one length, about 192 m. Diaulos: two lengths. Long race: up to about 4.8 km.</p>
+          <p class="pic"><b>Prize jar,</b> c. 530 BCE · Met</p>
+        </div>
+      </article>
+      <article class="card">
+        <span class="n">2</span>
+        <img data-img="c17s2-wrestlers-munich" style="--pos: 50% 62%" alt="Black-figure painting of two bearded wrestlers locked head to head, a robed man with a long rod at left">
+        <div class="card-body">
+          <h4>Wrestling</h4>
+          <div class="role">708 BCE</div>
+          <p>Three throws won. A judge or trainer with a rod looks on.</p>
+          <p class="pic"><b>Prize jar,</b> c. 490 BCE · Munich</p>
+        </div>
+      </article>
+      <article class="card">
+        <span class="n">3</span>
+        <img data-img="c17s2-boxers-oinochoe" style="--pos: 50% 50%" alt="Black-figure painting of two young boxers squaring up, fists raised, between a seated and a standing onlooker">
+        <div class="card-body">
+          <h4>Boxing</h4>
+          <div class="role">688 BCE</div>
+          <p>Leather straps, no rounds, no weight classes: a bout lasted until one man gave up.</p>
+          <p class="pic"><b>Jug,</b> c. 550–540 BCE · Cleveland</p>
+        </div>
+      </article>
+      <article class="card">
+        <span class="n">4</span>
+        <img data-img="c17s2-chariot-kleophrades" style="--pos: 55% 45%" alt="Black-figure painting of a charioteer driving four galloping horses">
+        <div class="card-body">
+          <h4>Chariot race</h4>
+          <div class="role">Four horses · 680 BCE</div>
+          <p>The owner, not the driver, won. So could a woman: Cynisca (next pages).</p>
+          <p class="pic"><b>Prize jar,</b> c. 525–500 BCE · Met</p>
+        </div>
+      </article>
+      <article class="card">
+        <span class="n">5</span>
+        <img data-img="c17s2-pankration-kleophrades" style="--pos: 50% 40%" alt="Black-figure painting of one naked fighter kicking another while a robed judge raises a forked rod">
+        <div class="card-body">
+          <h4>Pankration</h4>
+          <div class="role">648 BCE</div>
+          <p>Punching, kicking, choking were allowed; only biting and eye gouging were banned.</p>
+          <p class="pic"><b>Prize jar,</b> c. 500 BCE · Met</p>
+        </div>
+      </article>
+      <article class="card">
+        <span class="n">6</span>
+        <img data-img="c17s2-horse-race-eucharides" style="--pos: 50% 50%" alt="Black-figure painting of two naked jockeys riding galloping horses">
+        <div class="card-body">
+          <h4>Horse race</h4>
+          <div class="role">648 BCE</div>
+          <p>Owners hired jockeys and took the crown, even when absent.</p>
+          <p class="pic"><b>Prize jar,</b> c. 490 BCE · Met</p>
+        </div>
+      </article>
+      <article class="card">
+        <span class="n">7</span>
+        <div class="p3c17s2-blank">
+          <svg class="p3c17s2-g" viewBox="0 0 46 37" preserveAspectRatio="xMidYMid meet" role="img" aria-label="An age scale from 10 to 20, with 12 to 17 highlighted">
+            <text class="big" x="23" y="19" text-anchor="middle">12–17</text>
+            <g stroke="#5A5048" stroke-width=".25">
+              <line x1="5" y1="26" x2="41" y2="26"/>
+              <path d="M5 24.8 V27.2 M8.6 25.4 V26.6 M12.2 25.4 V26.6 M15.8 25.4 V26.6 M19.4 25.4 V26.6 M23 24.8 V27.2 M26.6 25.4 V26.6 M30.2 25.4 V26.6 M33.8 25.4 V26.6 M37.4 25.4 V26.6 M41 24.8 V27.2"/>
+            </g>
+            <rect x="12.2" y="25" width="18" height="2" fill="#B9502B"/>
+            <text class="sm" x="5" y="31.4" text-anchor="middle">10</text>
+            <text class="sm" x="23" y="31.4" text-anchor="middle">15</text>
+            <text class="sm" x="41" y="31.4" text-anchor="middle">20</text>
+          </svg>
+        </div>
+        <div class="card-body">
+          <h4>Boys’ events</h4>
+          <div class="role">632 BCE</div>
+          <p>Voted in by “a resolution of the Eleans” (Pausanias, tr. Frazer).</p>
+          <p class="pic"><b>Ages:</b> perhaps 12 to 17 (Kyle)</p>
+        </div>
+      </article>
+      <article class="card">
+        <span class="n">8</span>
+        <img data-img="c17s2-armed-race-munich" style="--pos: 50% 55%" alt="Black-figure painting of four runners in helmets carrying large round shields with painted emblems">
+        <div class="card-body">
+          <h4>Race in armor</h4>
+          <div class="role">520 BCE</div>
+          <p>Two lengths in helmet and shin guards, with a shield.</p>
+          <p class="pic"><b>Jar,</b> c. 540 BCE · Munich</p>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <div class="p3c17s2-pan" style="grid-column: c13 / c20e; grid-row: r9 / r12e">
+    <h3 class="p3c17s2-lab">Pentathlon <span>· 708 BCE</span></h3>
+    <div class="in" style="grid-template-columns: 1fr 38mm">
+      <figure>
+        <img data-img="c17s2-pentathlon-bm" style="--pos: 50% 50%" alt="Black-figure painting of naked athletes: a jumper swinging weights, javelin throwers and a discus thrower">
+        <figcaption><b>Jumper, javelin and discus throwers</b> on a prize jar, c. 530–520 BCE. British Museum.</figcaption>
+      </figure>
+      <div class="tx">
+        <ol class="p3c17s2-five">
+          <li>Discus</li>
+          <li>Javelin, thrown with a thong</li>
+          <li>Long jump, with hand-held weights</li>
+          <li>Stadion</li>
+          <li>Wrestling</li>
+        </ol>
+        <p>How the winner was decided is still debated.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="p3c17s2-pan" style="grid-column: c21 / c24e; grid-row: r9 / r12e">
+    <h3 class="p3c17s2-lab">Naked and oiled</h3>
+    <p class="p3c17s2-kt">Athletes scraped off oil and dust with a curved strigil.</p>
+    <figure class="p3c17s2-k1">
+      <img data-img="c17s2-strigil-bronze" alt="A curved bronze scraper with a looped handle">
+      <figcaption><b>Strigil,</b> 400s–300s BCE. Met.</figcaption>
+    </figure>
+    <figure class="p3c17s2-k2">
+      <img data-img="c17s2-aryballos-cockleshell" alt="A small clay oil flask shaped like three cockleshells">
+      <figcaption><b>Oil flask,</b> late 500s–early 400s BCE. Cleveland.</figcaption>
+    </figure>
+  </div>
+
+</section>
