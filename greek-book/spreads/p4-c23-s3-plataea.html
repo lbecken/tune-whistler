@@ -1,0 +1,200 @@
+<section class="spread p4c23s3" data-part="4" data-chapter="23" data-title="Salamis and Plataea" data-from="-479" data-to="-479" data-dates="Plataea and Mycale, 479 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 23, spread 3 */
+    .p4c23s3 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p4c23s3 .xref::before { content: "\2192\2009"; }
+
+    /* army chart */
+    .p4c23s3 .p4c23s3-dia { margin: 0; }
+    .p4c23s3 .p4c23s3-dia svg { display: block; width: 100%; height: 100%; }
+    .p4c23s3 .p4c23s3-g text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; font-size: 2.65px; font-variant-numeric: lining-nums; }
+    .p4c23s3 .p4c23s3-g .cap { font-weight: 700; letter-spacing: .14em; fill: #A3232E; }
+    .p4c23s3 .p4c23s3-g .lb { font-weight: 700; font-size: 2.8px; }
+    .p4c23s3 .p4c23s3-g .num { font-weight: 700; font-size: 2.8px; fill: #A3232E; }
+    .p4c23s3 .p4c23s3-g .sm { fill: #5A5048; font-size: 2.5px; }
+    .p4c23s3 .p4c23s3-g .it { font-style: italic; fill: #5A5048; font-size: 2.55px; }
+    .p4c23s3 .p4c23s3-g .big { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 10px; fill: #A3232E; }
+    .p4c23s3 .p4c23s3-g .rl { stroke: #B5A68E; stroke-width: .25; fill: none; }
+
+    /* story box with a picture */
+    .p4c23s3 .p4c23s3-story { display: grid; grid-template-columns: 22mm 1fr; column-gap: 4mm; row-gap: 1.6mm; align-content: start; }
+    .p4c23s3 .p4c23s3-story::before { grid-column: 1 / -1; }
+    .p4c23s3 .p4c23s3-story figure { grid-column: 1; grid-row: 2 / span 2; margin: 0; display: flex; flex-direction: column; gap: 1.4mm; }
+    .p4c23s3 .p4c23s3-story figure img { width: 22mm; height: 18mm; object-fit: cover; object-position: 50% 55%; mix-blend-mode: multiply; }
+    .p4c23s3 .p4c23s3-story figcaption { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    .p4c23s3 .p4c23s3-story figcaption b { color: var(--ink); }
+    .p4c23s3 .p4c23s3-story h3, .p4c23s3 .p4c23s3-story p { grid-column: 2; margin: 0; }
+
+    /* right-page head */
+    .p4c23s3 .p4c23s3-rh { display: flex; align-items: flex-end; justify-content: space-between; gap: 6mm; border-bottom: .6mm solid var(--accent); padding-bottom: 2mm; }
+    .p4c23s3 .p4c23s3-rh h2 { font: 600 24pt/1 var(--f-display); color: var(--ink); margin: 0; }
+    .p4c23s3 .p4c23s3-rh p { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); margin: 0; text-align: right; }
+
+    /* object text */
+    .p4c23s3 .p4c23s3-obj { display: flex; flex-direction: column; gap: 3.4mm; font: 400 9.6pt/13.6pt var(--f-sans); }
+    .p4c23s3 .p4c23s3-obj h3 { font: 600 17pt/17pt var(--f-display); color: var(--ink); margin: 0; }
+    .p4c23s3 .p4c23s3-obj p { margin: 0; }
+    .p4c23s3 .p4c23s3-obj .q small { display: block; margin-top: .8mm; font: 400 7.2pt/9pt var(--f-sans); font-style: normal; color: var(--ink-soft); }
+    .p4c23s3 .p4c23s3-obj .q { font: italic 400 14pt/18pt var(--f-serif); border-left: .6mm solid var(--accent); padding-left: 2.6mm; }
+
+    /* horizontal Mythbuster */
+    .p4c23s3 .p4c23s3-myth { display: grid; grid-template-columns: 1fr 30mm; grid-template-rows: auto auto 1fr; column-gap: 5mm; row-gap: 2mm; align-items: start; }
+    .p4c23s3 .p4c23s3-myth .claim { grid-column: 1; grid-row: 2; } .p4c23s3 .p4c23s3-myth .truth { grid-column: 1; grid-row: 3; }
+    .p4c23s3 .p4c23s3-myth .p4c23s3-stat { grid-column: 2; grid-row: 2 / 4; align-self: stretch; justify-content: center; }
+    .p4c23s3 .p4c23s3-myth::before { grid-column: 1 / -1; justify-self: start; }
+    .p4c23s3 .p4c23s3-myth .claim { font: italic 500 16.5pt/19pt var(--f-display); color: var(--ink); }
+    .p4c23s3 .p4c23s3-myth .truth { font: 400 9pt/12.4pt var(--f-sans); color: var(--ink); }
+    .p4c23s3 .p4c23s3-myth .claim::before { top: 1.4mm; } .p4c23s3 .p4c23s3-myth .truth::before { top: 1mm; }
+    .p4c23s3 .p4c23s3-stat { display: flex; flex-direction: column; gap: 1mm; border-left: .25mm solid var(--rule); padding-left: 4mm; }
+    .p4c23s3 .p4c23s3-stat span { font: 600 30pt/1 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; }
+    .p4c23s3 .p4c23s3-stat small { font: 400 7.4pt/9.4pt var(--f-sans); color: var(--ink-soft); }
+
+    /* bottom row */
+    .p4c23s3 .p4c23s3-tx { display: flex; flex-direction: column; gap: 1.6mm; font: 400 8.4pt/11.4pt var(--f-sans); }
+    .p4c23s3 .p4c23s3-tx h3 { font: 600 15pt/15.5pt var(--f-display); color: var(--ink); margin: 0; }
+    .p4c23s3 .p4c23s3-tx p { margin: 0; }
+    .p4c23s3 .card { border-top: .9mm solid var(--accent); }
+    .p4c23s3 .card .card-body { height: 100%; box-sizing: border-box; display: flex; flex-direction: column; gap: 1.2mm; padding: 2.6mm 3mm 3mm; font: 400 8pt/10.8pt var(--f-sans); }
+    .p4c23s3 .card .card-body p { margin: 0; }
+    .p4c23s3 .card h4 { margin: 0; font-size: 14pt; line-height: 15pt; }
+    .p4c23s3 .card .role { margin: 0; }
+    .p4c23s3 .box.elsewhere li { font-size: 9.4pt; line-height: 13.4pt; }
+    .p4c23s3 .p4c23s3-n { margin-top: auto; display: flex; align-items: baseline; gap: 2mm; border-top: .25mm solid var(--rule); padding-top: 1.4mm; }
+    .p4c23s3 .p4c23s3-n span { font: 700 20pt/1 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; }
+    .p4c23s3 .p4c23s3-n small { font: 600 7.4pt/9.4pt var(--f-sans); color: var(--ink-soft); }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r2e">
+    <div class="kicker">Chapter 23 · Salamis and Plataea</div>
+    <h1>Finished on Land</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Salamis did not end the war. Xerxes went home, but his general Mardonius stayed in Greece with an army. In 479 a Greek army led by Sparta <b>finished the job on land.</b></p>
+
+  <div class="text dropcap" style="grid-column: c1 / c5e; grid-row: r3 / r9e">
+    <p>That winter Mardonius, through Alexander of Macedon, offered Athens its land back and more. The Athenians answered: “as long as the sun holds the course whereby he now goes, we will make no agreement with Xerxes” (Herodotus, tr. Godley, 1924) <span class="xref" data-chapter="13">Chapter 13</span>. In summer 479 he burned Athens again.</p>
+    <p>Sparta finally marched under the regent Pausanias (not the travel writer), guardian of Leonidas’ young son.</p>
+    <h3>The night retreat</h3>
+    <p>Persian horsemen “troubled and choked the Gargaphian spring”, the Greeks’ water, so they pulled back by night. One Spartan officer, Amompharetus, refused; Herodotus says he dropped a stone at Pausanias’ feet as his “pebble”, a vote against running away.</p>
+    <h3>The battle</h3>
+    <p>Mardonius attacked. “Now the Persians were neither the less valorous nor the weaker; but they had no armour”, wrote Herodotus. A Spartan, Aeimnestus, killed Mardonius (Plutarch calls him Arimnestus and adds a stone), and the Greeks stormed his camp.</p>
+    <p>Aristodemus, the only one of the 300 to come home from Thermopylae, fought recklessly to die and was still denied honors <span class="xref" data-chapter="22">Chapter 22</span></p>
+  </div>
+
+  <aside class="box p4c23s3-story" data-label="A story Herodotus tells" style="grid-column: c1 / c5e; grid-row: r10 / r12e">
+    <figure>
+      <img data-img="c23s3-achaemenid-gold-vessel" alt="A gold drinking vessel shaped like a horn, ending in the front half of a roaring lion-like beast.">
+      <figcaption><b>Persian gold</b> vessel, 400s BCE. Met.</figcaption>
+    </figure>
+    <h3>Two dinners</h3>
+    <p>Pausanias had Mardonius’ cooks lay out a Persian feast and his own servants a Spartan supper. He laughed at “the foolishness of the leader of the Medes; who, with such provision for life as you see, came hither to take away from us ours, that is so pitiful.” Urged to take revenge on Mardonius’ body, he refused.</p>
+  </aside>
+
+  <figure class="map natural" data-svg="assets/maps/plataea-479.svg" style="grid-column: c6 / c12e; grid-row: r3 / r6e"></figure>
+
+  <figure class="p4c23s3-dia" style="grid-column: c6 / c12e; grid-row: r7 / r12e">
+    <svg class="p4c23s3-g" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 109.2 123" preserveAspectRatio="xMidYMin meet" role="img" aria-label="Herodotus' figures for the Greek army at Plataea, one square for 500 hoplites: Sparta 10,000, Athens 8,000, Corinth 5,000, Megara 3,000, Sicyon 3,000, Tegea 1,500, fifteen other contingents 8,200; 38,700 hoplites in all. Below: the Greek dead, 159 named by Herodotus against 1,360 in Plutarch.">
+      <text class="cap" x="0" y="3">THE GREEK ARMY, AS HERODOTUS COUNTS IT</text>
+      <text class="it" x="0" y="7">Hoplites (heavy infantry) · one square = 500 men</text>
+<!-- ROWS-START --><text class="lb" x="0" y="14.1">Sparta</text>
+      <text class="sm" x="0" y="17.1">Spartiates and perioikoi</text>
+      <text class="num" x="33.6" y="14.1" text-anchor="end">10,000</text>
+      <g fill="#A3232E"><rect x="36.00" y="11.50" width="3.0" height="3.0"/><rect x="39.60" y="11.50" width="3.0" height="3.0"/><rect x="43.20" y="11.50" width="3.0" height="3.0"/><rect x="46.80" y="11.50" width="3.0" height="3.0"/><rect x="50.40" y="11.50" width="3.0" height="3.0"/><rect x="54.00" y="11.50" width="3.0" height="3.0"/><rect x="57.60" y="11.50" width="3.0" height="3.0"/><rect x="61.20" y="11.50" width="3.0" height="3.0"/><rect x="64.80" y="11.50" width="3.0" height="3.0"/><rect x="68.40" y="11.50" width="3.0" height="3.0"/><rect x="72.00" y="11.50" width="3.0" height="3.0"/><rect x="75.60" y="11.50" width="3.0" height="3.0"/><rect x="79.20" y="11.50" width="3.0" height="3.0"/><rect x="82.80" y="11.50" width="3.0" height="3.0"/><rect x="86.40" y="11.50" width="3.0" height="3.0"/><rect x="90.00" y="11.50" width="3.0" height="3.0"/><rect x="93.60" y="11.50" width="3.0" height="3.0"/><rect x="97.20" y="11.50" width="3.0" height="3.0"/><rect x="100.80" y="11.50" width="3.0" height="3.0"/><rect x="104.40" y="11.50" width="3.0" height="3.0"/></g>
+      <text class="lb" x="0" y="21.7">Athens</text>
+      <text class="num" x="33.6" y="21.7" text-anchor="end">8,000</text>
+      <g fill="#A3232E"><rect x="36.00" y="19.10" width="3.0" height="3.0"/><rect x="39.60" y="19.10" width="3.0" height="3.0"/><rect x="43.20" y="19.10" width="3.0" height="3.0"/><rect x="46.80" y="19.10" width="3.0" height="3.0"/><rect x="50.40" y="19.10" width="3.0" height="3.0"/><rect x="54.00" y="19.10" width="3.0" height="3.0"/><rect x="57.60" y="19.10" width="3.0" height="3.0"/><rect x="61.20" y="19.10" width="3.0" height="3.0"/><rect x="64.80" y="19.10" width="3.0" height="3.0"/><rect x="68.40" y="19.10" width="3.0" height="3.0"/><rect x="72.00" y="19.10" width="3.0" height="3.0"/><rect x="75.60" y="19.10" width="3.0" height="3.0"/><rect x="79.20" y="19.10" width="3.0" height="3.0"/><rect x="82.80" y="19.10" width="3.0" height="3.0"/><rect x="86.40" y="19.10" width="3.0" height="3.0"/><rect x="90.00" y="19.10" width="3.0" height="3.0"/></g>
+      <text class="lb" x="0" y="29.3">Corinth</text>
+      <text class="num" x="33.6" y="29.3" text-anchor="end">5,000</text>
+      <g fill="#A3232E"><rect x="36.00" y="26.70" width="3.0" height="3.0"/><rect x="39.60" y="26.70" width="3.0" height="3.0"/><rect x="43.20" y="26.70" width="3.0" height="3.0"/><rect x="46.80" y="26.70" width="3.0" height="3.0"/><rect x="50.40" y="26.70" width="3.0" height="3.0"/><rect x="54.00" y="26.70" width="3.0" height="3.0"/><rect x="57.60" y="26.70" width="3.0" height="3.0"/><rect x="61.20" y="26.70" width="3.0" height="3.0"/><rect x="64.80" y="26.70" width="3.0" height="3.0"/><rect x="68.40" y="26.70" width="3.0" height="3.0"/></g>
+      <text class="lb" x="0" y="36.9">Megara</text>
+      <text class="num" x="33.6" y="36.9" text-anchor="end">3,000</text>
+      <g fill="#A3232E"><rect x="36.00" y="34.30" width="3.0" height="3.0"/><rect x="39.60" y="34.30" width="3.0" height="3.0"/><rect x="43.20" y="34.30" width="3.0" height="3.0"/><rect x="46.80" y="34.30" width="3.0" height="3.0"/><rect x="50.40" y="34.30" width="3.0" height="3.0"/><rect x="54.00" y="34.30" width="3.0" height="3.0"/></g>
+      <text class="lb" x="0" y="44.5">Sicyon</text>
+      <text class="num" x="33.6" y="44.5" text-anchor="end">3,000</text>
+      <g fill="#A3232E"><rect x="36.00" y="41.90" width="3.0" height="3.0"/><rect x="39.60" y="41.90" width="3.0" height="3.0"/><rect x="43.20" y="41.90" width="3.0" height="3.0"/><rect x="46.80" y="41.90" width="3.0" height="3.0"/><rect x="50.40" y="41.90" width="3.0" height="3.0"/><rect x="54.00" y="41.90" width="3.0" height="3.0"/></g>
+      <text class="lb" x="0" y="52.1">Tegea</text>
+      <text class="num" x="33.6" y="52.1" text-anchor="end">1,500</text>
+      <g fill="#A3232E"><rect x="36.00" y="49.50" width="3.0" height="3.0"/><rect x="39.60" y="49.50" width="3.0" height="3.0"/><rect x="43.20" y="49.50" width="3.0" height="3.0"/></g>
+      <text class="lb" x="0" y="59.7">15 others</text>
+      <text class="sm" x="0" y="62.7">Aegina, Plataea, Troezen…</text>
+      <text class="num" x="33.6" y="59.7" text-anchor="end">8,200</text>
+      <g fill="#8C8279"><rect x="36.00" y="57.10" width="3.0" height="3.0"/><rect x="39.60" y="57.10" width="3.0" height="3.0"/><rect x="43.20" y="57.10" width="3.0" height="3.0"/><rect x="46.80" y="57.10" width="3.0" height="3.0"/><rect x="50.40" y="57.10" width="3.0" height="3.0"/><rect x="54.00" y="57.10" width="3.0" height="3.0"/><rect x="57.60" y="57.10" width="3.0" height="3.0"/><rect x="61.20" y="57.10" width="3.0" height="3.0"/><rect x="64.80" y="57.10" width="3.0" height="3.0"/><rect x="68.40" y="57.10" width="3.0" height="3.0"/><rect x="72.00" y="57.10" width="3.0" height="3.0"/><rect x="75.60" y="57.10" width="3.0" height="3.0"/><rect x="79.20" y="57.10" width="3.0" height="3.0"/><rect x="82.80" y="57.10" width="3.0" height="3.0"/><rect x="86.40" y="57.10" width="3.0" height="3.0"/><rect x="90.00" y="57.10" width="3.0" height="3.0"/></g>
+      <rect x="93.60" y="57.10" width="3.0" height="3.0" fill="none" stroke="#8C8279" stroke-width=".25" stroke-dasharray=".6 .5"/><rect x="93.60" y="57.10" width="1.20" height="3.0" fill="#8C8279"/>
+      <path class="rl" d="M0 65.3 H109.2"/>
+      <text class="num" x="33.6" y="70.7" text-anchor="end" style="font-size:3.4px">38,700</text>
+      <text class="lb" x="36" y="70.7">hoplites in all</text>
+      <text x="0" y="76.1">Add 69,500 light-armed men, 35,000 of them helots, and 1,800 Thespians:</text>
+      <text x="0" y="79.7">110,000 in all, Herodotus says.</text>
+      <text class="cap" x="0" y="85.3">THE PERSIAN SIDE</text>
+      <text x="0" y="89.3">300,000, he says, plus Greek allies (Thebans, Thessalians, Macedonians</text>
+      <text x="0" y="92.9">and others) that he guesses at 50,000. Historians think all these figures</text>
+      <text x="0" y="96.5">far too high.</text>
+      <path class="rl" d="M0 100.5 H109.2"/>
+      <text class="cap" x="0" y="105.5">THE GREEK DEAD: TWO ANCIENT FIGURES</text>
+      <text class="big" x="0" y="116.5">159</text>
+      <text class="lb" x="19.5" y="110.5">Herodotus</text>
+      <text class="sm" x="19.5" y="113.9">91 Spartans, 17 Tegeans,</text>
+      <text class="sm" x="19.5" y="117.1">52 Athenians</text>
+      <path class="rl" d="M55 107.5 V117.5"/>
+      <text class="big" x="59" y="116.5">1,360</text>
+      <text class="lb" x="87" y="110.5">Plutarch</text>
+      <text class="sm" x="87" y="113.9">Greeks</text>
+      <text class="sm" x="87" y="117.1">killed in all</text>
+      <text class="it" x="0" y="122.5">Herodotus also says 600 Megarians and Phliasians fell to Theban cavalry.</text><!-- ROWS-END -->
+    </svg>
+  </figure>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <div class="p4c23s3-rh" style="grid-column: c13 / c24e; grid-row: r1 / r1e">
+    <h2>What the Victory Left Behind</h2>
+  </div>
+
+  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r2 / r10e">
+    <img data-img="c23s3-serpent-column" style="--pos: 50% 40%" alt="A twisted bronze column, made of three snake bodies coiled together, standing in a sunken enclosure in a city square.">
+    <figcaption><b>Headless since about 1700.</b> The Serpent Column in Istanbul’s Hippodrome. The city names run round eleven of its coils.</figcaption>
+  </figure>
+
+  <div class="p4c23s3-obj" style="grid-column: c17 / c20e; grid-row: r2 / r6e">
+    <span class="label">Object in focus</span>
+    <h3>The Serpent Column</h3>
+    <p>From the spoils the Greeks gave Delphi a gold tripod on “the bronze three-headed serpent” (Herodotus). Pausanias carved his own boast on it:</p>
+    <p class="q">The Mede defeated, great Pausanias raised / This monument, that Phœbus might be praised.<small>Thucydides, tr. Crawley (Everyman ed.)</small></p>
+    <p>The Spartans erased it and listed 31 cities: “These fought the war”. Constantine moved it to Constantinople.</p>
+  </div>
+
+  <figure class="fig" style="grid-column: c21 / c24e; grid-row: r2 / r6e">
+    <img data-img="c23s3-serpent-head" style="--pos: 40% 50%" alt="The bronze upper jaw of a snake's head, with a hollow eye socket and a ridged lip, on a museum stand.">
+    <figcaption><b>One jaw survives,</b> found in 1848. Istanbul Archaeological Museums.</figcaption>
+  </figure>
+
+  <aside class="box myth p4c23s3-myth" style="grid-column: c17 / c24e; grid-row: r7 / r8e">
+    <p class="claim">All of Greece united to defeat Persia.</p>
+    <p class="truth">Greece had about 1,000 or more city-states <span class="xref" data-chapter="13">Chapter 13</span>. Thebes, Thessaly and Macedon fought for the King; Argos stayed out.</p>
+    <div class="p4c23s3-stat"><span>31</span><small>cities on the column</small></div>
+  </aside>
+
+  <div class="p4c23s3-tx" style="grid-column: c17 / c20e; grid-row: r9 / r10e">
+    <h3>Mycale, the same day</h3>
+    <p>That afternoon, says Herodotus, the Greek fleet under Sparta’s king Leotychidas stormed the Persian camp at Mycale and burned the ships: “Thus did Ionia for the second time revolt from the Persians” <span class="xref" data-chapter="21">Chapter 21</span>. The Athenians took Sestos and carried home the cables of Xerxes’ bridges. Herodotus’ book ends there <span class="xref" data-chapter="24">Chapter 24</span></p>
+  </div>
+
+  <div class="gallery" style="--cols: 2; grid-column: c13 / c24e; grid-row: r11 / r12e">
+    <article class="card"><div class="card-body">
+      <h4>Themistocles</h4>
+      <div class="role">Victor of Salamis</div>
+      <p>Later ostracized, he fled to Persia and ended his life at Magnesia <span class="xref" data-chapter="26">Chapter 26</span></p>
+      <div class="p4c23s3-n"><span>50</span><small>talents a year from Magnesia, “for bread” (Thucydides)</small></div>
+    </div></article>
+    <article class="card"><div class="card-body">
+      <h4>Pausanias</h4>
+      <div class="role">Victor of Plataea</div>
+      <p>Accused of dealings with Persia, he hid in a temple at Sparta. The ephors walled him in and “reduced him by starvation” (Thucydides) <span class="xref" data-chapter="25">Chapter 25</span></p>
+      <div class="p4c23s3-n"><span>2</span><small>bronze statues Delphi ordered in amends</small></div>
+    </div></article>
+  </div>
+
+  <aside class="box elsewhere" style="grid-column: c21 / c24e; grid-row: r9 / r10e">
+    <ul><li><b>Sicily, 480 BCE</b>At Himera the Sicilian Greeks defeated Carthage. Since 2008 archaeologists have found soldiers’ mass graves there, and 18 horse burials.</li></ul>
+  </aside>
+</section>

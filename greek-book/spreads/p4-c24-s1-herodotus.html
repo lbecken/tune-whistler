@@ -1,0 +1,267 @@
+<section class="spread p4c24s1" data-part="4" data-chapter="24" data-title="Herodotus Invents History" data-from="-484" data-to="-425" data-dates="Herodotus, born c. 484 BCE, died probably 420s">
+
+  <style>
+    /* scoped to this spread: Chapter 24, spread 1 (p4-c24-s1) */
+    .p4c24s1 { --c24-ok: #4E6B34; --c24-mid: #A87418; --c24-bad: #A3232E; --c24-doubt: #1D5C85; }
+    .p4c24s1 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p4c24s1 .xref::before { content: "\2192\2009"; }
+
+    /* hero portrait */
+    .p4c24s1 .p4c24s1-hero { background: #6d6a66; }
+    .p4c24s1 .p4c24s1-hero figcaption { max-width: 74mm; }
+
+    /* head and main text */
+    .p4c24s1 .chapter-head h1 { line-height: .96; }
+    .p4c24s1 .p4c24s1-main p { font: 400 8.6pt/12pt var(--f-serif); margin: 0; }
+    .p4c24s1 .p4c24s1-main p + p { text-indent: 4mm; }
+    .p4c24s1 .p4c24s1-main { column-count: 2; column-gap: 4mm; }
+    .p4c24s1 .p4c24s1-left { display: flex; flex-direction: column; gap: 4.4mm; }
+    .p4c24s1 .p4c24s1-left .p4c24s1-met { margin-top: auto; }
+    .p4c24s1 .p4c24s1-met { border-top: .25mm solid var(--rule); padding-top: 1.8mm; font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); }
+    .p4c24s1 .p4c24s1-met b { color: var(--ink); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 7pt; margin-right: 1.4mm; }
+
+    /* section labels */
+    .p4c24s1 .p4c24s1-lbl { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
+    .p4c24s1 .p4c24s1-sec { border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
+
+    /* method band */
+    .p4c24s1 .p4c24s1-method { display: grid; grid-template-columns: 109.3mm 1fr; column-gap: 6mm; align-content: start; }
+    .p4c24s1 .p4c24s1-method .p4c24s1-lbl { grid-column: 1 / -1; margin-bottom: 2.4mm; }
+    .p4c24s1 .p4c24s1-rule { margin: 0; }
+    .p4c24s1 .p4c24s1-rule blockquote { margin: 0; font: italic 400 14.5pt/17.6pt var(--f-serif); color: var(--ink); text-indent: -2.4mm; padding-left: 2.4mm; }
+    .p4c24s1 .p4c24s1-rule cite { display: block; margin-top: 1.6mm; padding-left: 2.4mm; font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); font-style: normal; }
+    .p4c24s1 .p4c24s1-tools { display: flex; flex-direction: column; gap: 2mm; border-left: .25mm solid var(--rule); padding-left: 4mm; }
+    .p4c24s1 .p4c24s1-tools p { margin: 0; font: 400 7.9pt/10.6pt var(--f-sans); color: var(--ink); }
+    .p4c24s1 .p4c24s1-tools p b { display: block; font: 700 7pt/1.2 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: .6mm; }
+    .p4c24s1 .p4c24s1-tools i.q { font-family: var(--f-serif); font-size: 8.4pt; }
+
+    /* boxes */
+    .p4c24s1 .box.myth .claim { font-size: 10.5pt; line-height: 13pt; }
+    .p4c24s1 .box.myth .truth { font-size: 8.4pt; line-height: 11.4pt; }
+    .p4c24s1 .box.epic::before { content: "Odyssey connection"; background-size: calc(100% - 38mm) .3mm; }
+    .p4c24s1 .box.epic p { font-size: 8.4pt; line-height: 11.6pt; }
+
+    /* gallery header and key */
+    .p4c24s1 .p4c24s1-ghead { display: flex; align-items: flex-end; justify-content: space-between; gap: 4mm; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
+    .p4c24s1 .p4c24s1-ghead h2 { font: 600 22pt/1 var(--f-display); color: var(--ink); margin: 1.2mm 0 0; }
+    .p4c24s1 .p4c24s1-ghead .p4c24s1-cred { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); margin: 1.4mm 0 0; }
+    .p4c24s1 .p4c24s1-key { display: grid; grid-template-columns: auto auto; gap: 1.2mm 4mm; margin: 0; padding: 0; list-style: none; }
+    .p4c24s1 .p4c24s1-key li { font: 400 7.2pt/9pt var(--f-sans); display: flex; align-items: center; gap: 1.6mm; }
+    .p4c24s1 .p4c24s1-key li span { color: var(--ink); }
+    .p4c24s1 .p4c24s1-key i { width: 3.2mm; height: 3.2mm; border: .35mm solid currentColor; outline: .25mm solid currentColor; outline-offset: -.9mm; border-radius: .5mm; flex: 0 0 auto; }
+
+    /* tale cards */
+    .p4c24s1 .p4c24s1-card { position: relative; display: flex; flex-direction: column; background: #FBF7EE; border: .25mm solid #D9CDB4; min-height: 0; }
+    .p4c24s1 .p4c24s1-card > .p4c24s1-pic { position: relative; flex: 0 0 47mm; height: 47mm; overflow: hidden; background: #E6E2DC; }
+    .p4c24s1 .p4c24s1-card > .p4c24s1-pic img { width: 100%; height: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); display: block; }
+    .p4c24s1 .p4c24s1-card .p4c24s1-body { flex: 1 1 auto; display: flex; flex-direction: column; gap: 1.3mm; padding: 2.4mm 2.8mm 2.4mm; }
+    .p4c24s1 .p4c24s1-card h4 { font: 600 13pt/1 var(--f-display); color: var(--ink); margin: 0; }
+    .p4c24s1 .p4c24s1-card .p4c24s1-said { margin: 0; font: italic 400 8.3pt/10.6pt var(--f-serif); color: var(--ink); }
+    .p4c24s1 .p4c24s1-card .p4c24s1-loc { font: normal 600 7pt/1 var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+    .p4c24s1 .p4c24s1-card .p4c24s1-now { margin: 0; font: 400 7.6pt/10pt var(--f-sans); color: var(--ink); border-top: .25mm solid #D9CDB4; padding-top: 1.3mm; }
+    .p4c24s1 .p4c24s1-card .p4c24s1-now b { font-weight: 700; }
+    .p4c24s1 .p4c24s1-card .p4c24s1-cap { margin: auto 0 0; font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    .p4c24s1 .p4c24s1-card .p4c24s1-cap b { color: var(--ink); }
+    .p4c24s1 .p4c24s1-stamp { display: block; height: 7.4mm; width: auto; transform: rotate(-5deg); transform-origin: left center; }
+    .p4c24s1 .p4c24s1-pic .p4c24s1-stamp { position: absolute; left: 2.2mm; bottom: 2.4mm; }
+    .p4c24s1 .p4c24s1-body > .p4c24s1-stamp { margin: .4mm 0 .6mm -.4mm; }
+    .p4c24s1 svg.p4c24s1-stamp text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 2.9px; letter-spacing: .2px; text-anchor: middle; fill: currentColor; }
+    .p4c24s1 svg.p4c24s1-stamp .p4c24s1-st-o { fill: rgba(251,247,238,.9); stroke: currentColor; stroke-width: .5; }
+    .p4c24s1 svg.p4c24s1-stamp .p4c24s1-st-i { fill: none; stroke: currentColor; stroke-width: .25; }
+    .p4c24s1 .p4c24s1-ok { color: var(--c24-ok); }
+    .p4c24s1 .p4c24s1-mid { color: var(--c24-mid); }
+    .p4c24s1 .p4c24s1-bad { color: var(--c24-bad); }
+    .p4c24s1 .p4c24s1-doubt { color: var(--c24-doubt); }
+
+    /* Babylon bars */
+    .p4c24s1 svg.p4c24s1-bars { display: block; width: 100%; height: auto; margin-top: .4mm; }
+    .p4c24s1 svg.p4c24s1-bars text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-size: 2.6px; fill: #1E1A17; }
+    .p4c24s1 svg.p4c24s1-bars .p4c24s1-b { font-weight: 700; }
+
+    /* evidence chart */
+    .p4c24s1 .p4c24s1-chart { display: flex; flex-direction: column; gap: 1.6mm; background: var(--sea-light); padding: 3.4mm 4mm 3.6mm; }
+    .p4c24s1 .p4c24s1-chart .p4c24s1-lbl { color: var(--aegean); }
+    .p4c24s1 .p4c24s1-chart h3 { font: 600 15pt/1 var(--f-display); color: #14425F; margin: 0 0 .6mm; }
+    .p4c24s1 .p4c24s1-chart table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    .p4c24s1 .p4c24s1-chart th { font: 700 7pt/1.2 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: #14425F; text-align: left; padding: 0 2mm 1.2mm 0; border-bottom: .35mm solid #14425F; }
+    .p4c24s1 .p4c24s1-chart td { font: 400 7.6pt/9.8pt var(--f-sans); color: var(--ink); vertical-align: top; padding: 1.4mm 2mm 1.4mm 0; border-bottom: .25mm solid #A9C2CC; }
+    .p4c24s1 .p4c24s1-chart tr:last-child td { border-bottom: 0; }
+    .p4c24s1 .p4c24s1-chart td:first-child { font-weight: 700; }
+    .p4c24s1 .p4c24s1-chart td.p4c24s1-ag { padding-left: 4.2mm; position: relative; }
+    .p4c24s1 .p4c24s1-chart td.p4c24s1-ag::before { content: ""; position: absolute; left: 0; top: 2.1mm; width: 2.6mm; height: 2.6mm; border-radius: 50%; background: var(--c24-ok); }
+    .p4c24s1 .p4c24s1-chart td.p4c24s1-ag.p4c24s1-mid::before { background: var(--c24-mid); }
+    .p4c24s1 .p4c24s1-chart td.p4c24s1-see { text-align: right; padding-right: 0; }
+  </style>
+
+  <!-- hidden: ink texture for the stamps -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="p4c24s1-ink" x="-5%" y="-10%" width="110%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2" seed="7" result="n"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3.2 2.75" result="m"/>
+        <feComposite in="SourceGraphic" in2="m" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- hidden: ink texture for the stamps -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <filter id="p4c24s1-ink" x="-5%" y="-10%" width="110%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="2" seed="7" result="n"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3.2 2.75" result="m"/>
+        <feComposite in="SourceGraphic" in2="m" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <figure class="hero scrim-bottom p4c24s1-hero" style="grid-column: bleed-l / c6e; grid-row: bleed-t / r8e; --pos: 50% 30%">
+    <img data-img="c24s1-herodotus-bust" alt="A white marble bust of a bearded man with thick wavy hair and a long curling beard, Greek letters carved across the chest.">
+    <figcaption class="left"><b>No portrait from life survives.</b> This Roman copy, 2nd century CE, is labelled ΗΡΟΔΟΤΟϹ. Met, New York.</figcaption>
+  </figure>
+
+  <div class="p4c24s1-left" style="grid-column: c7 / c12e; grid-row: r1 / r8e">
+    <header class="chapter-head">
+      <div class="kicker">Chapter 24 · Herodotus Invents History</div>
+      <h1>The Case of Herodotus</h1>
+    </header>
+    <p class="standfirst">Much of the Persian Wars story rests on his book. Was he <b>a careful inquirer or a teller of tall tales?</b></p>
+    <div class="p4c24s1-main">
+      <p>Herodotus came from Halicarnassus (modern Bodrum). A later writer worked out that he was born about 484 BCE. After exile on Samos, says a late source, he became a citizen of Thurii in southern Italy. He probably died in the 420s.</p>
+      <p>His book, about 185,000 Greek words, is almost as long as the <i>Iliad</i> and <i>Odyssey</i> put together. Its nine books were later named after the Muses. It opens: “What Herodotus the Halicarnassian has learnt by inquiry is here set forth…” His word <i>historiē</i> meant “inquiry”. His book gave us “history”.</p>
+    </div>
+    <p class="p4c24s1-met"><b>Met him already?</b>His words appear in <span class="xref" data-chapter="12">Chapter 12</span>, <span class="xref" data-chapter="14">14</span>, <span class="xref" data-chapter="15">15</span>, <span class="xref" data-chapter="16">16</span> and <span class="xref" data-chapter="18">18</span>.</p>
+  </div>
+
+  <div class="p4c24s1-sec p4c24s1-method" style="grid-column: c1 / c12e; grid-row: r9 / r10e">
+    <div class="p4c24s1-lbl">His method, in his own words</div>
+    <figure class="p4c24s1-rule">
+      <blockquote>“though it be my business to set down that which is told me, to believe it is none at all of my business”</blockquote>
+      <cite>Herodotus 7.152 · trans. A. D. Godley, 1922</cite>
+    </figure>
+    <div class="p4c24s1-tools">
+      <p><b>Check it</b>Of one pyramid: <i class="q">“I have myself measured it”</i> (2.127).</p>
+      <p><b>Customs differ</b>A story of opposite customs ends <i class="q">“use and wont is lord of all”</i>, words he credits to Pindar (3.38).</p>
+    </div>
+  </div>
+
+  <aside class="box myth" style="grid-column: c1 / c6e; grid-row: r11 / r12e">
+    <p class="claim">Ancient writers called him the Father of Lies.</p>
+    <p class="truth">Cicero called him “the Father of History”, and in the same sentence spoke of his “innumerable fabulous tales” (trans. Keyes, 1928). “Father of Lies” came later. Plutarch, a Boeotian, called him a “barbarian-lover” for telling how Thebes sided with Persia.</p>
+  </aside>
+
+  <aside class="box epic" style="grid-column: c7 / c12e; grid-row: r11 / r12e">
+    <h3>How old is Homer?</h3>
+    <p>Herodotus guessed Homer lived “not more than four hundred years before my own” time (2.53): about 850 BCE at the earliest. This book follows scholars who date the poems to about 800–600 BCE. <span class="xref" data-chapter="8">Chapter 8</span></p>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <div class="p4c24s1-ghead" style="grid-column: c13 / c24e; grid-row: r1 / r1e; align-self: start">
+    <div>
+      <div class="p4c24s1-lbl">The test</div>
+      <h2>Tall Tale or True?</h2>
+    </div>
+    <div>
+      <ul class="p4c24s1-key">
+        <li class="p4c24s1-ok"><i></i><span>Evidence agrees</span></li>
+        <li class="p4c24s1-bad"><i></i><span>Evidence disagrees</span></li>
+        <li class="p4c24s1-mid"><i></i><span>Unproven</span></li>
+        <li class="p4c24s1-doubt"><i></i><span>He doubted it</span></li>
+      </ul>
+      <p class="p4c24s1-cred">His words: trans. A. D. Godley, 1920 (Books 1–2), 1921 (3–4)</p>
+    </div>
+  </div>
+
+  <article class="p4c24s1-card" style="grid-column: c13 / c15e; grid-row: r2 / r6e">
+    <div class="p4c24s1-pic"><img data-img="c24s1-cat-mummy" style="--pos: 50% 42%" alt="A cat mummy, a long bundle wrapped in a woven pattern of linen strips, with a rounded head.">
+      <svg class="p4c24s1-stamp p4c24s1-ok" viewBox="0 0 24.4 7.4" width="24.4mm" height="7.4mm" role="img" aria-label="Confirmed"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="23.8" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="22.4" height="5.4" rx=".5"/><text x="12.20" y="4.8">CONFIRMED</text></g></svg>
+    </div>
+    <div class="p4c24s1-body">
+      <h4>Cat mummies</h4>
+      <p class="p4c24s1-said">“Dead cats are taken away into sacred buildings, where they are embalmed…” <span class="p4c24s1-loc">2.67</span></p>
+      <p class="p4c24s1-now">Mummified cats survive in great numbers.</p>
+      <p class="p4c24s1-cap"><b>Cat mummy,</b> 664 BCE–1st century CE. Met.</p>
+    </div>
+  </article>
+  <article class="p4c24s1-card" style="grid-column: c16 / c18e; grid-row: r2 / r6e">
+    <div class="p4c24s1-pic"><img data-img="c24s1-scythian-stag" style="--pos: 50% 55%" alt="A small gold plaque of a crouching stag with long branching antlers made of looped curls.">
+      <svg class="p4c24s1-stamp p4c24s1-ok" viewBox="0 0 47.0 7.4" width="47.0mm" height="7.4mm" role="img" aria-label="Confirmed in outline"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="46.4" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="45.0" height="5.4" rx=".5"/><text x="23.50" y="4.8">CONFIRMED IN OUTLINE</text></g></svg>
+    </div>
+    <div class="p4c24s1-body">
+      <h4>The hemp bath</h4>
+      <p class="p4c24s1-said">Scythian hemp smoke: “no Greek vapour-bath could surpass it” <span class="p4c24s1-loc">4.75</span></p>
+      <p class="p4c24s1-now">Burnt hemp seeds have been found in steppe tombs.</p>
+      <p class="p4c24s1-cap"><b>Scythian gold stag,</b> 400–300 BCE. Cleveland Museum of Art.</p>
+    </div>
+  </article>
+  <article class="p4c24s1-card" style="grid-column: c19 / c21e; grid-row: r2 / r6e">
+    <div class="p4c24s1-pic"><img data-img="c24s1-hippo-william" style="--pos: 50% 60%" alt="A small blue glazed hippopotamus figurine painted with lotus flowers, standing on four stumpy legs.">
+      <svg class="p4c24s1-stamp p4c24s1-bad" viewBox="0 0 16.2 7.4" width="16.2mm" height="7.4mm" role="img" aria-label="Wrong"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="15.6" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="14.2" height="5.4" rx=".5"/><text x="8.10" y="4.8">WRONG</text></g></svg>
+    </div>
+    <div class="p4c24s1-body">
+      <h4>The hippopotamus</h4>
+      <p class="p4c24s1-said">“cloven hoofs like oxen… maned like horses” <span class="p4c24s1-loc">2.71</span></p>
+      <p class="p4c24s1-now">Hippos have four toes and no mane. He probably never saw one.</p>
+      <p class="p4c24s1-cap"><b>Egyptian hippo,</b> faience, about 1961–1878 BCE. Met.</p>
+    </div>
+  </article>
+  <article class="p4c24s1-card" style="grid-column: c22 / c24e; grid-row: r2 / r6e">
+    <div class="p4c24s1-pic"><img data-img="c24s1-marmot-ladakh" style="--pos: 45% 50%" alt="A plump golden-brown marmot sitting up in short grass.">
+      <svg class="p4c24s1-stamp p4c24s1-mid" viewBox="0 0 22.4 7.4" width="22.4mm" height="7.4mm" role="img" aria-label="Unproven"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="21.8" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="20.4" height="5.4" rx=".5"/><text x="11.20" y="4.8">UNPROVEN</text></g></svg>
+    </div>
+    <div class="p4c24s1-body">
+      <h4>Gold-digging ants</h4>
+      <p class="p4c24s1-said">“ants not so big as dogs but bigger than foxes” <span class="p4c24s1-loc">3.102</span></p>
+      <p class="p4c24s1-now">Marmots were suggested by 1921. Still unproved.</p>
+      <p class="p4c24s1-cap"><b>Himalayan marmot,</b> Ladakh, India.</p>
+    </div>
+  </article>
+  <article class="p4c24s1-card" style="grid-column: c13 / c16e; grid-row: r7 / r9e">
+    <div class="p4c24s1-body">
+      <svg class="p4c24s1-stamp p4c24s1-ok" viewBox="0 0 32.6 7.4" width="32.6mm" height="7.4mm" role="img" aria-label="Probably true"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="32.0" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="30.6" height="5.4" rx=".5"/><text x="16.30" y="4.8">PROBABLY TRUE</text></g></svg>
+      <h4>Around Africa</h4>
+      <p class="p4c24s1-said">He refused to believe the Phoenician sailors “had the sun on their right hand” <span class="p4c24s1-loc">4.42</span></p>
+      <p class="p4c24s1-now">That detail is exactly what makes many historians think the voyage really happened. Unproved.</p>
+    </div>
+  </article>
+  <article class="p4c24s1-card" style="grid-column: c17 / c20e; grid-row: r7 / r9e">
+    <div class="p4c24s1-body">
+      <svg class="p4c24s1-stamp p4c24s1-bad" viewBox="0 0 32.6 7.4" width="32.6mm" height="7.4mm" role="img" aria-label="Wrong in size"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="32.0" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="30.6" height="5.4" rx=".5"/><text x="16.30" y="4.8">WRONG IN SIZE</text></g></svg>
+      <h4>Babylon’s walls</h4>
+      <p class="p4c24s1-said">“four hundred and eighty furlongs make the complete circuit” <span class="p4c24s1-loc">1.178</span></p>
+      <svg class="p4c24s1-bars" viewBox="0 0 56 12" role="img" aria-label="His circuit, more than 80 kilometers, against about 18 kilometers found by excavation.">
+        <text class="p4c24s1-b" x="0" y="2.4">His circuit</text><text x="56" y="2.4" text-anchor="end">more than 80 km</text>
+        <rect x="0" y="3.2" width="56" height="2.2" fill="#A3232E"/>
+        <text class="p4c24s1-b" x="0" y="8.6">Excavated</text><text x="56" y="8.6" text-anchor="end">about 18 km</text>
+        <rect x="0" y="9.4" width="12.6" height="2.2" fill="#5A5048"/>
+      </svg>
+    </div>
+  </article>
+  <article class="p4c24s1-card" style="grid-column: c21 / c24e; grid-row: r7 / r9e">
+    <div class="p4c24s1-body">
+      <svg class="p4c24s1-stamp p4c24s1-doubt" viewBox="0 0 32.6 7.4" width="32.6mm" height="7.4mm" role="img" aria-label="He doubted it"><g filter="url(#p4c24s1-ink)"><rect class="p4c24s1-st-o" x=".3" y=".3" width="32.0" height="6.8" rx=".8"/><rect class="p4c24s1-st-i" x="1" y="1" width="30.6" height="5.4" rx=".5"/><text x="16.30" y="4.8">HE DOUBTED IT</text></g></svg>
+      <h4>The phoenix</h4>
+      <p class="p4c24s1-said">“I myself have never seen it, but only pictures of it” <span class="p4c24s1-loc">2.73</span></p>
+      <p class="p4c24s1-now">He reports a priests’ tale and does not believe it.</p>
+    </div>
+  </article>
+
+  <!-- evidence chart -->
+  <div class="p4c24s1-chart" style="grid-column: c13 / c24e; grid-row: r10 / r12e">
+    <div class="p4c24s1-lbl">How do we know?</div>
+    <h3>Checking him against other evidence</h3>
+    <table>
+      <colgroup><col style="width: 24%"><col style="width: 24%"><col style="width: 13%"><col style="width: 31%"><col style="width: 8%"></colgroup>
+      <thead><tr><th>Evidence</th><th>Type</th><th>Date</th><th>Agrees with him?</th><th class="p4c24s1-see">Ch.</th></tr></thead>
+      <tbody>
+        <tr><td>Bisitun inscription</td><td>Persian royal inscription</td><td>c. 520 BCE</td><td class="p4c24s1-ag">Yes: 5 of 6 helpers’ names</td><td class="p4c24s1-see"><span class="xref" data-chapter="20">20</span></td></tr>
+        <tr><td>Persepolis Fortification tablets</td><td>Elamite clay tablets</td><td>509–493 BCE</td><td class="p4c24s1-ag">Supports his couriers</td><td class="p4c24s1-see"><span class="xref" data-chapter="20">20</span></td></tr>
+        <tr><td>Aeschylus, <i>Persians</i></td><td>Play by a veteran</td><td>472 BCE</td><td class="p4c24s1-ag p4c24s1-mid">Partly: same Persian total, different Greek total</td><td class="p4c24s1-see"><span class="xref" data-chapter="23">23</span></td></tr>
+        <tr><td>Serpent Column</td><td>Inscribed bronze, now in Istanbul</td><td>479 BCE</td><td class="p4c24s1-ag">Yes in outline: 31 Greek states</td><td class="p4c24s1-see"><span class="xref" data-chapter="23">23</span></td></tr>
+        <tr><td>“Themistocles Decree”</td><td>Inscription carved c. 3rd century BCE</td><td>claims 480 BCE</td><td class="p4c24s1-ag p4c24s1-mid">Disputed: a later version, perhaps with a true core</td><td class="p4c24s1-see"><span class="xref" data-chapter="23">23</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</section>

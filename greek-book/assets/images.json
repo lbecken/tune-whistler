@@ -4619,25 +4619,6 @@
       0.6
     ]
   },
-  "c20s2-guard": {
-    "file": "assets/img/c20s2-guard.jpg",
-    "title": "Fragment of a wall decoration from the Palace of Xerxes: guardsman, Persepolis, 486–465 BCE, Cleveland Museum of Art 1943.279",
-    "author": "Iran, Achaemenid (550–330 BCE), Persepolis",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://clevelandart.org/art/1943.279",
-    "origin": "cma",
-    "originalUrl": "https://openaccess-cdn.clevelandart.org/1943.279/1943.279_print.jpg",
-    "width": 2012,
-    "height": 2600,
-    "note": "",
-    "ref": "123022",
-    "credit": "Cleveland Museum of Art, Purchase from the J. H. Wade Fund (1943.279)",
-    "sourceSize": [
-      2631,
-      3400
-    ]
-  },
   "c20s2-ionians": {
     "file": "assets/img/c20s2-ionians.jpg",
     "title": "Apadana east stairway, Persepolis: delegation No. 12, probably Ionians",
@@ -4718,6 +4699,84 @@
     "sourceSize": [
       4032,
       3024
+    ]
+  },
+  "c21s1-athos": {
+    "file": "assets/img/c21s1-athos.jpg",
+    "title": "The Athos peninsula, northern Greece, seen from the air",
+    "author": "Revedavion",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mount_Athos_Peninsula_from_above.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Mount_Athos_Peninsula_from_above.jpg/3840px-Mount_Athos_Peninsula_from_above.jpg",
+    "width": 2600,
+    "height": 933,
+    "note": "",
+    "ref": "File:Mount Athos Peninsula from above.jpg",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0.36,
+      1,
+      0.64
+    ],
+    "sourceSize": [
+      5616,
+      3149
+    ]
+  },
+  "c21s1-susa-archers": {
+    "file": "assets/img/c21s1-susa-archers.jpg",
+    "title": "Archers frieze, glazed brick, palace of Darius I at Susa, c. 510 BCE (Louvre AOD 488)",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg/1920px-Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg",
+    "width": 1611,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Archers frieze Darius 1st Palace Suse Louvre AOD 488 a.jpg",
+    "credit": "Jebulon (2010)",
+    "assessment": "FP QI",
+    "sourceSize": [
+      2540,
+      4098
+    ]
+  },
+  "c22s2-arrowheads": {
+    "file": "assets/img/c22s2-arrowheads.jpg",
+    "title": "Thermopylae, arrowheads, c. 480 BCE (Athens, National Archaeological Museum)",
+    "author": "Marco Prins / Livius.org",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.livius.org/pictures/greece/thermopylae/thermopylae-arrowheads/",
+    "origin": "url",
+    "originalUrl": "https://www.livius.org/storage/9192/thermopylae_arrowheads_nam1.jpg",
+    "width": 550,
+    "height": 518,
+    "note": "CC0 1.0 as shown on the Livius picture page (creator Marco Prins; museum: Athens, National Archaeological Museum). Greek state museum object: permission under Law 3028/2002 may apply to commercial use. Only 550x518 px available: small use only.",
+    "ref": "https://www.livius.org/storage/9192/thermopylae_arrowheads_nam1.jpg"
+  },
+  "c22s2-pass-coastline": {
+    "file": "assets/img/c22s2-pass-coastline.jpg",
+    "title": "View of the Thermopylae pass at the area of the Phocian wall, looking across the plain",
+    "author": "Fkerasar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Thermopylae_ancient_coastline_large.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Thermopylae_ancient_coastline_large.jpg",
+    "width": 2560,
+    "height": 1920,
+    "note": "",
+    "ref": "File:Thermopylae ancient coastline large.jpg",
+    "credit": "The picture has been taken by me. It is part of a relevant photo gallery at Battle of Thermopylae. All the material is available under the GFDL.",
+    "sourceSize": [
+      2560,
+      1920
     ]
   },
   "c23s1-athlit-ram": {
@@ -4854,6 +4913,94 @@
     "sourceSize": [
       4080,
       3072
+    ]
+  },
+  "c24s1-cat-mummy": {
+    "file": "assets/img/c24s1-cat-mummy.jpg",
+    "title": "Sacred animal mummy of a cat, 664 BCE–1st century CE (Met 15.6.50)",
+    "author": "Late Period–early Roman Period",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/552443",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/eg/original/DP229652.jpg",
+    "width": 1947,
+    "height": 2600,
+    "note": "",
+    "ref": "552443",
+    "credit": "The Metropolitan Museum of Art, Gift of Mrs. Frederick F. Thompson, 1915 (15.6.50)"
+  },
+  "c24s1-herodotus-bust": {
+    "file": "assets/img/c24s1-herodotus-bust.jpg",
+    "title": "Marble bust of Herodotos, Roman, inscribed ΗΡΟΔΟΤΟϹ (Met 91.8)",
+    "author": "Unknown",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Marble_bust_of_Herodotos_MET_DT11742_(cropped).jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Marble_bust_of_Herodotos_MET_DT11742_%28cropped%29.jpg",
+    "width": 1949,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Marble bust of Herodotos MET DT11742 (cropped).jpg",
+    "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+    "sourceSize": [
+      2232,
+      2978
+    ]
+  },
+  "c24s1-hippo-william": {
+    "file": "assets/img/c24s1-hippo-william.jpg",
+    "title": "Hippopotamus (\"William\"), faience, ca. 1961–1878 BCE (Met 17.9.1)",
+    "author": "Middle Kingdom",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/544227",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/eg/original/DP248993.jpg",
+    "width": 1948,
+    "height": 2600,
+    "note": "",
+    "ref": "544227",
+    "credit": "The Metropolitan Museum of Art, Gift of Edward S. Harkness, 1917 (17.9.1)",
+    "assessment": "highlight"
+  },
+  "c24s1-marmot-ladakh": {
+    "file": "assets/img/c24s1-marmot-ladakh.jpg",
+    "title": "Himalayan marmot near Pangong Lake, Ladakh",
+    "author": "Lianguanlun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayan_marmot_near_Pangong_Lake_Ladakh.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Himalayan_marmot_near_Pangong_Lake_Ladakh.jpg",
+    "width": 1950,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Himalayan marmot near Pangong Lake Ladakh.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      1989,
+      2652
+    ]
+  },
+  "c24s1-scythian-stag": {
+    "file": "assets/img/c24s1-scythian-stag.jpg",
+    "title": "Stag Plaque, Scythian, 400–300 BCE (Cleveland 1985.77)",
+    "author": "Western Asia, Scythian",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1985.77",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1985.77/1985.77_print.jpg",
+    "width": 2600,
+    "height": 2004,
+    "note": "",
+    "ref": "152839",
+    "credit": "Cleveland Museum of Art, The Severance and Greta Millikin Purchase Fund (1985.77)",
+    "sourceSize": [
+      3400,
+      2620
     ]
   },
   "cover-exekias-dionysus-cup": {

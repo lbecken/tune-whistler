@@ -1,26 +1,121 @@
 {
  "title": "Plataea, 479 BCE: Boeotia, Attica and the Isthmus",
  "description": "Locator map for the battle of Plataea: Plataea under Mount Cithaeron, Thebes across the Asopus valley, Athens, Eleusis, Megara, Salamis and the Isthmus. Coordinates from the Pleiades gazetteer as verified in the Chapter 23 dossier (Verification log, section 4). The Asopus valley label is placed approximately between Plataea and Thebes; the river itself is not drawn.",
- "size": [109.2, 101.85],
- "bbox": [22.9, 37.72, 23.86, 38.46],
+ "size": [
+  109.2,
+  81.0
+ ],
+ "bbox": [
+  22.89,
+  37.79,
+  23.8,
+  38.42
+ ],
  "fit": "cover",
  "accent": "#A3232E",
- "layers": { "relief": true },
- "cartouche": { "title": "Plataea, 479 BCE", "position": "top-left", "size": 10.5, "subtitle": "modern coastline" },
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "Plataea, 479 BCE",
+  "position": "top-left",
+  "size": 10.5,
+  "subtitle": "modern coastline"
+ },
  "legend": false,
- "scalebar": { "position": "bottom-right", "km": 10, "miles": true },
+ "scalebar": {
+  "position": "bottom-right",
+  "km": 10,
+  "miles": true
+ },
  "labels": [
-  { "text": "Plataea", "lon": 23.27, "lat": 38.22, "kind": "battle", "pos": "W", "size": 8.4, "sub": "the battle, summer 479" },
-  { "text": "Mt Cithaeron", "lon": 23.25, "lat": 38.18, "kind": "mountain", "pos": "S" },
-  { "text": "Thebes", "lon": 23.32, "lat": 38.32, "kind": "major", "pos": "E", "sub": "fought for Persia" },
-  { "text": "Asopus valley", "lon": 23.42, "lat": 38.265, "kind": "note", "rotate": -14 },
-  { "text": "Athens", "lon": 23.72, "lat": 37.97, "kind": "capital", "pos": "N", "sub": "burned again, 479" },
-  { "text": "Eleusis", "lon": 23.54, "lat": 38.04, "kind": "city", "pos": "N" },
-  { "text": "Megara", "lon": 23.34, "lat": 37.99, "kind": "city", "pos": "W" },
-  { "text": "Salamis", "lon": 23.48, "lat": 37.94, "kind": "island", "pos": "S" },
-  { "text": "Isthmus", "lon": 22.99, "lat": 37.94, "kind": "site", "pos": "S", "sub": "the Spartans’ wall" },
-  { "text": "BOEOTIA", "kind": "region", "lon": 23.55, "lat": 38.40 },
-  { "text": "ATTICA", "kind": "region", "lon": 23.72, "lat": 38.13 },
-  { "text": "Saronic Gulf", "kind": "sea", "lon": 23.35, "lat": 37.80, "size": 8 }
+  {
+   "text": "Plataea",
+   "lon": 23.27,
+   "lat": 38.22,
+   "kind": "battle",
+   "pos": "W",
+   "size": 8.4,
+   "sub": "the battle, summer 479"
+  },
+  {
+   "text": "Mt Cithaeron",
+   "lon": 23.25,
+   "lat": 38.18,
+   "kind": "mountain",
+   "pos": "S"
+  },
+  {
+   "text": "Thebes",
+   "lon": 23.32,
+   "lat": 38.32,
+   "kind": "major",
+   "pos": "E",
+   "sub": "fought for Persia"
+  },
+  {
+   "text": "Asopus valley",
+   "lon": 23.42,
+   "lat": 38.265,
+   "kind": "note",
+   "rotate": -14
+  },
+  {
+   "text": "Athens",
+   "lon": 23.72,
+   "lat": 37.97,
+   "kind": "capital",
+   "pos": "N",
+   "sub": "burned again, 479",
+   "gap": 2
+  },
+  {
+   "text": "Eleusis",
+   "lon": 23.54,
+   "lat": 38.04,
+   "kind": "city",
+   "pos": "N"
+  },
+  {
+   "text": "Megara",
+   "lon": 23.34,
+   "lat": 37.99,
+   "kind": "city",
+   "pos": "W"
+  },
+  {
+   "text": "Salamis",
+   "lon": 23.48,
+   "lat": 37.94,
+   "kind": "island",
+   "pos": "S"
+  },
+  {
+   "text": "Isthmus",
+   "lon": 22.99,
+   "lat": 37.94,
+   "kind": "site",
+   "pos": "N",
+   "sub": "the Spartans’ wall"
+  },
+  {
+   "text": "BOEOTIA",
+   "kind": "region",
+   "lon": 23.56,
+   "lat": 38.335
+  },
+  {
+   "text": "ATTICA",
+   "kind": "region",
+   "lon": 23.6,
+   "lat": 38.15
+  },
+  {
+   "text": "Saronic Gulf",
+   "kind": "sea",
+   "lon": 23.25,
+   "lat": 37.85,
+   "size": 7.5
+  }
  ]
 }

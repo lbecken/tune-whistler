@@ -23,8 +23,8 @@
  "legend": false,
  "scalebar": {
   "position": [
-   96,
-   140
+   92,
+   138
   ],
   "km": 100,
   "miles": true
@@ -252,24 +252,42 @@
     },
     {
      "via": [
-      22.88,
-      40.25
+      23.15,
+      40.1
+     ]
+    },
+    {
+     "via": [
+      22.97,
+      40.35
      ]
     },
     [
-     22.9,
-     40.56
+     22.88,
+     40.55
     ],
     {
      "via": [
-      22.92,
-      40.15
+      22.7,
+      40.38
      ]
     },
     {
      "via": [
-      23.15,
-      39.78
+      22.74,
+      40.1
+     ]
+    },
+    {
+     "via": [
+      22.95,
+      39.8
+     ]
+    },
+    {
+     "via": [
+      23.08,
+      39.6
      ]
     },
     [
@@ -298,18 +316,11 @@
  "labels": [
   {
    "text": "AEGEAN SEA",
-   "lon": 25.0,
-   "lat": 38.15,
+   "lon": 25.85,
+   "lat": 38.75,
    "kind": "sea",
    "size": 10,
    "spacing": 0.34
-  },
-  {
-   "text": "IONIAN SEA",
-   "lon": 19.6,
-   "lat": 37.4,
-   "kind": "sea",
-   "size": 8.5
   },
   {
    "text": "EUROPE",
@@ -409,14 +420,6 @@
    "pos": "E"
   },
   {
-   "text": "Acanthus",
-   "lon": 23.89,
-   "lat": 40.39,
-   "kind": "town",
-   "pos": "NW",
-   "symbol": "none"
-  },
-  {
    "text": "Therma",
    "lon": 22.94,
    "lat": 40.58,
@@ -424,7 +427,7 @@
    "badge": "5",
    "badgeColor": "#A3232E",
    "sub": "army camps, fleet waits",
-   "pos": "NE"
+   "pos": "N"
   },
   {
    "text": "Mt Olympus",
@@ -482,14 +485,17 @@
    "lat": 39.15,
    "kind": "town",
    "sub": "Persian fleet",
-   "pos": "E"
+   "pos": "E",
+   "dy": 1.2
   },
   {
    "text": "Sciathus",
    "lon": 23.45,
    "lat": 39.17,
    "kind": "island",
-   "pos": "NE"
+   "pos": "E",
+   "dx": 5,
+   "dy": -1.5
   },
   {
    "text": "Artemisium",
@@ -550,7 +556,7 @@
    "kind": "city",
    "color": "#7D746B",
    "sub": "waited to see",
-   "pos": "W"
+   "pos": "E"
   }
  ]
 }

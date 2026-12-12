@@ -906,12 +906,12 @@
    "spacing": 0.3
   },
   {
-   "text": "BLACK SEA",
-   "lon": 39.6,
-   "lat": 41.75,
+   "text": "BLACK\nSEA",
+   "lon": 30.6,
+   "lat": 43.0,
    "kind": "sea",
-   "size": 8,
-   "spacing": 0.3
+   "size": 7.4,
+   "spacing": 0.22
   },
   {
    "text": "CASPIAN\nSEA",
@@ -1312,9 +1312,7 @@
    "lon": 47.43,
    "lat": 34.39,
    "kind": "site",
-   "sub": "Darius’ inscription",
-   "subSize": 7,
-   "pos": "SW"
+   "pos": "W"
   },
   {
    "text": "Byzantium",
@@ -1362,13 +1360,15 @@
    "text": "Athens",
    "lon": 23.73,
    "lat": 37.98,
-   "kind": "town"
+   "kind": "town",
+   "size": 7
   },
   {
    "text": "Sparta",
    "lon": 22.42,
    "lat": 37.08,
-   "kind": "town"
+   "kind": "town",
+   "size": 7
   },
   {
    "text": "Nile",

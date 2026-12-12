@@ -1,0 +1,16 @@
+{
+ "title": "Marathon, 490 BCE",
+ "size": [200, 150],
+ "bbox": [23.92, 38.08, 24.09, 38.175],
+ "fit": "cover",
+ "accent": "#A3232E",
+ "layers": { "relief": true },
+ "cartouche": { "title": "Marathon, 490 BCE", "position": "top-left", "size": 10.5 },
+ "legend": false,
+ "scalebar": { "position": "bottom-right", "km": 1, "miles": true },
+ "labels": [
+  { "text": "Soros", "lon": 23.9783, "lat": 38.1179, "kind": "site" },
+  { "text": "Kynosoura", "lon": 24.06, "lat": 38.13, "kind": "site" },
+  { "text": "Great Marsh", "lon": 24.02, "lat": 38.15, "kind": "note" }
+ ]
+}

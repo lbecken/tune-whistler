@@ -1,0 +1,136 @@
+<section class="spread p4c20s1" data-part="4" data-chapter="20" data-title="The Empire of the Great King" data-from="-550" data-to="-486" data-dates="Persia’s empire built, 550–486 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 20, spread 1 (map of the Persian Empire) */
+    .p4c20s1 .panel-paper { background: color-mix(in srgb, var(--paper) 95%, transparent); box-shadow: .4mm .4mm 3mm rgba(30,26,23,.2); }
+    .p4c20s1 .head-panel { padding: 6mm 5mm 5mm 12mm; display: flex; flex-direction: column; gap: 3.6mm; border-top: .6mm solid var(--accent); }
+    .p4c20s1 .head-panel .chapter-head h1 { font-size: 34pt; line-height: 34pt; }
+    .p4c20s1 .head-panel .standfirst { font-size: 10.6pt; line-height: 14.2pt; }
+    /* the map tool sets scale-bar text at 6.6 pt; lift it to the book's 7 pt minimum */
+    .p4c20s1 #map-persian-empire .map-persian-empire-t2 { font-size: 7px; }
+    /* small map panels */
+    .p4c20s1 .note-panel { padding: 2.4mm 3.2mm 2.6mm; font: 400 7.6pt/9.9pt var(--f-sans); color: var(--ink); }
+    .p4c20s1 .note-panel h4, .p4c20s1 .subhead { font: 700 7.5pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.6mm; }
+    .p4c20s1 .subhead { padding-bottom: 1.6mm; border-bottom: .3mm solid var(--rule); margin-bottom: 2.4mm; }
+    /* king list */
+    .p4c20s1 .kings { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 1.5mm; }
+    .p4c20s1 .kings li { padding-left: 3.2mm; border-left: .5mm solid var(--accent); }
+    .p4c20s1 .kings b { display: block; font: 600 9.6pt/1.1 var(--f-display); font-size: 11pt; color: var(--ink); }
+    .p4c20s1 .kings b small { font: 600 7pt/1 var(--f-sans); letter-spacing: .06em; color: var(--ink-soft); margin-left: 1mm; }
+    /* key */
+    .p4c20s1 .key ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .7mm; }
+    .p4c20s1 .key li { white-space: nowrap; }
+    .p4c20s1 .key .sw { display: inline-block; width: 5mm; height: 2.8mm; margin-right: 1.6mm; vertical-align: -.5mm; }
+    .p4c20s1 .key .sw.tint { background: color-mix(in srgb, #B5452F 22%, #EFE6D0); box-shadow: inset 0 0 0 .3mm color-mix(in srgb, #B5452F 55%, transparent); }
+    .p4c20s1 .key .sw.hatch { background: repeating-linear-gradient(45deg, rgba(154,74,48,.6) 0 .25mm, transparent .25mm 1.2mm); box-shadow: inset 0 0 0 .2mm rgba(154,74,48,.6); }
+    .p4c20s1 .key .sw.road { height: 0; border-top: .45mm dashed #7A2A1E; vertical-align: .6mm; }
+    .p4c20s1 .key .sw.canal { height: 0; border-top: .5mm solid #1D5C85; vertical-align: .6mm; }
+    .p4c20s1 .key .sw.star { height: auto; text-align: center; color: var(--accent); font-size: 8.5pt; line-height: 1; vertical-align: 0; }
+    .p4c20s1 .key .sw.dot { width: 1.4mm; height: 1.4mm; border-radius: 50%; background: var(--ink); margin: 0 3.4mm 0 1.8mm; vertical-align: .1mm; }
+    .p4c20s1 .key .sw.ring { width: 1.9mm; height: 1.9mm; border-radius: 50%; border: .3mm solid var(--ink); margin: 0 2.9mm 0 1.5mm; vertical-align: -.1mm; box-sizing: border-box; }
+    .p4c20s1 .key .knote { margin-top: 1.4mm; padding-top: 1.2mm; border-top: .25mm solid var(--rule); font: italic 400 7pt/9pt var(--f-serif); color: var(--ink-soft); white-space: normal; }
+    /* object box over the map */
+    .p4c20s1 .obj { gap: 1.6mm; font-size: 9pt; line-height: 12.4pt; }
+    .p4c20s1 .obj .fig { gap: 1.2mm; }
+    .p4c20s1 .obj .fig img { height: 36mm; flex: 0 0 auto; }
+    .p4c20s1 .src { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    /* Bisitun */
+    .p4c20s1 .cliff { background: var(--paper-deep); }
+    .p4c20s1 .cliff .fig img { height: 17mm; flex: 0 0 auto; }
+    /* running an empire */
+    .p4c20s1 .run { display: block; columns: 2; column-gap: 4mm; list-style: none; margin: 0; padding: 0; font: 400 8.4pt/11.3pt var(--f-sans); }
+    .p4c20s1 .run li { break-inside: avoid; margin: 0 0 1.9mm; }
+    .p4c20s1 .run li b { display: block; color: var(--accent); font-weight: 700; }
+    .p4c20s1 .coin { display: grid; grid-template-columns: 17mm 1fr; column-gap: 2.4mm; align-items: center; margin: 0 0 1.9mm; break-inside: avoid; }
+    .p4c20s1 .coin img { width: 17mm; height: 17mm; object-fit: cover; border-radius: 50%; display: block; }
+    .p4c20s1 .coin figcaption { font: 400 7.2pt/9.2pt var(--f-sans); color: var(--ink-soft); }
+    .p4c20s1 .coin figcaption b { color: var(--ink); }
+  </style>
+
+  <!-- ===== the map, full width under everything ===== -->
+  <figure class="map z-back" data-svg="assets/maps/persian-empire.svg" style="grid-column: bleed-l / bleed-r; grid-row: bleed-t / r8e"></figure>
+
+  <!-- ===== chapter head, over the Libyan desert ===== -->
+  <div class="head-panel panel-paper" style="grid-column: bleed-l / c4e; grid-row: r7 / r12e">
+    <header class="chapter-head sm">
+      <div class="kicker">Chapter 20 · The Empire of the Great King</div>
+      <h1>An Empire of Roads and Records</h1>
+    </header>
+    <p class="standfirst">In 550 BCE Cyrus was king of Anshan, in what is now southern Iran. By about 515 BCE Persia ruled from Egypt and the Aegean to the Indus: <b>about 5.5 million km²</b>, some 40 times the size of modern Greece (one estimate). The Greeks lived on its far western edge.</p>
+  </div>
+
+  <!-- ===== the edge of Europe, over the Black Sea ===== -->
+  <div class="note-panel panel-paper" style="grid-column: c8 / c12e; grid-row: r1; align-self: start">
+    <h4>The edge of Europe</h4>
+    <p>About 513 BCE Mandrocles, a Greek from Samos, bridged the Bosporus with boats for Darius: the first Persian army crossed into Europe. The Ionian Greeks, Persian subjects since the 540s, revolt in <span class="xref" data-chapter="21">Chapter 21</span>.</p>
+  </div>
+
+  <!-- ===== king list, top right ===== -->
+  <div class="note-panel panel-paper" style="grid-column: c21 / c24e; grid-row: r1 / r3e; align-self: start">
+    <h4>Four kings</h4>
+    <ol class="kings">
+      <li><b>Cyrus</b>Defeats the Median king Astyages, 550 BCE; takes Lydia in the 540s, Babylon in October 539; dies 530.</li>
+      <li><b>Cambyses</b>Conquers Egypt, 525 BCE.</li>
+      <li><b>Darius I</b>Seizes power, 522 BCE; dies 486.</li>
+      <li><b>Xerxes</b>King from 486 BCE; invades Greece (<span class="xref" data-chapter="22">Chapter 22</span>).</li>
+    </ol>
+  </div>
+
+  <!-- ===== key, over India ===== -->
+  <div class="note-panel key panel-paper" style="grid-column: c21 / c24e; grid-row: r5 / r7e; align-self: start">
+    <h4>Key</h4>
+    <ul>
+      <li><span class="sw tint"></span>Darius’ lands</li>
+      <li><span class="sw hatch"></span>Loose or brief control</li>
+      <li><span class="sw star">★</span>Capital</li>
+      <li><span class="sw dot"></span>Other city</li>
+      <li><span class="sw ring"></span>Inscription</li>
+      <li><span class="sw road"></span>Royal Road</li>
+      <li><span class="sw canal"></span>Darius’ canal</li>
+    </ul>
+    <p class="knote">Borders and routes approximate. Italics: Old Persian names, from Darius’ lists. Modern coastlines.</p>
+  </div>
+
+  <!-- ===== the Cyrus Cylinder ===== -->
+  <aside class="box how obj" style="grid-column: c8 / c12e; grid-row: r8 / r12e">
+    <figure class="fig">
+      <img data-img="c20s1-cyrus-cylinder" style="--pos: 50% 50%" alt="A barrel-shaped clay cylinder covered in lines of cuneiform, with a crack and a patched area">
+      <figcaption><b>The Cyrus Cylinder.</b> Clay, about 22 cm long, inscribed in cuneiform after 539 BCE. Found at Babylon, 1879; British Museum.</figcaption>
+    </figure>
+    <h3>Cyrus in clay</h3>
+    <p>Babylon fell to Cyrus’ army on 13 October 539 BCE. The Cylinder says the god Marduk chose Cyrus, who returned gods and people to their cities. The king speaks: “I am Cyrus, king of the world, the great king, the powerful king, king of Babylon”.</p>
+    <p class="src">Line 20, trans. R. W. Rogers, 1912</p>
+  </aside>
+
+  <!-- ===== mythbuster ===== -->
+  <aside class="box myth" style="grid-column: c5 / c7e; grid-row: r9 / r12e">
+    <p class="claim">The Cyrus Cylinder is the world’s first charter of human rights.</p>
+    <p class="truth">It is a Babylonian building text that never mentions Jews, Judah or Jerusalem. The label dates from 1971, when the Shah of Iran gave a replica to the United Nations. Historians call it anachronistic.</p>
+  </aside>
+
+  <!-- ===== Bisitun ===== -->
+  <aside class="box cliff" data-label="Darius on the cliff" style="grid-column: c13 / c17e; grid-row: r9 / r12e">
+    <figure class="fig">
+      <img data-img="c20s1-bisitun-relief" style="--pos: 40% 50%" alt="Carved relief on a cliff: a king with attendants faces a line of bound prisoners under a winged figure, surrounded by panels of cuneiform">
+      <figcaption><b>Bisitun (Behistun), Iran.</b> The panel is about 3 m high; a life-size Darius rests his foot on a defeated rebel.</figcaption>
+    </figure>
+    <p>In 522 BCE Darius and six nobles killed the man ruling as king. Darius says he was a Magian imposter, Gaumata; some historians think he was the real prince Bardiya. His version is carved on a cliff in Old Persian, Elamite and Babylonian, warning later kings: “beware of lies”. Henry Rawlinson copied it in 1835–47; at the top, “a wild Kurdish boy, who had come from a distance, volunteered to make the attempt”. His copies helped unlock cuneiform.</p>
+    <p class="src">Trans. King and Thompson, 1907</p>
+  </aside>
+
+  <!-- ===== how to run an empire ===== -->
+  <div style="grid-column: c18 / c24e; grid-row: r9 / r12e">
+    <h3 class="subhead">How to run an empire</h3>
+    <ul class="run">
+      <li><b>Fixed taxes</b>Herodotus says Darius set fixed tribute for 20 tax districts, so Persians called him “the huckster, Cambyses the master, and Cyrus the father”.</li>
+      <li><b>Taxes on hooves</b>Cilicia sent 360 white horses a year, “one for each day in the year”.</li>
+      <li><b>Scribes</b>Officials wrote in Elamite and Aramaic, not Persian.</li>
+      <li><b>The Royal Road</b>From Sardis to Susa Herodotus counted 111 staging posts and a 90-day walk.</li>
+      <li><b>Express riders</b>Relays of couriers were “stayed neither by snow nor rain nor heat nor darkness”. A version is carved on the New York City Post Office (1914); it is not an official motto.</li>
+      <li><b>A canal</b>Darius finished a canal from the Nile to the Red Sea, “wide enough for two triremes to move in it rowed abreast”.</li>
+      <li class="coin-li"><figure class="coin"><img data-img="c20s1-daric" alt="A small gold coin showing a crowned archer kneeling with bow and spear"><figcaption><b>Gold daric.</b> Darius introduced the coin. This one, showing the king as an archer, is from about the 300s BCE; Met.</figcaption></figure></li>
+    </ul>
+    <p class="src">Herodotus 3.89–90, 5.53, 8.98, 2.158, trans. A. D. Godley, 1920–25</p>
+  </div>
+
+</section>
