@@ -5482,16 +5482,16 @@
     "source": "https://www.metmuseum.org/art/collection/search/247283",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP229735.jpg",
-    "width": 1680,
-    "height": 1280,
+    "width": 1800,
+    "height": 1440,
     "note": "",
     "ref": "247283",
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1021.117)",
     "crop": [
-      0.22,
-      0.355,
-      0.56,
-      0.32
+      0.2,
+      0.33,
+      0.6,
+      0.36
     ]
   },
   "p4tl-ostrakon-themistocles": {
