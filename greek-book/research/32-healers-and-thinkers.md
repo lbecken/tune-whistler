@@ -349,20 +349,19 @@ Ch19 has printed the Milesians, Xenophanes, Pythagoras, Heraclitus, Parmenides (
 
 ## 4. Popular errors to avoid
 
-1. **"Hippocrates wrote the Hippocratic Oath."** The Oath's date and author are unknown. It is first attested in the 1st century CE, and recent scholarship leans late (Tolsa 2019; Jones I pp. 291–295).
-2. **"The Oath says 'First, do no harm.'"** It does not. The idea "help, or at least do no harm" is in *Epidemics* I.11 (Adams vol 1 p. 360; Jones I p. 165). The Latin *primum non nocere* first appears in 1860 (Smith 2005).
-3. **"Doctors still swear the Hippocratic Oath."** Most modern pledges, such as the WMA Declaration of Geneva (1948/2017), are different texts with no gods, no abortion clause and patient autonomy first (WMA). The statistic for schools is UNVERIFIED.
-4. **"The caduceus is the symbol of medicine."** The caduceus, with two snakes and wings, belongs to Hermes. Medicine's symbol is the one-snake staff of Asclepius. The US Army Medical Corps' 1902 adoption spread the mix-up (Bohigian 2019).
-5. **"Hippocrates invented the four humours."** The scheme is in one treatise, *Nature of Man*, assigned by Aristotle to Polybus. The Meno papyrus gives Hippocrates a "breaths" theory instead. Galen made the humours dogma (Crespo 2017; Jones IV).
-6. **"Hippocrates ended the plague at Athens" / "refused the Persian king's gold."** These are late legends. Thucydides says the doctors were useless and died (Jones I p. xliii; Crawley 2.47; Tolsa 2019 on the Letters).
-7. **"Hippocrates taught under the plane tree at the Asklepieion of Kos."** The Asklepieion's buildings are 4th–2nd century, after him (TAP leaflet). The plane-tree story is UNVERIFIED tourist lore, not checked.
-8. **"Agnodice was the first woman doctor."** Her story is a Latin fable (Hyginus). Phanostrate's 4th-century gravestone calls her "midwife and doctor" (AIO CEG 2, 569; Flemming 2007).
-9. **"Democritus discovered the atom."** He argued philosophically for uncuttable bits of infinitely many shapes. Leucippus came first, and nothing was observed. Modern atoms are divisible (SEP Democritus; SEP Ancient Atomism).
-10. **"The Greeks thought the Earth was flat" (or the reverse, "the Greeks always knew it was round").** Anaxagoras and Democritus held it flat (Aristotle, *De Caelo* 294b). The first explicit surviving statement of a round Earth is Plato's *Phaedo*, and the eclipse proof is in Aristotle (*De Caelo* 297b).
-11. **"The sophists were con men."** That is Plato's slant. They were teachers and thinkers on language, law and knowledge (SEP Sophists).
-12. **"Greek medicine was scientific in our sense."** It used observation but no experiments or trials, and theory-driven treatments like bloodletting could kill (Adams vol 1 p. 290; Jones I pp. 141–144).
-13. **"The Athenians burned Protagoras' books."** This is late and doubtful. Plato says he died with his reputation intact (*Meno* 91e; SEP Protagoras).
-14. **"Empedocles leapt into Etna."** This is a legend (SEP Empedocles). Ch19 has already printed this, so do not reuse it as a Mythbuster.
+1. **"Hippocrates wrote the Oath."** Its author and date are unknown, it is first attested in the 1st c. CE, and scholars lean late (Tolsa 2019; Jones I pp. 291–295).
+2. **"The Oath says 'First, do no harm.'"** It does not. "Help, or at least do no harm" is *Epidemics* I.11 (Adams I p. 360). *Primum non nocere* dates from 1860 (Smith 2005).
+3. **"Doctors still swear the Hippocratic Oath."** Modern pledges such as the Declaration of Geneva are different texts (WMA).
+4. **"The caduceus is the symbol of medicine."** The caduceus is Hermes' staff with two snakes. Medicine's symbol is Asclepius' one-snake staff; the mix-up spread from the US Army in 1902 (Bohigian 2019).
+5. **"Hippocrates invented the four humours."** The scheme is from *Nature of Man* (Polybus). The Meno papyrus gives Hippocrates "breaths". Galen made the humours dogma (Crespo 2017).
+6. **"Hippocrates ended the Athenian plague / refused Persian gold."** Both are late legends; Thucydides says the doctors died (Jones I p. xliii; Tolsa 2019).
+7. **"Hippocrates taught at the Asklepieion of Kos."** Its buildings are mid-4th to 2nd c. (TAP leaflet).
+8. **"Agnodice was the first woman doctor."** She is a Latin fable (Hyginus). Phanostrate was a real "midwife and doctor" (AIO; Flemming 2007).
+9. **"Democritus discovered the atom."** His atoms were an argument, uncuttable and of countless shapes, and Leucippus came first (SEP).
+10. **"The Greeks thought the Earth flat"** (and its reverse). Anaxagoras and Democritus did. A round Earth is explicit first in Plato's *Phaedo*, with the proof in Aristotle (*De Caelo* 294b, 297b).
+11. **"The sophists were con men."** That is Plato's slant (SEP Sophists).
+12. **"Greek medicine was scientific in our sense."** It had no trials; bloodletting and theory-led treatment (Adams I p. 290; Jones I pp. 141–144).
+13. **"Athens burned Protagoras' books."** This is late and doubtful (*Meno* 91e; SEP Protagoras).
 
 ## 5. Striking details (for captions and asides)
 
@@ -492,23 +491,16 @@ Identifications under (b) are unconfirmed, so use the neutral caption. **Already
 
 ## 10. Open questions and UNVERIFIED items
 
-- Which Hippocratic treatises are "early": no single source opened gives the list for *Epidemics* I/III, *Prognostic*, *AWP* and *Sacred Disease*. Jones dates only some (claim 11). Check Craik 2015 directly.
-- Adams vol 2 page numbers for "the brain is the cause of this affection" and "all are divine, and all human" (pp. ~851–855) need checking against the page images.
-- Jowett *Phaedrus* 270c page (~480) and *Cratylus* 384b page (~323): the OCR page heads were unclear.
-- Hicks vol 2 (DL 9.51–52) was read from the 1931/1950 revised reprint. Compare with the 1925 printing.
-- Pliny 2.149 is from Perseus, not a scan of Bostock & Riley.
-- Plutarch quotations are from the Thayer transcription of Perrin, not a scan. Loeb page numbers are approximate.
+- Which treatises are early: Jones dates only some (claim 11). The usual list (*Epid.* I/III, *Prognostic*, *AWP*, *Sacred Disease*) needs Craik 2015.
+- Adams vol 2 pages for "the brain is the cause" and "all are divine, and all human" (~851–855). Jowett *Phaedrus* (~480) and *Cratylus* (~323) pages come from unclear OCR heads.
+- Hicks vol 2 (DL 9.51–52) is from the 1931/1950 revised reprint; compare it with 1925.
+- Pliny is from Perseus, not a scan. Plutarch and Juvenal are from transcriptions.
 - Bakewell (d. 1957) and Jones (d. 1963) are PD in the US only.
-- Nat. Hom. 7 winter qualities (cold and wet): only "coldest" recorded.
-- Iamata numbering (A10, A17, A20, A26, A33) comes from attalus.org. Check against IG IV² 1, 121–122 or the Ch12 dossier.
-- Herzog's start date at Kos (1902) was not in the leaflet text I recorded.
-- Ancient sources for the Asclepius of Epidauros arriving at Athens via Zea: AIO restorations "[wagon]" and "[oracle]".
-- The four temperaments' origin, the end date of humoral medicine, human dissection in Alexandria, Dalton, and the "118 elements" figure: none checked here.
-- Hippias' "tyrant of mankind" wording: SEP report only. Check Jowett *Protagoras* 337d before quoting.
-- Gorgias' *Helen* "speech is a powerful lord": not checked in a PD translation.
-- Phanostrate photo: none found on Commons.
-- The argolisculture guide's opening line ("flourished from the 7th to the 6th centuries BC") seems wrong or garbled. Use only its building data.
-- MacTutor pages for Anaxagoras and Democritus were downloaded but not used.
+- *Nat. Hom.* 7: the winter "wet" quality is not recorded.
+- Iamata numbering comes from attalus.org; check it against IG IV² 1, 121–122.
+- AIO restorations "[wagon]" and "[oracle]".
+- Not checked: the four temperaments' origin, the end of humoral medicine, Alexandrian dissection, Dalton, Hippias' exact Jowett wording, Gorgias' *Helen*, *Politics* 1326a, Xenophon *Mem.* 2.1, Hyginus *Fab.* 274, *Birds* 997.
+- No Phanostrate photo found. The argolisculture guide's opening date line looks garbled; use only its building data.
 
 ## 11. Bibliography — sources actually opened this session
 
@@ -540,5 +532,6 @@ Identifications under (b) are unconfirmed, so use the neutral caption. **Already
 - Odysseus pages: returned the wrong objects.
 - *Kernos* (OpenEdition): blocked.
 - MacTutor Meton: 404.
+
 
 

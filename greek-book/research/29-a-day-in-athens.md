@@ -92,20 +92,9 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 1.11 **Walls were probably plastered and painted, as at Olynthus.** Olynthus had red with a white base. — Agora XIV p. 180 and n. 55 — medium — [ATH-5] by analogy with [ELSEWHERE]
 
-1.12 **Rich men's houses were not palaces.**
-- The houses of Callias and Alcibiades were "not vast or palatial".
-- The authors quote W. K. Pritchett: "There was little sense of personal luxury in Athens in the last quarter of the fifth century… even among men of wealth", and "the Greek house must have been relatively empty".
-- Furniture: chairs, chests, couches, beds, tables, lampstands. Even doors were sold as movables.
-- Demosthenes 3.25: the houses of great men of old were no grander than their neighbors'.
+1.12 **Rich men's houses were not palaces.** The houses of Callias and Alcibiades were "not vast or palatial". The authors quote Pritchett: "There was little sense of personal luxury in Athens in the last quarter of the fifth century… even among men of wealth"; "the Greek house must have been relatively empty". Furniture: chairs, chests, couches, beds, tables, lampstands; even doors were sold as movables. — Agora XIV pp. 180–182 — high — [ATH-5] (Pritchett's evidence is the 414 sales)
 
-— Agora XIV pp. 180–182 — high for what the scholars say — [ATH-5] (Pritchett's evidence is the 414 sales; Demosthenes is [ATH-4] looking back)
-
-1.13 **A bigger Athenian house is late.** The House of the Greek Mosaic, south of the Areopagus, dates to the end of the 4th century.
-- About 23 × 17 m, with a recessed porch (prothyron).
-- A north portico "approximating to an Olynthian pastas".
-- A dining room (andron) in the NW, reached through an anteroom, with pebble mosaics and a raised border of yellow plaster for couches.
-
-— Agora XIV p. 180 — high — **[ATH-4]**: do not use as the 5th-century model
+1.13 **A bigger Athenian house is late.** The House of the Greek Mosaic (S of the Areopagus, end of the 4th century): about 23 × 17 m; a north portico "approximating to an Olynthian pastas"; an andron with pebble mosaics and a raised plaster border for couches. — Agora XIV p. 180 — high — **[ATH-4]**: not the 5th-century model.
 
 1.14 **Olynthus street grid.**
 - Laid out at one time on the North Hill, "reasonably" after the synoecism of 432 BCE.
@@ -116,51 +105,25 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 Sum check: 5 × 17 = 85 m against a block length of 86.6 m; 2 × 17 = 34 m against a block depth of 35.5 m. The leftover 1.5 m in depth is consistent with a narrow alley down the middle of the block, but this paper does not state an alley: **UNVERIFIED**.
 
-1.15 **Olynthian houses: what was there.**
-- Many had two storeys (stone footings of wooden stairs).
-- Upper walls of sun-dried brick; plain colored plaster (red, white, black, yellow).
-- Court paved with cobbles, cement or earth, often with a portico.
-- "three or four rooms on the north side of the court" faced south. Robinson cites Xenophon on southern exposure.
-- Six to fourteen ground-floor rooms, often including a bathroom with a terracotta hip-bath.
-- The houses date from the end of the 5th or the beginning of the 4th century.
+1.15 **Olynthian houses.** Many had two storeys (stone footings of wooden stairs); plain colored plaster; a court, often with a portico; "three or four rooms on the north side of the court" facing south; six to fourteen ground-floor rooms, often with a bathroom and terracotta hip-bath. Dated end of the 5th or beginning of the 4th century. — D. M. Robinson, "The Mosaics from Olynthos", *AJA* 36 (1932), pp. 1–2: https://tpsalomonreinach.mom.fr/files/original/87f0d806b101d20668e643dbb566bf679ca49c4e.pdf — high — [ELSEWHERE]
 
-— D. M. Robinson, "The Mosaics from Olynthos", *AJA* 36 (1932), pp. 1–2: https://tpsalomonreinach.mom.fr/files/original/87f0d806b101d20668e643dbb566bf679ca49c4e.pdf — high — [ELSEWHERE]
+1.16 **Olynthus "House of the Comedian".** Portico court, a room with raised border and mosaic, a bathroom with terracotta tub, a probable stair. Finds: 98 loomweights, 7 lamps, 26 figurines, a krater. — Robinson, *AJA* 36 (1932), residential report (link in 1.14) — high — [ELSEWHERE]
 
-1.16 **Olynthus "House of the Comedian".**
-- A portico court, a room with a raised border and a mosaic, a bathroom with a terracotta tub, and a probable stair to an upper floor with balconies.
-- Walls painted in white, yellow and red bands; mud brick above a rubble foundation.
-- Finds: 98 loomweights, 7 lamps, 26 figurines, a krater.
-
-— Robinson, *AJA* 36 (1932), residential report (link in 1.14), House of the Comedian section — high — [ELSEWHERE]
-
-1.17 **Olynthus has no clear men's/women's division.** Ruth Westgate, reviewing N. Cahill, *Household and City Organization at Olynthus* (2002), reports Cahill's findings:
-- Finds show no clear division of male and female space.
-- Kraters are rarely found in dining rooms (metal vessels were probably used and taken away).
-- Shops lined the avenues.
-- The city was sacked in 348, with looting and abandonment over years.
-
-— BMCR 2002.10.26: https://bmcr.brynmawr.edu/2002/2002.10.26/ — high for what the review says — [ELSEWHERE]. Cahill's book itself was not opened.
+1.17 **Olynthus shows no clear men's/women's division.** Westgate, reviewing Cahill (2002), reports: no clear division of male and female space in the finds; kraters rare in dining rooms (metal ones probably taken away); shops along the avenues; the city sacked in 348. — BMCR 2002.10.26: https://bmcr.brynmawr.edu/2002/2002.10.26/ — high for the review — [ELSEWHERE]. Cahill's book was not opened.
 
 1.18 **The women's-quarters debate: the text.** Xenophon's Ischomachus shows his wife "the women's apartments, separated from the men's apartments by a bolted door". The same passage says the house faces south, warm in winter and shaded in summer. — Xenophon *Oeconomicus* 9.5 (and 9.4), Dakyns 1897 vol. III pt 1, pp. 239–242 (archive.org `worksxenophonvo00dakygoog`) — high for the wording — [LIT, ATH-4 or late ATH-5]. Xenophon wrote in the 4th century about an idealized gentleman. Pair this with 1.17: a text describes a door, but the dig cannot find the line. Chapter 30 owns the full discussion.
 
 1.19 **The bride "not quite fifteen".** Ischomachus' wife came to him "not quite fifteen". She had been brought up "to see and hear as little as possible" and knew how to take "the wool and make a dress". — Xenophon *Oec.* 7.5–6, Dakyns pp. 225–227 — high — [LIT]. Sensitive: see Sensitive topics. Chapter 30 owns it.
 
-1.20 **No chimneys.** The house reports describe hearths, braziers and portable cooking (D's hearth in the court; ash and charcoal from braziers in South Stoa I rooms). None of the opened reports mentions a chimney or flue. — Agora XIV pp. 175–176, 77 — medium (argument from the reports' silence plus the positive finds of open hearths and braziers) — [ATH-5]. **Diagram:** show smoke leaving through the open court, a roof opening or eaves. Whether Athenian houses had roof smoke-holes or clay chimney pots is **UNVERIFIED**, so do not draw any.
+1.20 **No chimneys.** The reports describe open hearths and braziers (House D's hearth in the court; charcoal from braziers in South Stoa I). None mentions a chimney. — Agora XIV pp. 77, 175–176 — medium (argument from silence plus positive finds) — [ATH-5]. Smoke-holes or chimney pots: **UNVERIFIED**, so draw none.
 
 ### 1B. Food
 
 1.21 **Grain supplied most of the calories.** Foxhall & Forbes estimate that "grain contributed about 70–75% of the calories" in the average classical diet. — L. Foxhall & H. A. Forbes, "Sitometreia: the role of grain as a staple food in classical antiquity", *Chiron* 12 (1982), p. 74: https://publications.dainst.org/journals/chiron/article/download/1295/5644 — medium (an estimate) — [general Greek, classical]
 
-1.22 **Calorie numbers.**
-- A hypothetical household needs 15,495 cal/day, or 2,583 per person.
-- 75% of that is 1,937 cal, about 0.58 kg of wheat a day.
-- FAO figures for a 62 kg adult man: 2,852 cal (moderately active), 3,337 (very active), 3,822 (exceptionally active).
+1.22 **Calorie numbers.** A model household needs 15,495 cal/day, 2,583 per person; 75% of that is 1,937 cal, about 0.58 kg of wheat. FAO: a 62 kg man needs 2,852 cal (moderately active) to 3,822 (exceptionally active). — Foxhall & Forbes p. 72 — medium (model). Sum check: 15,495 ÷ 6 = 2,582.5; 0.75 × 2,583 = 1,937.
 
-— Foxhall & Forbes p. 72 — medium — model, not record.
-
-Sum check: 15,495 ÷ 6 = 2,582.5 ≈ 2,583; 0.75 × 2,583 = 1,937.
-
-1.23 **The "standard" ration: 1 choinix of wheat a day (0.839 kg).** This was a generous allowance for distributions, not a minimum. — Foxhall & Forbes p. 73 — high — general Greek. A later paper corrects their barley weight-to-volume figure: S. O'Connor, *Chiron* 43 (2013), pp. 327–356 (https://publications.dainst.org/journals/chiron/article/download/483/5091). Use the wheat figure, not their barley figure.
+1.23 **The "standard" ration: 1 choinix of wheat a day (0.839 kg),** a generous distribution allowance, not a minimum. — Foxhall & Forbes p. 73 — high. S. O'Connor, *Chiron* 43 (2013), pp. 327–356 (https://publications.dainst.org/journals/chiron/article/download/483/5091) corrects their barley figure: use wheat.
 
 1.24 **Barley meal, wine and meat as a ration.** The Spartans on Sphacteria were allowed "two quarts of barley meal, one pint of wine, and a piece of meat for each man, and half the same quantity for a servant." — Thucydides 4.16, Crawley — high — [ELSEWHERE] (a Spartan ration agreed at Pylos, 425). Useful as a real ration list.
 
@@ -191,39 +154,23 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 1.33 **Other mixing ratios.** Alcaeus' "one and two" is explained as one cup of wine to two of water. — Athenaeus 10.430d, Yonge vol. II, p. 680 — high — [LIT, Lesbos]
 
-1.34 **Neat wine was a foreigners' habit.**
-- Athenaeus says Spartans who wanted unmixed wine asked for it "in the Scythian fashion".
-- Herodotus: the Spartan king Cleomenes "became a drinker of strong wine" from the Scythians, and Spartans "when they desire a strong draught… call for Cleomenes".
-
-— Athenaeus 10.427b, Yonge vol. II, p. 673; Herodotus 6.84, Godley vol. III, pp. 233–235 — high — [ELSEWHERE]. **Check the Greek:** Godley's "strong" renders *akratos*/*akretoposies*, literally "unmixed". The writer can say "unmixed wine" safely.
+1.34 **Neat wine was a foreigners' habit.** Spartans who wanted unmixed wine asked for it "in the Scythian fashion" (Athenaeus 10.427b, Yonge vol. II p. 673). Herodotus: Cleomenes "became a drinker of strong wine" from the Scythians, and Spartans "when they desire a strong draught… call for Cleomenes" (6.84, Godley vol. III pp. 233–235). — high — [ELSEWHERE]. **The Greek:** Godley's "strong" renders *akratos*, "unmixed". Print "unmixed".
 
 ### 1D. Clothes
 
 1.35 **The himation was a big rectangle of wool,** "seven or eight feet long", worn by men and women. The exomis (a short tunic fastened on one shoulder) was workers' dress. — Pritchett 1956 pp. 204–205 — high — [ATH-5/4]
 
-1.36 **The old linen fashion.** Thucydides: "it is only lately that their rich old men left off the luxury of wearing undergarments of linen, and fastening a knot of their hair with a tie of golden grasshoppers". — Thucydides 1.6, Crawley — high — [ATH-early, told in ATH-5]. Linen is the older, richer fashion. By Thucydides' time, plain wool was the norm.
+1.36 **The old linen fashion.** Thucydides: "it is only lately that their rich old men left off the luxury of wearing undergarments of linen, and fastening a knot of their hair with a tie of golden grasshoppers". — Thucydides 1.6, Crawley — high — [ATH-early, told in ATH-5]. Thucydides adds that "a modest style of dressing, more in conformity with modern ideas, was first adopted by the Lacedaemonians".
 
-1.37 **A violent story about dress.** Herodotus reports that Athenian women's dress was changed from the Dorian (pinned) kind "to the linen tunic, that so they might have no brooch-pins to use" after a killing with brooch pins ("it is said"). — Herodotus 5.87–88, Godley vol. III, p. 97 — high for the text, low as history (a story) — [ATH-early]. **Sensitive:** see Sensitive topics. Usable form: "Herodotus tells a grim story to explain why Athenian women switched from pinned wool dresses to sewn linen tunics."
+1.37 **A violent story about dress.** Herodotus reports that Athenian women's dress was changed from the Dorian (pinned) kind "to the linen tunic, that so they might have no brooch-pins to use" after a killing with brooch pins ("it is said"). — Herodotus 5.87–88, Godley vol. III, p. 97 — high for the text, low as history (a story) — [ATH-early]. **Sensitive:** see Sensitive topics. Usable form: "Herodotus tells a grim story to explain why Athenian women switched from pinned Dorian dresses to linen tunics."
 
-1.38 **Clothes cost real money.**
-- Eleusis accounts, 327/6: 28 exomides for public slaves averaged about 7 dr 2⅔ ob each.
-- Shoes for 17 slaves: 6 dr a pair (IG II² 1672.105, 327 BCE); shoe repairs 4 dr.
-- Aristophanes' *Wealth* (388): 8 dr for shoes, 20 dr for a himation.
-- *Assemblywomen*: 16 dr for a cloak.
-- Pritchett: "no prices seem to be cheap in terms of work-days."
-
-— Pritchett 1956 pp. 204–207 — high for Pritchett's report — **[ATH-4]**. There are no secure 5th-century clothing prices in the opened sources.
+1.38 **Clothes cost real money (4th-century figures).** Eleusis, 327/6: 28 workers' tunics (exomides) averaged about 7 dr 2⅔ ob; shoes for 17 public slaves 6 dr a pair (IG II² 1672.105), repairs 4 dr. Aristophanes' *Wealth* (388): shoes 8 dr, himation 20 dr; *Assemblywomen*: a cloak 16 dr. Pritchett: "no prices seem to be cheap in terms of work-days." — Pritchett 1956 pp. 204–207 — high — **[ATH-4]**. No secure 5th-century clothing prices were found.
 
 1.39 **A problem in Pritchett's himation figure.** Pritchett prints "himatia for 17 slaves 314 dr 3 ob… each himation 10 drachmas 3 obols". But 314.5 ÷ 17 = 18.5 dr, not 10.5 dr. A page image was rendered and checked; the printed text is internally inconsistent. He cites IG II² 1672 lines 102–103. — Pritchett 1956 p. 206 — **flag** — do not print either figure until the inscription is checked. The *Wealth* figure (20 dr) is safe.
 
 1.40 **Colored clothes.** The Attic Stelai of 414 list a yellow (*thapsinos*) woollen cloth among the sold goods. — Pritchett 1956 pp. 204–207 (discussion of textiles) — medium (one item) — [ATH-5]. Painted sculpture (e.g. the Peplos Kore, printed in Chapter 18) is earlier evidence for colored patterns. A Met essay on Greek dress could not be opened (HTTP 429).
 
-1.41 **Spinning and weaving at home.**
-- House C had loomweights in a room taken as a women's workroom (1.4).
-- The Olynthus House of the Comedian had 98 loomweights (1.16).
-- Images: the wool-working knee guard (onos) Met 10.210.13, with women working wool; the spindle whorl Met 27.25.
-
-— Agora XIV pp. 174–176; Robinson 1932; Met records (Image wishlist) — high — [ATH-5] and [ELSEWHERE]
+1.41 **Spinning and weaving at home.** Loomweights in House C (1.4) and 98 at Olynthus (1.16). Images: the wool-working knee guard (onos) Met 10.210.13; spindle whorl Met 27.25. — high — [ATH-5] and [ELSEWHERE]
 
 1.42 **Sandals and hobnails.** Hobnails and bone eyelets were found in Simon's shop (1.6). A vase in the shape of a sandaled foot (Met 21.88.31) shows the strap pattern. — Agora XIV p. 174; Met API record — high — [ATH-5]
 
@@ -243,12 +190,7 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 ### 2A. School
 
-2.1 **Three kinds of teacher.**
-- Letters (the grammatistes): "they put into his hands the works of great poets, which he reads sitting on a bench at school… required to learn by heart".
-- The lyre teacher, who also teaches lyric poets.
-- "Then they send them to the master of gymnastic."
-
-— Plato *Protagoras* 325c–326c, Jowett 1892 vol. I, pp. 147–148 — high for the wording — [LIT, set c. 433]
+2.1 **Three kinds of teacher.** Letters: "they put into his hands the works of great poets, which he reads sitting on a bench at school… required to learn by heart"; then the lyre teacher, who also teaches lyric poets; "Then they send them to the master of gymnastic." — Plato *Protagoras* 325c–326c, Jowett 1892 vol. I, pp. 147–148 — high — [LIT, set c. 433]
 
 2.2 **School was for those who could pay.** "This is what is done by those who have the means, and those who have the means are the rich; their children begin to go to school soonest and leave off latest." — *Protagoras* 326c, Jowett vol. I, p. 148 — high — [LIT]. There were no state schools. This is the key text for the Mythbuster.
 
@@ -256,13 +198,7 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 2.4 **Boys walking to the music school in the snow.** "All the lads of one town, though the snow peppered down, / in spite of all wind and all weather" went in order to the harpist's house, and "boys should be seen and not heard". — Aristophanes *Clouds* 961–966, Rogers Loeb vol. I (1924), p. 351 — high — [ATH-5, 423 BCE, comic picture of the "old" education]
 
-2.5 **The Douris school cup (Berlin F 2285).**
-- Signed by Douris (inside); 500–476 BCE. The DDB record dates the interior image 485–481.
-- Diameter 28.5 cm, depth 11.5 cm; found at Cerveteri (Caere).
-- Outside: a school scene with lyre lessons, singing or recitation, and writing lessons, with teachers and a paidagogos.
-- Inside: a youth tying his sandal after exercise.
-
-— Staatliche Museen zu Berlin, Antikensammlung, record via museum-digital: https://smb.museum-digital.de/object/9103 ("Schale, Schule") — high — **[ATH-early]**: 20 to 50 years before the chapter's date. Caption it "about 485 BCE". The museum photo is CC BY-NC-SA (not usable). See the Image wishlist for usable Commons photos.
+2.5 **The Douris school cup (Berlin F 2285).** Signed by Douris; 500–476 BCE (the DDB record dates the interior 485–481). Diameter 28.5 cm, depth 11.5 cm; found at Cerveteri. Outside: lyre, singing or recitation and writing lessons, with teachers and a paidagogos. Inside: a youth tying his sandal after exercise. — Staatliche Museen zu Berlin, Antikensammlung, record via museum-digital: https://smb.museum-digital.de/object/9103 ("Schale, Schule") — high — **[ATH-early]**: a generation or more before the chapter's date. Caption it "about 485 BCE". The museum photo is CC BY-NC-SA (not usable). See the Image wishlist for usable Commons photos.
 
 2.6 **Homer by heart.** Chapter 7 already prints Xenophon *Symposium* 3.5 (Niceratus memorized all of Homer). Protagoras 325e–326a gives the school version (2.1). **EPIC link:** the EPIC "Odyssey" connection is legitimate here because boys learned the poems by heart in school. Never quote lyrics.
 
@@ -325,31 +261,11 @@ Sum check: 365 ÷ 48 = 7.6 medimnoi; × 6 dr = 45.6 dr. Pritchett's 45 dr is con
 
 ### 2D. CENTERPIECE 2: the Agora c. 400 BCE (see Map and diagram data for the full spec)
 
-2.23 **Royal Stoa (Stoa Basileios).**
-- Found in June 1970.
-- About 7.57 × 17.72 m outside, with 8 Doric columns in front.
-- Capitals from the mid to third quarter of the 6th century; repaired after 480/79; side wings added c. 400.
+2.23 **Royal Stoa (Stoa Basileios)** was found in June 1970: about 7.57 × 17.72 m, 8 Doric columns, built mid to late 6th century, repaired after 480/79, wings c. 400. — Agora XIV pp. 83–85 — high — [ATH-early], in use ATH-5
 
-— Agora XIV pp. 83–85 — high (date of origin argued) — [ATH-early], in use ATH-5
+2.24 **Painted Stoa (Stoa Poikile):** "a date toward 460 B.C.", built by Peisianax, a relative of Cimon; first literary mention *Lysistrata* 678–679 (411); not yet found in 1972. — Agora XIV p. 90 — high for 1972. Its later discovery is **UNVERIFIED** in an opened publication.
 
-2.24 **Painted Stoa (Stoa Poikile).**
-- "a date toward 460 B.C."; built by Peisianax, a relative of Cimon.
-- First literary mention: *Lysistrata* 678–679 (411).
-- In 1972 it had not been found and was assumed to be on the north side.
-
-— Agora XIV p. 90 — high for 1972 knowledge. Its discovery (excavations from 1981) is **UNVERIFIED** in a publication opened here. A Commons photo (1991) shows "Stoa Poikile W end".
-
-2.25 **Other buildings, with Agora XIV dates and dimensions.**
-- **Stoa of Zeus:** "designed about 430 B.C.", finished perhaps after 421; overall 46.55 × 18 m (pp. 96–103, n. 90).
-- **Tholos:** "probably built in the decade 470–460 B.C."; inner radius 8.45 m (p. 43).
-- **Old Bouleuterion:** early 5th century, 23.30 × 23.80 m (p. 29).
-- **New Bouleuterion:** behind the old; "only just big enough… to hold the 500 Councillors" (Council chapter, c. p. 33; page head unclear in OCR).
-- **"Heliaia" enclosure:** about 26.50 × 31 m inside (about 821 m²), early 5th century (pp. 62–63).
-- **Southeast Fountain House:** 6.80 × 18.20 m (pp. 197–198).
-- **Mint:** 27.30 × 37.80 m, "latter part of the 5th century" (p. 78).
-- **South Stoa I:** "towards the end of the 5th century"; length a little over 80 m, depth under 15 m; fifteen rooms (p. 75).
-
-— Agora XIV, pages as listed — high for 1972; see Open questions for revisions — [ATH-5]
+2.25 **The other buildings** (Stoa of Zeus, Tholos, Bouleuteria, "Heliaia", South Stoa I, SE Fountain House, Mint) with dates and dimensions are tabulated in D2, all from Agora XIV with page numbers. — high for 1972 — [ATH-5]
 
 2.26 **South Stoa I had dining rooms for officials, "normally" for seven diners.** Rooms had off-center doors, the sign of rooms built for couches along the walls, for diners "normally to the number of seven, reclining on their left sides at table". — Agora XIV p. 77 and Fig. 25 — high — [ATH-5, late 400s]. This is a public building, but it gives the dining-room standard for Spread 3.
 
