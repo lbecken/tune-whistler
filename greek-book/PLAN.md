@@ -206,6 +206,9 @@ Several research items were only verified at headline level. Every chapter gets 
 
 - Ch14 s2: the Vix krater hero is a dim visitor photo through glass (PD); look for a better licensed photo. Abu Simbel pointer assumes the facade faces east (second colossus from the south = second from the left); Aegina coin card says "6th century" though AIC dates the piece 650–600.
 
+- Ch17 s1 Olympia plan: building sizes and dates are from the verified table, but the spacing between buildings is approximated (no surveyed plan was opened); check against a published plan (DAI / Mallwitz) before print. Its four photos show Greek state sites/objects (permission flag).
+- Ch18 s2: registry author fields to tidy for credits (Kritios Boy "Ismoon"; Euthymides vase photographer Bibi Saint-Pol); Vatican/Florence/Greek museum objects need permission check.
+
 ## After the book
 
 - Requested by the owner: once the book is finished, write guidelines for running a project like this (different subject, same research depth and professional layout) with an Opus model as lead, aimed at the weaknesses seen here: self-review of rendered pages, staying inside verified facts, cross-chapter consistency, word limits. Do not start before the book is done.
