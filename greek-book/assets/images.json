@@ -4746,6 +4746,31 @@
       4098
     ]
   },
+  "c21s2-cortot-soldier": {
+    "file": "assets/img/c21s2-cortot-soldier.jpg",
+    "title": "Jean-Pierre Cortot, The Soldier of Marathon Announcing the Victory, marble, 1834, Louvre",
+    "author": "Jean-Pierre Cortot (French, 1787–1843)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Cortot_Le_Soldat_de_Marathon_annon%C3%A7ant_la_victoire_Louvre_LP_243.JPG",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cortot_Le_Soldat_de_Marathon_annon%C3%A7ant_la_victoire_Louvre_LP_243.JPG/1920px-Cortot_Le_Soldat_de_Marathon_annon%C3%A7ant_la_victoire_Louvre_LP_243.JPG",
+    "width": 1382,
+    "height": 2246,
+    "note": "",
+    "ref": "File:Cortot Le Soldat de Marathon annonçant la victoire Louvre LP 243.JPG",
+    "credit": "Stéphane Magnenat",
+    "crop": [
+      0.2,
+      0.1,
+      0.72,
+      0.78
+    ],
+    "sourceSize": [
+      2848,
+      4272
+    ]
+  },
   "c21s2-louis-1896": {
     "file": "assets/img/c21s2-louis-1896.jpg",
     "title": "Spyridon Louis, winner of the first marathon, 1896",
@@ -4832,16 +4857,16 @@
     "source": "https://commons.wikimedia.org/wiki/File:Athlit_Ram_Haifa_090912_01.jpg",
     "origin": "commons",
     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Athlit_Ram_Haifa_090912_01.jpg",
-    "width": 1692,
-    "height": 792,
+    "width": 1512,
+    "height": 684,
     "note": "",
     "ref": "File:Athlit Ram Haifa 090912 01.jpg",
     "credit": "Own work",
     "crop": [
-      0.04,
-      0.06,
-      0.94,
-      0.66
+      0.09,
+      0.13,
+      0.84,
+      0.57
     ],
     "sourceSize": [
       1800,
