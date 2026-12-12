@@ -288,3 +288,424 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 3.35 **Vatican fragments returned (2023).** Three Pentelic marble fragments — a horse head from the west pediment (the fourth horse of Athena's chariot), the head of a boy carrying a tray of cakes from the frieze, and a bearded male head from a south metope (Centauromachy). "On 7 March 2023 the three marble fragments were given by the Holy Father Francis to the Archbishop… Ieronymos II, and are currently held in the Acropolis Museum." — Vatican Museums official page (PDF) — high. Note: one newspaper (The Art Newspaper, Dec 2022) wrongly called the horse head part of the frieze: use the Vatican's "pediment".
 
+---
+
+## SPREAD 4 — 2,400 YEARS OF AFTERLIFE
+
+### 4A. Church, cathedral, mosque
+
+4.1 **The Parthenon became a Christian church.** Perseus: converted c. 600 CE. Smith (1892): after c. 430 CE the statue was removed and the building became a church "dedicated at first to Santa Sophia (or the Divine Wisdom), and afterwards to the Panagia (or Virgin Mary)"; an apse was built at the east end and the entrance moved to the west; the frieze, now outside a smaller vaulted roof, was exposed to the weather and "the east pediment was much destroyed". — Perseus Building Catalog; Smith 1892, Parthenon introduction — high (church), medium (exact date: 5th–7th century).
+
+4.2 **In Byzantium it was a famous pilgrimage church.** Anthony Kaldellis argues that the Christian Parthenon (the church of the Virgin of Athens) was more important to medieval people than the ancient temple; review by A. Papalexandrou. — BMCR 2009.12.18 (review of Kaldellis, *The Christian Parthenon*, Cambridge 2009) — high (that the argument exists). Useful for "a building with many lives".
+
+4.3 **Latin cathedral, then mosque.** "From 1206 to 1458, during the period of the Frankish Dukes of Athens, the Parthenon was a Latin church. Athens was taken by the Turks in 1458, and the Parthenon was again an Orthodox Greek church for two years. In 1460, however, it was converted into a Turkish mosque." — Smith 1892 — medium (old catalogue; dates widely repeated, e.g. 1204/1206 varies). The Erechtheion also served as a church (7th century CE) — Perseus — medium.
+
+4.4 **Drawings before the disaster.** "In 1674 Jacques Carrey, a painter in the suite of the Marquis de Nointel, French ambassador at the Porte, made sketches of large portions of the frieze and metopes, and of the then extant portions of the pedimental compositions. These drawings are preserved in the French Bibliothèque Nationale". — Smith 1892 — high (the attribution to Carrey is traditional; some scholars doubt the artist's name — **UNVERIFIED**, not checked).
+
+### 4B. 26 September 1687
+
+4.5 **A Venetian shell blew up Ottoman gunpowder stored inside the Parthenon.** In 1687 Athens was besieged by the Venetian general Morosini; "in the course of a bombardment of the Acropolis, the besiegers succeeded in throwing a shell into a powder magazine in the Parthenon, and caused an explosion that destroyed the roof and much of the long sides of the building." — Smith 1892 — high (event). Date **26 September 1687**: from the title of the contemporary drawing by Giacomo Milheau Verneda, "The bombardment of the Parthenon on 26 September 1687" (Commons, Google Art Project file) — medium-high. The Ottoman garrison had stored the powder there; the Venetian army fired the shot. "The Turks blew it up" is wrong; "the Venetians blew it up" is closer but the explosion was of Ottoman powder: say both. Casualties (often "about 300") — **UNVERIFIED**.
+
+4.6 **Morosini then broke the west pediment horses.** "After taking the Acropolis he tried to lower the horses of the car of Athene, but the tackle he used broke, and this matchless group fell to the ground." — Smith 1892 — high (event).
+
+4.7 **A small mosque was later built inside the ruined cella** (after 1687). — Perseus Building Catalog — high. It appears in 18th–19th-century views (Stuart and Revett; Dodwell) — high (images).
+
+4.8 **Damage continued in the 1700s.** After 1688 "some of them were made into lime, or built into walls by the Turkish garrison; others were mutilated by the travellers who… broke off portable fragments of the sculptures." In 1749 Dalton drew figures of the west pediment "which had disappeared before the time of Lord Elgin." — Smith 1892 — medium (Smith is a British Museum curator writing in 1892; his framing supports the museum's later "rescue" narrative: present as one view).
+
+### 4C. Elgin, 1801–1812
+
+4.9 **Elgin's agents.** Thomas Bruce, 7th Earl of Elgin, British ambassador at Constantinople, employed artists and moulders under the painter Giovanni Battista Lusieri to draw and cast the monuments. — Smith 1892, introduction; St Clair 2022 — high.
+
+4.10 **The 1801 document.** It survives only in an Italian translation; St Clair: it was "a 'firman', or more precisely a 'vizieral letter'", sent from the Ottoman government to its two most senior officials in Athens. It allowed the artists to enter, erect scaffolds, make moulds, measure and dig, and "that no opposition be made when they wish to take away some pieces of stone with old inscriptions and figures" (Italian: "quando volessero portar via qualche pezzi di pietra con vechie inscrizioni, e figure, non sia fatta lor'oposizione"). — W. St Clair, *Who Saved the Parthenon?* (Open Book Publishers 2022, CC BY-NC-ND), Appendix A, doi:10.11647/OBP.0136.26 — high (text). The **interpretation** (did "some pieces of stone" cover sawing sculptures off the building?) is the heart of the dispute: present as debated.
+
+4.11 **What was taken.** "In the years 1801-3 many of the sculptures of the Parthenon were removed to England by the Earl of Elgin… by means of a firman obtained from the Porte." — Smith 1892 — high (event); shipments continued for years (the 1810 export permission, 4.12). Also removed: a Caryatid and a column from the Erechtheion (Mallouchou: a copy of "the north-east column taken by Elgin" was put back in the 1979–87 restoration), and column capitals; St Clair says a capital "proved to be so big that 'the gates of the citadel are not wide enough to let it pass'" and "was sawn in two". — St Clair App. A; Mallouchou 2006 — high. End date "1812" (brief) — **UNVERIFIED** this session.
+
+4.12 **The Ottoman export permission of 1810.** Documents found in the Ottoman archives show that the Ottoman authorities accepted Elgin as owner and allowed the export; the letter says, in Edhem Eldem's translation, "as stones of this kind decorated with figures are not held in consideration among Muslims but are appreciated by the Frankish states there is no harm in granting permission for their transport and passage." — St Clair 2022, App. A — high (that the document exists, as reported). Sensitive: this quotation can be misread as a judgement on Islam; if used, explain it as an official's reason for granting a permit.
+
+4.13 **Sold to the British state in 1816 for £35,000.** After a House of Commons Select Committee, Parliament voted £35,000; Elgin owed the government £18,652 2s. 6d., which "seems likely" to have been netted off. — Smith 1892 ("purchased of Lord Elgin for L35,000 in 1816"); St Clair 2022, App. A — high (£35,000); medium (netting off — St Clair's inference).
+
+4.14 **On display since 1817.** The trustees' 2026 statement says the sculptures arrived at the British Museum in 1817. — The Art Newspaper, 15 Oct 2026 — medium. Archibald Archer painted *The Temporary Elgin Room* in 1819 (image 7.21).
+
+4.15 **The French also wanted them.** St Clair argues that French action (the consul Fauvel and others) helped stop further removals, and calls them "the French who 'saved' the main part of the Parthenon from Elgin" — his interpretation. — St Clair 2022 — medium (an argument by a critic of Elgin). Use only as "even 'saving' was disputed".
+
+4.16 **Harsh cleaning in the 1930s.** St Clair and Verri et al. both mention the 1930s cleaning of some sculptures in London with harsh tools, which removed surface (and possibly paint). — St Clair App. A; Verri et al. 2023 (EP G partly cleaned in the 1930s) — high (that it happened); the extent is debated. Name the institution, not individuals.
+
+### 4D. Restoring the Acropolis
+
+4.17 **19th-century clearing.** The first restoration was the rebuilding of the Nike temple in 1835/36; the medieval "Frankish Tower" was demolished in 1875; the rock was excavated to bedrock 1885–1890. — Mallouchou-Tufano 2006 — high. Images: Met 283138 (Bridges, "Temple of Wingless Victory, Lately Restored", 1848).
+
+4.18 **Balanos' restorations used iron that rusted.** Nikolaos Balanos restored the Parthenon (1898–1902, 1922–33), Erechtheion (1902–09), Propylaia (1909–17) and Nike temple (1935–40); his un-coated iron clamps rusted, swelled and cracked the marble. — Mallouchou-Tufano 2006; PBS NOVA — high. Balanos is long dead; naming him is fine, but keep the tone factual.
+
+4.19 **The modern programme began in 1975.** The Committee for the Conservation of the Acropolis Monuments was set up in 1975; the Acropolis Restoration Service (YSMA) in 1999, with about 250 staff. New joints use **titanium**, "the first time that titanium has ever been used in monumental restoration", chosen because it does not rust and expands with heat about as much as Pentelic marble; missing parts are filled with new Pentelic marble; all work is meant to be reversible. — Mallouchou-Tufano 2006 — high.
+
+4.20 **Milestones.** Erechtheion restored 1979–87 (Caryatids to the museum, replaced by copies); rock consolidated 1979–93; Parthenon east façade restored 1986–91 (after the 1981 earthquake); in 1992 a south colonnade column displaced in 1687 (about 60 tonnes) was moved; west frieze taken down 1992–93 and laser-cleaned 2003–04; Nike temple dismantled from 1998, revealing an earlier small temple beneath. — Mallouchou-Tufano 2006 — high. Later milestones (to 2026) not checked — **UNVERIFIED**.
+
+4.21 **The Acropolis Museum opened on 20 June 2009.** Designed by Bernard Tschumi; its glass top floor is aligned with the Parthenon and displays the frieze, with spaces left for (or casts of) the pieces in London. — Architectural Record, 2 June 2009 ("officially opens June 20") — high (date). Replaces the small 1870s museum on the rock (same source). Coordinates: museum not in Pleiades (modern).
+
+### 4E. BIG QUESTION: the Parthenon Marbles (status checked to mid-December 2026)
+
+4.22 **Greece first formally asked for the return in 1983–84.** The case went to UNESCO's Intergovernmental Committee for Promoting the Return of Cultural Property (ICPRCP) in 1984. — UNESCO document ICPRCP/22/23.COM/5.Rev — high. The actress-minister Melina Mercouri's 1986 line, "There are no Elgin Marbles!" (quoted by St Clair 2022) — medium; she died in 1993.
+
+4.23 **UNESCO's committee asked the UK to reconsider (2021).** Decision 22.COM 6 (September 2021) "calls on the United Kingdom to reconsider its stand and proceed to a bona fide dialogue with Greece"; Recommendation 22.COM 6 asked both sides to "intensify their efforts" toward a settlement, noting the "historical, cultural, legal and ethical dimension". The UK replied on 8 April 2022 and Greece on 18 April 2022. — UNESCO ICPRCP/22/23.COM/5.Rev — high. UNESCO's committee recommends; it cannot order. Later UNESCO statements (2026) — **UNVERIFIED** (snippet only).
+
+4.24 **British law.** The British Museum Act 1963 stops the trustees from permanently giving away objects; it allows loans. UK government letter (14 May 2025): "Section 4 of the British Museum Act expressly allows objects to be lent… any loan agreement would be temporary and cannot be open-ended, indefinite or permanent"; talks are between the Greek government and the museum; "There are no plans to change the law that would allow for a permanent move." — DCMS letter to a Member of Parliament, deposited paper DEP2025-0308 (data.parliament.uk) — high. The letter is from a minister; name the department, not the person.
+
+4.25 **2026: talks stalled.** Euronews (24 Sept 2026): the Greek prime minister said "We cannot borrow parts of our own monument"; a British newspaper reported talks had "effectively been broken off"; the museum "can lend the Sculptures but cannot permanently transfer them", and a loan would require Greece to recognize the museum's ownership, which Athens refuses. The Art Newspaper (15 Oct 2026): the museum's leadership proposed rotating sculptures between Athens and London; the trustees said "We are clear that they came here legitimately"; Greek officials called rotation a "no-go". To Vima (4 Nov 2026): in the House of Lords on 3 Nov the government said it had "no plans to change the law" to allow a permanent return, and the museum would consider a loan if Greece acknowledged its ownership and guaranteed return. Museums Association (10 Dec 2026): a review of the Charities Act 2022 is due in early 2027, with "no guarantee that a change in the law will follow"; national museums are outside that Act's provisions. — Euronews; The Art Newspaper; To Vima (English edition); Museums Association — medium-high (news reports agreeing with each other). **Recheck at publication.**
+
+4.26 **The case for Athens (as its supporters put it).** The sculptures are parts of one monument that still stands, in sight of the museum built to show them together; they were removed under a foreign occupying power by an ambassador's agents; UNESCO's committee has urged dialogue; Palermo (2022) and the Vatican (2023) have returned fragments. — Euronews 2026 (PM quote); UNESCO 2021; St Clair 2022 (critical history); Vatican 2023 — high (that these arguments are made).
+
+4.27 **The case for London (as its supporters put it).** The trustees say the sculptures "came here legitimately" and Elgin "acted with the full knowledge and permission of the legal authorities of the day in both Athens and London"; the Ottoman 1810 permit (4.12) shows the government of the day consented; the law bars permanent transfer; the museum offers loans or rotation and argues the sculptures belong to a world collection that is free to visit. — The Art Newspaper, 15 Oct 2026 (trustees' statement); St Clair App. A (Eldem's document); DCMS 2025 — high (that these arguments are made). The "world collection" wording is a summary, not a quotation — medium.
+
+4.28 **Wording to avoid.** "Elgin saved the Marbles" and "Elgin stole the Marbles" are both opinions, not facts. Use "Elgin's agents removed them, starting in 1801, with Ottoman permission whose meaning is still argued over" — synthesis — high as a neutral form. Do not name living officials, trustees or ministers as wrongdoers; use "the British Museum", "the Greek government", "the UK government".
+
+### 4F. The Erechtheion, Propylaia and Nike today
+
+4.29 **The Caryatids.** Six marble women hold up the south porch roof; the building accounts call them simply "maidens" (korai). The name "Caryatids" comes from Vitruvius' story that they show the women of Caryae, a town that sided with the Persians, enslaved and made to carry loads "as a type of slavery". — Vitruvius 1.1.5, tr. Morgan 1914, c. p. 6; AIO IG I³ 474 ("roof over the maidens") — high (texts). Vitruvius' story is likely a later explanation — medium (interpretation). Today five are in the Acropolis Museum, one in London; copies stand on the building (claim 3.33).
+
+4.30 **The Nike parapet.** Reliefs of winged Victories leading cattle and setting up trophies, c. 410 BCE; the "Sandal-binder" is the famous slab (Acropolis Museum) — Perseus (parapet date) high; slab name and location — medium (common knowledge, not checked). Images: Met 285942 (Stillman photograph of a balustrade fragment, c. 1882) and Met 282009 (Bridges 1848).
+
+4.31 **The Propylaia's unfinished plan.** The planned east halls were never built and some blocks still carry lifting bosses (knobs left on unfinished stones) — Perseus (plan abandoned) high; lifting bosses on the Propylaia — **UNVERIFIED** this session.
+
+---
+
+## 2. NUMBERS TABLE
+
+| Figure | Value | Source | Confidence | Sum / arithmetic check |
+|---|---|---|---|---|
+| Old Temple of Athena | c. 529–520 BCE; 43.44 × 21.34 m; 6 × 12 | Perseus | medium | — |
+| Pre-Parthenon | c. 488–480; found. 31.39 × 76.82 m; 6 × 16 | Perseus | medium | — |
+| Persian sack | 480 BCE (Mardonius again 479) | Hdt. 8.53; Ch. 99 | high | — |
+| Parthenon accounts | 447/6–433/2 (15 years) | AIO OR 145 | high | 447 − 433 + 1 = 15 archon years |
+| Accounts stele | c. 1.6 m high × 1.8 m wide | AIO OR 145 | high | — |
+| Parthenon cost | at least 500 talents | AIO OR 145 note | medium | — |
+| Statue cost | 700–1,000 talents | AIO IG I³ 460 | medium | statue > temple |
+| Gold on statue | 40 tal. (Thuc.); 44 (Philochorus); 50 (Diod.) | Thuc. 2.13.5 (Greek checked); AIO 460 | high | 44 × 14 = 616 tal. silver; 40 × 14 = 560 |
+| Gold:silver | 14:1 | AIO IG I³ 458 | high | — |
+| Statue dedicated | 438/7 BCE | AIO IG I³ 460 | high | — |
+| Statue height | 26 cubits | Pliny 36.18 | medium | ≈ 11.5–12 m at 0.44–0.46 m/cubit (cubit unverified) |
+| Nike held by Athena | about 4 cubits | Paus. 1.24.7 | high (text) | ≈ 1.8 m |
+| Athens' reserve 431 | 6,000 tal. (of 9,700) | Thuc. 2.13.3 | medium (variant) | spent 3,700 on buildings + Potidaea |
+| Tribute revenue | avg. 600 tal./year | Thuc. 2.13.3 | high (text) | Athena's 1/60 = 10 tal./yr |
+| Parthenon stylobate | 30.88 × 69.50 m | Perseus | high | 30.88/69.50 = 0.4443 ≈ 4/9 (0.4444) |
+| Columns | 8 × 17 = 46 outer | Perseus | high | 2×8 + 2×15 = 46 |
+| Column | H 10.43 m; D 1.91 m (corner 1.95) | Perseus | high | H/D = 5.46 |
+| Axial spacing | 4.29 m (corner 3.68) | Perseus | high | 1.91/4.29 = 0.445 ≈ 4/9 |
+| Entablature | 3.30 m | Perseus | high | 10.43 + 3.30 = 13.73 m |
+| Height to pediment top | 58.902 ft ≈ 17.95 m | Penrose 1888 | medium | 17.95 − 13.73 ≈ 4.2 m pediment |
+| Stylobate rise, front | .228 ft ≈ 6.9 cm (over 30.9 m) | Penrose; Goriely "about 6 cm" | medium-high | 0.228 × 30.48 = 6.95 cm |
+| Stylobate rise, flank | .355 ft ≈ 10.8 cm (over 69.5 m) | Penrose | medium | 0.355 × 30.48 = 10.8 cm |
+| Column lean | 1 in 150 ≈ 7 cm | Penrose | medium-high | 1043 cm/150 = 6.95 cm |
+| Columns meet at | 5,856 ft (≈1.8 km) / ≈2.2 km | Penrose / Goriely | medium | sources differ: print "about 2 km" |
+| Entasis | ≈ 18 mm | Goriely (from Penrose) | medium-high | — |
+| Corner column thicker | ≈ 4 cm (2%) | Perseus; Goriely | high | 1.947 − 1.905 = 0.042 m; Vitruvius rule 1/50 = 2% |
+| Metopes | 92 | Reed; derived | high | 14 + 14 + 32 + 32 = 92 |
+| Metope size | 1.20 × c. 1.25 m | Perseus | high | — |
+| Frieze | 160 m × 1.02 m; 115 blocks | parthenonfrieze.gr | high | — |
+| Frieze figures | c. 378 human/divine; ≥ 220 animals | parthenonfrieze.gr | high | — |
+| Frieze locations | c. 50 m Athens; c. 80 m London | parthenonfrieze.gr | high | 50 + 80 = 130 of 160; ≈ 30 m lost/scattered |
+| South frieze riders | 60 (10 × 6) | parthenonfrieze.gr | high | 10 × 6 = 60 |
+| London south metopes | SM 2–9, 26–32 | Perseus | high | 8 + 7 = 15 |
+| Propylaia | 437–432 BCE; 5 years; width c. 48 m | Plut. 13.7; Perseus | high | 437 − 432 = 5 |
+| Propylaia cost | 2,000 tal. (Heliodoros) | AIO note | low ("exaggerated") | — |
+| Erechtheion | c. 421–406 BCE; accounts 409/8–405/4 | Perseus; AIO | medium | — |
+| Erechtheion wage | 1 drachma/day | AIO IG I³ 476 n. 6 | high | — |
+| Erechtheion frieze total (408/7) | 3,315 dr. | AIO IG I³ 476 | high | — |
+| Caryatid | H 2.31 m; 6 in all (5 Athens, 1 London) | Perseus London 407 | high | 5 + 1 = 6 |
+| Nike temple | c. 427–424; 8.27 × 5.64 m | Perseus | high | — |
+| Nike priestess pay | 50 dr./year | AIO IG I³ 35 | high | — |
+| Chalkotheke | c. 43 × 14.2 m | Perseus | medium | — |
+| Statue existed | until c. 430 CE | Smith 1892 | medium | 438 BCE → 430 CE ≈ 867 years |
+| Church / mosque | church c. 600 (5th–7th c.); Latin 1206–1458; mosque 1460 | Perseus; Smith | medium | — |
+| Explosion | 26 Sept 1687 | Verneda drawing title; Smith | medium-high | — |
+| Elgin purchase | £35,000, 1816 | Smith; St Clair | high | — |
+| Elgin debt | £18,652 2s. 6d. | St Clair | high | — |
+| Restoration | from 1975; YSMA 1999; c. 250 staff | Mallouchou 2006 | high | — |
+| Moved column | c. 60 tonnes | Mallouchou 2006 | medium | — |
+| Acropolis Museum | opened 20 June 2009 | Architectural Record | high | — |
+| Palermo fragment | 35 × 31 cm; returned 2022 | Euronews | medium-high | — |
+| Vatican fragments | 3; given 7 March 2023 | Vatican Museums | high | — |
+| UNESCO case | submitted 1984; decision 2021 | UNESCO ICPRCP | high | — |
+| Nashville Athena | 1982–1990; gilded 2002 | Nashville Parthenon | high | height UNVERIFIED |
+
+---
+
+## 3. MAP AND DIAGRAM DATA
+
+### 3.1 CENTREPIECE: site plan of the Acropolis, c. 400 BCE
+
+**Standard sources to redraw from (name in the credits):** J. Travlos, *Pictorial Dictionary of Ancient Athens* (1971), plan of the Acropolis; J. M. Hurwit, *The Athenian Acropolis* (Cambridge 1999) and *The Acropolis in the Age of Pericles* (2004), site plans; YSMA (Acropolis Restoration Service) survey drawings. **None of these was opened this session** (Travlos and Hurwit are in copyright; ysma.gr was unreachable). The Perseus Building Catalog figures below derive from Travlos and Dinsmoor. The illustrator must trace building outlines from one named plan, not invent them.
+
+**Orientation and frame.** North up. Rock about 270 m east–west and 150 m north–south (**UNVERIFIED** — check against Travlos). Entrance at the **west** end only (Paus. 1.22.4). Scale bar in metres. Contour hint for the cliffs.
+
+**Elements (A = attested in plan by excavated foundations; R = reconstructed position or form; T = attested only in texts):**
+
+| # | Element | Date | Architect / maker | Size | Status |
+|---|---|---|---|---|---|
+| 1 | Panathenaic Way: ramp up the west slope to the Propylaia, then east past the Parthenon's north side to the great altar | in use 400s | — | — | A (route), R (exact line on the rock top) |
+| 2 | Propylaia (central hall + NW wing "Pinakotheke" + small SW wing) | 437–432 | Mnesikles | c. 48 m wide; centre c. 18 × 25 m | A |
+| 3 | Temple of Athena Nike on its bastion (SW, right of entrance) | c. 427–424; parapet c. 410 | Kallikrates (decree) | 8.27 × 5.64 m | A |
+| 4 | Athena "Promachos" bronze, in the open east of the Propylaia | c. 460s–450s? | Phidias | height UNVERIFIED | A (base), T (statue: Paus. 1.28.2) |
+| 5 | Sanctuary of Artemis Brauronia (SE of Propylaia) | 6th–5th c. | — | dims UNVERIFIED | A (outline), R (stoa form) |
+| 6 | Chalkotheke (between Brauronion and Parthenon west steps) | c. 450 | — | c. 43 × 14.2 m | A |
+| 7 | Parthenon | 447–432 | Iktinos, Kallikrates; Phidias | 30.88 × 69.50 m; 8 × 17 | A |
+| 8 | Great altar of Athena (east of the Erechtheion/Old Temple) | — | — | — | R (location only) |
+| 9 | Erechtheion with north porch, east porch and Karyatid (south) porch | c. 421–406 | Philokles mentioned 409/8 | north porch columns 7.64 m; Karyatids 2.31 m | A |
+| 10 | Pandroseion with the sacred olive (west of Erechtheion) | — | — | — | A (area), T (olive) |
+| 11 | Foundations of the Old Temple of Athena (between Parthenon and Erechtheion) | c. 529–520; ruin after 480 | — | 43.44 × 21.34 m | A (foundations); R (whether any part still stood c. 400 — disputed) |
+| 12 | Sanctuary of Zeus Polieus (NE of Parthenon) | — | — | — | R |
+| 13 | North wall with built-in column drums (visible from the Agora) | after 479 | — | — | A |
+| 14 | South (Kimonian) wall | 460s? | — | — | A (date UNVERIFIED) |
+| 15 | Mycenaean wall remains (Pelargikon) near the west entrance | Late Bronze Age | — | — | A (stretches) |
+| 16 | Sanctuary of Athena Hygieia (by the Propylaia's SE column) | c. 430s | — | — | A (base), T (Plut. 13.8) |
+| 17 | Arrephoreion (NW, maidens' house) | — | — | — | R (identification debated) — optional |
+
+**Text labels for the reader:** "Main gate (Propylaia)", "Temple of Athena Victory", "Great bronze Athena", "Parthenon (treasury and showcase for the gold-and-ivory Athena)", "Erechtheion (home of the ancient wooden Athena)", "Sacred olive", "Great altar", "Old temple ruins".
+
+**Must NOT be shown on a c. 400 BCE plan:** the Roman temple of Roma and Augustus (east of the Parthenon, 1st century BCE); the Beulé Gate (Roman, 3rd century CE); the Agrippa monument (Hellenistic/Roman); the Frankish Tower; the mosque; the 19th-century museum; the Parthenon damaged (it was complete); the Erechtheion as finished before c. 406; Praxiteles' Artemis statue (4th c.). Do not show a roofed Older Parthenon or the Old Temple standing whole unless marked "disputed".
+
+### 3.2 Parthenon elevation with refinements (EXAGGERATED)
+
+- East front, 8 columns. Label in large type: **"Curves and tilts exaggerated about 100 times so you can see them."**
+- Show: stylobate curving up in the middle (real rise c. 6–7 cm over 31 m); entablature following the same curve; columns leaning inward (real c. 7 cm in 10.4 m); corner columns slightly thicker (real c. 4 cm) and closer to their neighbours (3.68 vs 4.29 m spacing); entasis bulge (real c. 18 mm).
+- Inset (to scale): "At real size, the curve of the floor is less than the height of a smartphone over the length of a basketball court" — 6.9 cm over 30.9 m (a basketball court is 28 m: check before printing).
+- Caption must offer **competing explanations**: "Why? A Roman writer said to fool the eye. Some scientists now say to shed rainwater or because builders liked how it looked. Nobody knows for sure."
+- Attested: all four refinement types (measured by Penrose and later surveys). Reconstructed: the pediment sculpture and roof tiles. Do not show a golden rectangle.
+
+### 3.3 Parthenon plan
+
+- Outer colonnade 8 × 17 (46 columns); east porch 6 columns, west porch 6 columns.
+- East room (Hekatompedos/naos): U-shaped two-storey colonnade; statue base near west end; shallow pool in front. Athena Parthenos marked "lost; about 11–12 m with base".
+- West room ("parthenon" = treasury): 4 interior columns (probably Ionic); no door between the two rooms.
+- Doors: main door east (front); treasury door west.
+- Frieze line drawn around the outside of the cella walls; metopes around the outer entablature.
+- Attested: walls, column positions, base footprint, pool cutting (in the floor). Reconstructed: the interior colonnade's upper storey, roof, ceiling, doors.
+- Must NOT show: an altar inside, pews, an apse (that is the later church), a hole in the roof (the "hypaethral" idea is rejected), the mosque.
+
+### 3.4 Three orders comparison
+
+- **Doric** (Parthenon): no base; stylobate; shaft with 20 shallow flutes meeting in sharp edges (arrises) — flute count **UNVERIFIED** this session; capital = echinus (cushion) + abacus (slab); entablature = architrave (plain), frieze (triglyphs and metopes), cornice; pediment above.
+- **Ionic** (Erechtheion/Nike): base (moulded); slimmer fluted shaft (flutes separated by flat fillets); capital with volutes; architrave in three bands (fasciae); continuous frieze; cornice.
+- **Corinthian**: base; slim fluted shaft; bell capital with acanthus leaves and small volutes; Ionic-style entablature. Add note: "Invented around 430–400 BCE; not used on the outside of the Acropolis temples" (UNVERIFIED date — check).
+- Vitruvius' body comparisons (man / woman / maiden) may appear as a caption with attribution "a Roman writer said".
+- Must NOT label the Parthenon frieze as "Doric frieze" without explaining: the Parthenon has a Doric frieze (triglyphs and metopes) outside and an Ionic frieze around the inner walls.
+
+### 3.5 Optional: "Where are the pieces?" chart
+
+- Frieze length by location: Athens c. 50 m; London c. 80 m; Paris 1 block; fragments elsewhere; c. 30 m lost (parthenonfrieze.gr). Bar chart, not pie (the "lost" share is approximate). Note returns: Palermo 2022, Vatican 2023.
+
+---
+
+## 4. POPULAR ERRORS TO AVOID
+
+1. **"The Parthenon's proportions are based on the golden ratio."** No ancient source says so; the plan ratio is 4:9 (0.444), not 0.618; the claim began in the 19th century and has been debunked (Goriely 2025 citing Markowsky 1992 and Livio). — claims 2.26–2.27.
+2. **"The curves were built to correct optical illusions" (as fact).** That is Vitruvius' explanation, written 400 years later; it is now disputed (Goriely 2025; Hurwit doubts it). Say "nobody knows for sure". — claims 2.21–2.25.
+3. **"Thucydides says Athena's statue had 44 talents of gold."** Thucydides says 40 (Greek checked); 44 is Philochorus; Diodorus says 50. — claim 3.14.
+4. **"The Parthenon was a temple like a church, where people went inside to worship."** Sacrifice and worship took place at outdoor altars; the holiest Athena image was the old wooden one; the Parthenon was a treasury and showcase, called by the official site "a great votive offering". It became a church only about 1,000 years later. — claims 2.30, 4.1.
+5. **"The Turks blew up the Parthenon."** A Venetian shell ignited Ottoman gunpowder stored inside, in 1687. Neither side alone; say both. — claim 4.5.
+6. **"Elgin saved the Marbles" / "Elgin stole the Marbles"** stated as fact. Both are arguments; the legality and meaning of the 1801 vizieral letter are disputed; an 1810 Ottoman permit exists. — claims 4.10–4.12, 4.28.
+7. **"Greek temples and statues were gleaming white."** They were painted (Verri et al. 2023). Already used as a Mythbuster in Ch. 12 and Ch. 18; Ch. 27 should show the evidence, not repeat the Mythbuster. — claims 3.25–3.29.
+8. **"Pericles' Parthenon was paid for by stealing the allies' tribute."** Athena's treasury got 1/60 of the tribute and some League money may have gone in, but how much is debated; much came from Athena's own funds. — claims 1.15–1.16.
+9. **"Phidias built the Parthenon."** The architects were Iktinos and Kallikrates; Phidias was overall supervisor (Plutarch) and in charge of the sculpture. — claim 1.18.
+10. **"The frieze definitely shows the Panathenaic procession."** That is the majority view, but rival readings exist (Connelly and others) and key procession elements (the ship) are missing. — claims 3.7–3.8.
+11. **"The Caryatids were named after (and show) enslaved women of Caryae."** That is Vitruvius' story; the Athenians called them "maidens". — claim 4.29.
+12. **"The Parthenon is the temple of Athena where her famous statue was worshipped for ever."** The gold-and-ivory statue lasted until about the 5th century CE; the building was later church, cathedral and mosque. — claims 3.18, 4.1–4.3.
+13. **"Slaves built the Parthenon."** The surviving accounts (Erechtheion) show citizens, metics and slaves working together at the same rate; slaves were a part of the workforce, not all of it. (Wages went to the slave's owner.) — claim 1.27.
+
+---
+
+## 5. STRIKING DETAILS (sourced)
+
+- A slave and his master fluting the same column for the same pay — 20 drachmas each for Laossos and his slave Parmenon (IG I³ 476; AIO). The money for the slave went to the master.
+- Sculptors of the Erechtheion frieze were paid by the figure: 80 drachmas for "the woman whom the child has leant against" (AIO).
+- The gold on Athena was designed to come off: Pericles told Athens it could be borrowed in an emergency and must "every penny of it be restored" (Thuc. 2.13, Crawley).
+- The statue cost more than the temple (700–1,000 vs 500+ talents; AIO).
+- The floor of the Parthenon is not flat: it rises about 7 cm in the middle of the front (Penrose).
+- If you extended the columns upward, they would meet about 2 km in the sky (Goriely; Penrose says about 1.8 km).
+- Phidias was said to have hidden a portrait of himself as a bald old man on Athena's shield (Plut. 31.4).
+- The Persian sack story grew in the telling: the burnt olive sprouted one cubit by the next day in Herodotus, two cubits the same day in Pausanias.
+- Morosini tried to take the west pediment horses as a trophy; the ropes broke and they smashed (Smith 1892).
+- A Propylaia or Parthenon capital was too big for the Acropolis gate, so Elgin's men sawed it in two (St Clair).
+- The modern restorers were the first ever to use titanium in monument repair (Mallouchou-Tufano).
+- A column displaced in the 1687 explosion, weighing about 60 tonnes, was moved back in 1992 (Mallouchou-Tufano).
+- Egyptian blue glows in infrared light — that is how scientists found painted patterns on Athena's companions' clothes (Verri et al. 2023).
+- The accounts stele was itself a huge public document, 1.6 × 1.8 m, so that anyone could check how the money was spent (AIO).
+
+---
+
+## 6. QUOTABLE PASSAGES (public domain; wording checked against the named edition)
+
+1. **Pericles' critics** — "we are gilding and bedizening our city, which, for all the world like a wanton woman, adds to her wardrobe precious stones and costly statues and temples worth their millions." — Plutarch, *Pericles* 12.2, tr. B. Perrin, Loeb *Plutarch's Lives* vol. III (1916), LacusCurtius transcription.
+2. **Pericles' answer** — "not a horse do they furnish," said he, "not a ship, not a hoplite, but money simply; and this belongs, not to those who give it, but to those who take it, if only they furnish that for which they take it in pay." — Plutarch, *Pericles* 12.3, tr. Perrin 1916.
+3. **Speed** — "the most wonderful thing about them was the speed with which they rose." — Plutarch, *Pericles* 13.1, tr. Perrin 1916.
+4. **Phidias** — "His general manager and general overseer was Pheidias, although the several works had great architects and artists besides." — Plutarch, *Pericles* 13.4, tr. Perrin 1916, p. 41.
+5. **The removable gold** — "they might take even the gold ornaments of Athene herself; for the statue contained forty talents of pure gold and it was all removable." — Thucydides 2.13, tr. R. Crawley (1874), Gutenberg #7142.
+6. **The sack** — "they plundered the temple and set fire to the whole of the Acropolis." — Herodotus 8.53, tr. G. C. Macaulay (1890), vol. 2.
+7. **Athena Parthenos** — "The image of Athena stands upright, clad in a garment that reaches to her feet: on her breast is the head of Medusa wrought in ivory. She holds a Victory about four cubits high, and in the other hand a spear." — Pausanias 1.24.7, tr. J. G. Frazer (1898), vol. I p. 35.
+8. **The Promachos** — "The head of the spear and the crest of the helmet of this Athena are visible to mariners sailing from Sunium to Athens." — Pausanias 1.28.2, tr. Frazer 1898, vol. I p. 42.
+9. **The Propylaia** — "for the beauty and size of the blocks it has never yet been matched" — Pausanias 1.22.4, tr. Frazer 1898, vol. I p. 31.
+10. **Vitruvius' optical idea** (for the "why?" box, attributed) — "we must counteract the ocular deception by an adjustment of proportions." — Vitruvius 3.3.11, tr. M. H. Morgan (1914), c. p. 84.
+11. **1687** — "the besiegers succeeded in throwing a shell into a powder magazine in the Parthenon, and caused an explosion that destroyed the roof and much of the long sides of the building." — A. H. Smith, *Catalogue of Sculpture… British Museum* vol. I (1892).
+12. **Inscription (credit required)** — "Laossos of Alopeke, 20 dr.; … Parmenon (slave) of Laossos, 20 dr." — IG I³ 476, Attic Inscriptions Online, tr. R. Osborne & P. J. Rhodes (CC BY-SA).
+13. **The modern side (news, quote with attribution, not as a translated text)** — "We cannot borrow parts of our own monument" (Greek prime minister, Euronews 24 Sept 2026); "We are clear that they came here legitimately" (British Museum trustees, The Art Newspaper 15 Oct 2026). Use as a balanced pair, attributed to roles, not names.
+
+Do **not** quote: Penguin/Oxford/Hackett/Landmark translations; Oldfather's Diodorus or Burtt's Lycurgus (in copyright: paraphrase only); any lyrics.
+
+---
+
+## 7. IMAGE WISHLIST
+
+Status: (a) museum record opened this session; (b) Commons page/metadata seen via the project image tool (`node tools/img.mjs info/search`), museum record not opened; (c) could not open. **None added to the registry.** Already registered images relevant here: c18s2-kritios, c18s2-peplos-watercolor, c23s1-lenormant, prologue-pensive-athena, c17s1-phidias-cup, c17s2-prize-jar-athena (and other Panathenaic amphorae), c14s2-coin-athens-owl, c09-gods-athena — reuse rather than duplicate; parthenon-west and demo-parthenon-gods appear only in `spreads/_demo`.
+
+**Flags:** photographs of the monuments today are Greek state heritage (Ministry of Culture rules on commercial reproduction may apply): **flag**. Objects in the National Archaeological Museum and Acropolis Museum: **Greek state, flag**. British Museum and Louvre objects: licence as shown on Commons; **flag**. Vatican: **flag**.
+
+| # | Item | Holder / accession or exact Commons title | Date | Licence as shown | Status | Caption facts |
+|---|---|---|---|---|---|---|
+| 7.1 | "Western Approach to the Acropolis", daguerreotype, Joseph-Philibert Girault de Prangey | Met 2016.92 (objectID 702991) | 1842 | Open Access / CC0 | (a) | One of the earliest photographs of the Acropolis; Ottoman-era walls still on the west approach. |
+| 7.2 | Caryatid, Erechtheion, daguerreotype, Girault de Prangey | Met 2016.94 (702993) | 1842 | CC0 | (a) | The Caryatid porch before modern restoration; spread 4. |
+| 7.3 | Erechtheion, daguerreotype, Girault de Prangey | Met 2016.93 (702992) | 1842 | CC0 | (a) | Spread 4 or 1. |
+| 7.4 | Acropolis ruins, daguerreotype, Girault de Prangey | Met 2016.91 (702990) | 1842 | CC0 | (a) | — |
+| 7.5 | Thomas Hartley Cromek, watercolour: Acropolis from the west, Propylaea and Nike temple | Met 1972.92.4 (341207) | 1834 | CC0 | (a) | Just before the Nike temple was rebuilt (1835/36). |
+| 7.6 | Cromek, "The Acropolis from the Areopagus" | Met 1972.92.3 (341205) | 24 April 1846 | CC0 | (a) | — |
+| 7.7 | Frederic Edwin Church, "The Parthenon", oil | Met 15.30.67 (10482) | 1871 | CC0 | (a) | Romantic view; shows the 1687 gap in the colonnade. Spread 4 opener candidate. |
+| 7.8 | George Wilson Bridges, "Temple of Wingless Victory, Lately Restored", paper negative | Met 2005.100.55 (283138) | 1848 | CC0 | (a) | First restoration on the Acropolis (1835/36). |
+| 7.9 | Bridges, Nike temple relief | Met 1997.382.7 (282009) | 1848 | CC0 | (a) | — |
+| 7.10 | William James Stillman, fragment of the Nike balustrade | Met 2005.100.1149 (285942) | c. 1882 | CC0 | (a) | Nike parapet, c. 410 BCE. |
+| 7.11 | James Robertson, Acropolis views, salted paper prints | Met 286249; 814612; 814615 | early 1850s | CC0 | (a) | Mosque still inside the Parthenon. |
+| 7.12 | Félix Bonfils, details of the Parthenon colonnade | Met 1981.1128.2 (262990) | c. 1870s | CC0 | (a) | Close-up of drums and flutes: spread 2 construction. |
+| 7.13 | Eugène Delacroix, "Head of a Horse, after the Parthenon" | Met 1980.21.4 (336050) | c. 1825 | CC0 | (a) | The Selene horse inspired artists in London. |
+| 7.14 | Hill & Adamson, "Henning with Parthenon Frieze" (sculptor John Henning with his frieze copy) | Met 43.10.42 (268797) | 1843–47 | CC0 | (a) | How the frieze became famous in Britain through copies. |
+| 7.15 | Forrester, "Doric Order from Athens", print | Met 56.527(76) (394876) | 1845–70 | CC0 | (a) | Base for the orders diagram (check part labels). |
+| 7.16 | Thomas Chippendale, Doric and Ionic orders, from *The Gentleman and Cabinet-Maker's Director* | Met 390478 / 390479 | 1753 | CC0 | (a) | Fun: the orders on furniture. |
+| 7.17 | Statues dug up on the Acropolis (Calf-Bearer and Kritios Boy) | Met 2005.100.56 (283139) | c. 1865 | CC0 | (a) | Caption only "statues dug up on the Acropolis in the 1860s" (Ch. 23 rule). |
+| 7.18 | Carrey drawing of south metope 22 (engraved for Brøndsted) | Commons "File:The twenty second metope of the south side of Parthenon Drawing by J Carrey (1674) - Peter Oluf Brøndsted - 1830.jpg" | 1674 drawing; 1830 print | Public domain | (b) | Carrey's drawings record what 1687 destroyed. |
+| 7.19 | Carrey, east pediment (south half) | Commons "File:Fronton est sud.jpg" | 1674 | Public domain | (b) | Original in the Bibliothèque nationale de France (per Smith 1892; record not opened). |
+| 7.20 | Louis Dupré, study of the west pediment (after Carrey) | Commons "File:Study of the Parthenon scupltures, western pediment, by Louis Dupré - 1827.jpg" | 1827 | Public domain | (b) | 800 px only: small use. |
+| 7.21 | Archibald Archer, *The Temporary Elgin Room* (trustees viewing the sculptures) | Commons "File:'The Trustees in the Temporary Elgin Room, 1819.jpg" | 1819 | Public domain | (b) | Original in the British Museum (flag). |
+| 7.22 | James Stuart & Nicholas Revett, east side of the Parthenon with the Ottoman village | Commons "File:The eastern side of the Parthenon, 1751.jpg" | 1751 (publ. 1787) | Public domain | (b) | Houses and the small mosque on the Acropolis. |
+| 7.23 | Giacomo Milheau Verneda, "The bombardment of the Parthenon on 26 September 1687" | Commons "File:Verneda Giacomo Milheau - The bombardment of the Parthenon on 26 September 1687 - Google Art Project.jpg" | 1687 | Public domain | (b) | Contemporary drawing by a Venetian military engineer (holder not confirmed: (c) for the museum record). |
+| 7.24 | Edward Dodwell, "Removal of marbles from the Parthenon in 1801" | Commons "File:Removal of marbles from the Parthenon in 1801.jpg" | publ. 1819–21 | Public domain | (b) | Eyewitness traveller's view of the removals. |
+| 7.25 | Dodwell, "View of the Parthenon from the Propylaea" | Commons "File:View of the Parthenon from the Propylaea - Edward Dodwell - 1819.jpg" | 1819 | Public domain | (b) | Mosque in the cella. |
+| 7.26 | Athena Varvakeion (small Roman copy of the Parthenos) | Commons "File:Athena Varvakeion - MANA - Fidias.jpg" | Roman copy | CC BY 2.5 | (b) | National Archaeological Museum, Athens, NAM 129 (from file titles; **Greek state: flag**). |
+| 7.27 | Peplos scene, east frieze block V | Commons "File:Peplos scene BM EastV cropped.jpg" | c. 447–433 BCE | CC BY 3.0 | (b) | British Museum (**flag**). Centre of the debate over the frieze's meaning. |
+| 7.28 | Caryatid in London | Commons "File:The Erechtheum Caryatid, British Museum (26950536276).jpg" | c. 421–409 BCE | CC BY-SA 2.0 | (b) | BM (**flag**); H 2.31 m; the one of six not in Athens. |
+| 7.29 | South frieze horsemen | Commons "File:Two horsemen South Frieze Parthenon.jpg" | c. 440s BCE | CC BY-SA 4.0 | (b) | BM (**flag**). |
+| 7.30 | Cavalcade, west/north frieze | Commons "File:Cavalcade frieze Parthenon BM.jpg" | — | CC BY-SA 2.0 | (b) | BM (**flag**). |
+| 7.31 | Nashville Athena (LeQuire) | Commons "File:Athena Parthenos LeQuire.jpg" | 1990/2002 | Free Art Licence — **rejected by the image tool** | (b) | Do not use; find another or omit. |
+| 7.32 | Present-day monument photo (e.g. the registered demo image "File:Le Parthénon - vue de face 2.jpg", CC BY-SA 4.0) | Commons | modern | CC BY-SA 4.0 | (b) | **Greek state heritage flag**. |
+
+Not usable: Met 12263 (Sargent drawing; `isPublicDomain` false). Candidates not checked (c): Rijksmuseum and Yale prints of the Acropolis; Fanelli's 1707 *Atene Attica* engraving of the explosion; portraits of Elgin.
+
+---
+
+## 8. CONNECTIONS
+
+**Ownership of overlapping topics (do not duplicate):**
+- Delian League, treasury moved from Delos 454, Pericles' career, Aspasia, Anaxagoras → **Ch. 25**. Ch. 27 uses only the funding quarrel as it bears on the buildings.
+- Democracy, ostracism → **Ch. 26** (Ch. 27 mentions the ostracism of Thucydides son of Melesias in one line).
+- Agora, Hephaisteion, daily life → **Ch. 29**.
+- Slavery and metics → **Ch. 30** (Ch. 27 uses the Erechtheion pay records only as a building fact; cross-refer).
+- Sculpture style from kouros to Classical, Phidias as artist → **Ch. 31**; Phidias' Zeus and workshop → **Ch. 17** (already printed).
+- Panathenaic festival and prize amphorae → **Ch. 17/Ch. 12** (images registered). Ch. 27 explains only the procession as a reading of the frieze.
+- Persian sack 480/479 → **Ch. 23** (printed timeline).
+- Plague, Peloponnesian War (why the Erechtheion stopped and restarted) → **Ch. 33**.
+- Modern Greece, Mercouri, independence → **Ch. 45**.
+- Painted temples and statues → **Ch. 12 and Ch. 18** already printed the Mythbuster pointing to Ch. 27: Ch. 27 must show the Verri 2023 evidence (spread 3) without reusing the same Mythbuster.
+
+**One distinct Mythbuster per spread (not shared with any other chapter):**
+- **Spread 1:** "Slaves built the Parthenon." → *Citizens, foreign residents and slaves worked side by side, and the Erechtheion accounts show them paid the same rate for the same job (the slave's pay went to his owner).* (Coordinate with Ch. 30, which owns slavery; Ch. 30 should not reuse this one.)
+- **Spread 2:** "The Parthenon is built on the golden ratio." → *No ancient source says so; its key ratio is 4:9.* (Alternative for spread 2 if the golden ratio is used elsewhere: "The curves were built to fool your eye — certainly." → *Nobody knows.*)
+- **Spread 3:** "The Parthenon was a temple like a church where people worshipped inside." → *Worship happened at outdoor altars; the Parthenon was a treasury and a giant offering to Athena.*
+- **Spread 4:** "The Turks blew up the Parthenon." → *A Venetian shell hit Ottoman gunpowder stored inside, in 1687.*
+
+**EPIC: The Musical.** Athena is a major character in EPIC; the link is real but thin for this chapter (Athena as goddess of wisdom and war → the city's patron, the Parthenos statue). A one-line "the same goddess who guides Odysseus" link is acceptable; no lyrics. No other EPIC connection found.
+
+---
+
+## 9. SENSITIVE TOPICS (wording for a 15-year-old reader)
+
+- **Slavery in the building accounts.** State plainly that some workers were enslaved and their wages went to their owners; avoid "slaves were treated equally". Suggested line: "A slave could earn the same daily rate as a citizen — but the money went to his owner."
+- **Violence in 480 BCE.** The Persians killed people who had taken refuge in the temple (Hdt. 8.53). Keep to one sentence; no graphic detail.
+- **1687 explosion.** People died; the number (often given as about 300) is UNVERIFIED — do not print a figure without a source.
+- **Phidias' death in prison.** Present as one ancient story among others.
+- **Connelly's frieze reading** involves a myth of a king sacrificing his daughter: mention neutrally, without detail.
+- **Vitruvius' Caryatid story** involves enslavement of women as punishment: if used, frame as "a Roman writer's story", not fact.
+- **The Parthenon Marbles.** Present both cases with equal space and in the words of institutions (Greek government, British Museum trustees, UK government, UNESCO). Do not call Elgin a thief or a saviour; do not name living officials, trustees or ministers; do not imply any living person acted unlawfully. Include the fact that the law (British Museum Act 1963) currently blocks permanent return, and that talks were stalled at the end of 2026. Add "situation in December 2026" to the box.
+- **Religion.** The Parthenon's lives as church and mosque should be told respectfully; the 1810 Ottoman permit quotation (about Muslims not valuing figured stones) should not be used without context, or at all.
+
+---
+
+## 10. OPEN QUESTIONS AND UNVERIFIED ITEMS
+
+1. Theopompus' rejection of the Oath of Plataea — UNVERIFIED (search summary only).
+2. Height and date of the Athena Promachos — UNVERIFIED.
+3. Brauronion dimensions — UNVERIFIED (no Perseus entry).
+4. Dimensions of the Acropolis rock (c. 270 × 150 m) — UNVERIFIED.
+5. Talent weight (c. 26 kg) and thus "over a tonne of gold" — UNVERIFIED.
+6. Cubit length for the statue height conversion — UNVERIFIED (print "about 11–12 m").
+7. Varvakeion statuette: museum number NAM 129 and Roman date from Commons titles only; height UNVERIFIED.
+8. Nashville Athena height (41 ft 10 in) — UNVERIFIED.
+9. British Museum holdings "15 metopes, 17 pedimental figures, 75 m of frieze" and Greek "60 per cent" claims — snippets only; the 15 metopes is consistent with the Perseus list; the 80 m (official Greek site) vs 75 m (snippet) difference should be resolved from the BM's own page (could not be opened).
+10. Last Elgin shipment / end date 1812 — UNVERIFIED.
+11. Casualties of 1687 (c. 300) — UNVERIFIED.
+12. The term *empolia* for the drum-centring plugs — UNVERIFIED.
+13. Doric flute count (20) and Corinthian invention date — UNVERIFIED.
+14. Carrey's authorship of the 1674 drawings (some scholars attribute them to another artist) — UNVERIFIED either way.
+15. A 2024 Turkish official's claim that no firman exists in the Ottoman archives — snippet only; St Clair (opened) reports Eldem's archive finds of the 1810 permit. Do not print the 2024 claim.
+16. A May 2026 UNESCO statement — snippet only.
+17. The date the Palermo fragment was reattached (June 2022) — snippet only.
+18. Whether any part of the Old Temple of Athena still stood c. 400 BCE — genuinely disputed in scholarship; show as ruin/foundations "disputed".
+19. The date of the fire that damaged the Parthenon interior (150 BCE – 267 CE) — open.
+20. Restoration milestones after 2006 (e.g. completion dates of the Parthenon north colonnade work) — not checked; YSMA site unreachable.
+21. Whether the 1980s/1990s "optical" view or the 2026 Goriely view becomes consensus — open; keep the "nobody knows" wording.
+
+**Printed editions not directly opened:** Crawley's Thucydides was read from Gutenberg, not a page scan; Perrin from the LacusCurtius transcription (which reproduces the Loeb pagination); Pliny from Perseus (possibly normalized); Vitruvius from Gutenberg (page numbers approximate from the list of illustrations); Penrose from archive.org OCR (numbers checked for consistency with Goriely and Perseus but OCR noise possible); Diodorus and Lycurgus only in Greek. Frazer's Pausanias and Macaulay's Herodotus were read from scans/Gutenberg reproductions of the printed books.
+
+---
+
+## 11. BIBLIOGRAPHY (opened this session)
+
+**Ancient texts**
+- Herodotus 8.53–55, tr. G. C. Macaulay (1890), vol. 2, Project Gutenberg #2456, https://www.gutenberg.org/cache/epub/2456/pg2456.txt
+- Thucydides 2.13, tr. R. Crawley (1874), Gutenberg #7142; Greek 2.13.5 on Perseus (Jones & Powell OCT 1942), https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0199:book=2:chapter=13
+- Plutarch, *Pericles* 12–14, 31–32, tr. B. Perrin, Loeb vol. III (1916), LacusCurtius, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Pericles*.html
+- Pausanias 1.22–1.28, tr. J. G. Frazer (1898), vol. I, archive.org `pausaniassdescri01pausuoft`
+- Pliny, *Natural History* 36.4 (36.18), tr. J. Bostock & H. T. Riley (1855), Perseus, https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0137:book=36:chapter=4
+- Vitruvius 1.1.5, 3.3.11–13, 3.4.5, 4.1.6–10, tr. M. H. Morgan (1914), Gutenberg #20239, https://www.gutenberg.org/cache/epub/20239/pg20239.txt
+- Diodorus 11.29.3 (Greek), Perseus; Lycurgus, *Against Leocrates* 81 (Greek), Perseus
+
+**Inscriptions (Attic Inscriptions Online, CC BY-SA)**
+- IG I³ 449 (OR 145), Parthenon accounts, https://www.atticinscriptions.com/inscription/OR/145
+- IG I³ 458 and IG I³ 460, Athena Parthenos accounts, https://www.atticinscriptions.com/inscription/IGI3/458 ; …/IGI3/460
+- IG I³ 474 and IG I³ 476, Erechtheion accounts, https://www.atticinscriptions.com/inscription/IGI3/474 ; …/IGI3/476
+- IG I³ 35, Athena Nike decree, https://www.atticinscriptions.com/inscription/IGI3/35
+- RO 88, Acharnai stele (oath), https://www.atticinscriptions.com/inscription/RO/88
+- (IG I³ 462–466 and 64 pages returned server errors: not opened.)
+
+**Scholarship and reference**
+- Perseus Building Catalog: Parthenon; Pre-Parthenon; Old Temple of Athena; Propylaia; Erechtheion; Temple of Athena Nike; Chalkotheke; Archaic Propylon. Perseus Sculpture Catalog: Parthenon Metopes; Parthenon Frieze; East Pediment; West Pediment; London 407; Athens, Acropolis 1072. https://www.perseus.tufts.edu/hopper/artifact?...
+- Pleiades JSON: 168254096, 750203268, 648120846, 118337619, 832255771, 164552991, 992770796, 130769474, 579885, https://pleiades.stoa.org/places/[ID]/json
+- A. Blamire, "Athenian Finance, 454–404 B.C.", *Hesperia* 70 (2001) 99–126 (ASCSA PDF)
+- P. Krentz, "The Oath of Marathon, not Plataia?", *Hesperia* 76 (2007) 731–742 (ASCSA PDF)
+- F. C. Penrose, *An Investigation of the Principles of Athenian Architecture*, new ed. (1888), archive.org `penrose1888`
+- A. Goriely, "The illusion of illusions: There are no optical corrections in the Parthenon", arXiv 2510.16831v1 (19 Oct 2025), CC BY-NC-ND
+- Smithsonian Magazine report on Goriely (18 Sept 2026)
+- G. Verri, H. Granger-Taylor, I. Jenkins, T. Sweek, M. Weglowska, W. Wootton, "The goddess' new clothes: the carving and polychromy of the Parthenon Sculptures", *Antiquity* 97 (395) (2023) 1173–1192, doi:10.15184/aqy.2023.130
+- M. Mallouchou-Tufano, "The Restoration of the Athenian Acropolis", lecture, University of Michigan, 18 Jan 2006 (PDF)
+- W. St Clair, *Who Saved the Parthenon?* (Open Book Publishers 2022), Appendix A, doi:10.11647/OBP.0136.26
+- A. H. Smith, *A Catalogue of Sculpture in the Department of Greek and Roman Antiquities, British Museum*, vol. I (1892), Gutenberg #37558
+- BMCR 1994.03.09 (review of *Parthenon and Panathenaia* symposium, incl. Connelly); BMCR 2009.12.18 (Papalexandrou on Kaldellis, *The Christian Parthenon*)
+- parthenonfrieze.gr (Hellenic Ministry of Culture / Acropolis Museum / YSMA educational site), https://parthenonfrieze.gr/?p=172
+- Reed College Humanities 110 Parthenon study guide (Millender & Nice)
+- PBS NOVA, "Secrets of the Parthenon" slide show
+- Nashville Parthenon, collections page (nashvilleparthenon.com)
+- Architectural Record, 2 June 2009 (Acropolis Museum opening)
+
+**Official documents and news on the Marbles**
+- UNESCO ICPRCP document ICPRCP/22/23.COM/5.Rev (Decision and Recommendation 22.COM 6, 2021)
+- UK DCMS letter, 14 May 2025, deposited paper DEP2025-0308, data.parliament.uk
+- Vatican Museums, page on the three Parthenon fragments (PDF); Vatican News, 24 March 2023
+- Euronews, 20 May 2022 (Palermo fragment); Euronews, 24 Sept 2026; The Art Newspaper, Dec 2022 and 15 Oct 2026; To Vima (English), 4 Nov 2026; Museums Association, 10 Dec 2026
+
+**Images (records opened):** Met Collection API object records 702990–702993, 341205, 341207, 10482, 283138, 283139, 282009, 285942, 286249, 814612, 814615, 262990, 336050, 268797, 394876, 390478, 390479, 12263 (not PD); Commons metadata via `tools/img.mjs` for the titles in section 7.
+
+**Could not open:** acropolismuseum.gr, britishmuseum.org, ysma.gr, Hansard, House of Commons Library, Heidelberg digital library, Markowsky 1992 PDF, Wayback Machine, Travlos 1971 and Hurwit 1999 (print, in copyright).
