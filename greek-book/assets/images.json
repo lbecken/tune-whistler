@@ -4746,6 +4746,50 @@
       4098
     ]
   },
+  "c21s2-louis-1896": {
+    "file": "assets/img/c21s2-louis-1896.jpg",
+    "title": "Spyridon Louis, winner of the first marathon, 1896",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Spyridon_Louis_1896.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Spyridon_Louis_1896.jpg",
+    "width": 699,
+    "height": 999,
+    "note": "",
+    "ref": "File:Spyridon Louis 1896.jpg",
+    "credit": "Volume 2, Page 25, Picture,4, 10228649, Sport, Athens Olympics, 1896, Spyridon Louis, Greek marathon champion",
+    "sourceSize": [
+      699,
+      999
+    ]
+  },
+  "c21s2-soros": {
+    "file": "assets/img/c21s2-soros.jpg",
+    "title": "The Soros, tomb of the Athenians, plain of Marathon",
+    "author": "George E. Koronaios",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:The_tumulus_(tomb)_of_the_Athenians_at_Marathon.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/The_tumulus_%28tomb%29_of_the_Athenians_at_Marathon.jpg/3840px-The_tumulus_%28tomb%29_of_the_Athenians_at_Marathon.jpg",
+    "width": 2600,
+    "height": 1213,
+    "note": "",
+    "ref": "File:The tumulus (tomb) of the Athenians at Marathon.jpg",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0.3,
+      1,
+      0.7
+    ],
+    "sourceSize": [
+      5981,
+      3987
+    ]
+  },
   "c22s2-arrowheads": {
     "file": "assets/img/c22s2-arrowheads.jpg",
     "title": "Thermopylae, arrowheads, c. 480 BCE (Athens, National Archaeological Museum)",
@@ -4813,11 +4857,17 @@
     "source": "https://commons.wikimedia.org/wiki/File:ACMA_Relief_Lenormant.jpg",
     "origin": "commons",
     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/ACMA_Relief_Lenormant.jpg",
-    "width": 1000,
-    "height": 802,
+    "width": 940,
+    "height": 401,
     "note": "",
     "ref": "File:ACMA Relief Lenormant.jpg",
     "credit": "Marsyas (2006)",
+    "crop": [
+      0.04,
+      0.22,
+      0.94,
+      0.5
+    ],
     "sourceSize": [
       1000,
       802
