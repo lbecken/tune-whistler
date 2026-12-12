@@ -1,0 +1,210 @@
+<section class="spread p3c99" data-part="3" data-title="The Rise of the Polis at a Glance" data-runfoot="Part III · The Rise of the Polis at a Glance" data-from="-800" data-to="-500" data-dates="Part III, c. 800–500 BCE">
+
+  <style>
+    /* scoped to this spread: the Part III closing timeline (same system as the Part I and II timelines) */
+    .p3c99 > .ev, .p3c99 > .bar, .p3c99 > .tick, .p3c99 > .band, .p3c99 > .lane, .p3c99 > .dot, .p3c99 > .brk, .p3c99 > .lnk, .p3c99 > .note { position: absolute; z-index: 3; }
+    .p3c99 .xref { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .p3c99 .xref::before { content: "\2192\2009"; }
+    .p3c99 .fwd { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p3c99 .fwd::before { content: "\2192\2009"; }
+
+    /* event cards: the pole is the card's own border */
+    .p3c99 .ev { box-sizing: border-box; display: flex; flex-direction: column; gap: .9mm;
+      padding: 0 0 0 1.9mm; border-left: .3mm solid var(--accent);
+      font: 400 8pt/10.2pt var(--f-serif); color: var(--ink); }
+    .p3c99 .ev.r { border-left: 0; border-right: .3mm solid var(--accent); padding: 0 1.9mm 0 0; text-align: right; align-items: flex-end; }
+    .p3c99 .ev time { display: block; font: 700 7.2pt/1 var(--f-sans); letter-spacing: .03em; color: var(--accent); }
+    .p3c99 .ev p { margin: 0; }
+    .p3c99 .ev .thumb { display: block; width: 100%; height: var(--h); object-fit: cover; object-position: var(--pos, 50% 50%); }
+    .p3c99 .ev .thumb.coin { object-fit: contain; object-position: 0 50%; }
+    .p3c99 .ev.r .thumb.coin { object-position: 100% 50%; }
+    .p3c99 .ev .cap { margin: -.3mm 0 .4mm; font: italic 400 7pt/8.4pt var(--f-sans); color: var(--ink-soft); }
+    .p3c99 .ev .it { display: flex; flex-direction: column; gap: .5mm; }
+    .p3c99 .ev.grp { gap: 1.6mm; }
+    .p3c99 .ev.up::after, .p3c99 .ev.lo::after { content: ""; position: absolute; width: 1.9mm; height: 1.9mm; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); left: -1.1mm; }
+    .p3c99 .ev.up::after { bottom: -1mm; }
+    .p3c99 .ev.up.r::after, .p3c99 .ev.lo.r::after { left: auto; right: -1.1mm; }
+    .p3c99 .ev.up.td::after { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--accent), 0 0 0 .45mm var(--paper); }
+    .p3c99 .ev.lo { justify-content: flex-start; border-color: var(--ink-soft); }
+    .p3c99 .ev.lo::after { top: -1mm; background: var(--ink-soft); }
+    .p3c99 .ev.lo time { color: var(--ink); }
+    .p3c99 .dot { width: 1.9mm; height: 1.9mm; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); transform: translate(-50%, -50%); }
+    .p3c99 .dot.td { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--accent), 0 0 0 .45mm var(--paper); }
+    .p3c99 .dot.lo { background: var(--ink-soft); }
+    .p3c99 .dot.lo.td { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--ink-soft), 0 0 0 .45mm var(--paper); }
+
+    /* the axis */
+    .p3c99 .bar { background: var(--black-glaze); }
+    .p3c99 .bar.go { background: var(--accent); }
+    .p3c99 .lnk { border-top: .35mm dashed var(--ink-soft); }
+    .p3c99 .tick { font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .03em; transform: translateX(-50%); white-space: nowrap; }
+    .p3c99 .tick.go { transform: none; }
+
+    /* chapter bands */
+    .p3c99 .band { box-sizing: border-box; padding: 0 1.6mm; display: flex; align-items: center; gap: 1.4mm;
+      font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
+    .p3c99 .band .xref { color: var(--paper); opacity: .9; font-weight: 600; }
+    .p3c99 .band.b13 { background: #7C6A55; }
+    .p3c99 .band.b16 { background: #8E4B3A; }
+    .p3c99 .band.b14 { background: var(--accent); }
+    .p3c99 .band.b15 { background: #4F5B66; }
+
+    /* lane labels and notes */
+    .p3c99 .lane { font: 700 7pt/8.6pt var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+    .p3c99 .lane.lo { color: var(--ink-soft); }
+    .p3c99 .note { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink); }
+    .p3c99 .note h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; }
+    .p3c99 .note.hand p { font: italic 400 9pt/12pt var(--f-serif); margin: 0; }
+    .p3c99 .note.hand p b { font-style: normal; color: var(--accent); }
+  </style>
+
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Part III · The Rise of the Polis</div>
+    <h1>The Rise of the Polis at a Glance</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r3e; align-self: start; font-size: 11.5pt; line-height: 15pt">Three centuries that made the Greek world. Greeks came to live in hundreds of small city-states and founded about 140 new cities overseas. They cut laws in stone, fought in ranks as hoplites, put up with tyrants and drove them out, struck coins and asked what everything is made of. Above the line, <b>the Greek world</b>; below it, Assyria, Babylon, Egypt, Persia and China.</p>
+
+  <!-- lane labels -->
+  <div class="lane" style="left: 12mm; top: 146mm; width: 30mm">In the Greek<br>world ▲</div>
+  <div class="lane lo" style="left: 12mm; top: 173.5mm; width: 32mm">▼ Meanwhile,<br>elsewhere</div>
+
+  <!-- the axis: 800–500 BCE at one scale, 1 cm = 10 years; 800 at 46 mm, 650 at 196 / 233 mm, 500 at 383 mm -->
+  <div class="bar" style="left: 46mm; width: 150mm; top: 165mm; height: 5mm"></div>
+  <div class="lnk" style="left: 196mm; width: 37mm; top: 167.33mm"></div>
+  <div class="bar" style="left: 233mm; width: 150mm; top: 165mm; height: 5mm"></div>
+  <div class="bar go" style="left: 383mm; width: 31mm; top: 165mm; height: 5mm"></div>
+  <svg class="brk" style="position: absolute; z-index: 3; left: 414mm; top: 163.5mm; width: 6mm; height: 8mm" viewBox="0 0 6 8"><path d="M0 0 L6 4 L0 8 Z" fill="var(--accent)"/></svg>
+  <div class="tick go" style="left: 386mm; top: 166.25mm">To Part IV</div>
+  <div class="tick" style="left: 47.4mm; transform: none; top: 166.25mm">800 BCE</div>
+  <div class="tick" style="left: 96mm; top: 166.25mm">750</div>
+  <div class="tick" style="left: 146mm; top: 166.25mm">700</div>
+  <div class="tick" style="left: 194.8mm; transform: translateX(-100%); top: 166.25mm">650</div>
+  <div class="tick" style="left: 234.4mm; transform: none; top: 166.25mm">650</div>
+  <div class="tick" style="left: 258mm; top: 166.25mm">625</div>
+  <div class="tick" style="left: 283mm; top: 166.25mm">600</div>
+  <div class="tick" style="left: 308mm; top: 166.25mm">575</div>
+  <div class="tick" style="left: 333mm; top: 166.25mm">550</div>
+  <div class="tick" style="left: 358mm; top: 166.25mm">525</div>
+  <div class="tick" style="left: 381.6mm; transform: translateX(-100%); top: 166.25mm">500</div>
+
+  <!-- chapter bands -->
+  <div class="band b13" style="left: 46mm; width: 100mm; top: 151.1mm; height: 4mm">The polis takes shape (date debated) <span class="xref" data-chapter="13">Chapter 13</span></div>
+  <div class="band b15" style="left: 322mm; width: 51mm; top: 151.1mm; height: 4mm">Tyrants in Athens <span class="xref" data-chapter="15">Chapter 15</span></div>
+  <div class="band b16" style="left: 116mm; width: 80mm; top: 155.7mm; height: 4mm">Sparta conquers Messenia (dates uncertain) <span class="xref" data-chapter="16">Chapter 16</span></div>
+  <div class="band b16" style="left: 233mm; width: 50mm; top: 155.7mm; height: 4mm"></div>
+  <div class="band b14" style="left: 46mm; width: 150mm; top: 160.3mm; height: 4mm">About 140 new cities founded overseas <span class="xref" data-chapter="14">Chapter 14</span></div>
+  <div class="band b14" style="left: 233mm; width: 150mm; top: 160.3mm; height: 4mm"></div>
+
+  <!-- ============ In the Greek world: left page (800–650) ============ -->
+  <div class="ev up grp td" style="left: 112mm; width: 32mm; top: 80mm; height: 71.1mm">
+    <img data-img="c13s2-megara-hyblaia-road" class="thumb" style="--h: 14mm; --pos: 50% 55%" alt="Stone foundations along a straight ancient street">
+    <p class="cap">Main street of Megara Hyblaia.</p>
+    <div class="it"><time>c. 734 and 733 BCE, trad.</time><p><b>Naxos</b> founded in Sicily; a year later, Corinthians found <b>Syracuse.</b></p></div>
+    <div class="it"><time>c. 728 BCE, trad.</time><p><b>Settlers from Megara</b> found Megara Hyblaia in Sicily.</p></div>
+    <div class="it"><time>688 BCE, trad.</time><p><b>Gela</b> founded in Sicily, by Thucydides’ count.</p></div>
+  </div>
+  <div class="dot td" style="left: 118mm; top: 151.1mm"></div>
+  <div class="dot td" style="left: 158mm; top: 151.1mm"></div>
+
+  <div class="ev up r grp" style="left: 160mm; width: 36mm; top: 80mm; height: 71.1mm">
+    <div class="it"><time>c. 650–640 BCE</time><p><b>The Chigi vase</b> shows hoplites fighting in ranks.</p></div>
+    <div class="it"><time>c. 650–600 BCE</time><p><b>Dreros, Crete:</b> the oldest Greek law that survives on stone.</p></div>
+  </div>
+  <div class="ev up r td" style="left: 152mm; width: 39mm; top: 122mm; height: 29.1mm">
+    <time>c. 655 BCE, trad.</time><p><b>Cypselus</b> seizes power at Corinth; his son Periander follows him.</p>
+  </div>
+
+  <!-- ============ In the Greek world: right page (650–500) ============ -->
+  <div class="ev up grp" style="left: 252mm; width: 34mm; top: 13mm; height: 138.1mm">
+    <img data-img="c14s1-cyrene-apollo" class="thumb" style="--h: 17mm; --pos: 50% 50%" alt="Ruined columns of a temple in a sanctuary">
+    <p class="cap">Cyrene today: the sanctuary of Apollo.</p>
+    <div class="it"><time>c. 631 BCE</time><p><b>Settlers from Thera</b> found Cyrene in Libya.</p></div>
+    <div class="it"><time>c. 630 BCE</time><p><b>Cylon</b> tries to make himself tyrant of Athens, and fails.</p></div>
+    <div class="it"><time>621/0 BCE, trad.</time><p><b>Draco</b> writes down Athens’ laws.</p></div>
+  </div>
+  <div class="dot td" style="left: 262mm; top: 151.1mm"></div>
+
+  <div class="ev up r grp td" style="left: 255mm; width: 34mm; top: 84mm; height: 67.1mm">
+    <div class="it"><time>By the late 600s BCE</time><p><b>Greeks trade</b> at Naucratis in Egypt.</p></div>
+    <div class="it"><time>c. 600 BCE</time><p><b>Phocaeans</b> found Massalia, today’s Marseille.</p></div>
+    <div class="it"><time>c. 600 BCE</time><p><b>Sappho</b> makes her songs at Mytilene, on Lesbos. <span class="xref" data-chapter="18">Chapter 18</span></p></div>
+    <div class="it"><time>594 BCE, trad.</time><p><b>Solon</b> cancels debts and ends slavery for debt in Athens.</p></div>
+  </div>
+  <div class="dot" style="left: 275mm; top: 151.1mm"></div>
+  <div class="dot" style="left: 283mm; top: 151.1mm"></div>
+
+  <div class="ev up grp" style="left: 298mm; width: 42mm; top: 13mm; height: 138.1mm">
+    <div class="it"><time>585 BCE</time><p><b>A solar eclipse;</b> Herodotus says Thales had foretold the year. <span class="xref" data-chapter="19">Chapter 19</span></p></div>
+    <div class="it"><time>582–573 BCE, trad.</time><p><b>Crown games</b> founded at Delphi (582), the Isthmus (c. 582) and Nemea (573). <span class="xref" data-chapter="17">Chapter 17</span></p></div>
+    <img data-img="c14s2-coin-lydia-electrum" class="thumb coin" style="--h: 13mm" alt="Small lump of pale gold metal stamped with a lion's head">
+    <p class="cap">Lydian electrum coin, 600–530 BCE.</p>
+    <div class="it"><time>Before about 575 BCE</time><p><b>The oldest datable coins,</b> of electrum, are buried at Ephesus.</p></div>
+    <div class="it"><time>561/0 BCE, trad.</time><p><b>Peisistratus</b> first seizes power in Athens.</p></div>
+  </div>
+  <div class="dot td" style="left: 301mm; top: 151.1mm"></div>
+  <div class="dot" style="left: 308mm; top: 151.1mm"></div>
+  <div class="dot td" style="left: 322mm; top: 151.1mm"></div>
+
+  <div class="ev up grp" style="left: 343mm; width: 77mm; top: 13mm; height: 138.1mm">
+    <div class="it"><time>c. 540–535 BCE</time><p><b>Phocaeans of Alalia</b> fight Etruscan and Carthaginian fleets off Corsica.</p></div>
+    <div class="it"><time>c. 530 BCE</time><p><b>Pythagoras</b> moves from Samos to Croton in southern Italy.</p></div>
+  </div>
+  <div class="dot" style="left: 353mm; top: 151.1mm"></div>
+
+  <div class="ev up grp" style="left: 361mm; width: 59mm; top: 44mm; height: 107.1mm">
+    <div class="it"><time>c. 522 BCE</time><p><b>Peisistratus’ grandson</b> dedicates the Altar of the Twelve Gods.</p></div>
+    <div class="it"><time>514 and 511/10 BCE</time><p><b>Hipparchus</b> is killed; Sparta drives out his brother Hippias.</p></div>
+    <div class="it"><time>508/7 BCE</time><p><b>Cleisthenes</b> creates ten new tribes and a Council of 500.</p></div>
+  </div>
+  <div class="dot" style="left: 369mm; top: 151.1mm"></div>
+  <div class="dot" style="left: 375mm; top: 151.1mm"></div>
+
+  <div class="ev up" style="left: 383mm; width: 37mm; top: 92mm; height: 59.1mm">
+    <img data-img="c13s2-agora-horos-i7039" class="thumb" style="--h: 22mm; --pos: 50% 30%" alt="Upright marble post with an inscription">
+    <p class="cap">“I am the boundary of the agora.”</p>
+    <time>c. 500 BCE</time><p><b>Marble posts</b> mark the edges of the Athenian Agora.</p>
+  </div>
+
+  <div class="note" style="left: 46mm; top: 228mm; width: 92mm">
+    <h3>Reading the line</h3>
+    <p>One scale throughout: 1 cm = 10 years. “c.” means about. “Trad.” and a hollow dot mark a traditional date, counted back by ancient writers.</p>
+  </div>
+
+  <!-- ============ Meanwhile, elsewhere: left page ============ -->
+  <div class="ev lo" style="left: 76mm; width: 34mm; top: 170.5mm; padding-top: 22mm">
+    <time>770 BCE</time><p><b>China:</b> the Eastern Zhou period begins.</p>
+  </div>
+  <div class="ev lo r grp" style="left: 146mm; width: 36mm; top: 170.5mm; padding-top: 7.5mm">
+    <div class="it"><time>668–627 BCE</time><p><b>Assyria:</b> Ashurbanipal rules from Nineveh.</p></div>
+    <div class="it"><time>664–610 BCE</time><p><b>Egypt:</b> Psamtik I reunites Egypt.</p></div>
+  </div>
+  <div class="dot lo" style="left: 178mm; top: 170mm"></div>
+
+  <!-- ============ Meanwhile, elsewhere: right page ============ -->
+  <div class="ev lo" style="left: 271mm; width: 24mm; top: 170.5mm; padding-top: 7.5mm">
+    <time>612 BCE</time><p><b>Babylonians and Medes</b> sack Nineveh, Assyria’s capital.</p>
+  </div>
+  <div class="ev lo" style="left: 296mm; width: 25mm; top: 170.5mm; padding-top: 7.5mm">
+    <time>587/6 BCE</time><p><b>Babylon:</b> Nebuchadnezzar II destroys Jerusalem.</p>
+  </div>
+  <div class="ev lo" style="left: 323mm; width: 33mm; top: 170.5mm; padding-top: 44mm">
+    <img data-img="c14s2-coin-sardis-gold" class="thumb coin" style="--h: 14mm" alt="Gold coin stamped with the heads of a lion and a bull">
+    <p class="cap">Gold coin of Sardis, c. 560–546 BCE.</p>
+    <time>c. 560–546 BCE</time><p><b>Lydia:</b> the first pure gold and silver coins, around Croesus’ time.</p>
+  </div>
+  <div class="ev lo grp" style="left: 332mm; width: 25mm; top: 170.5mm; padding-top: 7.5mm">
+    <div class="it"><time>551 BCE, trad.</time><p><b>China:</b> the thinker Confucius is born.</p></div>
+    <div class="it"><time>550–539 BCE</time><p><b>Persia:</b> Cyrus conquers the Medes, Lydia, the Ionian Greeks and Babylon. <span class="xref" data-chapter="20">Chapter 20</span></p></div>
+  </div>
+  <div class="ev lo grp" style="left: 358mm; width: 56mm; top: 170.5mm; padding-top: 7.5mm">
+    <div class="it"><time>525 and 522 BCE</time><p><b>Persia:</b> Cambyses conquers Egypt; Darius I becomes king.</p></div>
+    <div class="it"><time>509 BCE, trad.</time><p><b>Rome:</b> the Roman Republic begins.</p></div>
+  </div>
+  <div class="dot lo td" style="left: 374mm; top: 170mm"></div>
+
+  <div class="note hand" style="left: 362mm; top: 212mm; width: 58mm">
+    <h3>What came next</h3>
+    <p>By 500 BCE the Ionian Greeks had lived under Persian kings for almost 50 years. Part IV follows what happened when they rebelled, and when Persia’s armies crossed to mainland Greece. <span class="fwd">Part IV: The Persian Wars</span> <span class="xref" data-chapter="20">Chapter 20</span></p>
+  </div>
+</section>

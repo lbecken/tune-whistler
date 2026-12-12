@@ -6,11 +6,11 @@
     .p3c15s2 .xref::before { content: "\2192\2009"; }
 
     /* horizontal Mythbuster */
-    .p3c15s2 .p3c15s2-myth { display: grid; grid-template-columns: 62mm 1fr; grid-template-rows: auto 1fr; column-gap: 6mm; row-gap: 1.6mm; }
+    .p3c15s2 .p3c15s2-myth { display: grid; grid-template-columns: 70mm 1fr; grid-template-rows: auto 1fr; column-gap: 6mm; row-gap: 0; align-items: center; }
     .p3c15s2 .p3c15s2-myth::before { grid-column: 1 / -1; }
-    .p3c15s2 .p3c15s2-myth .claim { font: italic 400 12pt/15pt var(--f-serif); }
-    .p3c15s2 .p3c15s2-myth .truth { font: 400 9pt/12.4pt var(--f-sans); color: var(--ink); }
-    .p3c15s2 .p3c15s2-myth .claim::before, .p3c15s2 .p3c15s2-myth .truth::before { top: 1mm; }
+    .p3c15s2 .p3c15s2-myth .claim { font: italic 500 17pt/19pt var(--f-display); color: var(--ink); }
+    .p3c15s2 .p3c15s2-myth .truth { font: 400 10pt/14pt var(--f-sans); color: var(--ink); }
+    .p3c15s2 .p3c15s2-myth .claim::before { top: 1.6mm; } .p3c15s2 .p3c15s2-myth .truth::before { top: 1.2mm; }
 
     /* tyrant cards */
     .p3c15s2 .card { border-top: .9mm solid var(--accent); }
@@ -64,7 +64,7 @@
 
   <aside class="box myth p3c15s2-myth" style="grid-column: c1 / c12e; grid-row: r3 / r4e">
     <p class="claim">A Greek tyrant was a cruel dictator.</p>
-    <p class="truth">At first a <i>tyrannos</i> was simply a man who ruled alone without a hereditary right, in a word the Greeks probably borrowed from a language of Anatolia (modern Turkey). Many tyrants were popular builders. The sinister meaning came later.</p>
+    <p class="truth">At first a <i>tyrannos</i> was simply a man who ruled alone without a hereditary right, in a word the Greeks probably borrowed from a language of Anatolia (modern Turkey). Many tyrants were popular builders.</p>
   </aside>
 
   <div class="gallery" style="--cols: 4; grid-column: c1 / c12e; grid-row: r5 / r7e">
@@ -181,7 +181,7 @@
   </figure>
   <div class="p3c15s2-tt" style="grid-column: c9 / c12e; grid-row: r10 / r12e">
     <h3>A tunnel through a mountain</h3>
-    <p>On Samos, the engineer Eupalinos of Megara cut a water tunnel through a mountain in the 500s BCE. Two teams dug from opposite ends and met deep inside. Herodotus counted it among “the three greatest works to be seen in any Greek land” (tr. Godley).</p>
+    <p>On Samos, the engineer Eupalinos of Megara cut a water tunnel through a mountain in the 500s BCE, digging from both ends at once. Herodotus counted it among “the three greatest works to be seen in any Greek land” (tr. Godley).</p>
   </div>
 
   <!-- ===================== RIGHT PAGE ===================== -->
@@ -191,42 +191,47 @@
   </div>
 
   <ol class="timeline" style="grid-column: c13 / c24e; grid-row: r2 / r4e">
-    <li><time>c. 630 BCE*</time><div><b>Cylon’s coup</b>An Olympic victor fails to seize power. His followers are killed at the altars, and the killers are called accursed.</div></li>
+    <li><time>c. 630 BCE*</time><div><b>A failed coup</b>Cylon, an Olympic victor, fails to seize power. His followers are killed at the altars, and the killers are called accursed.</div></li>
     <li class="key"><time>621/0 BCE*</time><div><b>Draco</b>writes down Athens’ laws.</div></li>
     <li class="key"><time>594 BCE</time><div><b>Solon</b>cancels debts and bans loans secured on a person’s body: the <i>seisachtheia</i>, “shaking off of burdens”.</div></li>
-    <li><time>561/0 BCE</time><div><b>Peisistratus</b>seizes power, the first of three times; secure from about 546 BCE until his death in 528/7.</div></li>
+    <li><time>561/0 BCE</time><div><b>Peisistratus</b>first seizes power; secure from about 546 BCE until his death in 528/7.</div></li>
     <li><time>514 BCE</time><div><b>Murder at a festival</b>Harmodius and Aristogeiton kill Hipparchus, the ruler’s younger brother. Hippias rules on, more harshly, until Sparta drives him out in 511/10.</div></li>
     <li class="key"><time>508/7 BCE</time><div><b>Cleisthenes</b>creates ten new tribes, a Council of 500 (50 per tribe) and about 140 demes; men are known by their deme.</div></li>
-    <li><time>488/7 BCE</time><div><b>First ostracism</b>Athenians vote a leading man into exile: Hipparchus son of Charmus, a relative of the tyrants. <span class="xref" data-chapter="26">Chapter 26</span></div></li>
+    <li><time>488/7 BCE</time><div><b>First ostracism</b>The first man voted into exile is Hipparchus son of Charmus, a relative of the tyrants. <span class="xref" data-chapter="26">Chapter 26</span></div></li>
   </ol>
 
-  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r5 / r12e">
+  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r5 / r9e">
     <img data-img="c15s2-draco-law-stone" style="--pos: 50% 8%" alt="A tall slab of pale orange stone covered in faint rows of Greek letters, with larger letters near the top.">
-    <figcaption><b>Draco’s law, on stone.</b> In 409/8 BCE Athens recopied Draco’s homicide law; the large letters near the top read “Diokles was archon”. It punishes unintentional killing with exile, not death. “Written not with ink, but blood” was a later joke by Demades, told by Plutarch (tr. Perrin). Epigraphic Museum, Athens.</figcaption>
+    <figcaption><b>Draco’s law, on stone.</b> Athens recopied his homicide law in 409/8 BCE (the large letters at the top read “Diokles was archon”). It punishes unintentional killing with exile, not death. “Written not with ink, but blood” was a later joke by Demades (Plutarch, tr. Perrin). Epigraphic Museum, Athens.</figcaption>
   </figure>
 
-  <figure class="fig" style="grid-column: c17 / c20e; grid-row: r11 / r12e">
+  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r10 / r12e">
     <img data-img="c15s2-gortyn-code" style="--pos: 50% 40%" alt="Close-up of large stone blocks in a wall, covered in rows of carved Greek letters.">
     <figcaption><b>Gortyn, Crete, about 450 BCE.</b> A law code in 12 columns, about 9 m long, treated free people and slaves differently. <span class="xref" data-chapter="13">Chapter 13</span></figcaption>
   </figure>
 
-  <div class="p3c15s2-solon" style="grid-column: c17 / c20e; grid-row: r5 / r10e">
+  <div class="p3c15s2-solon" style="grid-column: c17 / c20e; grid-row: r5 / r12e">
     <h3 class="subhead">Solon’s four classes</h3>
-    <svg class="p3c15s2-g" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.7 40" role="img" aria-label="Four steps: 500 measures, 300 measures, 200 measures, and the rest, the thetes.">
-      <rect x="0" y="0" width="60.7" height="8.6" fill="#B9502B"/>
-      <text class="big" x="2" y="6.2" style="fill:#F5EFE2">500</text>
-      <text x="15" y="5.6" style="fill:#F5EFE2"><tspan font-style="italic">pentakosiomedimnoi</tspan></text>
-      <rect x="0" y="10" width="36.4" height="8.6" fill="#C9805F"/>
-      <text class="big" x="2" y="16.2" style="fill:#F5EFE2">300</text>
-      <text x="15" y="15.6" style="fill:#F5EFE2"><tspan font-style="italic">hippeis</tspan>, knights</text>
-      <rect x="0" y="20" width="24.3" height="8.6" fill="#DDB59E"/>
-      <text class="big" x="2" y="26.2">200</text>
-      <text x="26.3" y="25.6"><tspan font-style="italic">zeugitai</tspan></text>
-      <rect x="0" y="30" width="8" height="8.6" fill="none" stroke="#B9502B" stroke-width=".35" stroke-dasharray="1 .7"/>
-      <text x="10" y="33.4" class="b">the rest: <tspan font-style="italic">thetes</tspan></text>
-      <text x="10" y="36.6" class="sm">no office; a seat in the Assembly and juries</text>
+    <svg class="p3c15s2-g" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.7 66" role="img" aria-label="Four steps: 500 measures, 300 measures, 200 measures, and the rest, the thetes.">
+      <text class="sm" x="0" y="2.6">measures a year, “liquid or solid”</text>
+      <rect x="0" y="5" width="60.7" height="12.4" fill="#B9502B"/>
+      <text class="big" x="2.4" y="13.6" style="fill:#F5EFE2; font-size:8px">500</text>
+      <text x="17.6" y="10.4" style="fill:#F5EFE2; font-style:italic">pentakosiomedimnoi</text>
+      <text x="17.6" y="13.8" style="fill:#F5EFE2">“500-measure men”</text>
+      <rect x="0" y="20" width="36.4" height="12.4" fill="#C9805F"/>
+      <text class="big" x="2.4" y="28.6" style="fill:#F5EFE2; font-size:8px">300</text>
+      <text x="17.6" y="25.4" style="fill:#F5EFE2; font-style:italic">hippeis</text>
+      <text x="17.6" y="28.8" style="fill:#F5EFE2">knights</text>
+      <rect x="0" y="35" width="24.3" height="12.4" fill="#DDB59E"/>
+      <text class="big" x="2.4" y="43.6" style="font-size:8px">200</text>
+      <text x="26.6" y="40.4" style="font-style:italic">zeugitai</text>
+      <text x="26.6" y="43.8" class="sm">the third class</text>
+      <rect x="0" y="50" width="12" height="12.4" fill="none" stroke="#B9502B" stroke-width=".35" stroke-dasharray="1 .7"/>
+      <text x="14.4" y="55.4" class="b">the rest: <tspan font-style="italic">thetes</tspan></text>
+      <text x="14.4" y="58.8" class="sm">no office, but a seat in the</text>
+      <text x="14.4" y="62.2" class="sm">Assembly and the juries</text>
     </svg>
-    <p class="lb"><b>Measures of harvest</b> a man’s own land gave each year. Office depended on class. Solon freed Athenians from debt-slavery, but slavery itself stayed.</p>
+    <p class="lb"><b>Classes by yearly harvest</b> from a man’s own land; office depended on class. Solon freed Athenians from debt-slavery, but slavery itself stayed.</p>
     <aside class="box words">
       <blockquote>So I stood with my shield outstretched, and both were safe in its sight.</blockquote>
       <p class="source">Solon, in the <i>Athenian Constitution</i> 12, tr. Kenyon, 1895</p>
@@ -235,6 +240,6 @@
 
   <figure class="fig" style="grid-column: c21 / c24e; grid-row: r5 / r12e">
     <img data-img="c15s2-tyrannicides-naples" style="--pos: 50% 30%" alt="Two marble statues of nude men striding forward, one young and beardless with his arm raised, one older and bearded.">
-    <figcaption><b>Heroes who did not free Athens.</b> Athens honored the killers with bronze statues. The Persians carried the first pair off; Kritios and Nesiotes made a new pair in 477/6 BCE. Roman marble copies, National Archaeological Museum, Naples.</figcaption>
+    <figcaption><b>Heroes who did not free Athens.</b> Athens honored the killers with bronze statues. The Persians carried the first pair off; Kritios and Nesiotes made a new pair in 477/6 BCE. Roman marble copies, Naples.</figcaption>
   </figure>
 </section>

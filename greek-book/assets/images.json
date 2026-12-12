@@ -3239,6 +3239,55 @@
       2400
     ]
   },
+  "c15s1-chalcidian-helmet": {
+    "file": "assets/img/c15s1-chalcidian-helmet.jpg",
+    "title": "Bronze helmet of Chalcidian type, 2nd half of the 6th century BCE, Metropolitan Museum 04.27.3",
+    "author": "Greek, Archaic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247113",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/2248.jpg",
+    "width": 2157,
+    "height": 2600,
+    "note": "",
+    "ref": "247113",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1904 (04.27.3)"
+  },
+  "c15s1-corinthian-helmet": {
+    "file": "assets/img/c15s1-corinthian-helmet.jpg",
+    "title": "Corinthian helmet, bronze, c. 625–550 BCE, Cleveland Museum of Art 2024.63",
+    "author": "Greek",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/2024.63",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/2024.63/2024.63_print.jpg",
+    "width": 2451,
+    "height": 2600,
+    "note": "",
+    "ref": "680766",
+    "credit": "Cleveland Museum of Art, Leonard C. Hanna Jr. Fund (2024.63)",
+    "sourceSize": [
+      3205,
+      3400
+    ]
+  },
+  "c15s1-greave": {
+    "file": "assets/img/c15s1-greave.jpg",
+    "title": "Bronze greave (shin guard), 5th century BCE, Metropolitan Museum 06.1076",
+    "author": "Greek, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247494",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/sf061076.jpg",
+    "width": 1364,
+    "height": 2600,
+    "note": "",
+    "ref": "247494",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1076)"
+  },
   "c15s2-draco-law-stone": {
     "file": "assets/img/c15s2-draco-law-stone.jpg",
     "title": "Draco's law on homicide, republished on stone 409/8 BCE, Epigraphic Museum, Athens (EM 6602, IG I³ 104)",
@@ -3539,6 +3588,82 @@
     "sourceSize": [
       6000,
       4000
+    ]
+  },
+  "c17s1-hera-temple": {
+    "file": "assets/img/c17s1-hera-temple.jpg",
+    "title": "Temple of Hera (Heraion), Olympia, c. 600 BCE, ruins in 2019",
+    "author": "Annatsach",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Hera_in_Olympia_(2019).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Temple_of_Hera_in_Olympia_%282019%29.jpg/3840px-Temple_of_Hera_in_Olympia_%282019%29.jpg",
+    "width": 2600,
+    "height": 1735,
+    "note": "",
+    "ref": "File:Temple of Hera in Olympia (2019).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4496,
+      3000
+    ]
+  },
+  "c17s1-phidias-cup": {
+    "file": "assets/img/c17s1-phidias-cup.jpg",
+    "title": "Black-glazed vessel inscribed 'I belong to Phidias', from the workshop of Phidias, Olympia Archaeological Museum",
+    "author": "Muriel Pécastaing-Boissière pour Cédric Boissière",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Phidias_cup.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Phidias_cup.jpg",
+    "width": 1369,
+    "height": 1555,
+    "note": "",
+    "ref": "File:Phidias cup.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      1369,
+      1555
+    ]
+  },
+  "c17s1-starting-sill": {
+    "file": "assets/img/c17s1-starting-sill.jpg",
+    "title": "Stone starting sill with toe grooves, stadium of Olympia",
+    "author": "Wknight94 talk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olympia_stadium_starting_line_4.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Olympia_stadium_starting_line_4.jpg/3840px-Olympia_stadium_starting_line_4.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Olympia stadium starting line 4.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4272,
+      2848
+    ]
+  },
+  "c17s1-zeus-drums": {
+    "file": "assets/img/c17s1-zeus-drums.jpg",
+    "title": "Fallen column drums of the temple of Zeus, Olympia",
+    "author": "DAVID HOLT from London, England",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Greece_2006_120_Temple_of_Zeus_Olympia.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Greece_2006_120_Temple_of_Zeus_Olympia.jpg",
+    "width": 1280,
+    "height": 960,
+    "note": "",
+    "ref": "File:Greece 2006 120 Temple of Zeus Olympia.jpg",
+    "credit": "Greece 2006 120 Temple of Zeus Olympia",
+    "sourceSize": [
+      1280,
+      960
     ]
   },
   "c17s2-armed-race-munich": {
@@ -3976,6 +4101,22 @@
       3393
     ]
   },
+  "c18s2-berlin-amphora": {
+    "file": "assets/img/c18s2-berlin-amphora.jpg",
+    "title": "Red-figure amphora attributed to the Berlin Painter, c. 490 BCE, Metropolitan Museum of Art 56.171.38",
+    "author": "Attributed to the Berlin Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/254896",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-16774-001.jpg",
+    "width": 1997,
+    "height": 2600,
+    "note": "",
+    "ref": "254896",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1956 (56.171.38)",
+    "assessment": "highlight"
+  },
   "c18s2-cleobis-biton": {
     "file": "assets/img/c18s2-cleobis-biton.jpg",
     "title": "Two marble youths, probably Cleobis and Biton, c. 580 BCE, Archaeological Museum of Delphi",
@@ -3993,6 +4134,79 @@
     "sourceSize": [
       2687,
       3738
+    ]
+  },
+  "c18s2-euthymides-hector": {
+    "file": "assets/img/c18s2-euthymides-hector.jpg",
+    "title": "Hector arming between Priam and Hecuba, red-figure amphora by Euthymides, c. 510 BCE, Staatliche Antikensammlungen, Munich",
+    "author": "Euthymides",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hektor_arming_Staatliche_Antikensammlungen_2307_n2.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Hektor_arming_Staatliche_Antikensammlungen_2307_n2.jpg",
+    "width": 2556,
+    "height": 1946,
+    "note": "",
+    "ref": "File:Hektor arming Staatliche Antikensammlungen 2307 n2.jpg",
+    "credit": "User:Bibi Saint-Pol, own work, 2007-02-13",
+    "sourceSize": [
+      2556,
+      1946
+    ]
+  },
+  "c18s2-exekias-game": {
+    "file": "assets/img/c18s2-exekias-game.jpg",
+    "title": "Achilles and Ajax at a game, black-figure amphora signed by Exekias, 540–530 BCE, Vatican Museums",
+    "author": "Daderot",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Achilles_and_Ajax_playing_dice,_detail,_Attic_black-figured_amphora,_signed_by_Exekias_as_both_painter_and_potter,_540-530_BC,_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01051.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Achilles_and_Ajax_playing_dice%2C_detail%2C_Attic_black-figured_amphora%2C_signed_by_Exekias_as_both_painter_and_potter%2C_540-530_BC%2C_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01051.jpg/3840px-thumbnail.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Achilles and Ajax playing dice, detail, Attic black-figured amphora, signed by Exekias as both painter and potter, 540-530 BC, inv. 16757 - Museo Gregoriano Etrusco - Vatican Museums - DSC01051.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5472,
+      3648
+    ]
+  },
+  "c18s2-exekias-met": {
+    "file": "assets/img/c18s2-exekias-met.jpg",
+    "title": "Black-figure neck-amphora attributed to Exekias, c. 540 BCE, Metropolitan Museum of Art 17.230.14",
+    "author": "Attributed to Exekias",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/250551",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP218568.jpg",
+    "width": 2085,
+    "height": 2600,
+    "note": "",
+    "ref": "250551",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1917 (17.230.14a, b)",
+    "assessment": "highlight"
+  },
+  "c18s2-francois-vase": {
+    "file": "assets/img/c18s2-francois-vase.jpg",
+    "title": "The François Vase, black-figure volute-krater, c. 570 BCE, Museo Archeologico Nazionale, Florence",
+    "author": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleitias_-_ABV_77_1_-_compendium_of_Greek_mythology_-_Firenze_MAN_4209_-_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kleitias_-_ABV_77_1_-_compendium_of_Greek_mythology_-_Firenze_MAN_4209_-_01.jpg/3840px-Kleitias_-_ABV_77_1_-_compendium_of_Greek_mythology_-_Firenze_MAN_4209_-_01.jpg",
+    "width": 2600,
+    "height": 2042,
+    "note": "",
+    "ref": "File:Kleitias - ABV 77 1 - compendium of Greek mythology - Firenze MAN 4209 - 01.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4645,
+      3648
     ]
   },
   "c18s2-kritios": {
