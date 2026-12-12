@@ -1095,3 +1095,310 @@ Not found as open images: the Brescia relief (fighting at the ships), the trophy
 - Guinness World Records 626139.
 
 **Image pages:** the Wikimedia Commons file pages and Met records listed in section 7.
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 12 Dec 2026. Every numbered claim (1.1–1.38 and 2.1–2.69; 107 in all) is tagged in place with a **Verifier** note under it. The numbers table, coordinates, Maps 1–2, Diagrams 3–4, popular errors, striking details, quotations, images, sensitive topics, overlaps and open questions are annotated in place too. Every source named below was opened in this session. Main editions: Godley, Loeb *Herodotus* III (first printed 1922; archive.org `in.ernet.dli.2015.30897`, with a reprint for comparison); Frazer, *Pausanias* I–II (1898); Fowler, *Lucian* II (1905); Smyth, Loeb *Aeschylus* II (1926); Browning, *Dramatic Idyls* (1879); Crawley, *Thucydides* (1874 translation, Everyman 1914); Watson, *Justin, Cornelius Nepos and Eutropius* (Bohn 1853); How & Wells, *Commentary on Herodotus* II (1912); Perrin, Plutarch *Aristides* (1914) and Babbitt, *Moralia* IV (1936) on LacusCurtius; Suda On Line χ 444; Vanderpool, *Hesperia* 1942 and 1966; West, *Greek Public Monuments of the Persian Wars* (CHS online); Proietti, *Axon* 2020; Harrison, *GRBS* 1971; Holoka, *GRBS* 1997; Baeteman 1985; BMCR 2010.11.02, 2015.04.35, 2023.01.09; AIO (ML 19); Pleiades JSON; Livius; *Nature* news 2004; Olympedia 56017; the Olympic Museum (Google Arts & Culture); World Athletics (marathon discipline page); AIMS; the Spartathlon official site and official results; the Greek Ministry of Culture (Marathon Boy) and the Greek tourism portal (Soros); the Met Collection API; the Wikimedia Commons API.
+
+**Tally.** Numbered claims: **70 OK, 19 FIXED, 18 HEDGE, 0 CUT** as whole claims. Sub-points cut inside claims: the "walk, then run the last 150–200 m" compromise (2.19); the British Museum arrowheads (2.67); the Jusseret & Baeteman 2011 sentence (2.30); Valavanis 2019 and the year "Korres 2017" (2.39); Pleiades 579852 as Herodotus' Aegilia (2.21); the "20,000–30,000 consensus" (2.11).
+- numbers table: 33 OK, 4 FIXED, 4 HEDGE (41 rows);
+- coordinates: 36 OK, 1 FIXED (Aegilia); 5 rows added;
+- maps and diagrams: 1 OK, 1 FIXED, 2 HEDGE;
+- popular errors: 11 OK, 2 FIXED, 1 HEDGE;
+- striking details: 14 OK, 1 HEDGE, 1 CUT;
+- quotations: 13 OK, 2 FIXED, 1 HEDGE (3 new quotations cleared);
+- images: 17 OK, 4 FIXED, 5 HEDGE, 1 not checked (27 rows); 5 new files found and checked;
+- sensitive topics and overlaps: 2 OK;
+- open questions: 10 resolved, 5 partly resolved, 4 still open, 1 cut.
+
+**All tags: 197 OK, 33 FIXED, 32 HEDGE, 1 CUT** (plus 1 open question cut and 1 image not checked).
+
+### Corrections (before → after → source)
+
+1. **Persian numbers (2.10).** Pausanias 4.25.5 "300,000" listed as the army → it is a count of Persian **dead** ("three hundred thousand of the Medes had been destroyed"). Justin: army 600,000, dead 200,000. Nepos: **500 ships**. — Frazer 1898 vol. I; Watson 1853; Latin Library text of Justin.
+2. **Greek numbers (2.9).** "Justin: 10,000 Athenians" → Justin gives 10,000 citizens **plus 1,000 Plataeans (11,000)**; Nepos 10,000 in all; Pausanias 10.20.2 "did not exceed nine thousand", slaves and old men included. Print "about 9,000–11,000; roughly 10,000". — Watson 1853; Frazer 1898.
+3. **Modern Persian estimates (2.11).** "20,000–60,000" → **25,000–60,000** (Lendering 25,000; How & Wells 40,000; Duncker 60,000); no consensus. — How & Wells 1912; Livius.
+4. **Spartathlon record (2.52).** 19:55:09 (Zisimopoulos, 2023) → **19:40:51, Tamás Bódis, 2026**. "Under 20 hours" still holds. — Spartathlon official results.
+5. **Soros cutaway (Diagram 4, 2.32).** "3 m below the mound surface" → **about 3 m below the level of the surrounding plain** (Frazer's summary of Staes: "about 9 feet below the present surface of the plain"). Height "about 9 m" → **about 10 m high, 50 m across**. — Frazer vol. II p. 433; Greek tourism portal.
+6. **Aegilia (2.21, coordinates, Map 1).** Pleiades 579852 → **not Herodotus' island**: Hdt 6.107 "the island of the Styreans called Aeglea", off Styra in Euboea (How & Wells). — Godley 1922; How & Wells; Pleiades 579852, 541117.
+7. **Sardis fire (1.10).** "The fire looks accidental" → a house "was set [on fire] by a soldier" (5.101), and the fire spread. — Godley 1922.
+8. **Pausanias on the marsh (2.29).** "the cause of their great loss" → "the cause of **most of the carnage**". — Frazer 1898, 1.32.7.
+9. **Spartans (2.27, quotation #10).** "Though they came too late" → "**Albeit** they came too late". — Godley p. 275.
+10. **Miltiades' speech (2.6, quotation #6).** "c. p. 263", no "said he" → **p. 265**, "'Callimachus,' said he, 'it is for you to-day…'"; Godley spells "Aristogiton". — Godley 1922.
+11. **March back (2.24).** Bracketed paraphrase → Godley's full wording: "outstripped the foreigners in their coming; they came from one precinct of Heracles at Marathon, and encamped in another at Cynosarges." Plutarch *Aristides* 5.4 "that very day" confirmed. — Godley; Perrin 1914.
+12. **Hippias' fate (2.28).** UNVERIFIED → Justin 2.9 says Hippias **was killed in the battle** ("Cecidit et Hippias"). — Watson 1853; Latin Library.
+13. **Cynegirus (2.22).** Later embellishment UNVERIFIED → confirmed in Justin 2.9: right hand, then left, then teeth. — Watson 1853.
+14. **Wild beasts (1.22).** "sea-beasts" → "**wild beasts**" on the coasts of Athos (p. c. 191). — Godley 1922.
+15. **"Wonder" (1.21).** "marvel" → "**wonder**". — Godley 6.43.
+16. **Athos route (1.28).** "feared above all to sail round Athos" → "feared above all **the voyage round Athos**". — Godley 6.95.
+17. **Marathon horse country (1.36).** "nighest" → "the fittest part of Attica for horsemen to ride over, and **nearest** to Eretria". Hdt 1.62 (Pisistratus at Marathon) confirmed. — Godley 1922; Perseus.
+18. **Temenos (1.34).** "OCR fault" → Godley's **printed** reading; modern texts Tamynae. — Godley 1922 and reprint.
+19. **Timo (2.53).** "a priestess" → "a Parian slave woman… an under-priestess of the goddesses of the dead"; thigh "or as some say… his knee". — Godley 6.134–136.
+20. **Donlan & Thompson (2.19).** "CJ 71 … 1979" → *CJ* 71.4 (**1976**) 339–343 and *CW* 72.7 (1979) 419ff. — Holoka 1997 n. 49 (garbled); Crossref.
+21. **Jusseret & Baeteman 2011 (2.30)** "refines the lagoon picture" → a comment on sea-level rates only; delete. — VLIZ PDF.
+22. **Livius "rearguard" (2.64).** stated as Livius' view → conditional ("If this speculation is correct…"). — Livius.
+23. **Marathon Boy (2.68).** 1925 and 340–330 BCE UNVERIFIED → **confirmed**; H. 1.30 m. — Greek Ministry of Culture.
+24. **48 km (2.49).** "the 1894 letter" (read as Bréal's) → **Coubertin's** 1894 letter. — Olympic Museum.
+25. **Delos earthquake (1.31).** Thucydides UNVERIFIED → opened: Thuc. 2.8 contradicts Hdt 6.98. Print Herodotus' version only, as his. — Crawley.
+26. **Image titles.** #3 → "Tumulusmarathon.JPG"; #18 → "Cortot Le Soldat de Marathon annonçant la victoire Louvre LP 243.JPG" (public domain; Louvre, not the Tuileries); #24 CC BY-SA 4.0; #26 CC BY-SA 4.0. — Commons API.
+27. **Suda licence (2.12).** Assumed open → Suda On Line is **CC BY-NC-SA**: paraphrase only. — SOL.
+
+### Cuts
+
+- "Walk, then run the last 150–200 m": no source found.
+- British Museum arrowheads 1864,0220.70–77: unconfirmable (BM 403); no Met arrowhead is from Marathon.
+- Jusseret & Baeteman 2011 as a Marathon reconstruction.
+- "Valavanis (2019)" and the year "Korres (2017)".
+- Pleiades 579852 as Aegilia.
+- "Water-carrier" (or "shepherd") for Spyridon Louis: sources conflict.
+- The "20,000–30,000 consensus" for the Persian army.
+- Porter (USU) and Electrum items as named sources (not re-opened).
+
+### Residual risks the writers must hedge
+
+1. **Every battle map is a reconstruction.** Only the Soros is certain (BMCR 2010.11.02). Use "probable site" and "?" as in the battle-map table.
+2. **Herakleion:** Vrana (Soteriadis, Munro) vs Valaria (Vanderpool). Show "?".
+3. **Plataean mound:** identification by Marinatos (1970) is debated. "thought to be".
+4. **The trophy:** the findspot is certain; the column's original spot is probable. The standing column is a modern replica.
+5. **Army sizes:** no ancient source is reliable and Herodotus gives none; modern guesses 25,000–60,000 for the Persians.
+6. **6,400 Persian dead:** "Herodotus says". It equals 192 × 100/3 exactly.
+7. **Date:** August or September 490 BCE.
+8. **Cavalry:** absent in Herodotus' battle; the "cavalry away" story is a single Byzantine entry; Krentz thinks cavalry fought.
+9. **The Persian helmet (2.55):** inscription and museum known only from Commons and a search summary; caption "probably spoils of Marathon"; confirm where it is shown.
+10. **Athenian Treasury:** date disputed (late 6th century vs after 490).
+11. **Loukou stele:** date "within about twenty years of the battle"; the stele is broken, so 21 names is what survives; do not print the individual names until checked in Proietti.
+12. **Datiya = Datis:** probable, not certain.
+13. **Caicus vs Cayster** for the march on Sardis: draw no river route.
+14. **Plato and Lysias (500,000)** are taken from How & Wells only.
+15. **Babbitt 1936** (Plutarch 347c): paraphrase; **Suda On Line** (CC BY-NC-SA): paraphrase; **AIO** translation (ML 19) and modern translations of the Loukou epigram and the Persepolis tablet: paraphrase.
+16. **Greek state objects and sites** (Soros, Plataean mound, Marathon Museum, NAMA, Acropolis Museum, Epigraphic Museum, Delphi): the photo licence does not clear reproduction of the object; check Greek permission rules.
+17. **Names:** "Philippides (often called Pheidippides)" in running text, but keep "Phidippides" inside Godley quotations and "Pheidippides" inside Browning. "Aristogeiton" in text, "Aristogiton" inside Godley.
+18. **Royal-nursery story:** official lore (World Athletics) without documentary support (Olympic Museum). Omit, or call it a story.
+19. **Spartathlon distance:** the official site gives both 245.3 km (route) and "250 kms" (history). Print "about 246 km".
+20. **Pan's cave on the Acropolis:** "thought to be".
+
+### Verified coordinates (Pleiades JSON `reprPoint`, opened 12 Dec 2026; 2 decimals)
+
+| Place | Pleiades ID | Lat, Lon | Note |
+|---|---|---|---|
+| Athens | 579885 | 37.97, 23.72 | |
+| Marathon (deme) | 580021 | 38.15, 23.97 | |
+| Soros | 580106 | 38.12, 23.98 | precise 38.1179, 23.9783 |
+| Plataean tumulus | 774102407 | 38.12, 23.95 | precise 38.1232, 23.9490; identification debated |
+| Great Marsh (Mega Helos) | 580024 | 38.15, 24.02 | |
+| Trophy / Mesosporitissa | 580035 | 38.14, 24.00 | replica (OSM) 38.1408, 24.0000 |
+| Herakleion | 579948 | 38.12, 23.98 | precise 38.1213, 23.9761; site disputed |
+| Charadra | 579900 | 38.12, 23.88 | upstream point; draw the course |
+| Kynosoura | 580003 | 38.13, 24.06 | |
+| Probalinthos | 580091 | 38.12, 23.95 | |
+| Phalerum | 580072 | 37.94, 23.71 | |
+| Kynosarges | 158698879 | 37.97, 23.73 | |
+| Sounion | 580108 | 37.65, 24.03 | |
+| Eretria | 579925 | 38.40, 23.79 | |
+| Oropus | 580044 | 38.32, 23.79 | |
+| Carystus | 570336 | 38.03, 24.43 | |
+| Styra | 541117 | 38.15, 24.26 | Aegilia lies off its harbor (not located) |
+| Naxos | 599822 | 37.06, 25.48 | |
+| Delos | 599588 | 37.39, 25.27 | |
+| Rheneia | 599919 | 37.40, 25.23 | |
+| Tenos | 590074 | 37.62, 25.11 | |
+| Paros | 599868 | 37.06, 25.20 | |
+| Samos | 599926 | 37.73, 26.84 | |
+| Miletus | 599799 | 37.53, 27.28 | |
+| Lade | 599746 | 37.52, 27.18 | "Formerly an island" |
+| Ephesus | 599612 | 37.94, 27.34 | |
+| Sardis | 550867 | 38.49, 28.04 | |
+| Susa | 912936 | 32.19, 48.25 | |
+| Sparta | 570685 | 37.08, 22.42 | |
+| Tegea | 570707 | 37.46, 22.42 | |
+| Mount Parthenion | 570566 | 37.47, 22.55 | |
+| Plataea | 541063 | 38.22, 23.27 | |
+| Athos (Akte) peninsula | 501365 | 40.26, 24.25 | |
+| Akrathos (tip of Athos) | 501342 | 40.14, 24.39 | wreck symbol of 492 |
+| Canal of Xerxes | 503587 | 40.37, 23.92 | Ch. 22 only |
+| Athenian Treasury, Delphi | 707804475 | 38.48, 22.50 | |
+| Monument of Callimachus | 920967112 | 37.97, 23.73 | |
+| Arderikka | 915830 | — | unlocated |
+| ~~Aigilia?~~ | ~~579852~~ | ~~37.79, 23.91~~ | **do not use**: an Attic deme, not the island off Styra |
+
+### Safe for the battle map
+
+| Feature | Status | Coordinates | Source / how to draw |
+|---|---|---|---|
+| Soros (Tomb of the Athenians) | **certain** | 38.12, 23.98 | Pleiades 580106; BMCR 2010.11.02. Label "Tomb of the 192 (built after the battle)" |
+| Great Marsh | **certain** as a feature; 490 extent **probable** | 38.15, 24.02 | Pleiades 580024; Paus. 1.32.7; draw larger and wetter than today |
+| Small Marsh (Brexisa/Vrexisa) | **certain** as a feature; position approximate | about 38.11, 23.97 (derived: Frazer puts the Soros about ¾ mile north of it) | Frazer vol. II; Vanderpool 1942 |
+| Charadra torrent | **certain** as a feature; course **probable** | Pleiades point 38.12, 23.88 (upstream) | Pleiades 579900; Vanderpool 1966 |
+| Kynosoura promontory | **certain** | 38.13, 24.06 | Pleiades 580003 |
+| Schinias beach and dunes | **certain** (place); 490 shoreline **probable** (a little inland) | between the Great Marsh and Kynosoura | Baeteman 1985; no precise line |
+| Persian ships beached | **probable** (Schinias shore) | along the beach SW of Kynosoura | Hdt 6.113–115; all three reconstructions agree |
+| Persian camp | **disputed** | none | no spring or site named |
+| Athenian camp (Herakleion) | **disputed** | south: 38.12, 23.98 (Pleiades) or west: near Vrana (about 38.12, 23.95) | Vanderpool 1942/1966 vs Soteriadis/Munro; one icon with "?" |
+| Lines of battle | **disputed** | none | Vanderpool: at right angles to the sea near the Soros; Munro: parallel to the shore; Krentz: fighting toward the NE |
+| Greek run of about 1.5 km | **certain** as Herodotus' figure; path **disputed** | — | Hdt 6.112 |
+| Trophy column | findspot **certain**; original spot **probable** | 38.14, 24.00 | Vanderpool 1966; BMCR 2023.01.09 |
+| Plataean mound | **disputed** identification | 38.12, 23.95 | Pleiades 774102407; mark "?" |
+| Persian mass grave | **disputed** (not located) | none (bones reported near the Mesosporitissa) | Paus. 1.32.5; Vanderpool 1966 |
+| Marathon (deme) | **probable** | 38.15, 23.97 | Pleiades 580021 |
+| Probalinthos (deme) | **probable** | 38.12, 23.95 | Pleiades 580091 |
+| Phalerum, Kynosarges, Sounion (inset) | **certain** | 37.94, 23.71; 37.97, 23.73; 37.65, 24.03 | Hdt 6.115–116 |
+| Persian cavalry | **disputed** | do not place | Hdt silent; Suda; Krentz |
+| Medieval tower, tholos tomb | not battle features | — | omit |
+
+### Safe for the campaign map
+
+| Feature | Status | Coordinates | Note |
+|---|---|---|---|
+| Miletus, Ephesus, Sardis, Samos | **certain** | see table above | 494 coastline reconstructed schematically |
+| Lade as an island | **certain** (then an island) | 37.52, 27.18 | "Formerly an island" |
+| Ephesus → Mount Tmolus → Sardis (498) | **probable** route | — | no river line (Caicus/Cayster) |
+| Cyprus (497) | **certain** | — | label only |
+| Mardonius' route to Athos (492) | **probable** (coast route reconstructed) | wreck off Akrathos 40.14, 24.39 | Hdt 6.43–44 |
+| Aleian plain, Cilicia (490 muster) | **certain** region; point not looked up | — | label the region only |
+| Samos → Naxos → Delos/Rheneia | **certain** sequence; sea lanes **reconstructed** | see table | Hdt 6.95–97 |
+| Tenos (Delians flee) | **certain** | 37.62, 25.11 | optional |
+| Carystus → Eretria | **certain** | 38.03, 24.43; 38.40, 23.79 | Hdt 6.99–101 |
+| Aegilia (Eretrian captives) | **probable** (off Styra; islet not identified) | near 38.15, 24.26 | not Pleiades 579852 |
+| Oropus (settlers' escape) | **certain** | 38.32, 23.79 | Hdt 6.100 |
+| Marathon landing | **certain** | 38.15, 23.97 | Hdt 6.102 |
+| Philippides: Athens → Mount Parthenion → Tegea → Sparta | **certain** in outline; road **reconstructed** | 37.47, 22.55; 37.46, 22.42; 37.08, 22.42 | about 246 km by the modern route |
+| Spartans to Attica, "third day" | **certain** as Herodotus | — | arrow only |
+| Fleet round Sounion to Phalerum | **certain** | 37.65, 24.03; 37.94, 23.71 | Hdt 6.115–116 |
+| Susa; Miletus and Eretria captives | **certain** destination region | Susa 32.19, 48.25 | Ampe and Arderikka **unlocated**: arrow off the map |
+
+### Already-printed overlaps (spreads/ grepped)
+
+| Page | Printed | Rule for Ch. 21 |
+|---|---|---|
+| p3-c13-s1 | Persia took Ionia "around 546 BCE" | consistent; do not repeat |
+| p3-c99-timeline | "almost 50 years" under Persia by 500 | consistent |
+| p3-c16-s3 | Gorgo and Cleomenes, Hdt 5.51, Godley 1922, 499 BCE | cross-reference only; do not re-quote |
+| p3-c19-s1 | Miletus sacked 494, Didyma burned; *The Capture of Miletus*, tears, 1,000-drachma fine | add only the permanent ban; use this title |
+| p3-c15-s1 | Miltiades' helmet from Olympia, c. 490 BCE | use a different object (B 5100) |
+| p3-c15-s2 | Hippias expelled 511/10; Harmodius and Aristogeiton | house spelling Aristogeiton |
+| p3-c17-s3 | 1896 stadium caption with Spyridon Louis; myth box "So is the marathon: Chapter 21"; timeline "April 6, 1896" | consistent: the Games opened April 6, the marathon was April 10; say plainly the race is modern |
+| p2-c10-s1 | Cretan Bull "wandered as far as Marathon" | optional link via Theseus in the Stoa painting |
+| p2-c12-s2 | Godley's Herodotus quoted | same translation, consistent |
+| p3-c14-s2 | Athens owl coin about 490 | consistent |
+
+No contradictions found.
+
+### Safe-to-print summary (final wording; BCE, American spelling)
+
+**Spread 1: the Ionian Revolt and the road to Marathon**
+
+1. In 499 BCE Aristagoras, deputy ruler of Miletus, talked the Persians into attacking the island of Naxos. The siege failed after four months, and Aristagoras, fearing punishment, led the Ionian Greek cities in revolt against Persia.
+2. Herodotus says Histiaeus, who was kept at the Persian court, sent a secret message urging revolt: he shaved a trusted slave's head, tattooed it, waited for the hair to grow back, and sent the man to Miletus.
+3. Aristagoras went to Sparta carrying a bronze tablet with a map "of all the earth," but King Cleomenes sent him away when he learned that the Persian capital lay "three months' journey inland" (Herodotus 5.49–50, trans. A. D. Godley, 1922).
+4. Athens said yes. Herodotus comments: "it is easier to deceive many than one; for he could not deceive Cleomenes of Lacedaemon, one single man, but thirty thousand Athenians he could" (Herodotus 5.97, trans. A. D. Godley, 1922).
+5. Athens sent 20 warships and Eretria sent 5. "These ships were the beginning of troubles for Greeks and foreigners" (Herodotus 5.97, trans. A. D. Godley, 1922).
+6. In 498 BCE the rebels captured Sardis, except its citadel. A soldier set a house on fire, the flames raced through the reed-roofed town, and the temple of the goddess Cybele burned.
+7. Herodotus says that when Darius heard, he shot an arrow into the sky and ordered a servant to tell him three times at every dinner: "Master, remember the Athenians" (Herodotus 5.105, trans. A. D. Godley, 1922).
+8. After a defeat near Ephesus, the Athenians sailed home and refused to help the Ionians again.
+9. In 494 BCE the Ionian fleet was crushed off the island of Lade. Herodotus says 353 Greek ships faced 600 Persian ones, and most of the Samian ships sailed away before the fighting.
+10. Lade is no longer an island: river mud has filled the bay, and the ruins of Miletus now stand inland.
+11. The Persians took Miletus, killed many of its men and marched the women and children away; Darius settled the captives near the mouth of the Tigris, by the Persian Gulf.
+12. When the playwright Phrynichus staged the fall of Miletus, Athens fined him and banned the play forever.
+13. In 492 BCE the Persian general Mardonius surprised the Greeks by replacing the tyrants of Ionian cities with democracies; then a north wind wrecked his fleet off Mount Athos, where, Herodotus heard, 300 ships and more than 20,000 men were lost.
+14. In 491 BCE Darius' heralds demanded "earth and water," signs of surrender. At Athens and Sparta they were thrown into a pit and a well and told to fetch it from there; Herodotus does not say which city did which.
+15. In 490 BCE Darius sent Datis and Artaphernes with orders "to enslave Athens and Eretria" (Herodotus 6.94, trans. A. D. Godley, 1922). Herodotus says they had 600 warships and special ships for horses.
+16. A clay tablet from the Persian archives, dated 494 BCE, records wine for a traveler named Datiya coming from Sardis, probably the same Datis.
+17. The fleet island-hopped across the Aegean to avoid the dangerous voyage around Athos. It burned Naxos but spared the holy island of Delos, where Datis burned 300 talents of incense for Apollo.
+18. Eretria held out for six days. On the seventh, two of its leading citizens betrayed it; the Persians burned its temples in revenge for Sardis and carried off its people.
+19. Darius settled the Eretrians at Arderikka near Susa. Herodotus says "they dwelt in that place till my time, keeping their ancient language" (Herodotus 6.119, trans. A. D. Godley, 1922).
+20. Hippias, the old tyrant of Athens, guided the Persians to Marathon, "the fittest part of Attica for horsemen to ride over, and nearest to Eretria" (Herodotus 6.102, trans. A. D. Godley, 1922). His father Pisistratus had landed there too when he seized power.
+21. At Marathon Hippias sneezed so hard that a tooth fell into the sand. He said: "This land is none of ours, nor shall we avail to subdue it; my tooth has all the share of it that was for me" (Herodotus 6.107, trans. A. D. Godley, 1922).
+
+**Spread 2: the battle of Marathon**
+
+22. The battle was fought in late summer 490 BCE, probably in August or September. The often-quoted "September 12" is a calculation from the 1800s, not a fact.
+23. Herodotus gives no army sizes. Writers centuries later say about 9,000 to 11,000 Athenians and Plataeans fought, and their Persian numbers swell from 100,000 to 600,000. Modern guesses for the Persians run from about 25,000 to 60,000; nobody knows.
+24. Athens had ten generals, one for each tribe, plus a war leader, the polemarch Callimachus, chosen by lot. The generals were split, so Miltiades asked Callimachus to cast the deciding vote.
+25. Herodotus gives Miltiades a speech: "it is for you to-day to choose, whether you will enslave Athens, or free her" (Herodotus 6.109, trans. A. D. Godley, 1922). It is Herodotus' version, not a recording.
+26. The Athenians camped in a sanctuary of Heracles, and "the whole power of the Plataeans came to their aid" (Herodotus 6.108, trans. A. D. Godley, 1922).
+27. Before the battle the Athenians sent Philippides (often called Pheidippides), a professional long-distance runner, to ask Sparta for help. He reached Sparta "on the day after he left Athens" (Herodotus 6.106, trans. A. D. Godley, 1922), a run of about 246 km by today's roads.
+28. Herodotus says the god Pan met the runner in the mountains of Arcadia. After the war the Athenians gave Pan a shrine below the Acropolis, with yearly sacrifices and a torch race.
+29. The Spartans would not march until the full moon. Then 2,000 of them hurried to Attica in three days: "Albeit they came too late for the battle, yet they desired to see the Medes; and they went to Marathon and saw them" (Herodotus 6.120, trans. A. D. Godley, 1922).
+30. To match the length of the Persian line, the Greeks made their center only a few ranks deep and their wings strong. Callimachus led the right wing and the Plataeans held the left.
+31. "The Athenians were let go and charged the Persians at a run. There was between the armies a space of not less than eight furlongs" (Herodotus 6.112, trans. A. D. Godley, 1922), about 1.5 km. Historians still argue about whether men in armor could run that far.
+32. Herodotus calls them "the first Greeks, within my knowledge, who charged their enemies at a run, and the first who endured the sight of Median garments" (Herodotus 6.112, trans. A. D. Godley, 1922). It was not the first time Greeks had fought Persians.
+33. The Persians and Saka in the middle broke the Greek center, but the Greek wings won, turned inward and chased the enemy to the sea.
+34. Many Persians fled into the marsh. Pausanias heard that "this was the cause of most of the carnage" (Pausanias 1.32.7, trans. J. G. Frazer, 1898).
+35. At the ships the Athenians captured seven vessels. Callimachus was killed, and Cynegirus, brother of the playwright Aeschylus, died when an axe cut off his hand as he gripped a ship. A Roman writer later claimed he lost both hands and held on with his teeth.
+36. Herodotus never mentions Persian cavalry in the fighting. A Byzantine dictionary written about 1,400 years later says the cavalry was away; some historians think it fought. It remains a puzzle.
+37. Herodotus counts "about six thousand four hundred" Persian dead and 192 Athenians (Herodotus 6.117, trans. A. D. Godley, 1922). The 192 probably came from casualty lists; the 6,400 is suspicious: it is exactly 192 × 100 ÷ 3.
+38. An Athenian named Epizelus went blind in the battle without a wound. He said a giant warrior "whose beard spread all over his shield" passed him and killed the man beside him (Herodotus 6.117, trans. A. D. Godley, 1922).
+39. Someone signaled the Persians with a raised shield. Herodotus admits: "Indeed a shield was held aloft… but who did it I know not" (Herodotus 6.124, trans. A. D. Godley, 1922).
+40. The army hurried back to guard Athens before the Persian fleet could get there: "they came from one precinct of Heracles at Marathon, and encamped in another at Cynosarges" (Herodotus 6.116, trans. A. D. Godley, 1922). Plutarch says they did it the same day; it may have been the next.
+41. The 192 Athenians were cremated and buried under a mound, the Soros, about 10 meters high and 50 meters across. Excavators in 1890 found ashes, burnt bones and about 30 oil jars left by mourners. It is the only landmark on the battlefield everyone agrees on.
+42. Thucydides says Athens buried its war dead in the city, "with the exception of those slain at Marathon, who for their singular and extraordinary valour were interred on the spot where they fell" (Thucydides 2.34.5, trans. Richard Crawley, 1874).
+43. Pausanias says the Plataeans and the slaves who fought had their own grave, "for slaves fought then for the first time," and that on the battlefield "every night you may hear horses neighing and men fighting" (Pausanias 1.32.3–4, trans. J. G. Frazer, 1898).
+44. In 1999 archaeologists in Arcadia found a marble slab, carved within about twenty years of the battle, listing 21 men of one Athenian tribe who died at Marathon. It had probably been carried there by Herodes Atticus, a rich Greek of Roman times who came from Marathon.
+45. The victory monument was a marble column about 10 meters tall. Archaeologists found its blocks, including a capital 1.35 meters wide, built into a medieval tower; a copy now stands near the spot.
+46. Aeschylus' epitaph names Marathon, not his plays: "his glorious valour the precinct of Marathon may proclaim, and the long-haired Medes, who knew it well" (Aeschylus, Epigrams, trans. H. W. Smyth, 1926).
+47. Herodotus' runner went to Sparta and did not die. The story of a runner who raced from Marathon to Athens and died appears more than 500 years later, with different names. Lucian's version ends: "'Joy, we win!' he said, and died upon his message" (Lucian, *A Slip of the Tongue in Salutation* 3, trans. H. W. and F. G. Fowler, 1905).
+48. Robert Browning's 1879 poem made the legend famous ("Run, Pheidippides, run and race, reach Sparta for aid!"). In 1894 the French scholar Michel Bréal proposed a race from Marathon and offered a silver cup.
+49. Spyridon Louis of Greece won the first marathon on April 10, 1896, over about 40 km, in 2 hours 58 minutes 50 seconds. The distance of 42.195 km comes from the London Olympics of 1908 and became the standard in 1921.
+50. Since 1983 runners have retraced Herodotus' real run in the Spartathlon, about 246 km from Athens to Sparta; the fastest now finish in under 20 hours, against a 36-hour limit. The victor of Marathon ended badly: after a failed attack on Paros, Miltiades was fined 50 talents and died of an infected wound, and his son Cimon paid the fine.
+
+### Do not print
+
+- That Pheidippides (or anyone) ran from Marathon to Athens and died, as fact.
+- "September 12, 490 BCE" as fact.
+- Any army size as fact; "10,000 Greeks against 100,000 Persians" attributed to Herodotus; "most scholars say 20,000–30,000"; a Krentz figure.
+- Pausanias' 300,000 as the size of the Persian army (it is his death toll).
+- "The same day" march as fact.
+- "The Persian cavalry was away, so Miltiades attacked," as fact; any wording from the Suda On Line translation (CC BY-NC-SA).
+- "The Greeks walked and ran only the last 150–200 m."
+- "Hoplites carried 70 lb of armor" as fact.
+- The royal-nursery story for 42.195 km as fact.
+- "Water-carrier" or "shepherd" for Spyridon Louis.
+- "Athens threw the heralds into the pit and Sparta into the well" (or the reverse).
+- "Marathon was the first time Greeks beat (or fought) Persians."
+- The Marathon Boy statue as an image of the battle.
+- The British Museum "Marathon?" arrowheads.
+- Pleiades 579852 as the Aegilia of Herodotus.
+- "The fire at Sardis was an accident."
+- Timo as simply "a priestess".
+- "Delos never had another earthquake" as fact (Herodotus and Thucydides disagree).
+- "Only the Marathon dead were buried on the battlefield," as fact (Thucydides' claim; West disagrees).
+- "Livius calls Marathon a rearguard action"; the Dio Chrysostom Persian version (not re-opened).
+- "1 km inland" for the coastline of 490; Jusseret & Baeteman 2011 as a Marathon study.
+- Spartathlon record "19:55:09" as the current record.
+- Boardman's 192 horsemen theory as fact.
+- Individual names from the Loukou stele (unchecked); any modern translation of its epigram.
+- Quotations from Babbitt (Plutarch 347c), the AIO translation of ML 19, or a modern translation of the Persepolis tablet.
+- Aristophanes quotations about the "Marathon-fighters" (not opened).
+- "Beginning of evils" inside quotation marks with Godley's name.
+- A Soros height of "12 m"; Frazer's "200 paces".
+- The Stoa painting as "by Micon, Panaenus and Polygnotus together".
+- "Valavanis 2019" or "Korres 2017".
+
+### Image list
+
+| Suggested id | Source | What | Licence (as checked) | Flags |
+|---|---|---|---|---|
+| c21s2-soros | Commons "File:The tumulus (tomb) of the Athenians at Marathon.jpg" (George E. Koronaios, 2019), 5981 × 3987 | The Soros | CC0 | Greek state site |
+| c21s2-soros-alt | Commons "File:Τύμβος Αθηναίων στο Μαραθώνα-1.jpg" (George Fournaris), 5856 × 3904 | The Soros | CC BY-SA 4.0 | Greek state site |
+| c21s2-marathon-plain | Commons "File:Plain of Marathon 3.jpg" (Tomisti, 2011), 4000 × 3000 | The plain with the Soros | CC BY-SA 4.0 | ground view; no aerial found |
+| c21s2-plataean-mound | Commons "File:The burial mound of the Plataeans in Marathon on January 15, 2019.jpg" (Koronaios), 5980 × 3987 | Plataean mound (identification debated) | CC0 | Greek state site; caption "thought to be" |
+| c21s2-trophy-capital | Commons "File:Archaeological Museum of Marathon 09.jpg" (Tomisti), 4000 × 3000 | Ionic capital of the trophy column | CC BY-SA 4.0 | Greek state museum |
+| c21s2-soros-lekythoi | Commons "File:Archaeological Museum of Marathon 13 - Black figure vases.jpg", 4000 × 3000 | Oil jars found under the Soros | CC BY-SA 4.0 | Greek state museum |
+| c21s2-persian-helmet | Commons "File:Bronze Assyrian helmet at the National Archaeological Museum of Athens on October 6, 2021.jpg" (Koronaios), 2624 × 3936 | Helmet "taken from the Medes", Olympia B 5100 | CC BY-SA 4.0 | Greek state; confirm museum; caption "probably spoils of Marathon" |
+| c21s2-hoplite-persian-vase | Met 06.1021.117 (object 247283), image DP229735 | Hoplite fighting a Persian, ca. 480–470 BCE | Public Domain (Met Open Access) | not Marathon itself |
+| c21s1-susa-archers | Commons "File:Archers frieze Darius 1st Palace Suse Louvre AOD 488 a.jpg", 2540 × 4098 | Persian archers, Susa | Public domain | coordinate with Ch. 20 |
+| c21s2-kallimachos-nike | Commons "File:Nike Callimachus.jpg" (Manthou, 2019), 802 × 1118 | Nike of Callimachus | CC BY-SA 4.0 | low resolution; Acropolis Museum (Greek state) |
+| c21s2-kallimachos-inscription | Commons "File:EPMA-6339-IGI(2)609-Kallimachos dedication-1.JPG", 1065 × 3210 | Inscription of the Nike | CC BY 2.5 | author "NA"; Epigraphic Museum |
+| c21s2-athenian-treasury | Commons "File:Delphi BW 2017-10-08 11-32-29 stack 3.jpg" (Berthold Werner), 3555 × 5061 | Athenian Treasury | CC BY-SA 3.0 | Greek state; c12 already shows Delphi; date disputed |
+| c21s2-merson-soldier | Commons "File:The Soldier of Marathon Merson ENSBA PRP120.jpg", 5935 × 4576 | Merson, *The Soldier of Marathon* (1869) | Public domain | myth image; alt. "File:Phidippides.jpg" (1958 × 1524, PD) |
+| c21s2-cortot-soldier | Commons "File:Cortot Le Soldat de Marathon annonçant la victoire Louvre LP 243.JPG", 2848 × 4272 | Cortot's marble (1834), Louvre | Public domain | myth image |
+| c21s2-breal-cup | Commons "File:Spyros Louis Breal Cup front.jpg" (FocalPoint), 4032 × 3024 | Bréal's cup | CC BY-SA 4.0 | Stavros Niarchos Foundation |
+| c21s2-louis-1896 | Commons "File:Spyridon Louis 1896.jpg", 699 × 999 | Spyridon Louis | Public domain | low resolution; small use; alt. "File:Louis entering Kallimarmaron at the 1896 Athens Olympics.jpg" (694 × 481, PD, 1897) |
+| c21s2-browning | Commons "File:Robert Browning by Herbert Rose Barraud, circa 1888.jpg" | Browning | Public domain | — |
+| c21s2-pan-cave | Commons "File:Panas cave 7233918.JPG" (C messier) | Cave thought to be Pan's, Acropolis | CC0 | identification by uploader; Greek state |
+| c21s1-athos | Commons "File:Mount Athos Peninsula from above.jpg" (Revedavion), 5616 × 3149 | Athos (492 wreck) | CC BY-SA 3.0 | — |
+| c21s2-marathon-boy | Commons "File:The Marathon Youth.jpg" (Nikos Kitsakis), 3023 × 4030; alt. "File:Boy of Marathon, NAMA X15118 , 225679.jpg" (Zde, CC BY-SA 4.0) | Marathon Boy, about 340–330 BCE | CC BY 4.0 | mythbuster only; Greek state |
+| — (alternates) | "File:Tumulusmarathon.JPG" (CC BY-SA 3.0); "File:Marathon, the mound of the Plataeans.jpg" (CC BY-SA 2.0; wrong description); "File:Votive offerings of Miltiades.jpg" (CC BY-SA 4.0; wrong description; overlaps c15s1); "File:Archaeological Museum of Marathon 01.jpg"; "File:Ancient Theatre of Eretria 2018.jpg" (CC BY-SA 4.0; modern performance); Met 630999, 250994, 244858 (Public Domain; check subjects) | — | as listed | low priority |
+| — (failed) | Cave of Pan photo by William St Clair: no file title found, **not checked**. "File:The tomb of the 192 Athenians at Marathon.jpg" (CC0) is only 600 × 398, too small. Not found: trophy replica, Marathon arrowheads, Loukou stele, true aerial of the plain | — | — | — |
