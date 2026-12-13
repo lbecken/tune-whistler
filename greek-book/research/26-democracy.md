@@ -233,6 +233,7 @@ All "fourth century" (Picture Book 4). **Discrepancy:** a drain-tile box held on
 | Hyperbolus | c. 417–415 (Perrin: about 417) | Plut. *Arist.* 7, *Nic.* 11 | high |
 
 The exiles were recalled in 481/0 "on account of the advance of the army of Xerxes" (Ath. Pol. 22.8) — high.
+- **Verifier on the victims table (row by row):** Hipparchus son of Charmus 488/7 [OK] (Kenyon 1895 p. 40; Ath. Pol. gives his deme as Collytus, Plutarch *Nic.* 11 as Cholargus: print no deme). Megacles son of Hippocrates 487/6 [OK] (p. 41). Callias "the Mede" [CUT] (Livius only; ostraka exist but no ancient report of his ostracism opened). Xanthippus son of Ariphron [OK] (p. 41; Kenyon's note: 486 B.C.; Agora/Commons say 484: print "about 485"). Callixenus [CUT] (ostraka only; Broneer p. 242: "political career is otherwise unknown"; not known to have been ostracized). Aristides [OK] (Kenyon p. 42 "about this time", Kenyon's notes put the archonship of Nicodemus in 483; Picture Book 4 p. 22: 483/2: print 482). Themistocles [HEDGE] (Plut. *Them.* 22, Perrin II p. 63; Broneer p. 242: "the late seventies"; Carcopino 472/1: print "about 471"). Cimon [OK] (Plut. *Per.* 9, Perrin III; Broneer p. 241 "spring of 461 B.C."). Alcibiades the elder [CUT from the safe list] (Livius only; Ch. 25 mentions him only as a hypothesis). Thucydides son of Melesias [OK] (Plut. *Per.* 14, Perrin III; c. 443/2). Damonides of Oia [HEDGE] (Ath. Pol. 27.4 "subsequently ostracised"; Plutarch names Damon: undated; omit from a timeline). Hyperbolus [OK] (Plut. *Nic.* 11, Perrin's note "Probably in 417 B.C."; print "about 417–415"). Count of names opened in ancient texts: 9; Hunt: "only ten ostracisms securely attested". Recall of 481/0: Kenyon p. 42 (Kenyon's note: 481 B.C.) [OK].
 
 2.15 [OK] **The end.** Alcibiades and Nicias (or Phaeax, per Theophrastus) joined forces against Hyperbolus, and the device was not used again (Plut. *Arist.* 7, *Nic.* 11) — high. Forsdyke doubts the manipulation story (Hunt 2006) — medium. Formal repeal: **UNVERIFIED**. Print "never used again".
     - **Verifier [OK]:** Perrin II p. 233 (*Arist.* 7.3–4) and III pp. 249–251 (*Nic.* 11, incl. Theophrastus' Phaeax variant) read. Hunt: Forsdyke 'skeptical' of the manipulation story ✓. Repeal: no source; print 'never used again'.
@@ -346,6 +347,9 @@ The exiles were recalled in 481/0 "on account of the advance of the army of Xerx
 | Total population | 400,000 or more | Akrigg (Simonton) | medium |
 
 **Sum check, Ath. Pol. 24.3:** 6,000 + 1,600 + 1,200 + 500 + 500 + 50 + 700 + 700 = **11,250**. Adding 2,500 hoplites and 2,000 crew gives 15,750. Twenty guard-ships at Kenyon's c. 4,000 men give **c. 19,750**, against "more than 20,000". Roughly consistent.
+- **Verifier on the numbers table:** Tribes/trittyes/demes [OK]/[OK]/[HEDGE "about 140"]. Council 500 [OK]. Prytanies 354 [OK, Greek checked]. Tholos night duty ≈ 17 [OK, arithmetic]. Assemblies 40 [OK, by the 300s]. Quorum 6,000 [HEDGE: 4th-century laws and ostracism only]. Pnyx capacity [HEDGE: Hansen 1976 only; Pnyx I c. 6,000]. Officials at home 700 [HEDGE]. Generals 10 [OK]. Jurors 6,000, 30+ [OK; age by the 300s]. Juries 201/401 [OK], 501/1,001/1,501 [HEDGE: Greek damaged; Kenyon 1920 "500… 1,000… 1,500"]. Water allowances [OK, Kenyon 1920]. Klepsydra 2 choes ≈ 6 min [HEDGE: Picture Book 4]. Pay [OK, by the 300s]. Assembly pay 1→2→3 obols, before 392 [OK]. Jury pay before 449 [OK: Kenyon's note "some little time before the death of Cimon, which occurred in 449"]. Ostracisms about 10 [OK, Hunt]. Well ostraka 190 + 1, 14 hands [OK, sum 122+10+26+32 = 190 checked]. Agora 1,145 [OK, Sickinger]; 1,200+ [HEDGE]. Kerameikos 9,367 catalogued [OK]; "c. 8,500 in one deposit" → **"roughly 8,500"** [FIXED]. Citizens c. 431 [HEDGE: 40,000–60,000]. Metics [HEDGE: Akrigg's survey; Gomme "just under 30,000", Rhodes c. 50,000, Akrigg 10,000–15,000 or 20,000–30,000 adults]. Enslaved [OK as a range 20,000–115,000]. Total "400,000 or more" [HEDGE: Akrigg as summarised by Simonton; conflicts with printed Ch. 13 "150,000–250,000": do not print a total].
+- **Verifier sum check:** 6,000 + 1,600 + 1,200 + 500 + 500 + 50 + 700 + 700 = 11,250 ✓; + 2,500 + 2,000 = 15,750 ✓; Kenyon's note (p. 46): "these twenty guard-ships represent 4,000 men" → 19,750 ✓, against "more than twenty thousand" (plus Prytaneum diners, orphans, gaolers, which Aristotle adds without numbers). Roughly consistent; a schematic total.
+- **Verifier share-of-population check (replaces "1 in 6 to 1 in 10"):** citizen families ≈ 3.3–4 × adult male citizens (Hansen's 4th-century 100,000–120,000 people in citizen families to c. 30,000 men, Akrigg p. 126). Low case: 40,000 men; families 132,000; adult metics 10,000; enslaved 20,000 → total ≈ 162,000; share 40/162 ≈ 25%. High case: 60,000 men; families 240,000; metics 30,000; enslaved 115,000 → ≈ 385,000; share 60/385 ≈ 16%. Akrigg's 400,000: 60/400 = 15%. **Safe: "about one person in four at most, and perhaps only one in six or seven".**
 
 ---
 
@@ -381,6 +385,7 @@ Control loops: dokimasia before office and euthyna after (45.3, 48, 54–55); ge
 - citizen mother required from 451/0.
 
 **Do NOT show:** women, metics and slaves inside the structure (put them outside, greyed, "no vote", linking to Spread 3); a parliament or president; a 6,000-man single court; the Areopagus above the Assembly; 5th-century meeting counts.
+- **Verifier on the centrepiece [HEDGE → usable with these changes]:** every box checked against Kenyon 1895 (chs 21, 42–48, 54–55, 61–63) — attested **as Aristotle describes it, about 330 BCE**. Changes: (1) "at most twice in a life" for the Council [OK]; (2) "Council members aged 30+" may be added (Xenophon *Mem.* 1.2.35, implied); (3) courts "201–1,501" [OK, with 501 as the usual public jury]; (4) "In the 400s BCE" panel: Assembly pay began in the **390s** (Kenyon's note), not "c. 400" — print "from the 390s BCE"; jury pay "from the 450s BCE" (Kenyon's note: before 449); generals "one per tribe" from about 501 [OK]; archons by lot from 487/6 [OK]; zeugitae 457 [OK as Ath. Pol. 26.2]; Areopagus 462/1 [OK]; ostracism 488/7–c. 417 [OK]; citizen mother 451/0 [OK]. (5) The Council's agenda arrow (45.4) is attested for the 300s; label the strap, not each arrow. Do not draw deme quotas as numbers [OK]. Do not show the 6,000 quorum on the 6th-prytany vote (Hansen 1976 p. 120).
 
 ### Kleroterion diagram
 
@@ -396,6 +401,7 @@ Control loops: dokimasia before office and euthyna after (45.3, 48, 54–55); ge
 | Tube dimensions | unknown | do not show |
 
 Scale: I 3967 preserves 0.588 m height × 0.73 m width. Note that it has **eleven** rows of slots and is a 3rd-century Council machine. For the lawcourt version draw five columns (from the text). Steps: ticket in the box → inserter fills the columns → dice dropped → white/black decides each row → acorn draw → court. Label it "as described about 330 BCE". **Do NOT show** a 5th-century date or a crank mechanism as fact.
+- **Verifier on the kleroterion diagram [FIXED/HEDGE]:** Attested in text (Ath. Pol. 63–64, Kenyon 1920 tr., page images viewed): 10 chests per tribe lettered alpha–kappa; an allotted ticket-hanger; **five bars per room, two rooms per tribe**; brass dice, white and black, **one white per five tickets**; each white die passes a row of five tickets (one per section letter) — Kenyon's note: "if it is white, the owners of the first five tickets on the bar serve … if it is black they are rejected"; chosen jurors draw a counter lettered from lambda onward naming their court; coloured staffs match coloured lintels. Attested in objects: slotted marble slabs with traces of a tube (I 3967: "traces of holes, for the attachment of the lottery tube (?)"). **Reconstructed** (label "reconstruction"): funnel at the top, release device at the bottom (Picture Book 4 p. 26: "some simple mechanical contrivance at the lower end of the tube"; Dow 1939, Bishop 1970 not opened). Do not draw I 3967's eleven rows as the lawcourt machine: it is a 3rd-century Council machine (12-tribe period) per Picture Book 4. Dice: Ath. Pol. says *kuboi* (dice/cubes); Picture Book 4 says "balls": draw small dice and label "dice (black and white)". Ticket on the diagram: name + father + deme + section letter (63.4) [OK]; the text says boxwood, survivors bronze.
 
 ### Vote-share chart (stacked bar with range whiskers, c. 431 BCE)
 
@@ -405,6 +411,7 @@ Scale: I 3967 preserves 0.588 m height × 0.73 m width. Note that it has **eleve
 - Enslaved: 20,000 (Jones) – 115,000 (Gomme); Hansen 66,000–93,000.
 
 Headline: "Could vote: roughly 1 in 6 to 1 in 10 people in Attica." Footnote: "Scholars' estimates; no census survives for 431 BCE."
+- **Verifier on the vote-share chart [FIXED]:** use whiskered ranges, **no single total bar** (a total would contradict either Akrigg's 400,000+ or the printed Ch. 13 chart's 150,000–250,000). Safe rows (c. 431 BCE, "modern estimates"): adult male citizens **40,000–60,000** (Hansen 1976 reporting c. 43,000; Akrigg c. 60,000); people in citizen families: no 5th-century figure — omit, or show only the 4th-century 100,000–120,000 clearly labelled "300s BCE" (Hansen, via Akrigg p. 126); adult metics **10,000–30,000** (Akrigg p. 126; footnote Gomme just under 30,000, Rhodes c. 50,000, Duncan-Jones c. 100,000); enslaved **20,000–115,000** (Jones to Gomme; Akrigg pp. 92–93). Headline → **"Who could vote? Perhaps one person in four at most, and maybe only one in six or seven."** Footnote: "No census survives for 431 BCE. All figures are modern estimates." Arithmetic in section 2 note.
 
 ### Comparison table (no anachronisms)
 
@@ -422,6 +429,7 @@ Headline: "Could vote: roughly 1 in 6 to 1 in 10 people in Attica." Footnote: "S
 | Organisation | No parties; groups around leaders | Organised parties |
 
 Avoid "parliament", "senate", "president", "party" and "cabinet" for Athens.
+- **Verifier on the comparison table [FIXED]:** cell by cell. "Athens, c. 450–322 BCE" → **"Athens, 400s–300s BCE"**. Who votes [OK; add "aged 18+ (by the 300s), with citizen father and, after 451/0, citizen mother"]. Laws made by [HEDGE]: in the 300s "laws" (nomoi) were made by allotted law-makers (nomothetai), decrees by the Assembly — safer: "Big decisions voted by citizens in person in the Assembly". Modern "Elected representatives" [OK]. Most officials [OK, "chosen by lot, usually for one year"]; modern "Career officials; some elected" [OK, generic]. Elected posts [OK: generals, a few finance officers (Ath. Pol. 43.1)]. Courts [OK: "hundreds of citizen jurors, no professional judge or paid lawyers"]; modern "Professional judges; juries in some countries" [OK; drop "small"]. Accountability [OK]. Scale [OK: "tens of thousands of citizens; one city-state" / "often millions; a whole country"]. Pay [FIXED: "small daily pay for jurors (from the 450s) and councillors; for the Assembly only from the 390s"]. Rights and slavery [HEDGE: "No idea of universal human rights; slavery legal" / "Rights written into law; slavery illegal" — "constitutional rights" is not true of every democracy: use "rights protected by law"]. Organisation [OK: "No organised parties; groups formed around leaders" / "Organised political parties"]. Add no named modern country.
 
 ---
 
@@ -437,6 +445,7 @@ Avoid "parliament", "senate", "president", "party" and "cabinet" for Athens.
 8. **"Every ostrakon was written by its voter."** 190 Themistocles ostraka were in 14 hands (Broneer 1938), and Brenne finds 28 matching-hand groups.
 9. **"Ostracism needed 6,000 votes against one man."** That is Philochorus' view only. Plutarch says 6,000 in total. Disputed (2.12).
 10. **"The Pnyx you can visit is where Pericles spoke."** The visible terrace is mostly the post-330 rebuild, Pnyx III (Hansen 1976) — medium. Caption accordingly.
+- **Verifier on popular errors:** 1 [OK, Mythbuster Spread 3 — real popular claim ("Athens gave democracy to everyone"); correction secure (Ath. Pol. 42.1; ranges)]; drop "Herodotus uses the word of Ionian cities" (6.43 is about Persian-installed governments; already printed p4-c21-s1). 2 [OK, but print "a few thousand at a meeting" not "6,000 of 40,000–60,000" (Hansen's 6,000 is a maximum for Pnyx I)]. 3 [OK, Mythbuster Spread 1 — "democracy means elections" is a standard popular assumption; Aristotle *Pol.* 4.9 (Jowett p. 124) and Ath. Pol. 43.1 are secure]. 4 [OK, Mythbuster Spread 2 — Plut. *Them.* 22.3 "not a penalty"; no trial, property kept (*Arist.* 7.6); note Plutarch elsewhere calls it a "chastisement" (*Nic.* 11), so word it "not a punishment for a crime"]. 5 [OK]. 6 [OK; Assembly pay "390s"]. 7 [OK]. 8 [OK]. 9 [HEDGE: Philochorus not opened]. 10 [HEDGE: Hansen 1976 p. 130: visible bema belongs to Pnyx III (c. 330); Picture Book 4 p. 6: "Speaker's platform (bema) on the Pnyx, fourth century b.c."]. **Mythbuster distinctness:** Ch. 25's dossier proposes "Athens set out to build an empire in 478" (S1) and "Aspasia was a courtesan…" (S2) — no overlap. Ch. 25's error 3 ("Pericles invented democracy") is a non-Mythbuster note there; Ch. 26 should not use it as a Mythbuster either.
 
 ---
 
@@ -453,6 +462,7 @@ Avoid "parliament", "senate", "president", "party" and "cabinet" for Athens.
 - The voter "tired of hearing him everywhere called 'The Just'" (2.21).
 - "Do you treat your parents well?" as a test for office (1.27).
 - A bribed archon owed a golden statue (1.27).
+- **Verifier on striking details:** president for a day [OK, by the 300s]; red rope [HEDGE: drop "held by enslaved men"]; Councillors of the Bean [OK]; dice and machine [OK, by the 300s]; ballots [OK, by the 300s]; water clock [OK]; 190 ostraka [OK, Broneer]; "Famine" ostrakon [HEDGE: ASCSA 2018 not re-opened]; Aristides anecdote [OK, "Plutarch tells"]; "treats his parents well" [OK, by the 300s]; golden statue [HEDGE, by Aristotle's account].
 
 ---
 
@@ -472,6 +482,7 @@ The exact wording and loci are in the claims:
 Best four: "so that more persons might have a share in the franchise"; "Does anyone wish to make any accusation against this man?"; "For ostracism was not a penalty…"; "Its administration favours the many instead of the few; this is why it is called a democracy."
 
 **Not quotable:** Picture Book translations (Isocrates, Euboulos), the Kenyon 1920 Oxford text, any website English for Ath. Pol. 64–69, and Broneer beyond short phrases.
+- **Verifier on quotations:** all Kenyon 1895 passages checked against the scan except where noted; **21.4 FIXED** ("one portion in each of these three divisions"). **New option for chs 63.4–69:** Kenyon's 1920 Oxford translation (*The Works of Aristotle* X, Clarendon Press, "First edition, 1920"; archive.org `worksofaristotle0010wdro`, ch. 64–69 pages viewed). It is public domain (Kenyon d. 1952; published 1920). PLAN.md asks for the 1895 text "everywhere": the 1895 edition simply lacks 63.5–69 ("mutilated"), so either paraphrase with locus, or quote 1920 **labelled "tr. F. G. Kenyon, 1920"** (my recommendation for the ballots, 68.4). The 1891 Bell first edition (`aristotleonathen00arisrich`, 126 pp.) ends at the same point as 1895 (checked). Remove "the Kenyon 1920 Oxford text" from "Not quotable". Plutarch (Perrin): *Them.* 22.3 p. 63 [OK]; *Arist.* 7.5–6 p. 233 [OK]; *Arist.* 7.7 pp. 233–235 [FIXED locus/page]; *Per.* 16.3 p. 53 [OK; Ch. 25 territory]; *Nic.* 11 p. 251 [FIXED page]. Crawley [OK: pp. 108, 121, 142, 193, 585]. Dakyns [OK, pp. 275–278]. Jowett *Rep.* [OK], *Politics* [OK pp. 124, 189–190]. Starkie [OK pp. 13–15]. Smyth [OK p. 65]. Madison [OK]. Translator death dates: Kenyon 1952, Perrin 1920, Crawley 1893, Dakyns 1911, Jowett 1893, Starkie 1920, Smyth 1937, Godley 1925 — all PD for these pre-1930 printings (Smyth's 1922 volume is pre-1930: PD in the US; outside the US PD since 2008).
 
 ---
 
@@ -514,6 +525,7 @@ Status: (a) museum record opened; (b) Commons page or file info only; (c) could 
 | 28 | Reconstructed kleroteria | File:Reconstructed Kleroterions in the Ure Museum.jpg | Philafrenzy | CC0 | (c) lookup failed | modern models |
 
 Leave the Pericles bust (BM, "Pericles Townley BM 549.jpg") to Ch. 25.
+- **Verifier on images:** Commons API metadata opened for every Commons item (batched, 13 Dec 2026); thumbnails viewed for #1, 2, 3, 4, 5, 9, 12, 15, 18, 19, 25 (all show what is claimed). Corrections: **#19** title is `File:AGMA Klepsydra - Water Clock 1.JPG` (and `…2.JPG`), uppercase .JPG (the .jpg titles do not exist). **#26** exact title confirmed: `File:Θόλος Αρχαίας Αγοράς 1149.jpg`, C messier, CC BY-SA 4.0, 4632×3464. **#28** exact title `File:Reconstructed Kleroterions in the Ure Museum.JPG`, Philafrenzy, CC0, 2558×3805 (modern models, Ure Museum, Reading — not a Greek state museum). **#4** (Han borg, "Public domain"): a different photo from the one printed (p4tl-ostrakon-themistocles = Marsyas's `Ostracon with the name of Themistocles.jpg`), but the same type of object (a Themistocles kylix base from Broneer's well); the PD claim is the uploader's own; prefer #1/#2. **#12** Zde kleroterion: matches I 3967's shape (slotted slab, left-side holes) — museum record (a) for I 3967, photo (b). **#18** Commons "5th–2nd century BC": caption **"4th century BCE"** (Picture Book 4; B 822 record) unless a writer identifies each ticket. **#25** IG II³ 1 320 = Agora **I 6524** (record opened): Pentelic marble stele, preserved height 1.57 m, 337/336 BCE, relief of Demos crowned by a woman (Democracy?), found 1952 in the fill of the Square Building under the Stoa of Attalos. Added alternatives: `File:AGMA Clepsydre.jpg` (Marsyas, CC BY-SA 2.5, 800 px); `File:3206 - Athens - Stoà of Attalus Museum - Water clock (reconstruction) - Photo by Giovanni Dall'Orto, Nov 9 2009.jpg` (licence "Attribution", 1880×2816); `File:AGMA Kleroterion 1.jpg` (Sharon Mollerus, CC BY 2.0, 2852×2236); `File:Kleroterion, description, AGMA, 225282.jpg` (Zde, CC BY-SA 4.0: museum label, not for print); `File:Tholos del Agora de Atenas.JPG` (Dorieo, CC BY-SA 4.0, 1280 px). Greek state permission flag stands for all Agora Museum, Epigraphic Museum and site photos (Law 3028/2002 point not checked).
 
 ---
 
@@ -540,6 +552,17 @@ Leave the Pericles bust (BM, "Pericles Townley BM 549.jpg") to Ch. 25.
 - Ch. 34: Socrates' trial.
 - Ch. 45: Madison and the modern echo.
 - EPIC: no real link found. Do not force one.
+- **Verifier on connections (exact printed wording, grep of spreads/ 13 Dec 2026):**
+  - p3-c15-s2 timeline: "508/7 BCE Cleisthenes creates ten new tribes, a Council of 500 (50 per tribe) and about 140 demes; men are known by their deme." and "488/7 BCE First ostracism Hipparchus son of Charmus, a relative of the tyrants, is voted into exile. Chapter 26". Solon's classes box: "the rest: thetes / no office, but a seat in the Assembly and the juries". Quotation credit form: "Solon, in the Athenian Constitution 12, tr. Kenyon, 1895". Chapter 26 must agree: 508/7, ten tribes, 50 per tribe, about 140 demes, first ostracism 488/7 Hipparchus son of Charmus.
+  - p3-c13-s2: "In Classical Athens the Agora held markets, religious processions, athletic contests, plays and ostracisms, with the Council House, offices, archives and lawcourts around its edges." "A polis had three kinds of people: citizen families, free foreigners (metics) and slaves. Only adult male citizens voted. Women of citizen families belonged to the community but had no vote; metics and slaves had none either. Chapter 26". Chart: "Classical Athens and Attica, 400s BCE — Everyone perhaps 150,000–250,000 people; Adult male citizens: the only voters perhaps 30,000–60,000; Slaves estimates from 20,000 to over 100,000 … An ancient figure of 400,000 slaves is rejected." Also the Agora horos: "I am the boundary of the agora." (do not reuse).
+  - p3-c13-s1: "only adult male citizens could add their city's name to their own".
+  - p4-c23-s1: "What the fleet did for poor citizens' power: Chapter 26" and the Perrin "rowing-pad and the oar" quotation (do not reuse).
+  - p4-c23-s2: Aristides "the best and the justest man at Athens" (8.79).
+  - p4-c23-s3: Themistocles "Later ostracized, he fled to Persia and ended his life at Magnesia Chapter 26" (Ch. 26 should mention his ostracism, about 471; the flight is not needed).
+  - p4-c99-timeline: caption "A vote to exile. “Themistocles son of Neocles”, scratched on a broken cup. Agora Museum, Athens. Chapter 26" (image p4tl-ostrakon-themistocles). **Broneer's 190 ostraka / 14 hands are not printed anywhere.**
+  - p4-c21-s1: "In 492 Mardonius surprised the Greeks by replacing Ionia's tyrants with democracies."
+  - No contradiction found except the population total (see log).
+- **Owners confirmed:** Ch. 25 (dossier research/25-athens-takes-the-lead.md): Pericles, citizenship-law politics, "first citizen" (Thuc. 2.65.9, its Q8), Cimon's ostracism as narrative; it leaves Thuc. 2.37 and ostracism procedure to Ch. 26. Ch. 30: women's, metics' and enslaved people's lives. Ch. 33: Cleon. Ch. 34: Socrates' trial. Ch. 45: Madison.
 
 ---
 
@@ -549,6 +572,7 @@ Leave the Pericles bust (BM, "Pericles Townley BM 549.jpg") to Ch. 25.
 - **Women.** "Women of citizen families mattered: after 451 a citizen needed a citizen mother. But they could not vote, speak in the Assembly or sit on juries." Pointer to Ch. 30. No modern sneering.
 - **Violence:** Ephialtes' assassination; exile. State them plainly.
 - **Balance:** "Power to some of the people: a narrow group by today's standards, but within it power was shared more widely than anywhere else we know of at the time." Keep "we know of".
+- **Verifier on sensitive topics:** wording approved with one change: delete "Some even worked for the democracy, herding voters with a painted rope" (the enslaved rope-holders are not securely sourced: 1.16). Keep "is sold by the state as a slave" only with its context (a man found on appeal not to be free-born). "We know of" kept.
 
 ---
 
@@ -572,6 +596,7 @@ Leave the Pericles bust (BM, "Pericles Townley BM 549.jpg") to Ch. 25.
 - The "abroad" 700.
 - Law 3028/2002.
 - Agora publications disagree with each other (assembly frequency; six or seven ballots).
+- **Verifier on open questions:** demes — keep "about 140" (Picture Book 4 p. 10; Ch. 15 printed), 139 unopened. Council age 30 — RESOLVED (Xen. *Mem.* 1.2.35, implied). Cleon's 3 obols — CUT. 5th-century Assembly frequency — unknown (say so). Pnyx capacity — Hansen 1976 only; later work unopened (HEDGE). 8th prytany — unopened (omit). Repeal — no source ("never used again"). Kleroterion mechanism — text resolved via Kenyon 1920; release device reconstructed (Dow, Bishop, Agora XXVIII unopened). No judge/lawyers — RESOLVED as hedged wording (Ath. Pol. 66–67; Picture Book 4 p. 26). Quorum — HEDGE (both views). Megacles' second ostracism — HEDGE (modern reading). Themistocles c. 471, Hyperbolus c. 417–415 — HEDGE. Gomme's total — only via Hansen 1976 (c. 43,000). *Suppl.* 604 — RESOLVED (Smyth p. 64/65; date "probably 460s", APGRD 465–459). *Acharnians* 425 — RESOLVED (Starkie). "Abroad" 700 — HEDGE (omit). Law 3028/2002 — open. Six vs seven ballots — Picture Book 4 p. 23 says six (opened): print "a handful".
 
 ---
 

@@ -23,8 +23,8 @@
  "legend": false,
  "scalebar": {
   "position": [
-   150,
-   166
+   228,
+   142
   ],
   "km": 100,
   "miles": true
@@ -117,8 +117,8 @@
   {
    "text": "ACARNANIA",
    "kind": "region",
-   "lon": 21.15,
-   "lat": 38.72,
+   "lon": 21.3,
+   "lat": 38.66,
    "color": "#4F86B0",
    "size": 7.4
   },
@@ -141,8 +141,8 @@
   {
    "text": "ACHAEA",
    "kind": "region",
-   "lon": 21.95,
-   "lat": 38.12,
+   "lon": 21.82,
+   "lat": 38.08,
    "color": "#7D746B",
    "size": 7.4,
    "sub": "neutral",
@@ -151,8 +151,8 @@
   {
    "text": "PELOPONNESIAN\nLEAGUE",
    "kind": "region",
-   "lon": 22.05,
-   "lat": 37.45,
+   "lon": 21.9,
+   "lat": 37.35,
    "color": "#A3232E",
    "size": 8
   },
@@ -382,13 +382,6 @@
   {
    "kind": "city",
    "color": "#A3232E",
-   "text": "Sicyon",
-   "lon": 22.71,
-   "lat": 37.98
-  },
-  {
-   "kind": "city",
-   "color": "#A3232E",
    "text": "Pellene",
    "lon": 22.55,
    "lat": 38.04
@@ -407,7 +400,8 @@
    "lon": 23.34,
    "lat": 37.99,
    "sub": "revolt 446",
-   "subSize": 7
+   "subSize": 7,
+   "pos": "NW"
   },
   {
    "kind": "city",
@@ -444,11 +438,13 @@
    "lon": 22.72,
    "lat": 37.63,
    "sub": "neutral",
-   "subSize": 7
+   "subSize": 7,
+   "pos": "E"
   },
   {
    "text": "Melos",
    "kind": "island",
+   "font": "sans",
    "lon": 24.49,
    "lat": 36.73,
    "color": "#7D746B",
@@ -458,6 +454,7 @@
   {
    "text": "Thera",
    "kind": "island",
+   "font": "sans",
    "lon": 25.43,
    "lat": 36.42,
    "color": "#7D746B",
@@ -594,6 +591,23 @@
    "size": 7.4
   },
   {
+   "text": "To Thurii in Italy,\nfounded about 444/3",
+   "kind": "note",
+   "size": 7,
+   "color": "#1D5C85",
+   "lon": 20,
+   "lat": 39.95,
+   "anchor": "start"
+  },
+  {
+   "text": "To Memphis, Egypt: Athenian\nexpedition about 460–454",
+   "kind": "note",
+   "size": 7,
+   "color": "#1D5C85",
+   "lon": 31.1,
+   "lat": 35.05
+  },
+  {
    "text": "Rhodes",
    "kind": "island",
    "lon": 27.95,
@@ -627,8 +641,8 @@
    "type": "triangle",
    "lon": 23.34,
    "lat": 37.99,
-   "dx": -2.2,
-   "dy": 1.6
+   "dx": 2.3,
+   "dy": 0
   },
   {
    "type": "triangle",
@@ -660,8 +674,8 @@
   },
   {
    "type": "smalldot",
-   "lon": 26.35,
-   "lat": 40.45,
+   "lon": 26.3,
+   "lat": 40.27,
    "dx": 0,
    "dy": 0
   },
