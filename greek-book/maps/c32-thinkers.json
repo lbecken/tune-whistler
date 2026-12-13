@@ -2,8 +2,8 @@
  "title": "Where the new thinkers came from",
  "description": "The Aegean about 450 BCE, with the home cities of the thinkers who brought new ideas to Athens: Clazomenae (Anaxagoras), Abdera (Protagoras, Democritus) and Elis (Hippias); Lampsacus, where Anaxagoras died, and Aegospotami, where a stone fell from the sky about 467 BCE. Leontini in Sicily (Gorgias) lies off the map to the west. Coordinates from the Pleiades gazetteer as verified in the Chapter 32 dossier; Elis (Pleiades 570220) checked by the writer.",
  "size": [
-  109.2,
-  102
+  93.02,
+  101.85
  ],
  "bbox": [
   20.9,
@@ -47,9 +47,7 @@
    "lat": 37.97,
    "size": 8.4,
    "weight": 700,
-   "pos": "SE",
-   "sub": "where they taught",
-   "subSize": 7
+   "pos": "SE"
   },
   {
    "text": "Clazomenae",

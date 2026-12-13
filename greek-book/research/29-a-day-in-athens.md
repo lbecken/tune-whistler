@@ -751,3 +751,310 @@ Legend: (a) museum record opened (official API or site); (b) Commons page only; 
 - Staatliche Museen zu Berlin via smb.museum-digital.de/object/9103.
 - Deutsche Digitale Bibliothek item for F 2285.
 - Pleiades JSON 579885, 491678.
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 13 Dec 2026. All 93 numbered claims (1.1–1.46, 2.1–2.29, 3.1–3.18) are tagged in place with a **Verifier** note under each. The header editions, the numbers table, the sum checks, D1–D4, the 11 popular errors, the 8 striking details, the 11 quotations, the image list, connections, sensitive topics and the open questions are annotated in place too. Every source was re-opened: the ASCSA PDFs (Agora IV, X, XIV, XXVIII; Hesperia 22, 25, 53, 70), Robinson's two AJA 36 papers, Foxhall & Forbes, BMCR, AIO, LacusCurtius, the archive.org scans of Jowett, Dakyns, Godley, Yonge, Rogers and Kenyon, Crawley (Gutenberg #7142), LSJ (PerseusDL XML), Pleiades JSON, and the Met, Cleveland, AIC and SMB museum records.
+
+**Tally.** Numbered claims: **54 OK, 20 FIXED, 17 HEDGE, 2 CUT** (1.39 unit price; 2.9 Lyceum and Kynosarges). Other annotations: numbers table 15 OK, 5 FIXED, 2 HEDGE, 1 CUT (Foxhall calories); diagrams 1 OK, 3 FIXED; popular errors 4 OK, 4 FIXED, 2 HEDGE, 1 CUT (forks); striking details 4 OK, 2 FIXED, 1 HEDGE, 1 CUT ("a Cleomenes"); quotations 9 OK, 2 FIXED. Sub-points cut inside claims: maza recipe; calorie figures; "symposiarch" and "skolia"; "women playing games" (Met pyxis); AIC's "choes means libations"; "few rooms had right angles".
+
+### Corrections (before → after → source)
+
+1. **"Spartans called a neat drink 'a Cleomenes'" (1.34; striking details)** → they "call for 'a Scythian cup'" — Herodotus 6.84, Godley Loeb III (1922) pp. 233–235; Athenaeus 10.427b (Yonge II p. 673: "Episcythising").
+2. **Plato *Republic* 372d "'Tis a city of pigs, Socrates" (1.25; quotation 9)** → "Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?" — Jowett 1892 vol. III p. 53.
+3. **Alcaeus' "one and two" = 2 : 1 water to wine (1.33; N31)** → Athenaeus says some deny it is a mixing ratio; use Anacreon's "Ten cyathi of water pure, / And five of richest Chian wine" — Yonge II pp. 673, 679–680.
+4. **House median 410 dr as a 414 price (2.21; N16; striking detail)** → median of seven poletai sales from Tables A **and D** (D = 4th century); a 414 house sold for 105 dr — Pritchett, Hesperia 25 (1956) p. 275.
+5. **Xenophon's bolted door as evidence of secluding wives (1.18)** → the same sentence gives the reason: to stop goods being carried out and servants breeding without consent — Dakyns 1897 vol. III pt 1 p. 240.
+6. **Kenyon "2nd ed., 1892"** → 2nd edition 1895 (preface November 1895), read in the 1907 reprint — archive.org `aristotleonathen00aris_0`.
+7. **Stoa Poikile "found later (UNVERIFIED publication)", placed mid-north (2.24; D2)** → found 1981, published by T. L. Shear Jr., Hesperia 53 (1984); at the north-west, north of Hadrian Street; depth 11.51 m; built 470–460 by Peisianax.
+8. **Mint "late 5th c." on the plan (D2)** → built "near the end of the 5th or at the start of the 4th century"; minted bronze in the 4th century; no silver-working evidence — Camp & Kroll, Hesperia 70 (2001).
+9. **"Heliaia" (D2)** → "Heliaia? or Aiakeion?"; wall early 5th century, 26.50 × 31 m inside — Agora XIV p. 63; Aiakeion identification (Stroud 1998) reported, not opened.
+10. **Royal Stoa "mid–late 6th c."** → capitals mid-6th to third quarter of the 6th century; repairs after 480/79; wings about 400 — Agora XIV pp. 83–84.
+11. **Houses E–L "belonged to marble workers and figurine makers" (1.5)** → mixed: E one-room workshop; F vats of unknown use; G, H marble workers; K marble workers early 4th c., later probably koroplasts; L "seems to have had" a balcony — Agora XIV p. 177.
+12. **House C shop "probably" let; pages 174–176 (1.4)** → "presumably it was let as a shop"; pp. 176–177; two phases (C and D combined in the 4th century) — Agora XIV.
+13. **"The only common element is the small courtyard" (1.2)** → said only of the Areopagus-slope group — Agora XIV p. 179.
+14. **Red-and-white walls cited to p. 180 (1.11; D1)** → p. 182 n. 55, "One should probably imagine ..." (an analogy with Olynthus).
+15. **House of the Greek Mosaic as Athens c. 400 (1.13)** → "end of the 4th century", porticos from "a somewhat later reconstruction" — Agora XIV pp. 181–182. Label Athens later.
+16. **Off-centre andron door in the Athenian house (3.1)** → off-centre doors are South Stoa I's (p. 77), not the house's.
+17. **House of the Comedian as a model Olynthus house (1.16)** → atypical: complete peristyle, "abnormally large area" — Robinson, AJA 36 p. 122ff.
+18. **Foxhall & Forbes pp. 72–74 for 70–75% and 2,583 cal (1.21–1.22; N12–13)** → p. 71, conditional; the calories are a Roman model the authors call "probably very much too high".
+19. **Wheat "6–6½ dr per phormos" (1.30; N8)** → phormos taken as a medimnos (Böckh); "over twenty per cent higher" than 4th-century normal — Pritchett pp. 196–198.
+20. **"No 5th-century clothing price" (1.38)** → Eupolis fr. 252: a woollen garment valued at 20 dr (420s), via Pritchett p. 204 (fragment not opened).
+21. **Plato *Protagoras* 347c–d at "c. 145" (3.3)** → Jowett vol. I p. 171.
+22. **Yonge p. 545 for the fish line (1.28)** → p. 544.
+23. **Met pyxis 06.1021.119 "women playing games" (3.15; image 11)** → the record says nothing of games; caption "women at home".
+24. **Popular error 1: Pritchett p. 204** → p. 205. **Striking detail: curse tablet p. 175** → p. 177. **N7: Kenyon p. 54** → p. 53.
+25. **Olynthus inset "about 400 BCE" (D1)** → "laid out from about 430 BCE", destroyed 348.
+
+### Cuts
+
+- 1.39: Pritchett's unit price for public-slave himatia (10 dr 3 ob is arithmetically impossible; 18 dr 3 ob is inferred; IG II² 1672 not opened). The 314 dr 3 ob total too.
+- 2.9: Lyceum and Kynosarges.
+- Maza and how it was made (1.26).
+- Foxhall & Forbes calorie figures (1.22; N13).
+- "Symposiarch", "skolia" (3.6).
+- Forks (error 7).
+- "A Cleomenes" (striking details).
+- "Women playing games" (Met 06.1021.119); AIC's "choes ... means libations".
+- "Few rooms had right angles" (1.3).
+- Olynthus central alley.
+
+### Residual risks the writers must hedge
+
+**Spread 1**
+- Simon's shop: "probably" (Agora XIV: "hardly rash to assume"); Socrates link from later writers.
+- Room uses in House C: shop "presumably", bathroom "probably", women's workroom from loomweights "seem to show"; upper floor "probable", no stairs found.
+- Inward-sloping tiled roof: "probably" (a few tile fragments).
+- Painted walls: by analogy with Olynthus.
+- 70–75% of food energy from grain: a modern estimate.
+- Bread cost 45 dr a year: Pritchett's "maximum figure".
+- Clothing and shoe prices: mostly 4th century and from IG II² 1672–1673 via Pritchett (inscriptions not opened).
+- Xenophon's household is an idealized literary picture written in the 300s.
+- Eupolis' 20-dr garment: fragment not opened.
+
+**Spread 2**
+- House prices: mixed dates; small sample (seven).
+- Slave prices: 414, property of convicted men; Pritchett's average of 25 complete prices.
+- Market officials (Ath. Pol. 51) are attested for the 330s–320s; earlier boards are implied ("formerly five") but undated.
+- Douris cup: about 485, a generation early; scenes combine different rooms (SMB).
+- The Agora plan: positions ±5 m from Plate 5; Stoa Poikile length unknown; "Heliaia" identification disputed; Mint date about 400.
+
+**Spread 3**
+- Symposium rules come from Plato and comedy (literary), and from rich households.
+- Choes as gifts to small children at the Anthesteria: "It is thought" (AIC).
+- Amphidromia "fifth day": a scholiast; print "a few days after birth".
+- Hetairai prices are 4th century.
+
+### Consistency with printed spreads and other dossiers (already-printed overlaps)
+
+Re-grepped in spreads/:
+- Ch. 9 s3 and Ch. 13 s2: Altar of the Twelve Gods "c. 522 BCE"; "it now lies under a railway". Use the same date; do not repeat the railway.
+- Ch. 13 s2: fountain house "in its Agora in the late 500s BCE"; Olynthus "from 432 BCE"; horos I 7039 "I am the boundary", "Around 500 BCE"; "In Classical Athens the Agora held markets, religious processions, athletic contest[s]". Consistent; refer, do not repeat. Our "about 430" for Olynthus is consistent with "from 432".
+- Ch. 12 s1: Hephaisteion "13 columns along each side", "mid-400s BCE (scholars disagree)"; Hestia; herms at doorways; courtyard altar; Old Oligarch "twice as numerous" festivals; sacrifices and meat. Do not repeat the column count.
+- Ch. 11: Charon's two obols (*Frogs* 140); Anthesteria; Sabouroff and Met lekythoi (Met 247920, 251043). Avoid those lekythoi.
+- Ch. 7 s2: Xenophon *Symposium* 3.5 (Homer by heart). Refer only.
+- Ch. 15: Pylos shield from a cistern by the Agora.
+- Ch. 14: owls (AIC 1923.1130 used; Cleveland 1916.992 is a different coin and not yet used).
+- Ch. 17: strigil (Met 14.105.2); Solon's 500-dr reward.
+- Spelling: "Douris" as printed.
+- Owners: Ch. 26 jury and Assembly pay (2 → 3 obols by 422; Assembly pay 390s); Ch. 28 theoric grant; Ch. 27 Panathenaia/frieze; Ch. 25 Aspasia; Ch. 30 women and slavery (its S1 Mythbuster is "women locked indoors"); Ch. 16 Spartan education.
+
+### Verified coordinates (Pleiades JSON `reprPoint`, re-opened; rounded to 2 decimals)
+
+| Place | Pleiades | Lat | Lon | Status |
+|---|---|---|---|---|
+| Athenae | 579885 | 37.97 | 23.72 | OK |
+| Olynthos | 491678 | 40.30 | 23.35 | OK |
+| Aiakeion (Athens) | 770861329 | 37.97 | 23.72 | OK (added) |
+
+### Safe for the cutaway: one Athenian house, about 430–400 BCE (House C, Industrial District)
+
+| Element | Status | Source |
+|---|---|---|
+| About ten ground-floor rooms, irregular plan (redraw from Fig. 41, 5th-century phase) | ATTESTED | Agora XIV pp. 176–177, Fig. 41 |
+| Small open court on the south side; main room opens onto it from the north | ATTESTED | p. 176 |
+| Entry from the street by a passage to the court | ATTESTED | p. 176 |
+| Street room with its own door, well and cistern: a rented shop | ATTESTED plan; use "presumably" | p. 176 |
+| Small room with a drain: bathroom | ATTESTED drain; use "probably" | pp. 176–177 |
+| Room with loomweights: women's workroom with an upright loom | ATTESTED finds; RECONSTRUCTED use | p. 177 |
+| Upper storey over part of the house; wooden stair | RECONSTRUCTED ("probable"; no stairs found; socles about 0.45 m) | p. 177, n. 35 |
+| Mud-brick walls on a low stone socle | ATTESTED | p. 179 |
+| Floors of hard earth topped with rolled clay | ATTESTED | p. 179 |
+| Tiled roof sloping inward to the court | RECONSTRUCTED ("probably"; few tiles) | p. 179 |
+| Plastered walls, red with a white dado | RECONSTRUCTED by analogy with Olynthus | p. 182 n. 55; Robinson AJA 36 |
+| Well in the court; water also fetched from a fountain house | ATTESTED type | pp. 174, 176, 197–198 |
+| Open hearth or portable brazier | ATTESTED type | pp. 77, 177 |
+| Herm at the door; small altar of Zeus Herkeios in the court | ATTESTED in Athens generally; positions RECONSTRUCTED | Ch. 12; Ath. Pol. 55.3 |
+| Neighbouring workshop (House D): shed on one wooden column, hearth, metal scraps | ATTESTED (earlier phase) | p. 177 |
+| Size: comparable to good Olynthus houses (about 17 m square), marked "approx." | ATTESTED comparison | p. 180 |
+
+**Must NOT draw:** chimneys or flues; marble walls or floors; glass windows; an Olynthian pastas or colonnaded court (House C "has no colonnade", p. 180); a regular square plan; a walled, labeled "women's quarters"; mosaics; running water; latrines (public latrines not till Roman imperial times, p. 197); an andron with couches (not attested for House C).
+
+**Inset (Olynthus, for comparison):** block 86.6 × 35.5 m; ten house plots "each about 17 m square", five on each long side, sharing side walls; streets "slightly less than 5 m", Avenue B 5.85 m; **no alley**. Label: "Olynthus, northern Greece: a planned town laid out from about 430 BCE, destroyed 348" (Robinson, AJA 36, 1932, pp. 119–120).
+
+### Safe for the plan: the Agora about 400 BCE
+
+Positions measured from Agora XIV Plate 5 (J. Travlos, 1970; CC BY-NC-ND: redraw, do not trace). Origin at the plate's scale-bar zero; x east, y north, metres; about ±5 m.
+
+| Building | Position (x, y) / extent | Date | Dimensions | Label |
+|---|---|---|---|---|
+| Royal Stoa | centre (0, 258); long axis N–S | mid/3rd quarter 6th c.; wings c. 400 (dashed) | 7.57 × 17.72 m (core) | ATTESTED (XIV pp. 83–84) |
+| Stoa of Zeus | x −23 to 0, y 200–243 | designed c. 430, finished after 421 | 46.55 × 18 m | ATTESTED |
+| Stoa Poikile | just NE of the Royal Stoa, north of the Panathenaic Way (replace Travlos' dashed x 43–78, y 262–281) | 470–460 | depth 11.51 m; length unknown (restored 42–50 m) | ATTESTED (Shear 1984); outline partly RECONSTRUCTED |
+| Stoa of the Herms | dashed, x 20–41, y 274–285 | 5th c. (texts) | — | position RECONSTRUCTED |
+| Altar of the Twelve Gods | (40, 232) | c. 522 (Ch. 9/13) | — | ATTESTED |
+| Hephaisteion | x −95 to −62, y 186–202, on the hill | mid-400s (Ch. 12) | — | ATTESTED |
+| Old Bouleuterion | x −35 to −11, y 137–161 | early 5th c. | 23.30 × 23.80 m | ATTESTED |
+| New Bouleuterion | x −52 to −36, y 145–165 | toward end of 5th c. | ca. 22.50 × 17.50 m | ATTESTED |
+| Tholos | centre (−34, 115); outer diameter about 18 m | 470–460 | inner radius 8.45 m | ATTESTED |
+| Strategeion? | (−60, 82) | — | — | IDENTIFICATION UNCERTAIN |
+| Boundary stone | (−8, 103) | c. 500 | — | ATTESTED (Ch. 13) |
+| House of Simon / Industrial District | just SW of the boundary stone, outside the square | later 5th c. | court 5.40 × 5.30 m | ATTESTED |
+| Eponymous Heroes? | (−4, 78) (5th-century position uncertain) | — | — | UNCERTAIN; not the later monument |
+| SW enclosure ("Heliaia? or Aiakeion?") | x −4 to 27, y 33–64 | early 5th c. | ca. 26.50 × 31 m inside | ATTESTED structure; name DISPUTED |
+| South Stoa I | x 38–119; y 47 at W end to 23 at E end; about 15 m deep | late 5th c. | >80 × <15 m; rooms 4.86 m square | ATTESTED |
+| SE Fountain House | centre (129, 19) | late 6th c. | 6.80 × 18.20 m | ATTESTED; "Enneakrounos?" |
+| Mint | x 138–162, y 6–34 (text: 27.30 × 37.80 m) | built c. 400? | 27.30 × 37.80 m | ATTESTED; date c. 400 (Camp & Kroll 2001) |
+| Courtroom (NE) | x 115–161, y 181–215 | per Plate 5 | — | show only as "law court?" |
+| Panathenaic Way | from about (20, 240) to about (175, 30) | archaic | unpaved | ATTESTED |
+| Great Drain | along the west side | 5th c. | — | ATTESTED |
+| Shops and houses | east of x ≈ 160 and around the edges | 5th–4th c. | — | RECONSTRUCTED positions |
+| Plane trees | in the square | Cimon | — | text only (Plut. *Cim.* 13.8) |
+
+**Must NOT show:** Stoa of Attalos; Middle Stoa; South Stoa II; East Building; Hellenistic Metroon façade (show the Old Bouleuterion); Odeion of Agrippa; Temple of Ares; the later (4th-century) Eponymous Heroes monument; paving; the Mint as a silver mint; "Heliaia" without a question mark; "Enneakrounos" as certain.
+
+### Price chart (verified): drachmas and days of a skilled builder's pay (1 dr a day, Erechtheion, 408/7)
+
+| Item | Price | Days at 1 dr | Date | Evidence | Source |
+|---|---|---|---|---|---|
+| Juror's pay for a day | 3 ob | ½ | from 422 at latest | Athens 450–400 | Agora XXVIII |
+| Theater grant | 2 ob | ⅓ | late 5th c. | Athens 450–400 | Ath. Pol. 28.3 (Kenyon p. 53) |
+| Wheat, one medimnos (about 52 litres) | 6–6½ dr | 6–6½ | 414 | Athens 450–400 | Pritchett pp. 196–198 |
+| One man's wheat for a year (maximum) | about 45 dr | about 45 | 414 prices | computed by Pritchett | Pritchett p. 198 |
+| Woollen garment (hedged) | 20 dr | 20 | 420s | literary (Eupolis) | Pritchett p. 204 |
+| Himation | 20 dr | 20 | 388 | Athens later (comedy) | *Wealth* 982–983 |
+| Shoes, a pair | 8 dr | 8 | 388 | Athens later (comedy) | *Wealth* 983 |
+| Shoes for public slaves, a pair | 6 dr | 6 | 320s | Athens later | IG II² 1672 via Pritchett |
+| Worker's tunic (exomis), public slaves | about 7⅓ dr | about 7 | 327/6 | Athens later | IG II² 1673 via Pritchett |
+| Enslaved person, average of 25 | about 174 dr | about 174 | 414 | Athens 450–400 | Pritchett pp. 276–277; AIO 421 |
+| Small house sold by the state (cheapest) | 105 dr | 105 | 414 | Athens 450–400 | Pritchett p. 275 |
+| Houses sold by the state, median of 7 | 410 dr | 410 | 414 and 300s | mixed | Pritchett p. 275 |
+
+Notes: two tints (5th century; 4th century). Do not apply the 1-dr wage to 4th-century bars without a note. No modern money equivalents. Neutral label for the slave bar.
+
+### Safe-to-print summary (final wording; BCE; American spelling)
+
+**Spread 1: morning at home**
+1. Most of what we know about ordinary Athenian houses comes from the excavated districts around the Agora, chiefly from the 400s and 300s BCE. [Athens 450–400 / later]
+2. Houses had walls of sun-dried mud brick on a low stone base, and floors of hard earth topped with rolled clay. [Athens 450–400]
+3. Roofs were tiled and probably sloped inward toward the courtyard. [Athens 450–400]
+4. The excavators concluded that there was no such thing as a typical Athenian house: plans followed the shape of each plot. [Athens 450–400]
+5. One house southwest of the Agora (House C) had about ten ground-floor rooms around a small courtyard on the south, entered from the street by a passage. [Athens 450–400]
+6. Its street room had its own door, well and cistern, and was presumably rented out as a shop. [Athens 450–400]
+7. A small room with a drain was probably a bathroom; loomweights in another room suggest it was where the women wove. [Athens 450–400]
+8. No stairs were found, but the walls could have carried an upper floor, which the excavators think probable. [Athens 450–400]
+9. Next door, a house doubled as a bronze workshop: someone there scratched a curse on a lead tablet against three bronze founders by name. [Athens 450–400]
+10. Marble carvers, and later figurine makers, worked in the same streets. [Athens 450–400 / later]
+11. A small house at the edge of the Agora, with a courtyard about 5.4 meters square, held hobnails, bone boot eyelets and a cup inscribed "Simon's": probably the shop of Simon the shoemaker, whom later writers describe as a friend of Socrates. [Athens 450–400]
+12. Wells were dug in courtyards, on average about 10 meters deep; from the 300s, rainwater cisterns became more common. [Athens 450–400 / later]
+13. Drainage was primitive: early houses had cesspits; public latrines did not exist in Athens until Roman times. [Athens 450–400]
+14. Even rich households had few possessions: the property lists of 414 BCE show chairs, chests, couches, beds, tables and lampstands, and even doors were counted as furniture. [Athens 450–400]
+15. Olynthus in northern Greece, a planned town laid out from about 430 BCE and destroyed in 348, had blocks of ten houses, each plot about 17 meters square. [elsewhere (Olynthus)]
+16. Olynthus houses had a courtyard, often two storeys, and sometimes a terracotta hip-bath; walls were plastered and often painted red above a white band. [elsewhere (Olynthus)]
+17. Cooking was done on an open hearth or a portable brazier. No chimneys have been found. [Athens 450–400]
+18. Modern estimates suggest grain (barley meal and wheat bread) gave most of the food energy, perhaps 70–75 percent. [Athens 450–400; modern estimate]
+19. A standard daily ration was one choinix of wheat, about 0.84 kilograms, especially for soldiers. [literary / modern]
+20. Spartans cut off on Sphacteria in 425 BCE were allowed "two quarts of barley meal, one pint of wine, and a piece of meat for each man". [elsewhere (Sparta, 425)]
+21. Plato's simple diet is barley meal and wheat loaves, with relish of salt, olives, cheese, onions and greens, and figs, chickpeas and beans for dessert; a listener objects that this is food for "a city of pigs". [literary]
+22. Fish was the luxury food: comic poets mocked politicians who spent heavily on it. [literary]
+23. Meat came mostly from sacrifices at festivals. [Athens 450–400; see Chapter 12]
+24. In 414 BCE wheat sold for about 6 drachmas a medimnos (about 52 liters), about six days' pay for a skilled worker. [Athens 450–400]
+25. Feeding one man on wheat for a year cost at most about 45 drachmas. [Athens 450–400; Pritchett's estimate]
+26. Wine was always mixed with water: Hesiod advised three parts water to one of wine, Anacreon two to one. [literary]
+27. Spartans who wanted wine strong asked for it "Scythian style", unmixed. [elsewhere (Sparta), literary]
+28. Men wore a short tunic and a himation, a woollen cloak seven or eight feet long; workers and craftsmen wore the exomis, a short tunic. [Athens 450–400]
+29. Thucydides says the older rich Athenians had only lately given up linen tunics and gold grasshopper brooches in their hair. [Athens earlier]
+30. A pair of shoes cost about 8 drachmas and a himation about 20 drachmas in 388 BCE. [Athens later]
+31. In the 320s the city paid about 7 drachmas for each work tunic and 6 drachmas a pair for shoes for its public slaves. [Athens later]
+32. Women spun and wove at home; a clay knee guard, the onos, was used for preparing wool. [Athens earlier / 450–400]
+33. Water was carried from fountain houses in jars; the Agora's southeast fountain house, built in the late 500s, is the strongest candidate for the famous Enneakrounos ("Nine Spouts"). [Athens earlier]
+34. A clay oil lamp gave about as much light as a candle and burned for about four hours. [Athens earlier]
+
+**Spread 2: out in the city**
+35. School was private and paid for: Plato's Protagoras says the children of the rich "begin to go to school soonest and leave off latest". [literary]
+36. Boys learned letters with a writing master, music with a lyre teacher, and exercise with a trainer. [literary]
+37. In Aristophanes, boys of the "good old days" walked to the music teacher together "though the snow peppered down". [literary, Athens 423]
+38. A cup painted by Douris about 485 BCE shows a writing lesson, a music lesson and a reading from a roll. [Athens earlier]
+39. Some women could read: a pyxis of about 430–420 BCE shows a seated woman holding a book roll. [Athens 450–400]
+40. Cimon planted plane trees in the Agora and turned the Academy into a well-watered grove with running tracks and shady walks. [Athens earlier]
+41. Six obols made a drachma; a silver drachma weighed about 4.36 grams. [Athens 450–400]
+42. On the Erechtheion in 408/7 BCE skilled workers earned a drachma a day; citizens, foreigners and enslaved workers were paid the same rate, but enslaved workers' pay went to their owners. [Athens 450–400]
+43. Jurors were paid two obols a day at first, and three by 422 BCE. [Athens 450–400; see Chapter 26]
+44. In 414 BCE the city sold the property of men convicted of sacrilege. The lists included 44 enslaved people: an enslaved goldsmith from Caria fetched 360 drachmas; a Carian boy, 72. [Athens 450–400]
+45. Their average price was about 174 drachmas, more than half a year's wages for a skilled worker. Most came from Thrace and Caria. [Athens 450–400]
+46. One small house sold by the state that year fetched just 105 drachmas. [Athens 450–400]
+47. The lists contained almost no fine pottery and no weapons. [Athens 450–400]
+48. The Royal Stoa was a small colonnaded hall about 18 meters long, built in the 500s BCE and repaired after the Persian sack of 480. [Athens earlier]
+49. The Painted Stoa, built about 470–460 BCE, was found in 1981 at the northwest edge of the Agora. [Athens earlier]
+50. The Tholos (built 470–460) was a round building where the councillors on duty had their office and dined. The New Council House, built near the end of the 400s, was "only just big enough" for 500 councillors. [Athens 450–400]
+51. South Stoa I, built late in the 400s, had rooms about 4.9 meters square for officials, arranged for seven diners reclining on couches. [Athens 450–400]
+52. By the 300s market officials checked weights, measures and grain prices; official measures were stamped "public". [Athens later]
+53. A speech of about 400 BCE says each Athenian had a favorite place to gather, "a perfumer's shop, a barber's, a cobbler's", most of them near the Agora (Lysias 24.20). [Athens around 400]
+
+**Spread 3: evening**
+54. A dinner party (symposium) was held in the men's room, with guests reclining on couches along the walls. [Athens 450–400 / Olynthus]
+55. In Plato's *Symposium* the guests agree that drinking will be "voluntary" and send the flute-girl away to entertain herself or "the women who are within". [literary]
+56. Guests might sing to the lyre or, holding a sprig of myrtle, recite lines from Aeschylus. [literary, Athens 423]
+57. Kottabos, a game from Sicily, meant flicking the last drops of wine from a cup at a target. [literary]
+58. Some hosts hired women musicians and dancers, many of them enslaved; by the 300s the city set a maximum fee of two drachmas for a flute-girl. [Athens later]
+59. Pericles boasted that Athens held "games and sacrifices all the year round". [Athens 450–400]
+60. Small jugs called choes, painted with children playing, are thought to have been given to young children at the spring festival of the Anthesteria. [Athens 450–400]
+61. Every household honored the gods at home: men applying for office were asked where their family shrines of Apollo and of Zeus "of the household" were. [Athens later]
+62. A few days after birth, a baby was carried around the hearth and named; families decided whether to raise it, and some babies were abandoned. [literary]
+63. Toys included carts, dolls, jointed clay figures and knucklebones; in Aristophanes a father remembers his son making "small baby-houses, boats, go-carts of leather". [Athens 450–400; literary]
+64. Solon's laws regulated women's public appearances, mourning and festivals: out of doors they were not to wear more than three garments, and they could travel at night only in a wagon with a lamp to light their way. Mourners were forbidden to tear their flesh. [Athens earlier, reported c. 100 CE]
+65. The war dead were buried together in the Kerameikos, with one cypress coffin for each tribe and an empty bier for the missing. [Athens 450–400]
+
+### Do not print
+
+- "Spartans called a neat drink 'a Cleomenes'".
+- "'Tis a city of pigs, Socrates" as a quotation.
+- Alcaeus' "one and two" as a mixing ratio.
+- The 410-dr house median as a 414 price.
+- Pritchett's 10 dr 3 ob (or 18 dr 3 ob) himation price; the 314 dr 3 ob total.
+- Foxhall & Forbes calorie figures (2,583 cal etc.).
+- How maza was made.
+- Forks (either way).
+- "Symposiarch", "skolia".
+- Lyceum and Kynosarges in 400 BCE.
+- "Women were locked in" using Xenophon's bolted door (Chapter 30's topic, and the source says otherwise).
+- "Every Athenian house had a pastas or colonnade"; chimneys; latrines.
+- The Mint as the place where owls were struck.
+- Simon's shop as certain.
+- "Heliaia" or "Enneakrounos" without a qualifier.
+- AIC's "choes means libations"; Met "women playing games" pyxis caption.
+- House of the Comedian or House of the Greek Mosaic as typical Athenian houses of 400.
+- Pritchett's or ASCSA's English at length (CC BY-NC-ND): short credited quotations only.
+
+### Image list (status: (a) museum record opened; (b) Commons page only; (c) not opened)
+
+| # | Item | Status | Licence | Caption facts (verified) |
+|---|---|---|---|---|
+| 1 | Met 06.1021.202 chous | (a) objectID 247365 | CC0 | Attic, about 420 BCE; H 9.2 cm; small boy pushing a toy cart |
+| 2 | Met 41.162.182 chous | (a) 254353 | CC0 | Attic, 440–420 BCE; H 12.1 cm; boy with cart |
+| 3 | Met 06.1021.201 chous | (a) 247364 | CC0 | Attic, about 420 BCE; H 6.7 cm; crawling baby |
+| 4 | Met 21.88.80 chous | (a) 251104 | CC0 | Attic, about 400 BCE; H 10.2 cm; boy in a goat cart |
+| 5 | Met 2021.40.21 chous | (a) 330006 | CC0 | Attic, late 400s BCE; H 6 cm |
+| 6 | Met 10.210.13 onos | (a) | CC0 | Attic, about 510–500 BCE; Golonos Group; knee guard for preparing wool; women working wool |
+| 7 | Met 07.286.45 lekythos | (a) 247925 | CC0 | white-ground, about 420–400; Group R; H 38.1 cm; tomb scene |
+| 8 | Met 1989.281.72 lekythos | (a) 255949 | CC0 | about 440; Achilles Painter; H 37.4 cm |
+| 9 | Met 96.18.143 kylix | (a) 246647 | CC0 | 480–470; Pistoxenos Painter; youth with lyre |
+| 10 | Met 17.230.10 kylix | (a) 250548 | CC0 | about 460; Painter of Munich 2660; caption "boy holding a case or tablets" |
+| 11 | Met 06.1021.119 pyxis | (a) 247285 | CC0 | about 425–400; caption "women at home" (FIXED: not "playing games") |
+| 12 | Met 06.1021.77 hydria | (a) | CC0 | about 510–500; Class of Hamburg 1917.477; H 37.5 cm; women at a fountain house |
+| 13 | Met 20.205 "doll" | (a) 250958 | CC0 | Attic, late 400s–early 300s; H 15.8 cm; image is an old black-and-white photo (weak) |
+| 14 | Met 47.129 lamp | (a) 254594 | CC0 | Attic, 400s BCE; 11 cm |
+| 15 | Met 27.25 spindle whorl | (a) | CC0 | 500s–400s BCE |
+| 16 | Met 40.11.22 astragal vase | (a) 253610 | CC0 | about 460; Painter of London D 12; L 17.4 cm |
+| 17 | Met 21.88.31 sandal-foot vase | (a) | CC0 | first half of 400s BCE; L 20.8 cm |
+| 18 | Met 41.162.60 column-krater | (a) | CC0 | about 475–465; Leningrad Painter; H 39.5 cm; draped revelers |
+| 19 | Cleveland 1916.992 tetradrachm | (a) | CC0 | Athens, 449–407 BCE; diam. 2.3 cm; Athena / owl (not used in Ch. 14) |
+| 20 | Cleveland 1928.859 lekythos | (a) | CC0 | "Youths at Tomb", about 420–400; H 49.5 cm |
+| 21 | AIC 1907.13, .14, .15 choes | (a) | PD (CC0) | 440–420; 430–410; 400–380; "thought" to be gifts at the Anthesteria |
+| 22 | AIC 1892.126a-b pyxis | (a) | PD | 430–420; nine women, one seated with a book roll |
+| 23 | AIC 1907.20 lekythos | (a) | PD | 445–440; H 30.8 cm; grave visit |
+| 24 | Douris cup, Commons (Marcus Cyron) | (b); museum record SMB 9103 (a) | CC BY-SA 3.0 | weak photo (glare, visitors): prefer #25 |
+| 25 | Douris cup, Commons (Gary Todd) | (b); SMB record (a) | CC0 | Berlin F 2285; signed by Douris; 500–476 BCE (about 485); found at Cerveteri; lesson scenes combined; museum's own photo CC BY-NC-SA (do not use) |
+| 26 | Tholos site, Commons (C messier) | (b) | CC BY-SA 4.0 | Greek state site: permission flag |
+| 27 | Stoa Poikile W end (1991), Commons (Mark Landon) | (b) | CC BY 4.0 | found 1981 |
+| 28 | Horos I 5510 in situ (1991), Commons (Landon) | (b) | CC BY 4.0 | about 500 BCE; differs from Ch. 13's I 7039 |
+| 29 | Hephaisteion, Commons (Jebulon) | (b) | CC0 | Ch. 12 already has one: avoid duplicating |
+| 30 | Kerameikos street of tombs, Commons (Jebulon) | (b) | CC0 | Greek state site: permission flag |
+| 31 | Olynthos 048, Commons | (b) | CC BY-SA 2.5 | Greek state site: permission flag |
+| 32 (added) | Cleveland 1986.185 bronze vessel ornament: reclining lyre-player | (a) | CC0 | probably 400–375 BCE; clothed banqueter (symposium) |
+| 33 (added) | Cleveland 1989.38 banqueter ornament | (a) | CC0 | reclining banqueter |
+| 34 (added) | Met 44.11.8 figurine with articulated limbs | (a) 254514 | CC0 | Corinthian, 400s BCE; H 12 cm; clothed; "perhaps a toy" |
+
+Already used (avoid): Met 14.105.2 (Ch. 17); Met 247920 and 251043 lekythoi (Ch. 11); AIC 1923.1130 (Ch. 14). Not proposed: Met 17.194.565 glass astragals (300s–100s BCE, too late). No image was added to the registry. **Totals: 27 entries with a museum record opened (a); 7 Commons-only (b); 0 failed.** Contact sheet viewed: nothing explicit; child nudity only on choes, museum-standard.

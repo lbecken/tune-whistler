@@ -5346,6 +5346,21 @@
       6000
     ]
   },
+  "c27s2-bonfils-colonnade": {
+    "file": "assets/img/c27s2-bonfils-colonnade.jpg",
+    "title": "Félix Bonfils, Details of the Colonnade of the Parthenon, Athens, ca. 1870s, albumen print (Met 1981.1128.2)",
+    "author": "Félix Bonfils",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/262990",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/ph/original/DP113905.jpg",
+    "width": 2600,
+    "height": 2136,
+    "note": "",
+    "ref": "262990",
+    "credit": "The Metropolitan Museum of Art, Gift of Douglas Dillon, 1981 (1981.1128.2)"
+  },
   "c30s1-loom": {
     "file": "assets/img/c30s1-loom.jpg",
     "title": "Women weaving at an upright loom, lekythos attributed to the Amasis Painter, c. 550–530 BCE (Met 31.11.10)",

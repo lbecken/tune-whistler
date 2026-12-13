@@ -859,3 +859,262 @@ Recommended:
 - Wikimedia Commons file pages and the Metropolitan Museum Open Access API (v1.1 search, v1 objects), as listed in section 7.
 
 **Not opened (cited by others):** IG II² 2318; Aelian; LSJ; Pickard-Cambridge, *Dramatic Festivals*; Csapo & Slater; Goldhill and Henderson; Bremer 1969; Gerkan & Müller-Wiener 1961; Met web pages; APGRD.
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 12–13 Dec 2026. Every claim above is tagged and has a "Verifier" note saying what I opened. Tally: **44 [OK], 10 [FIXED], 24 [HEDGE], 0 [CUT]** of 78 numbered claims (plus section notes for tables, quotations, images, Mythbusters). Sources opened by me this session: archive.org scans (djvu text, with page images where the OCR was doubtful) of Butcher 1907/1923, Smyth Loeb I 1922 and II 1926, Jebb *Antigone* 1891, *OT* 1893/1914, *Philoctetes* (Part IV), *Ajax* (Part VII), Coleridge 1891 I–II, Rogers Loeb I 1924, Loeb III 1924, *Birds* 1906, *Peace* 1913, *Frogs* 2nd ed. 1919, Perrin Loeb I–III (scans of the printed Loebs, not LacusCurtius), Frazer 1898 I, Morgan 1914, Jowett 1892 I, II, V, Kenyon 1891, Haigh 1907; Suda On Line (Greek checked) θ 282, σ 815, αι 357, ε 3695, α 3932; Diodorus 13.103 and Gellius 5.7 (LacusCurtius); Aelian *VH* 2.8 (Stanley 1665, penelope.uchicago.edu); LSJ and Middle Liddell (Logeion API); Papastamati-von Moock 2020 (PDF); BMCR 1999.01.14 and 2011.12.19; Stinton 1975 (Cambridge Core first page); PubMed 17471718; TU/e *Cursor* 2017; Diazoma; Ancient Theatre Archive; Pleiades JSON; Met Open Access API v1/v1.1 and Met image files (viewed); Wikimedia Commons API (licences) and image files (viewed). Blocked: Perseus (403), PHI inscriptions (Cloudflare), Met web pages (bot check), UNESCO (403), Ministry *Odysseus* (503), APGRD (bot block).
+
+### 1. Corrections (before → after → source)
+
+1. Q18 / 1.15, Plutarch *Solon* 29.5: "if we give play of this sort much praise and honour" → "if we give play of this sort **so** much praise and honour" (Perrin Loeb I 1914 p. 489, printed scan; LacusCurtius was not the printed edition).
+2. 2.7 Sophocles' victories: "24 (Suda)" kept but the competing ancient figure added: Suda σ 815 Greek κδ´ = 24 (SOL English \"twenty-three\" is a slip); Diodorus 13.103.4: 18. Print "24, says an ancient dictionary (another writer says 18)".
+3. 2.2 Aeschylus: "Suda figures not found" → Suda αι 357 opened: 90 tragedies; "he won 28 times, though some say 13". Smyth's 13 stays as the main figure, with the Suda's 28 noted.
+4. 1.30 / Popular error 10, god-endings: "over half of Euripides' surviving tragedies (9 listed)" → counted from Coleridge's text: 9 of the 17 undisputed tragedies (10 of 18 with *Rhesus*, which ends with a Muse); Sophocles' *Philoctetes* ends with Heracles (Jebb's stage direction).
+5. 1.20 Pronomos Vase: "off display since 1980" → the 2023 ArchaiOptix photo shows it in a display case; print nothing about display status.
+6. 3.3 Epidauros wedges: "12 (or 13) lower, 22 upper" → 12 lower wedges (13 stairways), 22 upper wedges (23 stairways) (Diazoma; Lenas via Ancient Theatre Archive). Sear's "13 cunei" counts stairways or is an error.
+7. 3.5 Orchestra: "about 20 m; 24.65 m in Sear (unresolved)" → the stone-ringed dancing circle is about 20 m (Bieber: 67 ft); 24.65 m is a wider measurement; draw "about 20 m".
+8. 3.10 Acoustics 2017: "a whisper or tearing paper audible only about halfway up" → TU/e: tearing paper or a falling coin heard only to about halfway up; a whisper could be made out only from the front row; normal voice unintelligible at the top; very loud projected speech intelligible to the top row; measured in today's empty ruins.
+9. 2.19 Q11 page: "c. p. 89 (unconfirmed)" → p. 89 (Coleridge II; p. 88 ends *Electra*, p. 90 carries lines 26–117).
+10. 2.4 *Oresteia* first prize: UNVERIFIED → confirmed (Haigh 1907 pp. 12–13, from the Argument to *Agamemnon*). 2.17 *Trojan Women* second: UNVERIFIED → confirmed (Aelian *VH* 2.8; Haigh p. 13).
+11. 2.13 *Bacchae*: posthumous winner "UNVERIFIED by name" → HEDGE: produced after 406 by Euripides' son (scholion on *Frogs* 67, via Haigh p. 13) or nephew (Suda); the Suda's one posthumous victory is usually taken to be this production.
+12. 1.17, 3.19 Greek glosses: "LSJ not opened" → LSJ opened; glosses in 3.19 note.
+13. 2.5 / Q6: "c. 176–178, verify" → *Agamemnon* 176–178 (Greek numbering on Smyth p. 18).
+14. Q16: *Acharnians* "409–410" → 409.
+15. 2.6: Pausanias "1.21.2" for Aeschylus' dream → Frazer prints it as §3 of 1.21 (modern texts 1.21.2): cite "Pausanias 1.21".
+16. Spelling: "Epidaurus: not yet printed" → **"Epidauros" is already printed twice in p2-c12-s1** (and Ch. 32's dossier keeps it): use *Epidauros* throughout this chapter.
+17. 1.18 "1,000 dithyramb singers: do not print" → confirmed as 4th-century evidence: Ath. Pol. 56.3 (one men's and one boys' chorus per tribe at the Dionysia) × 50 (Haigh): 10 × 2 × 50 = 1,000.
+18. 1.12 two-obol price: UNVERIFIED → Haigh 1907, citing Demosthenes *On the Crown* 28 ("the two-obol seats"): 4th-century evidence; the grant's originator per Ath. Pol. 28.3 is Cleophon (Ch. 29 dossier); the Theoric Fund is mid-4th century (Roselli 2009).
+19. Popular errors: Mythbuster for Spread 1 changed from "women were banned" (a live scholarly debate) to the stone-seats/17,000 error; "megaphone masks" removed as a Mythbuster (the claim is ancient: Gavius Bassus in Gellius 5.7).
+20. 2.27 *Cyclops* "goat-skin dress": spoken by the satyr chorus, not Silenus.
+
+### 2. Cuts
+
+- "Ivy crowns for poets; tripods for dithyramb choregoi" (1.8): not checked in a primary source.
+- "Megaphone masks" as a myth (Popular error 2): not a modern error; an ancient Roman grammarian's opinion. A writer may say: "A Roman scholar thought the mask's mouth made the voice clearer and louder; no real stage mask survives to test it."
+- "Women were banned" as a Mythbuster (Popular error 3): moved to a Big Question.
+- Director's name for the 1938 *Electra* (3.8): not in the source I opened.
+- Lycurgus' official copies of the tragedians (3.14): Ministry leaflet only; keep out of the safe list.
+- Odysseus' portrayal in *Ajax*/*Philoctetes* (2.28): not checked.
+- Aristotle's "phallic songs" (1.14): true, but do not quote.
+- Image #4 ("Pronomos vase aulos.jpg"), #20 group photo, #22 Gnathian krater: fail (see image list).
+
+### 3. Residual risks the writers must hedge
+
+- **Pericles as choregos, 472**: the inscription (IG II² 2318, the "Fasti") was not seen by me; it is reported by BMCR 1999.01.14 (Balot on Podlecki: "Pericles' choregia of Aeschylus' Persians (IG II² 2318)") and APGRD. Safe: "An inscribed list of winners names the young Pericles as the choregos who paid for Aeschylus' winning plays in 472, the year of the *Persians*." Do not quote the inscription.
+- **Audience size**: all figures are modern estimates; always "perhaps".
+- **Orchestra shape in 5th-century Athens**: debated (circle vs rectangle/trapezoid).
+- **Women in the audience**: debated; use the Big Question wording below.
+- **Pollux's 28 masks**: later (Alexandrian) system, not 5th-century practice.
+- **Thespis, 534 BCE, the goat prize**: tradition only.
+- **Polykleitos the Younger**: Pausanias says "Polyclitus"; the identification with the Younger is modern.
+- **Five-vote judging**: inferred.
+- **Coin/whisper tests**: one team, conference paper, today's ruin; criticized by the Hellenic Institute of Acoustics (press reports). The 2007 filter result is a computer model.
+- **Kenyon edition**: PLAN.md asks for Kenyon's printed 1895 2nd edition elsewhere; Q19 was checked in the 1891 printing: credit "tr. F. G. Kenyon, 1891" or re-check against 1895.
+- **Smyth's "thirteen"** and the Suda's **28**; **Sophocles 24 vs 18**: always attribute.
+- **Theater of Dionysus "Lycurgan" date**: begun about 350–330s BCE (Ministry; Papastamati: "third quarter of the 4th century"): print "the 300s BCE".
+
+### 4. Verified coordinates (Pleiades JSON `reprPoint`, opened 13 Dec 2026; 2 decimals)
+
+| Place | Pleiades ID | Lat, Lon | Note |
+|---|---|---|---|
+| Theater of Dionysus Eleuthereus, Athens | 649966335 | 37.97, 23.73 | ✓ |
+| Theater at the Sanctuary of Asklepios, Epidauros | 671846980 | 37.60, 23.08 | ✓ |
+| Sanctuary of Asklepios at Epidauros | 570127 | 37.60, 23.07 | ✓ (Ch. 32 owns) |
+| Ikarion (Thespis' deme, tradition) | 579958 | 38.11, 23.89 | ✓ |
+| Theater of Ikarion | 177668735 | 38.10, 23.90 | ✓ |
+| Theater at Thorikos | 375191030 | 37.74, 24.05 | ✓ (Ch. 30 printed the washery beside it) |
+| Rubi (Ruvo di Puglia), Pronomos Vase find-spot | 442751 | 41.12, 16.48 | ✓ |
+| Gela (Aeschylus' death) | 462214 | 37.06, 14.26 | added |
+
+### 5. Safe for the diagram: the theater at Epidauros (centrepiece) and the Athens inset
+
+House form: **Epidauros** (printed in Ch. 12). Draw the theater as it is (late 4th c. lower tier + mid-2nd c. upper tier, different tints).
+
+| # | Element | Greek term (gloss) | Dimension / count | Source | Status |
+|---|---|---|---|---|---|
+| 1 | Seating bowl | *theatron* ("place for seeing", LSJ) | about 119–120 m across | Sear via Ancient Theatre Archive; KCL | attested (ruin) |
+| 2 | Lower tier | *kerkides* (wedges) | 34 rows; 12 wedges between 13 stairways | Diazoma; Lenas via ATA | attested, late 4th c. BCE |
+| 3 | Walkway between tiers | *diazoma* | — | Diazoma | attested |
+| 4 | Upper tier (other tint) | — | 21 rows; 22 wedges, 23 stairways | Diazoma; Lenas via ATA | attested, mid-2nd c. BCE |
+| 5 | Seats of honour | *proedria* | three rows of finer seats: one at the bottom, two halfway up (one on each side) | Haigh 1907 | attested |
+| 6 | Dancing floor | *orchestra* ("space on which the chorus danced", LSJ) | full circle, about 20 m across, ringed by a stone kerb 15 in. (about 38 cm) wide | Bieber (67 ft) via ATA; Haigh p. 106 | attested; "a rare full circle" |
+| 7 | Central stone | label "stone base, perhaps for an altar" (*thymele* only with "?") | 28 in. (about 71 cm), with a central hole | Haigh 1907 | stone attested; use reconstructed |
+| 8 | Side entrances with gateways | *parodoi* | — | Haigh (fig. "Gates in the theatre at Epidaurus") | attested; gateways partly restored |
+| 9 | Stage building | *skene* ("tent, booth", LSJ) | footprint about 27 × 7 m | Sear via ATA | foundations attested; elevation reconstructed |
+| 10 | Raised stage front | *proskenion* | about 27 × 3 m | Sear via ATA | Hellenistic; height reconstructed (do not dimension) |
+| 11 | Capacity callout | — | about 13,000–14,000 | Diazoma | attested estimate |
+| 12 | Callouts | Pausanias (Q17); acoustics (Mythbuster) | — | 3.1, 3.9–3.10 | — |
+
+Do not draw: crane (*mechane*) or roll-out platform (*ekkyklema*) on Epidauros (the evidence is Athenian comedy; put them, ghosted, in the Athens inset or omit); bronze sounding jars; "megaphone" masks; any label "5th century" on Epidauros; a Roman high stage.
+
+**Athens inset, "about 450 BCE" (all reconstructed; label "reconstruction"):** slope south of the Acropolis (attested site); wooden seating (attested in general: Papastamati-von Moock 2020; Haigh); front seats for officials (Papastamati: a straight classical *proedria*, about 440/430: reconstructed); dancing floor labelled "circle or rectangle? (debated)"; a simple rectangular wooden stage building with a door (reconstructed, Papastamati p. 23); optional ghosted crane behind it (Papastamati p. 23 describes a one-arm machine behind the skene in a 2002 Munich model: reconstructed). Audience size: only a small label "perhaps 4,000–7,000", because the number is the Spread 1 Mythbuster. Do not draw stone seats, marble thrones or a stone stage.
+
+### 6. Already printed (spreads/ grepped 13 Dec 2026) — do not repeat or contradict
+
+| Spread | Exact printed wording (abridged) | Rule for Ch. 28 |
+|---|---|---|
+| p4-c20-s2-persepolis | Mythbuster: "In Aeschylus' Persians (472 BCE), set at Susa, the chorus says of the Athenians: "Of no man are they called the slaves or vassals" (tr. Smyth, 1922)" → xref Ch. 28 | No *Persians* quotation; date/prize only |
+| p4-c23-s2-salamis | Aeschylus' messenger "A Hellene, from the Athenian host"; Xerxes on "a lofty eminence"; fleet 310 / a thousand or 1,207; box "The Greek war cry, as Aeschylus staged it… Persians 402–405, staged 472 BCE · tr. H. W. Smyth, 1922" → xref Ch. 28 | Same |
+| p4-c21-s2-the-battle | "Cynegirus, brother of the playwright Aeschylus, died when an axe cut off his hand"; Aeschylus epigram (Smyth 1926) "It names Marathon, not his plays." → xref Ch. 28 | One clause on Marathon; no epigram |
+| p4-c99-timeline | "In 472 BCE Aeschylus, a veteran of the war, staged his Persians." | Consistent |
+| p2-c10-s2-heroes | "In Euripides' play Medea (431 BCE, third prize), Medea kills her own two sons." | Q10 may be used; do not re-tell the plot |
+| p2-c07-s2-glory | Mythbuster: "Euripides has it dragged round the walls (Andromache 107–108)" | No *Andromache* 107–108 |
+| p0-c01-s2-nine-sagas | "Barely the Odyssey: it draws on lost poems about Troy's fall and Euripides' Trojan Women." | Consistent with 2.18 |
+| p2-c08-s3-epic-and-homer | "Astyanax's death: the Sack of Ilium blamed Odysseus, the Little Iliad Achilles' son." | Cross-refer for 2.18 |
+| p2-c10-s1-heracles | "In Euripides' play Heracles the madness comes after the labors." | — |
+| p2-c11-s2-persephone-and-hope | "In Euripides' Alcestis, Admetus speaks as if Orpheus' song had worked." | — |
+| p2-c11-s1-house-of-hades | Mythbuster: "In Aristophanes' comedy Frogs (405 BCE) the fare is two obols (line 140)." | Do not quote *Frogs* 140; the two-obol seat price is a different two obols: avoid putting them side by side |
+| p3-c19-s1, p4-c21-s1 | Phrynichus' *Capture of Miletus*: audience wept, fined 1,000 drachmas; "Athens banned Phrynichus' play about its fall forever" | Cross-ref only |
+| p2-c09-s3-olympians | Dionysus card: "Wine, theater · Roman Bacchus"; Linear B *di-wo-nu-so* | Do not re-introduce Dionysus as new |
+| p2-c12-s1-gifts-for-the-gods | "At Epidauros the sick slept in Asclepius' sanctuary…" | Spelling *Epidauros* |
+| p2-c12-s2, p3-c13-s2, p2-c12-s2 | Delphi and Dodona theaters (images); "Priene, a later town: about 6,500 seats" | Comparison bar may use Priene 6,500 |
+| p5-c00-opener | "28 The Theatre: The Dionysia, masks and chorus, and why tragedy still works." | Chapter title "The Theatre"; running text "theater" |
+| p5-c25-s2 | Mythbuster on Aspasia ("comic poets who mocked Pericles") | Do not repeat |
+| p5-c30-s1 | Mythbuster "Athenian women were locked indoors"; Thesmophoria | The women-in-the-audience box must not repeat "locked indoors"; cross-ref Ch. 30 |
+
+No contradiction found between the dossier (as corrected) and printed text. Mythbusters printed so far (47, all grepped) include none on theater, acoustics, unities, or audience size.
+
+### 7. One Mythbuster per spread, plus a Big Question
+
+- **Spread 1 Mythbuster — "Sophocles' audience sat on the stone seats you can visit in Athens, 17,000 of them."** Correction: The stone theater was built in the 300s BCE, long after the great playwrights; the theater was altered again in Roman times. In the 400s people sat on wooden seating on the hillside; modern estimates for the audience range from about 4,000 to 7,000. (Plato's joke about "more than thirty thousand" is an exaggeration.) Sources: Papastamati-von Moock 2020 p. 23 n. 90 (Korres, Goette, Csapo, Meineck); Haigh 1907 (17,000 for the stone theater). Owner: Ch. 28 only; Ch. 45 must not reuse.
+- **Spread 2 Mythbuster — "Aristotle laid down three rules for plays: one plot, one day, one place."** Correction: Aristotle insisted on a single unified action. He noted only that tragedy "endeavours, as far as possible, to confine itself to a single revolution of the sun" (tr. S. H. Butcher, 1907) and never mentions place. The "three unities" were set out by Italian critics; the unity of place as a rule dates from Lodovico Castelvetro in 1570. Greek plays usually kept to one place, but not always: Aeschylus' *Eumenides* moves from Delphi to Athens. Source: Butcher pp. 23, 289–291.
+- **Spread 3 Mythbuster — "At Epidauros a whisper or a dropped coin on stage can be heard in the top row."** Correction: In 2017 acoustic engineers from Eindhoven University of Technology made thousands of measurements in the theater as it is today. A coin or tearing paper could be heard only about halfway up, and a whisper only from the front rows; an ordinary speaking voice could not be understood at the top, though a trained actor's loud, projected voice could. A 2007 computer study suggested that the stepped rows of seats filter out low background noise; its authors did not say whether this was planned: "Whether a coincidence or not". Sources: TU/e *Cursor* 19 Oct 2017; Declercq & Dekeyser, *JASA* 121 (2007).
+- **Big Question box (Spread 1) — Were women in the audience?** "No ancient writer says women were banned, and none clearly describes them in the seats. Plato twice writes as if women watched tragedy, and one historian (Roselli, 2011) thinks poorer women at least attended. Others (Goldhill, 1994) think the festival was mainly a gathering of citizen men. Historians still disagree." Ch. 30 must not answer it.
+- **Fact box (Spread 3), not a Mythbuster:** *hamartia* = mistake, not "tragic flaw" (wording in summary).
+- **Neighbouring owners:** Ch. 25 Pericles (his choregia printed here only); Ch. 26 liturgies (one clause: "a duty the rich owed the city"); Ch. 27 Odeion; Ch. 29 theoric grant and money; Ch. 30 women's lives; Ch. 32 sophists/Asclepius; Ch. 33 war, Melos, Sicily, *Lysistrata*/*Frogs* politics; Ch. 34 Socrates; Ch. 45 words and modern theater.
+
+### 8. Quotations: best and safe for a 15-year-old (all PD, checked in the printed scans)
+
+1. "Wonders are many, and none is more wonderful than man; the power that crosses the white sea, driven by the stormy south-wind, making a path under surges that threaten to engulf him" — Sophocles, *Antigone* 332ff., tr. R. C. Jebb, 1891 (Spread 2).
+2. "A fool is he who sacks the towns of men, with shrines and tombs, the dead man's hallowed home, for at the last he makes a desert round himself, and dies." — Euripides, *Trojan Women* 95–97, tr. E. P. Coleridge, 1891 (Spread 2).
+3. "Zeus, who hath stablished as a fixed ordinance that 'wisdom cometh by suffering.'" — Aeschylus, *Agamemnon* 177–178, tr. H. W. Smyth, 1926 (Spread 2).
+4. "Noman has undone me." / "Then there is no one hurting thee after all." — Euripides, *Cyclops*, about line 672, tr. E. P. Coleridge, 1891 (EPIC box).
+5. "I walk on air, and contem-plate the Sun." — Aristophanes, *Clouds* 225, tr. B. B. Rogers, 1924 (Spread 2; keep Rogers' hyphen or paraphrase).
+6. "I say, scene-shifter, have a care of me." — Aristophanes, *Peace* 174, tr. B. B. Rogers, 1913 (Spread 1, machinery).
+7. "Soon, however, if we give play of this sort so much praise and honour, we shall find it in our solemn contracts." — Solon to Thespis, Plutarch, *Solon* 29.5, tr. B. Perrin, 1914 (Spread 1).
+8. "for symmetry and beauty what architect could vie with Polyclitus?" — Pausanias 2.27.5, tr. J. G. Frazer, 1898 (Spread 3).
+Also safe: Q1, Q2, Q3, Q4, Q14, Q16, Q19, Q20, Q21. No crude Aristophanes anywhere.
+
+### 9. Safe-to-print summary (final wording; BCE/CE; American spelling; "theater" in text)
+
+**Spread 1 — The festival**
+1. The City Dionysia was Athens' great spring festival of the god Dionysus, held for about five days at the end of March.
+2. It opened with a procession that brought the old wooden statue of Dionysus back into the city. Women and girls watched or walked in it.
+3. Plays were a competition. Each year three tragic poets were chosen. Each put on three tragedies and a satyr play, a rowdy comic piece with a chorus of satyrs, all in one day: 12 plays over three days.
+4. Comedies competed too: three in the war years, five later on.
+5. Ten judges, one from each of Athens' ten tribes, were picked by lot. It seems that only five of their votes, drawn at random, decided the winner.
+6. In 468 BCE the archon made the general Cimon and his fellow generals the judges, and the young Sophocles won his first victory, Plutarch says.
+7. A rich citizen called the *choregos* (chorus-paymaster) paid for each chorus, as a duty to the city. Aristotle's school wrote that the archon "assigns Choregi to the tragic poets, choosing three of the richest persons out of the whole body of Athenians" (*Constitution of Athens* 56.3, tr. F. G. Kenyon, 1891).
+8. One rich Athenian said a tragic chorus cost him 30 minae, a comic chorus 16, and a men's chorus at the Dionysia 50 (a mina was 100 drachmas).
+9. Themistocles paid for a winning tragedy and set up a plaque: "Themistocles the Phrearrhian was Choregus; Phrynichus was Poet; Adeimantus was Archon." (Plutarch, *Themistocles* 5.4, tr. B. Perrin, 1914)
+10. An inscribed list of winners names the young Pericles as the choregos who paid for Aeschylus' winning plays in 472 BCE, the year of the *Persians*.
+11. A tragic chorus had 12 singers until Sophocles raised it to 15, an ancient dictionary says; a comic chorus had 24.
+12. In Aristotle's day each of the ten tribes entered a men's and a boys' choir of 50 to sing hymns (dithyrambs) for Dionysus: 1,000 singers in all.
+13. Every chorus sang and danced to the *aulos*, a double pipe.
+14. There were never more than three actors with speaking parts, all men. Aristotle: "Aeschylus first introduced a second actor… Sophocles raised the number of actors to three, and added scene-painting." (*Poetics* 4, tr. S. H. Butcher, 1907)
+15. Masks let each actor play several parts, including women. They were usually made of linen, and no real stage mask survives: the clay and marble masks in museums are later models and decorations.
+16. Tradition says a man named Thespis was the first actor, about 534 BCE, but every source is centuries later, and Aristotle never mentions him.
+17. When Solon saw Thespis act, he called it lying: "Soon, however, if we give play of this sort so much praise and honour, we shall find it in our solemn contracts." (Plutarch, *Solon* 29.5, tr. B. Perrin, 1914)
+18. *Tragoidia*, "tragedy", is built from the Greek words for goat and song. Why goats, nobody knows.
+19. In the 400s spectators sat on wooden seating on the slope below the Acropolis; modern estimates for the audience range from about 4,000 to 7,000 (Mythbuster).
+20. In the 300s a seat cost two obols, and the city came to pay that for poorer citizens. Who started the payments is disputed.
+21. Plato says tragedy speaks to "a crowd of men, women, and children, freemen and slaves" (*Gorgias* 502d, tr. B. Jowett, 1892). Whether women really sat in the audience is still argued (Big Question).
+22. A crane, the *mechane*, could fly an actor above the stage. In Aristophanes' *Peace* the hero, riding a giant dung beetle, calls to the operator: "I say, scene-shifter, have a care of me." (tr. B. B. Rogers, 1913)
+23. A platform could be rolled or swung out to show an indoor scene. In *Acharnians* Euripides, wheeled out on it, says: "Well then, I'll pivot, but I can't come down." (tr. B. B. Rogers, 1924)
+
+**Spread 2 — The playwrights**
+24. Aeschylus, born about 525 BCE at Eleusis, fought at Marathon (Chapter 21). His first play was staged in 499, and his first victory came in 484.
+25. He wrote about 90 plays and won first prize 13 times (one ancient dictionary says 28). Seven plays survive, and some scholars doubt that he wrote one of them, *Prometheus Bound*.
+26. His *Persians* (472 BCE), set at the Persian court after Salamis, won first prize (Chapter 23).
+27. His *Oresteia* (458 BCE), *Agamemnon*, *Libation Bearers* and *Eumenides*, won first prize. It is the only Greek trilogy that survives complete.
+28. "Zeus, who hath stablished as a fixed ordinance that 'wisdom cometh by suffering.'" (*Agamemnon* 177–178, tr. H. W. Smyth, 1926)
+29. Aeschylus died at Gela in Sicily in 456 or 455 BCE. The story that an eagle dropped a tortoise on his head is a late legend.
+30. Sophocles wrote 123 plays and won 24 times, says an ancient dictionary (another ancient writer says 18). Seven of his tragedies survive.
+31. He also served Athens as a general, sailing with Pericles in the war against Samos in 440 BCE.
+32. *Antigone*, probably staged in 441 BCE: "Wonders are many, and none is more wonderful than man" (tr. R. C. Jebb, 1891).
+33. Nobody knows when *Oedipus the King* was first staged; an ancient note says it lost.
+34. *Philoctetes* won first prize in 409 BCE, when Sophocles was, by tradition, 87; the date of *Ajax* is unknown.
+35. Euripides wrote 75 or 92 plays and won only five victories, one of them after his death. Eighteen plays certainly by him survive, and a 19th, *Rhesus*, may not be his.
+36. Nine of his surviving plays have titles beginning with the Greek letters E to K: they seem to come from one volume of a complete alphabetical edition that happened to survive.
+37. *Trojan Women* (415 BCE) came second, to a now-forgotten poet called Xenocles: "A fool is he who sacks the towns of men… for at the last he makes a desert round himself, and dies." (tr. E. P. Coleridge, 1891)
+38. In *Trojan Women* Odysseus talks the Greeks into killing Hector's little son: "So spake Odysseus to the assembled Hellenes, and his word prevails." (tr. Coleridge, 1891) (EPIC: *The Horse and the Infant*, title only.)
+39. In *Bacchae* the god himself opens the play: "Lo! I am come to this land of Thebes, Dionysus, the son of Zeus" (tr. Coleridge, 1891). It was staged after Euripides' death by a relative.
+40. In 9 of Euripides' 17 undisputed tragedies a god appears at the end to settle things. Aristotle disapproved: the ending "must not be brought about by the Deus ex Machina" (*Poetics* 15, tr. Butcher, 1907).
+41. Yet Aristotle also called Euripides "the most tragic of the poets" (tr. Butcher, 1907).
+42. After the Athenian disaster in Sicily, Plutarch says, some prisoners were freed or fed because they could sing Euripides' songs (Chapter 33).
+43. Aristophanes wrote 44 comedies; 11 survive.
+44. *Clouds* (423 BCE) came third and last. In it Socrates hangs in a basket: "I walk on air, and contem-plate the Sun." (tr. B. B. Rogers, 1924) (Chapter 34)
+45. In *Birds* (414 BCE, second prize) two Athenians help the birds build a city in the sky, Cloudcuckoobury.
+46. *Lysistrata* (411 BCE) and *Frogs* (405 BCE, first prize, and later staged a second time by request, an ancient note says) belong to the war years (Chapter 33).
+47. Euripides' *Cyclops*, the only complete satyr play to survive, turns Odyssey Book 9 into comedy: "Noman has undone me." / "Then there is no one hurting thee after all." (tr. Coleridge, 1891)
+48. Mythbuster: the "three unities" (wording in section 7).
+
+**Spread 3 — The building**
+49. The theater at Epidauros was built in the late 300s BCE, almost a century after the great tragedians; its upper tier was added in the mid-100s BCE.
+50. Pausanias, writing in the 100s CE, thought it the theater "most especially worth seeing": "for symmetry and beauty what architect could vie with Polyclitus?" (tr. J. G. Frazer, 1898). He probably meant the architect Polykleitos the Younger.
+51. It has 55 rows of seats: 34 in the lower tier, divided into 12 wedges by 13 stairways, and 21 in the upper tier, in 22 wedges.
+52. It held about 13,000 to 14,000 people.
+53. Its dancing floor is a full stone-ringed circle about 20 m across, a rare survival. A round stone with a hole sits at the center, perhaps the base of an altar.
+54. Excavation began in 1881. Sophocles' *Electra* was staged there in 1938, and the Epidauros Festival has used it since 1954 (officially since 1955). The sanctuary became a UNESCO World Heritage Site in 1988.
+55. Mythbuster: whispers and coins (wording in section 7).
+56. A 2007 computer study suggested that the stepped seats damp low background noise more than voices, at least when the theater is not full; "Whether a coincidence or not", its authors wrote.
+57. The Roman architect Vitruvius describes bronze or clay sounding jars placed in some theaters; he does not mention Epidauros, and none should be drawn there.
+58. The Theater of Dionysus in Athens stands where the great plays were first staged, but its stone seats date from the 300s BCE, and the theater was altered again in Roman times. In the 400s the seats were wooden, and scholars still argue whether the dancing floor was round or rectangular.
+59. Words: *theatron* meant "place for seeing"; *orchestra* "dancing place"; *skene* "tent" or "booth", then the stage building (our "scene"); *hypokrites*, "answerer", was an actor (and gave us "hypocrite"); *drama* meant "deed" or "action".
+60. Aristotle said tragedy works "through pity and fear effecting the proper purgation of these emotions" (*Poetics* 6, tr. Butcher, 1907). What he meant by *katharsis*, "purging" or "cleansing", is still argued.
+61. Aristotle's tragic hero falls "not by vice or depravity, but by some error or frailty" (tr. Butcher, 1907). His word *hamartia* means a mistake, like Oedipus not knowing who his parents were, rather than a "tragic flaw" of character.
+62. Aristotle: "Hence, some say, the name of 'drama' is given to such poems, as representing action." (*Poetics* 3, tr. Butcher, 1907)
+
+### 10. Do not print
+
+- "Women were banned from the theater" or "women certainly attended" as fact.
+- Any 5th-century audience figure without "perhaps"; 17,000 or 30,000 for Sophocles' audience.
+- "A whisper can be heard in the top row"; "perfect acoustics by design"; "Epidauros, 400 BC".
+- "Masks had built-in megaphones" (as fact or as a myth).
+- "Pericles created the Theoric Fund"; any date for the first theater grant beyond "disputed".
+- "Thespis was the first actor in 534 BCE" without "tradition says".
+- "Goat song because they sacrificed goats" (or any single reason).
+- Dates for *Cyclops*, *Ajax*, *Oedipus the King*.
+- "Every Greek tragedy ended with a god on a crane."
+- "The Pronomos Vase shows a performance" (it is the cast and chorus, off stage); "the Pronomos Vase is in storage".
+- Sophocles as treasurer (Hellenotamias) as fact.
+- Lycurgus' official copies (3.14), the director of the 1938 *Electra*, ivy crowns, tripods.
+- The eagle-and-tortoise death as fact; Euripides killed by hounds.
+- Aristotle's "phallic songs"; any description of comic costume beyond "padded, deliberately ridiculous costumes"; satyr anatomy.
+- Quotation of the Fasti inscription; any Lysias, Diodorus or Gellius wording (paraphrase only).
+- *Persians* quotations, *Andromache* 107–108, *Frogs* 140 (already printed).
+
+### 11. Image list (verified 13 Dec 2026; none is in the registry yet: `node tools/img.mjs list` checked)
+
+Key: (a) museum record/API opened and image viewed; (b) Commons page and image only; (c) not opened. [GR]/[IT] = Greek/Italian state collection or site: permission or fee rules may apply to commercial print whatever the photo's licence: flag for the editor.
+
+| Suggested id | Item | Source / licence | Caption facts (safe) | Flags |
+|---|---|---|---|---|
+| c28s1-pronomos-vase | Pronomos Vase, Commons "Pronomos Painter - ARV 1336 1 - … Napoli MAN 81673 - 01.jpg" (3369 × 4710) | ArchaiOptix, CC BY-SA 4.0, photo 23 Jul 2023 (b) | Athenian red-figure mixing bowl (volute-krater), about 400 BCE, found in a tomb at Ruvo, southern Italy (1835); National Archaeological Museum, Naples (MAN 81673). It shows the cast and chorus of a satyr play holding their masks, with Dionysus and Ariadne and the piper Pronomos, whose name is painted beside him. | [IT]. **Crop:** upper register only, from the richly costumed actor holding a mask (left of the couch) to the couch with Dionysus and Ariadne; exclude every satyr-chorus figure (furry shorts with a costume phallus and tail are visible on the chorus, e.g. the dancer below the couch). A tight crop of Pronomos alone must exclude the dancer at his left. |
+| (alt) | "Pronomos Vase 1841.jpg" / "Numbered" | 1841 engraving, PD; Commons tag CC BY-SA 4.0 (b) | Engraving published in Rome, 1841 | Same crop rule; small figures |
+| — | "Pronomos vase aulos.jpg" | (b) | — | **FAIL**: described as a 1932 engraving but is a colour image of uncertain origin; 669 px |
+| c28s1-actor-figurine-a | Met 13.225.21 (objectID 248771) | Met Open Access CC0 (a) | Clay figurine of an actor in a woman's role, wrapped in a cloak, hand to cheek; Greek, late 400s–early 300s BCE; H. 12.4 cm; Metropolitan Museum of Art, New York | Viewed: fully draped, nothing explicit |
+| c28s1-actor-figurine-b | Met 13.225.25 (248775) | CC0 (a) | Clay figurine of a masked actor playing an old woman; Athenian, late 400s–early 300s BCE; H. 10.5 cm; Met | Viewed: fully draped |
+| — | Met group of 15 figurines, 13.225.13–.28 (844483) | CC0 (a) | — | **FAIL** as a group photo: several male figures show costume phalli |
+| c28s1-comic-mask | Met 74.51.1519 (241075) | CC0 (a) | Small clay model of a comic mask, late 300s–200s BCE, possibly Athenian; H. 6.4 cm (a model, not a stage mask) | OK |
+| c28s1-tragic-mask | Met 06.1103 (247521) | CC0 (a) | Clay model of a tragic woman's mask, Roman; H. 17.5 cm (no date in the Met record) | OK; caption "Roman" |
+| c28-masks-disk | Met 13.229.6 (248802) | CC0 (a) | Marble disk with two theater masks in relief, Roman, about 50–75 CE; diam. 33.2 cm | OK |
+| (small use) | Met 07.286.27 (247907) | CC0 (a) | Clay figurine of a comic actor in mask, cloak and hat, 300s BCE; H. 11.7 cm | Viewed: nothing explicit; low-res (675 × 900) |
+| (small use) | Met 25.78.24 (251810) | CC0 (a) | Clay figurine of an actor in a woman's role, mid-300s BCE; H. 8.7 cm | Viewed: draped |
+| (option) | Met 25.78.66 (251846) | CC0 (a) | Athenian red-figure wine bowl (bell-krater), about 420 BCE, H. 28.7 cm: three satyrs (or men dressed as satyrs) playing large lyres, beside a robed figure | Viewed: classical nudity, small genitals, no costume phallus; Met curatorial text blocked: caption only what is visible |
+| — | Met 51.11.2 Gnathian krater (254667) | CC0 (a) | — | **FAIL**: padded comic costume with visible costume phallus |
+| c28s2-actor-stele | Commons "Grave stele of an actor (Archaeological Museum of Piraues, 2-12-2023).jpg" (5000 × 4000) | G. E. Koronaios, CC BY-SA 4.0 (b) | Upper part of a marble grave relief: a man gazes at a theater mask he holds; about 420–400 BCE; from Salamis; Archaeological Museum of Piraeus | [GR]; museum record not opened; date and find-spot from two independent Commons descriptions (Koronaios; Dall'Orto: "around 420 BC", "From Salamis"): print "about 400 BCE" if cautious |
+| (alt) | Dall'Orto "7608 - Piraeus Arch. Museum… Stele for an actor".jpg | "Attribution" licence (b) | same | [GR] |
+| c28s2-sophocles | Rijksmuseum RP-F-00-4471 photo of the "Lateran Sophocles" (5076 × 7544) | CC0 (b; Rijksmuseum metadata on Commons) | Photograph, about 1875–1900, of the Roman marble statue known as the Lateran Sophocles, then in the Lateran Museum, Rome | Do not state where the statue is now unless checked |
+| c28s2-euripides | Commons "Marble bust of the tragedian Euripides. Roman copy (1st century CE)… Altes Museum, Berlin.jpg" | O. S. M. Amin, CC BY-SA 4.0 (b) | Roman marble copy of a portrait of Euripides | Description names both Berlin and Munich (GL 274): museum unconfirmed; omit museum or check |
+| (option) | Commons "Funerary stele with actor or playwright (Harvard, Sackler Mus 1960.458).jpg" | Mark Landon, CC BY 4.0 (b) | Grave relief in which a standing figure holds up a theater mask; Harvard Art Museums 1960.458 | Date not checked: omit date |
+| c28s3-epidauros-bowl | Commons "Theatre of Epidaurus OLC.jpg" (4608 × 3073) | Olecorre, CC BY-SA 3.0, July 2007 (b) | The theater at Epidauros from the upper seats: lower tier late 300s BCE, upper tier mid-100s BCE | [GR]; modern lighting rigs in the orchestra (festival set-up): say so or crop |
+| c28s3-epidauros-orchestra | Commons "Ancient Theatre of the Asklepieion at Epidaurus - 52002578738.jpg" (5169 × 3446) | TimeTravelRome, CC BY 2.0, 13 Apr 2022 (b) | The seating bowl seen from the edge of the dancing floor; restored gateway at left | [GR] |
+| c28s3-dionysus-theater | Commons "Theatre of Dionysus 2017.jpg" (4720 × 3093) | Petter Ulleland, CC BY-SA 4.0 (b) | The Theater of Dionysus seen from the Acropolis. Caption must say: the stone seats date from the 300s BCE, with Roman alterations; in Sophocles' day the seating was wooden | [GR] |
+| (alt) | Commons "Theatre of Dionysus Eleuthereus, Athens, Greece at the foot of the Acropolis in 2017.jpg" | G. Hagedorn, CC BY-SA 4.0 (b) | same, from ground level | [GR] |
+| — | #7 "Epidaurus seats.JPG", #8 Zde 091172, #9 Zde performance, #12, #15 *Andromeda* vase, #18 Aeschylus Ny Carlsberg | (c) | — | Not found under those titles in a Commons search or not opened: NOT checked |
+| — | #27 Menander relief | (c) | — | File missing (researcher) |
+
+Recommended: Spread 1 — Pronomos Vase (cropped) as hero + Met 13.225.21/.25 figurines + Met 74.51.1519 mask (dated as a later model). Spread 2 — Piraeus actor stele + Rijksmuseum Sophocles photo (+ Euripides only with neutral caption). Spread 3 — the diagram as hero + "Theatre of Epidaurus OLC" + "Theatre of Dionysus 2017". Do not use the same Epidauros photo as Ch. 32 (check the registry at writing time).

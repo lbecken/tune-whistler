@@ -29,10 +29,11 @@
     /* juror's kit */
     .p5c26s2 .p5c26s2-kit { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; gap: 4mm; min-height: 0; }
     .p5c26s2 .p5c26s2-kit .card > img { flex: 1 1 auto; height: auto; min-height: 0; }
-    .p5c26s2 .p5c26s2-kit .card-body { flex: 0 0 auto; }
+    .p5c26s2 .p5c26s2-kit .card-body { flex: 0 0 auto; min-height: 29mm; }
+    .p5c26s2 .p5c26s2-kit .card.p5c26s2-wide .card-body p { font-size: 8.6pt; line-height: 12pt; }
     .p5c26s2 .p5c26s2-kit .card-body p { margin: 0 0 1.4mm; }
     .p5c26s2 .p5c26s2-kit .card.p5c26s2-wide { grid-column: 1 / -1; display: grid; grid-template-columns: 62mm 1fr; }
-    .p5c26s2 .p5c26s2-kit .card.p5c26s2-wide > img { height: 40mm; }
+    .p5c26s2 .p5c26s2-kit .card.p5c26s2-wide > img { height: 33mm; }
     .p5c26s2 .p5c26s2-kit .card.p5c26s2-wide .card-body { padding: 3mm 4mm; }
     .p5c26s2 .p5c26s2-kit .p5c26s2-q { font: italic 400 9pt/11.6pt var(--f-serif); color: var(--ink); }
     .p5c26s2 .p5c26s2-kit .card-body p.p5c26s2-obj { margin: auto 0 0; padding-top: 1.4mm; border-top: .25mm solid var(--rule); font-size: 7.2pt; line-height: 9.4pt; color: var(--ink-soft); }
@@ -48,14 +49,14 @@
 
     .p5c26s2 .p5c26s2-story { background: var(--paper-deep); padding: 3mm 3.4mm; display: grid; grid-template-columns: 36mm 1fr; column-gap: 3.4mm; min-height: 0; }
     .p5c26s2 .p5c26s2-story figure { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; }
-    .p5c26s2 .p5c26s2-story figure img { width: 100%; height: 34mm; object-fit: cover; object-position: 50% 45%; }
+    .p5c26s2 .p5c26s2-story figure img { width: 100%; height: 44mm; object-fit: cover; object-position: 50% 45%; }
     .p5c26s2 .p5c26s2-story figcaption { font: 400 7.2pt/9.4pt var(--f-sans); color: var(--ink-soft); }
     .p5c26s2 .p5c26s2-story figcaption b { color: var(--ink); }
     .p5c26s2 .p5c26s2-story h3 { font: 600 13pt/1.05 var(--f-display); margin: 1.2mm 0 1.2mm; color: var(--ink); }
     .p5c26s2 .p5c26s2-story p { font: 400 8pt/10.8pt var(--f-sans); margin: 0 0 1.2mm; color: var(--ink); }
     .p5c26s2 .p5c26s2-story .p5c26s2-q { font: italic 400 9.4pt/12pt var(--f-serif); }
-    .p5c26s2 .box.myth .claim { font-size: 13pt; line-height: 16pt; }
-    .p5c26s2 .box.myth .truth { font-size: 9pt; line-height: 12.4pt; }
+    .p5c26s2 .box.myth .claim { font-size: 15pt; line-height: 18.5pt; }
+    .p5c26s2 .box.myth .truth { font-size: 10pt; line-height: 14pt; }
   </style>
 
   <!-- ===================== LEFT PAGE: THE COURTS ===================== -->
@@ -85,19 +86,19 @@
     <svg viewBox="0 0 92 66" role="img" aria-label="Bar chart: 6,000 jurors enrolled each year; juries of 1,501 for the biggest trials, 501 for most public cases, 401 and 201 for private cases">
       <line class="p5c26s2-axis" x1="0.2" y1="0" x2="0.2" y2="66"/>
       <text class="p5c26s2-num" x="1.4" y="4.6">6,000</text>
-      <text class="p5c26s2-t" x="10.2" y="4.6">jurors enrolled each year</text>
+      <text class="p5c26s2-t" x="13" y="4.6">jurors enrolled each year</text>
       <rect class="p5c26s2-bar p5c26s2-pale" x="0.2" y="6.1" width="91.6" height="3.2" rx=".5"/>
       <text class="p5c26s2-num" x="1.4" y="17.6">1,501</text>
-      <text class="p5c26s2-t" x="10.2" y="17.6">the biggest trials</text>
+      <text class="p5c26s2-t" x="13" y="17.6">the biggest trials</text>
       <rect class="p5c26s2-bar" x="0.2" y="19.1" width="22.92" height="3.2" rx=".5"/>
       <text class="p5c26s2-num" x="1.4" y="30.6">501</text>
-      <text class="p5c26s2-t" x="7.2" y="30.6">most public cases</text>
+      <text class="p5c26s2-t" x="13" y="30.6">most public cases</text>
       <rect class="p5c26s2-bar" x="0.2" y="32.1" width="7.65" height="3.2" rx=".5"/>
       <text class="p5c26s2-num" x="1.4" y="43.6">401</text>
-      <text class="p5c26s2-t" x="7.2" y="43.6">private case, over 1,000 drachmas</text>
+      <text class="p5c26s2-t" x="13" y="43.6">private case, over 1,000 drachmas</text>
       <rect class="p5c26s2-bar" x="0.2" y="45.1" width="6.12" height="3.2" rx=".5"/>
       <text class="p5c26s2-num" x="1.4" y="56.6">201</text>
-      <text class="p5c26s2-t" x="7.2" y="56.6">private case, up to 1,000 drachmas</text>
+      <text class="p5c26s2-t" x="13" y="56.6">private case, up to 1,000 drachmas</text>
       <rect class="p5c26s2-bar" x="0.2" y="58.1" width="3.07" height="3.2" rx=".5"/>
     </svg>
   </div>
@@ -122,7 +123,7 @@
         </div>
       </article>
       <article class="card">
-        <img data-img="c26s2-klepsydra" style="--pos: 50% 62%" alt="A white clay pot with two handles, painted with Greek letters and two Xs, and a small spout at the base">
+        <img data-img="c26s2-klepsydra" style="--pos: 50% 72%" alt="A white clay pot with two handles, painted with Greek letters and two Xs, and a small spout at the base">
         <div class="card-body">
           <h4>The water clock</h4>
           <p>Water running out of a pot timed each speech. The original, marked for the tribe Antiochis, held “two choes” (about six quarts): about six minutes.</p>

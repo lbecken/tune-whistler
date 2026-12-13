@@ -1,0 +1,236 @@
+<section class="spread p5c32s1" data-part="5" data-chapter="32" data-title="Healers and Thinkers" data-from="-440" data-to="-400" data-dates="Doctors and the healing god, c. 440–400 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 32, spread 1 (p5-c32-s1) */
+    .p5c32s1 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p5c32s1 .xref::before { content: "\2192\2009"; }
+    .p5c32s1 .chapter-head h1 { line-height: .96; }
+
+    /* portrait */
+    .p5c32s1 .p5c32s1-portrait img { object-position: 50% 30%; }
+
+    /* pull quote in the text column */
+    .p5c32s1 .p5c32s1-pull { margin: 0; border-top: .6mm solid var(--accent); border-bottom: .25mm solid var(--rule); padding: 2.6mm 0 2.8mm; }
+    .p5c32s1 .p5c32s1-pull blockquote { margin: 0; font: italic 400 11.6pt/15pt var(--f-serif); color: var(--ink); }
+    .p5c32s1 .p5c32s1-pull cite { display: block; margin-top: 1.6mm; font: 600 7.2pt/9.5pt var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); font-style: normal; }
+
+    /* humors wheel */
+    .p5c32s1 .p5c32s1-diag { margin: 0; display: flex; flex-direction: column; gap: 2.4mm; }
+    .p5c32s1 .p5c32s1-diag .p5c32s1-hd { display: flex; align-items: baseline; gap: 3mm; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
+    .p5c32s1 .p5c32s1-diag .p5c32s1-tag { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--paper); background: var(--terracotta); padding: 1.2mm 1.8mm 1mm; }
+    .p5c32s1 .p5c32s1-diag h3 { font: 600 19pt/1 var(--f-display); color: var(--ink); margin: 0; }
+    .p5c32s1 .p5c32s1-diag svg { display: block; width: 125.4mm; height: 100mm; margin-top: auto; }
+    .p5c32s1 .p5c32s1-diag figcaption { font: 400 7.8pt/10.4pt var(--f-sans); color: var(--ink-soft); }
+    .p5c32s1 .p5c32s1-diag figcaption b { color: var(--ink); }
+
+    /* the Oath */
+    .p5c32s1 .box.words::before { content: "The Hippocratic Oath"; }
+    .p5c32s1 .box.words blockquote { font-size: 11pt; line-height: 14.6pt; }
+    .p5c32s1 .box.words .p5c32s1-after { margin: 0; font: 400 8.4pt/11.4pt var(--f-sans); color: var(--ink); }
+
+    /* Mythbuster */
+    .p5c32s1 .box.myth .claim { font-size: 12pt; line-height: 15pt; }
+    .p5c32s1 .box.myth .truth { font-size: 8.8pt; line-height: 12.2pt; }
+
+    /* votives: two Met photos side by side */
+    .p5c32s1 .p5c32s1-votives { margin: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr auto; column-gap: 2mm; row-gap: 2mm; }
+    .p5c32s1 .p5c32s1-votives img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 0; }
+    .p5c32s1 .p5c32s1-votives figcaption { grid-column: 1 / -1; font: 400 7.6pt/10.2pt var(--f-sans); color: var(--ink-soft); }
+    .p5c32s1 .p5c32s1-votives figcaption b { color: var(--ink); }
+
+    /* cure tablets */
+    .p5c32s1 .p5c32s1-cures { background: #E3DCCD; padding: 3.4mm 4mm 3.6mm; display: flex; flex-direction: column; gap: 1.8mm; }
+    .p5c32s1 .p5c32s1-cures .p5c32s1-lbl { font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin: 0; }
+    .p5c32s1 .p5c32s1-cures h3 { font: 600 15pt/1 var(--f-display); color: var(--ink); margin: 0; }
+    .p5c32s1 .p5c32s1-cures .p5c32s1-intro { font: 400 8.2pt/11pt var(--f-sans); color: var(--ink-soft); margin: 0; }
+    .p5c32s1 .p5c32s1-cures ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; column-gap: 3.4mm; flex: 1 1 auto; }
+    .p5c32s1 .p5c32s1-cures li { font: 400 8.2pt/11pt var(--f-sans); color: var(--ink); border-top: .25mm solid var(--rule); padding-top: 1.6mm; }
+    .p5c32s1 .p5c32s1-cures li b { display: block; font: 700 7.2pt/1.3 var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: .6mm; }
+
+    /* spot the difference */
+    .p5c32s1 .p5c32s1-spot { display: grid; grid-template-columns: 44mm 1fr; column-gap: 4mm; align-items: center; }
+    .p5c32s1 .p5c32s1-spot::before { content: "Spot the difference"; grid-column: 1 / -1; margin-bottom: 1mm; }
+    .p5c32s1 .p5c32s1-spot svg { display: block; width: 44mm; height: 54mm; }
+    .p5c32s1 .p5c32s1-spot .p5c32s1-st { display: flex; flex-direction: column; gap: 1.6mm; }
+  </style>
+
+  <!-- ===================== LEFT PAGE: the doctors ===================== -->
+  <header class="chapter-head sm" style="grid-column: c1 / c8e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 32</div>
+    <h1>Healers and Thinkers</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c1 / c8e; grid-row: r3 / r3e; align-self: start">In the 400s BCE a sick Greek could turn to two kinds of healer. Doctors looked for natural causes and wrote down what they saw; the god Asclepius cured in dreams. <b>The same Greeks went to both.</b></p>
+
+  <figure class="fig p5c32s1-portrait" style="grid-column: c9 / c12e; grid-row: r1 / r3e">
+    <img data-img="c32s1-hippocrates-ostia" alt="A marble portrait bust of a bald, bearded older man with a furrowed brow, his nose damaged, a cloak over one shoulder.">
+    <figcaption><b>Is this him?</b> A Roman bust of the 100s CE, traditionally called Hippocrates, made centuries after his death. Museo Ostiense, Ostia.</figcaption>
+  </figure>
+
+  <div class="stack" style="grid-column: c1 / c4e; grid-row: r4 / r12e">
+    <div class="text">
+      <h3>A famous name</h3>
+      <p>We know surprisingly little about Hippocrates of Kos. Plato, writing in the 300s BCE, calls him a famous doctor who took paying students, and says he taught that the body can only be understood as a whole. The rest, from his birth around 460 BCE to his ending the plague at Athens <span class="xref" data-chapter="33">Chapter 33</span>, comes from biographies written centuries later.</p>
+      <p>About sixty to seventy medical works survive under his name, by many different authors. The earliest were probably written between about 440 and 400 BCE.</p>
+      <h3>Day by day</h3>
+      <p>The <i>Epidemics</i> follows real patients, with their addresses; some were enslaved. “Philiscus, who lived by the Wall” fell ill with a fever and died on the sixth day. Another man’s fever finally broke on the 17th. Of 42 detailed cases, 25 died, and the doctors wrote that down too.</p>
+      <h3>Blame the brain</h3>
+      <p><i>The Sacred Disease</i> says epilepsy “has a natural cause” and is no more divine than other illnesses. Its author put our feelings in the brain:</p>
+    </div>
+    <figure class="p5c32s1-pull">
+      <blockquote>“…from nothing else but thence (from the brain?) come joys, delights, laughter and sports, and sorrows, griefs…”</blockquote>
+      <cite><i>The Sacred Disease</i> · tr. F. Adams, 1849; the bracket is his</cite>
+    </figure>
+  </div>
+
+  <figure class="p5c32s1-diag" style="grid-column: c5 / c12e; grid-row: r4 / r9e">
+    <div class="p5c32s1-hd"><span class="p5c32s1-tag">A wrong idea</span><h3>The four humors</h3></div>
+<svg class="p5c32s1-wheel" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 125.4 100.0" width="125.4mm" height="100.0mm" role="img" aria-labelledby="p5c32s1-wt p5c32s1-wd">
+<title id="p5c32s1-wt">The four humors and the seasons, as in the treatise Nature of Man</title>
+<desc id="p5c32s1-wd">A wheel in four parts. Phlegm goes with winter, the coldest season, when phlegm grows with the rains and long nights. Blood goes with spring, moist and warm. Yellow bile goes with summer, dry and warm. Black bile goes with autumn, dry and beginning to cool. Arrows show the year turning.</desc>
+<defs><marker id="p5c32s1-ar" viewBox="0 0 6 6" refX="4.6" refY="3" markerWidth="2.4" markerHeight="2.4" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0.6 L5.4 3 L0 5.4 Z" fill="#5A5048"/></marker></defs>
+<style>
+  .p5c32s1 .p5c32s1-wheel text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-hum { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 700; font-size: 5.2px; text-anchor: middle; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-hl { fill: #F5EFE2; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-hd { fill: #1E1A17; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-sea { font-weight: 700; font-size: 3.0px; letter-spacing: .16em; fill: #1D5C85; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-q { font-size: 2.75px; fill: #1E1A17; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-qs { font-size: 2.6px; font-style: italic; fill: #5A5048; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-hub { font-size: 2.6px; font-style: italic; fill: #5A5048; text-anchor: middle; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-ring { fill: none; stroke: #5A5048; stroke-width: .28; }
+  .p5c32s1 .p5c32s1-wheel .p5c32s1-tick { stroke: #1D5C85; stroke-width: .3; }
+</style>
+<path class="p5c32s1-ring" d="M22.5 44.63 A40.7 40.7 0 0 1 56.33 10.8" marker-end="url(#p5c32s1-ar)"/>
+<path class="p5c32s1-ring" d="M69.07 10.8 A40.7 40.7 0 0 1 102.9 44.63" marker-end="url(#p5c32s1-ar)"/>
+<path class="p5c32s1-ring" d="M102.9 57.37 A40.7 40.7 0 0 1 69.07 91.2" marker-end="url(#p5c32s1-ar)"/>
+<path class="p5c32s1-ring" d="M56.33 91.2 A40.7 40.7 0 0 1 22.5 57.37" marker-end="url(#p5c32s1-ar)"/>
+<path d="M25.2 51 A37.5 37.5 0 0 1 62.7 13.5 L62.7 38.3 A12.7 12.7 0 0 0 50 51 Z" fill="#C9D9DC" stroke="#F5EFE2" stroke-width="0.9" stroke-linejoin="round"/>
+<path d="M0 -3.1 C1.5 -1.1 2.3 .2 2.3 1.2 A2.3 2.3 0 0 1 -2.3 1.2 C-2.3 .2 -1.5 -1.1 0 -3.1Z" transform="translate(45.38 27.48) scale(1.05)" fill="#F5EFE2"/>
+<text class="p5c32s1-hum p5c32s1-hd" x="45.38" y="36.28">Phlegm</text>
+<path d="M62.7 13.5 A37.5 37.5 0 0 1 100.2 51 L75.4 51 A12.7 12.7 0 0 0 62.7 38.3 Z" fill="#A8382B" stroke="#F5EFE2" stroke-width="0.9" stroke-linejoin="round"/>
+<path d="M0 -3.1 C1.5 -1.1 2.3 .2 2.3 1.2 A2.3 2.3 0 0 1 -2.3 1.2 C-2.3 .2 -1.5 -1.1 0 -3.1Z" transform="translate(80.02 27.48) scale(1.05)" fill="#E6A08F"/>
+<text class="p5c32s1-hum p5c32s1-hl" x="80.02" y="36.28">Blood</text>
+<path d="M100.2 51 A37.5 37.5 0 0 1 62.7 88.5 L62.7 63.7 A12.7 12.7 0 0 0 75.4 51 Z" fill="#D9A93E" stroke="#F5EFE2" stroke-width="0.9" stroke-linejoin="round"/>
+<path d="M0 -3.1 C1.5 -1.1 2.3 .2 2.3 1.2 A2.3 2.3 0 0 1 -2.3 1.2 C-2.3 .2 -1.5 -1.1 0 -3.1Z" transform="translate(80.02 62.12) scale(1.05)" fill="#F3D58C"/>
+<text class="p5c32s1-hum p5c32s1-hd" x="80.02" y="70.92">Yellow bile</text>
+<path d="M62.7 88.5 A37.5 37.5 0 0 1 25.2 51 L50 51 A12.7 12.7 0 0 0 62.7 63.7 Z" fill="#2E2722" stroke="#F5EFE2" stroke-width="0.9" stroke-linejoin="round"/>
+<path d="M0 -3.1 C1.5 -1.1 2.3 .2 2.3 1.2 A2.3 2.3 0 0 1 -2.3 1.2 C-2.3 .2 -1.5 -1.1 0 -3.1Z" transform="translate(45.38 62.12) scale(1.05)" fill="#6B5F54"/>
+<text class="p5c32s1-hum p5c32s1-hl" x="45.38" y="70.92">Black bile</text>
+<circle cx="62.7" cy="51.0" r="11.5" fill="#F5EFE2" stroke="#5A5048" stroke-width=".25"/>
+<text class="p5c32s1-hub" x="62.7" y="48.7">each fluid is</text>
+<text class="p5c32s1-hub" x="62.7" y="52">strongest in</text>
+<text class="p5c32s1-hub" x="62.7" y="55.3">its season</text>
+<text class="p5c32s1-sea" x="0.6" y="4.2">WINTER</text>
+<text class="p5c32s1-q" x="0.6" y="8.4">the coldest season;</text>
+<text class="p5c32s1-qs" x="0.6" y="11.9">phlegm grows with the</text>
+<text class="p5c32s1-qs" x="0.6" y="15.4">rains and long nights</text>
+<text class="p5c32s1-sea" x="124.8" y="4.2" text-anchor="end">SPRING</text>
+<text class="p5c32s1-q" x="124.8" y="8.4" text-anchor="end">moist and warm</text>
+<text class="p5c32s1-sea" x="124.8" y="93" text-anchor="end">SUMMER</text>
+<text class="p5c32s1-q" x="124.8" y="97.2" text-anchor="end">dry and warm</text>
+<text class="p5c32s1-sea" x="0.6" y="93">AUTUMN</text>
+<text class="p5c32s1-q" x="0.6" y="97.2">dry, beginning to cool</text>
+<line class="p5c32s1-tick" x1="30" y1="15.5" x2="31.52" y2="19.82"/>
+<line class="p5c32s1-tick" x1="95.4" y1="9" x2="93.88" y2="19.82"/>
+<line class="p5c32s1-tick" x1="95.4" y1="90.6" x2="93.88" y2="82.18"/>
+<line class="p5c32s1-tick" x1="30" y1="90.6" x2="31.52" y2="82.18"/>
+</svg>
+    <figcaption><b>Wrong, and long-lived.</b> From one treatise, <i>Nature of Man</i> (about 440–400 BCE), probably by Polybus, Hippocrates’ son-in-law. Most Hippocratic writers did not use it; Galen made it standard about 600 years later <span class="xref" data-chapter="43">Chapter 43</span>, and it lasted in European medicine for well over a thousand years.</figcaption>
+  </figure>
+
+  <aside class="box words" style="grid-column: c5 / c8e; grid-row: r10 / r12e">
+    <blockquote>I swear by Apollo the physician, and Æsculapius, and Health, and All-heal…</blockquote>
+    <p class="source">tr. F. Adams, 1849</p>
+    <p class="p5c32s1-after">It promises to give “no deadly medicine to any one if asked” and to keep secret what the doctor sees and hears. Nobody knows who wrote it or when; it is first mentioned in the first century CE.</p>
+  </aside>
+
+  <aside class="box myth" style="grid-column: c9 / c12e; grid-row: r10 / r12e">
+    <p class="claim">The Hippocratic Oath says “First, do no harm”.</p>
+    <p class="truth">Those words are not in it, though the Oath does promise, in other words, to keep patients from harm. The nearest saying, “to do good or to do no harm”, is in <i>Epidemics</i> I (tr. Adams, 1849). The Latin slogan <i>primum non nocere</i> first appears in print in the 1800s.</p>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE: the god ===================== -->
+  <figure class="hero" style="grid-column: c13 / bleed-r; grid-row: bleed-t / r5e; --pos: 50% 50%">
+    <img data-img="c32s1-incubation-relief" alt="A marble relief: a bearded god leans over a patient lying asleep on a couch, a woman stands behind him, and at the left a small group of worshippers with a child raise their hands.">
+    <figcaption class="top" style="left: 44mm; right: auto; max-width: 92mm"><b>The god at the bedside.</b> Asclepius tends a sleeping patient while worshippers look on, on a marble thank-offering, probably of the 300s BCE. Archaeological Museum of Piraeus.</figcaption>
+  </figure>
+
+  <div class="text cols-2" style="grid-column: c13 / c18e; grid-row: r6 / r9e">
+    <h3>Sleeping with the god</h3>
+    <p>At Epidauros, sick visitors slept in a long hall opposite Asclepius’ temple, hoping for a cure <span class="xref" data-chapter="12">Chapter 12</span>. No one was allowed to be born or to die inside the sacred grove. The famous stone temple, round tholos and sleeping hall were built after 380 BCE, after Hippocrates’ time.</p>
+    <h3>The god comes to Athens</h3>
+    <p>In 420/19 BCE, in the middle of a war, Asclepius came to Athens. An inscription says a man named Telemachos brought him up from the harbor at Zea, probably on a wagon, with Hygieia (Health). Later writers said Sophocles housed the god <span class="xref" data-chapter="28">Chapter 28</span>; the inscription names only Telemachos.</p>
+  </div>
+
+  <figure class="p5c32s1-votives" style="grid-column: c19 / c24e; grid-row: r6 / r9e">
+    <img data-img="c32s1-votive-leg" style="object-position: 50% 55%" alt="A pale limestone model of a human foot and lower leg on a grey background.">
+    <img data-img="c32s1-votive-eyes" style="object-position: 50% 50%" alt="A small rough limestone slab carved with a pair of eyes, on a grey background.">
+    <figcaption><b>Thank-you gifts.</b> After a cure, Greeks offered models of the body part healed. These limestone votives, a leg (300s or 200s BCE) and a pair of eyes (480–310 BCE), come from Cyprus. Metropolitan Museum of Art, New York.</figcaption>
+  </figure>
+
+  <div class="p5c32s1-cures" style="grid-column: c13 / c18e; grid-row: r10 / r12e">
+    <p class="p5c32s1-lbl">From the cure tablets</p>
+    <p class="p5c32s1-intro">Stones set up at Epidauros in the later 300s BCE list the god’s cures. Three, retold:</p>
+    <ol>
+      <li><b>No. 20</b>Lyson, a blind boy from Hermione, had his eyes treated by one of the sanctuary dogs while awake, and went home healed.</li>
+      <li><b>No. 33</b>Thersandros of Halieis was wasting away. A sacred snake rode home on his wagon, coiled round the axle, and he was cured.</li>
+      <li><b>No. 10</b>A porter smashed his master’s cup. A passer-by jeered that not even Asclepius could mend it. In the sanctuary it was whole.</li>
+    </ol>
+  </div>
+
+  <aside class="box p5c32s1-spot" style="grid-column: c19 / c24e; grid-row: r10 / r12e">
+<svg class="p5c32s1-staffs" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44.0 54.0" width="44.0mm" height="54.0mm" role="img" aria-labelledby="p5c32s1-st p5c32s1-sd">
+<title id="p5c32s1-st">Staff of Asclepius and caduceus of Hermes</title>
+<desc id="p5c32s1-sd">Left: a plain wooden staff with one snake coiled around it. Right: a slender herald's staff with two snakes winding around it in mirror image, their heads facing each other below a pair of small wings.</desc>
+<style>
+  .p5c32s1 .p5c32s1-staffs text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; text-anchor: middle; }
+  .p5c32s1 .p5c32s1-staffs .p5c32s1-nm { font-weight: 700; font-size: 2.8px; letter-spacing: .1em; fill: #1D5C85; }
+  .p5c32s1 .p5c32s1-staffs .p5c32s1-ct { font-size: 2.65px; font-style: italic; fill: #5A5048; }
+</style>
+<path d="M14.89 37.33 L14.83 37.06 L14.73 36.8 L14.59 36.54 L14.4 36.27 L14.17 36.01 L13.9 35.75 L13.6 35.49 L13.28 35.23 L12.92 34.96 L12.55 34.7 L12.16 34.44 L11.77 34.17 L11.37 33.91 L10.97 33.65 L10.58 33.39 L10.2 33.12 L9.84 32.86 L9.5 32.6 L9.19 32.34 L8.91 32.08 L8.67 31.81 L8.47 31.55 L8.31 31.29 L8.19 31.02 L8.12 30.76 L8.1 30.5" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M14.89 37.33 L14.83 37.06 L14.73 36.8 L14.59 36.54 L14.4 36.27 L14.17 36.01 L13.9 35.75 L13.6 35.49 L13.28 35.23 L12.92 34.96 L12.55 34.7 L12.16 34.44 L11.77 34.17 L11.37 33.91 L10.97 33.65 L10.58 33.39 L10.2 33.12 L9.84 32.86 L9.5 32.6 L9.19 32.34 L8.91 32.08 L8.67 31.81 L8.47 31.55 L8.31 31.29 L8.19 31.02 L8.12 30.76 L8.1 30.5" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M14.9 23.41 L14.86 23.15 L14.77 22.89 L14.64 22.62 L14.47 22.36 L14.25 22.1 L14 21.84 L13.71 21.57 L13.39 21.31 L13.04 21.05 L12.68 20.79 L12.29 20.52 L11.9 20.26 L11.5 20 L11.1 19.74 L10.71 19.47 L10.32 19.21 L9.96 18.95 L9.61 18.69 L9.29 18.43 L9 18.16 L8.75 17.9 L8.53 17.64 L8.36 17.38 L8.23 17.11 L8.14 16.85 L8.1 16.59" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M14.9 23.41 L14.86 23.15 L14.77 22.89 L14.64 22.62 L14.47 22.36 L14.25 22.1 L14 21.84 L13.71 21.57 L13.39 21.31 L13.04 21.05 L12.68 20.79 L12.29 20.52 L11.9 20.26 L11.5 20 L11.1 19.74 L10.71 19.47 L10.32 19.21 L9.96 18.95 L9.61 18.69 L9.29 18.43 L9 18.16 L8.75 17.9 L8.53 17.64 L8.36 17.38 L8.23 17.11 L8.14 16.85 L8.1 16.59" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M11.3 4.5 C10.3 16 12.4 30 11.5 44.5" fill="none" stroke="#8A5F1C" stroke-width="1.7" stroke-linecap="round"/>
+<ellipse cx="11.25" cy="4.6" rx="1.4" ry="1.0" fill="#8A5F1C"/>
+<path d="M11.5 41 L11.9 40.74 L12.29 40.48 L12.68 40.21 L13.04 39.95 L13.39 39.69 L13.71 39.42 L14 39.16 L14.25 38.9 L14.47 38.64 L14.64 38.38 L14.77 38.11 L14.86 37.85 L14.9 37.59" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M11.5 41 L11.9 40.74 L12.29 40.48 L12.68 40.21 L13.04 39.95 L13.39 39.69 L13.71 39.42 L14 39.16 L14.25 38.9 L14.47 38.64 L14.64 38.38 L14.77 38.11 L14.86 37.85 L14.9 37.59" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M8.12 30.24 L8.19 29.98 L8.31 29.71 L8.47 29.45 L8.67 29.19 L8.91 28.92 L9.19 28.66 L9.5 28.4 L9.84 28.14 L10.2 27.88 L10.58 27.61 L10.97 27.35 L11.37 27.09 L11.77 26.82 L12.16 26.56 L12.55 26.3 L12.92 26.04 L13.28 25.77 L13.6 25.51 L13.9 25.25 L14.17 24.99 L14.4 24.72 L14.59 24.46 L14.73 24.2 L14.83 23.94 L14.89 23.67" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M8.12 30.24 L8.19 29.98 L8.31 29.71 L8.47 29.45 L8.67 29.19 L8.91 28.92 L9.19 28.66 L9.5 28.4 L9.84 28.14 L10.2 27.88 L10.58 27.61 L10.97 27.35 L11.37 27.09 L11.77 26.82 L12.16 26.56 L12.55 26.3 L12.92 26.04 L13.28 25.77 L13.6 25.51 L13.9 25.25 L14.17 24.99 L14.4 24.72 L14.59 24.46 L14.73 24.2 L14.83 23.94 L14.89 23.67" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M8.11 16.32 L8.17 16.06 L8.27 15.8 L8.41 15.54 L8.6 15.28 L8.83 15.01 L9.1 14.75 L9.4 14.49 L9.72 14.23 L10.08 13.96 L10.45 13.7 L10.84 13.44 L11.23 13.18 L11.63 12.91 L12.03 12.65 L12.42 12.39 L12.8 12.12 L13.16 11.86 L13.5 11.6 L13.81 11.34 L14.09 11.08 L14.33 10.81 L14.53 10.55 L14.69 10.29 L14.81 10.03 L14.88 9.76 L14.9 9.5" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M8.11 16.32 L8.17 16.06 L8.27 15.8 L8.41 15.54 L8.6 15.28 L8.83 15.01 L9.1 14.75 L9.4 14.49 L9.72 14.23 L10.08 13.96 L10.45 13.7 L10.84 13.44 L11.23 13.18 L11.63 12.91 L12.03 12.65 L12.42 12.39 L12.8 12.12 L13.16 11.86 L13.5 11.6 L13.81 11.34 L14.09 11.08 L14.33 10.81 L14.53 10.55 L14.69 10.29 L14.81 10.03 L14.88 9.76 L14.9 9.5" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<ellipse cx="16.1" cy="8.5" rx="1.6" ry="1.05" fill="#5E6B34" stroke="#3F4A22" stroke-width=".3" transform="rotate(-25 16.1 8.5)"/>
+<text class="p5c32s1-nm" x="11.5" y="49.2">ASCLEPIUS</text>
+<text class="p5c32s1-ct" x="11.5" y="52.6">one snake</text>
+<path d="M36.09 36.73 L36.05 36.49 L35.98 36.25 L35.88 36.01 L35.75 35.77 L35.59 35.54 L35.41 35.3 L35.21 35.06 L34.98 34.83 L34.73 34.59 L34.46 34.35 L34.18 34.11 L33.88 33.88 L33.57 33.64 L33.25 33.4 L32.92 33.16 L32.59 32.92 L32.26 32.69 L31.94 32.45 L31.61 32.21 L31.3 31.98 L30.99 31.74 L30.7 31.5 L30.42 31.26 L30.16 31.02 L29.92 30.79 L29.7 30.55 L29.51 30.31 L29.34 30.07 L29.19 29.84 L29.08 29.6 L28.99 29.36 L28.93 29.12 L28.9 28.89" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M36.09 36.73 L36.05 36.49 L35.98 36.25 L35.88 36.01 L35.75 35.77 L35.59 35.54 L35.41 35.3 L35.21 35.06 L34.98 34.83 L34.73 34.59 L34.46 34.35 L34.18 34.11 L33.88 33.88 L33.57 33.64 L33.25 33.4 L32.92 33.16 L32.59 32.92 L32.26 32.69 L31.94 32.45 L31.61 32.21 L31.3 31.98 L30.99 31.74 L30.7 31.5 L30.42 31.26 L30.16 31.02 L29.92 30.79 L29.7 30.55 L29.51 30.31 L29.34 30.07 L29.19 29.84 L29.08 29.6 L28.99 29.36 L28.93 29.12 L28.9 28.89" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M36.1 20.57 L36.08 20.34 L36.02 20.1 L35.94 19.86 L35.83 19.62 L35.69 19.39 L35.52 19.15 L35.33 18.91 L35.11 18.68 L34.87 18.44 L34.62 18.2 L34.34 17.96 L34.05 17.73 L33.75 17.49 L33.43 17.25 L33.11 17.01 L32.78 16.78 L32.45 16.54 L32.12 16.3 L31.8 16.06 L31.48 15.82 L31.17 15.59 L30.87 15.35 L30.58 15.11 L30.31 14.88 L30.06 14.64 L29.82 14.4 L29.62 14.16 L29.43 13.93 L29.27 13.69 L29.14 13.45 L29.04 13.21 L28.96 12.98 L28.92 12.74 L28.9 12.5" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M36.1 20.57 L36.08 20.34 L36.02 20.1 L35.94 19.86 L35.83 19.62 L35.69 19.39 L35.52 19.15 L35.33 18.91 L35.11 18.68 L34.87 18.44 L34.62 18.2 L34.34 17.96 L34.05 17.73 L33.75 17.49 L33.43 17.25 L33.11 17.01 L32.78 16.78 L32.45 16.54 L32.12 16.3 L31.8 16.06 L31.48 15.82 L31.17 15.59 L30.87 15.35 L30.58 15.11 L30.31 14.88 L30.06 14.64 L29.82 14.4 L29.62 14.16 L29.43 13.93 L29.27 13.69 L29.14 13.45 L29.04 13.21 L28.96 12.98 L28.92 12.74 L28.9 12.5" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M28.91 36.73 L28.95 36.49 L29.02 36.25 L29.12 36.01 L29.25 35.77 L29.41 35.54 L29.59 35.3 L29.79 35.06 L30.02 34.83 L30.27 34.59 L30.54 34.35 L30.82 34.11 L31.12 33.88 L31.43 33.64 L31.75 33.4 L32.08 33.16 L32.41 32.92 L32.74 32.69 L33.06 32.45 L33.39 32.21 L33.7 31.98 L34.01 31.74 L34.3 31.5 L34.58 31.26 L34.84 31.02 L35.08 30.79 L35.3 30.55 L35.49 30.31 L35.66 30.07 L35.81 29.84 L35.92 29.6 L36.01 29.36 L36.07 29.12 L36.1 28.89" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M28.91 36.73 L28.95 36.49 L29.02 36.25 L29.12 36.01 L29.25 35.77 L29.41 35.54 L29.59 35.3 L29.79 35.06 L30.02 34.83 L30.27 34.59 L30.54 34.35 L30.82 34.11 L31.12 33.88 L31.43 33.64 L31.75 33.4 L32.08 33.16 L32.41 32.92 L32.74 32.69 L33.06 32.45 L33.39 32.21 L33.7 31.98 L34.01 31.74 L34.3 31.5 L34.58 31.26 L34.84 31.02 L35.08 30.79 L35.3 30.55 L35.49 30.31 L35.66 30.07 L35.81 29.84 L35.92 29.6 L36.01 29.36 L36.07 29.12 L36.1 28.89" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M28.9 20.57 L28.92 20.34 L28.98 20.1 L29.06 19.86 L29.17 19.62 L29.31 19.39 L29.48 19.15 L29.67 18.91 L29.89 18.68 L30.13 18.44 L30.38 18.2 L30.66 17.96 L30.95 17.73 L31.25 17.49 L31.57 17.25 L31.89 17.01 L32.22 16.78 L32.55 16.54 L32.88 16.3 L33.2 16.06 L33.52 15.82 L33.83 15.59 L34.13 15.35 L34.42 15.11 L34.69 14.88 L34.94 14.64 L35.18 14.4 L35.38 14.16 L35.57 13.93 L35.73 13.69 L35.86 13.45 L35.96 13.21 L36.04 12.98 L36.08 12.74 L36.1 12.5" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M28.9 20.57 L28.92 20.34 L28.98 20.1 L29.06 19.86 L29.17 19.62 L29.31 19.39 L29.48 19.15 L29.67 18.91 L29.89 18.68 L30.13 18.44 L30.38 18.2 L30.66 17.96 L30.95 17.73 L31.25 17.49 L31.57 17.25 L31.89 17.01 L32.22 16.78 L32.55 16.54 L32.88 16.3 L33.2 16.06 L33.52 15.82 L33.83 15.59 L34.13 15.35 L34.42 15.11 L34.69 14.88 L34.94 14.64 L35.18 14.4 L35.38 14.16 L35.57 13.93 L35.73 13.69 L35.86 13.45 L35.96 13.21 L36.04 12.98 L36.08 12.74 L36.1 12.5" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<line x1="32.5" y1="6.5" x2="32.5" y2="44.5" stroke="#B8892B" stroke-width="1.1" stroke-linecap="round"/>
+<circle cx="32.5" cy="6.0" r="1.2" fill="#B8892B"/>
+<path d="M31.7 9.2 C28.7 6.4 25.3 5.6 23.1 6.0 C24.7 7.2 24.1 8.0 26.3 8.9 C25.7 9.6 26.7 10.3 28.7 10.5 C29.7 10.6 30.7 10.3 31.7 10.2 Z" fill="#D9C79A" stroke="#8A5F1C" stroke-width=".28" stroke-linejoin="round"/>
+<path d="M33.3 9.2 C36.3 6.4 39.7 5.6 41.9 6.0 C40.3 7.2 40.9 8.0 38.7 8.9 C39.3 9.6 38.3 10.3 36.3 10.5 C35.3 10.6 34.3 10.3 33.3 10.2 Z" fill="#D9C79A" stroke="#8A5F1C" stroke-width=".28" stroke-linejoin="round"/>
+<path d="M32.5 41 L32.83 40.76 L33.16 40.52 L33.48 40.29 L33.79 40.05 L34.09 39.81 L34.38 39.58 L34.65 39.34 L34.91 39.1 L35.14 38.86 L35.36 38.62 L35.54 38.39 L35.71 38.15 L35.84 37.91 L35.95 37.67 L36.03 37.44 L36.08 37.2 L36.1 36.96" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M32.5 41 L32.83 40.76 L33.16 40.52 L33.48 40.29 L33.79 40.05 L34.09 39.81 L34.38 39.58 L34.65 39.34 L34.91 39.1 L35.14 38.86 L35.36 38.62 L35.54 38.39 L35.71 38.15 L35.84 37.91 L35.95 37.67 L36.03 37.44 L36.08 37.2 L36.1 36.96" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M28.9 28.65 L28.94 28.41 L29 28.17 L29.09 27.94 L29.21 27.7 L29.36 27.46 L29.53 27.23 L29.73 26.99 L29.95 26.75 L30.2 26.51 L30.46 26.27 L30.74 26.04 L31.04 25.8 L31.34 25.56 L31.66 25.32 L31.98 25.09 L32.31 24.85 L32.64 24.61 L32.97 24.38 L33.29 24.14 L33.61 23.9 L33.92 23.66 L34.22 23.43 L34.5 23.19 L34.77 22.95 L35.01 22.71 L35.24 22.47 L35.44 22.24 L35.62 22 L35.77 21.76 L35.89 21.52 L35.99 21.29 L36.06 21.05 L36.09 20.81" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M28.9 28.65 L28.94 28.41 L29 28.17 L29.09 27.94 L29.21 27.7 L29.36 27.46 L29.53 27.23 L29.73 26.99 L29.95 26.75 L30.2 26.51 L30.46 26.27 L30.74 26.04 L31.04 25.8 L31.34 25.56 L31.66 25.32 L31.98 25.09 L32.31 24.85 L32.64 24.61 L32.97 24.38 L33.29 24.14 L33.61 23.9 L33.92 23.66 L34.22 23.43 L34.5 23.19 L34.77 22.95 L35.01 22.71 L35.24 22.47 L35.44 22.24 L35.62 22 L35.77 21.76 L35.89 21.52 L35.99 21.29 L36.06 21.05 L36.09 20.81" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M32.5 41 L32.17 40.76 L31.84 40.52 L31.52 40.29 L31.21 40.05 L30.91 39.81 L30.62 39.58 L30.35 39.34 L30.09 39.1 L29.86 38.86 L29.64 38.62 L29.46 38.39 L29.29 38.15 L29.16 37.91 L29.05 37.67 L28.97 37.44 L28.92 37.2 L28.9 36.96" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M32.5 41 L32.17 40.76 L31.84 40.52 L31.52 40.29 L31.21 40.05 L30.91 39.81 L30.62 39.58 L30.35 39.34 L30.09 39.1 L29.86 38.86 L29.64 38.62 L29.46 38.39 L29.29 38.15 L29.16 37.91 L29.05 37.67 L28.97 37.44 L28.92 37.2 L28.9 36.96" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<path d="M36.1 28.65 L36.06 28.41 L36 28.17 L35.91 27.94 L35.79 27.7 L35.64 27.46 L35.47 27.23 L35.27 26.99 L35.05 26.75 L34.8 26.51 L34.54 26.27 L34.26 26.04 L33.96 25.8 L33.66 25.56 L33.34 25.32 L33.02 25.09 L32.69 24.85 L32.36 24.61 L32.03 24.38 L31.71 24.14 L31.39 23.9 L31.08 23.66 L30.78 23.43 L30.5 23.19 L30.23 22.95 L29.99 22.71 L29.76 22.47 L29.56 22.24 L29.38 22 L29.23 21.76 L29.11 21.52 L29.01 21.29 L28.94 21.05 L28.91 20.81" fill="none" stroke="#3F4A22" stroke-width="1.9" stroke-linecap="round"/>
+<path d="M36.1 28.65 L36.06 28.41 L36 28.17 L35.91 27.94 L35.79 27.7 L35.64 27.46 L35.47 27.23 L35.27 26.99 L35.05 26.75 L34.8 26.51 L34.54 26.27 L34.26 26.04 L33.96 25.8 L33.66 25.56 L33.34 25.32 L33.02 25.09 L32.69 24.85 L32.36 24.61 L32.03 24.38 L31.71 24.14 L31.39 23.9 L31.08 23.66 L30.78 23.43 L30.5 23.19 L30.23 22.95 L29.99 22.71 L29.76 22.47 L29.56 22.24 L29.38 22 L29.23 21.76 L29.11 21.52 L29.01 21.29 L28.94 21.05 L28.91 20.81" fill="none" stroke="#5E6B34" stroke-width="1.35" stroke-linecap="round"/>
+<ellipse cx="28" cy="11.6" rx="1.5" ry="1.0" fill="#5E6B34" stroke="#3F4A22" stroke-width=".3" transform="rotate(-20 28 11.6)"/>
+<ellipse cx="37" cy="11.6" rx="1.5" ry="1.0" fill="#5E6B34" stroke="#3F4A22" stroke-width=".3" transform="rotate(20 37 11.6)"/>
+<text class="p5c32s1-nm" x="32.5" y="49.2">HERMES</text>
+<text class="p5c32s1-ct" x="32.5" y="52.6">two snakes, wings</text>
+</svg>
+    <div class="p5c32s1-st">
+      <h3>One snake or two?</h3>
+      <p>Asclepius’ staff has one snake. The caduceus, Hermes’ herald’s staff, has two, often with wings. In 1902 the US Army’s medical corps chose the caduceus as its badge, mixing up the two staffs.</p>
+    </div>
+  </aside>
+
+</section>
