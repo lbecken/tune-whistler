@@ -39,13 +39,6 @@
    "size": 8
   },
   {
-   "text": "BLACK SEA",
-   "kind": "sea",
-   "lon": 34.5,
-   "lat": 42.05,
-   "size": 8
-  },
-  {
    "text": "Nile",
    "kind": "river",
    "lon": 31.55,
@@ -73,15 +66,6 @@
    "lat": 29.2,
    "color": "#6A625B",
    "size": 8
-  },
-  {
-   "text": "MESOPOTAMIA",
-   "kind": "region",
-   "lon": 42.6,
-   "lat": 33.9,
-   "color": "#6A625B",
-   "size": 7.4,
-   "rotate": -30
   },
   {
    "text": "Athens",
@@ -195,16 +179,16 @@
   "title": "The Seven Wonders",
   "subtitle": "Antipater’s seven, around 100 BCE, and the Lighthouse",
   "position": [
-   62,
+   58,
    5
   ],
-  "size": 13
+  "size": 12
  },
  "legend": {
   "title": null,
   "position": [
-   128,
-   5
+   94,
+   30
   ],
   "width": 58,
   "size": 7,
