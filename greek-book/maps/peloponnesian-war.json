@@ -1,0 +1,531 @@
+{
+ "title": "Greece at war, 431–404 BCE",
+ "description": "War map of the Peloponnesian War. City dots show the sides in 431 BCE as Thucydides lists them (2.9): Athens and its allies blue, Sparta and its allies red, neutrals grey. Numbered markers 1 to 14 show the main events of the war from 435 to 403 BCE. Modern coastline. Coordinates from Pleiades.",
+ "size": [
+  306.9,
+  178.4
+ ],
+ "bbox": [
+  18.9,
+  35.85,
+  32.5,
+  42
+ ],
+ "fit": "cover",
+ "accent": "#6E3B3B",
+ "layers": {
+  "relief": true
+ },
+ "gutter": {
+  "at": 216,
+  "width_mm": 24
+ },
+ "legend": false,
+ "scalebar": false,
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 25,
+   "lat": 39.3
+  },
+  {
+   "text": "IONIAN SEA",
+   "kind": "sea",
+   "lon": 19.55,
+   "lat": 38.35,
+   "rotate": -62
+  },
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 26.3,
+   "lat": 36.05
+  },
+  {
+   "text": "BLACK SEA",
+   "kind": "sea",
+   "lon": 30.6,
+   "lat": 41.75
+  },
+  {
+   "text": "PERSIAN EMPIRE",
+   "kind": "region",
+   "lon": 30.6,
+   "lat": 39,
+   "color": "#7A5A70",
+   "size": 9,
+   "spacing": 0.3
+  },
+  {
+   "text": "MACEDON",
+   "kind": "region",
+   "lon": 22.1,
+   "lat": 40.75,
+   "size": 7.4
+  },
+  {
+   "text": "THESSALY",
+   "kind": "region",
+   "lon": 22.15,
+   "lat": 39.5,
+   "size": 7.4
+  },
+  {
+   "text": "THRACE",
+   "kind": "region",
+   "lon": 25.6,
+   "lat": 41.35,
+   "size": 7.4
+  },
+  {
+   "text": "IONIA",
+   "kind": "region",
+   "lon": 27.75,
+   "lat": 38.45,
+   "color": "#1D5C85",
+   "size": 7.4,
+   "italic": true
+  },
+  {
+   "text": "ACARNANIA",
+   "kind": "region",
+   "lon": 21.25,
+   "lat": 38.78,
+   "color": "#1D5C85",
+   "size": 7,
+   "sub": "mostly with Athens",
+   "subSize": 7
+  },
+  {
+   "text": "BOEOTIA",
+   "kind": "region",
+   "lon": 23.05,
+   "lat": 38.48,
+   "color": "#A3232E",
+   "size": 7
+  },
+  {
+   "text": "PHOCIS",
+   "kind": "region",
+   "lon": 22.55,
+   "lat": 38.62,
+   "color": "#A3232E",
+   "size": 7
+  },
+  {
+   "text": "LOCRIS",
+   "kind": "region",
+   "lon": 22.95,
+   "lat": 38.78,
+   "color": "#A3232E",
+   "size": 7
+  },
+  {
+   "text": "ACHAEA",
+   "kind": "region",
+   "lon": 21.75,
+   "lat": 38,
+   "color": "#7D746B",
+   "size": 7,
+   "sub": "neutral",
+   "subSize": 7
+  },
+  {
+   "text": "Athens",
+   "kind": "capital",
+   "lon": 23.72,
+   "lat": 37.97,
+   "color": "#1D5C85",
+   "symbolColor": "#1D5C85",
+   "size": 9.5,
+   "pos": "E"
+  },
+  {
+   "text": "Sparta",
+   "kind": "capital",
+   "lon": 22.42,
+   "lat": 37.08,
+   "color": "#A3232E",
+   "symbolColor": "#A3232E",
+   "size": 9.5
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Piraeus",
+   "lon": 23.64,
+   "lat": 37.94,
+   "pos": "S",
+   "size": 7
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Plataea",
+   "lon": 23.27,
+   "lat": 38.22,
+   "pos": "S"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Naupactus",
+   "lon": 21.83,
+   "lat": 38.4,
+   "sub": "Messenians",
+   "subSize": 7,
+   "pos": "N"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Corcyra",
+   "lon": 19.91,
+   "lat": 39.61,
+   "sub": "sent ships",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Zacynthus",
+   "lon": 20.9,
+   "lat": 37.79,
+   "pos": "W"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Mytilene",
+   "lon": 26.55,
+   "lat": 39.11,
+   "sub": "Lesbos sent ships",
+   "subSize": 7,
+   "pos": "NW"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Chios",
+   "lon": 26.13,
+   "lat": 38.37,
+   "sub": "sent ships",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Samos",
+   "lon": 26.94,
+   "lat": 37.69,
+   "pos": "SW"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Thasos",
+   "lon": 24.72,
+   "lat": 40.78,
+   "pos": "S"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Lampsacus",
+   "lon": 26.7,
+   "lat": 40.35,
+   "pos": "E"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Corinth",
+   "lon": 22.88,
+   "lat": 37.91,
+   "pos": "SW"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Sicyon",
+   "lon": 22.71,
+   "lat": 37.98,
+   "pos": "N"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Pellene",
+   "lon": 22.08,
+   "lat": 38.25,
+   "pos": "N"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Elis",
+   "lon": 21.37,
+   "lat": 37.89,
+   "pos": "S"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Megara",
+   "lon": 23.34,
+   "lat": 37.99,
+   "pos": "S"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Thebes",
+   "lon": 23.32,
+   "lat": 38.32,
+   "pos": "NE"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Ambracia",
+   "lon": 20.99,
+   "lat": 39.15,
+   "pos": "E"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Anactorium",
+   "lon": 20.84,
+   "lat": 38.92,
+   "pos": "E"
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Leucas",
+   "lon": 20.65,
+   "lat": 38.7,
+   "pos": "W"
+  },
+  {
+   "kind": "city",
+   "color": "#7D746B",
+   "text": "Argos",
+   "lon": 22.72,
+   "lat": 37.63,
+   "pos": "E",
+   "sub": "neutral",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#7D746B",
+   "text": "Melos",
+   "lon": 24.49,
+   "lat": 36.73,
+   "pos": "W",
+   "sub": "neutral",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#7D746B",
+   "text": "Thera",
+   "lon": 25.43,
+   "lat": 36.42,
+   "pos": "E",
+   "sub": "neutral",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#2E2620",
+   "text": "Epidamnus",
+   "lon": 19.45,
+   "lat": 41.32,
+   "pos": "E"
+  },
+  {
+   "kind": "city",
+   "badge": "2",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Potidaea",
+   "lon": 23.33,
+   "lat": 40.19,
+   "pos": "W"
+  },
+  {
+   "kind": "city",
+   "badge": "6",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Pylos",
+   "lon": 21.66,
+   "lat": 36.95,
+   "pos": "W",
+   "sub": "and Sphacteria",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "badge": "7",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Amphipolis",
+   "lon": 23.84,
+   "lat": 40.83,
+   "pos": "N"
+  },
+  {
+   "kind": "city",
+   "badge": "9",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Decelea",
+   "lon": 23.79,
+   "lat": 38.13,
+   "pos": "E"
+  },
+  {
+   "kind": "city",
+   "badge": "10",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Cyzicus",
+   "lon": 27.88,
+   "lat": 40.39,
+   "pos": "N"
+  },
+  {
+   "kind": "city",
+   "badge": "11",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Notion",
+   "lon": 27.2,
+   "lat": 38,
+   "pos": "E"
+  },
+  {
+   "kind": "city",
+   "badge": "12",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Arginusae",
+   "lon": 26.79,
+   "lat": 39.01,
+   "pos": "E",
+   "sub": "islands",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "badge": "13",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Aegospotami",
+   "lon": 26.6,
+   "lat": 40.33,
+   "pos": "W"
+  },
+  {
+   "kind": "city",
+   "badge": "14",
+   "badgeColor": "#2E2620",
+   "color": "#2E2620",
+   "weight": 600,
+   "text": "Phyle",
+   "lon": 23.64,
+   "lat": 38.14,
+   "pos": "N"
+  },
+  {
+   "text": "To Sicily: the expedition\nof 415–413 BCE",
+   "kind": "note",
+   "size": 7,
+   "color": "#1D5C85",
+   "lon": 19.25,
+   "lat": 39.05,
+   "italic": true
+  }
+ ],
+ "markers": [
+  {
+   "type": "badge",
+   "n": "1",
+   "lon": 23.27,
+   "lat": 38.22,
+   "dx": -3.4,
+   "dy": 0.4,
+   "color": "#2E2620"
+  },
+  {
+   "type": "badge",
+   "n": "3",
+   "lon": 19.91,
+   "lat": 39.61,
+   "dx": 0,
+   "dy": -3.6,
+   "color": "#2E2620"
+  },
+  {
+   "type": "badge",
+   "n": "4",
+   "lon": 23.34,
+   "lat": 37.99,
+   "dx": -3.4,
+   "dy": 0,
+   "color": "#2E2620"
+  },
+  {
+   "type": "badge",
+   "n": "5",
+   "lon": 26.55,
+   "lat": 39.11,
+   "dx": 3.4,
+   "dy": 0,
+   "color": "#2E2620"
+  },
+  {
+   "type": "badge",
+   "n": "8",
+   "lon": 24.49,
+   "lat": 36.73,
+   "dx": 0,
+   "dy": -3.6,
+   "color": "#2E2620"
+  }
+ ],
+ "routes": [
+  {
+   "points": [
+    [
+     19.75,
+     39.35
+    ],
+    [
+     18.95,
+     39.32
+    ]
+   ],
+   "color": "#1D5C85",
+   "width": 1.3,
+   "style": "dashed",
+   "arrows": "end",
+   "casing": false
+  }
+ ]
+}

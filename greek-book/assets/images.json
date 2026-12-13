@@ -6410,6 +6410,25 @@
       5256
     ]
   },
+  "c33s1-sweerts-plague": {
+    "file": "assets/img/c33s1-sweerts-plague.jpg",
+    "title": "Michael Sweerts, Plague in an Ancient City, c. 1650–1652, LACMA AC1997.10.1",
+    "author": "Michiel Sweerts",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Plague_in_an_Ancient_City_LACMA_AC1997.10.1_(1_of_2).jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Plague_in_an_Ancient_City_LACMA_AC1997.10.1_%281_of_2%29.jpg",
+    "width": 2100,
+    "height": 1459,
+    "note": "",
+    "ref": "File:Plague in an Ancient City LACMA AC1997.10.1 (1 of 2).jpg",
+    "credit": "Image: http://collections.lacma.org/sites/default/files/remote_images/piction/ma-31770455-O3.jpg Gallery: http://collections.lacma.org/node/183358 archive copy at the Wayback Machine",
+    "sourceSize": [
+      2100,
+      1459
+    ]
+  },
   "c33s2-holkham-thucydides": {
     "file": "assets/img/c33s2-holkham-thucydides.jpg",
     "title": "The Holkham bust of Thucydides, photograph in a book of 1878 (Rijksmuseum RP-F-2001-7-36-1)",
@@ -6458,6 +6477,31 @@
     "sourceSize": [
       7278,
       4928
+    ]
+  },
+  "c33s2-sphacteria": {
+    "file": "assets/img/c33s2-sphacteria.jpg",
+    "title": "Sphacteria island seen across the Sykia channel, Pylos, 2022",
+    "author": "Chris06",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Sykia_Channel_and_Sphacteria_Island_(3).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/2022_Sykia_Channel_and_Sphacteria_Island_%283%29.jpg/3840px-2022_Sykia_Channel_and_Sphacteria_Island_%283%29.jpg",
+    "width": 2600,
+    "height": 1209,
+    "note": "",
+    "ref": "File:2022 Sykia Channel and Sphacteria Island (3).jpg",
+    "credit": "Own work",
+    "crop": [
+      0,
+      0.24,
+      1,
+      0.62
+    ],
+    "sourceSize": [
+      4000,
+      3000
     ]
   },
   "c33s3-ear-of-dionysius": {

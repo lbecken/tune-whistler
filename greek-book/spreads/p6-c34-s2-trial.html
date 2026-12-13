@@ -16,15 +16,16 @@
 
     /* the trial, step by step */
     .p6c34s2 .p6c34s2-steps { list-style: none; margin: 0; padding: 0; counter-reset: p6c34s2st; display: grid;
-      grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr 1fr; gap: 3.4mm 4mm; flex: 1 1 auto; min-height: 0; }
+      grid-template-columns: 1fr 1fr; grid-template-rows: auto auto auto; align-content: stretch; gap: 3.4mm 4mm; flex: 1 1 auto; min-height: 0; }
     .p6c34s2 .p6c34s2-steps > li { counter-increment: p6c34s2st; background: var(--paper-deep); padding: 2.6mm 3.2mm 2.6mm 13mm;
       position: relative; display: flex; flex-direction: column; gap: 1.2mm; min-height: 0; }
     .p6c34s2 .p6c34s2-steps > li::before { content: counter(p6c34s2st); position: absolute; left: 3mm; top: 2.4mm;
       font: 600 20pt/1 var(--f-display); color: var(--accent); }
-    .p6c34s2 .p6c34s2-steps h4 { font: 700 8.4pt/1.1 var(--f-sans); margin: 0; color: var(--ink); letter-spacing: .02em; }
-    .p6c34s2 .p6c34s2-steps p { font: 400 8.1pt/11pt var(--f-sans); margin: 0; color: var(--ink); }
-    .p6c34s2 .p6c34s2-steps p.p6c34s2-qq { font: italic 400 8.8pt/11.6pt var(--f-serif); }
-    .p6c34s2 .p6c34s2-steps .p6c34s2-src { margin-top: auto; }
+    .p6c34s2 .p6c34s2-steps h4 { font: 700 9pt/1.1 var(--f-sans); margin: 0; color: var(--ink); letter-spacing: .02em; }
+    .p6c34s2 .p6c34s2-steps p { font: 400 8.6pt/11.8pt var(--f-sans); margin: 0; color: var(--ink); }
+    .p6c34s2 .p6c34s2-steps p.p6c34s2-qq { font: italic 400 9.8pt/12.6pt var(--f-serif); }
+    .p6c34s2 .p6c34s2-steps p.p6c34s2-src { font-size: 7.2pt; line-height: 9.4pt; color: var(--ink-soft); }
+    
 
     /* vote graphic */
     .p6c34s2 .p6c34s2-vote svg { width: 100%; height: auto; display: block; }
@@ -36,7 +37,7 @@
 
     /* pull quote */
     .p6c34s2 .p6c34s2-pull { margin: 0; padding: 2.6mm 0; }
-    .p6c34s2 .p6c34s2-pull blockquote { font-size: 17pt; line-height: 20pt; margin: 1.6mm 0; }
+    .p6c34s2 .p6c34s2-pull blockquote { font-size: 22pt; line-height: 26pt; margin: 2mm 0; }
 
     /* hero badges and key */
     .p6c34s2 .p6c34s2-hero { position: relative; }
@@ -49,16 +50,18 @@
 
     /* the last day */
     .p6c34s2 .p6c34s2-death blockquote { margin: 0; padding-left: 3mm; border-left: .6mm solid var(--accent);
-      font: italic 400 9pt/12.4pt var(--f-serif); color: var(--ink); }
+      font: italic 400 10.6pt/14.8pt var(--f-serif); color: var(--ink); }
+    .p6c34s2 .p6c34s2-death p, .p6c34s2 .p6c34s2-held p { font-size: 9.6pt; line-height: 13.6pt; }
 
+    .p6c34s2 .p6c34s2-body p.p6c34s2-after { margin-top: auto; text-indent: 0; padding: 2.6mm 3.2mm; background: var(--paper-deep); }
     /* photo panels */
     .p6c34s2 .p6c34s2-ph { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; min-height: 0; }
     .p6c34s2 .p6c34s2-ph img { width: 100%; flex: 1 1 auto; min-height: 0; object-fit: cover; }
     .p6c34s2 .p6c34s2-ph figcaption { font: 400 7.2pt/9.4pt var(--f-sans); color: var(--ink-soft); }
     .p6c34s2 .p6c34s2-ph figcaption b { color: var(--ink); }
     .p6c34s2 .box.myth { gap: 2.4mm; }
-    .p6c34s2 .box.myth .claim { font-size: 12pt; line-height: 15pt; }
-    .p6c34s2 .box.myth .truth { font-size: 8.8pt; line-height: 12pt; }
+    .p6c34s2 .box.myth .claim { font-size: 14pt; line-height: 18pt; }
+    .p6c34s2 .box.myth .truth { font-size: 10pt; line-height: 14pt; }
   </style>
 
   <!-- ===================== LEFT PAGE: THE TRIAL ===================== -->
@@ -67,33 +70,32 @@
       <div class="kicker">Chapter 34 · Socrates, Plato, Aristotle</div>
       <h1>The Man Who Would Not Save Himself</h1>
     </header>
-    <p class="standfirst">In 399 BCE democratic Athens put its most persistent questioner, aged about 70, on trial for his beliefs. Facing death, <b>Socrates refused to save himself</b>: he proposed free dinners, then a fine, and later turned down a chance to escape.</p>
+    <p class="standfirst">In 399 BCE democratic Athens tried its most persistent questioner for his beliefs. Facing death, <b>Socrates refused to save himself</b>.</p>
   </div>
 
-  <div class="p6c34s2-sec" style="grid-column: c1 / c12e; grid-row: r4 / r10e">
-    <div class="p6c34s2-lbl">The trial, step by step <span>· in Plato’s account, unless noted</span></div>
+  <div class="p6c34s2-sec" style="grid-column: c1 / c12e; grid-row: r4 / r9e">
+    <div class="p6c34s2-lbl">The trial, step by step</div>
     <ol class="p6c34s2-steps">
       <li>
         <h4>The charge</h4>
-        <p>As Diogenes Laertius copied it: <span class="p6c34s2-q">“refusing to recognize the gods recognized by the state, and of introducing other new divinities”</span>, and <span class="p6c34s2-q">“corrupting the youth”</span>. The penalty demanded: death.</p>
-        <p class="p6c34s2-src">tr. R. D. Hicks, 1925 · <span class="xref" data-chapter="12">Chapter 12</span></p>
+        <p><span class="p6c34s2-q">“refusing to recognize the gods recognized by the state, and of introducing other new divinities”</span>, and <span class="p6c34s2-q">“corrupting the youth”</span>.</p>
+        <p class="p6c34s2-src">Diogenes Laertius’ copy · tr. R. D. Hicks, 1925 · <span class="xref" data-chapter="12">Chapter 12</span></p>
+        <h4 style="margin-top: 1.4mm">The accusers</h4>
+        <p>Meletus, Anytus, Lycon.</p>
       </li>
       <li>
-        <h4>Three accusers</h4>
-        <p>Meletus, Anytus and Lycon. Anytus was a democrat who had been in exile under the Thirty <span class="xref" data-chapter="33">Chapter 33</span>.</p>
-        <h4 style="margin-top: 1.2mm">Why 399?</h4>
-        <p>Critias, one of the Thirty’s leaders, and Charmides, one of their “Ten” in the Piraeus, had been Socrates’ companions. In 345 BCE the orator Aeschines told a jury Athens had killed Socrates for teaching Critias (paraphrase). Many historians think politics lay behind a religious charge.</p>
+        <h4>Why 399?</h4>
+        <p>His companions Critias and Charmides had served the Thirty <span class="xref" data-chapter="33">Chapter 33</span>. In 345 BCE Aeschines said Athens killed Socrates for teaching Critias (paraphrase). Many historians think politics lay behind a religious charge.</p>
       </li>
       <li>
-        <h4>Several hundred judges</h4>
-        <p>The case was heard by a jury of several hundred ordinary citizens, probably about 500 <span class="xref" data-chapter="26">Chapter 26</span>.</p>
-        <p class="p6c34s2-qq">“the unexamined life is not worth living”</p>
-        <p class="p6c34s2-src">Socrates in court, <i>Apology</i> 38a · tr. B. Jowett, 1892</p>
-      </li>
-      <li>
-        <h4>Guilty, narrowly</h4>
+        <h4>The verdict</h4>
+        <p>A jury of several hundred ordinary citizens, probably about 500, heard the case <span class="xref" data-chapter="26">Chapter 26</span>. After the verdict he said:</p>
         <p class="p6c34s2-qq">“Now, it seems, if only thirty votes had been cast the other way, I should have been acquitted”</p>
         <p class="p6c34s2-src"><i>Apology</i> 36a · tr. H. N. Fowler, 1914</p>
+      </li>
+      <li>
+        <h4>How close?</h4>
+        <p>Historians work out a vote of about 280 to 220.</p>
         <div class="p6c34s2-vote">
           <svg viewBox="0 0 80 21" role="img" aria-label="Bar chart, historians' reckoning: about 280 votes guilty, about 220 not guilty; a dashed line at 250 marks a tie">
             <desc>Historians' reckoning of the first vote, not an ancient record.</desc>
@@ -111,28 +113,28 @@
       </li>
       <li>
         <h4>Choose your penalty</h4>
-        <p>The accuser proposed death; the defendant proposed another penalty. Socrates first suggested free meals in the town hall, then a fine:</p>
+        <p>He first proposed free meals in the town hall, then a fine:</p>
         <p class="p6c34s2-qq">“Plato, Crito, Critobulus, and Apollodorus, my friends here, bid me say thirty minae”</p>
         <p class="p6c34s2-src"><i>Apology</i> 38b · tr. B. Jowett, 1892</p>
       </li>
       <li>
-        <h4>Death</h4>
-        <p>The jury chose death. No figure for this second vote can be trusted.</p>
-        <h4 style="margin-top: 1.2mm">A month’s wait</h4>
-        <p>A sacred ship had left for Delos, and <span class="p6c34s2-q">“no one may be publicly executed until the ship has gone to Delos and back”</span> (<i>Phaedo</i> 58b, tr. Fowler, 1914). Xenophon says thirty days.</p>
+        <h4>A month’s wait</h4>
+        <p>The jury chose death, but a sacred ship had left for Delos: <span class="p6c34s2-q">“no one may be publicly executed until the ship has gone to Delos and back”</span> (<i>Phaedo</i> 58b, tr. Fowler, 1914).</p>
+        <p>In Plato’s <i>Crito</i> he refuses to escape, imagining the Laws of Athens asking whether a city can survive if <span class="p6c34s2-q">“the decisions reached by the courts have no force”</span> (tr. Fowler, 1914).</p>
       </li>
     </ol>
   </div>
 
-  <div class="p6c34s2-sec p6c34s2-body" style="grid-column: c1 / c6e; grid-row: r11 / r12e">
-    <div class="p6c34s2-lbl">The offer of escape</div>
-    <p>In Plato’s <i>Crito</i>, a friend offers escape. Socrates refuses, imagining the Laws of Athens asking whether a city can survive if <span class="p6c34s2-q">“the decisions reached by the courts have no force”</span> (tr. Fowler, 1914).</p>
-  </div>
-
-  <figure class="p6c34s2-ph" style="grid-column: c7 / c12e; grid-row: r11 / r12e; flex-direction: row; gap: 3mm">
-    <img data-img="c34s2-poros-building" style="width: 36mm; flex: 0 0 36mm; --pos: 50% 60%" alt="Low stone wall foundations of a rectangular building in long grass">
-    <figcaption><b>Where was he held?</b> The “Poros Building” (mid-400s BCE), just south-west of the Agora, has been suggested as the state prison, but it may equally have been commercial.</figcaption>
+  <figure class="pull plain p6c34s2-pull" style="grid-column: c1 / c6e; grid-row: r10 / r12e; display: flex; flex-direction: column; justify-content: center">
+    <blockquote>“the unexamined life is not worth living”</blockquote>
+    <cite>Plato, <i>Apology</i> 38a · tr. B. Jowett, 1892</cite>
   </figure>
+
+  <div class="p6c34s2-sec p6c34s2-body p6c34s2-held" style="grid-column: c7 / c12e; grid-row: r10 / r12e">
+    <div class="p6c34s2-lbl">Where was he held?</div>
+    <figure class="p6c34s2-ph" style="flex: 1 1 auto"><img data-img="c34s2-poros-building" style="--pos: 50% 62%" alt="Low stone wall foundations of a rectangular building in long grass"></figure>
+    <p>The “Poros Building” (mid-400s BCE), south-west of the Agora, has been suggested as the state prison; it may equally have been commercial.</p>
+  </div>
 
   <!-- ===================== RIGHT PAGE: THE DEATH ===================== -->
   <figure class="hero p6c34s2-hero" style="grid-column: c13 / bleed-r; grid-row: bleed-t / r6e; --pos: 50% 50%">
@@ -140,31 +142,31 @@
     <span class="p6c34s2-badge" style="left: 49%; top: 44%"><span class="num">1</span></span>
     <span class="p6c34s2-badge" style="left: 21%; top: 17%"><span class="num">2</span></span>
     <span class="p6c34s2-badge" style="left: 47%; top: 90%"><span class="num">3</span></span>
-    <figcaption><b>The Death of Socrates,</b> Jacques-Louis David, 1787. Oil on canvas, 129.5 × 196.2 cm. The Metropolitan Museum of Art, New York.</figcaption>
+    <figcaption><b>The Death of Socrates,</b> Jacques-Louis David. The Met.</figcaption>
   </figure>
 
   <div class="p6c34s2-key" style="grid-column: c13 / c24e; grid-row: r7 / r7e">
-    <p><span class="num">1</span><b>The cup.</b> Plato never names the poison; he calls it “the drug”.</p>
-    <p><span class="num">2</span><b>The cell.</b> Which building held Socrates is not known (see left).</p>
-    <p><span class="num">3</span><b>Not from life.</b> Plato, who told this scene, was not there: “But Plato, I think, was ill” (<i>Phaedo</i> 59b, tr. Fowler, 1914).</p>
+    <p><span class="num">1</span><b>The cup.</b> Plato never names the poison: just “the drug”.</p>
+    <p><span class="num">2</span><b>The cell.</b> Its site is uncertain (left).</p>
+    <p><span class="num">3</span><b>Not from life.</b> Painted 1787. Plato was not there: “But Plato, I think, was ill” (<i>Phaedo</i> 59b, tr. Fowler, 1914).</p>
   </div>
 
-  <div class="p6c34s2-sec p6c34s2-death p6c34s2-body" style="grid-column: c13 / c19e; grid-row: r8 / r12e">
+  <div class="p6c34s2-sec p6c34s2-death p6c34s2-body" style="grid-column: c13 / c19e; grid-row: r7 / r12e; margin-top: 15mm">
     <div class="p6c34s2-lbl">The last day <span>· as Plato tells it</span></div>
     <blockquote>“he walked about until, as he said, his legs began to fail, and then he lay on his back… and the man who gave him the poison now and then looked at his feet and legs; and after a while he pressed his foot hard, and asked him if he could feel; and he said, No… He was beginning to grow cold about the groin, when he uncovered his face… and said—they were his last words—he said: Crito, I owe a cock to Asclepius; will you remember to pay the debt?”</blockquote>
-    <p class="p6c34s2-src"><i>Phaedo</i> 117e–118a · tr. B. Jowett, 1892 · Asclepius: <span class="xref" data-chapter="32">Chapter 32</span></p>
-    <p>No one knows for sure what he meant. Hemlock was the Athenian execution poison (Xenophon says Theramenes “drank the hemlock” in 404/3 BCE), and later writers say Socrates drank it. Doctors still argue whether the death was as calm as Plato tells it.</p>
+    <p class="p6c34s2-src"><i>Phaedo</i> 117e–118a · tr. B. Jowett, 1892 · <span class="xref" data-chapter="32">Chapter 32</span></p>
+    <p>His meaning is uncertain. Hemlock was Athens’ execution poison (Xenophon says Theramenes “drank the hemlock” in 404/3 BCE); later writers say Socrates drank it. Doctors still argue whether the death was as calm as Plato tells it.</p>
+    <p class="p6c34s2-after"><b>Afterwards</b><br> A later story says Athens soon regretted the verdict. Plato, in his twenties, wrote it down (next pages).</p>
   </div>
 
-  <aside class="box myth" style="grid-column: c20 / c24e; grid-row: r8 / r10e">
+  <aside class="box myth" style="grid-column: c20 / c24e; grid-row: r7 / r10e; margin-top: 15mm">
     <p class="claim">Socrates was held in the rock-cut “Prison of Socrates” on Philopappos Hill.</p>
     <p class="truth">No evidence links him to it; what the chambers were for is unknown.</p>
   </aside>
 
   <figure class="p6c34s2-ph" style="grid-column: c20 / c24e; grid-row: r11 / r12e">
     <img data-img="c34s2-philopappos" style="--pos: 55% 55%" alt="Two barred doorways cut into a pale rock face among pine trees">
-    <figcaption><b>The so-called prison,</b> Philopappos Hill, Athens.</figcaption>
+    <figcaption><b>The so-called prison,</b> Philopappos Hill.</figcaption>
   </figure>
 
-  <div class="p6c34s2-sec p6c34s2-body" style="grid-column: c13 / c19e; grid-row: r12 / r12e; display: none"></div>
 </section>

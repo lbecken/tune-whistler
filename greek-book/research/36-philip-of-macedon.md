@@ -6,6 +6,8 @@ Spreads: **s1** Macedon before Philip; Philip II (382–336) · **s2** Chaeronea
 
 **How this was checked.** Every source cited was opened in this session (section 11). Wikipedia was used only as a pointer. Where only a press report or abstract was reachable, confidence is lowered and the claim says so. Anything not checked is **UNVERIFIED**.
 
+> **Verifier (13 Dec 2026, independent adversarial pass):** every numbered claim (1.1–1.36, 2.1–2.43: 79) is tagged **[OK]**, **[FIXED]**, **[HEDGE]** or **[CUT]** with a **Verifier** note saying what I opened. Claim text is left as the researcher wrote it; where it is wrong, the note and the Verification log at the end give the correct wording. Sections 2–8 carry section notes. **Writers: print only from the "Safe-to-print summary" and the tables in the Verification log.** Quotations were checked against page images of the printed editions wherever the brief asked (Perrin VII pp. 231, 245, 247; Pickard-Cambridge 1912 p. 74 and 1914 pp. 384–387; Frazer I pp. 381, 496; Jowett I p. 172; Norlin I pp. 255, 265).
+
 **Editions (Part VI rules):**
 - **Diodorus 16**: Loeb, Oldfather vol. VII (1952, 16.1–65) and Welles vol. VIII (1963, 16.66–95), LacusCurtius. **In copyright: paraphrase only.** Their footnotes are cited as scholarship.
 - **Justin**: J. S. Watson, Bohn 1853 (tertullian.org text; pages of the 1886 Bell reprint). PD.
@@ -27,89 +29,161 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ### 1A. Land and kings
 
-1.1 **Macedon had a coastal plain round the Thermaic Gulf ("Lower Macedonia") and upland cantons (Lyncestis, Elimiotis and others) with their own kings, who were "Macedonians by blood" ("Upper Macedonia").** — Thucydides 2.99.2–6, Crawley, https://www.gutenberg.org/ebooks/7142 — high. "Lower/Upper" are modern labels.
+[FIXED] 1.1 **Macedon had a coastal plain round the Thermaic Gulf ("Lower Macedonia") and upland cantons (Lyncestis, Elimiotis and others) with their own kings, who were "Macedonians by blood" ("Upper Macedonia").** — Thucydides 2.99.2–6, Crawley, https://www.gutenberg.org/ebooks/7142 — high. "Lower/Upper" are modern labels.
 
-1.2 **Aigai (modern Vergina), the old royal seat, lies under the Pierian foothills: 40.48, 22.32. Pella, the later royal city, is on the plain: 40.75, 22.52.** — Pleiades 491512, https://pleiades.stoa.org/places/491512 ; 491687, https://pleiades.stoa.org/places/491687 — high. Royal Tombs of Vergina: Pleiades 531279448, 40.49, 22.32.
+> **Verifier:** Crawley 2.99 (Gutenberg #7142) opened: Thucydides himself says "Lower Macedonia" (the Greek has *katō Makedonia*), and says the Lyncestae, Elimiots "and other tribes more inland, though Macedonians by blood ... still have their own separate governments". So "Lower Macedonia" is ancient, not only a modern label; "Upper Macedonia" is the usual modern name for the inland cantons.
 
-1.3 **The kings (Argeads/Temenids) claimed descent from Temenus of Argos and so from Heracles.** Herodotus: three brothers "of the lineage of Temenus" fled Argos; Perdiccas became king; Alexander I was seventh in descent. — Herodotus 8.137–139, Godley IV (1925) pp. c. 143–145; Thucydides 2.99.3 ("originally Temenids from Argos"); Plutarch, *Alexander* 2.1 (Heracles via Caranus, another founder legend) — high that they say it. Godley's footnote calls the Argive origin mythical. **Print as the family's claim.**
+[OK] 1.2 **Aigai (modern Vergina), the old royal seat, lies under the Pierian foothills: 40.48, 22.32. Pella, the later royal city, is on the plain: 40.75, 22.52.** — Pleiades 491512, https://pleiades.stoa.org/places/491512 ; 491687, https://pleiades.stoa.org/places/491687 — high. Royal Tombs of Vergina: Pleiades 531279448, 40.49, 22.32.
 
-1.4 **Alexander I was let into the Olympic Games once judged an Argive, and so Greek; in the stadion race he "ran a dead heat for the first place".** — Herodotus 5.22, Godley III (1922), page headed "BOOK V. 20-23" (c. p. 23) — high. **Printed already (p3-c17-s2): "Herodotus tells how Alexander I of Macedon had to prove he was Greek." Ch17 verifier: never say he won.** Back-reference only.
+> **Verifier:** Pleiades JSON re-fetched: 491512 Aigeai 40.48, 22.32; 491687 Pella 40.75, 22.52; 531279448 Royal Tombs 40.49, 22.32. UNESCO data record (data.unesco.org, id 780) gives the component "Ancient City and Necropolis of Aegae" at 40.47, 22.32.
 
-1.5 **Macedon fought on the Persian side in 479; Alexander I carried Mardonius's offer to Athens.** — Printed in p4-c23-s3-plataea.html — in-book. Back-reference only.
+[OK] 1.3 **The kings (Argeads/Temenids) claimed descent from Temenus of Argos and so from Heracles.** Herodotus: three brothers "of the lineage of Temenus" fled Argos; Perdiccas became king; Alexander I was seventh in descent. — Herodotus 8.137–139, Godley IV (1925) pp. c. 143–145; Thucydides 2.99.3 ("originally Temenids from Argos"); Plutarch, *Alexander* 2.1 (Heracles via Caranus, another founder legend) — high that they say it. Godley's footnote calls the Argive origin mythical. **Print as the family's claim.**
 
-1.6 **Archelaus built forts, cut straight roads and improved horses, arms and heavy infantry beyond "all the eight kings that preceded him".** — Thucydides 2.100.2 — high. His reign (c. 413–399) **UNVERIFIED** here.
+> **Verifier:** Godley IV (1925) 8.137 opened (scan herodotuswitheng04herouoft, p. 141): "seventh in descent from Perdiccas"; "Three brothers of the lineage of Temenus came as banished men from Argos to Illyria". Godley's footnote (p. 140): the Argive origin "appears to be mythical". Crawley 2.99: "originally Temenids from Argos". Perrin, *Alex.* 2.1 (LacusCurtius): "a descendant of Heracles through Caranus". Print as the family's claim.
 
-1.7 **Euripides died at Archelaus's court.** — Printed: p5-c28-s2 "Euripides died 406 BCE in Macedon". Do not add the dog legend (unchecked).
+[HEDGE] 1.4 **Alexander I was let into the Olympic Games once judged an Argive, and so Greek; in the stadion race he "ran a dead heat for the first place".** — Herodotus 5.22, Godley III (1922), page headed "BOOK V. 20-23" (c. p. 23) — high. **Printed already (p3-c17-s2): "Herodotus tells how Alexander I of Macedon had to prove he was Greek." Ch17 verifier: never say he won.** Back-reference only.
 
-1.8 **Philip's father Amyntas III struck silver staters with Heracles and a horse.** — Cleveland Museum of Art 1916.990, 389–369 BCE, Pella (CC0 record opened) — high. Good image to support 1.3.
+> **Verifier:** Godley III (1922) p. 23 opened: "Alexander proving himself to be an Argive, he was judged to be a Greek; so he contended in the furlong race and ran a dead heat for the first place." But Ch17 (p3-c17-s2) printed only "had to prove he was Greek", and the Ch17 verifier ruled from Macaulay ("his lot came out with that of the first") that the Greek is ambiguous: do not say he won or tied. **Back-reference only; do not quote "dead heat".**
+
+[OK] 1.5 **Macedon fought on the Persian side in 479; Alexander I carried Mardonius's offer to Athens.** — Printed in p4-c23-s3-plataea.html — in-book. Back-reference only.
+
+> **Verifier:** p4-c23-s3-plataea.html printed: "Mardonius, through Alexander of Macedon, offered Athens its land back" and "Thebes, Thessaly and Macedon fought for the King". Back-reference only.
+
+[OK] 1.6 **Archelaus built forts, cut straight roads and improved horses, arms and heavy infantry beyond "all the eight kings that preceded him".** — Thucydides 2.100.2 — high. His reign (c. 413–399) **UNVERIFIED** here.
+
+> **Verifier:** Crawley 2.100 checked: Archelaus "cut straight roads, and otherwise put the kingdom on a better footing as regards horses, heavy infantry, and other war material than had been done by all the eight kings that preceded him". His reign dates were not checked: do not print them.
+
+[OK] 1.7 **Euripides died at Archelaus's court.** — Printed: p5-c28-s2 "Euripides died 406 BCE in Macedon". Do not add the dog legend (unchecked).
+
+> **Verifier:** p5-c28-s2 prints "Euripides died 406 BCE in Macedon". No dog legend.
+
+[OK] 1.8 **Philip's father Amyntas III struck silver staters with Heracles and a horse.** — Cleveland Museum of Art 1916.990, 389–369 BCE, Pella (CC0 record opened) — high. Good image to support 1.3.
+
+> **Verifier:** Cleveland open-access API, 1916.990: "Stater: Head of Bearded Herakles (obverse); Horse (reverse)", silver, 389–369 BCE, "probably minted at Pella ... reign of Amyntas III", diameter 2.1 cm, CC0; the reverse inscription reads AMYNTA.
 
 ### 1B. Language
 
-1.9 **The longest text in local speech is a lead curse tablet from Pella (first half 4th century BCE), published by E. Voutiras (1993; 1998).** — BMCR 2013.08.21 (Scarborough on Giannakis ed. 2012), https://bmcr.brynmawr.edu/2013/2013.08.21/ ; Curbera & Jordan, GRBS 43 (2002/3) 109–127 — high. Size c. 30 × 6 cm per Commons metadata — medium. A woman's love/marriage curse — medium (my reading of the reviews).
+[HEDGE] 1.9 **The longest text in local speech is a lead curse tablet from Pella (first half 4th century BCE), published by E. Voutiras (1993; 1998).** — BMCR 2013.08.21 (Scarborough on Giannakis ed. 2012), https://bmcr.brynmawr.edu/2013/2013.08.21/ ; Curbera & Jordan, GRBS 43 (2002/3) 109–127 — high. Size c. 30 × 6 cm per Commons metadata — medium. A woman's love/marriage curse — medium (my reading of the reviews).
 
-1.10 **Most specialists now read it as a north-western Greek dialect; alternatives (borrowing, interference) are still listed.** Méndez Dosuna: "Ancient Macedonian was a Greek dialect closely related to North-West dialects"; Crespo: "a new form of specifically Greek speech". Hatzopoulos (De Gruyter 2021): "a north-western Greek dialect". — BMCR 2013.08.21; BMCR 2021.09.40 (Arnhold), https://bmcr.brynmawr.edu/2021/2021.09.40/ — high for the state of the field. **Suggested wording: "A curse tablet from Pella suggests the Macedonians spoke their own form of Greek, though some Athenians called them barbarians."** (Demosthenes's sneer "a man of Macedonia", quote 1; Herodotus 5.22.)
+> **Verifier:** BMCR 2013.08.21 opened: it cites E. Voutiras in *Hellenike Dialektologia* 3 (1992–3) 43–48 and his book *Dionysophontos gamoi: Marital Life and Magic in Fourth Century Pella* (1998), and says the Giannakis volume prints a facsimile of the tablet. That supports a 4th-century date and a curse about a marriage. "Longest text" and the 30 × 6 cm size come only from the Commons caption: do not print them. Say "a lead curse tablet from Pella, 4th century BCE".
+
+[FIXED] 1.10 **Most specialists now read it as a north-western Greek dialect; alternatives (borrowing, interference) are still listed.** Méndez Dosuna: "Ancient Macedonian was a Greek dialect closely related to North-West dialects"; Crespo: "a new form of specifically Greek speech". Hatzopoulos (De Gruyter 2021): "a north-western Greek dialect". — BMCR 2013.08.21; BMCR 2021.09.40 (Arnhold), https://bmcr.brynmawr.edu/2021/2021.09.40/ — high for the state of the field. **Suggested wording: "A curse tablet from Pella suggests the Macedonians spoke their own form of Greek, though some Athenians called them barbarians."** (Demosthenes's sneer "a man of Macedonia", quote 1; Herodotus 5.22.)
+
+> **Verifier:** BMCR 2013.08.21: Méndez Dosuna's conclusion is quoted correctly ("Ancient Macedonian was a Greek dialect closely related to North-West dialects"). The **Crespo quotation is not in the review**: Crespo is reported as adopting an "Interference Hypothesis" (a Greek dialect influenced by a non-Greek substrate). Cut the Crespo quote. BMCR 2021.09.40: "(a north-western Greek dialect)" is the reviewer Arnhold's summary of Hatzopoulos, not his words. Safe wording below (Safe-to-print 6). Demosthenes' "a man of Macedonia" (quote 1) is not the word "barbarian": do not attach "barbarian" to it.
 
 ### 1C. Youth and accession
 
-1.11 **As a teenager Philip was a hostage at Thebes, probably 368–365.** Diodorus: the Illyrians handed him to Thebes, which lodged him with Epaminondas's father. Plutarch: he lived with Pammenes. Justin: three years in Epaminondas's house. — Diodorus 16.2.2–3 with Oldfather's note ("probably in Thebes 368‑365"); Plutarch, *Pelopidas* 26.4–5, Perrin V pp. 405–407; Justin 7.5.2–3, Watson pp. 72–73 — high (hostage); medium (dates); low (host). **Ch35 dossier (2L, claim 2.48) also covers the boy hostage (Perrin dates it 369; Hammond 1997: 369–367 or 367–365). Coordinate: one chapter tells it; the other gives one line, with the same dates ("about 368–365" or "in the late 360s").**
+[HEDGE] 1.11 **As a teenager Philip was a hostage at Thebes, probably 368–365.** Diodorus: the Illyrians handed him to Thebes, which lodged him with Epaminondas's father. Plutarch: he lived with Pammenes. Justin: three years in Epaminondas's house. — Diodorus 16.2.2–3 with Oldfather's note ("probably in Thebes 368‑365"); Plutarch, *Pelopidas* 26.4–5, Perrin V pp. 405–407; Justin 7.5.2–3, Watson pp. 72–73 — high (hostage); medium (dates); low (host). **Ch35 dossier (2L, claim 2.48) also covers the boy hostage (Perrin dates it 369; Hammond 1997: 369–367 or 367–365). Coordinate: one chapter tells it; the other gives one line, with the same dates ("about 368–365" or "in the late 360s").**
 
-1.12 **What he learned is guesswork.** Justin: "imbued with the virtues of Epaminondas and Pelopidas" (6.9.7, p. 69); Plutarch: thought a follower of Epaminondas (*Pelop.* 26.5) — medium. Oldfather's note adds that his "oblique order" came from Epaminondas: modern inference. **Hedge: "he may have watched the Theban army at close quarters."**
+> **Verifier:** All three opened. Diodorus 16.2.2–3 (Loeb, Oldfather): the Illyrians handed him to the Thebans, who lodged him with Epaminondas's father; Oldfather's note: "Philip was probably in Thebes 368‑365" and Plutarch's Pammenes is preferred. Perrin, *Pelop.* 26.4–5 (pp. 405–407): Pelopidas took "Philip, the king's brother, and thirty other sons" as hostages; he "lived in Thebes with Pammenes". Justin 7.5.3 (Watson 1853 p. 72–73): "kept as a hostage at Thebes three years ... in the house of Epaminondas". **Ch35 (claim 2.48) tells the hostage story; Ch36 gives one line: "As a teenager, in the late 360s, Philip spent about three years as a hostage in Thebes."** Do not name a host.
 
-1.13 **Perdiccas III died fighting the Illyrians with more than 4,000 Macedonians; Philip took over in 360/59** (Justin: first as guardian of the infant heir, then made king). — Diodorus 16.2.4–5; Justin 7.5.9–10 — high / medium.
+[HEDGE] 1.12 **What he learned is guesswork.** Justin: "imbued with the virtues of Epaminondas and Pelopidas" (6.9.7, p. 69); Plutarch: thought a follower of Epaminondas (*Pelop.* 26.5) — medium. Oldfather's note adds that his "oblique order" came from Epaminondas: modern inference. **Hedge: "he may have watched the Theban army at close quarters."**
 
-1.14 **First victory over the Illyrian Bardylis: Diodorus gives each side about 10,000 foot (Philip 600 horse, Bardylis c. 500) and 7,000+ Illyrian dead.** — Diodorus 16.4.3–7 — medium. "Diodorus says…" only.
+> **Verifier:** Justin 6.9.7 ("imbued with the virtues of Epaminondas and Pelopidas") and Perrin *Pelop.* 26.5 ("believed to have become a zealous follower of Epaminondas") checked. The "oblique order" link is Oldfather's note citing Wilcken: modern inference. Use the hedge.
+
+[OK] 1.13 **Perdiccas III died fighting the Illyrians with more than 4,000 Macedonians; Philip took over in 360/59** (Justin: first as guardian of the infant heir, then made king). — Diodorus 16.2.4–5; Justin 7.5.9–10 — high / medium.
+
+> **Verifier:** Diodorus 16.2.1 (archon Callimedes, 360/59), 16.2.4–5 ("more than four thousand men") checked; Oldfather's note 10: Philip was at first only regent for Perdiccas's son Amyntas. Justin 7.5.9–10 checked: guardian of the infant, then "forced by the people to take the government upon himself".
+
+[OK] 1.14 **First victory over the Illyrian Bardylis: Diodorus gives each side about 10,000 foot (Philip 600 horse, Bardylis c. 500) and 7,000+ Illyrian dead.** — Diodorus 16.4.3–7 — medium. "Diodorus says…" only.
+
+> **Verifier:** Diodorus 16.4.3–7 checked: Philip "no less than ten thousand foot-soldiers and six hundred horsemen"; Bardylis "ten thousand picked infantry soldiers and about five hundred cavalry"; "more than seven thousand Illyrians were slain". "Diodorus says" only.
 
 ### 1D. The new army
 
-1.15 **Diodorus credits Philip with drills and assemblies and with devising the compact order and equipment of the phalanx, copying Homer's locked shields; the first to organize the *Macedonian* phalanx.** — Diodorus 16.3.1–2 (paraphrase) — high that he says it. Archelaus had already improved the infantry (1.6).
+[OK] 1.15 **Diodorus credits Philip with drills and assemblies and with devising the compact order and equipment of the phalanx, copying Homer's locked shields; the first to organize the *Macedonian* phalanx.** — Diodorus 16.3.1–2 (paraphrase) — high that he says it. Archelaus had already improved the infantry (1.6).
 
-1.16 **The sarissa: sources disagree.** Theophrastus: male cornel grows "at most twelve cubits, the length of the longest Macedonian spear" (*Enquiry into Plants* 3.12.2, Hort I p. 235). Polybius, of his own day (c. 200–168): 16 cubits "according to the original design", 14 in practice (18.29.2, Shuckburgh vol. 2 p. 227). Asclepiodotus (1st c. BCE): 10–12 cubits (*Tactics* 5.1, LacusCurtius pp. 271–273). — high that each says it. **None saw Philip's army.** At the book's 44–46 cm cubit: 10 = 4.4–4.6 m; 12 = 5.3–5.5 m; 14 = 6.2–6.4 m; 16 = 7.0–7.4 m (12×0.44=5.28, 12×0.46=5.52; 14×0.44=6.16, 14×0.46=6.44; 16×0.44=7.04, 16×0.46=7.36). **Safe print: "about 4.5 to 6 m long, more than twice a hoplite's spear; later writers give up to 7 m."** Hoplite spear printed in p3-c15-s1: "About 2–2.5 m long (some say up to 3 m)."
+> **Verifier:** Diodorus 16.3.1–2 checked: he "devised the compact order and the equipment of the phalanx, imitating the close order fighting with overlapping shields of the warriors at Troy, and was the first to organize the Macedonian phalanx". Paraphrase (Loeb 1952 in copyright).
 
-1.17 **The cubit itself is debated; Matthew argues sarissa length varied by period and army.** — C. A. Matthew, *Antichthon* 46 (2012) 79–100, abstract only — medium. Smith's *Dictionary* (1875) "Cubitus": "a little more than a foot and a half English" (LacusCurtius) — high. Other cubits (Connolly 48.7 cm; Manti 33 cm): snippets only, **UNVERIFIED**.
+[HEDGE] 1.16 **The sarissa: sources disagree.** Theophrastus: male cornel grows "at most twelve cubits, the length of the longest Macedonian spear" (*Enquiry into Plants* 3.12.2, Hort I p. 235). Polybius, of his own day (c. 200–168): 16 cubits "according to the original design", 14 in practice (18.29.2, Shuckburgh vol. 2 p. 227). Asclepiodotus (1st c. BCE): 10–12 cubits (*Tactics* 5.1, LacusCurtius pp. 271–273). — high that each says it. **None saw Philip's army.** At the book's 44–46 cm cubit: 10 = 4.4–4.6 m; 12 = 5.3–5.5 m; 14 = 6.2–6.4 m; 16 = 7.0–7.4 m (12×0.44=5.28, 12×0.46=5.52; 14×0.44=6.16, 14×0.46=6.44; 16×0.44=7.04, 16×0.46=7.36). **Safe print: "about 4.5 to 6 m long, more than twice a hoplite's spear; later writers give up to 7 m."** Hoplite spear printed in p3-c15-s1: "About 2–2.5 m long (some say up to 3 m)."
 
-1.18 **The Vergina "sarissa head": Andronikos (BCH 94, 1970) published a bronze leaf-shaped head (51 cm, 1.235 kg) and butt (44.5 cm, 1.070 kg) from the Vergina cemetery as a sarissa; Markle (AJA 1977) built a heavy long pike on them. Sekunda (2001) argues for a display spear or rank badge, prefers a small head like the Olynthus type (c. 13.5 cm) and an ash shaft, and calls the "cornel shaft" reading of Theophrastus a misinterpretation.** — N. Sekunda, "The Sarissa", *Acta Univ. Lodziensis, Folia Archaeologica* 23 (2001), full pdf — high for the debate. Andronikos and Markle seen only through Sekunda. **Print no weight.**
+> **Verifier:** All loci opened. Theophrastus *HP* 3.12.2, Hort 1916 vol. I p. 235 (scan enquiryintoplan01theo): the male cornel's height is "at most twelve cubits, the length of the longest Macedonian spear". Polybius 18.29.2, Shuckburgh 1889 vol. 2 p. 227: "the length of the sarissae is sixteen cubits according to the original design, which has been reduced in practice to fourteen". Asclepiodotus 5.1 (Loeb 1928, LacusCurtius p. 271): "not shorter than ten cubits ... in no case, however, is it longer than twelve cubits". Added: Polyaenus 2.29.2 (attalus.org): spearmen "whose spears were sixteen cubits long" at the siege of Edessa by Cleonymus (early 3rd century BCE). **Correction:** "None saw Philip's army" is too strong: Theophrastus (c. 371–287 BCE) lived through Philip's and Alexander's reigns and wrote about 300 BCE; he is the nearest source in time, though he does not describe Philip's army as such. Arithmetic re-done: correct. Revised safe wording in Safe-to-print 13.
 
-1.19 **Polybius's phalanx: 3 feet per man; 4 cubits of pike behind the hands, so 10 project; ranks 2–5 project 2 cubits less each, giving "five sarissae" ahead of each front man; "sixteen deep"; ranks behind the fifth slant pikes upward.** — Polybius 18.29.2–30.4, Shuckburgh vol. 2 pp. 227–228 — high that he says it; **describes c. 200 BCE.** Asclepiodotus: projections 8, 6, 4, 2 cubits for ranks 2–5 (5.1); files of 8, 10, 12 or 16, 16 ideal (2.1); intervals 4, 2 or 1 cubit (4.1–3).
+[HEDGE] 1.17 **The cubit itself is debated; Matthew argues sarissa length varied by period and army.** — C. A. Matthew, *Antichthon* 46 (2012) 79–100, abstract only — medium. Smith's *Dictionary* (1875) "Cubitus": "a little more than a foot and a half English" (LacusCurtius) — high. Other cubits (Connolly 48.7 cm; Manti 33 cm): snippets only, **UNVERIFIED**.
 
-1.20 **Shield: bronze, 8 palms across (c. 60 cm), against the hoplite's c. 90 cm.** — Asclepiodotus 5.1 — medium (late). 8 palms × 7.4–7.7 cm = 59–62 cm (palm = ¼ foot; my conversion).
+> **Verifier:** Not re-opened: Matthew 2012 and Smith 1875. The Loeb Asclepiodotus (1928) note says "The cubit may be taken as approximately eighteen inches" (about 46 cm). Use "a cubit, about 45 cm" and give lengths as round figures.
 
-1.21 **Companion cavalry (hetairoi), noble heavy horsemen.** The **wedge** formation is standard in modern books but its sources (Arrian *Tactics* 16; Asclepiodotus 7) were not opened: **UNVERIFIED**; omit.
+[OK] 1.18 **The Vergina "sarissa head": Andronikos (BCH 94, 1970) published a bronze leaf-shaped head (51 cm, 1.235 kg) and butt (44.5 cm, 1.070 kg) from the Vergina cemetery as a sarissa; Markle (AJA 1977) built a heavy long pike on them. Sekunda (2001) argues for a display spear or rank badge, prefers a small head like the Olynthus type (c. 13.5 cm) and an ash shaft, and calls the "cornel shaft" reading of Theophrastus a misinterpretation.** — N. Sekunda, "The Sarissa", *Acta Univ. Lodziensis, Folia Archaeologica* 23 (2001), full pdf — high for the debate. Andronikos and Markle seen only through Sekunda. **Print no weight.**
 
-1.22 **Siege: Amphipolis (357) fell to engines and rams; ladders at Methone.** — Diodorus 16.8.2; Polyaenus 4.2.15 — high / medium. **Torsion catapult and the engineer Polyidus: UNVERIFIED.** Print "siege towers and battering rams".
+> **Verifier:** Sekunda 2001 opened in full (Łódź repository pdf, pp. 13–41): the Andronikos spearhead "is bronze, 51 cm long and weighs 1.235 kg"; the butt "44.5 cm long and weighs 1.070 kg"; he concludes it was "designed more for display than for fighting", perhaps "a badge of rank". Olynthus heads: one "only 13.5 cm". He favours ash shafts and says *HP* 3.12.1–2 "has been misinterpreted to state that cornel-wood was used". He also notes an iron spearhead of the same shape, 45 cm, in the main chamber of Tomb II (after Markle). Andronikos 1970 and Markle 1977 not opened. Print no weight; print "some scholars think the big Vergina spearhead was for display".
+
+[OK] 1.19 **Polybius's phalanx: 3 feet per man; 4 cubits of pike behind the hands, so 10 project; ranks 2–5 project 2 cubits less each, giving "five sarissae" ahead of each front man; "sixteen deep"; ranks behind the fifth slant pikes upward.** — Polybius 18.29.2–30.4, Shuckburgh vol. 2 pp. 227–228 — high that he says it; **describes c. 200 BCE.** Asclepiodotus: projections 8, 6, 4, 2 cubits for ranks 2–5 (5.1); files of 8, 10, 12 or 16, 16 ideal (2.1); intervals 4, 2 or 1 cubit (4.1–3).
+
+> **Verifier:** Shuckburgh pp. 227–228 checked word for word: 3 feet a man; 4 cubits behind the hands; 10 cubits projecting; "five sarissae projecting to distances varying by a descending scale of two cubits"; "sixteen deep"; ranks above the fifth hold pikes "with the points inclined upwards over the shoulders". Asclepiodotus 2.1 (files of 8, 10, 12 or 16), 2.7 ("the file of sixteen men"), 4.1–3 (4, 2, 1 cubits) checked. Polybius describes his own day (c. 200–168 BCE).
+
+[HEDGE] 1.20 **Shield: bronze, 8 palms across (c. 60 cm), against the hoplite's c. 90 cm.** — Asclepiodotus 5.1 — medium (late). 8 palms × 7.4–7.7 cm = 59–62 cm (palm = ¼ foot; my conversion).
+
+> **Verifier:** Asclepiodotus 5.1: "the Macedonian, of bronze, eight palms in diameter, and not too concave"; Loeb note: a palm "approximately three inches", so about 60 cm. A 1st-century BCE handbook: say "a later writer".
+
+[OK] 1.21 **Companion cavalry (hetairoi), noble heavy horsemen.** The **wedge** formation is standard in modern books but its sources (Arrian *Tactics* 16; Asclepiodotus 7) were not opened: **UNVERIFIED**; omit.
+
+> **Verifier:** Omit the wedge (not opened).
+
+[HEDGE] 1.22 **Siege: Amphipolis (357) fell to engines and rams; ladders at Methone.** — Diodorus 16.8.2; Polyaenus 4.2.15 — high / medium. **Torsion catapult and the engineer Polyidus: UNVERIFIED.** Print "siege towers and battering rams".
+
+> **Verifier:** Diodorus 16.8.2 checked ("siege-engines against the walls ... breaching a portion of the wall with his battering rams"); Polyaenus 4.2.15 (ladders at Methone) checked on attalus.org (an adaptation of Shepherd 1793: paraphrase). Siege towers are not in Diodorus 16.8: print "siege engines and battering rams". Torsion catapults: omit.
 
 ### 1E. Gold and coins
 
-1.23 **Philip took the Thasian settlement of Crenides by the Pangaion mines, renamed it Philippi, and raised the mines' yield to "more than a thousand talents"; his gold coins (Philippeioi) paid mercenaries and bribes.** — Diodorus 16.3.7, 16.8.6–7 (paraphrase) — high that he says it; medium for the figure. Pickard-Cambridge 1912 p. 68: Philippi "in the centre of the gold-mines of Mount Pangaeus". Philippi Pleiades 501482 (41.01, 24.28); Pangaion 501551 (40.92, 24.08).
+[FIXED] 1.23 **Philip took the Thasian settlement of Crenides by the Pangaion mines, renamed it Philippi, and raised the mines' yield to "more than a thousand talents"; his gold coins (Philippeioi) paid mercenaries and bribes.** — Diodorus 16.3.7, 16.8.6–7 (paraphrase) — high that he says it; medium for the figure. Pickard-Cambridge 1912 p. 68: Philippi "in the centre of the gold-mines of Mount Pangaeus". Philippi Pleiades 501482 (41.01, 24.28); Pangaion 501551 (40.92, 24.08).
 
-1.24 **Gold coin: Apollo / two-horse chariot. Plutarch says Philip put his Olympic chariot victories on his coins.** — Plutarch, *Alexander* 4.9 — high that he says it; design from BnF/Commons metadata — medium. **Many "Philip" staters were struck after 336 (Harvard: c. 336–328; BnF: "issuing authority presumed Alexander III"). Use the museum's date.**
+> **Verifier:** Diodorus 16.3.7 (the Thasians settled Crenides) and 16.8.6–7 checked: the mines were "very scanty and insignificant" until Philip's improvements made them yield "a revenue of more than a thousand talents"; the gold coins "came to be known from his name as Philippeioi" and paid mercenaries and bribes. **Diodorus does not say "a year"**: N6 corrected. Pickard-Cambridge 1912 p. 68 checked: he "expelled the Thasians (allies of Athens) from Crenides and founded Philippi on the site, in the centre of the gold-mines of Mount Pangaeus". Pleiades: Philippi 41.01, 24.28; Pangaion 40.92, 24.08.
 
-1.25 **Silver tetradrachms (Zeus / horseman) from early in the reign.** — Met 2021.40.81 and 2021.40.83, ca. 359–355 BC, 22.5 and 22 mm (CC0 records) — high; design description medium.
+[HEDGE] 1.24 **Gold coin: Apollo / two-horse chariot. Plutarch says Philip put his Olympic chariot victories on his coins.** — Plutarch, *Alexander* 4.9 — high that he says it; design from BnF/Commons metadata — medium. **Many "Philip" staters were struck after 336 (Harvard: c. 336–328; BnF: "issuing authority presumed Alexander III"). Use the museum's date.**
 
-1.26 **He reportedly said he enlarged his kingdom more by gold than by arms.** — Diodorus 16.53.3 — medium. Paraphrase.
+> **Verifier:** Perrin *Alex.* 4.9 (p. 233): Philip "took care to have the victories of his chariots at Olympia engraved upon his coins" (checked). Harvard Commons file title: "c. 336-328 BC". BnF record not re-opened (Commons rate-limited). Use each museum's own date and say "struck in Philip's name" for posthumous pieces.
+
+[OK] 1.25 **Silver tetradrachms (Zeus / horseman) from early in the reign.** — Met 2021.40.81 and 2021.40.83, ca. 359–355 BC, 22.5 and 22 mm (CC0 records) — high; design description medium.
+
+> **Verifier:** Met API: 2021.40.81 "Silver Tetradrachm of Philip II", ca. 359–355 BC, 22.5 mm; 2021.40.83, 22 mm; both public domain, "Bequest of Nanette B. Kelekian, 2020". The Zeus/horseman description is from the image, not a museum field.
+
+[OK] 1.26 **He reportedly said he enlarged his kingdom more by gold than by arms.** — Diodorus 16.53.3 — medium. Paraphrase.
+
+> **Verifier:** Diodorus 16.53.3 checked: "he was wont to declare that it was far more by the use of gold than of arms that he had enlarged his kingdom". Paraphrase.
 
 ### 1F. Wives
 
-1.27 **Seven wives (Satyrus, via Athenaeus): Audata the Illyrian; Phila of Elimiotis; Nicesipolis of Pherae; Philinna of Larissa (mother of Arrhidaeus); Olympias (mother of Alexander and Cleopatra); Meda, daughter of a Thracian king; Cleopatra, niece of Attalus. Satyrus ties each marriage to a war.** — Athenaeus 13.557b–e, Yonge 1854 vol. III p. 892 (paraphrase) — high that he lists seven. Yonge prints "Philenora"; standard Philinna (Greek unchecked).
+[HEDGE] 1.27 **Seven wives (Satyrus, via Athenaeus): Audata the Illyrian; Phila of Elimiotis; Nicesipolis of Pherae; Philinna of Larissa (mother of Arrhidaeus); Olympias (mother of Alexander and Cleopatra); Meda, daughter of a Thracian king; Cleopatra, niece of Attalus. Satyrus ties each marriage to a war.** — Athenaeus 13.557b–e, Yonge 1854 vol. III p. 892 (paraphrase) — high that he lists seven. Yonge prints "Philenora"; standard Philinna (Greek unchecked).
 
-1.28 **Olympias was a princess of Epirus.** — Justin 7.6.10–11, Watson p. 74 — high.
+> **Verifier:** Yonge 1854 vol. III p. 892 opened (scan deipnosophistsor03atheuoft): Audata the Illyrian; Phila, "a sister of Derdas and Machatas"; Nicesipolis of Pherae; "Philenora of Larissa, by whom he had Aridaeus"; Olympias; Meda, daughter of Cithelas, king of the Thracians; Cleopatra, "sister of Hippostratus and niece of Attalus". Total 7 (my count: Athenaeus does not use the word "seven"). "Of Elimiotis" is a modern inference from Derdas. Yonge himself prints "Philinna" at 13.578a: use **Philinna**. Satyrus: "always marrying new wives in war time". Print "seven wives, several of them to seal alliances".
 
-1.29 **Alexander was born in 356; Philip got three messages at once: Parmenio's victory over the Illyrians, "his race-horse had won a victory at the Olympic games", and the birth.** — Plutarch, *Alexander* 3.8, Perrin VII p. 231 — high that Plutarch says it. Not printed in Ch17.
+[OK] 1.28 **Olympias was a princess of Epirus.** — Justin 7.6.10–11, Watson p. 74 — high.
+
+> **Verifier:** Justin 7.6.10 checked: "Olympias, daughter of Neoptolemus, afterwards king of the Molossians" (the Molossians were the leading people of Epirus).
+
+[HEDGE] 1.29 **Alexander was born in 356; Philip got three messages at once: Parmenio's victory over the Illyrians, "his race-horse had won a victory at the Olympic games", and the birth.** — Plutarch, *Alexander* 3.8, Perrin VII p. 231 — high that Plutarch says it. Not printed in Ch17.
+
+> **Verifier:** Perrin vol. VII p. 231, page image checked: "To Philip, however, who had just taken Potidaea, there came three messages at the same time: the first that Parmenio had conquered the Illyrians in a great battle, the second that his race-horse had won a victory at the Olympic games, while a third announced the birth of Alexander." **Perrin's own note: "The day of birth has probably been moved back two or three months for the sake of the coincidence."** Print as "Plutarch tells". Not printed in Ch17 (grep).
 
 ### 1G. The road south
 
-1.30 **Philip lost an eye to an arrow at Methone (354); Justin says the right eye. Each citizen left with one garment.** — Diodorus 16.34.4–5 (archon 354/3); Justin 7.6.14, p. 74; Pickard-Cambridge 1912 p. 70 — high (wound); medium ("right"). Methone Pleiades 491663 (40.47, 22.58).
+[FIXED] 1.30 **Philip lost an eye to an arrow at Methone (354); Justin says the right eye. Each citizen left with one garment.** — Diodorus 16.34.4–5 (archon 354/3); Justin 7.6.14, p. 74; Pickard-Cambridge 1912 p. 70 — high (wound); medium ("right"). Methone Pleiades 491663 (40.47, 22.58).
 
-1.31 **Third Sacred War (356–346): the Phocians seized Delphi; Onomarchus beat Philip twice, then lost at the Crocus Field (352). Diodorus: Philip 20,000+ foot and 3,000 horse; 6,000+ Phocians killed, 3,000 captured; prisoners drowned as temple-robbers.** — Diodorus 16.35.1–6; Pickard-Cambridge 1912 p. 70 — high (outcome); medium (numbers; war's start year debated). Ch12 prints nothing on the Sacred Wars.
+> **Verifier:** Diodorus 16.34.4–5 checked (eye lost to an arrow; citizens left "with a single garment each"), but he places it under the archon Thudemus (353/2), **not 354/3**. Pickard-Cambridge 1912 p. 69: siege begun at the end of 355, city taken in 354 ("Some place ... 354-3"). Justin 7.6.14 ("struck out his right eye") checked. Print "354 BCE".
 
-1.32 **Olynthus was betrayed by two citizens (Euthycrates, Lasthenes) in 348, plundered and its people sold.** — Diodorus 16.53.2–3 (archon 348/7) — high. Printed already: Olynthus grid (p3-c13) and house plots (p5-c29-s1), **not** the sack. Ch36 can close the loop ("that is why its houses survive": "never rebuilt" is **medium**, unchecked). Olynthos 491678 (40.30, 23.35).
+[HEDGE] 1.31 **Third Sacred War (356–346): the Phocians seized Delphi; Onomarchus beat Philip twice, then lost at the Crocus Field (352). Diodorus: Philip 20,000+ foot and 3,000 horse; 6,000+ Phocians killed, 3,000 captured; prisoners drowned as temple-robbers.** — Diodorus 16.35.1–6; Pickard-Cambridge 1912 p. 70 — high (outcome); medium (numbers; war's start year debated). Ch12 prints nothing on the Sacred Wars.
 
-1.33 **Peace of Philocrates (346) with Athens; the same year Philip ended the Sacred War and took the Phocians' votes on the Delphic council.** — Diodorus 16.59–60 (archon 346/5) — high.
+> **Verifier:** Diodorus 16.35 checked: Onomarchus beat Philip twice; at the final battle Onomarchus had 20,000 foot and 500 horse, Philip with the Thessalians "more than twenty thousand foot and three thousand horse"; "more than six thousand of the Phocians and mercenaries were slain", "no less than three thousand" captured; Philip "hanged Onomarchus" (Loeb note: probably the corpse was crucified); the rest he "threw into the sea as temple-robbers". Diodorus files it under 353/2; Pickard-Cambridge 1912 p. 70: 352. The name "Crocus Field" is not in Diodorus. Ch12 prints nothing on the Sacred Wars (grep).
 
-1.34 **First Philippic (351): "'Is Philip dead?' 'No, but he is sick.' And what difference does it make to you?"** — Demosthenes 4.10–11, Pickard-Cambridge 1912 vol. I p. 74 (date p. 71) — high (wording checked).
+[FIXED] 1.32 **Olynthus was betrayed by two citizens (Euthycrates, Lasthenes) in 348, plundered and its people sold.** — Diodorus 16.53.2–3 (archon 348/7) — high. Printed already: Olynthus grid (p3-c13) and house plots (p5-c29-s1), **not** the sack. Ch36 can close the loop ("that is why its houses survive": "never rebuilt" is **medium**, unchecked). Olynthos 491678 (40.30, 23.35).
 
-1.35 **Isocrates's open letter *To Philip* (346) urged him "to champion the cause of concord among the Hellenes and of a campaign against the barbarian"; "Argos is the land of your fathers".** — Isocrates 5.16, 5.32, Norlin I p. 255 — high.
+> **Verifier:** Diodorus 16.53.2–3 checked (Euthycrates and Lasthenes bribed; city plundered, people enslaved and sold). **Already printed: p5-c29-s1 says Olynthus was "destroyed 348"**; p3-c13-s2 has the grid "from 432 BCE". Ch36 adds only how and why. "Never rebuilt": not checked, do not print.
 
-1.36 **Philip failed to take Perinthus and Byzantium (340).** — Diodorus 16.74–77 (saved, not re-read) — medium. Perinthus 511357 (40.97, 27.95); Byzantium 520985 (41.01, 28.97).
+[HEDGE] 1.33 **Peace of Philocrates (346) with Athens; the same year Philip ended the Sacred War and took the Phocians' votes on the Delphic council.** — Diodorus 16.59–60 (archon 346/5) — high.
+
+> **Verifier:** Diodorus 16.59.2–60.1 (archon Archias, 346/5) checked: the Phocians surrendered to Philip "without a battle", and the Amphictyonic Council admitted "Philip and his descendants" with "two votes which formerly had been held by the Phocians". The Peace of Philocrates (346) is the standard date but I did not open a source naming it this pass: print "In 346 Philip made peace with Athens" without the name, or keep the name as a standard label.
+
+[OK] 1.34 **First Philippic (351): "'Is Philip dead?' 'No, but he is sick.' And what difference does it make to you?"** — Demosthenes 4.10–11, Pickard-Cambridge 1912 vol. I p. 74 (date p. 71) — high (wording checked).
+
+> **Verifier:** Pickard-Cambridge 1912 vol. I p. 74, **page image checked** (leaf n77): wording exact. Date: P-C p. 70–71 puts the speech in 351 ("many writers place it earlier in the year").
+
+[FIXED] 1.35 **Isocrates's open letter *To Philip* (346) urged him "to champion the cause of concord among the Hellenes and of a campaign against the barbarian"; "Argos is the land of your fathers".** — Isocrates 5.16, 5.32, Norlin I p. 255 — high.
+
+> **Verifier:** Norlin 1928 vol. I, page images checked: 5.16 is on **p. 255** ("For I am going to advise you to champion the cause of concord among the Hellenes and of a campaign against the barbarian"), but **5.32 is on p. 265**, not 255 ("Argos is the land of your fathers"). Norlin d. 1942: PD.
+
+[HEDGE] 1.36 **Philip failed to take Perinthus and Byzantium (340).** — Diodorus 16.74–77 (saved, not re-read) — medium. Perinthus 511357 (40.97, 27.95); Byzantium 520985 (41.01, 28.97).
+
+> **Verifier:** Diodorus 16.74–77 is in the file I opened (archons Nicomachus 341/0 and Theophrastus 340/39) but I did not re-read it in detail; Plutarch *Alex.* 9.1 (Philip's expedition against Byzantium, Perrin's note "In 340 B.C.") checked. Print "In 340 Philip besieged Perinthus and Byzantium and failed to take either".
 
 ---
 
@@ -117,103 +191,189 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 ### 2A. Chaeronea, 338
 
-2.1 **7 Metageitnion 338.** Plutarch: the Greeks lost to Philip at Chaeronea on that day. Pickard-Cambridge after Kromayer: "probably the 2nd of August", alternative 1 September; Welles: c. 4 August. — Plutarch, *Camillus* 19.5, Perrin II p. 139; Pickard-Cambridge, *Demosthenes and the Last Days of Greek Freedom* (1914) p. 384, `demostheneslastd00pickuoft`; Welles note on Diod. 16.86 (he writes "9th", a slip) — high / medium. **Print "August 338 BCE".** Museum of Cycladic Art exhibition (2023–24) used "2 August".
+[HEDGE] 2.1 **7 Metageitnion 338.** Plutarch: the Greeks lost to Philip at Chaeronea on that day. Pickard-Cambridge after Kromayer: "probably the 2nd of August", alternative 1 September; Welles: c. 4 August. — Plutarch, *Camillus* 19.5, Perrin II p. 139; Pickard-Cambridge, *Demosthenes and the Last Days of Greek Freedom* (1914) p. 384, `demostheneslastd00pickuoft`; Welles note on Diod. 16.86 (he writes "9th", a slip) — high / medium. **Print "August 338 BCE".** Museum of Cycladic Art exhibition (2023–24) used "2 August".
 
-2.2 **Philip seized Elateia (339); Demosthenes won Thebes over to Athens.** — Diodorus 16.84–85 — high. Elateia 540755 (38.65, 22.78).
+> **Verifier:** Perrin *Camillus* 19.5, vol. II p. 139 checked: the 7th of Metageitnion; "before this they had fought Philip unsuccessfully at Chaeroneia on that day of the month". Pickard-Cambridge 1914 p. 384, page image checked: "probably the 2nd of August, in our reckoning", note: "The alternative date is September 1st" (after Kromayer). Welles (Loeb note 87 to Diod. 16.86) misreads Plutarch as "9th" and suggests 4 August. MCA used "2 August" in its title. **Print "in August 338 BCE" (or "late summer")**; never an exact day as fact.
 
-2.3 **Forces: Diodorus gives Philip 30,000+ foot and 2,000+ horse, no allied total; Justin says the Athenians were "far superior in number". Kromayer's estimate (Pickard-Cambridge): allies 30,000–40,000 (Thebes 12,000 foot + 800 horse; Athens c. 10,000 + 600; small states c. 9,000; mercenaries c. 5,000; 2,000 horse in all); Macedonians c. 30,000 + 2,000, "a rather smaller" army.** — Diodorus 16.85.5; Justin 9.3.9, p. 83; Pickard-Cambridge 1914 pp. 384–385 — medium. Sum: 36,000 foot + 2,000 horse = 38,000 ✓. **Print "roughly 30,000 or more on each side".**
+[OK] 2.2 **Philip seized Elateia (339); Demosthenes won Thebes over to Athens.** — Diodorus 16.84–85 — high. Elateia 540755 (38.65, 22.78).
 
-2.4 **Diodorus: Alexander, young, led one wing with the senior generals; Philip the other with picked men; Athenians on one allied wing, Boeotians on the other.** — Diodorus 16.86.1–3 — high that he says it. Majority view (Welles; Pickard-Cambridge p. 384): Athenians on the allied left by the hill of Petrachos, Thebans on the right by the Cephissus; Philip facing the Athenians, Alexander the Thebans — medium.
+> **Verifier:** Diodorus 16.84–85 read: Elateia seized; Demosthenes won the Thebans over. Welles note 86: ten or eleven months passed between Elateia and the battle.
 
-2.5 **Diodorus: Alexander broke the enemy line first. Plutarch: "he is said to have been the first to break the ranks of the Sacred Band of the Thebans."** — Diodorus 16.86.3–4; Plutarch, *Alexander* 9.2, Perrin VII p. 245 — high. **Neither mentions horses. Pickard-Cambridge (1914 p. 386 n.): "None of our authorities say anything about the action of cavalry in the battle"** (he then guesses Philip used cavalry against the Athenians). The Museum of Cycladic Art press release states as fact "Philip puts into the hands of the young Alexander the leadership of the cavalry": modern reconstruction (Mythbuster 2).
+[FIXED] 2.3 **Forces: Diodorus gives Philip 30,000+ foot and 2,000+ horse, no allied total; Justin says the Athenians were "far superior in number". Kromayer's estimate (Pickard-Cambridge): allies 30,000–40,000 (Thebes 12,000 foot + 800 horse; Athens c. 10,000 + 600; small states c. 9,000; mercenaries c. 5,000; 2,000 horse in all); Macedonians c. 30,000 + 2,000, "a rather smaller" army.** — Diodorus 16.85.5; Justin 9.3.9, p. 83; Pickard-Cambridge 1914 pp. 384–385 — medium. Sum: 36,000 foot + 2,000 horse = 38,000 ✓. **Print "roughly 30,000 or more on each side".**
 
-2.6 **Feigned retreat: Philip's phalanx fell back slowly under its shields; the Athenian Stratocles cried they would chase them "to the heart of Macedonia"; Philip said the Athenians did not know how to win, and attacked from higher ground. Also: he spun out the fight because the Athenians were eager but untrained.** — Polyaenus 4.2.2, 4.2.7, https://www.attalus.org/translate/polyaenus4A.html (paraphrase) — medium (2nd-century CE collector). Livius.org cites "Polyaenus 2.2.2": wrong.
+> **Verifier:** Diodorus 16.85.5 checked ("more than thirty thousand infantry and no less than two thousand cavalry"), **but the dossier left out 16.85.6: Diodorus says "the king had the advantage in numbers and in generalship".** Justin 9.3.9 (Watson p. 83) says the opposite: "the Athenians were far superior in number". Pickard-Cambridge 1914 pp. 384–385 checked (Kromayer: allies 30,000–40,000; Macedonians about 30,000 + 2,000, "a rather smaller force"). Sum 12,000+10,000+9,000+5,000 = 36,000 foot + 2,000 horse (P-C's total for cavalry, which includes the 800 Theban and 600 Athenian horse) = 38,000 ✓. Print: "about 30,000 or more on each side; ancient writers disagree about which army was larger".
 
-2.7 **More than 1,000 Athenians killed and 2,000+ captured; Athenian prisoners freed without ransom, Thebans made to pay, Thebes garrisoned.** — Diodorus 16.86.5, 16.87.3; Justin 9.4 — medium (numbers) / high (treatment).
+[OK] 2.4 **Diodorus: Alexander, young, led one wing with the senior generals; Philip the other with picked men; Athenians on one allied wing, Boeotians on the other.** — Diodorus 16.86.1–3 — high that he says it. Majority view (Welles; Pickard-Cambridge p. 384): Athenians on the allied left by the hill of Petrachos, Thebans on the right by the Cephissus; Philip facing the Athenians, Alexander the Thebans — medium.
 
-2.8 **The Sacred Band, never before beaten, died where it stood; seeing the 300 "where they had faced the long spears of his phalanx", Philip wept: "Perish miserably they who think that these men did or suffered aught disgraceful."** — Plutarch, *Pelopidas* 18.5, Perrin V pp. 385–387 — high that Plutarch says it. **Ch35 owns the founding (Pelop. 18.1–2); its dossier leaves this passage to Ch36, so the quotation is not shared.**
+> **Verifier:** Diodorus 16.86.1–2 checked: Alexander "on one wing, placing beside him his most seasoned generals", Philip with "picked men" on the other; Athenians one allied wing, Boeotians the other. Welles note 88 and Pickard-Cambridge p. 385 (checked) put Alexander on the Macedonian left facing the Thebans, Philip on the right facing the Athenians. Plutarch *Alex.* 9.3 (Alexander's oak by the Cephisus, near the Macedonian grave) fits that. Mark "modern reconstruction".
 
-2.9 **Demosthenes fled the battle; his shield read "With good fortune".** — Plutarch, *Demosthenes* 20.2, Perrin VII p. 49 — medium (anecdote).
+[OK] 2.5 **Diodorus: Alexander broke the enemy line first. Plutarch: "he is said to have been the first to break the ranks of the Sacred Band of the Thebans."** — Diodorus 16.86.3–4; Plutarch, *Alexander* 9.2, Perrin VII p. 245 — high. **Neither mentions horses. Pickard-Cambridge (1914 p. 386 n.): "None of our authorities say anything about the action of cavalry in the battle"** (he then guesses Philip used cavalry against the Athenians). The Museum of Cycladic Art press release states as fact "Philip puts into the hands of the young Alexander the leadership of the cavalry": modern reconstruction (Mythbuster 2).
 
-2.10 **Diodorus says Philip set up a trophy; Pausanias says Macedonians, Philip included, never did.** — Diodorus 16.86.6; Pausanias 9.40.7–9, Frazer I — high that they disagree.
+> **Verifier:** Diodorus 16.86.3–4 and Perrin *Alex.* 9.2 (vol. VII p. 245, **page image checked**) as quoted. Pickard-Cambridge 1914 p. 386 **footnote 4, page image checked**: "None of our authorities say anything about the action of cavalry in the battle; but probably Philip completed his work by bringing his cavalry round upon the Athenian wing." MCA press release (pdf opened): "Philip puts into the hands of the young Alexander the leadership of the cavalry". But a cavalry command for Alexander is also a mainstream modern reconstruction, so it is **not a Mythbuster** (see Connections).
 
-2.11 **Justin: "This day put an end to the glorious sovereignty and ancient liberty of all Greece."** — Justin 9.3.11, p. 83 — high. Ancient opinion, not the book's.
+[OK] 2.6 **Feigned retreat: Philip's phalanx fell back slowly under its shields; the Athenian Stratocles cried they would chase them "to the heart of Macedonia"; Philip said the Athenians did not know how to win, and attacked from higher ground. Also: he spun out the fight because the Athenians were eager but untrained.** — Polyaenus 4.2.2, 4.2.7, https://www.attalus.org/translate/polyaenus4A.html (paraphrase) — medium (2nd-century CE collector). Livius.org cites "Polyaenus 2.2.2": wrong.
+
+> **Verifier:** Polyaenus 4.2.2 and 4.2.7 (attalus.org) read: sham retreat; Stratocles' "We will pursue them to the heart of Macedonia"; "The Athenians know not how to conquer"; the phalanx retreating slowly under its shields, then attacking from higher ground; 4.2.7 Philip "contrived to prolong the action". Frontinus 2.1.9 (Bennett, Loeb 1925, LacusCurtius) opened: Philip "purposely prolonged the engagement" because the Athenians were "ardent but untrained". Paraphrase Polyaenus; Frontinus (Bennett d. 1930) is PD.
+
+[OK] 2.7 **More than 1,000 Athenians killed and 2,000+ captured; Athenian prisoners freed without ransom, Thebans made to pay, Thebes garrisoned.** — Diodorus 16.86.5, 16.87.3; Justin 9.4 — medium (numbers) / high (treatment).
+
+> **Verifier:** Diodorus 16.86.5 ("More than a thousand Athenians fell ... no less than two thousand were captured") and 16.87.3 (Athenian prisoners released without ransom; peace with the Boeotians but a garrison in Thebes) checked. Lycurgus as quoted in Diod. 16.88.2 gives the same figures.
+
+[HEDGE] 2.8 **The Sacred Band, never before beaten, died where it stood; seeing the 300 "where they had faced the long spears of his phalanx", Philip wept: "Perish miserably they who think that these men did or suffered aught disgraceful."** — Plutarch, *Pelopidas* 18.5, Perrin V pp. 385–387 — high that Plutarch says it. **Ch35 owns the founding (Pelop. 18.1–2); its dossier leaves this passage to Ch36, so the quotation is not shared.**
+
+> **Verifier:** Perrin vol. V pp. 385–387 checked (LacusCurtius, proofread transcription of the 1917 Loeb): wording exact. Note that Plutarch says "the place where **the three hundred** were lying", that the band was never beaten "it is said", and that Philip wept "on learning that this was the band of lovers and beloved". The quotation only makes sense with that context: give it in one plain clause ("Plutarch says the Band was made up of pairs of lovers") or not at all (sensitive-topics rule). Ch35 leaves 18.5 to Ch36.
+
+[OK] 2.9 **Demosthenes fled the battle; his shield read "With good fortune".** — Plutarch, *Demosthenes* 20.2, Perrin VII p. 49 — medium (anecdote).
+
+> **Verifier:** Perrin *Dem.* 20.2 (vol. VII p. 49) checked: he "forsook his post, cast away his arms, and ran away"; his shield's inscription in gold letters: "With good fortune." An anecdote (Plutarch cites Pytheas): "Plutarch says".
+
+[OK] 2.10 **Diodorus says Philip set up a trophy; Pausanias says Macedonians, Philip included, never did.** — Diodorus 16.86.6; Pausanias 9.40.7–9, Frazer I — high that they disagree.
+
+> **Verifier:** Diodorus 16.86.6 ("Philip raised a trophy of victory") and Frazer I p. 496 (9.40.7: Philip "set up no trophy, neither at Chaeronea nor for any other victory") both checked.
+
+[OK] 2.11 **Justin: "This day put an end to the glorious sovereignty and ancient liberty of all Greece."** — Justin 9.3.11, p. 83 — high. Ancient opinion, not the book's.
+
+> **Verifier:** Watson 1853 p. 83 checked in the 1853 scan (justincorneliusn00watsuoft): "This day put an end to the glorious sovereignty and ancient liberty of all Greece."
 
 ### 2B. Battlefield monuments
 
-2.12 **Under the Lion of Chaeronea is an enclosure (polyandrion) with 254 burials, 252 skeletons in rows and 2 cremations, dug by P. Stamatakis in 1879–80; no weapons, but vases and iron strigils.** — Museum of Cycladic Art, "Chaeronea, 2 August, 338 BC: A day that changed the world" (14 Dec 2023 – spring 2024), press release pdf and exhibition pages (drawing from Stamatakis's 1880 diaries; 17 vases, 92+ strigils) — high. 252 + 2 = 254 ✓. Chaeronea 540701 (38.49, 22.84).
+[HEDGE] 2.12 **Under the Lion of Chaeronea is an enclosure (polyandrion) with 254 burials, 252 skeletons in rows and 2 cremations, dug by P. Stamatakis in 1879–80; no weapons, but vases and iron strigils.** — Museum of Cycladic Art, "Chaeronea, 2 August, 338 BC: A day that changed the world" (14 Dec 2023 – spring 2024), press release pdf and exhibition pages (drawing from Stamatakis's 1880 diaries; 17 vases, 92+ strigils) — high. 252 + 2 = 254 ✓. Chaeronea 540701 (38.49, 22.84).
 
-2.13 **Pausanias: "the common tomb of the Thebans who fell in the battle with Philip"; no inscription, but "a lion is placed on it".** — Pausanias 9.40.10, Frazer I p. 496 — high.
+> **Verifier:** MCA page "The Polyandrion of the Sacred Band – Drawing of the skeletons" (cycladic.gr/?p=42170): "252 skeletons and the two cremations, as found lined up in rows", from Stamatakis's diaries (1880); 252 + 2 = 254 ✓. MCA room text: "Just 17 clay vases", "92+ iron strigils", no weapons. Frazer 1898 vol. V pp. 209–210 (checked): discovered by English travellers on 3 June 1818; tomb excavated by the Greek Archaeological Society in 1879; "254 skeletons were found laid in seven rows"; iron scrapers, bone buttons, small pots. Print "254 burials" (or "254 dead"), dug in 1879–80. The MCA 2024 essay volume has a chapter by Maria A. Liston on the skeletons (title only seen; not opened).
 
-2.14 **Who and when: the museum calls them "the 254 Theban members of the Sacred Band" (300 men, so not all). Ma: lion and enclosure are Theban, "in all probability the Sacred Band", but date "to much later than 338".** — MCA press release; J. Ma, JHS 128 (2008) 72–91, abstract — medium. **Safe print: "254 Theban dead, probably men of the Sacred Band; the lion may be later."**
+[OK] 2.13 **Pausanias: "the common tomb of the Thebans who fell in the battle with Philip"; no inscription, but "a lion is placed on it".** — Pausanias 9.40.10, Frazer I p. 496 — high.
 
-2.15 **The Macedonian mound by the Kephissos, dug by G. Sotiriadis (early 20th century), covers a mass cremation; Ma says it shows where the dead were burned, not where the armies stood.** — MCA press release; Ma 2008 abstract — medium. Plutarch: "Alexander's oak" by the Cephisus, near the Macedonian common grave (*Alex.* 9.3, p. 245).
+> **Verifier:** Frazer I p. 496, **page image checked**: exact. Pausanias does not say who set up the lion or when.
+
+[HEDGE] 2.14 **Who and when: the museum calls them "the 254 Theban members of the Sacred Band" (300 men, so not all). Ma: lion and enclosure are Theban, "in all probability the Sacred Band", but date "to much later than 338".** — MCA press release; J. Ma, JHS 128 (2008) 72–91, abstract — medium. **Safe print: "254 Theban dead, probably men of the Sacred Band; the lion may be later."**
+
+> **Verifier:** MCA press release: "the 254 Theban members of the Sacred Band" (a press release). Ma, JHS 128 (2008), abstract opened on cambridge.org: the lion burial is Theban, "probably the Sacred Band", and the lion monument dates to "much later than 338"; Ma also argues the generally accepted battle reconstruction should be discarded. Plutarch says all 300 of the Band died; 254 < 300. Safe print as the dossier says.
+
+[HEDGE] 2.15 **The Macedonian mound by the Kephissos, dug by G. Sotiriadis (early 20th century), covers a mass cremation; Ma says it shows where the dead were burned, not where the armies stood.** — MCA press release; Ma 2008 abstract — medium. Plutarch: "Alexander's oak" by the Cephisus, near the Macedonian common grave (*Alex.* 9.3, p. 245).
+
+> **Verifier:** Ma abstract confirms: a mound by the Kephissos covering a mass cremation, attributed to the Macedonian dead; the mound does not reflect the battle positions. MCA names G. Sotiriadis as its excavator (early 20th century). Plutarch *Alex.* 9.3 checked.
 
 ### 2C. The League of Corinth
 
-2.16 **At Corinth (338/7) the Greeks elected Philip general with full powers against Persia; Sparta refused.** — Diodorus 16.89.1–3; Justin 9.5.1–3, p. 85 — high.
+[OK] 2.16 **At Corinth (338/7) the Greeks elected Philip general with full powers against Persia; Sparta refused.** — Diodorus 16.89.1–3; Justin 9.5.1–3, p. 85 — high.
 
-2.17 **The oath (IG II³ 1 318, 338/7) swears by Zeus, Earth, Sun, Poseidon, Athena and Ares not to attack those keeping it, nor "overthrow the kingdom of Philip and his descendants, or the constitutions existing in each place", and to fight oath-breakers. A second fragment lists members with numbers (Thessalians 10, Phokians 3…), probably council votes.** — AIO, trans. S. D. Lambert, https://www.atticinscriptions.com/inscription/IGII31/318 (EM 7146 + 7182; RO 76) — high. Credit Lambert/AIO if quoted.
+> **Verifier:** Diodorus 16.89.1–3 (congress at Corinth; "general plenipotentiary"; troop quotas) and Justin 9.5.1–3 ("the Lacedaemonians, standing alone, showed contempt") checked.
 
-2.18 **Justin's league army of 200,000 foot and 15,000 horse: do not print.** — Justin 9.5.6 — low.
+[FIXED] 2.17 **The oath (IG II³ 1 318, 338/7) swears by Zeus, Earth, Sun, Poseidon, Athena and Ares not to attack those keeping it, nor "overthrow the kingdom of Philip and his descendants, or the constitutions existing in each place", and to fight oath-breakers. A second fragment lists members with numbers (Thessalians 10, Phokians 3…), probably council votes.** — AIO, trans. S. D. Lambert, https://www.atticinscriptions.com/inscription/IGII31/318 (EM 7146 + 7182; RO 76) — high. Credit Lambert/AIO if quoted.
 
-2.19 **Spring 336: Parmenion and Attalus led an advance force into Asia.** — Diodorus 16.91.2; Justin 9.5.8 — high.
+> **Verifier:** AIO page opened: translation by Stephen Lambert; 338/7 BC; EM 7146 + 7182; RO 76; CC BY-SA 3.0. **The dossier's quotation is misworded**: AIO reads "and I shall not overthrow the kingdom of Philip and his descendants, or the constitutions existing in each place when they swore the oaths about the Peace" (not "nor will I"). The gods: "Zeus, Earth, Sun, Poseidon, Athena, Ares, all the gods and goddesses". Fragment b lists peoples with numbers ("Thessalians: 10", "Phokians: 3. Lokrians: 3"); AIO does not say what the numbers mean: "probably votes or seats on the council" is a modern reading: hedge.
+
+[OK] 2.18 **Justin's league army of 200,000 foot and 15,000 horse: do not print.** — Justin 9.5.6 — low.
+
+> **Verifier:** Justin 9.5.6 checked ("two hundred thousand infantry and fifteen thousand cavalry"). Do not print.
+
+[OK] 2.19 **Spring 336: Parmenion and Attalus led an advance force into Asia.** — Diodorus 16.91.2; Justin 9.5.8 — high.
+
+> **Verifier:** Diodorus 16.91.2 (Attalus and Parmenion sent ahead) checked; Justin 9.5.8 names "Parmenio, Amyntas, and Attalus".
 
 ### 2D. The last marriage
 
-2.20 **Philip married Cleopatra, Attalus's niece, having fallen for her "when he was past the age for it". At the feast Attalus prayed for a legitimate heir; Alexander threw a cup; Philip drew his sword and fell. Alexander: "Look now, men! here is one who was preparing to cross from Europe into Asia; and he is upset in trying to cross from couch to couch." Alexander and Olympias left court.** — Plutarch, *Alexander* 9.6–11, Perrin VII pp. 245–247; Athenaeus 13.557d–e (paraphrase) — high that Plutarch says it. Justin (9.5.9, 9.7.2) calls it a divorce of Olympias — medium.
+[OK] 2.20 **Philip married Cleopatra, Attalus's niece, having fallen for her "when he was past the age for it". At the feast Attalus prayed for a legitimate heir; Alexander threw a cup; Philip drew his sword and fell. Alexander: "Look now, men! here is one who was preparing to cross from Europe into Asia; and he is upset in trying to cross from couch to couch." Alexander and Olympias left court.** — Plutarch, *Alexander* 9.6–11, Perrin VII pp. 245–247; Athenaeus 13.557d–e (paraphrase) — high that Plutarch says it. Justin (9.5.9, 9.7.2) calls it a divorce of Olympias — medium.
+
+> **Verifier:** Perrin vol. VII p. 247, **page image checked**: the quotation is exact; "when he was past the age for it" exact. Yonge p. 892: in Satyrus, Attalus struck back with his cup. Justin 9.5.9 ("having divorced Olympias, on suspicion of adultery") checked; Perrin's note also says Philip "had divorced Olympias". Print "Olympias left the court"; avoid the adultery charge.
 
 ### 2E. The murder, 336
 
-2.21 **At Aigai Philip celebrated the wedding of his daughter Cleopatra to Alexander of Epirus, Olympias's brother.** — Diodorus 16.91.4–6; Justin 9.6.1 — high.
+[OK] 2.21 **At Aigai Philip celebrated the wedding of his daughter Cleopatra to Alexander of Epirus, Olympias's brother.** — Diodorus 16.91.4–6; Justin 9.6.1 — high.
 
-2.22 **At dawn the theater was full; statues of the twelve gods were carried in, with a thirteenth of Philip; he entered in a white cloak, guards kept at a distance.** — Diodorus 16.92.5–93.1 (paraphrase) — high that he says it.
+> **Verifier:** Diodorus 16.91.4 ("his daughter Cleopatra, whose mother was Olympias ... Alexander king of Epirus, Olympias' own brother") and 16.92.1 (celebrated "in Aegae") checked; Justin 9.6.1 checked.
 
-2.23 **Pausanias of Orestis, one of his bodyguards, stabbed him, ran for horses at the gates, tripped on a vine and was killed by other guards.** — Diodorus 16.93.1–94.4; Justin 9.6.3–4, pp. 85–86 — high. **Print: "stabbed by a bodyguard with a grievance against the court." No details of the grievance.** Aristotle: "Philip, too, was attacked by Pausanias because he permitted him to be insulted by Attalus and his friends" (*Politics* 5.10, 1311b, Jowett I p. 172) — high, safe to quote.
+[OK] 2.22 **At dawn the theater was full; statues of the twelve gods were carried in, with a thirteenth of Philip; he entered in a white cloak, guards kept at a distance.** — Diodorus 16.92.5–93.1 (paraphrase) — high that he says it.
 
-2.24 **Rumour blamed Olympias, even Alexander: "most of the blame devolved upon Olympias… but a certain amount of accusation attached itself to Alexander also." Justin says she was believed to have readied horses.** — Plutarch, *Alexander* 10.6–7; Justin 9.7, pp. 86–87 — high that the rumour is ancient. **Print as rumour.**
+> **Verifier:** Diodorus 16.92.5–93.1 checked: spectators filled the theater while still dark; at sunrise the procession; twelve gods plus "a thirteenth statue ... that of Philip himself"; "a white cloak"; guards "followed only at a distance".
 
-2.25 **Age and reign: born 382, so about 46 at death. Pausanias: "not more than six-and-forty years"; Justin: 47 and a 25-year reign; Diodorus: 24 years; Satyrus: 22.** — Pausanias 8.7.6, Frazer I p. 382; Justin 9.8.1, p. 87; Diodorus 16.1.3, 16.95.1; Athenaeus 13.557b — high that they differ. 382 − 336 = 46; 360/59–336 = 23–24 years. **Print "aged about 46, after some 23 years as king".** Birth year is arithmetic — medium.
+[OK] 2.23 **Pausanias of Orestis, one of his bodyguards, stabbed him, ran for horses at the gates, tripped on a vine and was killed by other guards.** — Diodorus 16.93.1–94.4; Justin 9.6.3–4, pp. 85–86 — high. **Print: "stabbed by a bodyguard with a grievance against the court." No details of the grievance.** Aristotle: "Philip, too, was attacked by Pausanias because he permitted him to be insulted by Attalus and his friends" (*Politics* 5.10, 1311b, Jowett I p. 172) — high, safe to quote.
 
-2.26 **Aigai's theater lies below the palace; found by Andronikos's team in 1982–83 and probably built late in Philip's reign.** — Diazoma, https://diazoma.gr/en/theaters/theatre-of-ancient-aigai-vergina (search summary only; page did not load) — low, **UNVERIFIED**.
+> **Verifier:** Diodorus 16.93.3–94.4 and Justin 9.6.3–7 checked. Details: Diodorus has the stab "through his ribs" at the entrance to the theater, horses at the city gates, the killer "caught his boot in a vine", killed by Perdiccas and others "with their javelins"; Justin says "in a narrow passage" as Philip walked between the two Alexanders. Welles note 114: probably early summer 336. Jowett 1885 vol. I p. 172 (Book V ch. 10 §16), **page image checked**: wording exact. The neighbouring sentences of that page are sexual anecdotes: quote only this sentence. Grievance details: omit (WRITING.md).
+
+[FIXED] 2.24 **Rumour blamed Olympias, even Alexander: "most of the blame devolved upon Olympias… but a certain amount of accusation attached itself to Alexander also." Justin says she was believed to have readied horses.** — Plutarch, *Alexander* 10.6–7; Justin 9.7, pp. 86–87 — high that the rumour is ancient. **Print as rumour.**
+
+> **Verifier:** Perrin *Alex.* 10.6 checked, wording exact. **Correction:** Justin 9.7.10 does not say Olympias was "believed" to have readied horses: Watson has "Olympias, it is certain, had horses prepared for the escape of the assassin" (1853 scan checked). Justin is hostile and late; Welles note 117: Diodorus mentions no suspicion. Print as ancient rumour only.
+
+[HEDGE] 2.25 **Age and reign: born 382, so about 46 at death. Pausanias: "not more than six-and-forty years"; Justin: 47 and a 25-year reign; Diodorus: 24 years; Satyrus: 22.** — Pausanias 8.7.6, Frazer I p. 382; Justin 9.8.1, p. 87; Diodorus 16.1.3, 16.95.1; Athenaeus 13.557b — high that they differ. 382 − 336 = 46; 360/59–336 = 23–24 years. **Print "aged about 46, after some 23 years as king".** Birth year is arithmetic — medium.
+
+> **Verifier:** Frazer I **p. 381** (not 382), page image checked: "after a life of not more than six-and-forty years". Justin 9.8.1 (Watson p. 87): "forty-seven", "twenty-five years". Diodorus 16.95.1: "He had ruled twenty-four years" (cf. 16.1.3). Satyrus (Yonge p. 892): "twenty-two years". Print "aged about 46, after 23 or 24 years as king".
+
+[HEDGE] 2.26 **Aigai's theater lies below the palace; found by Andronikos's team in 1982–83 and probably built late in Philip's reign.** — Diazoma, https://diazoma.gr/en/theaters/theatre-of-ancient-aigai-vergina (search summary only; page did not load) — low, **UNVERIFIED**.
+
+> **Verifier:** Diazoma page (diazoma.gr, a Greek non-profit for ancient theaters) opened: "first discovered and excavated in 1982-3" by the Aristotle University team (M. Andronikos, S. Drougou); "designed and built in the second half of the 4th century BC"; "must have been built at the end of Philip's reign". Kottaridi 2013 (Latsis Foundation e-book, by the site's ephor) lists "1980-1986: Discovery of the theatre" and says only the foundations of the stage building and the first row of stone seats survive. Print "found in the early 1980s".
 
 ### 2F. The royal tombs
 
-2.27 **The Great Tumulus is c. 100 m across and 12 m high; Manolis Andronikos (Aristotle University of Thessaloniki) excavated it in 1977.** — Maniatis et al. 2025, *J. Archaeol. Sci.* 179:106234 (CC BY), https://openaccess.sgul.ac.uk/id/eprint/117671/ — high.
+[FIXED] 2.27 **The Great Tumulus is c. 100 m across and 12 m high; Manolis Andronikos (Aristotle University of Thessaloniki) excavated it in 1977.** — Maniatis et al. 2025, *J. Archaeol. Sci.* 179:106234 (CC BY), https://openaccess.sgul.ac.uk/id/eprint/117671/ — high.
 
-2.28 **Under it: Tombs I–IV and a heroon. Tomb IV and the heroon almost destroyed; Tomb I robbed (usually blamed on Gauls in 274/3, Plut. *Pyrrhus* 26.6); Tombs II and III intact.** — Maniatis 2025 — high.
+> **Verifier:** Maniatis 2025 opened (CC BY 4.0, pdf from openaccess.sgul.ac.uk): "an artificial mound of 100 m in diameter and 12 m in height"; Andronikos and his Aristotle University team, 1977 ✓. Ministry page (culturalegnatia.culture.gov.gr, Aigai) and Kottaridi 2013: digging of the Great Tumulus began in 1976; Tomb II was found in **November 1977**; Tomb III in 1978; work finished 1980. **"8 November" not found in any source I opened: print "November 1977".**
 
-2.29 **Tomb I: cist tomb 3.50 × 2.09 m, 3 m high; Hades carrying off Persephone on the north wall (attributed to Nikomachos), Demeter east, the Fates south.** — Maniatis 2025 — high (paintings) / medium (painter).
+[OK] 2.28 **Under it: Tombs I–IV and a heroon. Tomb IV and the heroon almost destroyed; Tomb I robbed (usually blamed on Gauls in 274/3, Plut. *Pyrrhus* 26.6); Tombs II and III intact.** — Maniatis 2025 — high.
 
-2.30 **Tomb II: vaulted two-room "Macedonian" tomb with a painted hunt frieze on the façade. In the main chamber, in a marble sarcophagus, a gold larnax with a 16-ray star held a man's burned bones; in the antechamber a gold larnax with a 12-ray star held a young woman's.** — Maniatis 2025 — high. Gold oak wreath, ivory heads, iron cuirass, greaves: from Commons descriptions (section 7) — medium.
+> **Verifier:** Maniatis 2025 introduction checked word for word (Tombs I–IV and the heroon; "Tomb IV and the heroon were almost completely destroyed, while Tomb I was plundered. Tombs II and III remained intact"); plundering "generally accepted" as by Gallic mercenaries of Pyrrhus in 274/3 BC (Plut. *Pyrrhus* 26.6; Diod. 22.12).
 
-2.31 **Tomb III: silver hydria with bones of a boy of 13–15, end of the 4th century; usually Alexander IV.** — Maniatis 2025 — high / medium. Janko 2018 (via Maniatis supplement): papyrus dates it after c. 310 — medium.
+[OK] 2.29 **Tomb I: cist tomb 3.50 × 2.09 m, 3 m high; Hades carrying off Persephone on the north wall (attributed to Nikomachos), Demeter east, the Fates south.** — Maniatis 2025 — high (paintings) / medium (painter).
 
-2.32 **Tomb II: debate open.** For **Philip II**: Andronikos 1984; Musgrave, Neave & Prag 1984 ("in our view conclusively"); Hammond; Musgrave 2010; Antikas & Wynn-Antikas 2016 (man c. 45; woman perhaps Scythian). For **Philip III Arrhidaeus and Adea-Eurydice** (buried c. 316): Adams 1980; Lehmann 1980; Borza 1987; Bartsiokas 2000; Gill 2008; Bartsiokas et al. 2015, 2023. Hatzopoulos (2021) tentatively Philip II; Carney: Philip III and Eurydice "could be the royal pair found in Tomb II". — Maniatis 2025 Supplementary S1; JHS 104 (1984) 60–78 abstract; IJOA 26 (2016) 682–692 abstract; BMCR 2021.09.40; Carney abstract — high that it is open.
+> **Verifier:** Maniatis 2025: "3.50 × 2.09 m and a height of 3 m"; Abduction of Persephone on the north wall; Demeter seated, east; three women, probably the Fates, south; attribution to Nikomachos of Thebes is the excavators' view, with "a few other alternative suggestions". Date of the tomb: about 350 BCE or a little earlier (pottery and paintings, Maniatis's summary of Andronikos 1994); radiocarbon 400–367 calBC for the man.
 
-2.33 **Bartsiokas et al. (2015) argued a man with a fused knee in Tomb I was Philip II (leg wound 339), so Tomb II would be Arrhidaeus's.** — PNAS 112:9844–9848, Significance text via Crossref — high that they argued it. The 339 wound (Justin 9.3.2) not re-checked — medium.
+[HEDGE] 2.30 **Tomb II: vaulted two-room "Macedonian" tomb with a painted hunt frieze on the façade. In the main chamber, in a marble sarcophagus, a gold larnax with a 16-ray star held a man's burned bones; in the antechamber a gold larnax with a 12-ray star held a young woman's.** — Maniatis 2025 — high. Gold oak wreath, ivory heads, iron cuirass, greaves: from Commons descriptions (section 7) — medium.
 
-2.34 **Maniatis et al. (2025) re-studied Tomb I: man 25–35, c. 167 cm, radiocarbon c. 400–367 BCE (388–356 corrected); woman 18–25; infant bones Roman. "Previous suggestions that the skeletal remains belong to Philip II, his wife Cleopatra and newborn child are not scientifically sustainable."** — Maniatis 2025 — high. **This excludes Tomb I; it does not prove Tomb II.** Safe print: "Most experts think Philip lies in Tomb II, though some argue for his son Philip III."
+> **Verifier:** Maniatis 2025 says only: double-chamber vaulted tomb, "cremated remains of a male in a golden larnax" in the main chamber and "of a female, also in a golden larnax" in the antechamber. **The 16-ray/12-ray stars and "young woman" are not in Maniatis.** Kottaridi 2013 (checked): the man's larnax was in a marble sarcophagus; a gold oak wreath was inside it; gold and ivory couches with an ivory hunt frieze; Meda's (as she calls the woman) gold larnax bears "the emblematic star of the Temenids"; a gold myrtle wreath and diadem from the antechamber; a gold-and-ivory shield. Ray counts: the 16-ray star on the main larnax is visible in the photographs; do not print a ray count for the second larnax. Larnax weight: no source found: do not print. Greaves of unequal length: only a Commons caption: **cut**.
 
-2.35 **Museum inside a re-created mound shows the tombs in place (brief: 1997).** — **UNVERIFIED** (culture.gov.gr, aigai.gr 403).
+[OK] 2.31 **Tomb III: silver hydria with bones of a boy of 13–15, end of the 4th century; usually Alexander IV.** — Maniatis 2025 — high / medium. Janko 2018 (via Maniatis supplement): papyrus dates it after c. 310 — medium.
 
-2.36 **"Archaeological Site of Aigai (modern name Vergina)" is World Heritage Site 780.** — Pleiades 491512 ("WHL 780") — high; **year 1996 UNVERIFIED** (UNESCO 403; not retried).
+> **Verifier:** Maniatis 2025: silver hydria; adolescent "most likely male, who died at the age of 13–15"; tomb dated to the end of the 4th century BC; "Most suggestions for the identity point to Alexander IV".
+
+[HEDGE] 2.32 **Tomb II: debate open.** For **Philip II**: Andronikos 1984; Musgrave, Neave & Prag 1984 ("in our view conclusively"); Hammond; Musgrave 2010; Antikas & Wynn-Antikas 2016 (man c. 45; woman perhaps Scythian). For **Philip III Arrhidaeus and Adea-Eurydice** (buried c. 316): Adams 1980; Lehmann 1980; Borza 1987; Bartsiokas 2000; Gill 2008; Bartsiokas et al. 2015, 2023. Hatzopoulos (2021) tentatively Philip II; Carney: Philip III and Eurydice "could be the royal pair found in Tomb II". — Maniatis 2025 Supplementary S1; JHS 104 (1984) 60–78 abstract; IJOA 26 (2016) 682–692 abstract; BMCR 2021.09.40; Carney abstract — high that it is open.
+
+> **Verifier:** Opened: Maniatis intro (Andronikos: Philip II; alternatives in Suppl. S1); Musgrave, Neave & Prag 1984 abstract via Crossref ("identified him (in our view conclusively) as Philip II"); Antikas & Wynn-Antikas, IJOA 26 (2016, online 2015) 682–692 abstract (man = Philip II; woman = "the daughter of King Atheas killed in a battle against Philip II in 339BC", i.e. a Scythian princess); Bartsiokas 2000, *Science* 288:511–514 abstract (no eye injury; "the skeleton belongs to King Philip III Arrhidaeus"); Carney, *Encyclopedia of Ancient History* abstract (Philip III and Adea Eurydice "could be the royal pair found in Tomb II"); BMCR 2021.09.40 (Hatzopoulos tentatively for Philip II); Kottaridi 2013 (excavator: Philip II, Arrhidaeus ruled out because the body was cremated on the spot). Bartsiokas, Arsuaga & Brandmeir 2023 (JAS Reports 52:104279, "a comprehensive review"): Crossref has no abstract; not opened. UNESCO (official description): "One of the royal tombs in the Great Tumulus is identified as that of Philip II". Adams 1980, Lehmann 1980, Borza 1987, Gill 2008 not opened: cite only as names in the debate.
+
+[OK] 2.33 **Bartsiokas et al. (2015) argued a man with a fused knee in Tomb I was Philip II (leg wound 339), so Tomb II would be Arrhidaeus's.** — PNAS 112:9844–9848, Significance text via Crossref — high that they argued it. The 339 wound (Justin 9.3.2) not re-checked — medium.
+
+> **Verifier:** Crossref Significance text of PNAS 112:9844–9848 opened: the knee ankylosis "conclusively identifies him as the occupant of Tomb I"; "It follows that Tomb II belongs to King Arrhidaeus and his wife Eurydice". Justin 9.3.2 ("so severe a wound through the thigh, that his horse was killed by it") checked.
+
+[OK] 2.34 **Maniatis et al. (2025) re-studied Tomb I: man 25–35, c. 167 cm, radiocarbon c. 400–367 BCE (388–356 corrected); woman 18–25; infant bones Roman. "Previous suggestions that the skeletal remains belong to Philip II, his wife Cleopatra and newborn child are not scientifically sustainable."** — Maniatis 2025 — high. **This excludes Tomb I; it does not prove Tomb II.** Safe print: "Most experts think Philip lies in Tomb II, though some argue for his son Philip III."
+
+> **Verifier:** Maniatis 2025 abstract and §5 checked: man 25–35, about 167 cm; 400–367 calBC, corrected 388–356; female bones 18–25 years, same date; the infant and animal bones Roman (150 calBC–130 calAD); "Previous suggestions that the skeletal remains belong to Philip II, his wife Cleopatra and newborn child are not scientifically sustainable." They suggest an Argead royal who died 388–356 BCE; Amyntas III fits the date but not the age. Safe sentence: see Safe-to-print 41.
+
+[FIXED] 2.35 **Museum inside a re-created mound shows the tombs in place (brief: 1997).** — **UNVERIFIED** (culture.gov.gr, aigai.gr 403).
+
+> **Verifier:** Kottaridi 2013 chronology (checked): the protective shelter over the tombs was built **1991–1993**; first phase of the exhibition of treasures inside it **1997**; completed 2003. Ministry page: "constructed in 1993". Ministry museum page (archaeologicalmuseums.culture.gov.gr): it "functions as an underground protection shell taking the form of a tomb made of soil". Print "built in 1993; the treasures went on show there in 1997".
+
+[FIXED] 2.36 **"Archaeological Site of Aigai (modern name Vergina)" is World Heritage Site 780.** — Pleiades 491512 ("WHL 780") — high; **year 1996 UNVERIFIED** (UNESCO 403; not retried).
+
+> **Verifier:** UNESCO's own open-data record (data.unesco.org, dataset whc001, id 780) opened: "Archaeological Site of Aigai (modern name Vergina)", **inscribed 1996**, criteria (i)(iii). Kottaridi 2013 agrees (1996).
 
 ### 2G. Palace and reputation
 
-2.37 **The palace above the theater, usually attributed to Philip II, covers c. 15,000 m², the largest building of classical Greece.** — Archaeology magazine, 6 Jan 2024 ("160,000-square-foot", "built by Philip II"); AP/Euronews 10–11 Jan 2024 ("15,000 square meters") — medium (press). 160,000 × 0.0929 = 14,864 m² ✓. A later (Cassander) date is argued by some: **UNVERIFIED**; hedge "built in Philip's reign or soon after".
+[FIXED] 2.37 **The palace above the theater, usually attributed to Philip II, covers c. 15,000 m², the largest building of classical Greece.** — Archaeology magazine, 6 Jan 2024 ("160,000-square-foot", "built by Philip II"); AP/Euronews 10–11 Jan 2024 ("15,000 square meters") — medium (press). 160,000 × 0.0929 = 14,864 m² ✓. A later (Cassander) date is argued by some: **UNVERIFIED**; hedge "built in Philip's reign or soon after".
 
-2.38 **Reopened January 2024 after a 16-year restoration costing over €20 million, with 1,400 m² of floors and mosaics restored; the Romans wrecked it in 148 BCE.** — AP/Euronews; GTP Headlines 8 Jan 2024 — medium. Inauguration 5 Jan 2024: snippets only. **No official Ministry page could be opened (403/503); flag.** GTP's "three times the size of the Parthenon" fails (Parthenon platform c. 2,150 m², standard figure unchecked; ×3 ≈ 6,450): do not print.
+> **Verifier:** **Size:** the excavator (Kottaridi 2013) gives "an area of 1.2 hectares" and calls it "the largest and, together with the Parthenon, most significant building in classical Greece"; the Ministry page gives "a total area of 1.25 hectares" and "founded in the mid-4th century BC, during the reign of Philip II". The 15,000 m² / 160,000 sq ft figure is the AP's (Smithsonian, 11 Jan 2024, checked). **Print "about 12,500 square metres" or "more than a hectare, the largest building in classical Greece (according to its excavator)".** Date: Kottaridi dates the peristyle frieze 350–340 BC. A later date has been argued by some (not opened): keep "built in Philip's reign, according to the excavators".
 
-2.39 **Pella's palace: "perhaps 60,000 square meters" in seven groups.** — Pleiades 409986437 — medium. Pella pebble mosaics: section 7.
+[HEDGE] 2.38 **Reopened January 2024 after a 16-year restoration costing over €20 million, with 1,400 m² of floors and mosaics restored; the Romans wrecked it in 148 BCE.** — AP/Euronews; GTP Headlines 8 Jan 2024 — medium. Inauguration 5 Jan 2024: snippets only. **No official Ministry page could be opened (403/503); flag.** GTP's "three times the size of the Parthenon" fails (Parthenon platform c. 2,150 m², standard figure unchecked; ×3 ≈ 6,450): do not print.
 
-2.40 **Theopompus (58 books on Philip) said Europe had never produced such a man, then attacked his drinking and women; Polybius found it too scurrilous to take seriously.** — Polybius 8.11 (Shuckburgh numbering; 8.9 modern), Gutenberg #44125; Diodorus 16.3.8 — high. Paraphrase Theopompus.
+> **Verifier:** No Ministry or Prime Minister's page reachable (whc/culture.gov.gr 403; odysseus 503). Ministry page (culturalegnatia): restoration began 2007; Kottaridi: 2007–2009 first phase, 2010–2014 second. Press: iefimerida/AMNA (Greek state news agency) headlines "PM Mitsotakis to attend inauguration of restored palace of Philip II at Aigai", Friday 5 January 2024; AP (via Smithsonian, checked): "16-year-long restoration", "over 20 million euros", "destroyed by the Romans in 148 B.C.E.". Kottaridi: palace burned and demolished after the Romans defeated Perseus (168 BCE; the figures are garbled in the e-book text). Print "reopened in January 2024 after about 16 years of restoration"; give the cost only as "news reports say over €20 million"; for the destruction say "after the Roman conquest in the 100s BCE". GTP "three times the Parthenon": do not print.
 
-2.41 **Pausanias: "no right-thinking man would call him a good general; for he always trampled on oaths…"** — Pausanias 8.7.5, Frazer I p. 382 — high.
+[HEDGE] 2.39 **Pella's palace: "perhaps 60,000 square meters" in seven groups.** — Pleiades 409986437 — medium. Pella pebble mosaics: section 7.
 
-2.42 **Diodorus: Philip was prouder of his generalship and diplomacy than of his courage.** — Diodorus 16.95.2–3 — high that he says it.
+> **Verifier:** Pleiades 409986437 (Macedonian palace at Pella, 40.77, 22.52) gives the figure; not otherwise checked. Optional; print "far larger still" only if needed.
 
-2.43 **Athens celebrated his death; Demosthenes wore a garland though his daughter had just died.** — Plutarch, *Demosthenes* 22.1–3 — high that Plutarch says it.
+[OK] 2.40 **Theopompus (58 books on Philip) said Europe had never produced such a man, then attacked his drinking and women; Polybius found it too scurrilous to take seriously.** — Polybius 8.11 (Shuckburgh numbering; 8.9 modern), Gutenberg #44125; Diodorus 16.3.8 — high. Paraphrase Theopompus.
+
+> **Verifier:** Shuckburgh vol. 1 (Gutenberg #44125) 8.11 and 8.13 (Shuckburgh numbering) checked: Theopompus said "Europe had never produced such a man as Philip son of Amyntas" but then attacked his women, perfidy and drinking; Polybius calls it "too scurrilous to be taken seriously". Diodorus 16.3.8: "fifty-eight books, of which five are lost". The Polybius sentences are quotable (Shuckburgh 1889 PD); Theopompus only paraphrased through him.
+
+[FIXED] 2.41 **Pausanias: "no right-thinking man would call him a good general; for he always trampled on oaths…"** — Pausanias 8.7.5, Frazer I p. 382 — high.
+
+> **Verifier:** Frazer I **p. 381** (not 382), page image checked: "no right-thinking man would call him a good general; for he always trampled on oaths, violated treaties on every opportunity, and broke faith more shamefully than any other human being."
+
+[OK] 2.42 **Diodorus: Philip was prouder of his generalship and diplomacy than of his courage.** — Diodorus 16.95.2–3 — high that he says it.
+
+> **Verifier:** Diodorus 16.95.2–3 checked: "prouder of his grasp of strategy and his diplomatic successes than of his valour in actual battle". Paraphrase.
+
+[OK] 2.43 **Athens celebrated his death; Demosthenes wore a garland though his daughter had just died.** — Plutarch, *Demosthenes* 22.1–3 — high that Plutarch says it.
+
+> **Verifier:** Perrin *Dem.* 22.1–3 (vol. VII p. 53) checked: thank-offerings, a crown voted for Pausanias, Demosthenes in a garland "although his daughter had died only six days before, as Aeschines says". Do not mention the crown for the killer if the murder is told without names; otherwise fine.
 
 ---
 
@@ -252,6 +412,8 @@ Format: **claim** — source (URL + locus) — confidence — note.
 | N29 | Crocus Field | 20,000+ & 3,000; 6,000+ dead | Diod. 16.35 | medium | — |
 | N30 | Theopompus | 58 books | Diod. 16.3.8 | high | — |
 | N31 | Justin's league army | 200,000 + 15,000 | Justin 9.5.6 | low: omit | — |
+
+> **Verifier (numbers table):** rows re-checked against the sources named in the claim notes. Changes: **N6** "1,000+ talents/yr" → "more than 1,000 talents" (Diodorus gives no period). **N3** print "23 or 24 years". **N14** do not print. **N15** "August 338" (2 Aug per Kromayer/P-C, alternative 1 Sep; Welles 4 Aug). **N16** add: Diodorus says Philip had the larger army (16.85.6); Justin says the opposite (9.3.9). **N19** 254 = 252 skeletons + 2 cremations (MCA drawing page) ✓; Frazer: "254 skeletons ... in seven rows". **N22** ✓ (Maniatis). **N24** cut the 12-ray figure (no source opened); 16-ray main larnax from photographs only. **N26** → about 12,000–12,500 m² (Kottaridi 1.2 ha; Ministry 1.25 ha); 15,000 m² is AP. **N27** restoration began 2007 (Ministry); "16 years" and "€20m+" are AP. **N28** optional, Pleiades only. Sums re-done: N10 14 − 4 = 10 ✓; N11 3 × 0.305 = 0.915 m ✓; N17 12,000 + 10,000 + 9,000 + 5,000 = 36,000 foot; + 2,000 horse = 38,000 ✓; N19 252 + 2 = 254 ✓; N1 382 − 336 = 46 ✓.
 
 ---
 
@@ -298,6 +460,8 @@ Diodorus 16.8 (Amphipolis), 16.34, 16.35, 16.53, 16.60. Pydna/Potidaea (16.8.3�
 
 Haliakmon, Strymon: lookups incomplete; use base map.
 
+> **Verifier (map):** all 23 rows re-fetched from Pleiades JSON this session: all match to 2 decimals. Delphi's Pleiades ID is **540726** (38.48, 22.50). Haliakmon is Pleiades 484016 (river; draw from base map). Stage 2 should read "Potidaea (356), handed to Olynthus" (Diod. 16.8.5): it was not Macedonian until Olynthus fell (348). Stage 3: Phocis was not annexed; Philip took the Phocians' **two votes** on the Amphictyonic Council (Diod. 16.60.1): mark Delphi with a symbol, not a tint. Revised table in the Verification log.
+
 ### Diagram 2. Sarissa phalanx (side view of one file)
 
 - 16 men, 3 ft (0.9 m) apart. Caption: "Based on Polybius, writing about 150 years after Philip."
@@ -317,6 +481,8 @@ Haliakmon, Strymon: lookups incomplete; use base map.
 | Shield | c. 60 cm, bronze | Ascl. 5.1 |
 | Head | small iron (no size) | Sekunda |
 | Weight | do not print | debated |
+
+> **Verifier (Diagram 2):** Polybius vol. 2 pp. 227–228 (Shuckburgh 1889) re-read from the page images: 16 cubits "according to the original design", 14 "in practice"; 3 feet per man; 4 cubits behind the hands; ranks 2–5 project; "sixteen deep"; the rear ranks hold their pikes slanted upward. The arithmetic is right: 14 × 0.45 = 6.3 m; 10/8/6/4/2 cubits = 4.5/3.6/2.7/1.8/0.9 m. The shield is Asclepiodotus 5.1 ("of bronze, eight palms"), a 1st-century BCE handbook: label it "about 60 cm (a later handbook)". Head: Sekunda gives the Olynthus heads as about 13.5 cm; draw a small iron head with no measurement. Caption the whole diagram "Polybius's description of the phalanx of his own day (about 200–168 BCE)". The hoplite for comparison uses the printed figures from Ch15 (spear 2–2.5 m; shield about 90 cm). The slung shield and two-handed grip are standard reconstructions: draw them, but do not caption them as attested.
 
 ### Diagram 3. Chaeronea — "Reconstructed"
 
@@ -339,6 +505,8 @@ Haliakmon, Strymon: lookups incomplete; use base map.
 | Sacred Band | "died fighting" | "all 300 under the lion" |
 | Lion | "Theban grave; lion maybe later" | "Macedonian victory monument" |
 
+> **Verifier (Diagram 3):** checked against Pickard-Cambridge 1914 pp. 384–386 (page images): the line ran from Chaeronea and the hill of Petrachos to the Cephissus, "perhaps a little over a mile"; Alexander was on the Macedonian left; and p. 386 n. 4 says: "None of our authorities say anything about the action of cavalry in the battle". Sizes: **Diodorus 16.85.6 says Philip "had the advantage in numbers"; Justin 9.3.9 says the Athenians were "far superior in number".** So "about 30,000 or more each side; the ancient writers disagree about which side was larger". The feigned retreat is in Polyaenus 4.2.2 (attalus.org, paraphrase); the drawn-out fight is in Frontinus 2.1.9 (Bennett 1925, checked) and Polyaenus 4.2.7. The mound and the Lion should be marked "burial places" (Ma 2008, abstract). Colours: this follows the house rule (Athens and its allies blue). Approved as "Reconstruction".
+
 ### Diagram 4. Great Tumulus
 
 A: plan of the 100 m mound with Tombs I–IV, heroon and museum shell. **Positions not read from a plan this session: illustrator must get Andronikos's or the museum's plan (UNVERIFIED).** B: labelled Tomb II façade (PD photo): Doric half-columns, marble door, hunt frieze, barrel vault behind.
@@ -352,6 +520,8 @@ A: plan of the 100 m mound with Tombs I–IV, heroon and museum shell. **Positio
 | Tomb III | "Silver jar with a boy's bones (13–15), probably Alexander IV" |
 | Tomb IV / heroon | "Almost destroyed" |
 | Mound | "About 100 m across, 12 m high" |
+
+> **Verifier (Diagram 4):** the labels match Maniatis et al. 2025 (open access, opened) and Kottaridi 2013. Tomb I is 3.50 × 2.09 m and 3 m high. In Tomb III the bones were "most likely male", so "a boy" is acceptable as "probably a boy". I did not see a measured plan either: **the positions of the tombs remain UNVERIFIED.** The illustrator must work from the museum's or Andronikos's published plan, and must not draw the mound's interior from imagination. The modern shelter (1993) is a reconstruction of the mound and should be labelled that way. See "Safe for the tomb plan/facade" in the Verification log.
 
 ---
 

@@ -1,0 +1,118 @@
+{
+ "title": "Athens to Mytilene, 427 BCE",
+ "description": "Locator: the route of the two Athenian ships from Piraeus to Mytilene on Lesbos in 427 BCE, drawn schematically at sea. Melos shown for comparison. Coordinates from the Pleiades gazetteer as verified in the Chapter 33 dossier (Athens 579885, Piraeus 580062, Mytilene 550763, Melos 570475). Modern coastline.",
+ "size": [
+  60.7,
+  52
+ ],
+ "bbox": [
+  22.75,
+  36.45,
+  27.05,
+  39.55
+ ],
+ "fit": "contain",
+ "accent": "#6E3B3B",
+ "layers": {
+  "relief": true
+ },
+ "legend": false,
+ "scalebar": {
+  "position": "bottom-right",
+  "miles": false
+ },
+ "routes": [
+  {
+   "points": [
+    [
+     23.64,
+     37.94
+    ],
+    {
+     "via": [
+      23.95,
+      37.62
+     ]
+    },
+    {
+     "via": [
+      24.62,
+      37.98
+     ]
+    },
+    {
+     "via": [
+      25.55,
+      38.7
+     ]
+    },
+    {
+     "via": [
+      26.4,
+      38.9
+     ]
+    },
+    {
+     "via": [
+      26.66,
+      39.0
+     ]
+    },
+    [
+     26.57,
+     39.1
+    ]
+   ],
+   "color": "#1D5C85",
+   "style": "dashed",
+   "width": 1.1,
+   "arrows": "end",
+   "atSea": true
+  }
+ ],
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 25.0,
+   "lat": 37.55,
+   "size": 7.4
+  },
+  {
+   "text": "Athens",
+   "kind": "capital",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "N",
+   "size": 8
+  },
+  {
+   "text": "Mytilene",
+   "kind": "major",
+   "lon": 26.55,
+   "lat": 39.11,
+   "pos": "N",
+   "size": 8,
+   "weight": 700,
+   "color": "#1D5C85"
+  },
+  {
+   "text": "Lesbos",
+   "kind": "island",
+   "lon": 26.0,
+   "lat": 39.12,
+   "pos": "S",
+   "size": 7,
+   "symbol": "none"
+  },
+  {
+   "text": "Melos",
+   "kind": "city",
+   "lon": 24.49,
+   "lat": 36.73,
+   "pos": "E",
+   "size": 7.2,
+   "color": "#7D746B"
+  }
+ ]
+}
