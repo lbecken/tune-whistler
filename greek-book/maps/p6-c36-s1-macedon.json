@@ -1,6 +1,6 @@
 {
  "title": "Macedon grows, 359–336 BCE",
- "description": "Map of northern and central Greece. A light purple tint shows the kingdom of Macedon when Philip II took over in 359 BCE (outline approximate); a dashed frame marks the heartland shown in the inset. Darker purple: Amphipolis taken 357; Crenides refounded as Philippi and the gold mines of Mount Pangaion, 356; the Chalcidian towns forced to submit, 349–348. Hatched: Thessaly under Philip's control from 352, and the League of Corinth of 338/7, with Sparta outside it. Delphi, 346: Philip takes the Phocians' two votes. Dashed purple lines ending in bars: the failed sieges of Perinthus and Byzantium, 340. Elateia seized 339; battle of Chaeronea 338. Thebes, Athens and Corinth for orientation. Modern coastline. Coordinates from Pleiades.",
+ "description": "Map of northern and central Greece. A light purple tint shows the kingdom of Macedon when Philip II took over in 359 BCE (outline approximate); a dashed frame marks the heartland shown in the inset. Darker purple: Amphipolis taken 357; Crenides refounded as Philippi and the gold mines of Mount Pangaion, 356; the Chalcidian towns forced to submit, 349–348. Hatched: Thessaly under Philip’s control from 352, and the League of Corinth of 338/7, with Sparta outside it. Delphi, 346: Philip takes the Phocians’ two votes. Dashed purple lines ending in bars: the failed sieges of Perinthus and Byzantium, 340. Elateia seized 339; battle of Chaeronea 338. Thebes, Athens and Corinth for orientation. Modern coastline. Coordinates from Pleiades.",
  "size": [
   190,
   123
@@ -55,7 +55,7 @@
    "lat": 39.45,
    "size": 7.4,
    "color": "#5B3A7A",
-   "sub": "under Philip's control, 352",
+   "sub": "under Philip’s control, 352",
    "subSize": 7
   },
   {
@@ -116,7 +116,7 @@
    "lat": 38.48,
    "kind": "site",
    "color": "#2E2620",
-   "sub": "346: Philip takes the\nPhocians' two votes",
+   "sub": "346: Philip takes the\nPhocians’ two votes",
    "subSize": 7,
    "pos": "SW"
   },
@@ -566,10 +566,10 @@
  "legend": {
   "title": null,
   "position": [
-   124,
-   84
+   120,
+   85
   ],
-  "width": 62,
+  "width": 66,
   "size": 7,
   "noteSize": 7,
   "items": [
@@ -587,7 +587,7 @@
    },
    {
     "area": 3,
-    "text": "Under Philip's control, not annexed"
+    "text": "Under Philip’s control, not annexed"
    },
    {
     "area": 4,
@@ -600,13 +600,9 @@
      "width": 1.1
     },
     "text": "Failed siege, 340"
-   },
-   {
-    "symbol": "swords",
-    "text": "Battle"
    }
   ],
-  "note": "Sparta, further south, stayed out of the League. Modern coastline. Coordinates from Pleiades."
+  "note": "Sparta stayed out of the League. Modern coastline."
  },
  "scalebar": {
   "position": [
