@@ -7735,6 +7735,180 @@
     "note": "",
     "ref": "https://www.gutenberg.org/cache/epub/77400/images/fig50.jpg"
   },
+  "c40s4-fragment-a": {
+    "file": "assets/img/c40s4-fragment-a.jpg",
+    "title": "Antikythera mechanism, Fragment A (front), National Archaeological Museum, Athens",
+    "author": "Logg Tandy",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Antikythera_Fragment_A_%28Front%29.webp",
+    "width": 2600,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Antikythera Fragment A (Front).webp",
+    "credit": "Own work",
+    "sourceSize": [
+      3648,
+      3648
+    ]
+  },
+  "c40s4-youth": {
+    "file": "assets/img/c40s4-youth.jpg",
+    "title": "Bronze statue of a youth from the Antikythera wreck (the Antikythera Youth), National Archaeological Museum, Athens",
+    "author": "Nikos Kitsakis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Antikythera_Ephebe_Portrait.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Antikythera_Ephebe_Portrait.jpg",
+    "width": 2080,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Antikythera Ephebe Portrait.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3024,
+      3780
+    ]
+  },
+  "c41s1-dying-gaul": {
+    "file": "assets/img/c41s1-dying-gaul.jpg",
+    "title": "Il Galata morente (Capitoline Gaul), Capitoline Museums S 747, Roman marble copy",
+    "author": "Jastrow",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dying_Gaul_Musei_Capitolini_MC747.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Dying_Gaul_Musei_Capitolini_MC747.jpg",
+    "width": 2600,
+    "height": 1729,
+    "note": "",
+    "ref": "File:Dying Gaul Musei Capitolini MC747.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3008,
+      2000
+    ]
+  },
+  "c41s1-eros-sleeping": {
+    "file": "assets/img/c41s1-eros-sleeping.jpg",
+    "title": "Bronze statue of Eros sleeping, Greek, Hellenistic, 3rd–2nd century BCE, Met 43.11.4",
+    "author": "Greek, Hellenistic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/254502",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP123903.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "254502",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1943 (43.11.4)",
+    "assessment": "highlight"
+  },
+  "c41s1-laocoon": {
+    "file": "assets/img/c41s1-laocoon.jpg",
+    "title": "Laocoön group, Vatican Museums Cat. 1059, around 40-30 BCE",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Laoco%C3%B6n_and_his_sons_group.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Laoco%C3%B6n_and_his_sons_group.jpg/3840px-Laoco%C3%B6n_and_his_sons_group.jpg",
+    "width": 2393,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Laocoön and his sons group.jpg",
+    "credit": "Own work",
+    "assessment": "FP QI",
+    "sourceSize": [
+      8744,
+      9502
+    ]
+  },
+  "c41s1-nike": {
+    "file": "assets/img/c41s1-nike.jpg",
+    "title": "Victoire de Samothrace (Nike of Samothrace), Louvre Ma 2369, 1st quarter of the 2nd century BCE",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace,_Paris,_Louvre.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Nike_of_Samothrace%2C_Paris%2C_Louvre.jpg",
+    "width": 2372,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Nike of Samothrace, Paris, Louvre.jpg",
+    "credit": "Own work",
+    "assessment": "FP QI",
+    "sourceSize": [
+      3606,
+      3953
+    ]
+  },
+  "c41s1-old-woman": {
+    "file": "assets/img/c41s1-old-woman.jpg",
+    "title": "Marble statue of an old woman, Roman, 14–68 CE, Met 09.39",
+    "author": "Roman, Early Imperial, Julio-Claudian",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248132",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP277237.jpg",
+    "width": 1892,
+    "height": 2600,
+    "note": "",
+    "ref": "248132",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1909 (09.39)",
+    "assessment": "highlight"
+  },
+  "c41s1-pergamon-frieze": {
+    "file": "assets/img/c41s1-pergamon-frieze.jpg",
+    "title": "Gigantomachy frieze of the Pergamon Altar, Pergamonmuseum, Berlin",
+    "author": "MatthiasKabel",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gigantomachy_frieze_of_the_Pergamon_Altar_panorama.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Gigantomachy_frieze_of_the_Pergamon_Altar_panorama.jpg/3840px-Gigantomachy_frieze_of_the_Pergamon_Altar_panorama.jpg",
+    "width": 1498,
+    "height": 161,
+    "note": "",
+    "ref": "File:Gigantomachy frieze of the Pergamon Altar panorama.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.33,
+      0.41,
+      0.39,
+      0.2
+    ],
+    "sourceSize": [
+      11478,
+      2411
+    ]
+  },
+  "c41s1-venus-milo": {
+    "file": "assets/img/c41s1-venus-milo.jpg",
+    "title": "Vénus de Milo, Louvre Ma 399, 2nd century BCE",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Venus_de_Milo_from_Paris_Project,_44.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Venus_de_Milo_from_Paris_Project%2C_44.jpg/3840px-Venus_de_Milo_from_Paris_Project%2C_44.jpg",
+    "width": 1969,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Venus de Milo from Paris Project, 44.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      5504,
+      7267
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
