@@ -5367,6 +5367,25 @@
     "ref": "262990",
     "credit": "The Metropolitan Museum of Art, Gift of Douglas Dillon, 1981 (1981.1128.2)"
   },
+  "c29s2-owl-tetradrachm": {
+    "file": "assets/img/c29s2-owl-tetradrachm.jpg",
+    "title": "Tetradrachm of Athens: head of Athena and owl, 449–407 BCE, silver (Cleveland 1916.992)",
+    "author": "Greek, minted at Athens (Attica)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1916.992",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1916.992/1916.992_print.jpg",
+    "width": 2600,
+    "height": 1307,
+    "note": "",
+    "ref": "97405",
+    "credit": "Cleveland Museum of Art, Gift of J. H. Wade (1916.992)",
+    "sourceSize": [
+      3400,
+      1709
+    ]
+  },
   "c30s1-loom": {
     "file": "assets/img/c30s1-loom.jpg",
     "title": "Women weaving at an upright loom, lekythos attributed to the Amasis Painter, c. 550–530 BCE (Met 31.11.10)",
