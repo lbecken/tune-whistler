@@ -165,7 +165,7 @@ Three men, one chain. Socrates (469–399) wrote nothing and was put to death by
 
 2.6 [HEDGE] **Political background: two of Socrates' former associates, Critias and Charmides, had been leaders under the Thirty (404–403); an amnesty of 403 forbade prosecuting old political crimes, so the charge was religious.** — Amnesty: *Ath. Pol.* 39.6, Kenyon (Gutenberg #26095): "There should be a general amnesty concerning past events towards all persons except the Thirty, the Ten, the Eleven, and the magistrates in Piraeus…"; Critias and Charmides: SEP §2.1; DL 3.1 (Plato's family tree). Aeschines, *Against Timarchus* 1.173 (345 BCE), paraphrased: the Athenians put "Socrates the sophist" to death because he had been the teacher of Critias, one of the Thirty — Perseus, Adams 1919 (paraphrase) — high for the facts; medium for "so the charge was religious" (a widely held scholarly inference, not a source statement). **Print as "many historians think".**
 
-> **Verifier [HEDGE]:** Aeschines 1.173 Greek checked (Perseus canonical-greekLit): "Σωκράτην μὲν τὸν σοφιστὴν ἀπεκτείνατε, ὅτι Κριτίαν ἐφάνη πεπαιδευκώς" ("you put to death Socrates the sophist because he was shown to have educated Critias"): paraphrase only. SEP confirms Critias and Charmides as Plato's relatives and associates of Socrates. "So the charge was religious" stays "many historians think". Amnesty: Ath. Pol. 39 — paraphrase (Kenyon text not compared to print).
+> **Verifier [HEDGE]:** Wording fix: SEP has Critias (with Charicles) as a leader of the Thirty, but Charmides as one of "the Ten" in the Piraeus chosen by the Thirty, so do not call Charmides a leader; print "Critias led the Thirty and Charmides served under them". Aeschines 1.173 Greek checked (Perseus canonical-greekLit): "Σωκράτην μὲν τὸν σοφιστὴν ἀπεκτείνατε, ὅτι Κριτίαν ἐφάνη πεπαιδευκώς" ("you put to death Socrates the sophist because he was shown to have educated Critias"): paraphrase only. SEP confirms Critias and Charmides as Plato's relatives and associates of Socrates. "So the charge was religious" stays "many historians think". Amnesty: Ath. Pol. 39 — paraphrase (Kenyon text not compared to print).
 
 ### B. The votes and the penalty
 
@@ -830,6 +830,7 @@ Verifier, 13 Dec 2026. Independent, adversarial check of all 92 numbered claims 
 16. **Fowler's "court of 501" (claim 2.5).** Fowler's introduction (p. 64) cites "Apology, 36 a" for it; 36a gives no size. Burnet favours 500.
 17. **Lyceum (claim 4.8).** The GTP 2014 article also says "rediscovered… 14 years ago", which conflicts with 1996; keep 1996 (IEP) and 2014 opening; the Ministry's own pages refused access (HTTP 403).
 18. **Aristotle's death (claim 4.9).** "his mother's family property" dropped (not in opened sources).
+19. **Charmides (claims 2.6, 3.1).** SEP: Critias (with Charicles) led the Thirty; Charmides was one of "the Ten" in the Piraeus chosen by the Thirty. Never call Charmides a leader of the Thirty. Safe items 16 and 29 are worded accordingly.
 
 ### 2. Cuts
 

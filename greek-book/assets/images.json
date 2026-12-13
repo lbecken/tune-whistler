@@ -6410,6 +6410,60 @@
       5256
     ]
   },
+  "c35s1-persian-relief": {
+    "file": "assets/img/c35s1-persian-relief.jpg",
+    "title": "Relief: figure in a procession, ca. 405–359 BCE",
+    "author": "Achaemenid, Achaemenid",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/323723",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/an/original/DP-12499-017.jpg",
+    "width": 1667,
+    "height": 2600,
+    "note": "",
+    "ref": "323723",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1939 (39.133)"
+  },
+  "c35s1-rhododendron": {
+    "file": "assets/img/c35s1-rhododendron.jpg",
+    "title": "Rhododendron ponticum actm 03",
+    "author": "Agnes Monkelbaan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rhododendron_ponticum_actm_03.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Rhododendron_ponticum_actm_03.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Rhododendron ponticum actm 03.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      3777,
+      2833
+    ]
+  },
+  "c35s1-thalatta-vogel": {
+    "file": "assets/img/c35s1-thalatta-vogel.jpg",
+    "title": "The Return of the Ten Thousand under Xenophon",
+    "author": "Hermann Vogel",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Return_of_the_Ten_Thousand_under_Xenophon.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/The_Return_of_the_Ten_Thousand_under_Xenophon.jpg",
+    "width": 1600,
+    "height": 970,
+    "note": "",
+    "ref": "File:The Return of the Ten Thousand under Xenophon.jpg",
+    "credit": "http://www.eonimages.com/media/fc001c8c-3a3e-11e0-934b-bb63f029cd09-return-of-ten-thousand-under-xenophon",
+    "sourceSize": [
+      1600,
+      970
+    ]
+  },
   "c35s2-death-epaminondas": {
     "file": "assets/img/c35s2-death-epaminondas.jpg",
     "title": "The Death of Epaminondas (Het sterfbed van Epaminondas), Isaac Walraven, 1726, Rijksmuseum SK-A-461",
