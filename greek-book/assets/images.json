@@ -6410,6 +6410,56 @@
       5256
     ]
   },
+  "c33s2-holkham-thucydides": {
+    "file": "assets/img/c33s2-holkham-thucydides.jpg",
+    "title": "The Holkham bust of Thucydides, photograph in a book of 1878 (Rijksmuseum RP-F-2001-7-36-1)",
+    "author": "Rijksmuseum",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Portretbuste_van_Thucydides,_RP-F-2001-7-36-1.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Portretbuste_van_Thucydides%2C_RP-F-2001-7-36-1.jpg/3840px-Portretbuste_van_Thucydides%2C_RP-F-2001-7-36-1.jpg",
+    "width": 1029,
+    "height": 1314,
+    "note": "",
+    "ref": "File:Portretbuste van Thucydides, RP-F-2001-7-36-1.jpg",
+    "credit": "http://hdl.handle.net/10934/RM0001.COLLECT.616384",
+    "crop": [
+      0.597,
+      0.24,
+      0.268,
+      0.515
+    ],
+    "sourceSize": [
+      7284,
+      4840
+    ]
+  },
+  "c33s2-holkham-thucydides-profile": {
+    "file": "assets/img/c33s2-holkham-thucydides-profile.jpg",
+    "title": "The Holkham bust of Thucydides in profile, photograph in a book of 1878 (Rijksmuseum RP-F-2001-7-36-2)",
+    "author": "Rijksmuseum",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Portretbuste_van_Thucydides,_RP-F-2001-7-36-2.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Portretbuste_van_Thucydides%2C_RP-F-2001-7-36-2.jpg/3840px-Portretbuste_van_Thucydides%2C_RP-F-2001-7-36-2.jpg",
+    "width": 1037,
+    "height": 1331,
+    "note": "",
+    "ref": "File:Portretbuste van Thucydides, RP-F-2001-7-36-2.jpg",
+    "credit": "http://hdl.handle.net/10934/RM0001.COLLECT.616386",
+    "crop": [
+      0.602,
+      0.258,
+      0.27,
+      0.512
+    ],
+    "sourceSize": [
+      7278,
+      4928
+    ]
+  },
   "c33s3-ear-of-dionysius": {
     "file": "assets/img/c33s3-ear-of-dionysius.jpg",
     "title": "Quarry cave nicknamed the Ear of Dionysius, Syracuse",
