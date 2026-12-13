@@ -1,0 +1,357 @@
+<section class="spread p9c01s1" data-part="0" data-furniture="folio" data-title="Who’s Who: The Gods" data-runfoot="Reference · Who’s Who: The Gods">
+
+  <style>
+    /* scoped to this spread: back matter, reference spread 1 (p9-c01-s1): who's who of the gods */
+    .p9c01s1 .xref { font: 700 7.6pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p9c01s1 .xref::before { content: "\2192\2009"; }
+    .p9c01s1 .chapter-head h1 { font-size: 48pt; line-height: 44pt; }
+    .p9c01s1 .standfirst { font-size: 12.4pt; line-height: 16.6pt; margin: 0; }
+    .p9c01s1 .p9c01s1-tree { margin: 0; align-self: start; }
+    .p9c01s1 .p9c01s1-tree svg { display: block; width: 190mm; height: 142mm; }
+
+    /* key and notes under the tree */
+    .p9c01s1 .p9c01s1-under { display: grid; grid-template-columns: 58mm 1fr; column-gap: 5mm; align-content: start; border-top: .3mm solid var(--rule); padding-top: 1.6mm; }
+    .p9c01s1 .p9c01s1-key { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .9mm 2.4mm; }
+    .p9c01s1 .p9c01s1-key li { display: flex; align-items: center; gap: 1.4mm; font: 400 7.6pt/9.2pt var(--f-sans); color: var(--ink); }
+    .p9c01s1 .p9c01s1-key svg { flex: 0 0 auto; display: block; width: 7mm; height: 3.4mm; }
+    .p9c01s1 .p9c01s1-notes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1mm 4mm; }
+    .p9c01s1 .p9c01s1-notes li { display: grid; grid-template-columns: 4.2mm 1fr; font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink); }
+    .p9c01s1 .p9c01s1-notes li b { font-weight: 700; }
+    .p9c01s1 .p9c01s1-notes .num { width: 3.5mm; height: 3.5mm; font-size: 7pt; margin-top: .3mm; }
+
+    /* also good to know */
+    .p9c01s1 .p9c01s1-also { background: var(--paper-deep); border-top: 1mm solid var(--accent); padding: 2.2mm 3.2mm 2.4mm; display: flex; flex-direction: column; gap: 1.6mm; }
+    .p9c01s1 .p9c01s1-also h3 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
+    .p9c01s1 .p9c01s1-also ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5mm 4mm; }
+    .p9c01s1 .p9c01s1-also li { font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink); }
+    .p9c01s1 .p9c01s1-also li b { font-weight: 700; }
+
+    /* the who's who table */
+    .p9c01s1 .p9c01s1-tab { display: grid; grid-template-columns: 14mm 23mm 25mm 33mm 1fr; grid-template-rows: auto auto repeat(15, 1fr) auto; column-gap: 2.6mm; min-height: 0; }
+    .p9c01s1 .p9c01s1-tt { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 3mm; padding-bottom: 1.6mm; }
+    .p9c01s1 .p9c01s1-tt h2 { font: 600 21pt/1 var(--f-display); margin: 0; color: var(--ink); }
+    .p9c01s1 .p9c01s1-tt p { margin: 0; font: italic 400 10pt/1.2 var(--f-serif); color: var(--accent); }
+    .p9c01s1 .p9c01s1-h { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); padding: 1.2mm 0; border-top: .5mm solid var(--accent); }
+    .p9c01s1 .p9c01s1-c { border-top: .3mm solid var(--rule); padding: 1.2mm 0 1mm; font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink); min-width: 0; }
+    .p9c01s1 .p9c01s1-th { border-top: .3mm solid var(--rule); padding: 1.2mm 0 1mm; min-height: 0; position: relative; }
+    .p9c01s1 .p9c01s1-th img { width: 14mm; height: 14mm; object-fit: cover; object-position: var(--pos, 50% 30%); display: block; }
+    .p9c01s1 .p9c01s1-nm b { display: block; font: 600 12pt/12.4pt var(--f-display); color: var(--ink); }
+    .p9c01s1 .p9c01s1-nm b::after { content: ""; display: inline-block; width: 2.2mm; height: 2.2mm; margin-left: 1.3mm; vertical-align: .2mm; border-radius: 50%; }
+    .p9c01s1 .p9c01s1-nm.oly b::after { background: #E9CF95; box-shadow: 0 0 0 .25mm #A27822; }
+    .p9c01s1 .p9c01s1-nm.half b::after { background: linear-gradient(135deg, #E9CF95 50%, #FBF8F1 50%); box-shadow: 0 0 0 .25mm #A27822; }
+    .p9c01s1 .p9c01s1-nm i { color: var(--ink-soft); }
+    .p9c01s1 .p9c01s1-dom { font-weight: 600; }
+    .p9c01s1 .p9c01s1-look { color: var(--ink-soft); }
+    .p9c01s1 .p9c01s1-foot { grid-column: 1 / -1; border-top: .3mm solid var(--rule); padding-top: 1.4mm; font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink-soft); }
+    .p9c01s1 .p9c01s1-foot b { color: var(--ink); }
+  </style>
+
+  <!-- ===================== LEFT PAGE: title, family tree, notes ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r2e">
+    <div class="kicker">Reference</div>
+    <h1>Who’s Who: The Gods</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">The gods as this book met them: <b>who was whose child</b>, what each ruled, how to spot them, and where their stories are told.</p>
+
+  <figure class="p9c01s1-tree" style="grid-column: c1 / c12e; grid-row: r3 / r9e">
+<!-- TREE:BEGIN -->
+<svg class="p9c01s1-tree" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 142" width="190mm" height="142mm" role="img" aria-labelledby="p9c01s1-tt p9c01s1-td">
+<title id="p9c01s1-tt">Family tree of the Greek gods, as this book tells it</title>
+<desc id="p9c01s1-td">Five generations in bands: the first powers (Chaos, Gaia, Tartarus, Eros, and Gaia's sons Pontus and Ouranos); the Titans and their kin; their children, including Zeus and his five brothers and sisters; the children of Zeus; and heroes with a divine parent. Gold boxes mark the Twelve Olympians; numbered flags mark other versions explained in the notes.</desc>
+<g font-family="'Source Sans 3', 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="190" height="34" fill="#EAE0CB" fill-opacity=".5"/>
+<text transform="translate(3.1 17.00) rotate(-90)" text-anchor="middle" font-size="2.47" font-weight="700" letter-spacing=".3" fill="#B9502B">FIRST POWERS</text>
+<text transform="translate(3.1 46.00) rotate(-90)" text-anchor="middle" font-size="2.47" font-weight="700" letter-spacing=".3" fill="#B9502B">TITANS AND KIN</text>
+<rect x="0" y="58" width="190" height="28" fill="#EAE0CB" fill-opacity=".5"/>
+<text transform="translate(3.1 72.00) rotate(-90)" text-anchor="middle" font-size="2.47" font-weight="700" letter-spacing=".3" fill="#B9502B">THEIR CHILDREN</text>
+<text transform="translate(3.1 102.00) rotate(-90)" text-anchor="middle" font-size="2.47" font-weight="700" letter-spacing=".3" fill="#B9502B">CHILDREN OF ZEUS</text>
+<rect x="0" y="118" width="190" height="24" fill="#EAE0CB" fill-opacity=".5"/>
+<text transform="translate(3.1 130.00) rotate(-90)" text-anchor="middle" font-size="2.47" font-weight="700" letter-spacing=".3" fill="#B9502B">HEROES</text>
+<line x1="5.2" y1="0" x2="5.2" y2="142" stroke="#B9502B" stroke-width=".25"/>
+<line x1="72.00" y1="15.18" x2="72.00" y2="19.50" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="14.00" y1="19.50" x2="102.00" y2="19.50" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="14.00" y1="19.50" x2="14.00" y2="23.32" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="102.00" y1="19.50" x2="102.00" y2="23.32" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="102.00" y1="31.68" x2="102.00" y2="39.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="56.00" y1="39.00" x2="137.00" y2="39.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="56.00" y1="39.00" x2="56.00" y2="44.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="84.00" y1="39.00" x2="84.00" y2="42.95" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="117.00" y1="39.00" x2="117.00" y2="44.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="137.00" y1="39.00" x2="137.00" y2="44.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="14.00" y1="31.68" x2="14.00" y2="44.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="14.00" y1="49.65" x2="14.00" y2="67.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="108.66" y1="27.50" x2="181.50" y2="27.50" stroke="#B9502B" stroke-width=".36" stroke-dasharray="1.1 .8"/>
+<line x1="181.50" y1="27.50" x2="181.50" y2="44.35" stroke="#B9502B" stroke-width=".36" stroke-dasharray="1.1 .8"/>
+<line x1="56.00" y1="49.65" x2="56.00" y2="63.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="50.00" y1="63.00" x2="67.00" y2="63.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="50.00" y1="63.00" x2="50.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="67.00" y1="63.00" x2="67.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="122.81" y1="46.50" x2="132.44" y2="46.50" stroke="#5A5048" stroke-width=".26"/>
+<line x1="122.81" y1="47.50" x2="132.44" y2="47.50" stroke="#5A5048" stroke-width=".26"/>
+<line x1="127.62" y1="47.00" x2="127.62" y2="63.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="87.00" y1="63.00" x2="169.00" y2="63.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="87.00" y1="63.00" x2="87.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="104.00" y1="63.00" x2="104.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="120.00" y1="63.00" x2="120.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="137.00" y1="63.00" x2="137.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="152.00" y1="63.00" x2="152.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="169.00" y1="63.00" x2="169.00" y2="69.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="20.09" y1="71.50" x2="26.48" y2="71.50" stroke="#5A5048" stroke-width=".26"/>
+<line x1="20.09" y1="72.50" x2="26.48" y2="72.50" stroke="#5A5048" stroke-width=".26"/>
+<line x1="23.29" y1="72.00" x2="23.29" y2="128.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="156.37" y1="71.50" x2="164.60" y2="71.50" stroke="#5A5048" stroke-width=".26"/>
+<line x1="156.37" y1="72.50" x2="164.60" y2="72.50" stroke="#5A5048" stroke-width=".26"/>
+<line x1="160.48" y1="72.00" x2="160.48" y2="101.35" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="169.00" y1="74.65" x2="169.00" y2="94.00" stroke="#B9502B" stroke-width=".36" stroke-dasharray="1.1 .8"/>
+<line x1="169.00" y1="94.00" x2="181.00" y2="94.00" stroke="#B9502B" stroke-width=".36" stroke-dasharray="1.1 .8"/>
+<line x1="181.00" y1="94.00" x2="181.00" y2="101.35" stroke="#B9502B" stroke-width=".36" stroke-dasharray="1.1 .8"/>
+<line x1="152.00" y1="74.65" x2="152.00" y2="90.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="40.00" y1="90.00" x2="152.00" y2="90.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="40.00" y1="90.00" x2="40.00" y2="99.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="59.15" y1="90.00" x2="59.15" y2="99.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="75.95" y1="90.00" x2="75.95" y2="98.17" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="92.55" y1="90.00" x2="92.55" y2="99.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="110.80" y1="90.00" x2="110.80" y2="99.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="130.75" y1="90.00" x2="130.75" y2="99.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="143.50" y1="90.00" x2="143.50" y2="121.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="104.00" y1="121.00" x2="143.50" y2="121.00" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="104.00" y1="121.00" x2="104.00" y2="126.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="124.00" y1="121.00" x2="124.00" y2="126.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<line x1="143.50" y1="121.00" x2="143.50" y2="126.83" stroke="#5A5048" stroke-width=".3" stroke-linecap="square"/>
+<rect x="24.79" y="6.83" width="10.42" height="8.35" rx=".9" fill="#FBF8F1" stroke="#B9502B" stroke-width=".35"/>
+<text x="30.00" y="10.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Chaos</text>
+<text x="30.00" y="13.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">a gap</text>
+<rect x="67.52" y="6.83" width="8.97" height="8.35" rx=".9" fill="#FBF8F1" stroke="#B9502B" stroke-width=".35"/>
+<text x="72.00" y="10.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Gaia</text>
+<text x="72.00" y="13.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">Earth</text>
+<rect x="121.32" y="8.35" width="13.36" height="5.30" rx=".9" fill="#FBF8F1" stroke="#B9502B" stroke-width=".35"/>
+<text x="128.00" y="11.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Tartarus</text>
+<rect x="157.83" y="6.83" width="8.33" height="8.35" rx=".9" fill="#FBF8F1" stroke="#B9502B" stroke-width=".35"/>
+<text x="162.00" y="10.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Eros</text>
+<text x="162.00" y="13.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">Love</text>
+<rect x="8.22" y="23.32" width="11.57" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="14.00" y="26.96" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Pontus</text>
+<text x="14.00" y="30.08" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">Sea</text>
+<rect x="95.34" y="23.32" width="13.32" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="102.00" y="26.96" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Ouranos</text>
+<text x="102.00" y="30.08" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">Sky</text>
+<rect x="8.23" y="44.35" width="11.55" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="14.00" y="47.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Nereus</text>
+<rect x="49.96" y="44.35" width="12.07" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="56.00" y="47.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Iapetus</text>
+<text x="84.00" y="46.41" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">and nine</text>
+<text x="84.00" y="49.46" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">more Titans</text>
+<rect x="111.19" y="44.35" width="11.63" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="117.00" y="47.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Kronos</text>
+<rect x="132.44" y="44.35" width="9.13" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="137.00" y="47.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Rhea</text>
+<rect x="173.94" y="44.35" width="15.11" height="5.30" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="181.50" y="47.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Aphrodite</text>
+<rect x="7.91" y="67.83" width="12.19" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="14.00" y="71.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Thetis</text>
+<text x="14.00" y="74.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">a Nereid</text>
+<rect x="26.48" y="69.35" width="11.05" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="32.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Peleus</text>
+<rect x="45.49" y="69.35" width="9.03" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="50.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Atlas</text>
+<rect x="58.07" y="69.35" width="17.85" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="67.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Prometheus</text>
+<rect x="81.64" y="69.35" width="10.73" height="5.30" rx=".9" fill="#FBF8F1"/>
+<path d="M81.64 69.35H92.36L81.64 74.65Z" fill="#E9CF95"/>
+<rect x="81.64" y="69.35" width="10.73" height="5.30" rx=".9" fill="none" stroke="#A27822" stroke-width=".3"/>
+<text x="87.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Hestia</text>
+<rect x="97.25" y="69.35" width="13.50" height="5.30" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="104.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Demeter</text>
+<rect x="114.72" y="69.35" width="10.56" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="120.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Hades</text>
+<rect x="129.85" y="69.35" width="14.29" height="5.30" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="137.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Poseidon</text>
+<rect x="147.63" y="69.35" width="8.74" height="5.30" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="152.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Zeus</text>
+<rect x="164.60" y="69.35" width="8.81" height="5.30" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="169.00" y="72.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Hera</text>
+<rect x="31.14" y="99.83" width="17.71" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="40.00" y="103.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Persephone</text>
+<text x="40.00" y="106.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Demeter</text>
+<rect x="52.10" y="99.83" width="14.09" height="8.35" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="59.15" y="103.46" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Athena</text>
+<text x="59.15" y="106.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Metis</text>
+<rect x="69.40" y="98.17" width="13.11" height="11.65" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="75.95" y="101.81" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Apollo</text>
+<text x="75.95" y="105.11" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Artemis</text>
+<text x="75.95" y="108.23" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Leto</text>
+<rect x="85.68" y="99.83" width="13.73" height="8.35" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="92.55" y="103.46" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Hermes</text>
+<text x="92.55" y="106.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Maia</text>
+<rect x="102.62" y="99.83" width="16.36" height="8.35" rx=".9" fill="#FBF8F1"/>
+<path d="M102.62 99.83H118.98L102.62 108.17Z" fill="#E9CF95"/>
+<rect x="102.62" y="99.83" width="16.36" height="8.35" rx=".9" fill="none" stroke="#A27822" stroke-width=".3"/>
+<text x="110.80" y="103.46" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Dionysus</text>
+<text x="110.80" y="106.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Semele</text>
+<rect x="122.18" y="99.83" width="17.15" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="130.75" y="103.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">the Muses</text>
+<text x="130.75" y="106.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Memory</text>
+<rect x="156.36" y="101.35" width="8.27" height="5.30" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="160.50" y="104.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Ares</text>
+<rect x="172.32" y="101.35" width="17.37" height="5.30" rx=".9" fill="#E9CF95" stroke="#A27822" stroke-width=".3"/>
+<text x="181.00" y="104.98" text-anchor="middle" font-size="2.82" font-weight="700" fill="#1E1A17">Hephaestus</text>
+<rect x="16.82" y="128.35" width="12.36" height="5.30" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="23.00" y="131.98" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Achilles</text>
+<rect x="96.25" y="126.83" width="15.49" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="104.00" y="130.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Perseus</text>
+<text x="104.00" y="133.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Danae</text>
+<rect x="115.17" y="126.83" width="17.65" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="124.00" y="130.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Heracles</text>
+<text x="124.00" y="133.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">with Alcmene</text>
+<rect x="136.11" y="126.83" width="14.78" height="8.35" rx=".9" fill="#FBF8F1" stroke="#8C8077" stroke-width=".22"/>
+<text x="143.50" y="130.46" text-anchor="middle" font-size="2.82" font-weight="600" fill="#1E1A17">Sarpedon</text>
+<text x="143.50" y="133.58" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">in the Iliad</text>
+<text x="50.00" y="18.60" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">alone</text>
+<text x="103.60" y="36.40" text-anchor="start" font-size="2.68" font-style="italic" fill="#5A5048">with Gaia</text>
+<text x="145.00" y="26.40" text-anchor="middle" font-size="2.68" font-style="italic" fill="#B9502B">from the sea foam</text>
+<text x="114.00" y="140.40" text-anchor="middle" font-size="2.68" font-style="italic" fill="#5A5048">Heracles was Perseus’ great-grandson</text>
+<circle cx="173.44" cy="44.45" r="1.75" fill="#B9502B"/>
+<text x="173.44" y="45.40" text-anchor="middle" font-size="2.68" font-weight="700" fill="#FFFFFF">1</text>
+<circle cx="171.82" cy="101.45" r="1.75" fill="#B9502B"/>
+<text x="171.82" y="102.40" text-anchor="middle" font-size="2.68" font-weight="700" fill="#FFFFFF">2</text>
+<circle cx="81.14" cy="69.45" r="1.75" fill="#B9502B"/>
+<text x="81.14" y="70.40" text-anchor="middle" font-size="2.68" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="102.12" cy="99.92" r="1.75" fill="#B9502B"/>
+<text x="102.12" y="100.88" text-anchor="middle" font-size="2.68" font-weight="700" fill="#FFFFFF">3</text>
+<circle cx="147.13" cy="69.45" r="1.75" fill="#B9502B"/>
+<text x="147.13" y="70.40" text-anchor="middle" font-size="2.68" font-weight="700" fill="#FFFFFF">4</text>
+</g></svg>
+<!-- TREE:END -->
+  </figure>
+
+  <div class="p9c01s1-under" style="grid-column: c1 / c12e; grid-row: r10 / r10e">
+    <ul class="p9c01s1-key">
+      <li><svg viewBox="0 0 7 3.4"><path d="M.4 3.2V.9H6.6V3.2" fill="none" stroke="#5A5048" stroke-width=".3"/></svg>parent to child</li>
+      <li><svg viewBox="0 0 7 3.4"><path d="M.4 1.2H6.6M.4 2.2H6.6" stroke="#5A5048" stroke-width=".26"/></svg>partners</li>
+      <li><svg viewBox="0 0 7 3.4"><path d="M.4 1.7H6.6" stroke="#B9502B" stroke-width=".4" stroke-dasharray="1.1 .8"/></svg>other version</li>
+      <li><svg viewBox="0 0 7 3.4"><rect x=".4" y=".3" width="6.2" height="2.8" rx=".5" fill="#E9CF95" stroke="#A27822" stroke-width=".25"/></svg>one of the Twelve</li>
+      <li><svg viewBox="0 0 7 3.4"><rect x=".4" y=".3" width="6.2" height="2.8" rx=".5" fill="#FBF8F1"/><path d="M.4 .3H6.6L.4 3.1Z" fill="#E9CF95"/><rect x=".4" y=".3" width="6.2" height="2.8" rx=".5" fill="none" stroke="#A27822" stroke-width=".25"/></svg>twelfth seat</li>
+      <li><svg viewBox="0 0 7 3.4"><text x="3.5" y="2.5" text-anchor="middle" font-size="2.5" font-style="italic" fill="#5A5048" font-family="'Source Sans 3', Arial, sans-serif">with</text></svg>the mother</li>
+    </ul>
+    <ol class="p9c01s1-notes">
+      <li><span class="num">1</span><span><b>Aphrodite.</b> Born from the sea foam in Hesiod; in Homer, daughter of Zeus and Dione.</span></li>
+      <li><span class="num">2</span><span><b>Hephaestus.</b> Hera’s son, with no father, in Hesiod; Homer seems to make Zeus his father.</span></li>
+      <li><span class="num">3</span><span><b>The Twelve.</b> Hestia or Dionysus: the list varied. Hades was on none.</span></li>
+      <li><span class="num">4</span><span><b>Zeus.</b> The youngest of the six in Hesiod, the eldest in Homer. <span class="xref" data-chapter="9">Chapter 9</span></span></li>
+    </ol>
+  </div>
+
+  <aside class="p9c01s1-also" style="grid-column: c1 / c12e; grid-row: r11 / r12e">
+    <h3>Also good to know</h3>
+    <ul>
+      <li><b>The Muses.</b> Nine daughters of Zeus and Memory <span class="xref" data-chapter="9">Chapter 9</span>; Alexandria’s Museum was their shrine <span class="xref" data-chapter="39">Chapter 39</span></li>
+      <li><b>The Fates.</b> Clotho, Lachesis and Atropos, with two sets of parents in Hesiod <span class="xref" data-chapter="9">Chapter 9</span></li>
+      <li><b>The Furies.</b> Born from Ouranos’ blood, they punish crimes against family <span class="xref" data-chapter="9">Chapter 9</span></li>
+      <li><b>Nike.</b> Victory, at Zeus’ side <span class="xref" data-chapter="9">Chapter 9</span>; the Nike of Samothrace <span class="xref" data-chapter="41">Chapter 41</span></li>
+      <li><b>Eros.</b> Love, one of Hesiod’s first beings; later Aphrodite’s son <span class="xref" data-chapter="9">Chapter 9</span></li>
+      <li><b>Prometheus.</b> Steals back the fire Zeus hid <span class="xref" data-chapter="9">Chapter 9</span>; why the gods get the bones <span class="xref" data-chapter="12">Chapter 12</span></li>
+      <li><b>Atlas.</b> Holds up the sky <span class="xref" data-chapter="9">Chapter 9</span>; tricked by Heracles <span class="xref" data-chapter="10">Chapter 10</span></li>
+      <li><b>Asclepius.</b> Healing god who cured in dreams <span class="xref" data-chapter="12">Chapter 12</span> <span class="xref" data-chapter="32">Chapter 32</span></li>
+      <li><b>A new god.</b> Serapis, Greek in look, Egyptian in name <span class="xref" data-chapter="39">Chapter 39</span></li>
+    </ul>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE: who's who table ===================== -->
+  <div class="p9c01s1-tab" style="grid-column: c13 / c24e; grid-row: r1 / r12e">
+    <div class="p9c01s1-tt"><h2>The chief gods</h2><p>with their Roman names</p></div>
+    <div class="p9c01s1-h"></div><div class="p9c01s1-h">God</div><div class="p9c01s1-h">God of</div><div class="p9c01s1-h">Look for</div><div class="p9c01s1-h">In this book</div>
+
+    <div class="p9c01s1-th"><img data-img="c09-gods-zeus" style="object-view-box: inset(4% 24% 34% 30%); --pos: 50% 40%" alt="Zeus with a thunderbolt and an eagle, on a red-figure vase"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Zeus</b><i>Jupiter</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Sky, thunder, kingship</div>
+    <div class="p9c01s1-c p9c01s1-look">thunderbolt, eagle, scepter</div>
+    <div class="p9c01s1-c">Weighs heroes’ fates on golden scales <span class="xref" data-chapter="7">Chapter 7</span>. Answers questions on lead at Dodona <span class="xref" data-chapter="12">Chapter 12</span>. His Games and gold-and-ivory statue at Olympia <span class="xref" data-chapter="17">Chapter 17</span></div>
+
+    <div class="p9c01s1-th"><img data-img="c09-gods-hera" style="--pos: 50% 14%" alt="Hera in a crown, holding a scepter, on a white-ground cup"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Hera</b><i>Juno</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Marriage, women</div>
+    <div class="p9c01s1-c p9c01s1-look">crown, scepter, veil</div>
+    <div class="p9c01s1-c">Lulls Zeus to sleep to help the Greeks <span class="xref" data-chapter="9">Chapter 9</span>. Persecutes Heracles <span class="xref" data-chapter="10">Chapter 10</span>. Girls raced in her honor at Olympia <span class="xref" data-chapter="17">Chapter 17</span></div>
+
+    <div class="p9c01s1-th"><img data-img="c09-gods-poseidon" style="--pos: 50% 18%" alt="Bearded Poseidon with his trident, on a red-figure cup"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Poseidon</b><i>Neptune</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Sea, earthquakes, horses</div>
+    <div class="p9c01s1-c p9c01s1-look">trident; often horses and dolphins</div>
+    <div class="p9c01s1-c">The god named most often at Pylos <span class="xref" data-chapter="3">Chapter 3</span>. Curses Odysseus for blinding his son <span class="xref" data-chapter="8">Chapter 8</span>. Strives with Athena for Athens in a Parthenon gable <span class="xref" data-chapter="27">Chapter 27</span></div>
+
+    <div class="p9c01s1-th"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Demeter</b><i>Ceres</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Grain and harvest</div>
+    <div class="p9c01s1-c p9c01s1-look">ears of wheat, torch, scepter</div>
+    <div class="p9c01s1-c">Lets no crops grow until Zeus gives way; her rites at Eleusis <span class="xref" data-chapter="11">Chapter 11</span>. The Thesmophoria, for women only <span class="xref" data-chapter="30">Chapter 30</span></div>
+
+    <div class="p9c01s1-th"><img data-img="c09-gods-athena" style="object-view-box: inset(6% 12% 36% 18%); --pos: 50% 30%" alt="Athena in a helmet, with spear and aegis, on a red-figure oil flask"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Athena</b><i>Minerva</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Wisdom, crafts, war</div>
+    <div class="p9c01s1-c p9c01s1-look">helmet, spear, aegis with Gorgon’s head, owl</div>
+    <div class="p9c01s1-c">Born from Zeus’ head <span class="xref" data-chapter="9">Chapter 9</span>. Odysseus’ constant helper <span class="xref" data-chapter="8">Chapter 8</span>. The Parthenon and Phidias’ gold-and-ivory Athena <span class="xref" data-chapter="27">Chapter 27</span></div>
+
+    <div class="p9c01s1-th"><img data-img="c09-gods-apollo" style="object-view-box: inset(4% 0% 30% 50%); --pos: 50% 40%" alt="Apollo in a laurel wreath, holding a lyre, on a white-ground cup"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Apollo</b><i>Apollo</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Prophecy, music, healing</div>
+    <div class="p9c01s1-c p9c01s1-look">lyre, bow, laurel wreath</div>
+    <div class="p9c01s1-c">Sends plague on the Greeks at Troy <span class="xref" data-chapter="7">Chapter 7</span>. Speaks through the Pythia at Delphi <span class="xref" data-chapter="12">Chapter 12</span>. The Hippocratic Oath opens with his name <span class="xref" data-chapter="32">Chapter 32</span></div>
+
+    <div class="p9c01s1-th"><img data-img="c09-gods-artemis" style="--pos: 50% 26%" alt="Artemis drawing an arrow from her quiver, on a red-figure oil flask"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Artemis</b><i>Diana</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Hunting, wild animals, childbirth</div>
+    <div class="p9c01s1-c p9c01s1-look">bow and quiver, short tunic, deer</div>
+    <div class="p9c01s1-c">Apollo’s twin. Her sanctuary at Sparta <span class="xref" data-chapter="16">Chapter 16</span>. Her temple at Ephesus, one of the Seven Wonders <span class="xref" data-chapter="41">Chapter 41</span></div>
+
+    <div class="p9c01s1-th"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Ares</b><i>Mars</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">The violence of war</div>
+    <div class="p9c01s1-c p9c01s1-look">helmet, spear, shield</div>
+    <div class="p9c01s1-c">Fights for Troy <span class="xref" data-chapter="7">Chapter 7</span>. Wounded by a mortal, he bellows like ten thousand warriors <span class="xref" data-chapter="9">Chapter 9</span></div>
+
+    <div class="p9c01s1-th"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Aphrodite</b><i>Venus</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Love, desire, beauty</div>
+    <div class="p9c01s1-c p9c01s1-look">Eros at her side; often a dove</div>
+    <div class="p9c01s1-c">Paris picks her over Hera and Athena <span class="xref" data-chapter="4">Chapter 4</span>. Sappho’s one complete song is to her <span class="xref" data-chapter="18">Chapter 18</span>. The Venus de Milo <span class="xref" data-chapter="41">Chapter 41</span></div>
+
+    <div class="p9c01s1-th"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Hephaestus</b><i>Vulcan</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Fire, forge, metalwork</div>
+    <div class="p9c01s1-c p9c01s1-look">hammer, tongs, workman’s cap; a donkey</div>
+    <div class="p9c01s1-c">Makes new armor for Achilles <span class="xref" data-chapter="7">Chapter 7</span>. His temple, the Hephaisteion, still stands in Athens <span class="xref" data-chapter="12">Chapter 12</span></div>
+
+    <div class="p9c01s1-th"><img data-img="c09-gods-hermes" style="--pos: 50% 30%" alt="Hermes running in a travel hat and winged boots, on a red-figure cup"></div>
+    <div class="p9c01s1-c p9c01s1-nm oly"><b>Hermes</b><i>Mercury</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Messenger, travelers, thieves</div>
+    <div class="p9c01s1-c p9c01s1-look">travel hat, winged boots, herald’s staff</div>
+    <div class="p9c01s1-c">Gives Odysseus moly; carries Zeus’ order to Calypso <span class="xref" data-chapter="8">Chapter 8</span>. Guides the souls of the dead <span class="xref" data-chapter="11">Chapter 11</span>. His staff is the caduceus <span class="xref" data-chapter="32">Chapter 32</span></div>
+
+    <div class="p9c01s1-th"></div>
+    <div class="p9c01s1-c p9c01s1-nm half"><b>Dionysus</b><i>Bacchus</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Wine, theater</div>
+    <div class="p9c01s1-c p9c01s1-look">ivy, vine</div>
+    <div class="p9c01s1-c">The only Olympian born of a mortal <span class="xref" data-chapter="9">Chapter 9</span>. Athens’ spring festival of plays was his <span class="xref" data-chapter="28">Chapter 28</span></div>
+
+    <div class="p9c01s1-th"></div>
+    <div class="p9c01s1-c p9c01s1-nm half"><b>Hestia</b><i>Vesta</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">The hearth</div>
+    <div class="p9c01s1-c p9c01s1-look">a veil</div>
+    <div class="p9c01s1-c">Stays home while the gods ride out, in Plato <span class="xref" data-chapter="9">Chapter 9</span>. Gets wine first and last at a feast <span class="xref" data-chapter="12">Chapter 12</span></div>
+
+    <div class="p9c01s1-th"><img data-img="c11-hades-serapis-cerberus" style="--pos: 50% 30%" alt="Marble statue of Hades as Serapis-Pluto, with his three-headed hound"></div>
+    <div class="p9c01s1-c p9c01s1-nm"><b>Hades</b><i>Pluto</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">The dead, below the earth</div>
+    <div class="p9c01s1-c p9c01s1-look">his hound, Cerberus</div>
+    <div class="p9c01s1-c">Wins the dark below by lot <span class="xref" data-chapter="9">Chapter 9</span>. Not Death; very few temples <span class="xref" data-chapter="11">Chapter 11</span></div>
+
+    <div class="p9c01s1-th"></div>
+    <div class="p9c01s1-c p9c01s1-nm"><b>Persephone</b><i>Proserpina</i></div>
+    <div class="p9c01s1-c p9c01s1-dom">Shares the house of Hades</div>
+    <div class="p9c01s1-c p9c01s1-look">—</div>
+    <div class="p9c01s1-c">Taken to the Underworld by Hades. One pomegranate seed keeps her below for a third of every year <span class="xref" data-chapter="11">Chapter 11</span></div>
+
+    <p class="p9c01s1-foot"><b>Pictures:</b> Athenian vases, c. 520–460 BCE <span class="xref" data-chapter="9">Chapter 9</span>; Hades with his hound, Roman marble <span class="xref" data-chapter="11">Chapter 11</span>. Gold dot: one of the Twelve.</p>
+  </div>
+
+</section>
