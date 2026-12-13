@@ -26,12 +26,12 @@
     .p6c33s3 .p6c33s3-prof figure img { width: 25mm; height: 46mm; object-fit: cover; object-position: 50% 40%; display: block; }
     .p6c33s3 .p6c33s3-prof figcaption { font: 400 7pt/8.8pt var(--f-sans); color: var(--ink-soft); }
     .p6c33s3 .p6c33s3-prof figcaption b { color: var(--ink); }
-    .p6c33s3 .p6c33s3-prof h3 { grid-column: 2; font-size: 19pt; line-height: 19pt; align-self: end; }
+    .p6c33s3 .p6c33s3-prof h3 { grid-column: 2; font-size: 17.5pt; line-height: 18pt; align-self: end; }
     .p6c33s3 .p6c33s3-prof .p6c33s3-role { grid-column: 2; font: 700 7pt/1.25 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
     .p6c33s3 .p6c33s3-prof .p6c33s3-bio { grid-column: 2; }
     .p6c33s3 .p6c33s3-prof .p6c33s3-bio2 { grid-column: 1 / -1; }
     .p6c33s3 .p6c33s3-prof p + p { margin-top: 1.4mm; }
-    .p6c33s3 .p6c33s3-prof { font-size: 8.9pt; line-height: 12.2pt; }
+    .p6c33s3 .p6c33s3-prof { font-size: 9.4pt; line-height: 13pt; }
 
     /* small figures */
     .p6c33s3 .p6c33s3-ph { margin: 0; display: flex; flex-direction: column; gap: 1.6mm; min-height: 0; }
@@ -118,10 +118,13 @@
   <aside class="box p6c33s3-ecl" data-label="The eclipse" style="grid-column: c5 / c8e; grid-row: r7 / r9e">
     <h3>27 August 413 BCE</h3>
     <svg viewBox="-10 -10 20 20" aria-hidden="true">
-      <circle r="8.6" fill="#7E3524"/>
+      <defs>
+        <radialGradient id="c33s3-moong" cx="62%" cy="40%" r="75%"><stop offset="0" stop-color="#C46A43"/><stop offset=".55" stop-color="#8E3F27"/><stop offset="1" stop-color="#4A2017"/></radialGradient>
+        <clipPath id="c33s3-moonc"><circle r="8.6"/></clipPath>
+      </defs>
       <circle r="8.6" fill="url(#c33s3-moong)"/>
-      <defs><radialGradient id="c33s3-moong" cx="30%" cy="28%" r="80%"><stop offset="0" stop-color="#C9764E" stop-opacity=".9"/><stop offset=".6" stop-color="#8E3F27" stop-opacity=".4"/><stop offset="1" stop-color="#3A1A14" stop-opacity=".8"/></radialGradient></defs>
-      <circle r="8.6" fill="none" stroke="#E9E2D3" stroke-width=".4" stroke-opacity=".5"/>
+      <g clip-path="url(#c33s3-moonc)"><circle cx="-3.2" cy="-1.4" r="9.4" fill="#1E0F0C" opacity=".38"/><path d="M6.2 -6.4 A8.6 8.6 0 0 1 6.2 6.4 A10.2 10.2 0 0 0 6.2 -6.4 Z" fill="#F4DDBB" opacity=".85"/></g>
+      <circle r="8.6" fill="none" stroke="#E9E2D3" stroke-width=".3" stroke-opacity=".45"/>
     </svg>
     <p>That evening the moon was eclipsed. The general Nicias, <span class="p6c33s3-q">“somewhat over-addicted to divination”</span>, would not move <span class="p6c33s3-q">“until they had waited the thrice nine days prescribed by the soothsayers”</span> (7.50).</p>
   </aside>
@@ -137,7 +140,7 @@
     <div class="p6c33s3-lbl">The siege in six steps</div>
     <ol class="steps">
       <li><div><b>Up the cliffs</b>The Athenians climb Epipolae, the plateau above the city.</div></li>
-      <li><div><b>The Circle</b>They build a fort, the Circle, and start walls to cut Syracuse off: north toward the sea, south to the Great Harbour.</div></li>
+      <li><div><b>The Circle</b>They build a fort, the Circle, and start walls to cut Syracuse off: north toward the sea, south to the Great Harbor.</div></li>
       <li><div><b>Counter-walls</b>Syracuse builds walls across their path. The Athenians cross the marsh on <span class="p6c33s3-q">“doors and planks”</span> (6.101).</div></li>
       <li><div><b>Gylippus, 414</b>The Spartan Gylippus arrives when the double wall is almost finished: <span class="p6c33s3-q">“The danger of Syracuse had indeed been great”</span> (7.2). Syracuse runs a wall across the Athenian line.</div></li>
       <li><div><b>A second fleet, 413</b>About 73 ships and about 5,000 hoplites arrive, Thucydides says. Then the eclipse holds the army back.</div></li>
