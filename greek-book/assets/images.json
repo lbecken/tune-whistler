@@ -6410,6 +6410,63 @@
       5256
     ]
   },
+  "c35s2-death-epaminondas": {
+    "file": "assets/img/c35s2-death-epaminondas.jpg",
+    "title": "The Death of Epaminondas (Het sterfbed van Epaminondas), Isaac Walraven, 1726, Rijksmuseum SK-A-461",
+    "author": "Isaac Walraven (1726); photo Rijksmuseum",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Het_sterfbed_van_Epaminondas,_SK-A-461.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Het_sterfbed_van_Epaminondas%2C_SK-A-461.jpg/3840px-Het_sterfbed_van_Epaminondas%2C_SK-A-461.jpg",
+    "width": 2600,
+    "height": 1984,
+    "note": "",
+    "ref": "File:Het sterfbed van Epaminondas, SK-A-461.jpg",
+    "credit": "https://www.rijksmuseum.nl/nl/collectie/SK-A-461",
+    "sourceSize": [
+      6554,
+      5000
+    ]
+  },
+  "c35s2-leuctra-trophy": {
+    "file": "assets/img/c35s2-leuctra-trophy.jpg",
+    "title": "The victory monument of the Thebans at Leuctra (tropaion)",
+    "author": "George E. Koronaios",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:The_victory_monument_of_the_Thebans_at_Leuctra_(tropaion).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/The_victory_monument_of_the_Thebans_at_Leuctra_%28tropaion%29.jpg/3840px-The_victory_monument_of_the_Thebans_at_Leuctra_%28tropaion%29.jpg",
+    "width": 2600,
+    "height": 1576,
+    "note": "",
+    "ref": "File:The victory monument of the Thebans at Leuctra (tropaion).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5991,
+      3631
+    ]
+  },
+  "c35s2-theban-stater": {
+    "file": "assets/img/c35s2-theban-stater.jpg",
+    "title": "Stater: Boeotian Shield (obverse); Volute Krater (reverse), 379–338 BCE",
+    "author": "Greek, minted at Thebes (Boiotia)",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1941.295",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1941.295/1941.295_print.jpg",
+    "width": 2600,
+    "height": 1259,
+    "note": "",
+    "ref": "120474",
+    "credit": "Cleveland Museum of Art, Gift of Dr. Jacob Hirsch (1941.295)",
+    "sourceSize": [
+      3400,
+      1646
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",

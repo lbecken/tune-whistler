@@ -566,3 +566,343 @@ Avoid registry images: `c15s1-pylos-shield`, `c25s2-foltz`, `c25s2-pericles-vati
 **Records:** Agora B 262 via Agathe.gr; Met Open Access API (05.44.295, 1992.11.61, 03.12.4, 19.192.69); Commons file pages (extmetadata) for items 1, 6–15; Pleiades JSON for every ID; NASA GSFC lunar eclipse catalogue −0499 to −0400.
 **Scholarship:** Littman 2009 (*Mt Sinai J Med* 76:456–467, abstract); Papagrigorakis et al. 2006 and Shapiro et al. 2006 (*IJID* 10, metadata only); Biello, *Sci Am* 25 Jan 2006; ScienceDaily/Elsevier 23 Jan 2006; Galassi et al. 2024 (PMC11698106); Domingo et al. 2025 (abstract); Trakatelli et al. 2026 and Rojo-Marcos 2026 (abstracts); Papadimitrakis et al. 2026 (abstract); Flory, BMCR 2006.03.40; Rood, BMCR 2009.12.28; Belfer Center, "Thucydides's Trap Case File"; Maurer, FPRI 26 June 2017; Lendering, "Syracuse (415–413 BCE)", Livius.org.
 **Repo:** PLAN.md, WRITING.md, research/README.md; research/15, 24, 25, 32; the spreads named in Connections; `node tools/img.mjs list`.
+
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 13 Dec 2026. Every numbered claim (1–108) is tagged in place with a **Verifier** note under it; the four Mythbusters carry notes too. Texts opened this session (not the researcher's framing): Crawley, Everyman 1910 scan (archive.org `pelocrawleyr00thucuoft`, OCR checked line by line, pages from running heads) and Gutenberg #7142 for spot checks; Perseus Greek for Thucydides (`tlg0003.tlg001.perseus-grc2`), Xenophon *Hellenica* (`tlg0032.tlg001.perseus-grc2`) and Andocides 1 (`tlg0027.tlg001`); Brownson's *Hellenica* via Perseus English (`tlg0032.tlg001.perseus-eng2`, the Loeb 1918 text); Dakyns, *Works* I (1890, `cu31924072144953`); Perrin, Loeb III (1916, `plutarchslives0000bern_n4e7`: *Pericles*, *Nicias*) and IV (1916 text, 1959 reprint scan `plutarchslives04plutuoft`: *Alcibiades*, *Lysander*); Kenyon, *Ath. Pol.* 2nd ed. 1895 (`aristotleonathen00aris`); Rogers: *Acharnians* Loeb I (1924, `aristophaneswith01arisuoft`), *Peace* (1913, `cu31924096977875`), *Frogs* (1919, `cu31924051247140`), *Lysistrata* Loeb III (1924 text, 1979 reprint scan `aristophanes0000aris_l8y9`); Frazer, *Pausanias* I (1898, `pausaniassdescri01pausuoft`); PubMed abstracts (Papagrigorakis 2006, Shapiro 2006 record, Littman 2009, Domingo 2025, Trakatelli 2026 + letter and reply, Papadimitrakis 2026) and Galassi 2024 full text (PMC); *Archaeology* online news 15 Apr 1998 (Kerameikos grave); Rood BMCR 2009.12.28; Flory BMCR 2006.03.40; Belfer Center case file; Harvard Kennedy School citation of Allison 2012; NASA GSFC lunar catalogue −0499 to −0400; Pleiades JSON for every map point; Met Open Access API (v1.1 search; object records); LACMA object 76838; Wikimedia Commons API (extmetadata) for the Commons items; Livius "Syracuse (415–413 BCE)" (Lendering 2017/2020).
+
+**Tally (numbered claims): 83 OK, 13 FIXED, 11 HEDGE, 1 CUT** (108). Mythbusters: s1 OK (reworded), s2 HEDGE (kept with care), s3 OK, s4 FIXED (replaced). Numbers table: 30 rows OK, 3 FIXED, 3 HEDGE, 1 CUT (below). Map rows: 34 of 34 coordinates match Pleiades; 4 points added. Images: 9 confirmed usable, 6 confirmed but not recommended, 6 not checked or not found.
+
+### 1. Corrections (before → after → source)
+
+1. **Siege wall length (claim 62; numbers table).** "Double wall 6–7 stades" (Crawley's "six or seven furlongs") → **7 or 8 stades** (about 1.2–1.4 km): Greek 7.2.4 ἑπτὰ μὲν ἢ ὀκτὼ σταδίων. A second Crawley slip like 5.84.
+2. **Kerameikos mass grave (claim 20; numbers table).** "At least about 150, found 1994 or 2001" → **excavated 1994–95 by Efi Baziotopoulou-Valavani (Third Ephorate), some 90 skeletons including 10 children in a shaft; she estimated a covering mound may have held 150; dated 430–426 BCE** (*Archaeology* online, 15 Apr 1998). Littman's "2001" is wrong.
+3. **Modern Sicily losses (claim 76).** "Over 40,000 lost (Flory)" → **cut**: Flory quotes Hanson's "over 40,000 troops" in order to say it "is also open to question".
+4. **Ath. Pol. 29 (claim 81).** "Hope of Persian help" → Aristotle: Sparta had gained the upper hand "through their alliance with the king of Persia", and the majority were persuaded by "the belief that the king of Persia was more likely to form an alliance with them if they should establish an oligarchy" (Kenyon 1895 pp.54–55).
+5. **Aegospotami "171" (claim 88).** Presented as Xenophon's figure → **Dakyns' computed number**; the Greek says "all the rest" (180 at 2.1.20, 9 escaped).
+6. **Amnesty oath (claim 101).** "Amnesty of 403" for Xen. 2.4.43 → Xenophon places the oath after the settlement with the Eleusis party (401/0 BCE: Brownson's margin; Dakyns' note). The 403 terms are Ath. Pol. 39.6.
+7. **"Thucydides Trap" (claim 51).** Undated → coined by Graham Allison in the *Financial Times*, 21 Aug 2012 (HKS citation page).
+8. **Crawley wording.** 7.87.6 "their fleet, their army, everything" → "their fleet, their army — everything" (claim 73); 7.50.4 "overaddicted" → "over-addicted" (claim 67); 3.49 "wine and oil" → "oil and wine" (claim 27); 7.87.4 "not less than seven thousand" → "could not have been less than seven thousand" (claim 72).
+9. **Pages.** 2.49–50 pp.129–131 and 131 (claims 13–14); "never attacked twice" p.132 (claim 15); 3.49 p.203 (claim 27); Ath. Pol. 35.4 Kenyon **p.67** (claim 97).
+10. **Acharnians date and prize (claim 105).** Unsourced → Lenaea, Feb 425, first prize (Rogers Loeb I intro). **Peace** placed **second** at the Great Dionysia 421 (Rogers 1913 intro). **Frogs** Lenaea 405, first prize (Rogers 1919 intro).
+11. **Sweerts painting (image 1).** "c.1652–54, believed to show the plague of Athens" → **LACMA: Michael Sweerts, c.1650–1652, oil on canvas, 118.75 × 170.8 cm; LACMA links it to the Roman plague of 1648–50 and Poussin's *Plague of Ashdod* and reads it as no specific outbreak; it was sold in 1816 as "Plague at Athens".**
+12. **Translator's death date.** Brownson "1924" → **1948** (C. L. Brownson 1866–1948; NYT obituary 27 Sept 1948 as cited in biographies). Still public domain under the Part VI rule (published 1918, died before 1956).
+13. **Kenyon (open question 9).** Died 1952 → public domain everywhere since 1 Jan 2023 (life + 70). Quote only the 1895 second edition (PLAN.md final-pass rule).
+14. **s4 Mythbuster.** "Athenians danced as they tore down their walls" (not a real popular error) → "Sparta destroyed Athens in 404 BCE" (Xen. Hell. 2.2.19–20).
+15. **Pausanias locus (claim 36).** 1.15.4: Frazer's own margin numbers it §5 (p.22). Cite "Paus. 1.15.4".
+
+### 2. Cuts
+
+- "Over 40,000 lost" as a modern total (claim 76, numbers table).
+- Maurer (FPRI 2017) quotation (not re-opened).
+- "Or the Black Death" in the s1 Mythbuster.
+- The "Athenians danced" Mythbuster wording.
+- Crawley's "sixteen hundred" (5.84) and "six or seven furlongs" (7.2.4) as printable numbers.
+- The suggestion that a particular quarry (Latomia dei Cappuccini) held the prisoners.
+- Image items not recommended: Met 19.192.69 (4.6 cm miniature), Hyperbolus ostrakon (422 px), ROM cast (no author), Rouillé "Lysander" (392 px, invented), `Sfakteria.jpg` (632 × 257 px), Regnault (nudity; not checked).
+
+### 3. Residual risks the writers must hedge
+
+**Spread 1:** every army figure is "Pericles' count, in Thucydides"; the death toll is a modern estimate ("perhaps a quarter", Littman); the disease is unknown (no diagnosis, no symptom checklist); the grave count is "about 90" (not 150); the Megarian decree's exact year is unknown; Thucydides' "real cause" is his argument (Kagan disagreed).
+**Spread 2:** Mytilene's "more than a thousand" is Thucydides' number; the Melian Dialogue is Thucydides' composition of a private meeting; Melos force 1,200 Athenian hoplites (not Crawley's 1,600); Amphipolis dead "about 600" and 7 are Thucydides' figures; "Thucydides Trap" is a modern theory (Allison, living): neutral attribution, no current politics.
+**Spread 3:** who mutilated the Herms is unknown (Andocides blames Euphiletus' club, but he was saving himself); Alcibiades' Olympic placings differ (Thucydides 1st/2nd/4th, Euripides 3rd); the 40,000 on the retreat include camp followers; no quarry is named; the "Euripides saved prisoners" story is "they say" in Plutarch; the siege lines are reconstructions, not surveyed walls.
+**Spread 4:** 171 ships is a computed number; 3,000 prisoners is Plutarch; "1,500 killed by the Thirty" is Aristotle's figure ("at least"); the oath sentence in Xenophon belongs to 401/0; who tore down the walls to the flute music is unstated in Xenophon's Greek (say "the walls came down to the music of flute-girls"); dates of Cyzicus 410, return 407, Notion 406 (some 407) are modern conversions.
+**Texts:** Crawley pages are from the 1910 Everyman reprint, not the 1874 edition; Perrin III/IV and Rogers' *Lysistrata* checked in later reprints of the same text; the Brownson 2.2.23 page image was not viewed by me (text via Perseus, which reproduces Brownson 1918).
+**Images:** Greek state museums/sites (Agora Museum, Olympia, Kerameikos) and Italian state/regional sites (Syracuse park; Capitoline is municipal Rome) need a permissions check; LACMA's page shows "photo © Museum Associates/LACMA" (Commons PD-Art tag; check LACMA's public-domain image terms).
+
+### 4. Numbers table, verified (arithmetic shown)
+
+| Figure | Safe value | Source opened | Tag | Check |
+|---|---|---|---|---|
+| War length | 27 years, 431–404 | Thuc. 5.26.1 Greek ἑπτὰ καὶ εἴκοσι | OK | spring 431 → spring 404 |
+| Athenian hoplites 431 | 13,000 field + 16,000 garrison | 2.13.6 Greek | OK | 29,000 |
+| Cavalry / archers / triremes | 1,200 (with mounted archers) / 1,600 / 300 | 2.13.8 Greek | OK | |
+| Acropolis silver | 6,000 talents; once 9,700 | 2.13.3 Greek | OK | 10,000 − 300 |
+| Tribute | about 600 talents a year | 2.13.3 | OK | printed Ch25 |
+| Hagnon's losses | 1,050 of 4,000 in about 40 days | 2.58.3 Greek | OK | 26% |
+| Plague deaths counted | 4,400 hoplites + 300 cavalry | 3.87.3 Greek | OK | 4,700; 300/1,200 = 25% |
+| Plague length | 430–428, again winter 427/6 for a year | 3.87.2 | OK | "430–426" |
+| Plague deaths, modern | perhaps 75,000–100,000, about 25% | Littman 2009 | HEDGE | one estimate |
+| Kerameikos pit | about 90 skeletons (10 children); excavator's estimate up to 150 | *Archaeology* 1998 | FIXED | found 1994–95 |
+| Pericles dies | autumn 429 | 2.65.6 Greek | OK | 431 + 2½ |
+| Mytilene | >1,000 executed; 3,000 lots, 300 sacred | 3.50 Greek | HEDGE | Thucydides' figure |
+| Sphacteria | 420 on island; 292 taken; c.120 Spartiates; 72 days | 4.8.9, 4.38.5, 4.39.1 Greek | OK | 420 − 292 = 128 dead |
+| Sphacteria length | "about 15 stades" (c.2.7 km) | 4.8.6 Greek | HEDGE | real island c.4.5 km: Thucydides is short; do not print |
+| Amphipolis 422 | about 600 Athenians, 7 enemy | 5.11.2 Greek | OK | |
+| Exile | 20 years | 5.26.5 | OK | 424/3 → 404/3 |
+| Peace of Nicias | 50 years | 5.18.3 | OK | |
+| Melos | 38 ships; 1,200 + about 1,500 hoplites; 300 archers; 20 mounted archers; 500 settlers | 5.84.1, 5.116.4 Greek | OK | 30+6+2 = 38; 2,700 |
+| Sicily 415 | 134 triremes + 2 fifty-oars; 5,100 hoplites; 480 archers (80 Cretan); 700 slingers; 120 Megarians; 30 horses | 6.43.1 Greek | OK | 2,150 other allies (computed) |
+| Athenian cavalry 414 | 650 | 6.98.1 Greek | OK | 300 + c.100 + 250 |
+| Double wall 414 | **7 or 8 stades** | 7.2.4 Greek | FIXED | about 1.2–1.4 km |
+| Second fleet 413 | about 73 ships; about 5,000 hoplites | 7.42.1 Greek | OK | |
+| Decelea distance | about 120 stades from Athens | 7.19.2 Greek | OK | about 21 km; Crawley "thirteen or fourteen miles" |
+| Eclipse | evening 27 Aug 413; totality 43.4 min | NASA | OK | TD 28 Aug 01:15 |
+| Wait | 27 days | 7.50.4 | OK | 3 × 9 |
+| Retreat | at least 40,000 people | 7.75.5 Greek | OK | includes followers |
+| Captives | at least 7,000 | 7.87.4 Greek | OK | |
+| Quarry ration | 1 kotyle water + 2 kotylai grain daily, 8 months; non-Athenians sold after about 70 days | 7.87 | OK | |
+| Sicily losses, modern | — | Flory | CUT | |
+| Slaves deserted | more than 20,000, many craftsmen | 7.27.5 Greek | OK | printed Ch30 |
+| Rowers' pay | 3 → 4 obols | Xen. 1.5.7 Greek | OK | |
+| Notion | 15 Athenian triremes lost | Xen. 1.5.14 Greek | OK (added) | |
+| Arginusae | Athenians 150+ vs 120; lost 25 vs 9 Laconian + 60+ allied | Xen. 1.6.25–34 Greek | OK | 110 + 10 + 30+ = 150+; 69+ |
+| Generals | 8 condemned, 6 executed | Xen. 1.7.34 Greek | OK | 2 absent |
+| Aegospotami | 180 at Elaeus; 9 escaped; rest taken | Xen. 2.1.20, 2.1.28–29 Greek | HEDGE | 171 computed |
+| Prisoners killed | about 3,000 | Plutarch Lys. 13, Alc. 37 | HEDGE | Xenophon gives no number |
+| Ships left 404 | 12 | Xen. 2.2.20 Greek | OK | |
+| The Thirty | at least 1,500 killed; 3,000 enrolled | Ath. Pol. 35.4; Xen. 2.3.18 | OK (as ancient) | |
+| Phyle | about 70, later about 700 | Xen. 2.4.2, 2.4.5 Greek | OK | |
+| 411 | the Four Hundred; plan for about 5,000 | Thuc. 8; Ath. Pol. 29 | HEDGE | 5,000 locus not re-opened |
+| Pylos shield | width 0.97 m | Ch15 log | OK | printed Ch15 |
+
+### 5. Verified coordinates (Pleiades JSON opened for every ID; reprPoint, 2 decimals)
+
+All 34 rows of the dossier's Map 1 table and the 8 Pleiades rows of Plan 2 match Pleiades exactly. Notes and additions:
+
+| Place | Pleiades | Lat, lon | Note |
+|---|---|---|---|
+| Notion | 599578 | 38.00, 27.20 | Pleiades record title "Colophon/Colophon ad Mare/Notion" |
+| Elis | 710989469 | 37.89, 21.37 | point is the Agora of Elis (no city point found); fine at map scale |
+| Thera (island) | **599973** | 36.42, 25.43 | added (grey in 431) |
+| Eleusis (Attica) | **579920** | 38.04, 23.54 | added: the oligarchs' refuge 403–401. Do not use Pleiades 599607 (an Eleusis on Thera) |
+| Olympieion (Syracuse) | **462398** | 37.05, 15.25 | added for Plan 2 |
+| Scione | 501620 | 39.94, 23.57 | optional (Pausanias' shields; Scione's fate 421, Xen. 2.2.3) |
+
+### 6. Safe for the map: "The two sides in 431 BCE" (Map 1)
+
+**Overlap warning.** Chapter 25's printed map (p5-c25-s1) already has a key "sides as in 431 BCE" (Athens' tribute allies, Sparta and its allies, other allies of Athens, neutral, ships not money, Persian). Chapter 33's map must not be a second copy: make it a **war map** whose background shows the 431 line-up from Thuc. 2.9 in plain colours (blue/red/grey) and whose foreground carries the numbered event markers and the "to Sicily" arrow. No tribute regions, treasury, settlers or Persian battles.
+
+| Element | Colour / mark | Basis | Certainty |
+|---|---|---|---|
+| Athens, Piraeus | blue | 2.9.4 | attested |
+| Chios, Lesbos (Mytilene), Corcyra | blue, "sent ships" | 2.9.5 | attested |
+| Plataea | blue (inside red Boeotia) | 2.9.4 | attested |
+| Naupactus | blue, label "Messenians at Naupactus" | 2.9.4 | attested |
+| Acarnania | blue, label "most of Acarnania" | 2.9.4 | attested ("most") |
+| Zacynthus | blue | 2.9.4 | attested |
+| Aegean islands east of the Peloponnese–Crete line, all Cyclades except Melos and Thera; Ionia, Caria coast, Hellespont, Thracian towns | blue dots (cities, not areas) | 2.9.4 | attested as categories |
+| Sparta, Corinth, Sicyon, Elis, Megara, Thebes/Boeotia, Locris, Phocis, Ambracia, Leucas, Anactorium | red | 2.9.2 | attested |
+| Pellene | red (only Achaean city at first) | 2.9.2 | attested |
+| Argos, Achaea (except Pellene) | grey | 2.9.2 ("friendly to both") | attested |
+| Melos, Thera | grey | 2.9.4 | attested |
+| Thessaly, Macedon, Crete, Sicily/Italy | leave uncoloured | not in 2.9 | — |
+| Persia | outer tone, no combatant mark in 431 | Persian money from 412 (Thuc. 8; Ath. Pol. 29) | attested |
+| Event markers | 1 Plataea 431; 2 Potidaea 432; 3 Corcyra/Epidamnus 435–433; 4 Megara decree; 5 Mytilene 427; 6 Pylos/Sphacteria 425; 7 Amphipolis 424/422; 8 Melos 416; 9 Decelea 413; 10 Cyzicus 410; 11 Notion 406; 12 Arginusae 406; 13 Aegospotami 405; 14 Phyle 404/3 | claims | dates as in the timeline table |
+
+**Do not show:** borders or filled territories (networks of cities); Argos as Sparta's ally; Megara as Athenian (it was 460–446 only, as Ch25 says); Melos as Athenian in 431; Persia as a 431 combatant; tribute regions; ancient coastlines (modern coastline, as Ch25).
+
+### 7. Safe for the plan: siege of Syracuse 414–413 (Plan 2)
+
+Modern topographical study: none opened beyond Livius' schematic three-stage maps (no scholar cited there) and translators' notes (Syca "probably in the middle of the plateau of Epipolae"). So every line is a reconstruction; draw dashed lines and label "approximate".
+
+| Element | Status | Source | Draw as |
+|---|---|---|---|
+| Syracuse city (Ortygia + mainland quarter) | attested; extent in 414 uncertain | Thuc. 6.75, 6.99 | outline "extent uncertain" |
+| Great Harbour, Plemmyrium headland, harbour mouth | attested | 7.4.4 (headland "narrows the mouth") | modern shoreline, labelled "modern coast" |
+| Epipolae plateau, cliffs | attested | 6.96 | relief |
+| Euryelus (pass at west end) | attested place; exact path reconstructed | 6.97, 7.2, 7.43 | label at Pleiades point; small Syracusan fort there in 413 (7.43.3) as a dot "fort (position unknown)" |
+| Labdalum fort | attested; position reconstructed | 6.97 ("upon the edge of the cliffs of Epipolae, looking towards Megara"); taken by Gylippus 7.3 | dot on north cliff edge, "approx." |
+| The Circle at Syca | attested; position reconstructed | 6.98 | dashed circle mid-plateau |
+| Athenian double wall to Great Harbour | attested; line reconstructed | 7.2.4: **7 or 8 stades**, finished except near the sea | dashed double line, Circle → harbour |
+| Athenian north wall toward Trogilus | attested as unfinished | 7.2.4 | dotted line, "unfinished" |
+| Syracusan counter-works 1 and 2 | attested; lines reconstructed | 6.99–101 (second across the marsh, stockade and ditch) | dashed |
+| Gylippus' single slanting wall | attested; line reconstructed | 7.4.1, 7.6 | dashed, city → up Epipolae |
+| Marsh (Lysimeleia) | attested | 6.101 (marsh), 7.53 (Lysimeleia) | hatched band by harbour |
+| Olympieion | attested | 6.65, 7.4.6 | Pleiades 462398 (37.05, 15.25) |
+| Anapus, Assinarus | attested; Assinarus by usual identification | 6.66, 7.78–85 | rivers; Assinarus in an inset |
+| Daskon, Thapsus | attested | 6.66, 6.97 | Pleiades points |
+
+**Do not show:** walls as surveyed lines or with measured lengths other than "7–8 stades"; Crawley's "six or seven furlongs"; the Euryalus castle (begun by Dionysius I about 400 BCE and rebuilt later: Italian tourist board and local sources, not checked in a scholarly work); Dionysius' city walls; a named quarry; troop numbers on the plan.
+
+**Plan 4 (optional), Pylos and Sphacteria.** Points: Pylos 570640 (36.95, 21.66), Sphacteria 570686 (36.93, 21.67). Attested: island lies along the harbour and narrows the entrances (4.8.6); Athenian fort on the headland (4.4); Spartans on the island (4.8.9); 72-day blockade. **Do not draw** Thucydides' entrance widths (a channel for two ships, another for eight or nine) or his "15 stades" island length: they do not fit the modern bay (island c.4.5 km) and are debated. Modern coastline, schematic. Commons `Battle of sphacteria.png` was not opened by me.
+
+### 8. Safe for the timeline (strip in s4)
+
+Phase names are modern conventions (Thucydides treats it as one 27-year war, 5.26): "Archidamian War 431–421", "Peace of Nicias and Sicily 421–413", "Decelean (Ionian) War 413–404". Label them "names historians use".
+
+| Date | Safe wording | Source | Certainty |
+|---|---|---|---|
+| Spring 431 | Thebans attack Plataea by night; war begins | Thuc. 2.2 | attested |
+| Summer 431 | First Spartan invasion of Attica, under King Archidamus | 2.19 | attested |
+| Winter 431/0 | Pericles' Funeral Oration | 2.34–46 | attested (Ch25) |
+| 430 | Plague breaks out | 2.47 | attested |
+| Autumn 429 | Pericles dies | 2.65.6 | computed from Thucydides |
+| 427 | Mytilene: death vote reversed next day; civil war at Corcyra | 3.36–50, 3.82 | attested |
+| 427/6 | Plague returns | 3.87 | attested |
+| 425 | Pylos and Sphacteria; *Acharnians* wins first prize | 4.3–41; Rogers | attested |
+| 424/3 | Brasidas takes Amphipolis; Thucydides exiled | 4.102–106, 5.26 | attested |
+| 422 | Brasidas and Cleon killed at Amphipolis | 5.10 | attested |
+| Spring 421 | Peace of Nicias; *Peace* placed second | 5.18–20; Rogers | attested |
+| 416 | Melos | 5.84–116 | attested |
+| 415 | Herms mutilated; fleet sails for Sicily | 6.27, 6.43 | attested |
+| 414 | Siege of Syracuse; Gylippus arrives | 6.97–7.7 | attested |
+| 413 | Sparta fortifies Decelea; eclipse 27 August; army destroyed | 7.19, 7.50, 7.87; NASA | attested |
+| 411 | The Four Hundred; *Lysistrata* | Thuc. 8.67–70; Rogers | attested |
+| 410 | Athenian victory at Cyzicus | Xen. 1.1.18 | standard date |
+| 407 | Alcibiades returns to Athens | Xen. 1.4.12 | standard date |
+| 406 | Notion; Arginusae; six generals executed | Xen. 1.5–7 | standard dates (Notion sometimes 407) |
+| Early 405 | *Frogs* wins first prize | Rogers | attested |
+| 405 | Aegospotami | Xen. 2.1 | standard |
+| Spring 404 | Athens surrenders; Long Walls pulled down | Xen. 2.2.20–23 | attested |
+| 404/3 | The Thirty; Thrasybulus seizes Phyle | Xen. 2.3–4 | attested |
+| 403 | Democracy restored; amnesty | Ath. Pol. 39 | attested |
+
+**Must not be shown:** "Pericles dies 430"; the meteorite (c.467) as an event of 405; two separate wars as Thucydides' view; a prize for *Lysistrata*.
+
+### 9. Timeline (safe wording): Part VI timeline, 431–404
+
+- 431 BCE · War breaks out between Athens and Sparta: Theban night attack on Plataea; Spartans invade Attica. Chapter 33
+- Winter 431/0 · Pericles' Funeral Oration. Chapter 25 (already printed in the Part V timeline: do not repeat as new)
+- 430 · Plague strikes Athens; it returns in 427/6. Chapter 33
+- Autumn 429 · Pericles dies. Chapter 33
+- 427 · Mytilene spared by a second vote, a day later. Chapter 33
+- 425 · Spartans surrender on Sphacteria; Aristophanes' *Acharnians*. Chapter 33
+- 424 · Amphipolis falls to Brasidas; Thucydides goes into exile. Chapter 33
+- 421 · Peace of Nicias. Chapter 33
+- 416 · Athens destroys Melos. Chapter 33
+- 415–413 · The Sicilian expedition ends in disaster. Chapter 33
+- 413 · Sparta fortifies Decelea in Attica. Chapter 33 (Ch30 printed the slaves' flight)
+- 411 · The Four Hundred take power for a few months. Chapter 33
+- 406 · Victory at Arginusae; six generals executed. Chapters 33, 34
+- 405 · Aegospotami; *Frogs*. Chapter 33
+- 404 · Athens surrenders; the Thirty rule. Chapter 33
+- 403 · Democracy restored, with an amnesty. Chapter 33
+(Use "BCE" in print; the Part VI timeline runs on to 336 from Chapters 34–36.)
+
+### 10. Safe for the Part VI opener
+
+**Option A (recommended): the night attack on Plataea, early spring 431 BCE** (Thuc. 2.2–4; Crawley pp.98–99; Greek checked). A Theban force "a little over three hundred strong" was let in by a Plataean, Naucleides, "about the first watch of the night". The Plataeans attacked; "the women and slaves screamed and yelled from the houses and pelted them with stones and tiles; besides, it had been raining hard all night". In the mud and dark ("the moon being in her last quarter") the Thebans could not find the way out; a Plataean jammed the only open gate by "driving the spike of a javelin into the bar"; some jumped from the wall; a few escaped through a gate when a woman gave them an axe (2.4.4, paraphrase). Not used elsewhere in spreads/. Plataea is printed as Athens' ally (Ch23, Ch25). Keep the later killing of the prisoners (2.5) out of the opener or give it one plain clause.
+**Option B: the night the *Paralus* reached Athens, 405 BCE** (Xen. Hell. 2.2.3, Dakyns 1890 I p.44): the wail running from Piraeus up the Long Walls, "On that night no man slept", and the fear that Athens would suffer what it had done to Melos. Best kept for s4; if used for the opener, s4 must not repeat it.
+
+### 11. Already printed: overlaps and promises (spreads/ grepped 13 Dec)
+
+**Promises pointing at Chapter 33 (`data-chapter="33"`):**
+- p3-c15-s1-hoplite: "292 of 420 hoplites on the Spartan side surrendered on Sphacteria, 425 BCE, about 120 of them full Spartans. Thucydides says nothing in the war surprised the Greeks more." Also prints the Pylos shield photo and caption ("97 cm wide… found in 1936 in a filled-in cistern by the Agora"). Ch33: refer back; no new photo of the shield.
+- p4-c24-s1-herodotus: Thucydides wanted his work to be "a possession for all time" (trans. Crawley). Ch33: do not re-quote.
+- p5-c25-s2-pericles-and-aspasia: timeline "Winter 431/0 BCE Funeral speech"; prints 2.41 "as a city we are the school of Hellas", 2.65 "what was nominally a democracy became in his hands government by the first citizen", 1.22 "in my opinion demanded", the fine of 430, and "Comic poets called him 'the Olympian'". Ch33 adds 2.43.3 and 2.65.7 (different sentences).
+- p5-c28-s2-playwrights: "War: *Lysistrata* (411 BCE) and *Frogs*: the war years". Also prints "405 BCE 1st *Frogs*", "423 BCE 3rd *Clouds*", "415 BCE 2nd *Trojan Women*". Ch33 must cover *Lysistrata* and *Frogs*.
+- p5-c30-s2-laurion: "After 413 BCE, Thucydides says, 'more than twenty thousand slaves had deserted' (tr. R. Crawley). He does not say they were miners, and the figure is a guess." Also: sale lists of 414 BCE "from the property of men condemned for sacrilege" (the Herms/Mysteries convicts: link from s3); the Thirty seized Lysias' shield workshop with 120 slaves (404); Nicias' thousand mine slaves.
+- p5-c32-s1-healers: Hippocrates ending the plague is late legend; Asclepius brought to Athens 420/19.
+**Other printed facts not to contradict:** p3-c16-s1 (2,000 helots made to disappear; ephor's shout vote 432; Sparta "composed of villages"); p4-c23-s1 (slaves deserting the fleet, 414); p5-c25-s1 (Long Walls "40 stades, roughly 6–7 km"; 600 talents vs 350–400 from the stones; Megara Athens' ally 460–446; the 431 sides map); p5-c26-s1 ("Councillors of the Bean", 411, Crawley; *Acharnians* Pnyx lines in Starkie 1909); p5-c26-s2 (Hyperbolus, last ostracism about 417–415); p5-c26-s3 (2.37); p5-c27-s3 (40 talents of gold, Crawley); p5-c29-s1 (golden grasshoppers; 414 BCE furniture lists); p5-c30-s1 (2.45; women's work around 404); p5-c32-s2 and p5-c99 (Aegospotami stone about 467). **No contradictions found**; the only discrepancy is Ch25's Long Walls "6–7 km", which is unrelated to the 7–8-stade siege wall.
+**Names printed:** Nicias and the Thirty (Ch30); "Alcibiades" is not yet in spreads/ (grep: none), use that form; "Mytilene" (Ch18); "Aegospotami" (Ch32). Use Crawley's "Mitylene", "Euryelus" and "Lacedaemon" only inside quotations. Recommended: Notion (not Notium), Arginusae, Decelea, Sphacteria, Brasidas, Cleon, Lysander, Thrasybulus, Critias, Phyle, Munychia, Gylippus, Epipolae, Plemmyrium, Assinarus, Paralus, Callicratidas, Conon.
+
+**Distinct Mythbusters (checked against every printed Mythbuster):** s1 typhoid "proved"; s2 "Thucydides Trap"; s3 Alcibiades and the Herms; s4 "Sparta destroyed Athens". None repeats a printed one. Ch34 owns Socrates at the Arginusae trial, Alcibiades and Socrates, Critias and Plato, *Clouds*.
+
+### 12. Safe-to-print summary (final wording)
+
+**Spread 1: why the war came; the plague**
+1. The war between Athens and its allies and Sparta and its allies lasted 27 years, from 431 to 404 BCE, Thucydides says (5.26).
+2. Thucydides: "The real cause I consider to be the one which was formally most kept out of sight. The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable." (Thucydides 1.23.6 · tr. Richard Crawley, Everyman ed., 1910). One modern historian, Donald Kagan, argued that the war was not inevitable.
+3. The open quarrels were over Corcyra (from 435) and Potidaea (432), and an Athenian decree shutting the Megarians out of Athens' harbours and market.
+4. Aristophanes joked in 425: "For then, in wrath, the Olympian Pericles / Thundered and lightened, and confounded Hellas, / Enacting laws which ran like drinking-songs, / That the Megarians presently depart / From earth and sea, the mainland, and the mart." (*Acharnians* 530–534 · tr. B. B. Rogers, 1924). Chapter 25 already noted the nickname "the Olympian".
+5. Sparta's side: all the Peloponnesians except Argos and the Achaeans (only Pellene at first), plus Megara, Boeotia, Locris, Phocis, Ambracia, Leucas and Anactorium (2.9).
+6. Athens' side: Chios, Lesbos, Plataea, the Messenians at Naupactus, most of Acarnania, Corcyra, Zacynthus, and the tribute-paying cities; all the Cyclades except Melos and Thera (2.9).
+7. Pericles counted 13,000 hoplites plus 16,000 on guard duty, 1,200 cavalry, 1,600 archers, 300 seaworthy triremes and 6,000 talents of silver on the Acropolis (2.13).
+8. His plan, in Thucydides' words: "He told them to wait quietly, to pay attention to their marine, to attempt no new conquests, and to expose the city to no hazards during the war" (2.65.7 · tr. Crawley).
+9. Sparta invaded Attica in 431 under King Archidamus and ravaged the farms; Attic country people crowded inside the walls.
+10. In 430 a plague broke out, starting at Piraeus. Thucydides: "I had the disease myself, and watched its operation in the case of others." (2.48 · tr. Crawley).
+11. He describes fever, red eyes, coughing and sores; some victims plunged "into the rain-tanks", most died "on the seventh or eighth day", and some survivors lost fingers, toes or eyes, or their memory (2.49).
+12. "The same man was never attacked twice — never at least fatally", so survivors nursed the sick (2.51 · tr. Crawley).
+13. When it came back in 427/6, "No less than four thousand four hundred heavy infantry in the ranks died of it and three hundred cavalry, besides a number of the multitude that was never ascertained" (3.87 · tr. Crawley).
+14. One modern estimate: perhaps a quarter of the people died.
+15. In 1994–95 archaeologists digging for a metro station by the Kerameikos found a pit with about 90 skeletons, ten of them children, buried in haste about 430–426 BCE.
+16. A 2006 DNA study of three teeth from the pit pointed to typhoid; other scientists replied that it proved nothing. Nobody knows what the disease was.
+17. Pericles died in autumn 429, two and a half years into the war (2.65). Plutarch says that, dying, he showed a friend an amulet the women had hung round his neck.
+18. From the Funeral Oration: "For heroes have the whole earth for their tomb" (2.43 · tr. Crawley).
+
+**Spread 2: surprises, atrocities, a historian**
+19. In 427 the Assembly voted to kill every man of Mytilene and enslave the women and children, then changed its mind the next day. A second ship's rowers ate barley-cakes kneaded with oil and wine at their oars and arrived just in time. Even so, Thucydides says, more than a thousand were executed.
+20. Aristotle says Cleon was the first speaker to use "unseemly shouting and coarse abuse" on the speakers' platform (Ath. Pol. 28 · tr. F. G. Kenyon, 1895).
+21. On civil war at Corcyra: "Words had to change their ordinary meaning and to take that which was now given them." (3.82 · tr. Crawley).
+22. In 425 Athenians cut off 420 Spartan hoplites on Sphacteria; after 72 days, 292 surrendered (Chapter 15).
+23. Thucydides, the son of Olorus, commanded Athenian ships in the north and had rights to work gold mines in Thrace; he came too late to save Amphipolis from Brasidas (424) and "It was also my fate to be an exile from my country for twenty years" (5.26 · tr. Crawley).
+24. At Amphipolis in 422 both Brasidas and Cleon were killed; Amphipolis honoured Brasidas as its founder.
+25. Aristophanes' *Peace* (421) was placed second; in it the god War has lost both his pestles, Cleon and Brasidas.
+26. The Peace of Nicias (421) was meant to last fifty years.
+27. In 416 Athens attacked neutral Melos with 38 ships and 2,700 hoplites (1,200 of them Athenian).
+28. Thucydides gives Athenian envoys the line: "right, as the world goes, is only in question between equals in power, while the strong do what they can and the weak suffer what they must." (5.89 · tr. Crawley). The words are his own composition of a private meeting.
+29. When Melos surrendered, the Athenians "put to death all the grown men whom they took, and sold the women and children for slaves" (5.116 · tr. Crawley).
+30. Thucydides on his method: "The absence of romance in my history will, I fear, detract somewhat from its interest" (1.22 · tr. Crawley).
+31. "Thucydides Trap" is a modern phrase coined by the political scientist Graham Allison in 2012, not Thucydides'.
+
+**Spread 3: Alcibiades and Sicily**
+32. In 415, just before the fleet sailed, most of the stone Herms of Athens "had… their faces mutilated. No one knew who had done it" (6.27 · tr. Crawley). Informers instead accused Alcibiades of mock celebrations of the Mysteries.
+33. Recalled for trial, Alcibiades escaped at Thurii and went over to Sparta; Athens sentenced him to death in his absence.
+34. At Sparta he advised: "You must fortify Decelea in Attica, the blow of which the Athenians are always most afraid" (6.91 · tr. Crawley).
+35. Plutarch says he changed "more than the chameleon", except that a chameleon cannot turn white (*Alcibiades* 23 · tr. B. Perrin, 1916).
+36. The fleet of 415: 134 triremes, 5,100 hoplites, 480 archers, 700 slingers and just 30 horses (6.43).
+37. The Athenians climbed Epipolae, the plateau above Syracuse, and built walls to cut the city off, crossing a marsh on "doors and planks" (6.101 · tr. Crawley).
+38. When the Spartan Gylippus arrived in 414, their double wall to the harbour was almost finished: "The danger of Syracuse had indeed been great." (7.2 · tr. Crawley). The Syracusans then built a wall across the Athenian line.
+39. On the evening of 27 August 413 the moon was eclipsed. Nicias, "somewhat over-addicted to divination", would not move "until they had waited the thrice nine days prescribed by the soothsayers" (7.50 · tr. Crawley).
+40. The retreating army, with its followers "not less than forty thousand", was cut down at the river Assinarus. At least 7,000 were captured, Thucydides says.
+41. The prisoners were held for months in stone quarries with "half a pint of water and a pint of corn" a day (7.87 · tr. Crawley).
+42. "…they were destroyed, as the saying is, with a total destruction, their fleet, their army — everything was destroyed, and few out of many returned home." (7.87 · tr. Crawley).
+43. Plutarch adds that some prisoners were set free for reciting Euripides, "they say" (*Nicias* 29), and that the barber who first spread the news in Athens was tortured on the wheel until it was confirmed (*Nicias* 30).
+
+**Spread 4: the last ten years**
+44. From 413 a Spartan fort at Decelea, about 21 km from Athens, stayed in Attica all year; "more than twenty thousand slaves had deserted" (7.27; Chapter 30).
+45. In 411 a group of oligarchs, the Four Hundred, briefly ended the democracy: "it was no light matter to deprive the Athenian people of its freedom, almost a hundred years after the deposition of the tyrants" (8.68 · tr. Crawley).
+46. Persian money changed the war: the Spartan admiral Lysander asked Prince Cyrus to "Add an obol" to rowers' pay, raising it from three to four obols (Xenophon, *Hellenica* 1.5 · tr. H. G. Dakyns, 1890).
+47. At Arginusae (406) more than 150 Athenian ships, some rowed by slaves, beat 120; Aristophanes' *Frogs* says the slaves who fought there were freed. Afterwards the Assembly condemned eight generals for not rescuing the shipwrecked, and the six in Athens were executed (Chapter 34 for Socrates' part).
+48. At Aegospotami (405) Lysander caught the Athenian fleet on the beach; only nine of 180 ships escaped.
+49. "It was night when the Paralus reached Athens… On that night no man slept." (Xenophon, *Hellenica* 2.2.3 · tr. Dakyns, 1890).
+50. In spring 404 Athens surrendered. Corinth and Thebes wanted the city destroyed; Sparta refused. Athens pulled down the Long Walls and the Piraeus walls and kept only 12 ships. The walls came down "to the accompaniment of female flute-players" (Xenophon 2.2.23 · tr. Dakyns).
+51. The Thirty ruled by terror: Aristotle says they "put to death not less than fifteen hundred persons" (Ath. Pol. 35 · tr. Kenyon, 1895).
+52. Thrasybulus seized the fort of Phyle with about 70 men; at Munychia Critias, one of the leaders of the Thirty, was killed (Chapter 34 for his link to Plato).
+53. In 403 democracy was restored with an amnesty. Xenophon gives the oath: "We will remember past offences no more" (*Hellenica* 2.4.43 · tr. Dakyns). Aristotle says that after one man who broke it was executed, "no one ever again broke the amnesty" (Ath. Pol. 40 · tr. Kenyon).
+54. *Lysistrata* (411): the women seize the Acropolis treasury; Lysistrata would untangle the war like wool: "Just as a woman, with nimble dexterity, / thus with her hands disentangles a skein…" (tr. Rogers, 1924).
+55. *Frogs* (405, first prize) compares Athens' leaders to coins: the city uses "the worthless pinchbeck coins of yesterday" instead of its "ancient coinage, and the newly-minted gold" (tr. Rogers, 1919).
+
+### 13. Do not print
+
+- Crawley's "sixteen hundred" at Melos or "six or seven furlongs" at Syracuse.
+- "Truest cause" as Crawley's words; the Melian Dialogue as a transcript.
+- Any diagnosis of the plague ("it was typhoid/typhus/smallpox/plague"), a symptom checklist, the genital symptom, photos of the grave's skeletons; "150 bodies" as a count; "found in 2001".
+- "Over 40,000 Athenians died in Sicily"; "40,000 soldiers".
+- "The prisoners were held in the Ear of Dionysius" or in any named quarry.
+- "Alcibiades smashed the Herms"; "Alcibiades was innocent".
+- "171 ships" as Xenophon's number (say "all but nine").
+- "The Athenians danced while wrecking their walls"; "Sparta razed Athens".
+- "Pericles died in 430"; Persia fighting in 431; Argos on Sparta's side in 431.
+- The amnesty oath dated 403 as Xenophon's scene; a prize for *Lysistrata*; *Peace* as a winner.
+- Allison's or anyone's comment on present-day powers; names of living politicians.
+- Timandra and the details of Alcibiades' death; Regnault's painting.
+- The Euryalus castle as a 413 fortress; Sphacteria's "15 stades" or Thucydides' channel widths on a plan.
+- Diodorus, Penguin, Landmark, Hackett, Oxford, C. F. Smith's Loeb, Maidment's Andocides (1941) as quoted translations.
+
+### 14. Image list (verified)
+
+| # | Suggested id | Object and caption facts | Source and licence | Opened | Verdict |
+|---|---|---|---|---|---|
+| 1 | c33s1-sweerts-plague | Michael Sweerts, *Plague in an Ancient City*, c.1650–1652, oil on canvas, 118.75 × 170.8 cm, LACMA AC1997.10.1, Gift of The Ahmanson Foundation. LACMA: linked to the Roman plague of 1648–50 and Poussin; not a specific outbreak; sold 1816 as "Plague at Athens" | Commons, PD (PD-Art), 2100 × 1459 px. LACMA page: "photo © Museum Associates/LACMA" | (a) LACMA record + Commons | Usable. Caption: "A 17th-century painter imagines a plague in an ancient city. In 1816 it was sold as 'The Plague at Athens'." Check LACMA image terms |
+| 2 | c33s3-syracuse-dekadrachm | Silver dekadrachm, Syracuse, 400–390 BCE, 3.5 × 4.2 cm, Met 05.44.295, Gift of J. Pierpont Morgan 1905 | Met Open Access (CC0) | (a) Met API | Usable. "Made at Syracuse about 400–390 BCE, a generation after the victory." Do not say it celebrates the victory |
+| 3 | c33s3-herm-head | Marble herm head of a bearded deity, Greek, Attic, ca. 450 BCE, H. 16.4 cm, Met 1992.11.61 | CC0 | (a) Met API | Usable: the kind of head the mutilators attacked |
+| 4 | c33s3-herm-roman | Marble herm, Roman, 1st or 2nd century CE, 50.2 × 32.4 × 30.5 cm, Met 03.12.4 | CC0 | (a) Met API (image not viewed) | Usable if the photo shows the pillar; caption "Roman" |
+| 5 | — | Small marble herm (Hermes by Alkamenes type), Roman, 4.6 cm, Met 19.192.69 | CC0 | (a) | Not recommended (miniature) |
+| 6 | — | Ostrakon of Hyperbolus, 417–415 BCE, Agora Museum | Commons CC BY-SA 2.5 (Marsyas), 422 × 414 px | (b) | Not recommended (too small; Greek state museum) |
+| 7 | c33s2-holkham-thucydides | Photograph in a book of 1878, *The Holkham bust of Thucydides, a study in Greek iconography*, Rijksmuseum RP-F-2001-7-36 | CC0 (Rijksmuseum), 7122 × 4800 px | (b) Commons metadata | Usable with crop: "A Roman bust identified as Thucydides (Holkham Hall), photographed in 1878" |
+| 8 | — | Thucydides bust cast, ROM | Commons "public domain", no author, 998 × 1735 | (b) | Not recommended |
+| 9 | c33s3-so-called-alcibiades | So-called "Alcibiades", Capitoline Museums MC1160: Roman copy of a Late Classical ideal portrait; herm pillar and inscription modern | Commons PD (photo Marie-Lan Nguyen 2006), 1475 × 2460 | (b) | Usable: "A Roman head once labelled Alcibiades: the label is modern; no true portrait survives." Rome municipal museum: permission check |
+| 11 | c33s3-latomia | Latomia dei Cappuccini, Syracuse, from above | Commons CC BY-SA 2.5 (Davide Mauro), 1656 × 1242 | (b) | Usable small: "One of Syracuse's ancient stone quarries. Which one held the Athenians is not known." |
+| 12 | c33s3-ear-of-dionysius | Artificial cave cut into the Temenites hill (Latomia del Paradiso), Syracuse | Commons CC BY-SA 4.0 (Eleroja), 4160 × 3120 | (b) | Usable: "A quarry cave at Syracuse, given its nickname 'Ear of Dionysius' centuries later." Italian site |
+| 13 | c33s3-epipolae-view | Syracuse seen from the Euryalus castle, over Epipolae | Commons CC BY-SA 2.0 (Alexander van Loon), 4928 × 3264 | (b) | Usable: "The castle was built after the siege." |
+| 14 | — | `Sfakteria.jpg`, view of Sphacteria from Pylos | CC BY-SA 3.0, 632 × 257 | (b) | Not recommended (too small): search for a larger open photo |
+| 15 | — | Rouillé, "Lysander", 1553 | PD, 392 × 393 | (b) | Not recommended (invented, tiny) |
+| 16 | — | Pylos shield, Agora B 262 | printed Ch15 | (c) record blocked; Ch15 log | Do not reuse; refer to Chapter 15 |
+| 17 | c33s4-owl-tetradrachm | Silver tetradrachm, Athens (Attica), ca. 440–404 BCE, 24 mm, Met 2021.40.80 | CC0 | (a) Met API (image not viewed) | Usable for *Frogs* coin joke; differs from `c29s2-owl-tetradrachm` and `c14s2-coin-athens-owl` |
+| 18 | — | Nike of Paionios, Olympia Museum | not found/checked | (c) | Caption facts if used: dedicated by "the Dorian Messenians, who received Naupactus"; Pausanias thought it was for a war against Oeniadae, the Messenians said Sphacteria (Paus. 5.26.1, Frazer I). Greek state museum |
+| 19–21 | — | Bronze coin of 406/5; 19th-c. siege plan; Kerameikos grave | — | (c) | None recommended |
+
+Avoid registry images already used: `c15s1-pylos-shield`, `c25s2-foltz`, `c25s2-pericles-vatican`, `c25s2-aspasia-vatican`, `c26s2-*`, `c29s2-owl-tetradrachm`, `c14s2-coin-athens-owl`, `p5tl-athena-owl`, `c13s2-kerameikos-sphinx` (checked with `node tools/img.mjs list`).
+
+### 15. Translations and copyright (Part VI rule)
+
+Crawley (d. 1893; Everyman 1910 reprint), Dakyns (d. 1911; 1890), Brownson (d. **1948**; Loeb 1918), Perrin (d. 1920; Loeb 1916), Rogers (d. 1919; 1913, 1919, Loeb 1924), Kenyon (d. 1952; 1895), Frazer (d. 1941; 1898): all public domain under the Part VI rule. Caption style: "Thucydides X.Y · tr. Richard Crawley (Everyman ed., 1910)". Not to quote: Maidment's Andocides (1941), C. F. Smith's Loeb Thucydides, Warner, Landmark, Hackett, Oxford, Diodorus in Loeb.
+
+### 16. Open questions: status
+
+1 Papagrigorakis/Shapiro: abstracts and records opened (resolved enough for the wording). 2 Grave year: **1994–95** (resolved). 3 Mytilene numeral doubt: unresolved, hedge. 4 Siege positions: reconstructed (no modern study opened). 5 *Peace*/*Lysistrata* line numbers approximate; Perrin IV pages approximate. 6 Decelea distance resolved (120 stades); Sphacteria length 15 stades (do not use). 7 Dates: *Acharnians*, *Peace*, *Frogs* resolved; Cyzicus/Notion/return standard. 8 "Ear of Dionysius" origin unresolved (say "later nickname"); Euryalus date hedged; Paionios link resolved as Pausanias' report; phase names modern; Thera ID 599973. 9 Kenyon resolved (PD since 2023).
