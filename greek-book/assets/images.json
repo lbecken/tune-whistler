@@ -6410,6 +6410,288 @@
       5256
     ]
   },
+  "c33s3-ear-of-dionysius": {
+    "file": "assets/img/c33s3-ear-of-dionysius.jpg",
+    "title": "Quarry cave nicknamed the Ear of Dionysius, Syracuse",
+    "author": "Eleroja",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ear_of_Dionysius_Archeological_park_in_Syracuse_01.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ear_of_Dionysius_Archeological_park_in_Syracuse_01.jpg/3840px-Ear_of_Dionysius_Archeological_park_in_Syracuse_01.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Ear of Dionysius Archeological park in Syracuse 01.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4160,
+      3120
+    ]
+  },
+  "c33s3-herm-head": {
+    "file": "assets/img/c33s3-herm-head.jpg",
+    "title": "Marble herm head of a bearded deity, Greek, Attic, ca. 450 BCE (Met 1992.11.61)",
+    "author": "Greek, Attic, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/256121",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP282121.jpg",
+    "width": 1633,
+    "height": 2000,
+    "note": "",
+    "ref": "256121",
+    "credit": "The Metropolitan Museum of Art, Purchase, Lila Acheson Wallace Gift, 1992 (1992.11.61)"
+  },
+  "c33s3-so-called-alcibiades": {
+    "file": "assets/img/c33s3-so-called-alcibiades.jpg",
+    "title": "So-called Alcibiades, Roman copy, Capitoline Museums MC1160",
+    "author": "Unknown artist Unknown artist",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Bust_Alcibiades_Musei_Capitolini_MC1160.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bust_Alcibiades_Musei_Capitolini_MC1160.jpg",
+    "width": 1475,
+    "height": 2460,
+    "note": "",
+    "ref": "File:Bust Alcibiades Musei Capitolini MC1160.jpg",
+    "credit": "Marie-Lan Nguyen (2006)",
+    "sourceSize": [
+      1475,
+      2460
+    ]
+  },
+  "c33s3-syracuse-dekadrachm": {
+    "file": "assets/img/c33s3-syracuse-dekadrachm.jpg",
+    "title": "Silver dekadrachm, Syracuse, 400–390 BCE (Met 05.44.295)",
+    "author": "Signed by Euainetos",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247140",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-18347-001.jpg",
+    "width": 2301,
+    "height": 2301,
+    "note": "",
+    "ref": "247140",
+    "credit": "The Metropolitan Museum of Art, Gift of J. Pierpont Morgan, 1905 (05.44.295)",
+    "crop": [
+      0.2,
+      0.2,
+      0.6,
+      0.6
+    ]
+  },
+  "c33s4-comic-actor": {
+    "file": "assets/img/c33s4-comic-actor.jpg",
+    "title": "Terracotta statuette of an actor, Greek, Attic, Late Classical, late 5th–early 4th century BCE, H. 10.8 cm (Metropolitan Museum of Art 13.225.28)",
+    "author": "Greek, Attic, Late Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248778",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP116976.jpg",
+    "width": 1950,
+    "height": 2600,
+    "note": "",
+    "ref": "248778",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1913 (13.225.28)"
+  },
+  "c33s4-owl-tetradrachm": {
+    "file": "assets/img/c33s4-owl-tetradrachm.jpg",
+    "title": "Silver tetradrachm, Greek, Attica, ca. 440–404 BCE, 24 mm (Metropolitan Museum of Art 2021.40.80), obverse: head of Athena",
+    "author": "Greek, Attica",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/330160",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/KN366.JPG",
+    "width": 1519,
+    "height": 1374,
+    "note": "",
+    "ref": "330160",
+    "credit": "The Metropolitan Museum of Art, Bequest of Nanette B. Kelekian, 2020 (2021.40.80)"
+  },
+  "c33s4-owl-tetradrachm-rev": {
+    "file": "assets/img/c33s4-owl-tetradrachm-rev.jpg",
+    "title": "Silver tetradrachm, Greek, Attica, ca. 440–404 BCE, 24 mm (Metropolitan Museum of Art 2021.40.80), reverse: owl",
+    "author": "Greek, Attica",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/330160",
+    "origin": "url",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/KN366REV.JPG",
+    "width": 1365,
+    "height": 1476,
+    "note": "",
+    "ref": "https://images.metmuseum.org/CRDImages/gr/original/KN366REV.JPG"
+  },
+  "c34s1-gem-socrates": {
+    "file": "assets/img/c34s1-gem-socrates.jpg",
+    "title": "Carnelian engraved gem with a portrait of Sokrates, Roman, ca. 1st century BCE–1st century CE (Met 81.6.81)",
+    "author": "Roman, Late Republican or Early Imperial",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/244952",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP146931.jpg",
+    "width": 1434,
+    "height": 1443,
+    "note": "",
+    "ref": "244952",
+    "credit": "The Metropolitan Museum of Art, Gift of John Taylor Johnston, 1881 (81.6.81)",
+    "crop": [
+      0.3,
+      0.29,
+      0.4,
+      0.38
+    ]
+  },
+  "c34s1-socrates-vatican314": {
+    "file": "assets/img/c34s1-socrates-vatican314.jpg",
+    "title": "Bust of Socrates, Roman marble copy of a Greek portrait, Museo Pio-Clementino, Vatican (Inv. 314)",
+    "author": "Unknown artist Unknown artist",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Socrates_Pio-Clementino_Inv314.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Socrates_Pio-Clementino_Inv314.jpg",
+    "width": 1300,
+    "height": 1740,
+    "note": "",
+    "ref": "File:Socrates Pio-Clementino Inv314.jpg",
+    "credit": "Jastrow (2006)",
+    "sourceSize": [
+      1300,
+      1740
+    ]
+  },
+  "c34s2-david-death-of-socrates": {
+    "file": "assets/img/c34s2-david-death-of-socrates.jpg",
+    "title": "Jacques-Louis David, The Death of Socrates, 1787, oil on canvas. The Met 31.45",
+    "author": "Jacques Louis David",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/436105",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP-13139-001.jpg",
+    "width": 2600,
+    "height": 1709,
+    "note": "",
+    "ref": "436105",
+    "credit": "The Metropolitan Museum of Art, Catharine Lorillard Wolfe Collection, Wolfe Fund, 1931 (31.45)",
+    "assessment": "highlight",
+    "crop": [
+      0.011,
+      0.016,
+      0.978,
+      0.966
+    ]
+  },
+  "c34s2-philopappos": {
+    "file": "assets/img/c34s2-philopappos.jpg",
+    "title": "Rock-cut chambers called the 'Prison of Socrates', Philopappos Hill, Athens",
+    "author": "Pentaskosiomedimnoi",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Prisi%C3%B3n_de_S%C3%B3crates.JPG",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Prisi%C3%B3n_de_S%C3%B3crates.JPG",
+    "width": 2469,
+    "height": 1925,
+    "note": "",
+    "ref": "File:Prisión de Sócrates.JPG",
+    "credit": "Own work",
+    "sourceSize": [
+      2469,
+      1925
+    ]
+  },
+  "c34s2-poros-building": {
+    "file": "assets/img/c34s2-poros-building.jpg",
+    "title": "The Poros Building, Athenian Agora: a possible state prison",
+    "author": "Dcroberts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Athenian_State_Prison.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Athenian_State_Prison.jpg",
+    "width": 1107,
+    "height": 830,
+    "note": "",
+    "ref": "File:Athenian State Prison.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      1107,
+      830
+    ]
+  },
+  "c34s3-plato-capitoline": {
+    "file": "assets/img/c34s3-plato-capitoline.jpg",
+    "title": "Head of Plato, Roman copy of a Greek portrait, Capitoline Museums, Rome",
+    "author": "Marie-Lan Nguyen",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Plato_Silanion_Musei_Capitolini_MC1377.jpg/1920px-Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+    "width": 1733,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Plato Silanion Musei Capitolini MC1377.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2400,
+      3600
+    ]
+  },
+  "c34s4-aristotle-altemps": {
+    "file": "assets/img/c34s4-aristotle-altemps.jpg",
+    "title": "Bust of Aristotle, Roman copy of a Greek portrait; the alabaster mantle is modern. Palazzo Altemps, Rome",
+    "author": "After Lysippos",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Aristotle_Altemps_Inv8575.jpg",
+    "width": 1700,
+    "height": 2275,
+    "note": "",
+    "ref": "File:Aristotle Altemps Inv8575.jpg",
+    "credit": "Jastrow (2006)",
+    "sourceSize": [
+      1700,
+      2275
+    ]
+  },
+  "c34s4-raphael-plato-aristotle": {
+    "file": "assets/img/c34s4-raphael-plato-aristotle.jpg",
+    "title": "Plato and Aristotle, centre of Raphael's School of Athens, fresco, about 1510, Stanza della Segnatura, Vatican",
+    "author": "Raphael",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "width": 764,
+    "height": 800,
+    "note": "",
+    "ref": "File:\"The School of Athens\" by Raffaello Sanzio da Urbino.jpg",
+    "credit": "Stitched together from vatican.va",
+    "assessment": "FP",
+    "crop": [
+      0.415,
+      0.355,
+      0.2,
+      0.27
+    ],
+    "sourceSize": [
+      3820,
+      2964
+    ]
+  },
   "c35s1-persian-relief": {
     "file": "assets/img/c35s1-persian-relief.jpg",
     "title": "Relief: figure in a procession, ca. 405–359 BCE",
@@ -7016,11 +7298,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/253611",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT259950.jpg",
-    "width": 1395,
-    "height": 1861,
+    "width": 1304,
+    "height": 1787,
     "note": "",
     "ref": "253611",
-    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1940 (40.11.23)"
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1940 (40.11.23)",
+    "crop": [
+      0,
+      0.02,
+      0.935,
+      0.96
+    ]
   },
   "parthenon-west": {
     "file": "assets/img/parthenon-west.jpg",
