@@ -1,0 +1,1 @@
+cd /home/user/tune-whistler/greek-book && node tools/build.mjs --only p6-c33-s3 --no-pdf --png 2>&1 | tail -1 && grep -q p6c33s3 dist/book.html && cp dist/book.html dist/_w33s3.html && node tools/lint.mjs --only p6-c33-s3 ; python3 tools/scopecheck.py | tail -1
