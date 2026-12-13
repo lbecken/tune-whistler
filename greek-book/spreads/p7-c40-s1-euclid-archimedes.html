@@ -1,0 +1,388 @@
+<section class="spread p7c40s1" data-part="7" data-chapter="40" data-title="The Great Age of Science" data-from="-300" data-to="-212" data-dates="Euclid to Archimedes, about 300–212 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 40, spread 1 (p7-c40-s1): Euclid I.1 diagram, Archimedes diagram panel, palimpsest */
+    .p7c40s1 .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p7c40s1 .xref::before { content: "\2192\2009"; }
+    .p7c40s1 .chapter-head h1 { font-size: 50pt; line-height: 46pt; }
+    .p7c40s1 .chapter-head .dates { font-size: 13pt; }
+    .p7c40s1 .standfirst { font-size: 13pt; line-height: 17.4pt; }
+
+    .p7c40s1 .p7c40s1-col { display: flex; flex-direction: column; gap: 3.2mm; min-height: 0; }
+    .p7c40s1 .p7c40s1-body { font-size: 9pt; line-height: 12.5pt; }
+    .p7c40s1 .p7c40s1-body h3 { margin-top: 1.4mm; }
+    .p7c40s1 .p7c40s1-body h3:first-child { margin-top: 0; }
+    .p7c40s1 .p7c40s1-body p + p { text-indent: 0; margin-top: 1.2mm; }
+    .p7c40s1 .p7c40s1-sec { font: 600 16pt/1.05 var(--f-display); color: var(--ink); margin: 0; border-top: .6mm solid var(--accent); padding-top: 2mm; }
+
+    .p7c40s1 .p7c40s1-fig { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; }
+    .p7c40s1 .p7c40s1-fig img { width: 100%; display: block; object-fit: cover; }
+    .p7c40s1 .p7c40s1-fig figcaption { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); }
+    .p7c40s1 .p7c40s1-fig figcaption b { color: var(--ink); }
+    .p7c40s1 .p7c40s1-pap img { height: 50mm; object-position: 50% 45%; }
+    .p7c40s1 .p7c40s1-west img { height: 104mm; object-position: 86% 50%; }
+
+    /* Euclid I.1 */
+    .p7c40s1 svg.p7c40s1-euc { display: block; width: 93mm; height: auto; margin-top: auto; flex-shrink: 0; }
+    .p7c40s1 svg.p7c40s1-euc text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eh { font-size: 2.6px; font-weight: 700; letter-spacing: .14em; fill: #0F6B6B; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-esrc { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.6px; font-style: italic; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eq { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.75px; font-style: italic; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-el { font-size: 2.6px; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eb { font-size: 2.6px; font-weight: 700; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-pt { font-family: 'Source Serif 4', Georgia, serif; font-size: 3.2px; font-style: italic; font-weight: 600; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eb2 { font-weight: 700; fill: #0F6B6B; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-stepn { font-size: 2.6px; font-weight: 700; fill: #0F6B6B; }
+
+    /* Archimedes panel */
+    .p7c40s1 svg.p7c40s1-arch { display: block; width: 190mm; height: auto; }
+    .p7c40s1 svg.p7c40s1-arch text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-dt { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 7.4px; font-weight: 600; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-tag { font-size: 2.55px; font-weight: 700; letter-spacing: .16em; fill: #F5EFE2; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-cap { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.8px; font-style: italic; fill: #3A322C; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-badge { font-size: 2.8px; font-weight: 700; fill: #F5EFE2; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-h { font-size: 2.9px; font-weight: 700; letter-spacing: .14em; fill: #0F6B6B; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-src { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.55px; font-style: italic; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-what { font-size: 2.95px; font-weight: 700; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-lb { font-size: 2.65px; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-lbb { font-size: 2.6px; font-weight: 700; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-lab { font-size: 2.55px; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-sm { font-size: 2.55px; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-wt { font-size: 2.6px; font-weight: 700; fill: #F5EFE2; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-rec { font-size: 2.5px; font-weight: 700; letter-spacing: .08em; fill: #B9502B; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-fr { font-family: 'Source Serif 4', Georgia, serif; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-fr2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 4.2px; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-gk { font-family: 'Gentium Book Plus', 'Source Serif 4', serif; }
+
+    /* palimpsest */
+    .p7c40s1 .p7c40s1-pal { background: #EFE7D6; border-top: .6mm solid var(--accent); padding: 2.6mm 3.4mm 3mm; display: grid; grid-template-columns: 44mm 1fr; grid-template-rows: auto auto 1fr; column-gap: 3.6mm; min-height: 0; }
+    .p7c40s1 .p7c40s1-pal .p7c40s1-lbl { grid-column: 1 / -1; font: 700 7pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.6mm; }
+    .p7c40s1 .p7c40s1-pal figure { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; min-height: 0; }
+    .p7c40s1 .p7c40s1-pal figure img { width: 44mm; flex: 1; min-height: 0; object-fit: cover; object-position: 50% 20%; display: block; }
+    .p7c40s1 .p7c40s1-pal figcaption { font: 400 7.2pt/9.2pt var(--f-sans); color: var(--ink-soft); }
+    .p7c40s1 .p7c40s1-pal figcaption b { color: var(--ink); }
+    .p7c40s1 .p7c40s1-pal h2 { grid-column: 1 / -1; font: 600 17pt/1.05 var(--f-display); color: var(--ink); margin: 0 0 2mm; }
+    .p7c40s1 .p7c40s1-pal .text { font-size: 8.7pt; line-height: 11.9pt; }
+    .p7c40s1 .p7c40s1-pal .text p + p { text-indent: 0; margin-top: 1.2mm; }
+
+    .p7c40s1 .box.myth { gap: 2.4mm; }
+    .p7c40s1 .box.myth .claim { font-size: 11pt; line-height: 13.6pt; }
+    .p7c40s1 .box.myth .truth { font-size: 8.4pt; line-height: 11.4pt; }
+    .p7c40s1 .p7c40s1-next { font: 600 8.4pt/11pt var(--f-sans); color: var(--accent); margin: 0; text-align: right; }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r3e; align-self: start">
+    <div class="kicker">Chapter 40</div>
+    <h1>The Great Age of Science</h1>
+    <div class="dates">Euclid and Archimedes</div>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r3e; align-self: end">Euclid worked in Alexandria, where the Ptolemies housed scholars in their Museum <span class="xref" data-chapter="39">Chapter 39</span>. Archimedes wrote to Alexandria from Syracuse. <b>One gathered geometry into a book; the other used it to weigh, measure and build.</b></p>
+
+  <div class="p7c40s1-col" style="grid-column: c1 / c6e; grid-row: r4 / r12e">
+    <figure class="p7c40s1-fig p7c40s1-pap">
+      <img data-img="c40s1-euclid-papyrus" alt="A torn brown papyrus scrap with lines of Greek capitals and, at lower right, a small square diagram divided into rectangles">
+      <figcaption><b>One of the oldest pieces of the <i>Elements</i>:</b> Book II, Proposition 5, on papyrus from Oxyrhynchus, Egypt. The museum dates it 3rd–4th century CE; others, about 100 CE. Penn Museum.</figcaption>
+    </figure>
+    <div class="text p7c40s1-body">
+      <h3>Euclid the unknown</h3>
+      <p>Euclid worked in Alexandria about 300 BCE, under Ptolemy I; his birthplace, birth and death are not known. Our source, Proclus, wrote some 750 years later and, as T. L. Heath noted in 1908, “proceeds by inference”.</p>
+      <p>Proclus says Euclid “put together the Elements, collecting many of Eudoxus’ theorems, perfecting many of Theaetetus’” (tr. Heath, 1908): 13 books, 465 propositions in the standard edition.</p>
+      <p>In a story told later, Euclid tells Ptolemy I there is no royal road to geometry. Stobaeus tells it of Menaechmus and Alexander; he and Proclus wrote in the 5th century CE.</p>
+    </div>
+<svg class="p7c40s1-euc" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 60" role="img" aria-labelledby="p7c40s1-eu-t p7c40s1-eu-d">
+<title id="p7c40s1-eu-t">Euclid, Elements Book I, Proposition 1</title>
+<desc id="p7c40s1-eu-d">A straight line AB. A circle centered on A passes through B; a circle centered on B passes through A. Where they cross, at C, lines to A and B make a triangle whose three sides are all equal to AB, because each is a radius of one of the circles.</desc>
+<circle cx="14.6" cy="26.4" r="13.4" fill="#CFE3E0" fill-opacity=".45" stroke="#0F6B6B" stroke-width=".35"/>
+<circle cx="28" cy="26.4" r="13.4" fill="#CFE3E0" fill-opacity=".45" stroke="#0F6B6B" stroke-width=".35"/>
+<polygon points="14.6,26.4 28,26.4 21.3,14.8" fill="#B9502B" fill-opacity=".12" stroke="none"/>
+<line x1="14.6" y1="26.4" x2="21.3" y2="14.8" stroke="#B9502B" stroke-width=".55"/>
+<line x1="28" y1="26.4" x2="21.3" y2="14.8" stroke="#B9502B" stroke-width=".55"/>
+<line x1="14.6" y1="26.4" x2="28" y2="26.4" stroke="#1E1A17" stroke-width=".8"/>
+<circle cx="14.6" cy="26.4" r=".75" fill="#1E1A17"/>
+<text class="p7c40s1-pt" x="13.2" y="29.8" text-anchor="end">A</text>
+<circle cx="28" cy="26.4" r=".75" fill="#1E1A17"/>
+<text class="p7c40s1-pt" x="29.4" y="29.8" text-anchor="start">B</text>
+<circle cx="21.3" cy="14.8" r=".75" fill="#1E1A17"/>
+<text class="p7c40s1-pt" x="21.3" y="12.9" text-anchor="middle">C</text>
+<text class="p7c40s1-stepn" x="3.49" y="17.69" text-anchor="middle">1</text>
+<text class="p7c40s1-stepn" x="39.11" y="17.69" text-anchor="middle">2</text>
+<text class="p7c40s1-eh" x="0" y="3.4">EUCLID’S FIRST PROOF</text>
+<text class="p7c40s1-esrc" x="0" y="7.4">Elements, Book I, Proposition 1</text>
+<text class="p7c40s1-eq" x="45.4" y="12.6">“On a given finite straight</text>
+<text class="p7c40s1-eq" x="45.4" y="15.85">line to construct an</text>
+<text class="p7c40s1-eq" x="45.4" y="19.1">equilateral triangle”</text>
+<text class="p7c40s1-eq" x="45.4" y="22.35">(tr. Heath, 1908)</text>
+<text class="p7c40s1-el" x="45.4" y="27"><tspan class="p7c40s1-stepn">1</tspan>  A circle around A, through B.</text>
+<text class="p7c40s1-el" x="45.4" y="30.25"><tspan class="p7c40s1-stepn">2</tspan>  A circle around B, through A.</text>
+<text class="p7c40s1-el" x="45.4" y="33.5"><tspan class="p7c40s1-stepn">3</tspan>  Join A and B to C, where they cross.</text>
+<text class="p7c40s1-eb" x="45.4" y="37.4">AC and BC are radii, equal to AB:</text>
+<text class="p7c40s1-eb" x="45.4" y="40.65">all three sides are equal.</text>
+<line x1="0" y1="44.4" x2="93" y2="44.4" stroke="#CDBFAE" stroke-width=".25"/>
+<text class="p7c40s1-el" x="0" y="48.4"><tspan class="p7c40s1-eb2">Starting rules.</tspan> Every proof rests on a few postulates, such as Postulate 1:</text>
+<text class="p7c40s1-el" x="0" y="51.65">“To draw a straight line from any point to any point” (tr. Heath, 1908).</text>
+<text class="p7c40s1-el" x="0" y="54.9"><tspan class="p7c40s1-eb2">Book IX, Proposition 20:</tspan> “Prime numbers are more than any assigned multitude of prime</text>
+<text class="p7c40s1-el" x="0" y="58.15">numbers” (tr. Heath, 1908). In modern words, there is no largest prime.</text>
+</svg>
+  </div>
+
+  <div class="p7c40s1-col" style="grid-column: c7 / c12e; grid-row: r4 / r12e">
+    <figure class="p7c40s1-fig p7c40s1-west">
+      <img data-img="c40s1-west-cicero-tomb" alt="Painting: a man in a white toga points at an overgrown tomb while workmen clear the bushes and a crowd looks on">
+      <figcaption><b>Cicero finds the tomb.</b> In 75 BCE, 137 years after the siege, Cicero found it overgrown and knew it by “the figure of a sphere and a cylinder upon it” (tr. Yonge, 1877). Benjamin West’s painting; Yale University Art Gallery.</figcaption>
+    </figure>
+    <div class="text p7c40s1-body">
+      <h3>Archimedes of Syracuse</h3>
+      <p>Archimedes died in Syracuse, his home city, when Rome took it in 212 BCE. Tzetzes, about 1,350 years later, says he was 75, so he was born about 287.</p>
+      <p>His machines defended the city. Polybius, about 60–70 years later, describes “an iron hand swung on a chain” that lifted ships (tr. Shuckburgh, 1889). For Rome’s side, see <span class="xref" data-chapter="42">Chapter 42</span>.</p>
+      <h3>Death in the dust</h3>
+      <p>Livy, about 190 years later, says “it is recorded” that a soldier “who did not know who he was” killed Archimedes, “intent on some figures which he had described in the dust” (tr. Spillan &amp; Edmonds, 1849). The last words came later: “Stand away, fellow, from my diagram” is from Tzetzes (tr. Heath, 1897). “Do not disturb my circles” is in no ancient text.</p>
+    </div>
+  </div>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <figure style="grid-column: c13 / c24e; grid-row: r1 / r8e; margin: 0">
+<svg class="p7c40s1-arch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 165" role="img" aria-labelledby="p7c40s1-ar-t p7c40s1-ar-d">
+<title id="p7c40s1-ar-t">Archimedes at work: the lever, floating bodies, trapping pi, the sphere and cylinder</title>
+<desc id="p7c40s1-ar-d">Four panels drawn to true proportion. 1, the lever: a 2 kilogram block 1 meter from the pivot balances a 1 kilogram block 2 meters away (example weights). 2, floating bodies: a crown and an equal weight of pure gold balance in air; lowered into water, the bulkier crown rises (a reconstruction of one way he might have tested the crown). 3, trapping pi: regular polygons of 6, 12 and 24 sides drawn inside and outside a circle, doubling up to 96 sides, give a ratio between 3 and 10/71 and 3 and 1/7; a number line places pi between them. 4, sphere and cylinder: a sphere just fits inside a cylinder whose height equals its width; bars compare volume and surface, 2 for the sphere to 3 for the cylinder.</desc>
+<text class="p7c40s1-dt" x="0" y="6.6">Archimedes at work</text>
+<rect x="128" y="1.6" width="62" height="5" fill="#0F6B6B" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-tag" x="159" y="4.95" text-anchor="middle">DIAGRAM · DRAWN FOR THIS BOOK</text>
+<text class="p7c40s1-cap" x="0" y="12">How he worked, from his Method: “certain things first became clear to me by a mechanical method, although they had to be</text>
+<text class="p7c40s1-cap" x="0" y="15.4">demonstrated by geometry afterwards” (tr. Heath, 1912). Four results from his own books, drawn to true proportion.</text>
+<line x1="0" y1="17.6" x2="190" y2="17.6" stroke="#1E1A17" stroke-width="0.3"/>
+<line x1="95" y1="21" x2="95" y2="164" stroke="#CDBFAE" stroke-width="0.25"/>
+<line x1="0" y1="92.4" x2="190" y2="92.4" stroke="#CDBFAE" stroke-width="0.25"/>
+<circle cx="2.3" cy="23.1" r="2.3" fill="#0F6B6B"/>
+<text class="p7c40s1-badge" x="2.3" y="24.12" text-anchor="middle">1</text>
+<text class="p7c40s1-h" x="6.4" y="24.15">THE LEVER</text>
+<text class="p7c40s1-src" x="6.4" y="28">On the Equilibrium of Planes I.6–7 · his own text</text>
+<polygon points="31,50.7 26.8,57.8 35.2,57.8" fill="#9A8F85" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="2" y1="57.8" x2="90" y2="57.8" stroke="#5A5048" stroke-width="0.35"/>
+<line x1="3" y1="57.8" x2="1.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="5.2" y1="57.8" x2="3.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="7.4" y1="57.8" x2="6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="9.6" y1="57.8" x2="8.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="11.8" y1="57.8" x2="10.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="14" y1="57.8" x2="12.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="16.2" y1="57.8" x2="14.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="18.4" y1="57.8" x2="17" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="20.6" y1="57.8" x2="19.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="22.8" y1="57.8" x2="21.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="25" y1="57.8" x2="23.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="27.2" y1="57.8" x2="25.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="29.4" y1="57.8" x2="28" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="31.6" y1="57.8" x2="30.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="33.8" y1="57.8" x2="32.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="36" y1="57.8" x2="34.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="38.2" y1="57.8" x2="36.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="40.4" y1="57.8" x2="39" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="42.6" y1="57.8" x2="41.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="44.8" y1="57.8" x2="43.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="47" y1="57.8" x2="45.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="49.2" y1="57.8" x2="47.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="51.4" y1="57.8" x2="50" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="53.6" y1="57.8" x2="52.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="55.8" y1="57.8" x2="54.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="58" y1="57.8" x2="56.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="60.2" y1="57.8" x2="58.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="62.4" y1="57.8" x2="61" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="64.6" y1="57.8" x2="63.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="66.8" y1="57.8" x2="65.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="69" y1="57.8" x2="67.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="71.2" y1="57.8" x2="69.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="73.4" y1="57.8" x2="72" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="75.6" y1="57.8" x2="74.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="77.8" y1="57.8" x2="76.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="80" y1="57.8" x2="78.6" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="82.2" y1="57.8" x2="80.8" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="84.4" y1="57.8" x2="83" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="86.6" y1="57.8" x2="85.2" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<line x1="88.8" y1="57.8" x2="87.4" y2="59.2" stroke="#CDBFAE" stroke-width="0.22"/>
+<rect x="-1.2" y="49.4" width="90.4" height="1.3" fill="#7A5A3A" stroke="none" stroke-width="0"/>
+<rect x="0.2" y="38.6" width="9.6" height="10.8" fill="#0F6B6B" stroke="none" stroke-width="0"/>
+<rect x="78.2" y="44" width="9.6" height="5.4" fill="#0F6B6B" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-wt" x="5" y="44.95" text-anchor="middle">2 kg</text>
+<text class="p7c40s1-wt" x="83" y="47.65" text-anchor="middle">1 kg</text>
+<line x1="5" y1="35.2" x2="31" y2="35.2" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="5" y1="34" x2="5" y2="36.4" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="31" y1="34" x2="31" y2="36.4" stroke="#5A5048" stroke-width="0.25"/>
+<rect x="14.4" y="33.1" width="7.2" height="3.2" fill="#F5EFE2" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-lbb" x="18" y="36.1" text-anchor="middle">1 m</text>
+<line x1="31" y1="35.2" x2="83" y2="35.2" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="31" y1="34" x2="31" y2="36.4" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="83" y1="34" x2="83" y2="36.4" stroke="#5A5048" stroke-width="0.25"/>
+<rect x="53.4" y="33.1" width="7.2" height="3.2" fill="#F5EFE2" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-lbb" x="57" y="36.1" text-anchor="middle">2 m</text>
+<line x1="31" y1="36.4" x2="31" y2="49.4" stroke="#5A5048" stroke-width="0.18" stroke-dasharray=".6 .5"/>
+<line x1="5" y1="36.4" x2="5" y2="38.6" stroke="#5A5048" stroke-width="0.18" stroke-dasharray=".6 .5"/>
+<line x1="83" y1="36.4" x2="83" y2="44" stroke="#5A5048" stroke-width="0.18" stroke-dasharray=".6 .5"/>
+<text class="p7c40s1-what" x="0" y="65.4">Twice the weight balances at half the distance.</text>
+<text class="p7c40s1-lb" x="0" y="69">Weight × distance is the same on both sides: 2 × 1 = 1 × 2. In his words,</text>
+<text class="p7c40s1-lb" x="0" y="72.2">“Two magnitudes … balance at distances reciprocally proportional to the</text>
+<text class="p7c40s1-lb" x="0" y="75.4">magnitudes” (tr. Heath, 1897).</text>
+<text class="p7c40s1-sm" x="0" y="80.4">“Give me a place to stand on, and I can move the earth” (tr. Heath, 1897) is not</text>
+<text class="p7c40s1-sm" x="0" y="83.6">in his books: Pappus reports it, about 530 years after his death.</text>
+<circle cx="101.3" cy="23.1" r="2.3" fill="#0F6B6B"/>
+<text class="p7c40s1-badge" x="101.3" y="24.12" text-anchor="middle">2</text>
+<text class="p7c40s1-h" x="105.4" y="24.15">FLOATING BODIES</text>
+<text class="p7c40s1-src" x="105.4" y="28">On Floating Bodies I.7 · his own text</text>
+<line x1="120" y1="36.8" x2="120" y2="53.6" stroke="#5A5048" stroke-width="0.55"/>
+<line x1="115" y1="53.6" x2="125" y2="53.6" stroke="#5A5048" stroke-width="0.55"/>
+<line x1="108" y1="36.8" x2="132" y2="36.8" stroke="#7A5A3A" stroke-width="0.9"/>
+<circle cx="120" cy="36.8" r=".7" fill="#1E1A17"/>
+<line x1="108" y1="36.8" x2="104.6" y2="46" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="108" y1="36.8" x2="111.4" y2="46" stroke="#5A5048" stroke-width="0.18"/>
+<path d="M104,46 Q108,47.6 112,46 Z" fill="#5A5048"/>
+<polygon points="104.8,46.15 111.2,46.15 111.2,43.97 109.76,44.96 109.02,42.18 108,44.64 106.98,42.18 106.24,44.96 104.8,43.97" fill="#C9B27A" stroke="#8C7340" stroke-width="0.25"/>
+<line x1="132" y1="36.8" x2="128.6" y2="46" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="132" y1="36.8" x2="135.4" y2="46" stroke="#5A5048" stroke-width="0.18"/>
+<path d="M128,46 Q132,47.6 136,46 Z" fill="#5A5048"/>
+<rect x="129.8" y="43.42" width="4.4" height="2.73" fill="#B8892B" stroke="#8A6630" stroke-width="0.25"/>
+<text class="p7c40s1-lab" x="108" y="49.8" text-anchor="middle">crown</text>
+<text class="p7c40s1-lab" x="132" y="49.8" text-anchor="middle">pure gold</text>
+<text class="p7c40s1-lbb" x="120" y="57.8" text-anchor="middle">In air: they balance</text>
+<rect x="146.5" y="42.4" width="39" height="11.2" fill="#D3E2E6" stroke="#7FA6B3" stroke-width="0.3"/>
+<line x1="146.5" y1="42.4" x2="185.5" y2="42.4" stroke="#7FA6B3" stroke-width="0.45"/>
+<line x1="166" y1="36.8" x2="166" y2="53.6" stroke="#5A5048" stroke-width="0.55"/>
+<line x1="161" y1="53.6" x2="171" y2="53.6" stroke="#5A5048" stroke-width="0.55"/>
+<line x1="154.09" y1="38.26" x2="177.91" y2="35.34" stroke="#7A5A3A" stroke-width="0.9"/>
+<circle cx="166" cy="36.8" r=".7" fill="#1E1A17"/>
+<line x1="154.09" y1="38.26" x2="150.69" y2="47.46" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="154.09" y1="38.26" x2="157.49" y2="47.46" stroke="#5A5048" stroke-width="0.18"/>
+<path d="M150.09,47.46 Q154.09,49.06 158.09,47.46 Z" fill="#5A5048"/>
+<polygon points="150.89,47.61 157.29,47.61 157.29,45.43 155.85,46.42 155.11,43.64 154.09,46.1 153.07,43.64 152.33,46.42 150.89,45.43" fill="#C9B27A" stroke="#8C7340" stroke-width="0.25"/>
+<line x1="177.91" y1="35.34" x2="174.51" y2="44.54" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="177.91" y1="35.34" x2="181.31" y2="44.54" stroke="#5A5048" stroke-width="0.18"/>
+<path d="M173.91,44.54 Q177.91,46.14 181.91,44.54 Z" fill="#5A5048"/>
+<rect x="175.71" y="41.96" width="4.4" height="2.73" fill="#B8892B" stroke="#8A6630" stroke-width="0.25"/>
+<text class="p7c40s1-lbb" x="166" y="57.8" text-anchor="middle">In water: the crown rises</text>
+<text class="p7c40s1-rec" x="105.4" y="32">RECONSTRUCTION: ONE WAY HE MIGHT HAVE DONE IT</text>
+<text class="p7c40s1-what" x="99" y="65.4">In water, things seem lighter by the water they push aside.</text>
+<text class="p7c40s1-lb" x="99" y="69">A solid is “lighter than its true weight by the weight of the fluid displaced”</text>
+<text class="p7c40s1-lb" x="99" y="72.2">(tr. Heath, 1897). A crown with silver in it is bulkier than the same weight</text>
+<text class="p7c40s1-lb" x="99" y="75.4">of gold, pushes aside more water, and so rises.</text>
+<text class="p7c40s1-sm" x="99" y="80.2">The bath story is told only by Vitruvius, about 190 years later: Archimedes “rushed</text>
+<text class="p7c40s1-sm" x="99" y="83.4">home naked” shouting “<tspan class="p7c40s1-gk">Εὕρηκα, εὕρηκα</tspan>” (tr. Morgan, 1914), then compared the water spilled</text>
+<text class="p7c40s1-sm" x="99" y="86.6">by the crown and by equal weights of gold and silver. A modern calculation shows the</text>
+<text class="p7c40s1-sm" x="99" y="89.8">overflow would differ by less than half a millimeter.</text>
+<circle cx="2.3" cy="97.3" r="2.3" fill="#0F6B6B"/>
+<text class="p7c40s1-badge" x="2.3" y="98.32" text-anchor="middle">3</text>
+<text class="p7c40s1-h" x="6.4" y="98.35">TRAPPING PI</text>
+<text class="p7c40s1-src" x="6.4" y="102.2">Measurement of a Circle, Prop. 3 · his own text</text>
+<polygon points="19.44,107.4 25.67,118.2 19.44,129 6.96,129 0.73,118.2 6.96,107.4" fill="none" stroke="#B9502B" stroke-width="0.32"/>
+<circle cx="13.2" cy="118.2" r="10.8" fill="#CFE3E0" stroke="#1E1A17" stroke-width=".3"/>
+<polygon points="13.2,107.4 22.55,112.8 22.55,123.6 13.2,129 3.85,123.6 3.85,112.8" fill="none" stroke="#0F6B6B" stroke-width="0.32"/>
+<text class="p7c40s1-lbb" x="13.2" y="134.6" text-anchor="middle">6 sides</text>
+<polygon points="43.29,107.4 48.31,110.29 51.2,115.31 51.2,121.09 48.31,126.11 43.29,129 37.51,129 32.49,126.11 29.6,121.09 29.6,115.31 32.49,110.29 37.51,107.4" fill="none" stroke="#B9502B" stroke-width="0.32"/>
+<circle cx="40.4" cy="118.2" r="10.8" fill="#CFE3E0" stroke="#1E1A17" stroke-width=".3"/>
+<polygon points="40.4,107.4 45.8,108.85 49.75,112.8 51.2,118.2 49.75,123.6 45.8,127.55 40.4,129 35,127.55 31.05,123.6 29.6,118.2 31.05,112.8 35,108.85" fill="none" stroke="#0F6B6B" stroke-width="0.32"/>
+<text class="p7c40s1-lbb" x="40.4" y="134.6" text-anchor="middle">12 sides</text>
+<polygon points="69.02,107.4 71.77,108.14 74.23,109.56 76.24,111.57 77.66,114.03 78.4,116.78 78.4,119.62 77.66,122.37 76.24,124.83 74.23,126.84 71.77,128.26 69.02,129 66.18,129 63.43,128.26 60.97,126.84 58.96,124.83 57.54,122.37 56.8,119.62 56.8,116.78 57.54,114.03 58.96,111.57 60.97,109.56 63.43,108.14 66.18,107.4" fill="none" stroke="#B9502B" stroke-width="0.32"/>
+<circle cx="67.6" cy="118.2" r="10.8" fill="#CFE3E0" stroke="#1E1A17" stroke-width=".3"/>
+<polygon points="67.6,107.4 70.4,107.77 73,108.85 75.24,110.56 76.95,112.8 78.03,115.4 78.4,118.2 78.03,121 76.95,123.6 75.24,125.84 73,127.55 70.4,128.63 67.6,129 64.8,128.63 62.2,127.55 59.96,125.84 58.25,123.6 57.17,121 56.8,118.2 57.17,115.4 58.25,112.8 59.96,110.56 62.2,108.85 64.8,107.77" fill="none" stroke="#0F6B6B" stroke-width="0.32"/>
+<text class="p7c40s1-lbb" x="67.6" y="134.6" text-anchor="middle">24 sides</text>
+<text class="p7c40s1-lb" x="82" y="118.4" text-anchor="start">→ 48</text>
+<text class="p7c40s1-lb" x="82" y="121.8" text-anchor="start">→ 96</text>
+<line x1="79" y1="96.6" x2="82.6" y2="96.6" stroke="#B9502B" stroke-width="0.5"/>
+<text class="p7c40s1-sm" x="83.6" y="97.5">outside</text>
+<line x1="79" y1="100" x2="82.6" y2="100" stroke="#0F6B6B" stroke-width="0.5"/>
+<text class="p7c40s1-sm" x="83.6" y="100.9">inside</text>
+<text class="p7c40s1-what" x="0" y="139.6">Polygons just inside and outside a circle trap its length.</text>
+<text class="p7c40s1-lb" x="0" y="143.2">Doubling the sides up to 96 squeezed circumference ÷ diameter (our π):</text>
+<text class="p7c40s1-fr" style="font-size:4.4px" x="1" y="149.4">3</text>
+<text class="p7c40s1-fr" style="font-size:2.73px" x="5.59" y="147.55" text-anchor="middle">10</text>
+<line x1="3.79" y1="148.08" x2="7.39" y2="148.08" stroke="#1E1A17" stroke-width="0.22"/>
+<text class="p7c40s1-fr" style="font-size:2.73px" x="5.59" y="150.54" text-anchor="middle">71</text>
+<text class="p7c40s1-fr2" x="9.59" y="149.4" text-anchor="middle"><</text>
+<text class="p7c40s1-fr" style="font-size:4.6px;font-style:italic" x="13.59" y="149.4" text-anchor="middle">π</text>
+<text class="p7c40s1-fr2" x="17.59" y="149.4" text-anchor="middle"><</text>
+<text class="p7c40s1-fr" style="font-size:4.4px" x="19.99" y="149.4">3</text>
+<text class="p7c40s1-fr" style="font-size:2.73px" x="23.83" y="147.55" text-anchor="middle">1</text>
+<line x1="22.78" y1="148.08" x2="24.88" y2="148.08" stroke="#1E1A17" stroke-width="0.22"/>
+<text class="p7c40s1-fr" style="font-size:2.73px" x="23.83" y="150.54" text-anchor="middle">7</text>
+<line x1="44" y1="148.2" x2="91" y2="148.2" stroke="#5A5048" stroke-width="0.3"/>
+<line x1="44" y1="147.6" x2="44" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<line x1="50.71" y1="147.6" x2="50.71" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<line x1="57.43" y1="147.6" x2="57.43" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<line x1="64.14" y1="147.6" x2="64.14" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<line x1="70.86" y1="147.6" x2="70.86" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<line x1="77.57" y1="147.6" x2="77.57" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<line x1="84.29" y1="147.6" x2="84.29" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<line x1="91" y1="147.6" x2="91" y2="148.8" stroke="#5A5048" stroke-width="0.2"/>
+<rect x="55.35" y="146.9" width="27.02" height="2.6" fill="#CFE3E0" stroke="none" stroke-width="0" opacity=".9"/>
+<line x1="55.35" y1="146.4" x2="55.35" y2="150" stroke="#1E1A17" stroke-width="0.35"/>
+<line x1="82.37" y1="146.4" x2="82.37" y2="150" stroke="#1E1A17" stroke-width="0.35"/>
+<circle cx="65.39" cy="148.2" r=".75" fill="#B9502B"/>
+<text class="p7c40s1-sm" x="55.35" y="145.6" text-anchor="middle">3.1408</text>
+<text class="p7c40s1-sm" x="82.37" y="145.6" text-anchor="middle">3.1429</text>
+<text class="p7c40s1-sm" x="65.39" y="152.4" text-anchor="middle">π = 3.14159…</text>
+<text class="p7c40s1-lb" x="0" y="155.6">His words: “less than 3 1/7 but greater than 3 10/71” (tr. Heath, 1897).</text>
+<text class="p7c40s1-sm" x="0" y="159.2">Decimals are modern. Only 6, 12 and 24 sides are drawn: by 96 the polygons and the</text>
+<text class="p7c40s1-sm" x="0" y="162.4">circle could not be told apart at this size.</text>
+<circle cx="101.3" cy="97.3" r="2.3" fill="#0F6B6B"/>
+<text class="p7c40s1-badge" x="101.3" y="98.32" text-anchor="middle">4</text>
+<text class="p7c40s1-h" x="105.4" y="98.35">SPHERE AND CYLINDER</text>
+<text class="p7c40s1-src" x="105.4" y="102.2">On the Sphere and Cylinder I, preface · his own text</text>
+<path d="M101.4,107.4 L101.4,131.8 A12.2,3.2 0 0 0 125.8,131.8 L125.8,107.4" fill="#E2C47E" fill-opacity=".45" stroke="#B8892B" stroke-width=".4"/>
+<path d="M101.4,131.8 A12.2,3.2 0 0 1 125.8,131.8" fill="none" stroke="#B8892B" stroke-width=".3" stroke-dasharray=".7 .6"/>
+<circle cx="113.6" cy="119.6" r="12.2" fill="#CFE3E0" stroke="#0F6B6B" stroke-width=".45"/>
+<path d="M101.4,119.6 A12.2,3.2 0 0 0 125.8,119.6" fill="none" stroke="#0F6B6B" stroke-width=".25"/>
+<path d="M101.4,119.6 A12.2,3.2 0 0 1 125.8,119.6" fill="none" stroke="#0F6B6B" stroke-width=".22" stroke-dasharray=".6 .6"/>
+<ellipse cx="113.6" cy="107.4" rx="12.2" ry="3.2" fill="#E2C47E" fill-opacity=".7" stroke="#B8892B" stroke-width=".4"/>
+<line x1="128.2" y1="107.4" x2="128.2" y2="131.8" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="127.2" y1="107.4" x2="129.2" y2="107.4" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="127.2" y1="131.8" x2="129.2" y2="131.8" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="101.4" y1="137.2" x2="125.8" y2="137.2" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="101.4" y1="136.2" x2="101.4" y2="138.2" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="125.8" y1="136.2" x2="125.8" y2="138.2" stroke="#5A5048" stroke-width="0.25"/>
+<text class="p7c40s1-sm" x="113.6" y="140.6" text-anchor="middle">height = width</text>
+<text class="p7c40s1-lbb" x="136" y="109.2">Volume</text>
+<rect x="136" y="110.6" width="11.7" height="3.3" fill="#0F6B6B" stroke="none" stroke-width="0"/>
+<rect x="148.2" y="110.6" width="11.7" height="3.3" fill="#0F6B6B" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-sm" x="161.4" y="113.15">sphere: 2</text>
+<rect x="136" y="115" width="11.7" height="3.3" fill="#B8892B" stroke="none" stroke-width="0"/>
+<rect x="148.2" y="115" width="11.7" height="3.3" fill="#B8892B" stroke="none" stroke-width="0"/>
+<rect x="160.4" y="115" width="11.7" height="3.3" fill="#B8892B" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-sm" x="173.6" y="117.55">cylinder: 3</text>
+<text class="p7c40s1-lbb" x="136" y="122.6">Surface, counting the two ends</text>
+<rect x="136" y="124" width="11.7" height="3.3" fill="#0F6B6B" stroke="none" stroke-width="0"/>
+<rect x="148.2" y="124" width="11.7" height="3.3" fill="#0F6B6B" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-sm" x="161.4" y="126.55">sphere: 2</text>
+<rect x="136" y="128.4" width="11.7" height="3.3" fill="#B8892B" stroke="none" stroke-width="0"/>
+<rect x="148.2" y="128.4" width="11.7" height="3.3" fill="#B8892B" stroke="none" stroke-width="0"/>
+<rect x="160.4" y="128.4" width="11.7" height="3.3" fill="#B8892B" stroke="none" stroke-width="0"/>
+<text class="p7c40s1-sm" x="173.6" y="130.95">cylinder: 3</text>
+<text class="p7c40s1-what" x="99" y="144.2">The cylinder holds 1½ times as much as the sphere inside it.</text>
+<text class="p7c40s1-lb" x="99" y="147.8">Its surface, counting the two ends, is also 1½ times the sphere’s: in both,</text>
+<text class="p7c40s1-lb" x="99" y="151">the cylinder is to the sphere as 3 is to 2.</text>
+<text class="p7c40s1-sm" x="99" y="155.4">Cicero found this figure on Archimedes’ tomb (left). The cylinder fits the</text>
+<text class="p7c40s1-sm" x="99" y="158.6">sphere exactly: its height and width both equal the sphere’s diameter.</text>
+</svg>
+  </figure>
+
+  <section class="p7c40s1-pal" style="grid-column: c13 / c19e; grid-row: r9 / r12e">
+    <div class="p7c40s1-lbl">Object in focus</div>
+    <h2>The Archimedes Palimpsest</h2>
+    <figure>
+      <img data-img="c40s1-palimpsest-floating-bodies" alt="A parchment page in false color: dark lines of writing run down the page, with faint reddish lines of older writing running across it">
+      <figcaption><b>Two books in one.</b> Prayers run down the page; <i>On Floating Bodies</i> runs across it, its erased letters shown by combining ultraviolet and visible-light images in false color.</figcaption>
+    </figure>
+    <div>
+      <div class="text">
+        <p>A palimpsest is a reused parchment book, its first text scraped off. A 10th-century copy of Archimedes’ works became a prayer book dated 13 April 1229.</p>
+        <p>The scholar J. L. Heiberg read the old text in Constantinople in 1906–08. Then came damage and forged pictures. Sold in 1998 to a private collector, the book was imaged at the Walters Art Museum, Baltimore, from 1999.</p>
+        <p>It is the only source for his <i>Method</i> and <i>Stomachion</i>, and the only Greek copy of <i>On Floating Bodies</i>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="p7c40s1-col" style="grid-column: c20 / c24e; grid-row: r9 / r12e">
+    <aside class="box myth" style="flex: 1">
+      <p class="claim">Archimedes burned the Roman fleet with mirrors.</p>
+      <p class="truth">No writer within about 350 years mentions burning ships; Polybius, Livy and Plutarch describe claws, cranes and catapults. Lucian and Galen, about 370 years on, say he set ships on fire but not how. A solar reflector first appears in Cassius Dio, about 400 years later; Anthemius of Tralles (about 500 CE) first describes mirrors. In 2005 MIT students set a still mock-up alight; a real boat was only charred.</p>
+    </aside>
+    <p class="p7c40s1-next">Next: measuring the Earth ▶</p>
+  </div>
+
+</section>

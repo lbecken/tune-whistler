@@ -1,0 +1,408 @@
+<section class="spread p7c40s2" data-part="7" data-chapter="40" data-title="The Great Age of Science" data-from="-310" data-to="-126" data-dates="Measuring the cosmos, c. 310–126 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 40, spread 2 (p7-c40-s2): measuring the cosmos */
+    .p7c40s2 .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p7c40s2 .xref::before { content: "\2192\2009"; }
+    .p7c40s2 .chapter-head h1 { font-size: 46pt; line-height: 42pt; }
+    .p7c40s2 .standfirst { font-size: 12pt; line-height: 16pt; margin: 0; }
+    .p7c40s2 .text { font-size: 9pt; line-height: 12.6pt; }
+    .p7c40s2 .text p + p { text-indent: 0; margin-top: 1.4mm; }
+
+    /* blocks with an accent rule on top */
+    .p7c40s2 .p7c40s2-blk { border-top: .6mm solid var(--accent); padding-top: 2mm; display: flex; flex-direction: column; gap: 1.4mm; min-height: 0; }
+    .p7c40s2 .p7c40s2-blk h2 { font: 600 16pt/1.05 var(--f-display); color: var(--ink); margin: 0; }
+    .p7c40s2 .p7c40s2-cap { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); margin: 0; }
+    .p7c40s2 .p7c40s2-cap b { color: var(--ink); }
+
+    /* steps */
+    .p7c40s2 .p7c40s2-steps { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 4mm; border-top: .6mm solid var(--accent); padding-top: 2mm; }
+    .p7c40s2 .p7c40s2-steps h3 { grid-column: 1 / -1; font: 700 7.6pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 2mm; }
+    .p7c40s2 .p7c40s2-step { font: 400 8.5pt/11.6pt var(--f-serif); color: var(--ink); margin: 0; }
+    .p7c40s2 .p7c40s2-step b { display: flex; align-items: center; gap: 1.6mm; font: 700 8.4pt/1.1 var(--f-sans); color: var(--ink); margin-bottom: 1.2mm; }
+    .p7c40s2 .p7c40s2-step b i { flex: none; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: var(--accent); color: #fff; font: 700 7.4pt/4.6mm var(--f-sans); text-align: center; font-style: normal; }
+    .p7c40s2 .p7c40s2-assume { background: var(--paper-deep); padding: 2.4mm 3mm; display: flex; flex-direction: column; gap: 1.4mm; }
+    .p7c40s2 .p7c40s2-assume h3 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0; }
+    .p7c40s2 .p7c40s2-assume p { font: 400 9.2pt/12.6pt var(--f-sans); color: var(--ink); margin: 0; }
+
+    /* figures */
+    .p7c40s2 .p7c40s2-intro .text { font-size: 9.4pt; line-height: 12.9pt; }
+    .p7c40s2 .p7c40s2-coin { margin: auto 0 0; display: grid; grid-template-columns: 26.6mm 1fr; column-gap: 3mm; align-items: center; }
+    .p7c40s2 .p7c40s2-coinface { width: 26.6mm; height: 26.6mm; border-radius: 50%; overflow: hidden; position: relative; }
+    .p7c40s2 .p7c40s2-coinface img { position: absolute; width: 49.9mm; height: 48.9mm; max-width: none; left: -11.36mm; top: -10.07mm; }
+    .p7c40s2 .p7c40s2-act { font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+    .p7c40s2 .p7c40s2-globe { margin: 0; display: flex; flex-direction: column; gap: 1.6mm; min-height: 0; }
+    .p7c40s2 .p7c40s2-globe img { width: 100%; flex: 1; min-height: 0; object-fit: cover; object-position: 50% 30%; display: block; }
+    .p7c40s2 .p7c40s2-codex { margin: auto 0 0; display: grid; grid-template-columns: 34mm 1fr; column-gap: 2.6mm; align-items: end; }
+    .p7c40s2 .p7c40s2-codex img { width: 34mm; height: 44mm; object-fit: cover; object-position: 45% 40%; display: block; }
+
+    /* inline SVG diagrams */
+    .p7c40s2 svg.p7c40s2-era { display: block; width: 190mm; height: auto; }
+    .p7c40s2 svg.p7c40s2-ari { display: block; width: 93mm; height: auto; }
+    .p7c40s2 svg.p7c40s2-strip { display: block; width: 190mm; height: auto; }
+    .p7c40s2 svg text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p7c40s2 svg .p7c40s2-dt { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 6.6px; font-weight: 600; }
+    .p7c40s2 svg .p7c40s2-dt2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 5.4px; font-weight: 600; }
+    .p7c40s2 svg .p7c40s2-sub { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.7px; font-style: italic; fill: #5A5048; }
+    .p7c40s2 svg .p7c40s2-lb { font-size: 2.65px; }
+    .p7c40s2 svg .p7c40s2-lbb { font-size: 2.7px; font-weight: 700; }
+    .p7c40s2 svg .p7c40s2-lbm { font-size: 2.7px; font-weight: 700; fill: #7A6650; }
+    .p7c40s2 svg .p7c40s2-sm { font-size: 2.55px; fill: #5A5048; }
+    .p7c40s2 svg .p7c40s2-site { font-size: 2.7px; font-weight: 700; letter-spacing: .12em; fill: #0F6B6B; }
+    .p7c40s2 svg .p7c40s2-h { font-size: 2.55px; font-weight: 700; letter-spacing: .14em; fill: #0F6B6B; }
+    .p7c40s2 svg .p7c40s2-hm { font-size: 2.55px; font-weight: 700; letter-spacing: .14em; fill: #7A6650; }
+    .p7c40s2 svg .p7c40s2-big { font-family: 'Source Serif 4', Georgia, serif; font-size: 3.9px; font-weight: 600; fill: #0F6B6B; }
+    .p7c40s2 svg .p7c40s2-big2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 3.4px; font-weight: 600; fill: #1E1A17; }
+    .p7c40s2 svg .p7c40s2-ang { font-size: 3.3px; font-weight: 700; fill: #0F6B6B; }
+    .p7c40s2 svg .p7c40s2-arcl { font-size: 2.9px; font-weight: 700; fill: #0F6B6B; }
+    .p7c40s2 svg .p7c40s2-tk { font-size: 2.5px; fill: #5A5048; }
+    .p7c40s2 svg .p7c40s2-tkm { font-size: 2.5px; font-weight: 700; fill: #7A6650; }
+    .p7c40s2 svg .p7c40s2-tka { font-size: 2.5px; font-weight: 600; fill: #0F6B6B; }
+    .p7c40s2 svg .p7c40s2-ky { font-size: 2.55px; fill: #3A322C; }
+    .p7c40s2 svg .p7c40s2-tkw { font-size: 2.5px; font-weight: 700; fill: #F5EFE2; }
+
+    /* myth, next */
+    .p7c40s2 .box.myth { gap: 2.6mm; }
+    .p7c40s2 .box.myth .claim { font-size: 14pt; line-height: 17pt; }
+    .p7c40s2 .box.myth .truth { font-size: 10.4pt; line-height: 14.8pt; }
+    .p7c40s2 .p7c40s2-next { font: 600 9pt/12pt var(--f-serif); color: var(--ink); border-top: .25mm solid var(--rule); padding-top: 1.8mm; margin: 0; }
+  </style>
+
+  <!-- ===================== LEFT PAGE: ERATOSTHENES ===================== -->
+  <div class="stack" style="grid-column: c1 / c7e; grid-row: r1 / r3e">
+    <header class="chapter-head">
+      <div class="kicker">Chapter 40 · The Great Age of Science</div>
+      <h1>Measuring the Cosmos</h1>
+    </header>
+    <p class="standfirst">In the 200s and 100s BCE, scholars used shadows, angles and old records to size up the Earth and the sky. <b>Most of their books are lost.</b></p>
+  </div>
+
+  <section class="p7c40s2-blk p7c40s2-intro" style="grid-column: c8 / c12e; grid-row: r1 / r4">
+    <h2>Eratosthenes sizes up the Earth</h2>
+    <div class="text">
+      <p>Eratosthenes of Cyrene (about 276–195 BCE) became head of the Library at Alexandria about 240 BCE <span class="xref" data-chapter="39">Chapter 39</span>. His book on the Earth is lost; the method survives in Cleomedes, writing 200–400 years later.</p>
+    </div>
+    <figure class="p7c40s2-coin">
+      <div class="p7c40s2-coinface"><img data-img="c40s2-ptolemy4-oktadrachm" alt="Gold coin: a king in profile wearing a crown of sun rays, with a trident behind his shoulder"></div>
+      <figcaption class="p7c40s2-cap"><span class="p7c40s2-act">Actual size</span> · <b>Ptolemy IV</b> in gold, 221–204 BCE: a coin struck in Eratosthenes’ lifetime. Metropolitan Museum of Art.</figcaption>
+    </figure>
+  </section>
+
+  <figure style="grid-column: c1 / c12e; grid-row: r4 / r10e; margin: 0; align-self: start">
+<!-- ERA:BEGIN -->
+<svg class="p7c40s2-era" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 144" role="img" aria-labelledby="p7c40s2-era-t p7c40s2-era-d">
+<title id="p7c40s2-era-t">How Eratosthenes measured the Earth, as Cleomedes reports it</title>
+<desc id="p7c40s2-era-d">Not to scale, with the angle exaggerated. Parallel sunrays fall on a curved Earth. At Syene, at noon on midsummer day, the Sun is straight overhead and an upright stick casts no shadow. At the same moment at Alexandria, to the north, a stick casts a shadow: the sunlight meets the stick at 1/50 of a circle, 7.2 degrees. Because the rays are parallel, the angle between the radii to Syene and Alexandria at the Earth's center is also 7.2 degrees. The 5,000 stades between the cities are therefore 1/50 of the circumference: 50 times 5,000 is 250,000 stades. Later writers, Strabo, Theon and Pliny, give 252,000 stades, 700 to a degree. A small grid from modern coordinates shows that Alexandria is about 3 degrees west of Syene, not due north, and that Syene lay slightly north of the tropic around 240 BCE; the two cities are 7.11 degrees apart in latitude, about 790 kilometers north to south.</desc>
+<text class="p7c40s2-dt" x="0" y="6.2">How Eratosthenes measured the Earth</text>
+<text class="p7c40s2-sub" x="0" y="10.6">As Cleomedes reports it, 200–400 years later. Not to scale; the angle is exaggerated.</text>
+<defs><clipPath id="p7c40s2-eclip"><rect x="0" y="14" width="128" height="121"/></clipPath>
+<marker id="p7c40s2-ah" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#C9962E"/></marker>
+<radialGradient id="p7c40s2-eg" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#EFE6D3"/><stop offset="1" stop-color="#E3D8C2"/></radialGradient></defs>
+<g clip-path="url(#p7c40s2-eclip)">
+<circle cx="64" cy="126" r="62" fill="url(#p7c40s2-eg)" stroke="#9C8F78" stroke-width=".45"/>
+<line x1="6" y1="18" x2="6" y2="103.19" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="13.4" y1="18" x2="13.4" y2="89.27" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="20.8" y1="18" x2="20.8" y2="80.63" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="28.2" y1="18" x2="28.2" y2="74.48" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="35.6" y1="18" x2="35.6" y2="69.99" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="43" y1="18" x2="43" y2="66.76" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="50.4" y1="18" x2="50.4" y2="64.61" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="57.8" y1="18" x2="57.8" y2="63.41" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="72.6" y1="18" x2="72.6" y2="63.7" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="80" y1="18" x2="80" y2="65.2" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="94.8" y1="18" x2="94.8" y2="71.29" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="102.2" y1="18" x2="102.2" y2="76.27" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="109.6" y1="18" x2="109.6" y2="83.09" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="117" y1="18" x2="117" y2="92.93" stroke="#C9962E" stroke-width="0.42" marker-end="url(#p7c40s2-ah)"/>
+<line x1="64" y1="18" x2="64" y2="53.9" stroke="#C9962E" stroke-width="0.6" marker-end="url(#p7c40s2-ah)"/>
+<line x1="88.45" y1="18" x2="88.45" y2="68.43" stroke="#C9962E" stroke-width="0.6" marker-end="url(#p7c40s2-ah)"/>
+<line x1="64" y1="126" x2="64" y2="54.5" stroke="#0F6B6B" stroke-width="0.35" stroke-dasharray="1.4 .9"/>
+<line x1="64" y1="126" x2="88.45" y2="58.81" stroke="#0F6B6B" stroke-width="0.35" stroke-dasharray="1.4 .9"/>
+<path d="M64,64 A62,62 0 0 1 85.21,67.74" fill="none" stroke="#0F6B6B" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M85.26,67.6 A62.15,62.15 0 0 1 88.51,68.89" fill="none" stroke="#1E1A17" stroke-width="1.1"/>
+<line x1="64" y1="64" x2="64" y2="54.5" stroke="#1E1A17" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="85.21" y1="67.74" x2="88.45" y2="58.81" stroke="#1E1A17" stroke-width="0.8" stroke-linecap="round"/>
+<path d="M64,126 L64,113 A13,13 0 0 1 68.45,113.78 Z" fill="#CFE3E0" stroke="#0F6B6B" stroke-width=".35"/>
+<path d="M88.45,58.81 L88.45,66.31 A7.5,7.5 0 0 1 85.89,65.86 Z" fill="#CFE3E0" stroke="#0F6B6B" stroke-width=".35"/>
+</g>
+<circle cx="64" cy="126" r=".8" fill="#1E1A17"/>
+<circle cx="64" cy="64" r=".95" fill="#0F6B6B" stroke="#F5EFE2" stroke-width=".3"/>
+<circle cx="85.21" cy="67.74" r=".95" fill="#0F6B6B" stroke="#F5EFE2" stroke-width=".3"/>
+<rect x="2" y="19.2" width="44" height="7.6" fill="#F5EFE2" opacity=".92"/>
+<text class="p7c40s2-lbb" x="3" y="22.2">Sunlight arrives in parallel lines</text>
+<text class="p7c40s2-sm" x="3" y="25.5">The Sun is so far away (assumption 1)</text>
+<rect x="2" y="38.2" width="47" height="11.6" fill="#F5EFE2" opacity=".92"/>
+<text class="p7c40s2-site" x="3" y="41.4">SYENE</text>
+<text class="p7c40s2-lb" x="3" y="44.7">Noon, midsummer: the Sun is straight</text>
+<text class="p7c40s2-lb" x="3" y="47.9">overhead. The stick casts no shadow.</text>
+<polyline points="49,44.2 60,44.2 63.2,61" fill="none" stroke="#5A5048" stroke-width=".22"/><circle cx="63.2" cy="61" r=".45" fill="#5A5048"/>
+<rect x="94.45444024778531" y="30.4" width="40" height="18.4" fill="#F5EFE2" opacity=".92"/>
+<text class="p7c40s2-site" x="95.45" y="33.6">ALEXANDRIA</text>
+<text class="p7c40s2-lb" x="95.45" y="36.9">Same moment, farther north:</text>
+<text class="p7c40s2-lb" x="95.45" y="40.1">the stick’s shadow shows the</text>
+<text class="p7c40s2-lb" x="95.45" y="43.3">Sun 1/50 of a circle from</text>
+<text class="p7c40s2-lb" x="95.45" y="46.5">overhead.</text>
+<text class="p7c40s2-sm" x="86.05" y="75.23">shadow</text>
+<polyline points="88.65,72.93 87.55,69.63" fill="none" stroke="#5A5048" stroke-width=".22"/><circle cx="87.55" cy="69.63" r=".45" fill="#5A5048"/>
+<polyline points="94.45,44.2 90.85,44.2 89.05,54.21" fill="none" stroke="#5A5048" stroke-width=".22"/><circle cx="89.05" cy="54.21" r=".45" fill="#5A5048"/>
+<text class="p7c40s2-ang" x="90.05" y="65.21" text-anchor="start">7.2°</text>
+<text class="p7c40s2-arcl" x="73.93" y="70.67" text-anchor="middle">5,000 stades</text>
+<text class="p7c40s2-sm" x="73.93" y="73.87" text-anchor="middle">assumption 3</text>
+<text class="p7c40s2-lbb" x="62" y="129.6" text-anchor="end">Earth’s center</text>
+<text class="p7c40s2-ang" x="71.03" y="114.32" text-anchor="start">7.2°</text>
+<rect x="7" y="94" width="47" height="17.6" rx="1" fill="#F5EFE2" stroke="#0F6B6B" stroke-width=".3"/>
+<text class="p7c40s2-h" x="9" y="97.6">WHY THE TWO ANGLES MATCH</text>
+<text class="p7c40s2-lb" x="9" y="101.2">One straight line (the dashed radius)</text>
+<text class="p7c40s2-lb" x="9" y="104.4">crosses two parallel lines (the rays):</text>
+<text class="p7c40s2-lb" x="9" y="107.6">the angles it makes are equal.</text>
+<text class="p7c40s2-h" x="133" y="18">1/50 OF A CIRCLE, TRUE SIZE</text>
+<line x1="133" y1="19.4" x2="190" y2="19.4" stroke="#CDBFAE" stroke-width="0.25"/>
+<circle cx="145.5" cy="34" r="11" fill="#F5EFE2" stroke="#5A5048" stroke-width=".35"/>
+<line x1="145.5" y1="23" x2="145.5" y2="24.8" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="146.88" y1="23.09" x2="146.75" y2="24.08" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="148.24" y1="23.35" x2="147.99" y2="24.31" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="149.55" y1="23.77" x2="149.18" y2="24.7" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="150.8" y1="24.36" x2="150.32" y2="25.24" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="151.97" y1="25.1" x2="150.91" y2="26.56" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="153.03" y1="25.98" x2="152.35" y2="26.71" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="153.98" y1="26.99" x2="153.21" y2="27.63" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="154.79" y1="28.11" x2="153.94" y2="28.64" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="155.45" y1="29.32" x2="154.55" y2="29.74" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="155.96" y1="30.6" x2="154.25" y2="31.16" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="156.31" y1="31.94" x2="155.32" y2="32.13" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="156.48" y1="33.31" x2="155.48" y2="33.37" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="156.48" y1="34.69" x2="155.48" y2="34.63" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="156.31" y1="36.06" x2="155.32" y2="35.87" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="155.96" y1="37.4" x2="154.25" y2="36.84" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="155.45" y1="38.68" x2="154.55" y2="38.26" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="154.79" y1="39.89" x2="153.94" y2="39.36" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="153.98" y1="41.01" x2="153.21" y2="40.37" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="153.03" y1="42.02" x2="152.35" y2="41.29" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="151.97" y1="42.9" x2="150.91" y2="41.44" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="150.8" y1="43.64" x2="150.32" y2="42.76" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="149.55" y1="44.23" x2="149.18" y2="43.3" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="148.24" y1="44.65" x2="147.99" y2="43.69" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="146.88" y1="44.91" x2="146.75" y2="43.92" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="145.5" y1="45" x2="145.5" y2="43.2" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="144.12" y1="44.91" x2="144.25" y2="43.92" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="142.76" y1="44.65" x2="143.01" y2="43.69" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="141.45" y1="44.23" x2="141.82" y2="43.3" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="140.2" y1="43.64" x2="140.68" y2="42.76" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="139.03" y1="42.9" x2="140.09" y2="41.44" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="137.97" y1="42.02" x2="138.65" y2="41.29" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="137.02" y1="41.01" x2="137.79" y2="40.37" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="136.21" y1="39.89" x2="137.06" y2="39.36" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="135.55" y1="38.68" x2="136.45" y2="38.26" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="135.04" y1="37.4" x2="136.75" y2="36.84" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="134.69" y1="36.06" x2="135.68" y2="35.87" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="134.52" y1="34.69" x2="135.52" y2="34.63" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="134.52" y1="33.31" x2="135.52" y2="33.37" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="134.69" y1="31.94" x2="135.68" y2="32.13" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="135.04" y1="30.6" x2="136.75" y2="31.16" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="135.55" y1="29.32" x2="136.45" y2="29.74" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="136.21" y1="28.11" x2="137.06" y2="28.64" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="137.02" y1="26.99" x2="137.79" y2="27.63" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="137.97" y1="25.98" x2="138.65" y2="26.71" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="139.03" y1="25.1" x2="140.09" y2="26.56" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="140.2" y1="24.36" x2="140.68" y2="25.24" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="141.45" y1="23.77" x2="141.82" y2="24.7" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="142.76" y1="23.35" x2="143.01" y2="24.31" stroke="#5A5048" stroke-width="0.18"/>
+<line x1="144.12" y1="23.09" x2="144.25" y2="24.08" stroke="#5A5048" stroke-width="0.18"/>
+<path d="M145.5,34 L145.5,23 A11,11 0 0 1 146.88,23.09 Z" fill="#0F6B6B"/>
+<text class="p7c40s2-lb" x="160" y="27.6">360° ÷ 50 = 7.2°.</text>
+<text class="p7c40s2-lb" x="160" y="30.8">Cleomedes gives the</text>
+<text class="p7c40s2-lb" x="160" y="34">angle as 1/50 of a</text>
+<text class="p7c40s2-lb" x="160" y="37.2">circle; the ticks</text>
+<text class="p7c40s2-lb" x="160" y="40.4">mark all 50 parts.</text>
+<text class="p7c40s2-h" x="133" y="54">THE SUM</text>
+<line x1="133" y1="55.4" x2="190" y2="55.4" stroke="#CDBFAE" stroke-width="0.25"/>
+<text class="p7c40s2-lb" x="133" y="59.6">1/50 of the way round = 5,000 stades,</text>
+<text class="p7c40s2-lb" x="133" y="62.8">so all the way round is</text>
+<text class="p7c40s2-big" x="133" y="68.6">50 × 5,000 = 250,000 stades</text>
+<text class="p7c40s2-sm" x="133" y="72.6">Strabo, Theon and Pliny later give 252,000:</text>
+<text class="p7c40s2-sm" x="133" y="75.6">700 stades to each degree (252,000 ÷ 360).</text>
+<text class="p7c40s2-hm" x="133" y="83">WHERE THEY REALLY ARE</text>
+<line x1="133" y1="84.4" x2="190" y2="84.4" stroke="#CDBFAE" stroke-width="0.25"/>
+<rect x="135" y="88" width="21.61" height="43.7" fill="#EFE8D8" stroke="#CDBFAE" stroke-width=".25"/>
+<line x1="135" y1="129.4" x2="156.61" y2="129.4" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="124.8" x2="156.61" y2="124.8" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="120.2" x2="156.61" y2="120.2" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="115.6" x2="156.61" y2="115.6" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="111" x2="156.61" y2="111" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="106.4" x2="156.61" y2="106.4" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="101.8" x2="156.61" y2="101.8" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="97.2" x2="156.61" y2="97.2" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="92.6" x2="156.61" y2="92.6" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="88" x2="156.61" y2="88" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="137.04" y1="131.7" x2="137.04" y2="88" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="141.11" y1="131.7" x2="141.11" y2="88" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="145.19" y1="131.7" x2="145.19" y2="88" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="149.27" y1="131.7" x2="149.27" y2="88" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="153.34" y1="131.7" x2="153.34" y2="88" stroke="#DCD1BD" stroke-width="0.15"/>
+<line x1="135" y1="126.09" x2="156.61" y2="126.09" stroke="#C9962E" stroke-width="0.45" stroke-dasharray="1.2 .7"/>
+<line x1="152.94" y1="124.39" x2="152.94" y2="91.68" stroke="#0F6B6B" stroke-width="0.35" stroke-dasharray="1 .7"/>
+<line x1="140.75" y1="91.68" x2="152.94" y2="91.68" stroke="#7A6650" stroke-width="0.45"/>
+<circle cx="140.75" cy="91.68" r="1" fill="#7A6650"/>
+<circle cx="152.94" cy="124.39" r="1" fill="#7A6650"/>
+<text class="p7c40s2-tk" x="134.2" y="125.7" text-anchor="end">24°N</text>
+<text class="p7c40s2-tk" x="134.2" y="116.5" text-anchor="end">26°N</text>
+<text class="p7c40s2-tk" x="134.2" y="107.3" text-anchor="end">28°N</text>
+<text class="p7c40s2-tk" x="134.2" y="98.1" text-anchor="end">30°N</text>
+<text class="p7c40s2-tk" x="134.2" y="88.9" text-anchor="end">32°N</text>
+<text class="p7c40s2-lbm" x="158.21" y="92.58">Alexandria</text>
+<text class="p7c40s2-lbm" x="158.21" y="121.99">Syene</text>
+<polyline points="157.81,121.09 154.34,123.49" fill="none" stroke="#7A6650" stroke-width=".22"/><circle cx="154.34" cy="123.49" r=".45" fill="#7A6650"/>
+<text class="p7c40s2-sm" x="158.21" y="127.29">tropic, about 240 BCE:</text>
+<text class="p7c40s2-sm" x="158.21" y="130.29">where the midsummer</text>
+<text class="p7c40s2-sm" x="158.21" y="133.29">Sun is exactly overhead</text>
+<text class="p7c40s2-tkm" x="146.84" y="90.38" text-anchor="middle">about 3° west</text>
+<text class="p7c40s2-tka" x="151.94" y="106.83" text-anchor="end">due north</text>
+<text class="p7c40s2-tka" x="151.94" y="109.93" text-anchor="end">(assumed)</text>
+<text class="p7c40s2-sm" x="158.21" y="99.04">7.11° apart in</text>
+<text class="p7c40s2-sm" x="158.21" y="102.04">latitude, about</text>
+<text class="p7c40s2-sm" x="158.21" y="105.04">790 km north–</text>
+<text class="p7c40s2-sm" x="158.21" y="108.04">south. He used</text>
+<text class="p7c40s2-sm" x="158.21" y="111.04">7.2°.</text>
+<line x1="0" y1="136.4" x2="190" y2="136.4" stroke="#CDBFAE" stroke-width="0.25"/>
+<rect x="0" y="138.4" width="5" height="2.4" fill="#0F6B6B"/>
+<text class="p7c40s2-ky" x="6.4" y="140.8">From Cleomedes’ account</text>
+<rect x="44" y="138.4" width="5" height="2.4" fill="#7A6650"/>
+<text class="p7c40s2-ky" x="50.4" y="140.8">From modern coordinates (Pleiades; tropic for about 240 BCE)</text>
+<rect x="137" y="138.4" width="5" height="2.4" fill="#C9962E"/>
+<text class="p7c40s2-ky" x="143.4" y="140.8">Sunlight; the tropic</text>
+</svg>
+<!-- ERA:END -->
+  </figure>
+
+  <div class="p7c40s2-steps" style="grid-column: c1 / c8e; grid-row: r11 / r12e">
+    <h3>Try it with a stick</h3>
+    <p class="p7c40s2-step"><b><i>1</i>Noon at Syene</b>At midsummer noon the Sun stood straight overhead: an upright stick cast no shadow.</p>
+    <p class="p7c40s2-step"><b><i>2</i>At Alexandria</b>At the same moment, a shadow-stick or bowl sundial showed the Sun 1/50 of a circle (7.2°) from overhead.</p>
+    <p class="p7c40s2-step"><b><i>3</i>Multiply</b>Parallel rays make the angle at the Earth’s center 1/50 too, so 5,000 stades is 1/50 of the way round: 250,000 in all.</p>
+  </div>
+
+  <aside class="p7c40s2-assume" style="grid-column: c9 / c12e; grid-row: r11 / r12e">
+    <h3>What he assumed</h3>
+    <p>Parallel sunlight; Alexandria due north of Syene; 5,000 stades between them. In fact Alexandria is about 3° west, and Syene lies slightly north of the tropic. The errors partly canceled.</p>
+  </aside>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <figure style="grid-column: c13 / c18e; grid-row: r1 / r4e; margin: 0; align-self: start">
+<!-- ARI:BEGIN -->
+<svg class="p7c40s2-ari" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 76" role="img" aria-labelledby="p7c40s2-ari-t p7c40s2-ari-d">
+<title id="p7c40s2-ari-t">Aristarchus' half-moon triangle</title>
+<desc id="p7c40s2-ari-d">Not to scale. Earth, Moon and Sun form a triangle. At half moon the angle at the Moon is a right angle. Aristarchus took the angle at the Earth as 87 degrees, drawn smaller here, and proved that the Sun is 18 to 20 times farther away than the Moon. Today: the angle is about 89 degrees 51 minutes, and the Sun is about 390 times farther away than the Moon.</desc>
+<text class="p7c40s2-dt2" x="0" y="5.2">The half-moon triangle</text>
+<text class="p7c40s2-sub" x="0" y="9.2">From Aristarchus’ own book. Not to scale.</text>
+<defs><radialGradient id="p7c40s2-sg"><stop offset="0" stop-color="#FFF4D2"/><stop offset=".6" stop-color="#F2DFAE"/><stop offset="1" stop-color="#C9962E"/></radialGradient>
+<clipPath id="p7c40s2-sclip"><rect x="0" y="0" width="93" height="76"/></clipPath></defs>
+<path d="M7,54 L17.71,27.48 L83.35,54 Z" fill="#EFE8D8" stroke="#0F6B6B" stroke-width=".45"/>
+<g clip-path="url(#p7c40s2-sclip)"><circle cx="87.35" cy="54" r="9" fill="url(#p7c40s2-sg)"/></g>
+<circle cx="7" cy="54" r="3" fill="#BFD5DC" stroke="#1D5C85" stroke-width=".35"/>
+<circle cx="17.71" cy="27.48" r="2.2" fill="#5A5048"/>
+<path d="M16.89,29.52 A2.2,2.2 0 0 0 18.54,25.44 Z" fill="#F7F1E1"/>
+<circle cx="17.71" cy="27.48" r="2.2" fill="none" stroke="#5A5048" stroke-width=".25"/>
+<polyline points="16.37,30.82 19.7,32.17 21.05,28.83" fill="none" stroke="#0F6B6B" stroke-width=".35"/>
+<path d="M7,54 L14,54 A7,7 0 0 0 9.62,47.51 Z" fill="#CFE3E0" stroke="#0F6B6B" stroke-width=".35"/>
+<text class="p7c40s2-lbb" x="7" y="60.4" text-anchor="middle">Earth</text>
+<text class="p7c40s2-lbb" x="14.51" y="26.48" text-anchor="end">Moon</text>
+<text class="p7c40s2-sm" x="14.51" y="29.78" text-anchor="end">half lit</text>
+<text class="p7c40s2-lbb" x="82.35" y="43.6" text-anchor="end">Sun</text>
+<text class="p7c40s2-ang" x="22.91" y="28.68">90°</text>
+<text class="p7c40s2-lb" x="25.21" y="18.08">At half moon, the angle at</text>
+<text class="p7c40s2-lb" x="25.21" y="21.28">the Moon is a right angle.</text>
+<text class="p7c40s2-ang" x="15.4" y="51">87°</text>
+<text class="p7c40s2-lb" x="16" y="58.6">His measured angle at the Earth (drawn smaller here)</text>
+<line x1="0" y1="63" x2="93" y2="63" stroke="#CDBFAE" stroke-width="0.25"/>
+<text class="p7c40s2-h" x="0" y="66.4">HIS RESULT</text>
+<text class="p7c40s2-lb" x="0" y="70">The Sun is 18–20 times</text>
+<text class="p7c40s2-lb" x="0" y="73.2">farther away than the Moon.</text>
+<text class="p7c40s2-hm" x="48" y="66.4">TODAY</text>
+<text class="p7c40s2-lb" x="48" y="70">The angle is about 89°51′;</text>
+<text class="p7c40s2-lb" x="48" y="73.2">the Sun is about 390 times farther.</text>
+</svg>
+<!-- ARI:END -->
+  </figure>
+
+  <section class="p7c40s2-blk" style="grid-column: c19 / c24e; grid-row: r1 / r5">
+    <h2>Aristarchus moves the Earth</h2>
+    <div class="text">
+      <p>Aristarchus of Samos (about 310–230 BCE) is not the Homer scholar of <span class="xref" data-chapter="39">Chapter 39</span>. His one surviving book uses the half-moon triangle: sound geometry, a poor angle.</p>
+      <p>Archimedes, writing in Aristarchus’ lifetime or just after, reports a bolder idea: “the earth revolves about the sun in the circumference of a circle” (tr. Heath, 1897), with the stars so far off that the Earth’s orbit was tiny by comparison.</p>
+      <p>Plutarch, about 370 years later, says the Stoic Cleanthes thought Aristarchus should be charged with impiety “for putting in motion the Hearth of the Universe” (tr. Heath, 1913). No trial is recorded. One later supporter is named, Seleucus of Seleucia. Historians explain why: circling the Sun did not predict the planets better, and the stars showed no shift, or parallax, until the 1800s. Copernicus, about 1,800 years later, named Philolaus a forerunner <span class="xref" data-chapter="19">Chapter 19</span>; Aristarchus had gone further.</p>
+    </div>
+  </section>
+
+  <figure style="grid-column: c13 / c24e; grid-row: r5 / r6e; margin: 0; align-self: end">
+<!-- STRIP:BEGIN -->
+<svg class="p7c40s2-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 36" role="img" aria-labelledby="p7c40s2-st-t p7c40s2-st-d">
+<title id="p7c40s2-st-t">How far off were they?</title>
+<desc id="p7c40s2-st-d">The Earth's circumference: 250,000 stades in Cleomedes' account of Eratosthenes, 252,000 in Strabo, Theon and Pliny. How close this is depends on the length of his stade, which nobody knows: with one proposed stade he was within about 2 percent; with the common Attic stade, about 16 percent too high. The Sun's distance: Aristarchus' own book gives 18 to 20 times the Moon's distance; the true figure is about 390.</desc>
+<text class="p7c40s2-dt2" x="0" y="5.4">How far off were they?</text>
+<text class="p7c40s2-sub" x="190" y="5.4" text-anchor="end">Each row has its own scale.</text>
+<line x1="0" y1="7.6" x2="190" y2="7.6" stroke="#1E1A17" stroke-width="0.3"/>
+<text class="p7c40s2-hm" x="0" y="11.4">MEASUREMENT · WHO GIVES IT</text>
+<text class="p7c40s2-hm" x="50" y="11.4">ANCIENT ANSWER</text>
+<text class="p7c40s2-hm" x="80" y="11.4">HOW CLOSE?</text>
+<text class="p7c40s2-lbb" x="0" y="16.4">The Earth, all the way round</text>
+<text class="p7c40s2-sm" x="0" y="19.7">250,000 stades: Cleomedes’ account</text>
+<text class="p7c40s2-sm" x="0" y="22.7">252,000: Strabo, Theon, Pliny</text>
+<text class="p7c40s2-big2" x="50" y="17.6">250,000 or</text>
+<text class="p7c40s2-big2" x="50" y="22">252,000 stades</text>
+<line x1="84" y1="18" x2="134" y2="18" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="84" y1="17.3" x2="84" y2="18.7" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="100.67" y1="17.3" x2="100.67" y2="18.7" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="117.33" y1="17.3" x2="117.33" y2="18.7" stroke="#5A5048" stroke-width="0.25"/>
+<line x1="134" y1="17.3" x2="134" y2="18.7" stroke="#5A5048" stroke-width="0.25"/>
+<text class="p7c40s2-tk" x="100.67" y="22.4" text-anchor="middle">true size</text>
+<text class="p7c40s2-tk" x="84" y="22.4" text-anchor="middle">−10%</text>
+<text class="p7c40s2-tk" x="134" y="22.4" text-anchor="middle">+20%</text>
+<text class="p7c40s2-tk" x="117.33" y="22.4" text-anchor="middle">+10%</text>
+<line x1="100.67" y1="15.4" x2="100.67" y2="19.6" stroke="#1E1A17" stroke-width="0.35"/>
+<rect x="97.33" y="16.7" width="6.67" height="2.6" rx="1.3" fill="#0F6B6B" opacity=".9"/>
+<circle cx="127.33" cy="18" r="1.3" fill="#B9502B"/>
+<text class="p7c40s2-sm" x="140" y="16.4">It depends on the length of his stade,</text>
+<text class="p7c40s2-sm" x="140" y="19.4">which nobody knows. With one proposed</text>
+<text class="p7c40s2-sm" x="140" y="22.4">stade he was within about 2% (teal); with</text>
+<text class="p7c40s2-sm" x="140" y="25.4">the Attic stade, about 16% too high (red).</text>
+<line x1="0" y1="26.6" x2="190" y2="26.6" stroke="#CDBFAE" stroke-width="0.25"/>
+<text class="p7c40s2-lbb" x="0" y="31">The Sun’s distance, in Moon distances</text>
+<text class="p7c40s2-sm" x="0" y="34.3">Aristarchus’ own book</text>
+<text class="p7c40s2-big2" x="50" y="32.6">18–20 times</text>
+<rect x="84" y="28.8" width="2.31" height="2.2" fill="#0F6B6B"/>
+<rect x="86.31" y="28.8" width="0.26" height="2.2" fill="#0F6B6B" opacity=".45"/>
+<rect x="84" y="31.9" width="50" height="2.2" fill="#7A6650"/>
+<text class="p7c40s2-tk" x="87.76" y="30.8">18–20</text>
+<text class="p7c40s2-tkw" x="132.8" y="33.75" text-anchor="end">about 390</text>
+<text class="p7c40s2-sm" x="140" y="31">Far too small: the true figure is about</text>
+<text class="p7c40s2-sm" x="140" y="34">390 (bars drawn to scale).</text>
+</svg>
+<!-- STRIP:END -->
+  </figure>
+
+  <section class="p7c40s2-blk" style="grid-column: c13 / c17e; grid-row: r7 / r12e">
+    <h2>Hipparchus maps the stars</h2>
+    <div class="text">
+      <p>Hipparchus of Nicaea observed at Alexandria in 146 BCE and on Rhodes in 127–126 BCE. He discovered precession, the slow drift of the stars’ positions, and used Babylonian eclipse records. Only his <i>Commentary on Aratus and Eudoxus</i> survives whole; most of what we know comes from Ptolemy, about 280 years later. Pliny, about 200 years later, says he catalogued the stars, “the heavens being thus left as an inheritance” (tr. Bostock &amp; Riley, 1855).</p>
+      <p>In 2022, multispectral imaging revealed star coordinates for Corona Borealis, probably from his catalogue, under later writing in a palimpsest held at the Museum of the Bible.</p>
+    </div>
+    <figure class="p7c40s2-codex">
+      <img data-img="c40s2-codex-climaci" alt="A parchment page of dark Syriac handwriting, with faint larger Greek letters showing through beneath, photographed in a display case">
+      <figcaption class="p7c40s2-cap"><b>Writing over writing:</b> a leaf of the Codex Climaci Rescriptus. The star coordinates are on another page.</figcaption>
+    </figure>
+  </section>
+
+  <figure class="p7c40s2-globe" style="grid-column: c18 / c20e; grid-row: r7 / r12e">
+    <img data-img="c40s2-boscoreale-globe" alt="A pale globe marked with a grid of lines, standing on a dark red base, in a faded Roman wall painting">
+    <figcaption class="p7c40s2-cap"><b>A globe on a base:</b> Roman wall painting from a villa at Boscoreale, about 50–40 BCE. Metropolitan Museum of Art.</figcaption>
+  </figure>
+
+  <div class="stack" style="grid-column: c21 / c24e; grid-row: r7 / r12e">
+    <aside class="box myth" style="flex: 1">
+      <p class="claim">Eratosthenes looked down a well at Syene.</p>
+      <p class="truth">Cleomedes’ account, the only detailed one, uses shadows. Pliny (77 CE) mentions a well at Syene “sunk for the purpose of the experiment”, lit to the bottom at the solstice, but never names Eratosthenes (tr. Bostock &amp; Riley, 1855). Modern books merged the two.</p>
+    </aside>
+    <p class="p7c40s2-next">Next: machines and medicine ▶</p>
+  </div>
+
+</section>
