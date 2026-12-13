@@ -5771,6 +5771,26 @@
       5673
     ]
   },
+  "c28s3-dionysus-theater": {
+    "file": "assets/img/c28s3-dionysus-theater.jpg",
+    "title": "The Theater of Dionysus, Athens, seen from the Acropolis",
+    "author": "Petter Ulleland",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Theatre_of_Dionysus_2017.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Theatre_of_Dionysus_2017.jpg/3840px-Theatre_of_Dionysus_2017.jpg",
+    "width": 2600,
+    "height": 1704,
+    "note": "",
+    "ref": "File:Theatre of Dionysus 2017.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      4720,
+      3093
+    ]
+  },
   "c28s3-epidauros-bowl": {
     "file": "assets/img/c28s3-epidauros-bowl.jpg",
     "title": "The theater at Epidauros seen from the upper seats",
@@ -5992,11 +6012,17 @@
     "source": "https://www.metmuseum.org/art/collection/search/254227",
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/PHOTS-947-002.jpg",
-    "width": 2363,
-    "height": 2600,
+    "width": 2600,
+    "height": 2511,
     "note": "",
     "ref": "254227",
-    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1941 (41.162.60)"
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1941 (41.162.60)",
+    "crop": [
+      0.05,
+      0.08,
+      0.9,
+      0.79
+    ]
   },
   "c29s3-lamp": {
     "file": "assets/img/c29s3-lamp.jpg",
@@ -6039,10 +6065,16 @@
     "origin": "met",
     "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP118163.jpg",
     "width": 2600,
-    "height": 2600,
+    "height": 2091,
     "note": "",
     "ref": "246647",
-    "credit": "The Metropolitan Museum of Art, Purchase by subscription, 1896 (96.18.143)"
+    "credit": "The Metropolitan Museum of Art, Purchase by subscription, 1896 (96.18.143)",
+    "crop": [
+      0.04,
+      0.12,
+      0.92,
+      0.74
+    ]
   },
   "c30s1-loom": {
     "file": "assets/img/c30s1-loom.jpg",
