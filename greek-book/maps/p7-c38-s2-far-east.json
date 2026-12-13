@@ -132,8 +132,8 @@
   {
    "text": "BACTRIA",
    "kind": "region",
-   "lon": 67.9,
-   "lat": 35.75,
+   "lon": 67.6,
+   "lat": 36.05,
    "color": "#8A4526",
    "size": 8,
    "weight": 700
@@ -141,8 +141,8 @@
   {
    "text": "GANDHARA",
    "kind": "region",
-   "lon": 72.2,
-   "lat": 35.55,
+   "lon": 71.0,
+   "lat": 34.75,
    "color": "#8A4526",
    "size": 7.6,
    "weight": 700,
@@ -162,7 +162,7 @@
    "kind": "major",
    "lon": 69.41,
    "lat": 37.17,
-   "pos": "NE",
+   "pos": "N",
    "sub": "Greek city, about 290–145 BCE"
   },
   {
@@ -185,7 +185,7 @@
    "kind": "city",
    "lon": 72.83,
    "lat": 33.76,
-   "pos": "W",
+   "pos": "E",
    "sub": "home of Heliodorus"
   },
   {
@@ -226,9 +226,9 @@
   {
    "type": "badge",
    "n": "2",
-   "lon": 67.9,
-   "lat": 35.75,
-   "dx": -9.5,
+   "lon": 67.6,
+   "lat": 36.05,
+   "dx": -12.2,
    "dy": 0,
    "color": "#1F6F78"
   },
@@ -262,9 +262,9 @@
   {
    "type": "badge",
    "n": "6",
-   "lon": 72.2,
-   "lat": 35.55,
-   "dx": -10.5,
+   "lon": 71.0,
+   "lat": 34.75,
+   "dx": -13.6,
    "dy": 0,
    "color": "#1F6F78"
   }
@@ -275,13 +275,13 @@
    3,
    73
   ],
-  "width": 47,
+  "width": 44,
   "size": 7,
   "noteSize": 7,
   "items": [
    {
     "area": 0,
-    "text": "Greek kingdoms of Bactria and India (approximate)"
+    "text": "Greek kingdoms (approximate)"
    },
    {
     "symbol": "dot",
@@ -297,7 +297,7 @@
     "text": "Panel on these pages"
    }
   ],
-  "note": "No frontiers are known. Places: Pleiades. Modern coastline and rivers."
+  "note": "No frontiers are known. Places: Pleiades. Modern coastline."
  },
  "scalebar": {
   "position": [

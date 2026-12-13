@@ -7080,6 +7080,25 @@
       1666
     ]
   },
+  "c37s1-mosaic-alexander-detail": {
+    "file": "assets/img/c37s1-mosaic-alexander-detail.jpg",
+    "title": "Alexander Mosaic (detail): Alexander; House of the Faun, Pompeii; Naples museum",
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Alexander_Mosaic_detail_of_Alexander_the_Great.jpg/1920px-Alexander_Mosaic_detail_of_Alexander_the_Great.jpg",
+    "width": 1733,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Alexander Mosaic detail of Alexander the Great.jpg",
+    "credit": "This image has been extracted from another file",
+    "sourceSize": [
+      2154,
+      3232
+    ]
+  },
   "c37s2-cartouche-block": {
     "file": "assets/img/c37s2-cartouche-block.jpg",
     "title": "Block with cartouche of Alexander the Great or his son Alexander IV of Macedon, 332–305 BCE",
@@ -7149,6 +7168,55 @@
       5545,
       7200
     ]
+  },
+  "c37s4-alexander-sarcophagus": {
+    "file": "assets/img/c37s4-alexander-sarcophagus.jpg",
+    "title": "The Alexander Sarcophagus, found at Sidon in 1887; Istanbul Archaeology Museums",
+    "author": "Dosseman",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Istanbul_Archaeological_Museum_Alexander_Sarcophagus_4033.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Istanbul_Archaeological_Museum_Alexander_Sarcophagus_4033.jpg/3840px-Istanbul_Archaeological_Museum_Alexander_Sarcophagus_4033.jpg",
+    "width": 2600,
+    "height": 1943,
+    "note": "",
+    "ref": "File:Istanbul Archaeological Museum Alexander Sarcophagus 4033.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5408,
+      4041
+    ]
+  },
+  "c37s4-bust-egypt": {
+    "file": "assets/img/c37s4-bust-egypt.jpg",
+    "title": "Bust of Alexander, 150 BCE–200 CE, copper alloy, Ptolemaic–Roman Egypt (Met 551074)",
+    "author": "Ptolemaic–Roman Period",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/551074",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/eg/original/08.202.52_003.jpg",
+    "width": 2600,
+    "height": 2600,
+    "note": "",
+    "ref": "551074",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1908 (08.202.52)"
+  },
+  "c37s4-gold-stater": {
+    "file": "assets/img/c37s4-gold-stater.jpg",
+    "title": "Gold stater of Alexander the Great, 336–323 BCE (Met 248131)",
+    "author": "Macedonia, Late Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248131",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-47215-001.jpg",
+    "width": 2600,
+    "height": 2529,
+    "note": "",
+    "ref": "248131",
+    "credit": "The Metropolitan Museum of Art, Gift of H. R. Ickelheimer, 1909 (09.9.1)"
   },
   "c38s1-arsinoe-coin": {
     "file": "assets/img/c38s1-arsinoe-coin.jpg",
@@ -7332,18 +7400,24 @@
   },
   "c38s2-demetrius-coin": {
     "file": "assets/img/c38s2-demetrius-coin.jpg",
-    "title": "Tetradrachm Coin of Demetrios I, 200–190 BCE (Cleveland 1999.318)",
+    "title": "Tetradrachm Coin of Demetrios I, 200–190 BCE (Cleveland 1999.318), obverse",
     "author": "Afghanistan, Bactria, Indo-Greek",
     "license": "CC0 1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
     "source": "https://clevelandart.org/art/1999.318",
     "origin": "cma",
     "originalUrl": "https://openaccess-cdn.clevelandart.org/1999.318/1999.318_print.jpg",
-    "width": 2600,
-    "height": 1270,
+    "width": 1216,
+    "height": 1216,
     "note": "",
     "ref": "161219",
     "credit": "Cleveland Museum of Art, John L. Severance Fund (1999.318)",
+    "crop": [
+      0.0765,
+      0.1512,
+      0.3577,
+      0.7323
+    ],
     "sourceSize": [
       3400,
       1661
