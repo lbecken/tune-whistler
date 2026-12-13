@@ -1,0 +1,1239 @@
+{
+ "title": "The march of the Ten Thousand, 401–400 BCE",
+ "description": "The route of the Greek army hired by Cyrus the Younger: inland from Sardis to the Euphrates and Cunaxa in 401 BCE, then the retreat up the Tigris, through the Carduchian mountains and Armenia to Mount Theches (site unknown), Trapezus on the Black Sea and along the coast to Byzantium. Coordinates: Pleiades, as verified in the Chapter 35 dossier.",
+ "size": [
+  432,
+  199.5
+ ],
+ "bbox": [
+  21.0,
+  32.15,
+  53.4,
+  42.95
+ ],
+ "fit": "cover",
+ "projection": {
+  "type": "conicConformal",
+  "parallels": [
+   34.5,
+   40.5
+  ],
+  "rotate": [
+   -37.2,
+   0
+  ]
+ },
+ "accent": "#6E3B3B",
+ "layers": {
+  "relief": true,
+  "rivers": {
+   "detail": "10m",
+   "names": [
+    "Euphrates",
+    "Al Furat",
+    "Firat",
+    "Tigris",
+    "Dicle",
+    "Murat",
+    "Aras",
+    "Kelkit",
+    "Kiz?lirmak",
+    "Byk Menderes",
+    "Ceyhan",
+    "Sakarya"
+   ]
+  }
+ },
+ "gutter": {
+  "at": "center",
+  "width_mm": 24
+ },
+ "legend": false,
+ "scalebar": {
+  "position": [
+   352,
+   186
+  ],
+  "km": 200,
+  "miles": true,
+  "box": false
+ },
+ "labels": [
+  {
+   "text": "BLACK SEA",
+   "kind": "sea",
+   "lon": 33.1,
+   "lat": 42.55
+  },
+  {
+   "text": "AEGEAN\nSEA",
+   "kind": "sea",
+   "lon": 25.1,
+   "lat": 38.6
+  },
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 31.0,
+   "lat": 35.25
+  },
+  {
+   "text": "PERSIAN EMPIRE",
+   "kind": "region",
+   "lon": 32.6,
+   "lat": 39.05,
+   "color": "#7A5A70",
+   "size": 11,
+   "spacing": 0.34
+  },
+  {
+   "text": "ARMENIA",
+   "kind": "region",
+   "lon": 43.35,
+   "lat": 39.75,
+   "size": 8.6,
+   "spacing": 0.3
+  },
+  {
+   "text": "THRACE",
+   "kind": "region",
+   "lon": 26.9,
+   "lat": 41.75,
+   "size": 8
+  },
+  {
+   "text": "CARDUCHIANS",
+   "kind": "region",
+   "lon": 42.95,
+   "lat": 37.55,
+   "size": 7.6,
+   "italic": true,
+   "spacing": 0.16,
+   "color": "#7A5C3E"
+  },
+  {
+   "text": "Euphrates",
+   "kind": "river",
+   "lon": 40.4,
+   "lat": 35.2,
+   "path": [
+    [
+     39.75,
+     35.62
+    ],
+    [
+     40.45,
+     35.05
+    ]
+   ],
+   "size": 7.4
+  },
+  {
+   "text": "Tigris",
+   "kind": "river",
+   "lon": 43.6,
+   "lat": 34.7,
+   "path": [
+    [
+     43.38,
+     35.25
+    ],
+    [
+     43.62,
+     34.62
+    ]
+   ],
+   "size": 7.4
+  },
+  {
+   "text": "Ephesus",
+   "lon": 27.34,
+   "lat": 37.94,
+   "pos": "W",
+   "kind": "town",
+   "symbol": "smalldot"
+  },
+  {
+   "text": "Sardis",
+   "lon": 28.04,
+   "lat": 38.49,
+   "sub": "start, spring 401 BCE",
+   "subSize": 7,
+   "weight": 600,
+   "size": 8.2,
+   "pos": "N",
+   "kind": "city"
+  },
+  {
+   "text": "Colossae",
+   "lon": 29.26,
+   "lat": 37.79,
+   "pos": "S",
+   "kind": "town",
+   "symbol": "smalldot"
+  },
+  {
+   "text": "Celaenae",
+   "lon": 30.17,
+   "lat": 38.07,
+   "pos": "E",
+   "kind": "city"
+  },
+  {
+   "text": "Iconium",
+   "lon": 32.49,
+   "lat": 37.87,
+   "pos": "N",
+   "kind": "town",
+   "symbol": "smalldot"
+  },
+  {
+   "text": "Tyana",
+   "lon": 34.57,
+   "lat": 37.82,
+   "pos": "N",
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Cilician Gates",
+   "lon": 34.79,
+   "lat": 37.29,
+   "pos": "E",
+   "kind": "town",
+   "symbol": "smalldot"
+  },
+  {
+   "text": "Tarsus",
+   "lon": 34.9,
+   "lat": 36.91,
+   "pos": "SW",
+   "kind": "town",
+   "symbol": "smalldot"
+  },
+  {
+   "text": "Issus",
+   "lon": 36.16,
+   "lat": 36.85,
+   "pos": "N",
+   "kind": "town",
+   "symbol": "smalldot"
+  },
+  {
+   "text": "Myriandus",
+   "lon": 36.11,
+   "lat": 36.57,
+   "pos": "SW",
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Thapsacus?",
+   "kind": "city",
+   "symbol": "none",
+   "lon": 38.55,
+   "lat": 36.05,
+   "pos": "E",
+   "italic": true,
+   "sub": "crossing of the Euphrates",
+   "subSize": 7
+  },
+  {
+   "text": "Cunaxa?",
+   "kind": "battle",
+   "symbol": "none",
+   "lon": 43.55,
+   "lat": 33.35,
+   "pos": "W",
+   "dx": -1.5,
+   "sub": "battle, 401 BCE;\nsite unknown",
+   "subSize": 7
+  },
+  {
+   "text": "Wall of Media",
+   "lon": 44.27,
+   "lat": 33.12,
+   "pos": "W",
+   "dy": 1.6,
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Babylon",
+   "lon": 44.42,
+   "lat": 32.54,
+   "pos": "W",
+   "sub": "not reached",
+   "subSize": 7,
+   "kind": "city"
+  },
+  {
+   "text": "Opis",
+   "lon": 44.7,
+   "lat": 33.18,
+   "pos": "E",
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Larisa",
+   "lon": 43.33,
+   "lat": 36.1,
+   "pos": "W",
+   "sub": "probably Nimrud",
+   "subSize": 7,
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Mespila",
+   "lon": 43.16,
+   "lat": 36.36,
+   "pos": "W",
+   "sub": "probably Nineveh",
+   "subSize": 7,
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Centrites R.",
+   "lon": 42.34,
+   "lat": 37.92,
+   "pos": "E",
+   "sub": "crossing",
+   "subSize": 7,
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Gymnias",
+   "lon": 41.67,
+   "lat": 39.98,
+   "pos": "E",
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Mt Theches",
+   "kind": "city",
+   "symbol": "none",
+   "lon": 39.85,
+   "lat": 40.42,
+   "pos": "S",
+   "italic": true,
+   "weight": 600,
+   "sub": "site unknown",
+   "subSize": 7
+  },
+  {
+   "text": "Trapezus",
+   "lon": 39.72,
+   "lat": 41.0,
+   "pos": "NE",
+   "sub": "early 400 BCE",
+   "subSize": 7,
+   "weight": 600,
+   "kind": "city"
+  },
+  {
+   "text": "Cerasus",
+   "lon": 39.32,
+   "lat": 41.06,
+   "pos": "NW",
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Sinope",
+   "lon": 35.14,
+   "lat": 42.03,
+   "pos": "N",
+   "kind": "city"
+  },
+  {
+   "text": "Heraclea",
+   "lon": 31.42,
+   "lat": 41.28,
+   "pos": "N",
+   "kind": "city"
+  },
+  {
+   "text": "Calpe Harbour",
+   "lon": 30.2,
+   "lat": 41.14,
+   "pos": "N",
+   "kind": "town",
+   "symbol": "ring",
+   "color": "#2E2620",
+   "size": 7
+  },
+  {
+   "text": "Byzantium",
+   "lon": 28.97,
+   "lat": 41.01,
+   "pos": "NW",
+   "sub": "400 BCE",
+   "subSize": 7,
+   "weight": 600,
+   "kind": "city"
+  }
+ ],
+ "markers": [
+  {
+   "type": "badge",
+   "n": "1",
+   "lon": 30.17,
+   "lat": 38.07,
+   "dx": 0,
+   "dy": -5,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "2",
+   "lon": 44.05,
+   "lat": 33.3,
+   "dx": -1,
+   "dy": -6.5,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "3",
+   "lon": 43.62,
+   "lat": 34.75,
+   "dx": 4.5,
+   "dy": 0,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "4",
+   "lon": 42.18,
+   "lat": 37.56,
+   "dx": -5.5,
+   "dy": 0,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "5",
+   "lon": 41.45,
+   "lat": 38.95,
+   "dx": -5,
+   "dy": 0,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "6",
+   "lon": 41.38,
+   "lat": 39.5,
+   "dx": -5,
+   "dy": 0,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "7",
+   "lon": 39.85,
+   "lat": 40.65,
+   "dx": 0,
+   "dy": 6.2,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "8",
+   "lon": 39.72,
+   "lat": 41.0,
+   "dx": 3.2,
+   "dy": 5.2,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "9",
+   "lon": 39.32,
+   "lat": 41.06,
+   "dx": -1.5,
+   "dy": 5.0,
+   "color": "#6E3B3B"
+  },
+  {
+   "type": "badge",
+   "n": "10",
+   "lon": 28.97,
+   "lat": 41.01,
+   "dx": 4.6,
+   "dy": 3.6,
+   "color": "#6E3B3B"
+  }
+ ],
+ "areas": [
+  {
+   "coords": [
+    [
+     26.35,
+     40.05
+    ],
+    [
+     26.62,
+     39.45
+    ],
+    [
+     26.7,
+     39.05
+    ],
+    [
+     26.28,
+     38.66
+    ],
+    [
+     26.3,
+     38.2
+    ],
+    [
+     26.9,
+     37.9
+    ],
+    [
+     27.15,
+     37.45
+    ],
+    [
+     27.0,
+     36.95
+    ],
+    [
+     28.3,
+     36.75
+    ],
+    [
+     29.6,
+     36.25
+    ],
+    [
+     31.5,
+     36.35
+    ],
+    [
+     33.0,
+     36.0
+    ],
+    [
+     34.4,
+     36.0
+    ],
+    [
+     34.75,
+     35.6
+    ],
+    [
+     34.75,
+     33.5
+    ],
+    [
+     34.6,
+     31.0
+    ],
+    [
+     56.0,
+     31.0
+    ],
+    [
+     56.0,
+     44.5
+    ],
+    [
+     41.9,
+     44.5
+    ],
+    [
+     41.75,
+     41.75
+    ],
+    [
+     38.5,
+     41.3
+    ],
+    [
+     36.0,
+     42.25
+    ],
+    [
+     33.5,
+     42.25
+    ],
+    [
+     31.0,
+     41.55
+    ],
+    [
+     29.3,
+     41.35
+    ],
+    [
+     29.07,
+     41.15
+    ],
+    [
+     28.85,
+     40.85
+    ],
+    [
+     28.0,
+     40.62
+    ],
+    [
+     27.2,
+     40.6
+    ],
+    [
+     26.75,
+     40.45
+    ]
+   ],
+   "color": "#7A5A70",
+   "opacity": 0.13,
+   "edge": "none",
+   "stroke": false,
+   "clipToLand": true
+  },
+  {
+   "coords": [
+    [
+     40.6,
+     38.75
+    ],
+    [
+     41.3,
+     38.45
+    ],
+    [
+     42.6,
+     38.55
+    ],
+    [
+     43.6,
+     39.0
+    ],
+    [
+     43.7,
+     39.75
+    ],
+    [
+     43.0,
+     40.25
+    ],
+    [
+     41.9,
+     40.35
+    ],
+    [
+     40.8,
+     40.2
+    ],
+    [
+     40.35,
+     39.6
+    ]
+   ],
+   "smooth": 0.5,
+   "color": "#5F8FA8",
+   "hatch": -40,
+   "opacity": 0.75,
+   "hatchWidth": 0.55,
+   "edge": "line",
+   "stroke": "#5F8FA8",
+   "dash": "1.4 1.4",
+   "strokeWidth": 0.5,
+   "clipToLand": true
+  },
+  {
+   "coords": [
+    [
+     40.15,
+     40.65
+    ],
+    [
+     40.142,
+     40.677
+    ],
+    [
+     40.12,
+     40.702
+    ],
+    [
+     40.085,
+     40.725
+    ],
+    [
+     40.037,
+     40.744
+    ],
+    [
+     39.98,
+     40.758
+    ],
+    [
+     39.917,
+     40.767
+    ],
+    [
+     39.85,
+     40.77
+    ],
+    [
+     39.783,
+     40.767
+    ],
+    [
+     39.72,
+     40.758
+    ],
+    [
+     39.663,
+     40.744
+    ],
+    [
+     39.615,
+     40.725
+    ],
+    [
+     39.58,
+     40.702
+    ],
+    [
+     39.558,
+     40.677
+    ],
+    [
+     39.55,
+     40.65
+    ],
+    [
+     39.558,
+     40.623
+    ],
+    [
+     39.58,
+     40.598
+    ],
+    [
+     39.615,
+     40.575
+    ],
+    [
+     39.663,
+     40.556
+    ],
+    [
+     39.72,
+     40.542
+    ],
+    [
+     39.783,
+     40.533
+    ],
+    [
+     39.85,
+     40.53
+    ],
+    [
+     39.917,
+     40.533
+    ],
+    [
+     39.98,
+     40.542
+    ],
+    [
+     40.037,
+     40.556
+    ],
+    [
+     40.085,
+     40.575
+    ],
+    [
+     40.12,
+     40.598
+    ],
+    [
+     40.142,
+     40.623
+    ]
+   ],
+   "smooth": 0.5,
+   "color": "#6E3B3B",
+   "opacity": 0.22,
+   "edge": "line",
+   "stroke": "#6E3B3B",
+   "dash": "1.6 1.2",
+   "strokeWidth": 0.7,
+   "clipToLand": false
+  },
+  {
+   "coords": [
+    [
+     44.36,
+     33.32
+    ],
+    [
+     44.35,
+     33.38
+    ],
+    [
+     44.322,
+     33.437
+    ],
+    [
+     44.277,
+     33.488
+    ],
+    [
+     44.217,
+     33.531
+    ],
+    [
+     44.145,
+     33.563
+    ],
+    [
+     44.065,
+     33.583
+    ],
+    [
+     43.98,
+     33.59
+    ],
+    [
+     43.895,
+     33.583
+    ],
+    [
+     43.815,
+     33.563
+    ],
+    [
+     43.743,
+     33.531
+    ],
+    [
+     43.683,
+     33.488
+    ],
+    [
+     43.638,
+     33.437
+    ],
+    [
+     43.61,
+     33.38
+    ],
+    [
+     43.6,
+     33.32
+    ],
+    [
+     43.61,
+     33.26
+    ],
+    [
+     43.638,
+     33.203
+    ],
+    [
+     43.683,
+     33.152
+    ],
+    [
+     43.743,
+     33.109
+    ],
+    [
+     43.815,
+     33.077
+    ],
+    [
+     43.895,
+     33.057
+    ],
+    [
+     43.98,
+     33.05
+    ],
+    [
+     44.065,
+     33.057
+    ],
+    [
+     44.145,
+     33.077
+    ],
+    [
+     44.217,
+     33.109
+    ],
+    [
+     44.277,
+     33.152
+    ],
+    [
+     44.322,
+     33.203
+    ],
+    [
+     44.35,
+     33.26
+    ]
+   ],
+   "smooth": 0.5,
+   "color": "#9E2A22",
+   "opacity": 0.14,
+   "edge": "line",
+   "stroke": "#9E2A22",
+   "dash": "1.6 1.2",
+   "strokeWidth": 0.7,
+   "clipToLand": false
+  }
+ ],
+ "routes": [
+  {
+   "color": "#B9502B",
+   "width": 1.7,
+   "tension": 0.45,
+   "arrows": "legs",
+   "points": [
+    [
+     28.04,
+     38.49
+    ],
+    [
+     29.26,
+     37.79
+    ],
+    [
+     30.17,
+     38.07
+    ],
+    {
+     "via": [
+      31.3,
+      38.25
+     ]
+    },
+    [
+     32.49,
+     37.87
+    ],
+    [
+     34.57,
+     37.82
+    ],
+    [
+     34.79,
+     37.29
+    ],
+    [
+     34.9,
+     36.91
+    ],
+    {
+     "via": [
+      35.6,
+      36.95
+     ]
+    },
+    [
+     36.16,
+     36.85
+    ],
+    [
+     36.11,
+     36.57
+    ]
+   ]
+  },
+  {
+   "color": "#B9502B",
+   "width": 1.7,
+   "style": "dashed",
+   "dash": "4 2.4",
+   "tension": 0.45,
+   "arrows": "legs",
+   "points": [
+    [
+     36.11,
+     36.57
+    ],
+    {
+     "via": [
+      37.2,
+      36.2
+     ]
+    },
+    [
+     38.5,
+     35.9
+    ],
+    {
+     "via": [
+      39.37,
+      35.84
+     ]
+    },
+    {
+     "via": [
+      40.13,
+      35.36
+     ]
+    },
+    {
+     "via": [
+      40.93,
+      34.55
+     ]
+    },
+    {
+     "via": [
+      41.86,
+      34.47
+     ]
+    },
+    {
+     "via": [
+      42.6,
+      33.9
+     ]
+    },
+    {
+     "via": [
+      43.3,
+      33.48
+     ]
+    },
+    [
+     43.92,
+     33.3
+    ]
+   ]
+  },
+  {
+   "color": "#2E2620",
+   "width": 1.7,
+   "style": "dashed",
+   "dash": "4 2.4",
+   "tension": 0.45,
+   "arrows": "legs",
+   "points": [
+    [
+     43.92,
+     33.3
+    ],
+    {
+     "via": [
+      44.3,
+      33.2
+     ]
+    },
+    [
+     44.7,
+     33.18
+    ]
+   ]
+  },
+  {
+   "color": "#2E2620",
+   "width": 1.7,
+   "tension": 0.45,
+   "arrows": "legs",
+   "points": [
+    [
+     44.7,
+     33.18
+    ],
+    {
+     "via": [
+      44.5,
+      33.75
+     ]
+    },
+    {
+     "via": [
+      43.95,
+      34.3
+     ]
+    },
+    {
+     "via": [
+      43.7,
+      34.85
+     ]
+    },
+    {
+     "via": [
+      43.42,
+      35.45
+     ]
+    },
+    [
+     43.33,
+     36.1
+    ],
+    [
+     43.16,
+     36.36
+    ]
+   ]
+  },
+  {
+   "color": "#2E2620",
+   "width": 1.7,
+   "style": "dashed",
+   "dash": "4 2.4",
+   "tension": 0.45,
+   "arrows": "legs",
+   "points": [
+    [
+     43.16,
+     36.36
+    ],
+    {
+     "via": [
+      43.35,
+      36.95
+     ]
+    },
+    {
+     "via": [
+      42.75,
+      37.45
+     ]
+    },
+    [
+     42.34,
+     37.92
+    ],
+    {
+     "via": [
+      41.7,
+      38.5
+     ]
+    },
+    {
+     "via": [
+      41.42,
+      39.2
+     ]
+    },
+    [
+     41.67,
+     39.98
+    ],
+    {
+     "via": [
+      40.75,
+      40.45
+     ]
+    },
+    [
+     39.85,
+     40.65
+    ],
+    [
+     39.72,
+     41.0
+    ]
+   ]
+  },
+  {
+   "color": "#2E2620",
+   "width": 1.7,
+   "tension": 0.45,
+   "arrows": "legs",
+   "atSea": true,
+   "points": [
+    [
+     39.72,
+     41.0
+    ],
+    [
+     39.32,
+     41.06
+    ],
+    {
+     "via": [
+      37.9,
+      41.18
+     ]
+    },
+    {
+     "via": [
+      36.4,
+      41.85
+     ]
+    },
+    [
+     35.14,
+     42.03
+    ],
+    {
+     "via": [
+      33.6,
+      42.12
+     ]
+    },
+    {
+     "via": [
+      32.3,
+      41.82
+     ]
+    },
+    [
+     31.42,
+     41.28
+    ],
+    {
+     "via": [
+      30.8,
+      41.22
+     ]
+    },
+    [
+     30.2,
+     41.14
+    ],
+    {
+     "via": [
+      29.4,
+      41.25
+     ]
+    },
+    [
+     28.97,
+     41.01
+    ]
+   ]
+  }
+ ]
+}
