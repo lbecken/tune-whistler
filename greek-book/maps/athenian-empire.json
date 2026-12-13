@@ -157,10 +157,10 @@
    "size": 8
   },
   {
-   "text": "PERSIAN EMPIRE",
+   "text": "PERSIAN\nEMPIRE",
    "kind": "region",
-   "lon": 29.15,
-   "lat": 39.25,
+   "lon": 28.35,
+   "lat": 39.55,
    "color": "#7A5A70",
    "size": 9,
    "spacing": 0.3

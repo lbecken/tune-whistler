@@ -8,7 +8,7 @@
     .p5c25s1 .head-panel .standfirst { font-size: 10.6pt; line-height: 14.2pt; }
     /* the map tool sets scale-bar text at 6.6 pt; lift it to the book's 7 pt minimum */
     .p5c25s1 #map-athenian-empire text { font-size: max(7px, 1em); }
-    .p5c25s1 .cartouche { padding: 4.6mm 4mm 3.2mm 12mm; border-bottom: .6mm solid var(--accent); }
+    .p5c25s1 .cartouche { padding: 13mm 4mm 3.2mm 12mm; border-bottom: .6mm solid var(--accent); }
     .p5c25s1 .cartouche h2 { margin: 0; font: 600 17pt/1.02 var(--f-display); color: var(--ink); }
     .p5c25s1 .cartouche p { margin: 1.2mm 0 0; font: italic 400 8.6pt/1.2 var(--f-serif); color: var(--ink-soft); }
     .p5c25s1 .note-panel { padding: 2.6mm 3.2mm 2.8mm; font: 400 7.6pt/9.9pt var(--f-sans); color: var(--ink); }
@@ -19,10 +19,13 @@
     .p5c25s1 .key li { display: flex; align-items: center; gap: 1.6mm; font: 400 7.3pt/8.8pt var(--f-sans); }
     .p5c25s1 .key li svg { flex: none; width: 4.4mm; height: 3.4mm; }
     .p5c25s1 .key .knote { margin: 1.8mm 0 0; padding-top: 1.4mm; border-top: .25mm solid var(--rule); font: italic 400 7.2pt/9.2pt var(--f-serif); color: var(--ink-soft); }
+    .p5c25s1 .gains p { margin: 0 0 1.2mm; }
+    .p5c25s1 .gains p:last-child { margin: 0; }
+    .p5c25s1 .gains b { color: var(--accent); }
     .p5c25s1 .key .rg { font: italic 400 7.6pt/1 var(--f-serif); letter-spacing: .12em; color: #1D5C85; }
     /* object panel */
-    .p5c25s1 .obj { padding: 2.6mm; display: flex; gap: 2.6mm; align-items: flex-end; }
-    .p5c25s1 .obj img { display: block; height: 100%; width: auto; flex: none; }
+    .p5c25s1 .obj { padding: 3mm 3mm 2.6mm; display: flex; flex-direction: column; gap: 2.2mm; }
+    .p5c25s1 .obj img { display: block; flex: 1 1 0; min-height: 0; width: 100%; object-fit: contain; }
     .p5c25s1 .cap { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); }
     .p5c25s1 .cap b { color: var(--ink); }
     /* chart */
@@ -43,7 +46,7 @@
   <figure class="map z-back" data-svg="assets/maps/p5-c25-s1-athenian-empire.svg" style="grid-column: bleed-l / bleed-r; grid-row: bleed-t / r8e"></figure>
 
   <!-- ===== map title, over Illyria ===== -->
-  <div class="cartouche panel-paper" style="grid-column: bleed-l / c3e; grid-row: bleed-t / r1e; align-self: start">
+  <div class="cartouche panel-paper" style="grid-column: bleed-l / c4e; grid-row: bleed-t / r1e; align-self: start">
     <h2>The Athenian empire</h2>
     <p>about 450–431 BCE</p>
   </div>
@@ -54,17 +57,18 @@
       <div class="kicker">Chapter 25 · Athens Takes the Lead</div>
       <h1>From League to Empire</h1>
     </header>
-    <p class="standfirst">In 478/7 BCE Greek cities swore to carry on the war against Persia together, with Athens in the lead. Within about 25 years the alliance had become something else: <b>an empire run by Athens and paid for by its allies.</b></p>
+    <p class="standfirst">In 478/7 BCE Greek cities swore to fight on against Persia together, with Athens in the lead. Within about 25 years the alliance had become <b>an empire run by Athens and paid for by its allies.</b></p>
   </div>
 
   <!-- ===== the tribute stone, over Anatolia ===== -->
-  <figure class="obj panel-paper" style="grid-column: c15 / c18e; grid-row: r1 / r5e; margin: 0">
+  <figure class="obj panel-paper" style="grid-column: c15 / c18e; grid-row: r1 / r7e; margin: 0">
     <img data-img="c25s1-tribute-stone" alt="Fragments of inscribed marble set into a tall plaster slab">
-    <figcaption class="cap"><b>The first tribute stone.</b> Fragments of the marble slab, found on the Acropolis, that recorded Athena’s share of the tribute for 15 years from 454/3 BCE. Pieced together in plaster, it stands more than 3.5 meters tall. Epigraphic Museum, Athens.</figcaption>
+    <figcaption class="cap"><b>The first tribute stone.</b> Fragments found on the Acropolis, set in plaster. It lists Athena’s share for 15 years from 454/3 BCE and stands more than 3.5 meters tall. Epigraphic Museum, Athens.</figcaption>
   </figure>
 
   <!-- ===== key, right column ===== -->
-  <div class="note-panel key panel-paper" style="grid-column: c19 / c24e; grid-row: r1 / r4e; align-self: start">
+  <div class="stack" style="grid-column: c19 / c24e; grid-row: r1 / r8e; justify-content: space-between">
+  <div class="note-panel key panel-paper">
     <h4>Key · sides as in 431 BCE</h4>
     <ul>
       <li><svg viewBox="0 0 12 10"><circle cx="6" cy="5" r="2.6" fill="#1D5C85" stroke="#F7F2E5" stroke-width=".8"/></svg>Athens’ tribute-paying allies</li>
@@ -78,40 +82,47 @@
       <li><svg viewBox="-6 -5 12 10"><path d="M-2.3 2.1V-.4L0-2.6 2.3-.4V2.1Z" fill="#1D5C85"/><rect x="-.55" y=".5" width="1.1" height="1.6" fill="#F7F2E5"/></svg>Athenian settlers</li>
       <li><svg viewBox="-6 -5 12 10"><g fill="none" stroke="#2E2620" stroke-width="1.05" stroke-linecap="round"><path d="M-3.4 3.4L3.1-3.1M-1.9 1.0L-1.0 1.9"/><path d="M-3.4 3.4L3.1-3.1M-1.9 1.0L-1.0 1.9" transform="scale(-1 1)"/></g></svg>Battle against Persia</li>
     </ul>
-    <p class="knote"><span class="rg">IONIA</span> Blue capitals: the regions of the tribute lists from 443/2 BCE. No borders are drawn: the empire was a network of cities and islands. Megara was Athens’ ally from 460 to 446. Modern coastline.</p>
+    <p class="knote"><span class="rg">IONIA</span> Blue capitals: regions of the tribute lists from 443/2 BCE. No borders: the empire was a network of cities and islands. Megara was Athens’ ally 460–446. Modern coastline.</p>
+  </div>
+
+  <div class="note-panel gains panel-paper">
+    <h4>What the allies gained and lost</h4>
+    <p><b>Gained:</b> a fleet that beat Persia. At the Eurymedon, about 469–466 BCE, Cimon won at sea and on land on the same day (Thucydides).</p>
+    <p><b>Lost:</b> the right to leave. Rebels swore oaths: the men of Chalcis promised to “obey the Athenian People” (probably 446/5 BCE; tr. S. Lambert and R. Osborne, Attic Inscriptions Online). Plutarch says Athenian settlers were planted among the allies as a garrison “which should prevent rebellion”.</p>
   </div>
 
   <!-- ===== Mythbuster ===== -->
-  <aside class="box myth" style="grid-column: c19 / c24e; grid-row: r5 / r6e; align-self: start">
+  <aside class="box myth">
     <p class="claim">Athens set out to build an empire in 478 BCE.</p>
     <p class="truth">Thucydides says the League began with “independent allies who acted on the resolutions of a common congress”. It hardened over about 25 years as allies paid money instead of sending ships, revolts were crushed and the treasury moved to Athens in 454/3 BCE.</p>
   </aside>
 
   <!-- ===== Thucydides ===== -->
-  <figure class="pull plain panel-paper" style="grid-column: c19 / c24e; grid-row: r7 / r8e; align-self: end; padding: 3mm 4mm">
+  <figure class="pull plain panel-paper" style="padding: 3mm 4mm">
     <blockquote>The tribute was first fixed at four hundred and sixty talents. The common treasury was at Delos, and the congresses were held in the temple.</blockquote>
     <cite>Thucydides 1.96 · tr. Richard Crawley (Everyman ed., 1910)</cite>
   </figure>
+  </div>
 
   <!-- ===== main text ===== -->
   <div class="text dropcap" style="grid-column: c5 / c8e; grid-row: r9 / r12e">
-    <p>After the Persians left Greece, the Spartan regent Pausanias commanded the allied fleet at Byzantium so harshly that the Ionians asked Athens to lead. Sparta let the leadership go, wishing “to be rid of the Median war” (Thucydides). Pausanias’ end is told in <span class="xref" data-chapter="23">Chapter 23</span>.</p>
+    <p>The Spartan regent Pausanias led the allied fleet so harshly that the Ionians asked Athens to take over (<span class="xref" data-chapter="23">Chapter 23</span>). Sparta, wishing “to be rid of the Median war”, let the lead go, says Thucydides.</p>
     <h3>The oath and the iron</h3>
-    <p>Historians call the new alliance the Delian League. Aristides set each city’s share “according to each member’s worth and ability to pay”, says Plutarch (tr. B. Perrin, 1914). As the allies swore their oath, lumps of iron were thrown into the sea, probably meaning the alliance would last until the iron floated.</p>
+    <p>Historians call the new alliance the Delian League. Aristides set each city’s share “according to each member’s worth and ability to pay” (Plutarch, tr. B. Perrin, 1914). As the allies swore their oath, lumps of iron were thrown into the sea, probably meaning: this holds until the iron floats.</p>
   </div>
   <div class="text" style="grid-column: c9 / c12e; grid-row: r9 / r12e">
     <h3>Ships or money</h3>
-    <p>Many allies chose to pay rather than build and crew warships. Athens’ navy grew on their money, while a city that revolted had neither ships nor experience. “Before they knew it,” Plutarch says, “they were tributary subjects instead of allies.” Naxos tried to leave and was forced back after a siege; about 465 BCE rebellious Thasos lost its walls and fleet.</p>
-    <h3>Athena’s sixtieth</h3>
-    <p>In 454/3 BCE the treasury moved from Delos to Athens. From then on Athena took one-sixtieth of every payment, and the amounts were carved on marble slabs on the Acropolis.</p>
+    <p>Most allies paid money rather than crew warships, and Athens’ navy grew on it. “Before they knew it,” says Plutarch, “they were tributary subjects instead of allies.” Naxos tried to leave and was besieged back in; rebellious Thasos lost its walls and fleet.</p>
+    <h3>Walls and stones</h3>
+    <p>About 458–457 BCE Athens began Long Walls to the sea: 40 stades, roughly 6–7 km, to the Piraeus, says Thucydides. In 454/3 the treasury moved from Delos to Athens.</p>
   </div>
 
   <!-- ===== the price of protection (right page, lower band) ===== -->
   <div style="grid-column: c13 / c18e; grid-row: r9 / r12e; display: flex; flex-direction: column; gap: 1.6mm">
-    <h3 class="subhead" style="margin-bottom:.6mm">What the allies paid each year</h3>
+    <h3 class="subhead" style="margin-bottom:.6mm">What the allies paid each year, in talents</h3>
     <svg class="chart" viewBox="0 0 263 133" style="width:100%; height:auto; display:block" role="img" aria-label="Bar chart of yearly tribute in talents. 454/3 BCE: Aegina 30, Abdera about 12.9, Thasos 3, Daskyleion 500 drachmas. 442/1 BCE: Byzantium about 15.7, Lampsacus 12, Cyzicus 9.">
       <g stroke="#D8CDB9" stroke-width=".45"><path d="M66 6 V121"/><path d="M128 6 V121"/><path d="M190 6 V121"/><path d="M252 6 V121"/></g>
-      <text x="66" y="130" text-anchor="middle" class="it">0</text><text x="128" y="130" text-anchor="middle" class="it">10</text><text x="190" y="130" text-anchor="middle" class="it">20</text><text x="252" y="130" text-anchor="middle" class="it">30 talents</text>
+      <text x="66" y="130" text-anchor="middle" class="it">0</text><text x="128" y="130" text-anchor="middle" class="it">10</text><text x="190" y="130" text-anchor="middle" class="it">20</text><text x="252" y="130" text-anchor="middle" class="it">30</text>
       <text x="0" y="11" class="grp">FIRST LIST, 454/3 BCE</text>
       <text x="0" y="24">Aegina</text><rect x="66" y="16.5" width="186" height="10" fill="#1D5C85"/><text x="248" y="24.2" text-anchor="end" class="w">30</text>
       <text x="0" y="37">Abdera</text><rect x="66" y="29.5" width="79.7" height="10" fill="#1D5C85"/><text x="148.7" y="37.2">about 12.9</text>
@@ -122,12 +133,12 @@
       <text x="0" y="104">Lampsacus</text><rect x="66" y="96.5" width="74.4" height="10" fill="#6E9CC0"/><text x="143.4" y="104.2">12</text>
       <text x="0" y="117">Cyzicus</text><rect x="66" y="109.5" width="55.8" height="10" fill="#6E9CC0"/><text x="124.8" y="117.2">9</text>
     </svg>
-    <p class="src">The stones record Athena’s share: one-sixtieth of each payment, a mina (100 drachmas) in every talent of 6,000 drachmas. Full payments, shown here, were 60 times larger. Thasos paid 3 talents in 454/3; from 443, 30. Thucydides puts the tribute in 431 BCE at 600 talents a year; scholars reading the stones estimate about 350–400.</p>
+    <p class="src">The stones record Athena’s share: one-sixtieth, a mina in every talent of 6,000 drachmas. Full payments, shown here, were 60 times larger. Thasos paid 30 talents from 443. Thucydides puts the tribute in 431 BCE at 600 talents a year; scholars reading the stones estimate about 350–400.</p>
   </div>
 
   <figure class="fig cap-side" style="grid-column: c19 / c24e; grid-row: r9 / r12e; --cap-w: 40mm">
     <img data-img="c25s1-erechtheid-list" style="--pos: 50% 50%" alt="A tall marble slab carved with columns of names">
-    <figcaption><b>One tribe, one year.</b> Men of the Athenian tribe Erechtheis who died in 460/459 BCE “in Cyprus, in Egypt, in Phoenicia, in Halieis, in Aegina, at Megara” (tr. Attic Inscriptions Online, S. Lambert and R. Osborne): about 177 names, including two generals and a seer. Marble, 147 cm tall. Louvre.</figcaption>
+    <figcaption><b>One tribe, one year.</b> About 177 men of the tribe Erechtheis who died in 460/459 BCE “in Cyprus, in Egypt, in Phoenicia, in Halieis, in Aegina, at Megara” (tr. S. Lambert and R. Osborne, Attic Inscriptions Online). Marble, 147 cm tall. Louvre.</figcaption>
   </figure>
 
 </section>
