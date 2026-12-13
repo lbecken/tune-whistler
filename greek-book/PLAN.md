@@ -285,3 +285,4 @@ Several research items were only verified at headline level. Every chapter gets 
 - Briefs are kept in research/briefs/ (copies of the scratchpad briefs: research-common, verify-common, write-common, part5/6/7 addenda). Part VII spread plan is in research/briefs/part7-addendum.md.
 - Working rule from Part VII on: at most about five agents at a time; reviews batched.
 - Agents (resume by id after a usage-limit cut-off): Ch36 s1 writer a6c1f06ba5abc2d4c; Ch36 s2 writer a810194d691f04a08; Part VI timeline writer a5293069dec276278; Ch33 s3 writer a1a2607bef413554b; Ch37 researcher a554bf25dfc3bf320.
+- More agents: Ch38 researcher ab1d92734a97f164d; Ch39 researcher aab5bea3ad772cd12; Ch40 researcher a36608d9f77ddfadd. Ch41 researcher not yet launched (brief: sculpture, philosophies, Seven Wonders; Lighthouse lives in Ch39, Zeus at Olympia in Ch17).
