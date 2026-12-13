@@ -1,5 +1,7 @@
 # Research dossier: Chapter 34, Socrates, Plato, Aristotle (4 spreads)
 
+Verifier: independent adversarial check, 13 Dec 2026. Every numbered claim and each proposed Mythbuster is tagged **[OK]**, **[FIXED]**, **[HEDGE]** or **[CUT]** with a **Verifier** note saying what was opened. Claim text is left as the researcher wrote it; where it is wrong, the note and the Verification log at the end give the correct wording. **Writers: print only from the "Safe-to-print summary" and the tables in the Verification log.** Two quotations in this dossier come from a post-1930 Loeb reprint and differ from the 1914 first printing (claims 2.10, 2.15): see Corrections.
+
 Researcher: first-pass deep research, 13 Dec 2026. Part VI. Brief (PLAN.md line 139): "the questioning method, the trial and the hemlock; Plato's Academy and the Cave; Aristotle, who studied everything; one teacher-pupil chain that runs on to Alexander."
 
 Spreads: **s1** Socrates and his questions · **s2** The trial and the hemlock (399 BCE) · **s3** Plato: Academy, Cave, Republic, Sicily · **s4** Aristotle: Lyceum, animals, logic, Alexander.
@@ -43,53 +45,97 @@ Three men, one chain. Socrates (469–399) wrote nothing and was put to death by
 
 ### A. Who he was (what is securely known)
 
-1.1 **Socrates was the son of Sophroniscus, a sculptor (stoneworker), and Phaenarete, a midwife, of the deme Alopece.** — DL 2.18, Hicks 1925 vol. I p. 149 (https://archive.org/details/livesofeminentph01diog); midwife mother also in Plato, *Theaetetus* 149a, Jowett 1892 vol. IV p. 201 ("I am the son of a midwife, brave and burly, whose name was Phaenarete"); SEP "Socrates" (https://plato.stanford.edu/entries/socrates/, §2.1) — high. Note: "sculptor" (DL) vs "stoneworker" (SEP): the Greek trade covers both. Alopece lay just south-east of the city walls (Pleiades 579858).
+1.1 [OK] **Socrates was the son of Sophroniscus, a sculptor (stoneworker), and Phaenarete, a midwife, of the deme Alopece.** — DL 2.18, Hicks 1925 vol. I p. 149 (https://archive.org/details/livesofeminentph01diog); midwife mother also in Plato, *Theaetetus* 149a, Jowett 1892 vol. IV p. 201 ("I am the son of a midwife, brave and burly, whose name was Phaenarete"); SEP "Socrates" (https://plato.stanford.edu/entries/socrates/, §2.1) — high. Note: "sculptor" (DL) vs "stoneworker" (SEP): the Greek trade covers both. Alopece lay just south-east of the city walls (Pleiades 579858).
 
-1.2 **Born 469/8 BCE; died 399 BCE aged about 70.** — DL 2.44, Hicks p. 175 (born archonship of Apsephion, Ol. 77.4, on 6 Thargelion; died Ol. 95.1 "at the age of seventy"; "some say he was sixty"); SEP §2.1 (469–399) — high for the dates; the birthday (6 Thargelion) is a late tradition, low.
+> **Verifier [OK]:** Hicks 1925 vol. I p. 149 (OCR checked): "and of Phaenarete, a midwife"; Theaetetus 149a Jowett 1892 vol. IV p. 201 wording exact. House form: Alopece (Hicks); Pleiades 579858 "Alopeke" 37.95, 23.75.
 
-1.3 **He fought as a hoplite at Potidaea (432–430), Delium (424) and Amphipolis (422).** — Plato, *Apology* 28e, Fowler 1914 p. ~105: "both at Potidaea and at Amphipolis and at Delium, I remained where they stationed me"; DL 2.22–23, Hicks p. 153; SEP §2.1 — high. Note: SEP gives Delium as 424 in one passage and 423 in another; 424 is standard. Hoplite status implies he was not destitute early in life (SEP).
+1.2 [OK] **Born 469/8 BCE; died 399 BCE aged about 70.** — DL 2.44, Hicks p. 175 (born archonship of Apsephion, Ol. 77.4, on 6 Thargelion; died Ol. 95.1 "at the age of seventy"; "some say he was sixty"); SEP §2.1 (469–399) — high for the dates; the birthday (6 Thargelion) is a late tradition, low.
 
-1.4 **At Potidaea he saved Alcibiades and let Alcibiades take the prize for valor; on the retreat from Delium he walked calmly, "stalking like a pelican."** — Plato, *Symposium* 220d–221b, Jowett vol. I pp. 591–592 ("stalking like a pelican, and rolling his eyes", Alcibiades quoting Aristophanes); DL 2.23, Hicks p. 153 (DL also says that at Delium he saved Xenophon, who had fallen from his horse) — high that Plato says it; the Xenophon rescue is DL only, low (Xenophon was a boy in 424; the story is chronologically doubtful — **do not print**).
+> **Verifier [OK]:** DL 2.44, Hicks p. 175 (OCR checked): archonship of Apsephion, Ol. 77.4, 6 Thargelion; died Ol. 95.1 "at the age of seventy… but some say he was sixty". SEP "Socrates" (Nails and Monoson, opened): 469–399. Plato, Apology 17d, Fowler 1914 p. 71: "although I am seventy years old" (the Greek says "more than seventy"; Jowett vol. II: "more than seventy years of age"). Do not print the birthday.
 
-1.5 **Potidaea endurance stories: barefoot on the ice; stood thinking from dawn to the next dawn, then prayed to the Sun.** — *Symposium* 220a–d, Jowett vol. I p. 591: "with his bare feet on the ice"; "from early dawn until noon… There he stood until the following morning; and with the return of light he offered up a prayer to the sun" — high that Plato's Alcibiades says it.
+1.3 [OK] **He fought as a hoplite at Potidaea (432–430), Delium (424) and Amphipolis (422).** — Plato, *Apology* 28e, Fowler 1914 p. ~105: "both at Potidaea and at Amphipolis and at Delium, I remained where they stationed me"; DL 2.22–23, Hicks p. 153; SEP §2.1 — high. Note: SEP gives Delium as 424 in one passage and 423 in another; 424 is standard. Hoplite status implies he was not destitute early in life (SEP).
 
-1.6 **In 406, as one of the presiding councillors, he opposed trying the Arginusae generals together; under the Thirty (404) he refused to arrest Leon of Salamis and "simply went home".** — *Apology* 32b–d, Fowler p. ~117: "my tribe held the presidency when you wished to judge collectively, not severally, the ten generals who had failed to gather up the slain after the naval battle"; "the Thirty sent for me with four others to come to the rotunda and ordered us to bring Leon the Salaminian… the other four went to Salamis and arrested Leon, but I simply went home"; DL 2.24, Hicks p. 155 — high. Note: "the rotunda" is the Tholos, no. 8 on the Ch. 29 Agora plan. A good map link.
+> **Verifier [OK]:** Fowler 1914 (first printing, archive 30081001351083) p. 105, wording exact. SEP chronology: Delium 424 (SEP elsewhere ties Clouds to "within a year of the battle of Delium (423)"); print 424.
 
-1.7 **His looks: snub nose, bulging eyes; Alcibiades compares him to Silenus busts that open to show gods inside.** — *Theaetetus* 143e, Jowett vol. IV p. 195 ("he has a snub nose and projecting eyes, although these features are less marked in him than in you"); *Symposium* 215a–b, Jowett vol. I p. 586 ("he is exactly like the busts of Silenus, which are set up in the statuaries' shops… they are made to open in the middle, and have images of gods inside them… like Marsyas the satyr") — high.
+1.4 [OK] **At Potidaea he saved Alcibiades and let Alcibiades take the prize for valor; on the retreat from Delium he walked calmly, "stalking like a pelican."** — Plato, *Symposium* 220d–221b, Jowett vol. I pp. 591–592 ("stalking like a pelican, and rolling his eyes", Alcibiades quoting Aristophanes); DL 2.23, Hicks p. 153 (DL also says that at Delium he saved Xenophon, who had fallen from his horse) — high that Plato says it; the Xenophon rescue is DL only, low (Xenophon was a boy in 424; the story is chronologically doubtful — **do not print**).
 
-1.8 **Surviving portraits are Roman copies; the best known are the Naples herm (with a quotation from Plato's *Crito*), the Louvre bust and the Vatican herms.** — Cambridge Museum of Classical Archaeology cast record (Naples NM 1118, h. 0.52 m, inscribed "Socrates" plus a passage from *Crito*, IG XIV 1214); Commons metadata for Louvre and Vatican pieces (image list §7) — medium (museum records not opened for Naples/Louvre/Vatican). **Portrait "Type A / Type B" labels and attributions to Lysippus for any surviving head: UNVERIFIED** (Commons says only "perhaps after Lysippos"). DL 2.43 says the Athenians later set up a bronze of Socrates by Lysippus in the Pompeion (Hicks p. 173) — low (late, unsupported).
+> **Verifier [OK]:** Symposium 221b, Jowett vol. I p. 591–592 "stalking like a pelican, and rolling his eyes" (OCR "roiling" is a scan error). The Xenophon-rescue story stays out.
 
-1.9 **Socrates wrote nothing. Our sources are Aristophanes (a comic poet who knew him alive), Plato and Xenophon (pupils writing after his death), and Aristotle (born after it).** — SEP "Socrates" §2 ("The Socratic problem"): Aristophanes is "our earliest extant source… the only one who can claim to have known Socrates in vigorous midlife" — high. This is the "Socratic problem": the pictures disagree, so "the historical Socrates" is partly a reconstruction.
+1.5 [OK] **Potidaea endurance stories: barefoot on the ice; stood thinking from dawn to the next dawn, then prayed to the Sun.** — *Symposium* 220a–d, Jowett vol. I p. 591: "with his bare feet on the ice"; "from early dawn until noon… There he stood until the following morning; and with the return of light he offered up a prayer to the sun" — high that Plato's Alcibiades says it.
+
+> **Verifier [OK]:** Jowett vol. I p. 591 wording exact (checked in OCR).
+
+1.6 [OK] **In 406, as one of the presiding councillors, he opposed trying the Arginusae generals together; under the Thirty (404) he refused to arrest Leon of Salamis and "simply went home".** — *Apology* 32b–d, Fowler p. ~117: "my tribe held the presidency when you wished to judge collectively, not severally, the ten generals who had failed to gather up the slain after the naval battle"; "the Thirty sent for me with four others to come to the rotunda and ordered us to bring Leon the Salaminian… the other four went to Salamis and arrested Leon, but I simply went home"; DL 2.24, Hicks p. 155 — high. Note: "the rotunda" is the Tholos, no. 8 on the Ch. 29 Agora plan. A good map link.
+
+> **Verifier [OK]:** Fowler 1914 pp. ~115–117, both passages exact. The Arginusae battle belongs to Ch. 33 (its dossier claim 87 leaves Socrates' role to Ch. 34).
+
+1.7 [OK] **His looks: snub nose, bulging eyes; Alcibiades compares him to Silenus busts that open to show gods inside.** — *Theaetetus* 143e, Jowett vol. IV p. 195 ("he has a snub nose and projecting eyes, although these features are less marked in him than in you"); *Symposium* 215a–b, Jowett vol. I p. 586 ("he is exactly like the busts of Silenus, which are set up in the statuaries' shops… they are made to open in the middle, and have images of gods inside them… like Marsyas the satyr") — high.
+
+> **Verifier [OK]:** Theaetetus 143e (Jowett vol. IV) and Symposium 215a–b (Jowett vol. I p. 586) wording exact.
+
+1.8 [HEDGE] **Surviving portraits are Roman copies; the best known are the Naples herm (with a quotation from Plato's *Crito*), the Louvre bust and the Vatican herms.** — Cambridge Museum of Classical Archaeology cast record (Naples NM 1118, h. 0.52 m, inscribed "Socrates" plus a passage from *Crito*, IG XIV 1214); Commons metadata for Louvre and Vatican pieces (image list §7) — medium (museum records not opened for Naples/Louvre/Vatican). **Portrait "Type A / Type B" labels and attributions to Lysippus for any surviving head: UNVERIFIED** (Commons says only "perhaps after Lysippos"). DL 2.43 says the Athenians later set up a bronze of Socrates by Lysippus in the Pompeion (Hicks p. 173) — low (late, unsupported).
+
+> **Verifier [HEDGE]:** Only Commons metadata opened for Louvre/Vatican heads (the Louvre file says "perhaps a copy of a lost bronze statue made by Lysippos"). Naples herm: no free image and no museum record opened. DL 2.43 (Hicks p. 173, opened) does say the Athenians set up a bronze by Lysippus "in the hall of processions": print only as "a later writer says". Safe caption: "Roman marble copy of a Greek portrait made after Socrates' death." No Type A/B labels.
+
+1.9 [OK] **Socrates wrote nothing. Our sources are Aristophanes (a comic poet who knew him alive), Plato and Xenophon (pupils writing after his death), and Aristotle (born after it).** — SEP "Socrates" §2 ("The Socratic problem"): Aristophanes is "our earliest extant source… the only one who can claim to have known Socrates in vigorous midlife" — high. This is the "Socratic problem": the pictures disagree, so "the historical Socrates" is partly a reconstruction.
+
+> **Verifier [OK]:** SEP §2.1 wording exact: "Our earliest extant source—and the only one who can claim to have known Socrates in vigorous midlife—is the playwright Aristophanes."
 
 ### B. Aristophanes' *Clouds* (423 BCE) — the promise from Ch. 28 and Ch. 32
 
-1.10 **In *Clouds* (423 BCE) Aristophanes puts Socrates in a "thinking-house" (*phrontisterion*), measuring how far a flea jumps.** — Rogers, Aristophanes vol. I, Loeb 1924: *Clouds* 94, p. ~273 ("That is the thinking-house of sapient souls"; Rogers notes φροντιστήριον "is apparently the invention of Aristophanes"); 144–152, p. 277 (flea in wax "Persian slippers") — high. **Already printed:** Ch. 28 s2 (basket; *Clouds* 225 "I walk on air…") and Ch. 32 s2 ("sky-gazing teacher of clever argument"). **Use the flea passage or the thinking-house, not line 225.**
+1.10 [OK] **In *Clouds* (423 BCE) Aristophanes puts Socrates in a "thinking-house" (*phrontisterion*), measuring how far a flea jumps.** — Rogers, Aristophanes vol. I, Loeb 1924: *Clouds* 94, p. ~273 ("That is the thinking-house of sapient souls"; Rogers notes φροντιστήριον "is apparently the invention of Aristophanes"); 144–152, p. 277 (flea in wax "Persian slippers") — high. **Already printed:** Ch. 28 s2 (basket; *Clouds* 225 "I walk on air…") and Ch. 32 s2 ("sky-gazing teacher of clever argument"). **Use the flea passage or the thinking-house, not line 225.**
 
-1.11 **Plato's Socrates names the play at his trial as the source of the old prejudice.** — *Apology* 19b–c, Fowler 1914 p. ~75 (plato01plat OCR, checked): "For you yourselves saw these things in Aristophanes' comedy, a Socrates being carried about there, proclaiming that he was treading on air and uttering a vast deal of other nonsense, about which I know nothing, either much or little." — high. The "old accusation" just before it: "Socrates is a criminal and a busybody, investigating the things beneath the earth and in the heavens and making the weaker argument stronger and teaching others these same things." DL 2.38 says Anytus "stirred up Aristophanes" (Hicks p. 169) — low (late; *Clouds* is 24 years before the trial: 423 − 399 = 24 ✓).
+> **Verifier [OK]:** Rogers, Aristophanes vol. I, Loeb, "First Printed 1924" (archive aristophaneswith01arisuoft): line 94 "That is the thinking-house of sapient souls"; flea passage lines 144–152 on p. 277, wording exact (two short speeches, "How did he measure this?" / "Most cleverly.", fall between "Socrates's head." and "He warmed some wax": keep the ellipsis). Rogers' note on the word was not re-checked: do not print it.
+
+1.11 [OK] **Plato's Socrates names the play at his trial as the source of the old prejudice.** — *Apology* 19b–c, Fowler 1914 p. ~75 (plato01plat OCR, checked): "For you yourselves saw these things in Aristophanes' comedy, a Socrates being carried about there, proclaiming that he was treading on air and uttering a vast deal of other nonsense, about which I know nothing, either much or little." — high. The "old accusation" just before it: "Socrates is a criminal and a busybody, investigating the things beneath the earth and in the heavens and making the weaker argument stronger and teaching others these same things." DL 2.38 says Anytus "stirred up Aristophanes" (Hicks p. 169) — low (late; *Clouds* is 24 years before the trial: 423 − 399 = 24 ✓).
+
+> **Verifier [OK]:** Fowler 1914, Apology 19b–c, wording exact (OCR of first printing).
 
 ### C. The oracle, the "wisdom" of ignorance, the method
 
-1.12 **Chaerephon asked Delphi whether anyone was wiser than Socrates; the Pythia said no one was.** — *Apology* 20e–21a, Fowler p. ~81; Jowett vol. II p. ~113; DL 2.37 — high that Plato says it. **Already printed** in Ch. 12 s2 (Fowler wording): refer back, do not reprint the quotation.
+1.12 [OK] **Chaerephon asked Delphi whether anyone was wiser than Socrates; the Pythia said no one was.** — *Apology* 20e–21a, Fowler p. ~81; Jowett vol. II p. ~113; DL 2.37 — high that Plato says it. **Already printed** in Ch. 12 s2 (Fowler wording): refer back, do not reprint the quotation.
 
-1.13 **Socrates' conclusion (Apology 21d): he is wiser only in not thinking he knows what he does not know.** — Fowler p. ~83 (plato01plat): "I am wiser than this man; for neither of us really knows anything fine and good, but this man thinks he knows something when he does not, whereas I, as I do not know anything, do not think I do either. I seem, then, in just this little thing to be wiser than this man at any rate, that what I do not know I do not think I know either." Jowett vol. II pp. 113–114: "I neither know nor think that I know" — high. **This is the basis of the s1 Mythbuster** (popular errors §4, no. 1).
+> **Verifier [OK]:** Printed: spreads/p2-c12-s2-asking-the-gods.html line 112–114 ("Is anyone wiser than Socrates?", Fowler 1914, xref Ch. 34). Refer back; do not reprint.
 
-1.14 **The method (*elenchus*, "testing/refutation"): ask for a definition, get the speaker to agree to other statements, show that they contradict the definition.** — worked example in claim 1.15; method described SEP §2.2 — high (the name *elenchus* is the modern scholarly term for the procedure, drawn from Plato's verb ἐλέγχω).
+1.13 [OK] **Socrates' conclusion (Apology 21d): he is wiser only in not thinking he knows what he does not know.** — Fowler p. ~83 (plato01plat): "I am wiser than this man; for neither of us really knows anything fine and good, but this man thinks he knows something when he does not, whereas I, as I do not know anything, do not think I do either. I seem, then, in just this little thing to be wiser than this man at any rate, that what I do not know I do not think I know either." Jowett vol. II pp. 113–114: "I neither know nor think that I know" — high. **This is the basis of the s1 Mythbuster** (popular errors §4, no. 1).
 
-1.15 **Worked example (*Euthyphro*, outside the King Archon's portico, shortly before the trial):** Euthyphro says holy = what is dear to the gods; Socrates gets him to agree that the gods quarrel; so the same act is both loved and hated by gods, and so both holy and unholy. — Fowler 1914, *Euthyphro* 6e–8a, pp. ~23–29: EUTHYPHRO: "Well then, what is dear to the gods is holy, and what is not dear to them is unholy." … SOCRATES: "Then, as it seems, the same things are hated and loved by the gods, and the same things would be dear and hateful to the gods." EUTHYPHRO: "So it seems." SOCRATES: "And then the same things would be both holy and unholy, Euthyphro, according to this statement." EUTHYPHRO: "I suppose so." — high. Note: setting is at *Euthyphro* 2a: "the portico where the king archon sits" = the Royal Stoa, no. 1 on the Ch. 29 Agora plan. The dialogue ends with no answer: that is typical.
+> **Verifier [OK]:** Page image opened: Fowler 1914 first printing p. 83, wording exact ("I am wiser than this man; … what I do not know I do not think I know either."). Jowett 1892 vol. II pp. 113–114: "I neither know nor think that I know" (OCR checked). See the Mythbuster note below for Cicero and Diogenes.
 
-1.16 **"Midwife" image: Socrates says he helps others give birth to ideas.** — *Theaetetus* 149a ff., Jowett vol. IV p. 201 (opening only copied) — medium (the wider midwife passage was not copied; quote only 149a).
+1.14 [OK] **The method (*elenchus*, "testing/refutation"): ask for a definition, get the speaker to agree to other statements, show that they contradict the definition.** — worked example in claim 1.15; method described SEP §2.2 — high (the name *elenchus* is the modern scholarly term for the procedure, drawn from Plato's verb ἐλέγχω).
 
-1.17 **The *daimonion*: a "sign" or voice since childhood that only ever held him back.** — *Apology* 31c–d, Fowler p. ~115: "something divine and spiritual comes to me… I have had this from my childhood; it is a sort of voice that comes to me, and when it comes it always holds me back from what I am thinking of doing, but never urges me forward" — high. Note: Plato's Socrates links it to the "new spiritual beings" charge (24b; s2).
+> **Verifier [OK]:** Procedure as described is the standard reading; "elenchus" is the modern label. Keep it as a description, not a quotation.
 
-1.18 **"The unexamined life is not worth living" is Plato's Socrates at his trial, after the verdict.** — *Apology* 38a, Fowler p. ~133; Jowett vol. II p. 131 (identical words: "the unexamined life is not worth living") — high. Both translators agree; a safe quotation. Context: he says this explaining why he cannot keep quiet in exile.
+1.15 [OK] **Worked example (*Euthyphro*, outside the King Archon's portico, shortly before the trial):** Euthyphro says holy = what is dear to the gods; Socrates gets him to agree that the gods quarrel; so the same act is both loved and hated by gods, and so both holy and unholy. — Fowler 1914, *Euthyphro* 6e–8a, pp. ~23–29: EUTHYPHRO: "Well then, what is dear to the gods is holy, and what is not dear to them is unholy." … SOCRATES: "Then, as it seems, the same things are hated and loved by the gods, and the same things would be dear and hateful to the gods." EUTHYPHRO: "So it seems." SOCRATES: "And then the same things would be both holy and unholy, Euthyphro, according to this statement." EUTHYPHRO: "I suppose so." — high. Note: setting is at *Euthyphro* 2a: "the portico where the king archon sits" = the Royal Stoa, no. 1 on the Ch. 29 Agora plan. The dialogue ends with no answer: that is typical.
 
-1.19 **He taught in public places: Plato's *Euthyphro* opens with Euthyphro asking why Socrates has left "your accustomed haunts in the Lyceum".** — Fowler, *Euthyphro* 2a, p. ~7 — high. Note: this links s1 to s4: Aristotle's later school used the same Lyceum.
+> **Verifier [OK]:** Fowler 1914 Euthyphro 6e–8a, pp. ~23–29: all four lines exact (OCR); 2a "the portico where the king archon sits" p. 7 exact.
 
-1.20 **Simon the cobbler, whose shop Socrates is said to have visited.** — Not printed in spreads. Research/29 claim 1.7 (Agora XIV p. 174, "It is hardly rash to assume…", cup P 22998 inscribed with Simon's name) — HEDGE: a house near the Agora boundary with hobnails and a cup with "Simon" is *probably* the shop of the Simon of the later stories. Use "may be" only.
+1.16 [OK] **"Midwife" image: Socrates says he helps others give birth to ideas.** — *Theaetetus* 149a ff., Jowett vol. IV p. 201 (opening only copied) — medium (the wider midwife passage was not copied; quote only 149a).
 
-1.21 **Socrates took no fees, unlike the sophists (Ch. 32 s2).** — *Apology* 19d–e, 31b–c (Fowler; the "poverty as witness" passage at 31c located but not copied) — medium. Xenophon *Oec.* 2.3 gives his total property as about five minas (cited by SEP §2.1; Xenophon passage not opened) — medium.
+> **Verifier [OK]:** Only 149a checked (Jowett vol. IV p. 201).
+
+1.17 [OK] **The *daimonion*: a "sign" or voice since childhood that only ever held him back.** — *Apology* 31c–d, Fowler p. ~115: "something divine and spiritual comes to me… I have had this from my childhood; it is a sort of voice that comes to me, and when it comes it always holds me back from what I am thinking of doing, but never urges me forward" — high. Note: Plato's Socrates links it to the "new spiritual beings" charge (24b; s2).
+
+> **Verifier [OK]:** Fowler 1914 p. 115 (first-printing OCR damaged; same words legible, and identical in the later reprint plato01plat).
+
+1.18 [OK] **"The unexamined life is not worth living" is Plato's Socrates at his trial, after the verdict.** — *Apology* 38a, Fowler p. ~133; Jowett vol. II p. 131 (identical words: "the unexamined life is not worth living") — high. Both translators agree; a safe quotation. Context: he says this explaining why he cannot keep quiet in exile.
+
+> **Verifier [OK]:** Page images opened: Fowler 1914 p. 133: "and that the unexamined life is not worth living"; Jowett 1892 vol. II p. 131: "and that the unexamined life is not worth living". Spoken after the guilty verdict, in the counter-penalty speech.
+
+1.19 [OK] **He taught in public places: Plato's *Euthyphro* opens with Euthyphro asking why Socrates has left "your accustomed haunts in the Lyceum".** — Fowler, *Euthyphro* 2a, p. ~7 — high. Note: this links s1 to s4: Aristotle's later school used the same Lyceum.
+
+> **Verifier [OK]:** Fowler 1914 Euthyphro 2a p. 7 exact.
+
+1.20 [HEDGE] **Simon the cobbler, whose shop Socrates is said to have visited.** — Not printed in spreads. Research/29 claim 1.7 (Agora XIV p. 174, "It is hardly rash to assume…", cup P 22998 inscribed with Simon's name) — HEDGE: a house near the Agora boundary with hobnails and a cup with "Simon" is *probably* the shop of the Simon of the later stories. Use "may be" only.
+
+> **Verifier [HEDGE]:** Already printed: spreads/p5-c29-s1-morning-at-home.html line 2785 says the house was "probably the shop of Simon the shoemaker, whom later writers describe as a friend of Socrates." Do not repeat; a one-line back-reference at most, using the printed "probably".
+
+1.21 [FIXED] **Socrates took no fees, unlike the sophists (Ch. 32 s2).** — *Apology* 19d–e, 31b–c (Fowler; the "poverty as witness" passage at 31c located but not copied) — medium. Xenophon *Oec.* 2.3 gives his total property as about five minas (cited by SEP §2.1; Xenophon passage not opened) — medium.
+
+> **Verifier [FIXED]:** Gaps filled. Fowler 1914 Apology 19d–e: "if you have heard from anyone that I undertake to teach people and that I make money by it, that is not true" (OCR); 31b–c: "I have a sufficient witness that I speak the truth, namely, my poverty." Xenophon, Oeconomicus 2.3, Marchant, Loeb 1923 (archive xenophonmemorabi0000ecma_f0x5): "the whole of my goods and chattels, including the house, might readily sell for five minae."
 
 **s1 Mythbuster (proposed):** "Socrates said 'I know that I know nothing.'" — Not in Plato. Plato's Socrates says "what I do not know I do not think I know either" (*Apology* 21d, Fowler 1914). The snappy formula is a later paraphrase. (Later source of the formula: Cicero, *Academica* 1.16, is often cited — **UNVERIFIED, not opened**; do not name Cicero in print without checking.)
+
+> **Verifier [HEDGE]:** Real popular error, but frame it fairly. Plato's Socrates never says "I know that I know nothing" (Fowler 1914 p. 83 and Jowett vol. II pp. 113–114 checked). The formula is a later summary: Cicero, Academica 1.16 (45 BCE; Latin opened at The Latin Library): "ipse se nihil scire, id unum sciat" ("he knew this one thing, that he knew nothing" — my literal paraphrase); and Diogenes Laertius 2.32, Hicks p. 163: "he knew nothing except just the fact of his ignorance" (quotable, Hicks 1925). Safe Mythbuster: "Plato's Socrates says only that he does not think he knows what he does not know. The snappy version comes from later writers such as Cicero, 300 years on."
 
 ---
 
@@ -97,65 +143,115 @@ Three men, one chain. Socrates (469–399) wrote nothing and was put to death by
 
 ### A. The charge and the accusers
 
-2.1 **The charge (as preserved by Diogenes Laertius, who says Favorinus saw it in the Metroön, the city archive):** "This indictment and affidavit is sworn by Meletus, the son of Meletus of Pitthos, against Socrates, the son of Sophroniscus of Alopece: Socrates is guilty of refusing to recognize the gods recognized by the state, and of introducing other new divinities. He is also guilty of corrupting the youth. The penalty demanded is death." — DL 2.40, Hicks 1925 vol. I p. 171 — high that DL gives it; medium that it is the original document (a 2nd-c. CE report of an archive copy). Xenophon's version is near-identical: *Memorabilia* 1.1.1, Marchant 1923 p. 3 ("Socrates is guilty of rejecting the gods acknowledged by the state and of bringing in strange deities: he is also guilty of corrupting the youth"); Plato's Socrates paraphrases it at *Apology* 24b (Fowler: "Socrates is a wrongdoer because he corrupts the youth and does not believe in the gods the state believes in, but in other new spiritual beings"). Three sources agree: high for the substance.
+2.1 [OK] **The charge (as preserved by Diogenes Laertius, who says Favorinus saw it in the Metroön, the city archive):** "This indictment and affidavit is sworn by Meletus, the son of Meletus of Pitthos, against Socrates, the son of Sophroniscus of Alopece: Socrates is guilty of refusing to recognize the gods recognized by the state, and of introducing other new divinities. He is also guilty of corrupting the youth. The penalty demanded is death." — DL 2.40, Hicks 1925 vol. I p. 171 — high that DL gives it; medium that it is the original document (a 2nd-c. CE report of an archive copy). Xenophon's version is near-identical: *Memorabilia* 1.1.1, Marchant 1923 p. 3 ("Socrates is guilty of rejecting the gods acknowledged by the state and of bringing in strange deities: he is also guilty of corrupting the youth"); Plato's Socrates paraphrases it at *Apology* 24b (Fowler: "Socrates is a wrongdoer because he corrupts the youth and does not believe in the gods the state believes in, but in other new spiritual beings"). Three sources agree: high for the substance.
 
-2.2 **Three accusers: Meletus (who filed the charge), Anytus and Lycon.** — DL 2.38–39, Hicks pp. 169–171 (Anytus for "craftsmen and politicians", Lycon for the rhetoricians, Meletus for the poets — this sorting is from Plato, *Apology* 23e–24a, not re-copied); SEP §2.1 — high for the names.
+> **Verifier [OK]:** Page image opened: Hicks 1925 p. 171, affidavit wording exact. Marchant 1923 Memorabilia 1.1.1 exact (OCR "guilly"). Fowler 1914 Apology 24b p. 91 exact.
 
-2.3 **Meletus, as Plato describes him: "of the deme of Pitthus… with long hair and only a little beard, but with a hooked nose."** — *Euthyphro* 2b, Fowler p. ~7 — high (Plato's description). Fun caption detail.
+2.2 [OK] **Three accusers: Meletus (who filed the charge), Anytus and Lycon.** — DL 2.38–39, Hicks pp. 169–171 (Anytus for "craftsmen and politicians", Lycon for the rhetoricians, Meletus for the poets — this sorting is from Plato, *Apology* 23e–24a, not re-copied); SEP §2.1 — high for the names.
 
-2.4 **Anytus was a democratic leader who had returned from exile under the Thirty.** — SEP §2.1 — high.
+> **Verifier [OK]:** DL 2.38–39 and SEP ("Plato does not provide Meletus's prosecutorial speech or those of Anytus and Lycon, who had joined in the suit").
 
-2.5 **The trial was before a popular court (Ch. 26 covers juries). Plato does not give the jury's size; 500 or 501 is the modern assumption.** — Fowler's **introduction** (not Plato) says "a court of 501 (Apology, 36a)"; Burnet 1924 note on 36a5, pp. 150–151 ("If we assume a normal dicastery of 500… the 500 (or 501) dicasts") — medium. **Do not attribute "501" to Plato.** SEP describes jurors as "elderly, disabled, and impoverished volunteers who needed the meager three-obol pay" (SEP §2.1; jury pay already in Ch. 26).
+2.3 [OK] **Meletus, as Plato describes him: "of the deme of Pitthus… with long hair and only a little beard, but with a hooked nose."** — *Euthyphro* 2b, Fowler p. ~7 — high (Plato's description). Fun caption detail.
 
-2.6 **Political background: two of Socrates' former associates, Critias and Charmides, had been leaders under the Thirty (404–403); an amnesty of 403 forbade prosecuting old political crimes, so the charge was religious.** — Amnesty: *Ath. Pol.* 39.6, Kenyon (Gutenberg #26095): "There should be a general amnesty concerning past events towards all persons except the Thirty, the Ten, the Eleven, and the magistrates in Piraeus…"; Critias and Charmides: SEP §2.1; DL 3.1 (Plato's family tree). Aeschines, *Against Timarchus* 1.173 (345 BCE), paraphrased: the Athenians put "Socrates the sophist" to death because he had been the teacher of Critias, one of the Thirty — Perseus, Adams 1919 (paraphrase) — high for the facts; medium for "so the charge was religious" (a widely held scholarly inference, not a source statement). **Print as "many historians think".**
+> **Verifier [OK]:** Fowler 1914 Euthyphro 2b p. 7 exact.
+
+2.4 [HEDGE] **Anytus was a democratic leader who had returned from exile under the Thirty.** — SEP §2.1 — high.
+
+> **Verifier [HEDGE]:** SEP (opened) says only that Anytus was one of the exiles who returned in 403 and "a man hostile to Socrates". Safe: "Anytus, a democrat who had been in exile under the Thirty"; do not call him "leader".
+
+2.5 [HEDGE] **The trial was before a popular court (Ch. 26 covers juries). Plato does not give the jury's size; 500 or 501 is the modern assumption.** — Fowler's **introduction** (not Plato) says "a court of 501 (Apology, 36a)"; Burnet 1924 note on 36a5, pp. 150–151 ("If we assume a normal dicastery of 500… the 500 (or 501) dicasts") — medium. **Do not attribute "501" to Plato.** SEP describes jurors as "elderly, disabled, and impoverished volunteers who needed the meager three-obol pay" (SEP §2.1; jury pay already in Ch. 26).
+
+> **Verifier [HEDGE]:** Fowler's introduction (p. 64, OCR) says "Socrates was tried before a court of 501 (Apology, 36 a)" — but 36a gives no jury size; the 501 is Fowler's inference. Burnet 1924 note on 36a5 (pp. 150–151, OCR) assumes "a normal dicastery of 500" and thinks the 501 an error of Diogenes' source. Print: "a jury of several hundred citizens (probably about 500)".
+
+2.6 [HEDGE] **Political background: two of Socrates' former associates, Critias and Charmides, had been leaders under the Thirty (404–403); an amnesty of 403 forbade prosecuting old political crimes, so the charge was religious.** — Amnesty: *Ath. Pol.* 39.6, Kenyon (Gutenberg #26095): "There should be a general amnesty concerning past events towards all persons except the Thirty, the Ten, the Eleven, and the magistrates in Piraeus…"; Critias and Charmides: SEP §2.1; DL 3.1 (Plato's family tree). Aeschines, *Against Timarchus* 1.173 (345 BCE), paraphrased: the Athenians put "Socrates the sophist" to death because he had been the teacher of Critias, one of the Thirty — Perseus, Adams 1919 (paraphrase) — high for the facts; medium for "so the charge was religious" (a widely held scholarly inference, not a source statement). **Print as "many historians think".**
+
+> **Verifier [HEDGE]:** Aeschines 1.173 Greek checked (Perseus canonical-greekLit): "Σωκράτην μὲν τὸν σοφιστὴν ἀπεκτείνατε, ὅτι Κριτίαν ἐφάνη πεπαιδευκώς" ("you put to death Socrates the sophist because he was shown to have educated Critias"): paraphrase only. SEP confirms Critias and Charmides as Plato's relatives and associates of Socrates. "So the charge was religious" stays "many historians think". Amnesty: Ath. Pol. 39 — paraphrase (Kenyon text not compared to print).
 
 ### B. The votes and the penalty
 
-2.7 **Plato (contemporary, present at the trial): "if only thirty votes had been cast the other way, I should have been acquitted."** — *Apology* 36a, Fowler p. ~127; Jowett vol. II p. 130 ("had thirty votes gone over to the other side, I should have been acquitted") — high. Burnet confirms the reading "thirty" (τριάκοντα); the variant "three" has no manuscript authority (note on 36a5, p. 150).
+2.7 [FIXED] **Plato (contemporary, present at the trial): "if only thirty votes had been cast the other way, I should have been acquitted."** — *Apology* 36a, Fowler p. ~127; Jowett vol. II p. 130 ("had thirty votes gone over to the other side, I should have been acquitted") — high. Burnet confirms the reading "thirty" (τριάκοντα); the variant "three" has no manuscript authority (note on 36a5, p. 150).
 
-2.8 **The usual modern reconstruction: 280 guilty, 220 not guilty (court of 500).** — Burnet 1924, note on 36a5, pp. 150–151 (following Wilamowitz; "280 to 220 (or 221)") — medium (a reconstruction). **Arithmetic check:** 280 + 220 = 500 ✓; 30 switch → 250 + 250 = 500 ✓, a tie, and a tie acquitted. With 501 jurors: 280 + 221 = 501 ✓; 30 switch → 250 vs 251 → acquittal ✓.
+> **Verifier [FIXED]:** Page images opened. Fowler 1914 first printing p. 127: "Now, it seems, if only thirty votes had been cast the other way, I should have been acquitted." Jowett 1892 vol. II: the sentence is on p. 129, not p. 130 (p. 130 begins at 36c): "had thirty votes gone over to the other side, I should have been acquitted." Burnet 1924 p. 150: τριάκοντα is the reading of B and W; the vulgate "three" "has therefore no authority at all".
 
-2.9 **Diogenes Laertius gives different, later figures: guilty "by 281 votes more than those given for acquittal"; then death "with an accession of eighty fresh votes".** — DL 2.41–42, Hicks pp. 171–173 — high that DL says it; low as fact. Burnet: DL's "281 more" "is wholly inconsistent with the text"; 281 is "just the total number of votes for condemnation" if the court had 501 and the odd juror went to Meletus (pp. 150–151). **Penalty vote:** the common modern figure 360–140 (280 + 80 = 360; 500 − 360 = 140 ✓ arithmetic) is **UNVERIFIED — no opened source gives it.** Burnet's own note to the section "After the Sentence" (38c–42a; OCR clear, page number not legible) says: "there were eighty more votes for the sentence of death than for the verdict of guilty. That would give a division of 300 to 200. We have no means of checking this" — his 300–200 does not follow from 280 + 80 (= 360), and he does not explain it; treat as a slip. Burnet also reports that Wilamowitz and Schanz thought Socrates' third speech (after the sentence) "pure fiction" — a reminder that the *Apology* is Plato's composition, not a transcript. **Recommend printing no second-vote figure**, or "a larger majority" only. SEP: "there are no indications in the Greek text (at 35d and 38b) that the two votes were taken" (§2.1) — i.e. Plato does not narrate the second vote at all.
+2.8 [HEDGE] **The usual modern reconstruction: 280 guilty, 220 not guilty (court of 500).** — Burnet 1924, note on 36a5, pp. 150–151 (following Wilamowitz; "280 to 220 (or 221)") — medium (a reconstruction). **Arithmetic check:** 280 + 220 = 500 ✓; 30 switch → 250 + 250 = 500 ✓, a tie, and a tie acquitted. With 501 jurors: 280 + 221 = 501 ✓; 30 switch → 250 vs 251 → acquittal ✓.
 
-2.10 **Penalty: no fixed penalty; the accuser proposed death, the defendant a counter-penalty. Socrates first said free meals in the Prytaneum, then offered a mina, then thirty minas guaranteed by Plato, Crito, Critobulus and Apollodorus.** — *Apology* 36d–38b, Fowler p. ~133; Jowett vol. II p. 131 ("thirty minae"); Fowler's introduction for the procedure ("No penalty was prescribed by law") — high. Fowler (plato01plat OCR, checked) reads: "I might perhaps pay a mina of silver. So I propose that penalty; but Plato here, men of Athens, and Crito and Critobulus, and Apollodorus tell me to propose a fine of thirty minas, saying that they are sureties for it." The free-meals proposal (36d) is in Plato; DL 2.42 has it too (DL's sums: 25 drachmas, or 100 per Eubulides — late, low).
+> **Verifier [HEDGE]:** Burnet 1924 note on 36a5, pp. 150–151 (OCR, read in full): "If we assume a normal dicastery of 500, this would be satisfied by a vote of 280 to 220. The transference of 30 votes would then equalize the votes and secure an acquittal"; Burnet cites "Wilamowitz's own statement that the vote was 280 to 220 (or 221)". Sum check: 280 + 220 = 500 ✓; 250 + 250 = 500 tie → acquittal ✓ (Burnet cites Aeschines 3.252 for a tie acquitting). 501 version: 280 + 221 = 501; 30 switch → 250 v 251 ✓. A modern reconstruction: print only with "probably" or "historians work out".
 
-2.11 **"Plato here": the *Apology* is the one place Plato names himself as present at the trial.** — *Apology* 34a and 38b (38b copied above) — high for 38b.
+2.9 [FIXED] **Diogenes Laertius gives different, later figures: guilty "by 281 votes more than those given for acquittal"; then death "with an accession of eighty fresh votes".** — DL 2.41–42, Hicks pp. 171–173 — high that DL says it; low as fact. Burnet: DL's "281 more" "is wholly inconsistent with the text"; 281 is "just the total number of votes for condemnation" if the court had 501 and the odd juror went to Meletus (pp. 150–151). **Penalty vote:** the common modern figure 360–140 (280 + 80 = 360; 500 − 360 = 140 ✓ arithmetic) is **UNVERIFIED — no opened source gives it.** Burnet's own note to the section "After the Sentence" (38c–42a; OCR clear, page number not legible) says: "there were eighty more votes for the sentence of death than for the verdict of guilty. That would give a division of 300 to 200. We have no means of checking this" — his 300–200 does not follow from 280 + 80 (= 360), and he does not explain it; treat as a slip. Burnet also reports that Wilamowitz and Schanz thought Socrates' third speech (after the sentence) "pure fiction" — a reminder that the *Apology* is Plato's composition, not a transcript. **Recommend printing no second-vote figure**, or "a larger majority" only. SEP: "there are no indications in the Greek text (at 35d and 38b) that the two votes were taken" (§2.1) — i.e. Plato does not narrate the second vote at all.
 
-2.12 **Thirty minas was a lot: SEP calls it "six times his net worth".** — SEP §2.1 (citing Xen. *Oec.* 2.3.4–5) — medium. **Arithmetic:** 30 ÷ 6 = 5 minas net worth ✓ consistent with the Xenophon figure in 1.21.
+> **Verifier [FIXED]:** Page image opened: Hicks 1925 p. 171: "condemned by 281 votes more than those given for acquittal" and "Sentence of death was passed, with an accession of eighty fresh votes." Greek checked on the facing page (p. 170): διακοσίαις ὀγδοήκοντα μιᾷ πλείοσι ψήφοις τῶν ἀπολυουσῶν; προσθέντες ἄλλας ψήφους ὀγδοήκοντα. Burnet's 300–200 note is on p. 161 ("After the Sentence"), wording as quoted; unexplained. 360–140: no source opened anywhere in this check → CUT (popular figure; it is only 280 + 80 arithmetic on DL's late number). Print no second-vote figure.
+
+2.10 [FIXED] **Penalty: no fixed penalty; the accuser proposed death, the defendant a counter-penalty. Socrates first said free meals in the Prytaneum, then offered a mina, then thirty minas guaranteed by Plato, Crito, Critobulus and Apollodorus.** — *Apology* 36d–38b, Fowler p. ~133; Jowett vol. II p. 131 ("thirty minae"); Fowler's introduction for the procedure ("No penalty was prescribed by law") — high. Fowler (plato01plat OCR, checked) reads: "I might perhaps pay a mina of silver. So I propose that penalty; but Plato here, men of Athens, and Crito and Critobulus, and Apollodorus tell me to propose a fine of thirty minas, saying that they are sureties for it." The free-meals proposal (36d) is in Plato; DL 2.42 has it too (DL's sums: 25 drachmas, or 100 per Eubulides — late, low).
+
+> **Verifier [FIXED]:** Page image opened: Fowler 1914 FIRST printing p. 135 reads "and Crito and Critobulus, and Aristobulus tell me to propose a fine of thirty minas" — "Aristobulus" is a misprint for Apollodorus (corrected only in the later reprint the researcher used, plato01plat, which is post-1930). Do not quote Fowler for 38b. Quote Jowett 1892 vol. II p. 131: "Well, perhaps I could afford a mina, and therefore I propose that penalty: Plato, Crito, Critobulus, and Apollodorus, my friends here, bid me say thirty minae, and they will be the sureties." Free meals (36d): Jowett p. 130 (image) "maintenance in the Prytaneum". Fowler intro (p. 64): "No penalty was prescribed by law for the offence".
+
+2.11 [FIXED] **"Plato here": the *Apology* is the one place Plato names himself as present at the trial.** — *Apology* 34a and 38b (38b copied above) — high for 38b.
+
+> **Verifier [FIXED]:** Plato also names himself as present at 34a: Fowler 1914 p. 121 "whose brother is Plato here". Safe: "In the Apology Plato twice says he was in court (34a, 38b); in the Phaedo he says he was ill (59b)."
+
+2.12 [OK] **Thirty minas was a lot: SEP calls it "six times his net worth".** — SEP §2.1 (citing Xen. *Oec.* 2.3.4–5) — medium. **Arithmetic:** 30 ÷ 6 = 5 minas net worth ✓ consistent with the Xenophon figure in 1.21.
+
+> **Verifier [OK]:** SEP exact: "a fine of six times his net worth (Xenophon Oeconomicus 2.3.4–5), thirty minae". Marchant 1923 Oec. 2.3: five minae (opened). 5 × 6 = 30 ✓.
 
 ### C. Why the delay: the Delos ship
 
-2.13 **Execution waited about a month because a sacred ship had sailed for Delos the day before the trial, and no public execution could take place until it returned.** — Plato, *Phaedo* 58a–c, Fowler p. ~201: "the stern of the ship which the Athenians send to Delos was crowned on the day before the trial"; the ship "in which Theseus once went to Crete with the fourteen youths and maidens"; "no one may be publicly executed until the ship has gone to Delos and back"; Xenophon, *Mem.* 4.8.2, Marchant p. 353: "he was forced to live for thirty days after the verdict was given, because it was the month of the Delia, and the law did not allow any public execution to take place until the sacred embassy had returned from Delos" — high. **Link:** Theseus and the Minotaur (Part II chapter on heroes, if printed). Date: Thargelion (May–June) 399 per SEP — medium (inferred from the Delia).
+2.13 [FIXED] **Execution waited about a month because a sacred ship had sailed for Delos the day before the trial, and no public execution could take place until it returned.** — Plato, *Phaedo* 58a–c, Fowler p. ~201: "the stern of the ship which the Athenians send to Delos was crowned on the day before the trial"; the ship "in which Theseus once went to Crete with the fourteen youths and maidens"; "no one may be publicly executed until the ship has gone to Delos and back"; Xenophon, *Mem.* 4.8.2, Marchant p. 353: "he was forced to live for thirty days after the verdict was given, because it was the month of the Delia, and the law did not allow any public execution to take place until the sacred embassy had returned from Delos" — high. **Link:** Theseus and the Minotaur (Part II chapter on heroes, if printed). Date: Thargelion (May–June) 399 per SEP — medium (inferred from the Delia).
 
-2.14 **In the *Crito*, a friend offers escape; Socrates refuses, imagining the Laws of Athens questioning him.** — Fowler, *Crito* 50a–b, pp. ~174–175: "'Tell me, Socrates, what have you in mind to do? Are you not intending by this thing you are trying to do, to destroy us, the laws, and the entire state, so far as in you lies? Or do you think that state can exist and not be overturned, in which the decisions reached by the courts have no force but are made invalid and annulled by private persons?'" — high. SEP dates the *Crito* scene "a day or two before the end".
+> **Verifier [FIXED]:** Phaedo 58a–c Fowler 1914 pp. 201–203 exact; Mem. 4.8.2 Marchant 1923 exact (OCR). Correction: SEP puts the TRIAL in Thargelion (May–June 399); the death came about 30 days later (Xenophon). Print "spring 399… about a month later", not "executed in Thargelion".
+
+2.14 [OK] **In the *Crito*, a friend offers escape; Socrates refuses, imagining the Laws of Athens questioning him.** — Fowler, *Crito* 50a–b, pp. ~174–175: "'Tell me, Socrates, what have you in mind to do? Are you not intending by this thing you are trying to do, to destroy us, the laws, and the entire state, so far as in you lies? Or do you think that state can exist and not be overturned, in which the decisions reached by the courts have no force but are made invalid and annulled by private persons?'" — high. SEP dates the *Crito* scene "a day or two before the end".
+
+> **Verifier [OK]:** Fowler 1914 Crito 50a–b pp. 174–175 exact (first-printing OCR "wee" = "do").
 
 ### D. The death (tell it as Plato tells it)
 
-2.15 **Plato's account of the death, in full (Phaedo 117e–118a).** — Fowler 1914 pp. ~401–403 (quoted in §6, Q8). Sequence in Plato: Socrates drinks "very cheerfully and quietly"; walks until his legs are heavy; lies down; the man who gave the poison pinches his foot (no feeling), then his legs; coldness rises; Socrates uncovers his face and says "Crito, we owe a cock to Aesculapius. Pay it and do not neglect it"; later a movement; eyes fixed; Crito closes his mouth and eyes — high that this is Plato's account. **Spelling:** Fowler prints "Aesculapius"; house style is Asclepius — if quoting Fowler, keep his spelling inside the quotation or use Jowett, who prints "Asclepius" (vol. II p. 266).
+2.15 [FIXED] **Plato's account of the death, in full (Phaedo 117e–118a).** — Fowler 1914 pp. ~401–403 (quoted in §6, Q8). Sequence in Plato: Socrates drinks "very cheerfully and quietly"; walks until his legs are heavy; lies down; the man who gave the poison pinches his foot (no feeling), then his legs; coldness rises; Socrates uncovers his face and says "Crito, we owe a cock to Aesculapius. Pay it and do not neglect it"; later a movement; eyes fixed; Crito closes his mouth and eyes — high that this is Plato's account. **Spelling:** Fowler prints "Aesculapius"; house style is Asclepius — if quoting Fowler, keep his spelling inside the quotation or use Jowett, who prints "Asclepius" (vol. II p. 266).
 
-2.16 **Plato was not there.** — *Phaedo* 59b, Fowler p. ~205: "But Plato, I think, was ill" — high. The *Phaedo* is narrated by Phaedo to Echecrates, i.e. second-hand even within the fiction. Burnet: Plato "goes out of his way to let us know he was not" present.
+> **Verifier [FIXED]:** Page images opened: Fowler 1914 FIRST printing pp. 401 and 403. p. 401 reads "after a while examined his hands and legs" — NOT "feet and legs" (that is the later reprint; Greek πόδας = feet). Every other word of Q8 matches pp. 401–403. Either quote Fowler 1914 with an ellipsis over that clause, or (recommended) quote Jowett 1892 vol. II p. 266, which uses house spelling: "and the man who gave him the poison now and then looked at his feet and legs; and after a while he pressed his foot hard, and asked him if he could feel; and he said, No; and then his leg, and so upwards and upwards, and showed us that he was cold and stiff… Crito, I owe a cock to Asclepius; will you remember to pay the debt?"
 
-2.17 **Plato never uses the word "hemlock"; he calls it "the poison/drug" (τὸ φάρμακον), "crushed" (τρίβω) by the attendant.** — Bloch, "Hemlock Poisoning and the Death of Socrates: Did Plato Tell the Truth?", *Plato* 1 (2001), copy at https://users.manchester.edu (opened) — high. The identification with hemlock (*kōneion*, *Conium maculatum*) comes from other sources and the symptom pattern (Bloch). Theophrastus (*HP* 9.16.8) describes a hemlock-plus-poppy mixture used for a quick painless death (via Bloch) — medium.
+2.16 [OK] **Plato was not there.** — *Phaedo* 59b, Fowler p. ~205: "But Plato, I think, was ill" — high. The *Phaedo* is narrated by Phaedo to Echecrates, i.e. second-hand even within the fiction. Burnet: Plato "goes out of his way to let us know he was not" present.
 
-2.18 **Was Plato's calm death true? Scholars disagree.** — Gill (CQ 1973) and others argued Plato softened a violent death (vomiting, convulsions) (via Bloch); Bloch (2001) argued that *Conium* can cause an ascending paralysis, "The calm, peaceful death of the Phaedo was an historical reality"; Dayan, "What killed Socrates? Toxicological considerations and questions", *Postgrad Med J* 85 (2009) 34–37 (doi:10.1136/pgmj.2008.074922, abstract via NCBI opened): ascending paralysis fits, but loss of sensation is not a typical feature and the usual gut symptoms are missing, so "Plato gave a modified account" — high that the debate exists; **unsettled**. Print: "Plato's account may be gentler than the reality; doctors still argue about it." **Do not add any symptom detail beyond Plato's text** (brief).
+> **Verifier [OK]:** Fowler 1914 p. 207 exact. Phaedo 59b Greek not needed.
 
-2.19 **"I sent the women away"**: Socrates' wife and the women of the household had been sent out. — *Phaedo* 117d, Fowler p. ~401 ("I sent the women away chiefly for this very reason") — high. Xanthippe appears at dawn: Fowler, *Phaedo* 60a, p. ~209 (OCR checked): "Xanthippe—you know her—with his little son in her arms, sitting beside him… she cried out and said the kind of thing that women always do say: 'Oh Socrates, this is the last time now that your friends will speak to you or you to them.' And Socrates glanced at Crito and said, 'Crito, let somebody take her home.'" — high. Note the dismissive line about women is Phaedo's narration; handle with care (§9). The "shrewish Xanthippe" stereotype comes from Xenophon and later writers — **not checked this session; do not use.**
+2.17 [FIXED] **Plato never uses the word "hemlock"; he calls it "the poison/drug" (τὸ φάρμακον), "crushed" (τρίβω) by the attendant.** — Bloch, "Hemlock Poisoning and the Death of Socrates: Did Plato Tell the Truth?", *Plato* 1 (2001), copy at https://users.manchester.edu (opened) — high. The identification with hemlock (*kōneion*, *Conium maculatum*) comes from other sources and the symptom pattern (Bloch). Theophrastus (*HP* 9.16.8) describes a hemlock-plus-poppy mixture used for a quick painless death (via Bloch) — medium.
 
-2.20 **The cock to Asclepius: an offering to the healing god, usually read as thanks for a "cure"; what Socrates meant is debated.** — text: claim 2.15; interpretation: not sourced in this session — **medium/UNVERIFIED for any specific interpretation.** Print the words; do not explain them as fact ("perhaps a joke, perhaps thanks for a cure from life — no one knows").
+> **Verifier [FIXED]:** Expanded and confirmed. Greek Phaedo (Perseus/Burnet): φάρμακον-words 10 times, κώνειον 0 times; 117a "τὸ φάρμακον… ἐν κύλικι φέροντα τετριμμένον". Bloch 2001 opened (users.manchester.edu PDF, p. 1): "Plato never identified hemlock, kôneion in Greek, as the actual poison, speaking only of to pharmakon, 'the drug'"; Theophrastus HP 9.16.8 quoted from Hort's 1916 Loeb, via Bloch. Ancient sources that DO name hemlock: Diogenes Laertius 2.42 (3rd c. CE) of Socrates, Hicks p. 173: "a few days afterwards drank the hemlock" (Greek κώνειον); Xenophon, Hellenica 2.3.56: Theramenes, executed by the Thirty in 404/3, "drank the hemlock" (τὸ κώνειον ἔπιε, Greek checked); Aristophanes, Frogs 123–126 (405 BCE): hemlock "pounded in a mortar" as a short road to Hades, which "freezes your shins" (Greek checked; paraphrase); Plato, Lysis 219e mentions a son who has drunk hemlock (Greek checked; Jowett vol. I). So: hemlock as the Athenian execution drug is attested by Plato's own contemporaries; hemlock for Socrates by name is late.
+
+2.18 [HEDGE] **Was Plato's calm death true? Scholars disagree.** — Gill (CQ 1973) and others argued Plato softened a violent death (vomiting, convulsions) (via Bloch); Bloch (2001) argued that *Conium* can cause an ascending paralysis, "The calm, peaceful death of the Phaedo was an historical reality"; Dayan, "What killed Socrates? Toxicological considerations and questions", *Postgrad Med J* 85 (2009) 34–37 (doi:10.1136/pgmj.2008.074922, abstract via NCBI opened): ascending paralysis fits, but loss of sensation is not a typical feature and the usual gut symptoms are missing, so "Plato gave a modified account" — high that the debate exists; **unsettled**. Print: "Plato's account may be gentler than the reality; doctors still argue about it." **Do not add any symptom detail beyond Plato's text** (brief).
+
+> **Verifier [HEDGE]:** Dayan 2009 abstract opened (PubMed 19240286): Plato's account fits the ascending paralysis but sensory loss is "not a feature of hemlock poisoning" and the usual gut effects are missing: "It is suggested that Plato gave a modified account". Bloch 2001 opened: "The calm, peaceful death of the Phaedo was an historical reality." Gill 1973 not opened (cited by Bloch). Unsettled: print both sides in one sentence.
+
+2.19 [OK] **"I sent the women away"**: Socrates' wife and the women of the household had been sent out. — *Phaedo* 117d, Fowler p. ~401 ("I sent the women away chiefly for this very reason") — high. Xanthippe appears at dawn: Fowler, *Phaedo* 60a, p. ~209 (OCR checked): "Xanthippe—you know her—with his little son in her arms, sitting beside him… she cried out and said the kind of thing that women always do say: 'Oh Socrates, this is the last time now that your friends will speak to you or you to them.' And Socrates glanced at Crito and said, 'Crito, let somebody take her home.'" — high. Note the dismissive line about women is Phaedo's narration; handle with care (§9). The "shrewish Xanthippe" stereotype comes from Xenophon and later writers — **not checked this session; do not use.**
+
+> **Verifier [OK]:** Fowler 1914 p. 401 (image) and p. 209 (OCR) exact. The Xanthippe-shrew stereotype stays out.
+
+2.20 [HEDGE] **The cock to Asclepius: an offering to the healing god, usually read as thanks for a "cure"; what Socrates meant is debated.** — text: claim 2.15; interpretation: not sourced in this session — **medium/UNVERIFIED for any specific interpretation.** Print the words; do not explain them as fact ("perhaps a joke, perhaps thanks for a cure from life — no one knows").
+
+> **Verifier [HEDGE]:** No interpretation sourced. Print the words only, with "no one knows what he meant".
 
 ### E. The prison
 
-2.21 **The "Poros Building" just south-west of the Agora (mid-5th c. BCE) has been suggested as the state prison (*desmoterion*), but the identification is uncertain.** — Camp, Agora Guide, quoted at ToposText 380237BPri (opened): "It has been suggested that this might be the State Prison (desmoterion)… The date, location, and plan are all appropriate, though the building may equally well have served some commercial function"; ASCSA monument record "State Prison" (function "Civic, Possibly Commercial"; limestone; "Poor, foundations and lines of walls"; mid-5th c. B.C.); Pleiades 585794923 ("Some modern scholars identify it as the Athenian prison… but it was probably a workshop for marble workers") — high that it is uncertain. Proposed by Vanderpool 1980; disputed (Koumanoudes, *Horos* 2, 1984, locates the prison near the "Theseion") per Binder via ToposText.
+2.21 [OK] **The "Poros Building" just south-west of the Agora (mid-5th c. BCE) has been suggested as the state prison (*desmoterion*), but the identification is uncertain.** — Camp, Agora Guide, quoted at ToposText 380237BPri (opened): "It has been suggested that this might be the State Prison (desmoterion)… The date, location, and plan are all appropriate, though the building may equally well have served some commercial function"; ASCSA monument record "State Prison" (function "Civic, Possibly Commercial"; limestone; "Poor, foundations and lines of walls"; mid-5th c. B.C.); Pleiades 585794923 ("Some modern scholars identify it as the Athenian prison… but it was probably a workshop for marble workers") — high that it is uncertain. Proposed by Vanderpool 1980; disputed (Koumanoudes, *Horos* 2, 1984, locates the prison near the "Theseion") per Binder via ToposText.
 
-2.22 **Finds in the area: small clay medicine bottles and a marble statuette fragment "possibly Socrates".** — Camp, *The Athenian Agora* (1986) p. 116, quoted on the Laudator Temporis Acti blog: "thirteen little clay medicine bottles, thrown down an abandoned cistern… A small statuette of Sokrates himself found in the ruins of the building perhaps indicates a small memorial" — **medium (book not opened; quoted secondhand).** ASCSA object record S 1413: "Statuette Fragment: Nude Standing Male… possibly Socrates", Pentelic marble, P.H. 0.105 m, found 1949, section ΟΟ (opened) — high for the object; the record does **not** tie it to the Poros Building. **Do not say "the bottles held hemlock."**
+> **Verifier [OK]:** ToposText 380237BPri opened: Camp's Agora Guide text exact; Binder note: "[mistakenly] located in the Poros Building… Vanderpool, E. 1980, 17-31; [plausibly located] near or at the Theseion, S. N. Koumanoudes… Horos 2 (1984) 71-79". ASCSA monument "State Prison" opened: Function "Civic, Possibly Commercial"; limestone; "Poor, foundations and lines of walls"; "Mid 5th B.C.". Pleiades 585794923: "probably a workshop for marble workers".
 
-2.23 **Plan of the Poros Building: long corridor with square rooms, courtyard behind; about 40 × 17 m.** — Camp via ToposText (corridor, rooms, courtyard): high; 40 × 17 m and room counts (5 + 3) from a popular guide site (Harry's Greece): low. ASCSA lists a 1975 Travlos isometric drawing (not viewed).
+2.22 [FIXED] **Finds in the area: small clay medicine bottles and a marble statuette fragment "possibly Socrates".** — Camp, *The Athenian Agora* (1986) p. 116, quoted on the Laudator Temporis Acti blog: "thirteen little clay medicine bottles, thrown down an abandoned cistern… A small statuette of Sokrates himself found in the ruins of the building perhaps indicates a small memorial" — **medium (book not opened; quoted secondhand).** ASCSA object record S 1413: "Statuette Fragment: Nude Standing Male… possibly Socrates", Pentelic marble, P.H. 0.105 m, found 1949, section ΟΟ (opened) — high for the object; the record does **not** tie it to the Poros Building. **Do not say "the bottles held hemlock."**
+
+> **Verifier [FIXED]:** CUT the thirteen medicine bottles: Camp 1986 p. 116 could not be opened (not on archive.org; the ASCSA Agora Picture Book 17 PDF link is dead); a blog quotation is not enough. Statuette KEPT on the ASCSA record alone (opened): S 1413, "Statuette Fragment: Nude Standing Male… possibly Socrates; cloak over left shoulder", Pentelic marble, P.H. 0.105 m, found 20 May 1949, section ΟΟ, context "Loose stones in trench"; Greek title calls it Hellenistic. Bibliography on the record: Camp (1986) pp. 115–116 fig. 90; Agora Picture Book 17 (1978) fig. 29. The record does not say it came from the Poros Building.
+
+2.23 [CUT] **Plan of the Poros Building: long corridor with square rooms, courtyard behind; about 40 × 17 m.** — Camp via ToposText (corridor, rooms, courtyard): high; 40 × 17 m and room counts (5 + 3) from a popular guide site (Harry's Greece): low. ASCSA lists a 1975 Travlos isometric drawing (not viewed).
+
+> **Verifier [CUT]:** 40 × 17 m and room counts come from a popular guide site: cut. Keep only Camp's "a long corridor flanked by square rooms, with a courtyard at the rear".
 
 **s2 Mythbuster (proposed):** "The cave on Philopappos Hill was Socrates' prison." — Pleiades 525587318 ("Prison of Sokrates"): "a series of ancient rock-cut chambers on the Mouseion/Philopappos hill… The actual function of the site is undetermined." The best candidate for the real prison is a building by the Agora, and even that is uncertain (claim 2.21). **Alternate:** "Plato watched his teacher die" (David's 1787 painting shows a seated old man at the foot of the bed, conventionally read as Plato) — Plato says he was ill (*Phaedo* 59b). The figure identification in the painting is from the Met's catalogue text (Met 31.45 record opened; **check the exact label wording before printing**).
 
+> **Verifier [OK]:** Pleiades 525587318 (opened): "The actual function of the site is undetermined." Keep this one. The alternate (Plato at the deathbed) is a fine caption, not a Mythbuster: Met page rate-limited (HTTP 429) every time; a Met Perspectives essay ("The Death of Socrates: New Discoveries") is reported by search to say Plato, "who was not present", sits at the foot of the bed — search snippet only. Caption: "The old man at the foot of the bed is usually identified as Plato, though Plato says he was ill that day."
+
 ### F. Aftermath (legend)
 
-2.24 **Later legend: the Athenians repented, closed the gymnasia, banished the accusers and executed Meletus.** — DL 2.43, Hicks p. 173 — high that DL says it; **low as history** (no early source). Print only as "a later story".
+2.24 [OK] **Later legend: the Athenians repented, closed the gymnasia, banished the accusers and executed Meletus.** — DL 2.43, Hicks p. 173 — high that DL says it; **low as history** (no early source). Print only as "a later story".
+
+> **Verifier [OK]:** Hicks p. 173 (OCR): "the Athenians felt such remorse that they shut up the training grounds and gymnasia. They banished the other accusers but put Meletus to death". Print as "a later story" only.
 
 ---
 
@@ -163,57 +259,101 @@ Three men, one chain. Socrates (469–399) wrote nothing and was put to death by
 
 ### A. Name, family, life
 
-3.1 **Plato was from a rich Athenian family; father Ariston, mother Perictione; brothers Adeimantus and Glaucon (both speakers in the *Republic*); sister Potone. His mother's relatives included Critias and Charmides of the Thirty.** — DL 3.1–4, Hicks vol. I pp. 277–281 (pages approximate) — high for the family; DL's descent from Solon is family tradition, medium.
+3.1 [OK] **Plato was from a rich Athenian family; father Ariston, mother Perictione; brothers Adeimantus and Glaucon (both speakers in the *Republic*); sister Potone. His mother's relatives included Critias and Charmides of the Thirty.** — DL 3.1–4, Hicks vol. I pp. 277–281 (pages approximate) — high for the family; DL's descent from Solon is family tradition, medium.
 
-3.2 **"Plato" may be a nickname; DL says he was named Aristocles after his grandfather, and "Plato" (from *platys*, broad) came from his build, or his broad style or forehead.** — DL 3.4, Hicks — high that DL says it; low as fact (late anecdote; modern scholars note "Platon" was an ordinary Athenian name — **that last point UNVERIFIED, not sourced**). Print: "Ancient writers said…"
+> **Verifier [OK]:** DL 3.4, Hicks p. 279: "He had two brothers, Adeimantus and Glaucon, and a sister, Potone". SEP "Socrates": Critias and Charmides were Plato's relatives.
 
-3.3 **DL's stories: he wrestled at the Isthmian Games (citing Dicaearchus), wrote tragedies and burned them after meeting Socrates; Socrates dreamed of a swan the night before they met.** — DL 3.4–5, Hicks — high that DL says it; low as fact. Good "ancient gossip" box.
+3.2 [HEDGE] **"Plato" may be a nickname; DL says he was named Aristocles after his grandfather, and "Plato" (from *platys*, broad) came from his build, or his broad style or forehead.** — DL 3.4, Hicks — high that DL says it; low as fact (late anecdote; modern scholars note "Platon" was an ordinary Athenian name — **that last point UNVERIFIED, not sourced**). Print: "Ancient writers said…"
 
-3.4 **Born c. 428/7, died 348/7 at about 80; buried in the Academy.** — DL 3.2 (Ol. 88; died Ol. 108.1 "in his eighty-first year", at a wedding feast per Hermippus), 3.41; SEP "Plato" (429?–347) — high for c. 428–348/7. **Arithmetic:** 428 − 348 = 80 ✓ "eighty-first year".
+> **Verifier [HEDGE]:** DL 3.4 Hicks p. 279 (OCR): name given by Ariston the Argive wrestler "on account of his robust figure, in place of his original name which was Aristocles, after his grandfather"; others say from the breadth of his style or of his forehead (Neanthes). "Platon was an ordinary name": unsourced, CUT.
+
+3.3 [OK] **DL's stories: he wrestled at the Isthmian Games (citing Dicaearchus), wrote tragedies and burned them after meeting Socrates; Socrates dreamed of a swan the night before they met.** — DL 3.4–5, Hicks — high that DL says it; low as fact. Good "ancient gossip" box.
+
+> **Verifier [OK]:** DL 3.4–6 Hicks pp. 279–281: Isthmian wrestling (Dicaearchus), poems burned, the cygnet/swan dream. Print as ancient gossip.
+
+3.4 [FIXED] **Born c. 428/7, died 348/7 at about 80; buried in the Academy.** — DL 3.2 (Ol. 88; died Ol. 108.1 "in his eighty-first year", at a wedding feast per Hermippus), 3.41; SEP "Plato" (429?–347) — high for c. 428–348/7. **Arithmetic:** 428 − 348 = 80 ✓ "eighty-first year".
+
+> **Verifier [FIXED]:** DL 3.2 Hicks p. 279: died Ol. 108.1 "in his eighty-first year" (Hermippus); DL also says born "in the archonship of Ameinias, the year of Pericles' death" (429/8). SEP "Plato": 429?–347; but SEP "Socrates" (Nails) gives "424/3 birth of Plato". Print "born about 428 BCE (some scholars say 424/3); died 348/7". "Buried in the Academy": not checked, drop.
 
 ### B. The Academy
 
-3.5 **The Academy was a gymnasium and grove outside the city walls, named after the hero Hekademos (Akademos); Cimon had planted it with trees and walks.** — DL 3.7, Hicks: "a gymnasium outside the walls, in a grove named after a certain hero, Hecademus"; Plutarch, *Cimon* 13.7 — **already printed in Ch. 29 s2** ("a well watered grove… clear running-tracks and shady walks", Perrin) — high. Location: about 1.5 km NW of the Dipylon, near the Cephissus (IEP "Plato: The Academy") — medium for the distance (IEP gives "northwest"; distance UNVERIFIED in an opened source — do not print a number).
+3.5 [OK] **The Academy was a gymnasium and grove outside the city walls, named after the hero Hekademos (Akademos); Cimon had planted it with trees and walks.** — DL 3.7, Hicks: "a gymnasium outside the walls, in a grove named after a certain hero, Hecademus"; Plutarch, *Cimon* 13.7 — **already printed in Ch. 29 s2** ("a well watered grove… clear running-tracks and shady walks", Perrin) — high. Location: about 1.5 km NW of the Dipylon, near the Cephissus (IEP "Plato: The Academy") — medium for the distance (IEP gives "northwest"; distance UNVERIFIED in an opened source — do not print a number).
 
-3.6 **Founded around 387–383 BCE, but more a gradual circle than a founded "university".** — IEP "Plato: The Academy" (Trelawny-Cassity): "Contemporary scholars often assign a founding date for the Academy between the dates of 387 B.C.E. and 383 B.C.E."; better seen as gradual from the late 390s; not a legal corporation (Lynch) — high. **Print "around 387 BCE".**
+> **Verifier [OK]:** DL 3.7 Hicks p. 283 exact; IEP "Plato: The Academy": "the area northwest of Athens near the river Cephissus". Cimon's grove is printed in p5-c29-s2 line 541: do not repeat. No distance.
 
-3.7 **The Academy lasted, in some form, until Sulla's siege of Athens in 86 BCE; Justinian's closing of the Athenian schools in 529 CE ended later Platonism in Athens.** — IEP — medium (later "Academy" is not the same institution).
+3.6 [OK] **Founded around 387–383 BCE, but more a gradual circle than a founded "university".** — IEP "Plato: The Academy" (Trelawny-Cassity): "Contemporary scholars often assign a founding date for the Academy between the dates of 387 B.C.E. and 383 B.C.E."; better seen as gradual from the late 390s; not a legal corporation (Lynch) — high. **Print "around 387 BCE".**
 
-3.8 **Two women studied with Plato: Lastheneia of Mantinea and Axiothea of Phlius, "who is reported… to have worn men's clothes".** — DL 3.46, Hicks vol. I p. ~317 — high that DL says it (citing Dicaearchus). Strong teen detail; pair with the women guardians (3.13).
+> **Verifier [OK]:** IEP wording exact; Lynch: "not legally incorporated".
 
-3.9 **The excavated Academy site in modern Akadimia Platonos is open as a park.** — Commons metadata (Tomisti 2008 photos); IEP — medium. No excavation report opened.
+3.7 [OK] **The Academy lasted, in some form, until Sulla's siege of Athens in 86 BCE; Justinian's closing of the Athenian schools in 529 CE ended later Platonism in Athens.** — IEP — medium (later "Academy" is not the same institution).
+
+> **Verifier [OK]:** IEP: Sulla 86 BCE marks the end of Plato's institution; Justinian 529 CE.
+
+3.8 [OK] **Two women studied with Plato: Lastheneia of Mantinea and Axiothea of Phlius, "who is reported… to have worn men's clothes".** — DL 3.46, Hicks vol. I p. ~317 — high that DL says it (citing Dicaearchus). Strong teen detail; pair with the women guardians (3.13).
+
+> **Verifier [OK]:** Hicks p. 317 exact: "Lastheneia of Mantinea and Axiothea of Phlius, who is reported by Dicaearchus to have worn men's clothes."
+
+3.9 [HEDGE] **The excavated Academy site in modern Akadimia Platonos is open as a park.** — Commons metadata (Tomisti 2008 photos); IEP — medium. No excavation report opened.
+
+> **Verifier [HEDGE]:** Only Commons (Tomisti 2008, "Plato's Academy Archaeological Site in Akadimia Platonos") opened. Print "Remains can be seen today in the Athens district of Akadimia Platonos"; no "park", no excavation claims.
 
 ### C. The Cave (Republic 7.514a–517c)
 
-3.10 **The image: prisoners chained since childhood face the back wall of a cave; behind them a fire; between, a raised way with a low wall like a puppeteers' screen; people carry objects along it; the prisoners see only shadows and take them for reality.** — Jowett 1892 vol. III pp. 214–215: "Behold! human beings living in an underground den, which has a mouth open towards the light and reaching all along the den; here they have been from their childhood, and have their legs and necks chained so that they cannot move, and can only see before them… Above and behind them a fire is blazing at a distance, and between the fire and the prisoners there is a raised way; and you will see, if you look, a low wall built along the way, like the screen which marionette players have in front of them, over which they show the puppets." — high. Full diagram spec in §3.
+3.10 [OK] **The image: prisoners chained since childhood face the back wall of a cave; behind them a fire; between, a raised way with a low wall like a puppeteers' screen; people carry objects along it; the prisoners see only shadows and take them for reality.** — Jowett 1892 vol. III pp. 214–215: "Behold! human beings living in an underground den, which has a mouth open towards the light and reaching all along the den; here they have been from their childhood, and have their legs and necks chained so that they cannot move, and can only see before them… Above and behind them a fire is blazing at a distance, and between the fire and the prisoners there is a raised way; and you will see, if you look, a low wall built along the way, like the screen which marionette players have in front of them, over which they show the puppets." — high. Full diagram spec in §3.
 
-3.11 **Escape and return: a freed prisoner is dragged up "a steep and rugged ascent", sees reflections, then things, then the stars and moon, then the sun; if he went back down to free others, "they would put him to death."** — Jowett vol. III pp. 215–217 (517a: "if any one tried to loose another and lead him up to the light, let them only catch the offender, and they would put him to death") — high. **Link to s2:** most readers take the last line as a nod to Socrates' execution — print as "readers have long seen…" (interpretation, not Plato's statement).
+> **Verifier [OK]:** Jowett 1892 vol. III p. 214 (OCR read line by line): wording exact; the sentence continues "being prevented by the chains from turning round their heads".
 
-3.12 **Plato explains it himself: "the prison-house is the world of sight, the light of the fire is the sun."** — Jowett vol. III p. ~217 (517b) — high. **Do not quote Jowett's margin headings.**
+3.11 [OK] **Escape and return: a freed prisoner is dragged up "a steep and rugged ascent", sees reflections, then things, then the stars and moon, then the sun; if he went back down to free others, "they would put him to death."** — Jowett vol. III pp. 215–217 (517a: "if any one tried to loose another and lead him up to the light, let them only catch the offender, and they would put him to death") — high. **Link to s2:** most readers take the last line as a nod to Socrates' execution — print as "readers have long seen…" (interpretation, not Plato's statement).
+
+> **Verifier [OK]:** Jowett vol. III p. 216: "let them only catch the offender, and they would put him to death" exact.
+
+3.12 [OK] **Plato explains it himself: "the prison-house is the world of sight, the light of the fire is the sun."** — Jowett vol. III p. ~217 (517b) — high. **Do not quote Jowett's margin headings.**
+
+> **Verifier [OK]:** Jowett vol. III pp. 216–217 exact (OCR).
 
 ### D. Forms, philosopher-kings, women guardians
 
-3.13 **Women as guardians: in the *Republic*, women with the right nature get the same education and may be guardians — but Socrates still says women are, on the whole, weaker.** — Jowett vol. III pp. 147–149 (455d–456b): "the gifts of nature are alike diffused in both; all the pursuits of men are the pursuits of women also, but in all of them a woman is inferior to a man"; "Men and women alike possess the qualities which make a guardian; they differ only in their comparative strength or weakness"; "the same education which makes a man a good guardian will make a woman a good guardian" — high. **Print both halves**; do not call Plato a modern feminist.
+3.13 [OK] **Women as guardians: in the *Republic*, women with the right nature get the same education and may be guardians — but Socrates still says women are, on the whole, weaker.** — Jowett vol. III pp. 147–149 (455d–456b): "the gifts of nature are alike diffused in both; all the pursuits of men are the pursuits of women also, but in all of them a woman is inferior to a man"; "Men and women alike possess the qualities which make a guardian; they differ only in their comparative strength or weakness"; "the same education which makes a man a good guardian will make a woman a good guardian" — high. **Print both halves**; do not call Plato a modern feminist.
 
-3.14 **Philosopher-kings: "Until philosophers are kings… cities will never have rest from their evils."** — Jowett vol. III pp. ~170–171 (473c–d) — high (quote in §6).
+> **Verifier [OK]:** Jowett vol. III pp. 148–149: all three passages exact.
 
-3.15 **The Forms (in brief): Plato's Socrates argues that beyond changing things there are unchanging realities (the Beautiful itself, the Just itself) known by thought, not the senses; the Cave pictures this.** — SEP "Plato" (overview; opened) — medium (a summary; no single quotation copied). Keep it to one or two sentences.
+3.14 [OK] **Philosopher-kings: "Until philosophers are kings… cities will never have rest from their evils."** — Jowett vol. III pp. ~170–171 (473c–d) — high (quote in §6).
 
-3.16 **Already printed elsewhere (refer back, do not repeat):** "city of pigs" (Ch. 29 s1; *Republic* 372d — Jowett's heading, not Plato's words); democracy "a charming form of government" (Ch. 26 s3, *Rep.* 558c); Atlantis (Ch. 2 s3: Plato's invention; Timaeus/Critias); round Earth promise (Ch. 32 s2 → see 3.17).
+> **Verifier [OK]:** Jowett vol. III pp. 170–171 exact.
 
-3.17 **Keep Ch. 32's promise — the round Earth "first clearly stated by Plato":** *Phaedo* 108e–109a, Fowler p. ~375: "I am convinced, then," said he, "that in the first place, if the earth is round and in the middle of the heavens, it needs neither the air nor any other similar force to keep it from falling…" — high that Plato says it. Note: the Ch. 1/14 "frogs about a pond" line (109a–b) is from the same page: it is already printed; use 108e–109a instead.
+3.15 [HEDGE] **The Forms (in brief): Plato's Socrates argues that beyond changing things there are unchanging realities (the Beautiful itself, the Just itself) known by thought, not the senses; the Cave pictures this.** — SEP "Plato" (overview; opened) — medium (a summary; no single quotation copied). Keep it to one or two sentences.
+
+> **Verifier [HEDGE]:** A summary, not a quotation. One or two sentences, framed "Plato's Socrates argues".
+
+3.16 [OK] **Already printed elsewhere (refer back, do not repeat):** "city of pigs" (Ch. 29 s1; *Republic* 372d — Jowett's heading, not Plato's words); democracy "a charming form of government" (Ch. 26 s3, *Rep.* 558c); Atlantis (Ch. 2 s3: Plato's invention; Timaeus/Critias); round Earth promise (Ch. 32 s2 → see 3.17).
+
+> **Verifier [OK]:** Printed: c26-s3 line 84 (Rep. 558c, Jowett 1892); c29-s1 line 2764 (Plato's simple city); c02-s3 line 83 (Atlantis). Do not repeat.
+
+3.17 [OK] **Keep Ch. 32's promise — the round Earth "first clearly stated by Plato":** *Phaedo* 108e–109a, Fowler p. ~375: "I am convinced, then," said he, "that in the first place, if the earth is round and in the middle of the heavens, it needs neither the air nor any other similar force to keep it from falling…" — high that Plato says it. Note: the Ch. 1/14 "frogs about a pond" line (109a–b) is from the same page: it is already printed; use 108e–109a instead.
+
+> **Verifier [OK]:** Fowler 1914 pp. 373–375 exact; in print the sentence opens "I am convinced, then, said he, that in the first place, if the earth is round…" (no inner quotation marks in Fowler). Ch. 32 promise (p5-c32-s2 line 147) kept.
 
 ### E. Sicily and the Seventh Letter
 
-3.18 **Plato went to Syracuse three times: c. 388 (Dionysius I), after 367 (Dionysius II, at Dion's urging), and 361; all ended badly.** — Plutarch, *Dion* 4–5, 11–13, 18–19 (Perrin 1918, LacusCurtius); SEP "Plato" — medium-high. Perrin dates the first visit about 388 with the caution "if this first visit be not a myth" (note to *Dion* 5).
+3.18 [HEDGE] **Plato went to Syracuse three times: c. 388 (Dionysius I), after 367 (Dionysius II, at Dion's urging), and 361; all ended badly.** — Plutarch, *Dion* 4–5, 11–13, 18–19 (Perrin 1918, LacusCurtius); SEP "Plato" — medium-high. Perrin dates the first visit about 388 with the caution "if this first visit be not a myth" (note to *Dion* 5).
 
-3.19 **The slave-market story: Dionysius I, angered, had a Spartan, Pollis, carry Plato to Aegina "and there sold him"; friends bought him free.** — Plutarch, *Dion* 5 (Perrin); DL 3.19–20 (Anniceris pays the ransom; seen, not copied) — high that the sources say it; low-medium as fact. Print "the story goes".
+> **Verifier [HEDGE]:** Plutarch, Dion (Perrin 1918, LacusCurtius) note: "About 388 B.C., if this first visit be not a myth"; second visit note "In 367 B.C.". Print dates with "about".
 
-3.20 **At Dionysius II's court, "the palace was filled with dust, as they say, owing to the multitude of geometricians there" (they drew in sand).** — Plutarch, *Dion* 13.4, Perrin 1918 — high that Plutarch says it ("as they say").
+3.19 [OK] **The slave-market story: Dionysius I, angered, had a Spartan, Pollis, carry Plato to Aegina "and there sold him"; friends bought him free.** — Plutarch, *Dion* 5 (Perrin); DL 3.19–20 (Anniceris pays the ransom; seen, not copied) — high that the sources say it; low-medium as fact. Print "the story goes".
 
-3.21 **The *Seventh Letter*, Plato's apparent account of Sicily, may not be by Plato.** — SEP "Plato": 13 letters; "many or most of them are almost certainly not his (see Burnyeat and Frede 2015)"; the Seventh "a matter of great controversy" — high that it is disputed. Plutarch relies on it. Write "a letter that may be Plato's says…".
+> **Verifier [OK]:** Dion 5 (LacusCurtius) exact: "Pollis, therefore, as we are told, carried Plato to Aegina and there sold him". Print "the story goes".
+
+3.20 [OK] **At Dionysius II's court, "the palace was filled with dust, as they say, owing to the multitude of geometricians there" (they drew in sand).** — Plutarch, *Dion* 13.4, Perrin 1918 — high that Plutarch says it ("as they say").
+
+> **Verifier [OK]:** Dion 13.4 exact.
+
+3.21 [OK] **The *Seventh Letter*, Plato's apparent account of Sicily, may not be by Plato.** — SEP "Plato": 13 letters; "many or most of them are almost certainly not his (see Burnyeat and Frede 2015)"; the Seventh "a matter of great controversy" — high that it is disputed. Plutarch relies on it. Write "a letter that may be Plato's says…".
+
+> **Verifier [OK]:** SEP "Plato" exact: "many or most of them are almost certainly not his (see Burnyeat and Frede 2015)"; "a matter of great controversy".
 
 **s3 Mythbuster (proposed):** "Over the Academy's door was carved: 'Let no one ignorant of geometry enter.'" — The inscription is first reported by commentators about 900 years later; the earliest hint (Julian, 362 CE) mentions an inscription without its wording, and the wording appears in 6th-c. commentators (Philoponus, Elias) and the 12th-c. Tzetzes. Saffrey, "Ageômetrêtos mêdeis eisitô: une inscription légendaire", *REG* 81 (1968) 67–87, called it "legendary" — **medium: Saffrey not opened; via B. Suzanne, dialogues-de-platon.org FAQ.** Safe print: "No ancient writer of Plato's time mentions it; it is first reported centuries later."
+
+> **Verifier [HEDGE]:** Opened: B. Suzanne, Plato FAQ 009 (plato-dialogues.org, updated 2011): sources Philoponus, in De anima (CAG XV p. 117.29), Elias, in Cat. (CAG XVIII.1 p. 118.18), Tzetzes, Chiliades 8.973; Saffrey 1968 (cited via D. H. Fowler 1987 pp. 200–201) traces the oldest mention to the emperor Julian's oration of 362 CE (an inscription, without wording) and a scholion on Aelius Aristides perhaps by the 4th-c. Sopatros. Saffrey, D. H. Fowler and Julian not opened by me. Safe: "No writer of Plato's time mentions it. The first hint comes more than 700 years later, and the words themselves are first written down by scholars about 900 years after Plato."
 
 ---
 
@@ -221,71 +361,127 @@ Three men, one chain. Socrates (469–399) wrote nothing and was put to death by
 
 ### A. Life
 
-4.1 **Born 384 BCE at Stagira in Chalcidice; his father Nicomachus was physician to King Amyntas of Macedon (Philip's father).** — DL 5.1, Hicks vol. I p. 445 ("son of Nicomachus and Phaestis, a native of Stagira"; Nicomachus "physician and friend" to Amyntas, descended from Machaon son of Asclepius); SEP "Aristotle" §1 — high (descent from Asclepius: family legend).
+4.1 [OK] **Born 384 BCE at Stagira in Chalcidice; his father Nicomachus was physician to King Amyntas of Macedon (Philip's father).** — DL 5.1, Hicks vol. I p. 445 ("son of Nicomachus and Phaestis, a native of Stagira"; Nicomachus "physician and friend" to Amyntas, descended from Machaon son of Asclepius); SEP "Aristotle" §1 — high (descent from Asclepius: family legend).
 
-4.2 **Looks (DL's report): a lisp, thin legs, small eyes, fine clothes and rings.** — DL 5.1, Hicks p. 445: "he spoke with a lisp… his calves were slender (so they say), his eyes small" — high that DL says it; low as fact ("so they say").
+> **Verifier [OK]:** DL 5.1 Hicks p. 445 (OCR): "son of Nicomachus and Phaestis"; Nicomachus "resided with Amyntas, the king of Macedon, in the capacity of physician and friend".
 
-4.3 **At about 17 he went to Plato's Academy and stayed twenty years, until Plato died (348/7).** — DL 5.9, Hicks p. ~453 ("seventeen when he became Plato's pupil"; with Plato twenty years); SEP; IEP (arrival 367) — high. **Arithmetic:** 384 − 17 = 367; 367 + 20 = 347 ✓ (348/7).
+4.2 [OK] **Looks (DL's report): a lisp, thin legs, small eyes, fine clothes and rings.** — DL 5.1, Hicks p. 445: "he spoke with a lisp… his calves were slender (so they say), his eyes small" — high that DL says it; low as fact ("so they say").
 
-4.4 **Then about three years at Assos (court of Hermias, ruler of Atarneus; married Pythias), then about two on Lesbos with Theophrastus.** — DL 5.3, 5.9 (Mytilene in the archonship of Eubulus, 345/4); SEP §1 — high. Lesbos: the lagoon at Pyrrha is the classic setting of his marine observations (SEP "Aristotle's Biology": "Between the two of them [Aristotle and Theophrastus] they originated the science of biology") — the lagoon detail is the field's standard view; **the specific Pyrrha naming is UNVERIFIED in an opened source** (Lennox says Lesbos). Print "on Lesbos".
+> **Verifier [OK]:** Hicks p. 445 exact: "he spoke with a lisp… his calves were slender (so they say), his eyes small, and he was conspicuous by his attire, his rings, and the cut of his hair."
 
-4.5 **In 343/2 Philip invited him to teach Alexander, then 13; they worked at Mieza, at the Nymphaeum, where Plutarch says visitors were still shown "the stone seats and shady walks of Aristotle."** — DL 5.10 (archon Pythodotus, Ol. 109.2, "Alexander being then in his fifteenth year"); SEP ("343 to Pella to tutor 13-year-old Alexander"); Plutarch, *Alexander* 7.3–4, Perrin 1919 (LacusCurtius …Alexander*/3.html) — high. **Age:** DL's "fifteenth year" = age 14 by modern count; SEP 13. Print "aged 13 or 14". **Hicks's footnote dates in the OCR ("349-341", "347-346") look like OCR garbling; standard: Pythodotus 343/2, Plato's death 348/7.**
+4.3 [OK] **At about 17 he went to Plato's Academy and stayed twenty years, until Plato died (348/7).** — DL 5.9, Hicks p. ~453 ("seventeen when he became Plato's pupil"; with Plato twenty years); SEP; IEP (arrival 367) — high. **Arithmetic:** 384 − 17 = 367; 367 + 20 = 347 ✓ (348/7).
 
-4.6 **How long he taught Alexander is not known — perhaps two or three years.** — SEP §1: "little concrete is known about their interaction… some tuition took place, but that it lasted only two or three years… some suppose… as long as eight years" — high that it's unknown. Plutarch: Alexander loved Aristotle "more than he did his father" (at first) (*Alex.* 8.4, Perrin) — medium (Plutarch). Aristotle's fee: Philip rebuilt and repopulated Stagira (*Alex.* 7.3; DL 5.4) — high that the sources say it. **The casket Iliad (Alex. 8.2) is already printed in Ch. 7 s2.**
+> **Verifier [OK]:** Page image opened: Hicks p. 453: "resided with him twenty years, having become his pupil at the age of seventeen". 384 − 17 = 367; 367 + 20 = 347 ✓.
 
-4.7 **335: back in Athens, he taught in the Lyceum, a public gymnasium sacred to Apollo Lykeios; his followers were called Peripatetics, probably from a covered walk (*peripatos*), not just from his walking.** — SEP §1; DL 5.2, 5.10 (13 years in the Lyceum); IEP "The Lyceum" — high. Note: as a non-citizen (metic) he could not own land in Athens — **UNVERIFIED (not in opened sources); do not print.**
+4.4 [FIXED] **Then about three years at Assos (court of Hermias, ruler of Atarneus; married Pythias), then about two on Lesbos with Theophrastus.** — DL 5.3, 5.9 (Mytilene in the archonship of Eubulus, 345/4); SEP §1 — high. Lesbos: the lagoon at Pyrrha is the classic setting of his marine observations (SEP "Aristotle's Biology": "Between the two of them [Aristotle and Theophrastus] they originated the science of biology") — the lagoon detail is the field's standard view; **the specific Pyrrha naming is UNVERIFIED in an opened source** (Lennox says Lesbos). Print "on Lesbos".
 
-4.8 **The Lyceum site was found in 1996 on Rigillis Street (behind the Byzantine & Christian Museum area) and opened to visitors in 2014.** — IEP "The Lyceum": "In 1996 excavations in the area of modern Rigillis Street uncovered a structure that has been identified by the excavator as a palaistra in the Lyceum… not yet fully published"; Greek Travel Pages news, 4 June 2014 (site "has opened to the public"; 11,000 m²) — high. Excavator (Effie Lygouri-Tolia): **UNVERIFIED (search snippet only).** Say "identified by its excavator as part of the Lyceum's wrestling school".
+> **Verifier [FIXED]:** Pyrrha now sourced: D'Arcy Thompson, Historia Animalium 1910, preface (OCR): "I think it can be shown… that the calm, landlocked lagoon at Pyrrha was one of his favourite hunting-grounds" — Thompson's opinion; HA itself names "the lagoon of Pyrrha" (621b, Thompson's footnote: the Pyrrhaean Euripus, in Lesbos). DL 5.9 (page image): Mytilene in the archonship of Eubulus, Ol. 108.4 (Hicks's footnote: 345–344, correct). Print "on Lesbos, where a lagoon at Pyrrha may have been a favourite spot".
 
-4.9 **After Alexander died (323) Aristotle left Athens for Chalcis, where his mother's family had property; he died there in 322, aged about 62.** — SEP §1; DL 5.5, 5.10 (indicted for impiety by Eurymedon the hierophant; Chalcis; died about 63, same year as Demosthenes) — high. **Arithmetic:** 384 − 322 = 62 (DL's "sixty-three" counts inclusively) ✓. Eumelus's aconite-suicide story (DL 5.6) — low; do not print.
+4.5 [FIXED] **In 343/2 Philip invited him to teach Alexander, then 13; they worked at Mieza, at the Nymphaeum, where Plutarch says visitors were still shown "the stone seats and shady walks of Aristotle."** — DL 5.10 (archon Pythodotus, Ol. 109.2, "Alexander being then in his fifteenth year"); SEP ("343 to Pella to tutor 13-year-old Alexander"); Plutarch, *Alexander* 7.3–4, Perrin 1919 (LacusCurtius …Alexander*/3.html) — high. **Age:** DL's "fifteenth year" = age 14 by modern count; SEP 13. Print "aged 13 or 14". **Hicks's footnote dates in the OCR ("349-341", "347-346") look like OCR garbling; standard: Pythodotus 343/2, Plato's death 348/7.**
 
-4.10 **"He would not let Athens sin twice against philosophy" (alluding to Socrates).** — SEP §1 calls this "an oft-repeated ancient tale" — **low; source text not opened (UNVERIFIED).** If used, frame as legend. It is a tempting bridge to s2.
+> **Verifier [FIXED]:** Plutarch locus is Alexander 7.3 (Stageira rebuilt) and 7.4 ("the precinct of the nymphs near Mieza, where to this day the visitor is shown the stone seats and shady walks of Aristotle", Perrin 1919, LacusCurtius). The Hicks footnotes are NOT OCR garble: page images pp. 452–453 print (e) "347–346 B.C." for Plato's death and (f) "342–341 B.C." for Pythodotus; both are Hicks's own one-year slips (Theophilus = 348/7, Pythodotus = 343/2); the OCR "349-341" is a misreading of "342–341". Do not use either footnote. DL's Greek says Alexander was "already fifteen" (πεντεκαίδεκα ἔτη ἤδη γεγονότος; Hicks "in his fifteenth year"), but Alexander was born in 356, so in 343/2 he was 13 (SEP "thirteen-year-old"). Print "aged 13". Pleiades 111698661: the Mieza Nymphaion is "a possible site of Aristotle's school".
 
-4.11 **His son Nicomachus was born to his partner Herpyllis after Pythias died.** — DL 5.1; SEP — high. (The *Nicomachean Ethics* is traditionally named after son or father; leave it.)
+4.6 [OK] **How long he taught Alexander is not known — perhaps two or three years.** — SEP §1: "little concrete is known about their interaction… some tuition took place, but that it lasted only two or three years… some suppose… as long as eight years" — high that it's unknown. Plutarch: Alexander loved Aristotle "more than he did his father" (at first) (*Alex.* 8.4, Perrin) — medium (Plutarch). Aristotle's fee: Philip rebuilt and repopulated Stagira (*Alex.* 7.3; DL 5.4) — high that the sources say it. **The casket Iliad (Alex. 8.2) is already printed in Ch. 7 s2.**
+
+> **Verifier [OK]:** SEP exact; Plutarch Alex. 8.4 exact ("more than he did his father").
+
+4.7 [OK] **335: back in Athens, he taught in the Lyceum, a public gymnasium sacred to Apollo Lykeios; his followers were called Peripatetics, probably from a covered walk (*peripatos*), not just from his walking.** — SEP §1; DL 5.2, 5.10 (13 years in the Lyceum); IEP "The Lyceum" — high. Note: as a non-citizen (metic) he could not own land in Athens — **UNVERIFIED (not in opened sources); do not print.**
+
+> **Verifier [OK]:** SEP exact ("probably because of the existence of an ambulatory (peripatos)"); DL 5.10 "lectured in the Lyceum for thirteen years" (image p. 453). Metic/land detail stays out.
+
+4.8 [HEDGE] **The Lyceum site was found in 1996 on Rigillis Street (behind the Byzantine & Christian Museum area) and opened to visitors in 2014.** — IEP "The Lyceum": "In 1996 excavations in the area of modern Rigillis Street uncovered a structure that has been identified by the excavator as a palaistra in the Lyceum… not yet fully published"; Greek Travel Pages news, 4 June 2014 (site "has opened to the public"; 11,000 m²) — high. Excavator (Effie Lygouri-Tolia): **UNVERIFIED (search snippet only).** Say "identified by its excavator as part of the Lyceum's wrestling school".
+
+> **Verifier [HEDGE]:** IEP exact (1996, Rigillis Street, "identified by the excavator as a palaistra"). Opening: GTP news 4 June 2014 says the site "has opened to the public" (11,000 m²) but also "rediscovered… 14 years ago", which does not fit 1996. Official Ministry of Culture pages refused access (HTTP 403); excavator's name only in secondary sources. Print: "found in 1996; opened to visitors in 2014"; no name, no "museum building".
+
+4.9 [FIXED] **After Alexander died (323) Aristotle left Athens for Chalcis, where his mother's family had property; he died there in 322, aged about 62.** — SEP §1; DL 5.5, 5.10 (indicted for impiety by Eurymedon the hierophant; Chalcis; died about 63, same year as Demosthenes) — high. **Arithmetic:** 384 − 322 = 62 (DL's "sixty-three" counts inclusively) ✓. Eumelus's aconite-suicide story (DL 5.6) — low; do not print.
+
+> **Verifier [FIXED]:** DL 5.10 (image p. 453): retired to Chalcis Ol. 114.3 and "died a natural death, at the age of about sixty-three… in the same year in which Demosthenes died"; DL 5.5 (Hicks): indicted for impiety by Eurymedon the hierophant. SEP: died at Chalcis 322 of natural causes. "His mother's family property": not in opened sources, drop.
+
+4.10 [HEDGE] **"He would not let Athens sin twice against philosophy" (alluding to Socrates).** — SEP §1 calls this "an oft-repeated ancient tale" — **low; source text not opened (UNVERIFIED).** If used, frame as legend. It is a tempting bridge to s2.
+
+> **Verifier [HEDGE]:** SEP exact: "as an oft-repeated ancient tale would tell it". Print only as legend.
+
+4.11 [OK] **His son Nicomachus was born to his partner Herpyllis after Pythias died.** — DL 5.1; SEP — high. (The *Nicomachean Ethics* is traditionally named after son or father; leave it.)
+
+> **Verifier [OK]:** DL 5.1 Hicks: "he had a son by Herpyllis, his concubine"; write "his partner Herpyllis".
 
 ### B. How his works survived
 
-4.12 **About thirty-one works survive of perhaps 200; they read like lecture notes. His polished published dialogues — praised by Cicero as "a flowing river of gold" — are lost.** — SEP §2 ("perhaps numbering as many as two-hundred treatises, from which approximately thirty-one survive"; "flowing river of gold") — high (Cicero text itself not opened: medium for the exact phrase as Cicero's).
+4.12 [OK] **About thirty-one works survive of perhaps 200; they read like lecture notes. His polished published dialogues — praised by Cicero as "a flowing river of gold" — are lost.** — SEP §2 ("perhaps numbering as many as two-hundred treatises, from which approximately thirty-one survive"; "flowing river of gold") — high (Cicero text itself not opened: medium for the exact phrase as Cicero's).
 
-4.13 **The cellar story: Theophrastus left the library to Neleus, who took it to Scepsis; his heirs hid the books in a trench, where damp and moths damaged them, until Apellicon of Teos bought them; Sulla took them to Rome.** — Strabo 13.1.54, H. L. Jones Loeb (LacusCurtius): "they hid their books underground in a kind of trench. But much later, when the books had been damaged by moisture and moths, their descendants sold them to Apellicon of Teos…" — high that Strabo says it; scholars doubt it was the *only* copy (not sourced here: medium).
+> **Verifier [OK]:** SEP exact; Cicero locus per SEP Acad. Pr. 38.119 (not opened): print "the Roman writer Cicero praised…" without quotation marks, or quote SEP's paraphrase only.
+
+4.13 [OK] **The cellar story: Theophrastus left the library to Neleus, who took it to Scepsis; his heirs hid the books in a trench, where damp and moths damaged them, until Apellicon of Teos bought them; Sulla took them to Rome.** — Strabo 13.1.54, H. L. Jones Loeb (LacusCurtius): "they hid their books underground in a kind of trench. But much later, when the books had been damaged by moisture and moths, their descendants sold them to Apellicon of Teos…" — high that Strabo says it; scholars doubt it was the *only* copy (not sourced here: medium).
+
+> **Verifier [OK]:** Strabo 13.1.54 (H. L. Jones, LacusCurtius) wording exact. Jones vol. VI is 1929 and Jones died 1932: PD under the house rule.
 
 ### C. The animals
 
-4.14 **Aristotle and his team described over 500 kinds of animal, using fishermen, beekeepers and their own dissections.** — SEP "Aristotle's Biology" (Lennox): consulted bee-keepers, fishermen, sponge divers; many dissections — high. **"Over 500 species": UNVERIFIED (not in opened sources); do not print a number.**
+4.14 [FIXED] **Aristotle and his team described over 500 kinds of animal, using fishermen, beekeepers and their own dissections.** — SEP "Aristotle's Biology" (Lennox): consulted bee-keepers, fishermen, sponge divers; many dissections — high. **"Over 500 species": UNVERIFIED (not in opened sources); do not print a number.**
 
-4.15 **The chick in the egg: "after three days and three nights there is the first indication of the embryo… the heart appears, like a speck of blood, in the white of the egg. This point beats and moves as though endowed with life."** — HA 6.3, 561a, D'Arcy Thompson 1910 — high. Lennox: "Anyone who has seen modern films of the chick at this stage… can appreciate the accuracy of Aristotle's description."
+> **Verifier [FIXED]:** Headline "over 500 kinds" removed (no source). SEP "Aristotle's Biology" exact: consulted "bee-keepers, fishermen, and sponge divers"; many dissections.
 
-4.16 **The smooth dogfish: young attached by a "navel-string" — confirmed by Johannes Müller in 1840.** — HA 6.10, 565b, Thompson 1910, with Thompson's note citing Müller's memoir on "the smooth shark of Aristotle (Mustelus laevis)", Berlin Academy 1840 — high. Great "he was right, 2,000 years early" detail.
+4.15 [OK] **The chick in the egg: "after three days and three nights there is the first indication of the embryo… the heart appears, like a speck of blood, in the white of the egg. This point beats and moves as though endowed with life."** — HA 6.3, 561a, D'Arcy Thompson 1910 — high. Lennox: "Anyone who has seen modern films of the chick at this stage… can appreciate the accuracy of Aristotle's description."
 
-4.17 **The octopus changes colour to match the stones.** — HA 9.37, 622a, Thompson 1910: "It seeks its prey by so changing its colour as to render it like the colour of the stones adjacent to it; it does so also when alarmed" — high (and Aristotle calls it "a stupid creature": fun). Avoid HA 5.6 (hectocotylus) for this audience.
+> **Verifier [OK]:** Thompson 1910, HA 6.3, 561a: wording exact.
 
-4.18 **His mistakes: men have more teeth than women; eels come from "earth's guts" in mud; bees are ruled by "kings".** — HA 2.3, 501b19–21 (Thompson: "Males have more teeth than females in the case of men, sheep, goats, and swine"); HA 6.16, 570a ("Eels are derived from the so-called 'earth's guts' that grow spontaneously in mud"); HA 5.21 ("king bees") — high. Note: the teeth line is often mocked ("he never counted his wife's teeth") — that quip is modern (Bertrand Russell is usually credited: **UNVERIFIED, not opened**; do not attribute).
+4.16 [HEDGE] **The smooth dogfish: young attached by a "navel-string" — confirmed by Johannes Müller in 1840.** — HA 6.10, 565b, Thompson 1910, with Thompson's note citing Müller's memoir on "the smooth shark of Aristotle (Mustelus laevis)", Berlin Academy 1840 — high. Great "he was right, 2,000 years early" detail.
 
-4.19 **The ladder of nature: "Nature proceeds little by little from things lifeless to animal life… next after lifeless things in the upward scale comes the plant."** — HA 8.1, 588b, Thompson 1910 — high. **Do not draw a neat "ladder" with named rungs beyond this passage** (§3, diagram 3).
+> **Verifier [HEDGE]:** Thompson 1910, HA 6.10, 565b, wording "navel-string" exact; his note says only "See Joh. Müller's classic memoir, 'Ueber d. glatten Hai des Aristoteles' (Mustelus laevis), Abh. d. Berlin. Akad., 1840" — it does not say "confirmed". Bibliographic records (Catalog of Fishes, via search) give the memoir as read 1839 and 1840, published 1842. Safe: "In the 1840s the German zoologist Johannes Müller studied this 'smooth shark of Aristotle'; today we know such sharks do feed their unborn young through a placenta-like cord."
+
+4.17 [OK] **The octopus changes colour to match the stones.** — HA 9.37, 622a, Thompson 1910: "It seeks its prey by so changing its colour as to render it like the colour of the stones adjacent to it; it does so also when alarmed" — high (and Aristotle calls it "a stupid creature": fun). Avoid HA 5.6 (hectocotylus) for this audience.
+
+> **Verifier [OK]:** HA 9.37, 622a, Thompson 1910 exact; "The octopus is a stupid creature" exact.
+
+4.18 [OK] **His mistakes: men have more teeth than women; eels come from "earth's guts" in mud; bees are ruled by "kings".** — HA 2.3, 501b19–21 (Thompson: "Males have more teeth than females in the case of men, sheep, goats, and swine"); HA 6.16, 570a ("Eels are derived from the so-called 'earth's guts' that grow spontaneously in mud"); HA 5.21 ("king bees") — high. Note: the teeth line is often mocked ("he never counted his wife's teeth") — that quip is modern (Bertrand Russell is usually credited: **UNVERIFIED, not opened**; do not attribute).
+
+> **Verifier [OK]:** HA 501b, 570a wording exact (OCR). The Russell quip stays unattributed and unprinted.
+
+4.19 [OK] **The ladder of nature: "Nature proceeds little by little from things lifeless to animal life… next after lifeless things in the upward scale comes the plant."** — HA 8.1, 588b, Thompson 1910 — high. **Do not draw a neat "ladder" with named rungs beyond this passage** (§3, diagram 3).
+
+> **Verifier [OK]:** HA 588b exact.
 
 ### D. Logic and ethics
 
-4.20 **The syllogism: Aristotle's form is "if A is predicated of every B, and B of every C, A must necessarily be predicated of every C."** — *Prior Analytics* 1.4, 25b37–40, Owen 1853 — high. Owen's examples ("Every man is an animal…") are Owen's, not Aristotle's. Łukasiewicz, *Aristotle's Syllogistic* (2nd ed. 1957) pp. 1–2: Aristotle used letters; "no syllogism with concrete terms is to be found in the Prior Analytics" — high.
+4.20 [HEDGE] **The syllogism: Aristotle's form is "if A is predicated of every B, and B of every C, A must necessarily be predicated of every C."** — *Prior Analytics* 1.4, 25b37–40, Owen 1853 — high. Owen's examples ("Every man is an animal…") are Owen's, not Aristotle's. Łukasiewicz, *Aristotle's Syllogistic* (2nd ed. 1957) pp. 1–2: Aristotle used letters; "no syllogism with concrete terms is to be found in the Prior Analytics" — high.
 
-4.21 **The mean: virtue lies between two vices; courage between foolhardiness and cowardice; the right amount is relative ("too little for Milo, too much for the beginner").** — *NE* 2.6–2.7, Peters 1881 pp. 45–47 — high. **Milo link:** Ch. 17 prints Milo; this line is a callback.
+> **Verifier [HEDGE]:** Owen 1853 not opened by me. Łukasiewicz 1957 page images opened (archive jan-lukasiewicz-aristotles-syllogistic): p. 2 "Unfortunately no syllogism with concrete terms is to be found in the Prior Analytics"; p. 3 gives Aristotle's form "If A is predicated of all B and B is predicated of all C, then A is predicated of all C" (An. pr. 1.4, 25b37). Łukasiewicz is in copyright: paraphrase; draw the letter form, do not quote Owen's examples as Aristotle's.
 
-4.22 **"Political animal" is already printed (Ch. 13 s1, Jowett 1885). Refer back; do not reprint.**
+4.21 [OK] **The mean: virtue lies between two vices; courage between foolhardiness and cowardice; the right amount is relative ("too little for Milo, too much for the beginner").** — *NE* 2.6–2.7, Peters 1881 pp. 45–47 — high. **Milo link:** Ch. 17 prints Milo; this line is a callback.
 
-4.23 **On slaves and women, Aristotle held views we reject: some people are "by nature slaves", and the woman's reasoning is "without authority".** — *Politics* 1.5, 1254b–1255a, Jowett 1885 pp. 8–9 ("some men are by nature free, and others slaves, and that for these latter slavery is both expedient and right"); 1.13, 1260a, p. 24 ("the slave has no deliberative faculty at all; the woman has, but it is without authority") — high. See §9.
+> **Verifier [OK]:** Peters 1881 exact (OCR): "too little for Milo, too much for the beginner"; "Virtue, then, is a kind of moderation inasmuch as it aims at the mean or moderate amount".
+
+4.22 [OK] **"Political animal" is already printed (Ch. 13 s1, Jowett 1885). Refer back; do not reprint.**
+
+> **Verifier [OK]:** Printed p3-c13-s1 line 165 (Jowett 1885).
+
+4.23 [OK] **On slaves and women, Aristotle held views we reject: some people are "by nature slaves", and the woman's reasoning is "without authority".** — *Politics* 1.5, 1254b–1255a, Jowett 1885 pp. 8–9 ("some men are by nature free, and others slaves, and that for these latter slavery is both expedient and right"); 1.13, 1260a, p. 24 ("the slave has no deliberative faculty at all; the woman has, but it is without authority") — high. See §9.
+
+> **Verifier [OK]:** Jowett 1885 exact: Politics 1.5 (1255a) and 1.13 (1260a).
 
 ### E. The chain and the afterlife
 
-4.24 **Teacher–pupil chain: Socrates → Plato → Aristotle → Alexander.** Dates in §3 diagram 2 — high for each link (Plato as Socrates' pupil: *Apology* 34a/38b, *Phaedo* 59b; Aristotle as Plato's: DL 5.9; Alexander as Aristotle's: Plutarch *Alex.* 7, DL 5.10). Each link overlaps: Plato was about 29 when Socrates died (428 − 399 ✓); Aristotle was 36/37 when Plato died.
+4.24 [FIXED] **Teacher–pupil chain: Socrates → Plato → Aristotle → Alexander.** Dates in §3 diagram 2 — high for each link (Plato as Socrates' pupil: *Apology* 34a/38b, *Phaedo* 59b; Aristotle as Plato's: DL 5.9; Alexander as Aristotle's: Plutarch *Alex.* 7, DL 5.10). Each link overlaps: Plato was about 29 when Socrates died (428 − 399 ✓); Aristotle was 36/37 when Plato died.
 
-4.25 **Raphael's *School of Athens* (Vatican, Stanza della Segnatura): Plato points up and holds the *Timaeus*; Aristotle holds the *Ethics* and gestures outward/down.** — Vatican Museums page (opened): "In the centre Plato points upwards with a finger and holds his book Timeus in his hand, flanked by Aristotle with Ethics" — high. Date: Commons metadata says 1511; **"1509–1511" UNVERIFIED in an opened museum source.** The Heraclitus detail is already printed (Ch. 19 s2; image c19s2-raphael-heraclitus): use the central pair instead. The Vatican page says Heraclitus is a portrait of Michelangelo; popular "Plato = Leonardo" is **not on the Vatican page (UNVERIFIED)**.
+> **Verifier [FIXED]:** DL 3.6, Hicks p. 281: "having reached his twentieth year (so it is said), he was the pupil of Socrates". Plato's age at 399 is about 29 if born 428, about 25 if born 424/3: print "in his twenties". Aristotle at Plato's death: 36/37 ✓.
 
-4.26 **Aristotle's later fame (medieval "the Philosopher", Arabic scholars) belongs in Part VIII.** — note only.
+4.25 [HEDGE] **Raphael's *School of Athens* (Vatican, Stanza della Segnatura): Plato points up and holds the *Timaeus*; Aristotle holds the *Ethics* and gestures outward/down.** — Vatican Museums page (opened): "In the centre Plato points upwards with a finger and holds his book Timeus in his hand, flanked by Aristotle with Ethics" — high. Date: Commons metadata says 1511; **"1509–1511" UNVERIFIED in an opened museum source.** The Heraclitus detail is already printed (Ch. 19 s2; image c19s2-raphael-heraclitus): use the central pair instead. The Vatican page says Heraclitus is a portrait of Michelangelo; popular "Plato = Leonardo" is **not on the Vatican page (UNVERIFIED)**.
+
+> **Verifier [HEDGE]:** Vatican Museums page opened (wording exact; Heraclitus "a portrait of Michelangelo" — already printed in Ch. 19). No date on the Vatican page; Commons says 1511. Print "painted about 1510". No Leonardo-as-Plato claim.
+
+4.26 [OK] **Aristotle's later fame (medieval "the Philosopher", Arabic scholars) belongs in Part VIII.** — note only.
+
+> **Verifier [OK]:** Pointer only.
 
 **s4 Mythbuster (proposed):** "Aristotle's famous syllogism: All men are mortal; Socrates is a man; therefore Socrates is mortal." — Not in Aristotle. Łukasiewicz (1957, pp. 1–2): the example "seems to be very old" — Sextus Empiricus (c. 200 CE) quotes a version as "Peripatetic" — "But a Peripatetic syllogism need not be an Aristotelian one"; Aristotle's syllogisms use letters, not names, and an individual like Socrates does not fit his system.
+
+> **Verifier [OK]:** Page images opened: Łukasiewicz 1957 p. 1: the example "seems to be very old. With a slight modification—'animal' instead of 'mortal'—it is quoted already by Sextus Empiricus as a 'Peripatetic' syllogism. But a Peripatetic syllogism need not be an Aristotelian one." (Sextus, Outlines 2.164: "Socrates is a man, every man is an animal, therefore Socrates is an animal"); his footnote names three recent books (Kapp 1942, Copleston 1946, Russell 1946) that give it as Aristotle's, which shows the error is real. p. 4: "Aristotle did not take notice either of singular or of empty terms." In copyright: paraphrase.
 
 ---
 
 ## 2. Numbers table
+
+> **Verifier:** Superseded by the log. Changes: penalty-vote 360–140 CUT; Plato's birth "c. 428 (some say 424/3)"; Jowett's "thirty votes" is vol. II p. 129; medicine bottles CUT; Poros Building 40 × 17 m CUT; Alexander "13" (DL's Greek says 15, impossible with birth in 356); *School of Athens* "about 1510". All arithmetic re-done in the log (§ Numbers and sum checks).
 
 | Figure | Value | Source | Confidence / check |
 |---|---|---|---|
@@ -329,6 +525,8 @@ Three men, one chain. Socrates (469–399) wrote nothing and was put to death by
 | *School of Athens* | 1511 (Commons); 1509–11 **UNVERIFIED** | Commons | medium |
 
 ## 3. Map and diagram data
+
+> **Verifier:** Diagrams 1–3 are rewritten as "Safe for the diagram" tables in the Verification log; coordinates all re-checked against Pleiades JSON (all match). Diagram 4: the Ch. 29 Agora plan is printed; the Poros Building may be added only as "possible state prison (uncertain)".
 
 ### Diagram 1 — Plato's Cave (Republic 514a–517c, Jowett 1892 vol. III pp. 214–217)
 
@@ -400,6 +598,8 @@ Map type: inset of Athens (Agora, Academy, Lyceum, Alopece) + Aegean map with Ar
 
 ## 4. Popular errors to avoid
 
+> **Verifier:** Nos. 1, 2, 4, 5 are the proposed Mythbusters (see notes under each spread). No. 6 is fine. No. 7: reword: Plato's contemporaries do name hemlock as the Athenian execution poison (Xenophon on Theramenes; Aristophanes' *Frogs*), so "hemlock" is not an error; only "Plato says hemlock" is. No. 12: drop (hair-splitting). No. 15 fine as a sidebar line.
+
 1. **"I know that I know nothing."** (s1 Mythbuster.) Plato: "what I do not know I do not think I know either" (*Apol.* 21d, Fowler). The slogan is a later paraphrase.
 2. **The Philopappos rock-cut "Prison of Socrates."** (s2 Mythbuster.) Function undetermined (Pleiades 525587318). The likelier candidate, by the Agora, is itself only "possible" (ASCSA, Camp).
 3. **Plato at the deathbed.** (s2 alternate.) *Phaedo* 59b: "Plato, I think, was ill." David's painting is art, not evidence.
@@ -417,6 +617,8 @@ Map type: inset of Athens (Agora, Academy, Lyceum, Alopece) + Aegean map with Ar
 15. **Socrates was a poor beggar.** He served as a hoplite (needing armour) and had a small property (SEP).
 
 ## 5. Striking details (for captions and asides)
+
+> **Verifier:** All checked except: "Lyceum… during building work for a museum" (secondary sources only: do not print). Plutarch locus for Mieza is *Alexander* 7.4.
 
 - Socrates' mother was a midwife; he called himself a midwife of ideas (*Theaet.* 149a, Jowett IV p. 201).
 - Aristophanes has him measuring a flea's jump with wax "Persian slippers" (*Clouds* 144–152, Rogers 1924).
@@ -436,6 +638,8 @@ Map type: inset of Athens (Agora, Academy, Lyceum, Alopece) + Aegean map with Ar
 - Plutarch: tourists in his day were shown Aristotle's "stone seats and shady walks" at Mieza (*Alex.* 7).
 
 ## 6. Quotable passages (public-domain translations only)
+
+> **Verifier:** Use the final wording in the log ("Quotations cleared for print"). Q8 as printed here is from a post-1930 reprint ("feet and legs"); Fowler 1914 reads "hands and legs": use Jowett 1892 p. 266 or an ellipsis. Q6: Fowler 1914 p. 127 begins "Now, it seems, if only thirty votes…". Q13: Jowett vol. III pp. 170–171. Q18: *Alexander* 7.4. Q20: Peters continues "…aims at the mean or moderate amount". Q21 Strabo: Jones died 1932, vol. 1929: PD under house rule. Fowler (d. 1940) 1914 Loeb is on the house list.
 
 Full wording for most of these is already in the claims above (copied from the scans); this list gives the best picks and loci. Translator, year, volume and page as in the claim.
 
@@ -464,6 +668,8 @@ Full wording for most of these is already in the claims above (copied from the s
 - **Paraphrase only:** Aeschines 1.173; Diodorus; Demosthenes.
 
 ## 7. Image wishlist
+
+> **Verifier:** See "Image list" in the Verification log for what I opened for each row (Met API records for 1–5 and 24; Rijksmuseum record for 21; Commons API for the rest; Vatican page for 6).
 
 Status: (a) museum record opened; (b) Commons page/metadata only; (c) could not open.
 
@@ -499,6 +705,8 @@ Not found / not used: a free image of the Mieza Nymphaeum (Pleiades only); the T
 
 ## 8. Connections
 
+> **Verifier:** All seven `data-chapter="34"` promises found and listed in the log (Already-printed overlaps). Myth of Er (*Rep.* 620c) now checked: Jowett 1892 vol. III p. 337 (soul of Odysseus chooses "the life of a private man who had no cares"): usable as the EPIC link.
+
 **Promises in printed spreads that this chapter must keep or acknowledge:**
 - Ch. 2 s3 (Atlantis, *Timaeus* 25c–d, Jowett): pointer only.
 - Ch. 11 s2:145 — Orpheus given "a phantom" by Plato's gods (*Symp.* 179d, Jowett I p. 549): could recall in s3 "Plato retold myths to make arguments".
@@ -520,6 +728,8 @@ Not found / not used: a free image of the Mieza Nymphaeum (Pleiades only); the T
 
 ## 9. Sensitive topics
 
+> **Verifier:** *Symposium* passage now located: 217a–219d, Jowett vol. I pp. 588–590. Safe sentence in the log. Slavery/women loci confirmed (*Politics* 1.5, 1.13, Jowett 1885).
+
 - **Execution.** Tell the death through Plato's own text (Q8), framed as his account; add one line that Plato was absent and may have made it gentler (Dayan 2009; Bloch 2001 disagrees). No toxicology beyond Plato's words. No suicide framing (it was a court sentence).
 - **Socrates and Alcibiades.** In the *Symposium* Alcibiades, drunk, says he tried to seduce the older Socrates, who refused him (*Symp.* 217–219 — **section numbers from memory; the passage was not copied this session**). If mentioned, one plain sentence: "In Plato's *Symposium*, Alcibiades jokes that he once tried to win Socrates as a lover and failed; such relationships between older men and youths were accepted among wealthy Athenians." Prefer omitting.
 - **Slavery and women in Aristotle.** Quote him plainly (4.23) and say these views were used for centuries to defend slavery — **that last clause is general knowledge, not sourced here; soften to "were later quoted to defend slavery" only if a source is added.** Pair with Plato's women guardians, also qualified (3.13).
@@ -528,6 +738,8 @@ Not found / not used: a free image of the Mieza Nymphaeum (Pleiades only); the T
 - **Permissions:** Greek state sites and museums (Agora Museum, Lyceum, Academy site), Vatican Museums (*School of Athens*, Pio-Clementino heads), Louvre, British Museum — flag for the picture editor.
 
 ## 10. Open questions and UNVERIFIED items
+
+> **Verifier:** Resolved: 1 (cut), 5 (bottles cut), 6 (hedged via Suzanne/Fowler), 7 (Cicero opened), 10 (hedged), 12 (DL 3.6 opened), 13 (Thompson 1910), 14 (cut), 16 (Hicks's own slips, not OCR), 17 (Rijksmuseum record opened), 18 (located), 19 (opened), 20 (search snippet only). Still open: 8, 9, 11, 15.
 
 1. **360–140** penalty-vote split: UNVERIFIED (no opened source). Burnet prints an unexplained "300 to 200".
 2. **Jury of 500 vs 501:** neither stated by Plato.
