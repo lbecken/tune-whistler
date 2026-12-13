@@ -1,0 +1,54 @@
+{
+ "title": "Athens: where the schools met",
+ "description": "Inset of Athens: the Academy (Plato) to the northwest, the Lyceum (Aristotle) to the east, and the Painted Stoa (Zeno) in the Agora. The site of Epicurus's Garden is not known. Coordinates from Pleiades.",
+ "size": [
+  36.0,
+  30.0
+ ],
+ "bbox": [
+  23.685,
+  37.955,
+  23.765,
+  38.005
+ ],
+ "fit": "cover",
+ "accent": "#0F6B6B",
+ "layers": {
+  "relief": false,
+  "lakes": false,
+  "minorIslands": false,
+  "coast": "none"
+ },
+ "labels": [
+  {
+   "text": "Academy",
+   "kind": "site",
+   "lon": 23.71,
+   "lat": 37.99,
+   "pos": "N",
+   "size": 7
+  },
+  {
+   "text": "Painted Stoa",
+   "kind": "site",
+   "lon": 23.72,
+   "lat": 37.98,
+   "pos": "S",
+   "size": 7,
+   "color": "#0F6B6B"
+  },
+  {
+   "text": "Lyceum",
+   "kind": "site",
+   "lon": 23.74,
+   "lat": 37.97,
+   "pos": "S",
+   "size": 7
+  }
+ ],
+ "legend": false,
+ "scalebar": {
+  "position": "top-right",
+  "km": 1
+ }
+}

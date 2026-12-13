@@ -1,0 +1,234 @@
+{
+ "title": "The Seven Wonders: Antipater’s seven, around 100 BCE, and the Lighthouse",
+ "description": "Map of the eastern Mediterranean and Mesopotamia with seven numbered markers, keyed to the cards: 1 the walls and Hanging Gardens of Babylon, one hollow marker with a question mark because the gardens' existence and place are debated; 2 the statue of Zeus at Olympia, see Chapter 17; 3 the Colossus of Rhodes, fell about 226 BCE; 4 the Great Pyramid at Giza, still standing; 5 the Mausoleum at Halicarnassus, ruins; 6 the Temple of Artemis at Ephesus, ruins; 7 the Lighthouse of Alexandria, on later lists but not on Antipater's, see Chapter 39. Athens is shown for orientation. Coastlines are modern; no borders are drawn. Coordinates from Pleiades.",
+ "size": [
+  190,
+  123
+ ],
+ "bbox": [
+  19.4,
+  28.4,
+  46.6,
+  41.6
+ ],
+ "fit": "cover",
+ "accent": "#0F6B6B",
+ "layers": {
+  "relief": true,
+  "rivers": {
+   "names": [
+    "Nile",
+    "Euphrates",
+    "Tigris"
+   ],
+   "maxRank": 99
+  }
+ },
+ "labels": [
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 24.6,
+   "lat": 34.0
+  },
+  {
+   "text": "AEGEAN\nSEA",
+   "kind": "sea",
+   "lon": 25.0,
+   "lat": 38.9,
+   "size": 8
+  },
+  {
+   "text": "BLACK SEA",
+   "kind": "sea",
+   "lon": 33.5,
+   "lat": 42.6,
+   "size": 8
+  },
+  {
+   "text": "Nile",
+   "kind": "river",
+   "lon": 31.55,
+   "lat": 28.9,
+   "rotate": -80
+  },
+  {
+   "text": "Euphrates",
+   "kind": "river",
+   "lon": 40.6,
+   "lat": 35.0,
+   "rotate": -32
+  },
+  {
+   "text": "Tigris",
+   "kind": "river",
+   "lon": 43.3,
+   "lat": 35.9,
+   "rotate": -58
+  },
+  {
+   "text": "EGYPT",
+   "kind": "region",
+   "lon": 28.4,
+   "lat": 29.2,
+   "color": "#6A625B",
+   "size": 8
+  },
+  {
+   "text": "MESOPOTAMIA",
+   "kind": "region",
+   "lon": 42.6,
+   "lat": 33.9,
+   "color": "#6A625B",
+   "size": 7.4,
+   "rotate": -30
+  },
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "N",
+   "color": "#6A625B",
+   "symbolColor": "#6A625B"
+  },
+  {
+   "text": "Walls and Hanging\nGardens of Babylon",
+   "kind": "major",
+   "lon": 44.42,
+   "lat": 32.54,
+   "badge": "1",
+   "badgeColor": "#0F6B6B",
+   "sub": "gardens’ existence and\nplace debated",
+   "subSize": 7,
+   "pos": "N",
+   "color": "#2E2620",
+   "size": 8.4,
+   "weight": 600
+  },
+  {
+   "text": "Statue of Zeus,\nOlympia",
+   "kind": "major",
+   "lon": 21.63,
+   "lat": 37.64,
+   "badge": "2",
+   "badgeColor": "#0F6B6B",
+   "sub": "see Chapter 17",
+   "subSize": 7,
+   "pos": "S",
+   "color": "#2E2620",
+   "size": 8.4,
+   "weight": 600
+  },
+  {
+   "text": "Colossus of Rhodes",
+   "kind": "major",
+   "lon": 28.23,
+   "lat": 36.44,
+   "badge": "3",
+   "badgeColor": "#0F6B6B",
+   "sub": "fell about 226 BCE",
+   "subSize": 7,
+   "pos": "SE",
+   "color": "#2E2620",
+   "size": 8.4,
+   "weight": 600
+  },
+  {
+   "text": "Great Pyramid, Giza",
+   "kind": "major",
+   "lon": 31.13,
+   "lat": 29.98,
+   "badge": "4",
+   "badgeColor": "#0F6B6B",
+   "sub": "still standing",
+   "subSize": 7,
+   "pos": "E",
+   "color": "#2E2620",
+   "size": 8.4,
+   "weight": 600
+  },
+  {
+   "text": "Mausoleum,\nHalicarnassus",
+   "kind": "major",
+   "lon": 27.42,
+   "lat": 37.04,
+   "badge": "5",
+   "badgeColor": "#0F6B6B",
+   "sub": "ruins",
+   "subSize": 7,
+   "pos": "W",
+   "color": "#2E2620",
+   "size": 8.4,
+   "weight": 600
+  },
+  {
+   "text": "Temple of Artemis,\nEphesus",
+   "kind": "major",
+   "lon": 27.36,
+   "lat": 37.95,
+   "badge": "6",
+   "badgeColor": "#0F6B6B",
+   "sub": "ruins",
+   "subSize": 7,
+   "pos": "NW",
+   "color": "#2E2620",
+   "size": 8.4,
+   "weight": 600
+  },
+  {
+   "text": "Lighthouse of Alexandria",
+   "kind": "major",
+   "lon": 29.89,
+   "lat": 31.21,
+   "badge": "7",
+   "badgeColor": "#0F6B6B",
+   "sub": "on later lists, not on Antipater’s;\nsee Chapter 39",
+   "subSize": 7,
+   "pos": "W",
+   "color": "#2E2620",
+   "size": 8.4,
+   "weight": 600
+  }
+ ],
+ "cartouche": {
+  "title": "The Seven Wonders",
+  "subtitle": "Antipater’s seven, around 100 BCE, and the Lighthouse",
+  "position": [
+   4,
+   4
+  ],
+  "size": 13
+ },
+ "legend": {
+  "title": null,
+  "position": "bottom-right",
+  "width": 60,
+  "size": 7,
+  "noteSize": 7,
+  "items": [
+   {
+    "badge": "1",
+    "color": "#0F6B6B",
+    "text": "Wonder, numbered as on the cards"
+   },
+   {
+    "badge": "?",
+    "color": "#0F6B6B",
+    "text": "Existence and place debated"
+   },
+   {
+    "symbol": "dot",
+    "text": "City, for orientation",
+    "color": "#6A625B"
+   }
+  ],
+  "note": "Numbers follow Antipater’s order; the Lighthouse came later. Places from Pleiades. Modern coastline; no borders."
+ },
+ "scalebar": {
+  "position": "bottom-left",
+  "km": 300,
+  "miles": true,
+  "box": false
+ }
+}

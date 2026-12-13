@@ -7909,6 +7909,191 @@
       7267
     ]
   },
+  "c41s2-chrysippus": {
+    "file": "assets/img/c41s2-chrysippus.jpg",
+    "title": "Marble portrait head of the philosopher Chrysippos, Roman, 1st century CE (Met 24.243)",
+    "author": "Roman, Early Imperial",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/251787",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP337509.jpg",
+    "width": 1951,
+    "height": 2600,
+    "note": "",
+    "ref": "251787",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1924 (24.243)"
+  },
+  "c41s2-diogenes": {
+    "file": "assets/img/c41s2-diogenes.jpg",
+    "title": "Marble statue of Diogenes, Roman (Met 22.139.1)",
+    "author": "Roman",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/251181",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-23188-001.jpg",
+    "width": 1950,
+    "height": 2600,
+    "note": "",
+    "ref": "251181",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1922 (22.139.1)"
+  },
+  "c41s2-epicurus": {
+    "file": "assets/img/c41s2-epicurus.jpg",
+    "title": "Marble head of Epikouros, Roman, Imperial, 2nd century CE (Met 11.90)",
+    "author": "Roman, Imperial",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248475",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP333053.jpg",
+    "width": 1951,
+    "height": 2600,
+    "note": "",
+    "ref": "248475",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1911 (11.90)"
+  },
+  "c41s2-lampstand": {
+    "file": "assets/img/c41s2-lampstand.jpg",
+    "title": "Bronze statuette of a philosopher on a lamp stand, Roman, Augustan, late 1st century BCE (Met 10.231.1)",
+    "author": "Roman, Early Imperial, Augustan",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248466",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP337221.jpg",
+    "width": 1951,
+    "height": 2600,
+    "note": "",
+    "ref": "248466",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1910 (10.231.1)",
+    "assessment": "highlight"
+  },
+  "c41s2-painted-stoa": {
+    "file": "assets/img/c41s2-painted-stoa.jpg",
+    "title": "Athens, Agora: west end of the Painted Stoa (Stoa Poikile), excavation photographed in 1991",
+    "author": "Mark Landon (photographed in 1991; digitized in 2021)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Athens_Agora_Stoa_Poikile_W_end_(1991).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Athens_Agora_Stoa_Poikile_W_end_%281991%29.jpg/3840px-Athens_Agora_Stoa_Poikile_W_end_%281991%29.jpg",
+    "width": 2600,
+    "height": 1624,
+    "note": "",
+    "ref": "File:Athens Agora Stoa Poikile W end (1991).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4632,
+      2892
+    ]
+  },
+  "c41s3-babylon-walls-1572": {
+    "file": "assets/img/c41s3-babylon-walls-1572.jpg",
+    "title": "The Walls of Babylon (Muren van Babylon / Babylonis Mvri), Philips Galle after Maarten van Heemskerck, 1572, from 'De acht wereldwonderen', Rijksmuseum RP-P-1891-A-16453",
+    "author": "Philips Galle after Maarten van Heemskerck",
+    "license": "CC0 1.0 (Rijksmuseum; Public Domain Mark)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://id.rijksmuseum.nl/200194844",
+    "origin": "url",
+    "originalUrl": "https://iiif.micr.io/JSRsr/full/max/0/default.jpg",
+    "width": 2600,
+    "height": 2054,
+    "note": "",
+    "ref": "https://iiif.micr.io/JSRsr/full/max/0/default.jpg"
+  },
+  "c41s3-colossus-1572": {
+    "file": "assets/img/c41s3-colossus-1572.jpg",
+    "title": "The Colossus of Rhodes (Kolos van Rhodos / Colossvs Solis), Philips Galle after Maarten van Heemskerck, 1572, from 'De acht wereldwonderen', Rijksmuseum RP-P-1926-416",
+    "author": "Philips Galle after Maarten van Heemskerck",
+    "license": "CC0 1.0 (Rijksmuseum; Public Domain Mark)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://id.rijksmuseum.nl/200194838",
+    "origin": "url",
+    "originalUrl": "https://iiif.micr.io/EOaFz/full/max/0/default.jpg",
+    "width": 2600,
+    "height": 2141,
+    "note": "",
+    "ref": "https://iiif.micr.io/EOaFz/full/max/0/default.jpg"
+  },
+  "c41s3-ephesus-site": {
+    "file": "assets/img/c41s3-ephesus-site.jpg",
+    "title": "Site of the Temple of Artemis at Ephesus, with one column re-erected in modern times, 2011",
+    "author": "Roy Egloff",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg/3840px-TR.IZ.Selcuk_Ephesus_2011-10-04_Temple-of-Artemis_07_3x2-R_5K.jpg",
+    "width": 2600,
+    "height": 1525,
+    "note": "",
+    "ref": "File:TR.IZ.Selcuk Ephesus 2011-10-04 Temple-of-Artemis 07 3x2-R 5K.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "crop": [
+      0,
+      0.12,
+      1,
+      0.88
+    ],
+    "sourceSize": [
+      5010,
+      3340
+    ]
+  },
+  "c41s3-mausoleum-horse": {
+    "file": "assets/img/c41s3-mausoleum-horse.jpg",
+    "title": "Forepart of a horse from the chariot group on top of the Mausoleum, marble, about 350 BCE, British Museum (museum label 1002)",
+    "author": "Photograph by Mike Peel (www.mikepeel.net).",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Horse_from_the_Mausoleum_of_Halicarnassus,_British_Museum_1.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Horse_from_the_Mausoleum_of_Halicarnassus%2C_British_Museum_1.jpg/1920px-Horse_from_the_Mausoleum_of_Halicarnassus%2C_British_Museum_1.jpg",
+    "width": 1440,
+    "height": 2477,
+    "note": "",
+    "ref": "File:Horse from the Mausoleum of Halicarnassus, British Museum 1.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.1,
+      0.02,
+      0.75,
+      0.86
+    ],
+    "sourceSize": [
+      2592,
+      3888
+    ]
+  },
+  "c41s3-pyramid-frey-1842": {
+    "file": "assets/img/c41s3-pyramid-frey-1842.jpg",
+    "title": "Members of the Prussian (Lepsius) expedition on top of the Great Pyramid, watercolor by J. J. Frey, 1842",
+    "author": "Johann Jakob Frey",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lepsius-Expedition-Cheops-Pyramide_(full).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lepsius-Expedition-Cheops-Pyramide_%28full%29.jpg/3840px-Lepsius-Expedition-Cheops-Pyramide_%28full%29.jpg",
+    "width": 2600,
+    "height": 1944,
+    "note": "",
+    "ref": "File:Lepsius-Expedition-Cheops-Pyramide (full).jpg",
+    "credit": "http://www.brandenburg-preussen-museum.de/sonderausstellungen.html",
+    "assessment": "FP",
+    "crop": [
+      0.045,
+      0.06,
+      0.91,
+      0.87
+    ],
+    "sourceSize": [
+      5367,
+      4196
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
@@ -8414,6 +8599,25 @@
       0.02,
       0.935,
       0.96
+    ]
+  },
+  "p7open-azara-herm": {
+    "file": "assets/img/p7open-azara-herm.jpg",
+    "title": "Azara Herm, portrait of Alexander, Louvre Ma 436",
+    "author": "Unknown sculptor; photograph by Jastrow",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Azara_herm_Louvre_Ma436.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Azara_herm_Louvre_Ma436.jpg/1920px-Azara_herm_Louvre_Ma436.jpg",
+    "width": 1560,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Azara herm Louvre Ma436.jpg",
+    "credit": "Jastrow (2007)",
+    "sourceSize": [
+      2100,
+      3500
     ]
   },
   "parthenon-west": {

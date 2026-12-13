@@ -1,0 +1,54 @@
+<section class="spread opener p7c00" data-part="7" data-title="Alexander’s World" data-from="-336" data-to="-30" data-furniture="none">
+
+  <style>
+    /* scoped to the Part VII opener; same structure as the Part I–VI openers */
+    .p7c00 { --accent-light: color-mix(in srgb, var(--accent) 36%, #fff); }
+    .p7c00 .part-num { font-size: 128pt; }
+    .p7c00 .part-title { font-size: 50pt; white-space: nowrap; }
+    .p7c00 .col { display: flex; flex-direction: column; gap: 4.5mm; }
+    .p7c00 .col .part-label { margin-bottom: -1.5mm; }
+    .p7c00 .col .strip { margin-top: auto; }
+    .p7c00 .in-part { display: grid; grid-template-columns: 6mm 44mm 1fr; column-gap: 3mm; row-gap: 3.4mm;
+      padding-top: 3.2mm; border-top: .35mm solid rgba(245,239,226,.55); align-items: baseline; }
+    .p7c00 .in-part h4 { grid-column: 1 / -1; font: 700 7pt/1.3 var(--f-sans); letter-spacing: .18em;
+      text-transform: uppercase; color: var(--paper); margin-bottom: .6mm; }
+    .p7c00 .in-part .n { font: 600 italic 13pt/1 var(--f-display); color: var(--accent-light); }
+    .p7c00 .in-part .t { font: 600 10.5pt/1.2 var(--f-display); color: var(--paper); }
+    .p7c00 .in-part .d { font: 400 7.8pt/10.4pt var(--f-sans); color: rgba(245,239,226,.86); }
+    /* pale museum marble against a pale wall: darken it so the page reads as night */
+    .p7c00 .hero img { filter: brightness(.74) contrast(1.15) saturate(.85); }
+  </style>
+
+  <!-- the portrait fills the right page and bleeds across the gutter; the face sits well right of the spine -->
+  <figure class="hero fade-left z-back" style="grid-column: c11 / bleed-r; grid-row: bleed-t / bleed-b; --pos: 50% 0%">
+    <img data-img="p7open-azara-herm" alt="A marble portrait bust of Alexander as a young man with thick, wavy hair, his head turned slightly to one side, set on a squared-off pillar">
+    <figcaption><b>Alexander, the “Azara Herm”.</b> A marble copy made in Attica in the 1st–2nd century CE, after an original of the late 4th century BCE. Like most of what we know of him, it reaches us at second hand. Louvre, Paris.</figcaption>
+  </figure>
+
+  <div class="col" style="grid-column: c1 / c9e; grid-row: r1 / r12e">
+    <div class="part-label">Part</div>
+    <div class="part-num">VII</div>
+    <h1 class="part-title">Alexander’s World</h1>
+    <div class="part-dates">336 – 30 BCE</div>
+
+    <div class="scene" style="max-width: 136mm">
+      <p>336 BCE. Philip of Macedon lies dead at Aigai, stabbed in his own theater. His son Alexander, 20 years old, inherits his army and his plan: an advance force is across the sea in Asia. In 334 Alexander follows it. For eleven years he marches, to Egypt, across the Persian Empire and into India, until his own army will go no farther. He dies at Babylon at 32, and his generals fight over the pieces for forty years. Greek becomes the language of power from Egypt to today’s Afghanistan. In Alexandria, his new city, scholars collect books, measure the Earth and build machines that do tricks. Sculptors carve pain and old age; philosophers ask how to live calmly in a world too big to control. In the west, Rome is rising, and the last of the kingdoms, the Ptolemies’ Egypt, lasts until 30 BCE. One warning: the writers we rely on for Alexander lived about 290 to 450 years after him. This part keeps asking who tells each story, and how long after.</p>
+    </div>
+
+    <div class="in-part">
+      <h4>In this part</h4>
+      <span class="n">37</span><span class="t">Alexander</span><span class="d">Thebes, Issus, Gaugamela, the march to India, death at Babylon, and a question: was he “Great”?</span>
+      <span class="n">38</span><span class="t">The Successor Kingdoms</span><span class="d">Generals at war, three dynasties, war elephants, the Rosetta Stone, and Greek kings in the far east.</span>
+      <span class="n">39</span><span class="t">Alexandria</span><span class="d">The Lighthouse, the god Serapis, the Museum and Library, and the Library’s slow end.</span>
+      <span class="n">40</span><span class="t">The Great Age of Science</span><span class="d">Euclid, Archimedes, measuring the Earth and sky, machines, anatomy, and the Antikythera mechanism.</span>
+      <span class="n">41</span><span class="t">Drama in Stone</span><span class="d">Statues full of feeling, philosophies for a bigger world, and the Seven Wonders.</span>
+    </div>
+
+    <div class="strip" style="--n: 2">
+      <h4>Meanwhile, elsewhere in the world</h4>
+      <div><time>3rd century BCE</time><b>India</b>The Indian emperor Ashoka has his message carved in Greek at Kandahar.</div>
+      <div><time>164 BCE</time><b>Judaea</b>A revolt led by the Maccabee family wins back the Temple in Jerusalem; Jewish tradition remembers it at Hanukkah.</div>
+    </div>
+  </div>
+
+</section>
