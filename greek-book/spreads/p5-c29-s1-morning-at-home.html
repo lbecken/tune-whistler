@@ -13,7 +13,7 @@
     .p5c29s1 svg .p5c29s1-cs { font-size: 2.5px; font-weight: 700; fill: #3A322C; }
     .p5c29s1 svg .p5c29s1-ci { font-weight: 400; font-style: italic; text-transform: none; letter-spacing: 0; }
     .p5c29s1 svg .p5c29s1-ti { font-size: 2.75px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; fill: #1D5C85; }
-    .p5c29s1 svg .p5c29s1-n { font-size: 2.5px; font-weight: 700; fill: #FFFFFF; stroke: none; text-anchor: middle; }
+    .p5c29s1 svg.p5c29s1-cut text.p5c29s1-n { font-size: 2.5px; font-weight: 700; fill: #FFFFFF; stroke: none; text-anchor: middle; }
     .p5c29s1 svg .p5c29s1-mk { fill: #1D5C85; font-weight: 700; letter-spacing: 0; }
     .p5c29s1 svg .p5c29s1-ld { fill: none; stroke: #1E1A17; stroke-width: .2; stroke-linejoin: round; }
     .p5c29s1 svg .p5c29s1-dot { fill: #1E1A17; stroke: #F5EFE2; stroke-width: .3; }
@@ -32,14 +32,15 @@
     .p5c29s1 .p5c29s1-blk h3 { font: 600 15pt/1.05 var(--f-display); color: var(--ink); margin: 0; }
     .p5c29s1 .p5c29s1-blk p { margin: 0; }
     .p5c29s1 .p5c29s1-himfig { margin: 0; display: flex; align-items: flex-end; }
-    .p5c29s1 svg.p5c29s1-him { display: block; width: 60.67mm; height: 81mm; }
-    .p5c29s1 .p5c29s1-wool .p5c29s1-two { columns: 2; column-gap: 4mm; font: 400 9.5pt/13.5pt var(--f-serif); }
+    .p5c29s1 svg.p5c29s1-him { display: block; width: 60.67mm; height: 38mm; margin-top: auto; flex: none; }
+    .p5c29s1 .p5c29s1-wool .p5c29s1-two { font: 400 8.4pt/11.6pt var(--f-sans); }
+    .p5c29s1 .p5c29s1-who p { font: 400 9pt/12.8pt var(--f-serif); }
     .p5c29s1 .box.myth { display: grid; grid-template-columns: 70mm 1fr; column-gap: 6mm; align-content: start; }
-    .p5c29s1 .box.myth::before { grid-column: 1 / -1; }
+    .p5c29s1 .box.myth::before { grid-column: 1 / -1; justify-self: start; }
 
     .p5c29s1 .fig figcaption b { color: var(--ink); }
-    .p5c29s1 .box.myth .claim { font-size: 14pt; line-height: 17pt; }
-    .p5c29s1 .box.myth .truth { font-size: 9.2pt; line-height: 13pt; margin-top: 0; }
+    .p5c29s1 .box.myth .claim { font-size: 15pt; line-height: 18pt; }
+    .p5c29s1 .box.myth .truth { font-size: 9.8pt; line-height: 13.8pt; margin-top: 0; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -95,8 +96,8 @@
 <ellipse cx="69.81" cy="80.69" rx="0.95" ry="0.55" fill="#CBB48A" stroke="none" stroke-width="0.1" opacity=".6"/>
 </g>
 <path d="M6.00,108.78 L19.07,116.73 L33.95,124.68 L46.42,132.63 L60.69,140.58" fill="none" stroke="#7D7064" stroke-width=".25" stroke-dasharray="1 .6"/>
-<line x1="56.59" y1="105.28" x2="62.52" y2="108.73" stroke="#7E7569" stroke-width="0.9" stroke-linecap="round"/>
-<line x1="56.59" y1="105.28" x2="62.52" y2="108.73" stroke="#3A322B" stroke-width="0.45" stroke-linecap="round"/>
+<line x1="47.48" y1="102.10" x2="56.59" y2="96.80" stroke="#9A9184" stroke-width="0.75" stroke-linecap="round"/>
+<line x1="47.48" y1="102.10" x2="56.59" y2="96.80" stroke="#5E564C" stroke-width="0.35" stroke-linecap="round"/>
 <polygon points="125.99,61.66 130.74,59.94 130.74,44.04 125.99,45.76" fill="#D5C4A4" stroke="none" stroke-width="0" stroke-linejoin="round" />
 <line x1="125.99" y1="45.76" x2="130.74" y2="44.04" stroke="#3A2E25" stroke-width="0.1" />
 <line x1="125.99" y1="61.66" x2="130.74" y2="59.94" stroke="#3A2E25" stroke-width="0.08" />
@@ -986,6 +987,13 @@
 <line x1="90.66" y1="82.74" x2="87.47" y2="84.60" stroke="#3A2E25" stroke-width="0.08" />
 <line x1="87.47" y1="84.60" x2="89.52" y2="85.79" stroke="#3A2E25" stroke-width="0.08" />
 <line x1="92.71" y1="83.94" x2="90.66" y2="82.74" stroke="#3A2E25" stroke-width="0.08" />
+<path d="M120.81,89.17 L120.98,84.36 L120.55,82.17 L120.90,81.65 L122.65,81.65 L123.00,83.75 L122.65,89.17Z" fill="#E7DCC4" stroke="#3A2E25" stroke-width=".08"/>
+<path d="M120.55,82.17 L122.82,85.50 L122.65,86.55 L120.90,84.36Z" fill="#CBBC9C" stroke="#3A2E25" stroke-width=".06"/>
+<path d="M122.65,81.82 L123.17,83.92 L122.91,84.10 L122.47,82.17Z" fill="#B07A55"/>
+<path d="M121.25,89.17 L121.25,88.73 M122.21,89.17 L122.21,88.73" stroke="#B07A55" stroke-width=".35"/>
+<path d="M121.55,81.65 L121.55,81.30 L121.99,81.30 L121.99,81.65Z" fill="#B07A55"/>
+<circle cx="121.77" cy="80.95" r="0.54" fill="#B07A55" stroke="#3A2E25" stroke-width=".06"/>
+<path d="M121.21,80.95 a0.56,0.56 0 0 1 1.12,0 q-0.26,-0.17 -0.56,-0.09Z" fill="#3A2A20"/>
 <path d="M107.26,89.30 L107.26,86.39 A2.89,1.67 0 0 0 113.03,86.39 L113.03,89.30 A2.89,1.67 0 0 1 107.26,89.30Z" fill="#A29A8E" stroke="#3A2E25" stroke-width=".1"/>
 <ellipse cx="110.15" cy="86.39" rx="2.89" ry="1.67" fill="#B9B1A4" stroke="#3A2E25" stroke-width=".1"/>
 <ellipse cx="110.15" cy="86.39" rx="1.96" ry="1.14" fill="#2B231D"/>
@@ -1260,14 +1268,6 @@
 <line x1="150.60" y1="92.68" x2="154.25" y2="90.56" stroke="#3A2E25" stroke-width="0.08" />
 <line x1="152.20" y1="89.37" x2="148.55" y2="91.49" stroke="#3A2E25" stroke-width="0.08" />
 <line x1="154.25" y1="90.56" x2="152.20" y2="89.37" stroke="#3A2E25" stroke-width="0.08" />
-<path d="M135.12,93.41 L135.46,95.80 L138.17,95.80 L138.51,93.41Z" fill="#B7764B" stroke="#3A2E25" stroke-width=".1"/>
-<ellipse cx="136.81" cy="93.41" rx="1.70" ry="0.76" fill="#9C5E38" stroke="#3A2E25" stroke-width=".1"/>
-<ellipse cx="136.81" cy="93.41" rx="1.19" ry="0.51" fill="#E0662F" opacity=".9"/>
-<circle cx="136.05" cy="94.72" r=".22" fill="#3A2E25"/>
-<circle cx="136.81" cy="94.72" r=".22" fill="#3A2E25"/>
-<circle cx="137.58" cy="94.72" r=".22" fill="#3A2E25"/>
-<path d="M135.76,93.31 C135.54,91.41 138.08,91.41 137.86,93.31Z" fill="#6E5848" stroke="#3A2E25" stroke-width=".1"/>
-<path d="M136.81,91.51 c-0.8,-1.2 0.9,-2.0 0,-3.4 c-0.8,-1.2 0.6,-2.0 0.1,-3.2" fill="none" stroke="#8C8077" stroke-width=".22" stroke-linecap="round" opacity=".55"/>
 <polygon points="144.14,95.42 148.09,97.72 148.09,95.33 144.14,93.03" fill="#A8A196" stroke="none" stroke-width="0" stroke-linejoin="round" />
 <line x1="145.74" y1="96.35" x2="145.74" y2="95.15" stroke="#6F685E" stroke-width="0.06" opacity=".55"/>
 <line x1="144.14" y1="94.23" x2="148.09" y2="96.52" stroke="#6F685E" stroke-width="0.06" opacity=".45"/>
@@ -1373,13 +1373,6 @@
 <line x1="97.65" y1="91.71" x2="100.69" y2="93.48" stroke="#3A2E25" stroke-width="0.08" />
 <line x1="102.74" y1="92.28" x2="99.70" y2="90.52" stroke="#3A2E25" stroke-width="0.08" />
 <line x1="100.69" y1="93.48" x2="102.74" y2="92.28" stroke="#3A2E25" stroke-width="0.08" />
-<path d="M118.99,97.65 L119.16,92.84 L118.72,90.65 L119.07,90.13 L120.82,90.13 L121.17,92.23 L120.82,97.65Z" fill="#E7DCC4" stroke="#3A2E25" stroke-width=".08"/>
-<path d="M118.72,90.65 L121.00,93.98 L120.82,95.03 L119.07,92.84Z" fill="#CBBC9C" stroke="#3A2E25" stroke-width=".06"/>
-<path d="M120.82,90.30 L121.35,92.40 L121.09,92.58 L120.65,90.65Z" fill="#B07A55"/>
-<path d="M119.42,97.65 L119.42,97.21 M120.39,97.65 L120.39,97.21" stroke="#B07A55" stroke-width=".35"/>
-<path d="M119.73,90.13 L119.73,89.78 L120.17,89.78 L120.17,90.13Z" fill="#B07A55"/>
-<circle cx="119.95" cy="89.43" r="0.54" fill="#B07A55" stroke="#3A2E25" stroke-width=".06"/>
-<path d="M119.39,89.43 a0.56,0.56 0 0 1 1.12,0 q-0.26,-0.17 -0.56,-0.09Z" fill="#3A2A20"/>
 <polygon points="62.59,97.29 66.17,99.38 66.17,96.99 62.59,94.91" fill="#A8A196" stroke="none" stroke-width="0" stroke-linejoin="round" />
 <line x1="64.18" y1="98.22" x2="64.18" y2="97.03" stroke="#6F685E" stroke-width="0.06" opacity=".55"/>
 <line x1="62.59" y1="96.10" x2="66.17" y2="98.19" stroke="#6F685E" stroke-width="0.06" opacity=".45"/>
@@ -1458,6 +1451,14 @@
 <line x1="95.79" y1="98.18" x2="96.70" y2="99.50" stroke="#5C4A3A" stroke-width="0.1" />
 <ellipse cx="95.79" cy="91.55" rx=".9" ry=".4" fill="#2F2924"/>
 <path d="M96.49,91.45 q0.35,-0.9 0.05,-1.5 q0.55,0.7 0.15,1.5Z" fill="#F0A53A"/>
+<path d="M116.89,97.12 L117.22,99.50 L119.94,99.50 L120.28,97.12Z" fill="#B7764B" stroke="#3A2E25" stroke-width=".1"/>
+<ellipse cx="118.58" cy="97.12" rx="1.70" ry="0.76" fill="#9C5E38" stroke="#3A2E25" stroke-width=".1"/>
+<ellipse cx="118.58" cy="97.12" rx="1.19" ry="0.51" fill="#E0662F" opacity=".9"/>
+<circle cx="117.82" cy="98.43" r=".22" fill="#3A2E25"/>
+<circle cx="118.58" cy="98.43" r=".22" fill="#3A2E25"/>
+<circle cx="119.34" cy="98.43" r=".22" fill="#3A2E25"/>
+<path d="M117.53,97.02 C117.31,95.12 119.85,95.12 119.63,97.02Z" fill="#6E5848" stroke="#3A2E25" stroke-width=".1"/>
+<path d="M118.58,95.22 c-0.8,-1.2 0.9,-2.0 0,-3.4 c-0.8,-1.2 0.6,-2.0 0.1,-3.2" fill="none" stroke="#8C8077" stroke-width=".22" stroke-linecap="round" opacity=".55"/>
 <polygon points="66.17,99.38 69.76,101.46 69.76,99.08 66.17,96.99" fill="#A8A196" stroke="none" stroke-width="0" stroke-linejoin="round" />
 <line x1="67.77" y1="100.31" x2="67.77" y2="99.11" stroke="#6F685E" stroke-width="0.06" opacity=".55"/>
 <line x1="66.17" y1="98.19" x2="69.76" y2="100.27" stroke="#6F685E" stroke-width="0.06" opacity=".45"/>
@@ -2737,8 +2738,8 @@
 <line x1="112.43" y1="81.62" x2="96.02" y2="75.26" stroke="#2C5C7E" stroke-width="0.3" stroke-dasharray="1.0 .6"/>
 <line x1="108.78" y1="79.50" x2="92.37" y2="73.14" stroke="#2C5C7E" stroke-width="0.3" stroke-dasharray="1.0 .6"/>
 </g>
-<path class="p5c29s1-ld" d="M53.04,146.10 L86.67,124.94"/><circle class="p5c29s1-dot" cx="86.67" cy="124.94" r=".65"/><path class="p5c29s1-ld" d="M149.40,138.10 L111.74,95.00"/><circle class="p5c29s1-dot" cx="111.74" cy="95.00" r=".65"/><path class="p5c29s1-ld" d="M29.80,160.10 L82.57,114.61"/><circle class="p5c29s1-dot" cx="82.57" cy="114.61" r=".65"/><path class="p5c29s1-ld" d="M123.40,157.10 L114.48,133.16"/><circle class="p5c29s1-dot" cx="114.48" cy="133.16" r=".65"/><path class="p5c29s1-ld" d="M38.20,71.10 L58.42,106.29"/><circle class="p5c29s1-dot" cx="58.42" cy="106.29" r=".65"/><path class="p5c29s1-ld" d="M40.60,55.10 L64.34,78.04"/><circle class="p5c29s1-dot" cx="64.34" cy="78.04" r=".65"/><path class="p5c29s1-ld" d="M40.60,87.10 L43.37,101.89"/><circle class="p5c29s1-dot" cx="43.37" cy="101.89" r=".65"/><path class="p5c29s1-ld" d="M147.40,35.10 L143.65,65.89"/><circle class="p5c29s1-dot" cx="143.65" cy="65.89" r=".65"/><path class="p5c29s1-ld" d="M101.72,26.90 L101.72,58.96"/><circle class="p5c29s1-dot" cx="101.72" cy="58.96" r=".65"/><path class="p5c29s1-ld" d="M81.91,42.90 L81.91,68.11"/><circle class="p5c29s1-dot" cx="81.91" cy="68.11" r=".65"/><path class="p5c29s1-ld" d="M149.40,151.10 L110.15,86.39"/><circle class="p5c29s1-dot" cx="110.15" cy="86.39" r=".65"/><path class="p5c29s1-ld" d="M149.40,123.10 L136.81,92.62"/><circle class="p5c29s1-dot" cx="136.81" cy="92.62" r=".65"/><path class="p5c29s1-ld" d="M44.20,129.10 L60.69,120.17"/><circle class="p5c29s1-dot" cx="60.69" cy="120.17" r=".65"/>
-<g class="p5c29s1-call"><circle cx="3.75" cy="146.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="147.00">1</text><text class="p5c29s1-t" x="6.40" y="147.00">Street door and passage <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="150.05">A passage led from the street</text><text class="p5c29s1-c" x="6.40" y="153.10">to the courtyard</text></g><g class="p5c29s1-call"><circle cx="151.75" cy="138.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="151.75" y="139.00">2</text><text class="p5c29s1-t" x="154.40" y="139.00">Courtyard <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="154.40" y="142.05">Small and open, on the</text><text class="p5c29s1-c" x="154.40" y="145.10">south side of the house</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="160.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="161.00">3</text><text class="p5c29s1-t" x="6.40" y="161.00">Main room <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="164.05">Faces the courtyard</text><text class="p5c29s1-c" x="6.40" y="167.10">from the north</text></g><g class="p5c29s1-call"><circle cx="125.75" cy="157.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="125.75" y="158.00">4</text><text class="p5c29s1-t" x="128.40" y="158.00">Shop <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="128.40" y="161.05">Its own street door, well and</text><text class="p5c29s1-c" x="128.40" y="164.10">cistern; presumably rented out</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="71.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="72.00">5</text><text class="p5c29s1-t" x="6.40" y="72.00">Bathroom? <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="75.05">A small room with a drain:</text><text class="p5c29s1-c" x="6.40" y="78.10">probably a bathroom</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="55.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="56.00">6</text><text class="p5c29s1-t" x="6.40" y="56.00">Weaving room <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="59.05">Loomweights were found here;</text><text class="p5c29s1-c" x="6.40" y="62.10">the loom is reconstructed</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="87.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="88.00">7</text><text class="p5c29s1-t" x="6.40" y="88.00">Walls and floors <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="91.05">Sun-dried mud brick on a low</text><text class="p5c29s1-c" x="6.40" y="94.10">stone base; floors of rolled</text><text class="p5c29s1-c" x="6.40" y="97.15">clay over hard earth</text></g><g class="p5c29s1-call"><circle cx="149.75" cy="35.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="149.75" y="36.00">8</text><text class="p5c29s1-t" x="152.40" y="36.00">Roof <tspan class="p5c29s1-mk">○</tspan></text><text class="p5c29s1-c" x="152.40" y="39.05">Clay tiles, probably sloping</text><text class="p5c29s1-c" x="152.40" y="42.10">in toward the courtyard</text></g><g class="p5c29s1-call"><circle cx="99.75" cy="19.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="99.75" y="20.00">9</text><text class="p5c29s1-t" x="102.40" y="20.00">Upper floor and stair <tspan class="p5c29s1-mk">○</tspan></text><text class="p5c29s1-c" x="102.40" y="23.05">Probable, the excavators think,</text><text class="p5c29s1-c" x="102.40" y="26.10">though no stairs were found</text></g><g class="p5c29s1-call"><circle cx="53.75" cy="35.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="53.75" y="36.00">10</text><text class="p5c29s1-t" x="56.40" y="36.00">Painted plaster <tspan class="p5c29s1-mk">○</tspan></text><text class="p5c29s1-c" x="56.40" y="39.05">Red above a white band,</text><text class="p5c29s1-c" x="56.40" y="42.10">as at Olynthus</text></g><g class="p5c29s1-call"><circle cx="151.75" cy="151.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="151.75" y="152.00">11</text><text class="p5c29s1-t" x="154.40" y="152.00">Well <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="154.40" y="155.05">Courtyard wells averaged</text><text class="p5c29s1-c" x="154.40" y="158.10">about 10 m deep</text></g><g class="p5c29s1-call"><circle cx="151.75" cy="123.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="151.75" y="124.00">12</text><text class="p5c29s1-t" x="154.40" y="124.00">Brazier <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="154.40" y="127.05">Cooking on an open hearth or a</text><text class="p5c29s1-c" x="154.40" y="130.10">portable brazier; no chimney</text><text class="p5c29s1-c" x="154.40" y="133.15">has been found</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="129.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="130.00">13</text><text class="p5c29s1-t" x="6.40" y="130.00">Next door: House D <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="133.05">A bronze workshop. Someone here</text><text class="p5c29s1-c" x="6.40" y="136.10">cursed three bronze founders</text><text class="p5c29s1-c" x="6.40" y="139.15">by name on a lead tablet</text></g>
+<path class="p5c29s1-ld" d="M53.04,160.10 L86.67,124.94"/><circle class="p5c29s1-dot" cx="86.67" cy="124.94" r=".65"/><path class="p5c29s1-ld" d="M149.40,138.10 L111.74,95.00"/><circle class="p5c29s1-dot" cx="111.74" cy="95.00" r=".65"/><path class="p5c29s1-ld" d="M29.80,146.10 L82.57,114.61"/><circle class="p5c29s1-dot" cx="82.57" cy="114.61" r=".65"/><path class="p5c29s1-ld" d="M123.40,157.10 L113.57,124.15"/><circle class="p5c29s1-dot" cx="113.57" cy="124.15" r=".65"/><path class="p5c29s1-ld" d="M38.20,71.10 L52.95,98.87"/><circle class="p5c29s1-dot" cx="52.95" cy="98.87" r=".65"/><path class="p5c29s1-ld" d="M40.60,55.10 L64.34,78.04"/><circle class="p5c29s1-dot" cx="64.34" cy="78.04" r=".65"/><path class="p5c29s1-ld" d="M40.60,87.10 L43.37,101.89"/><circle class="p5c29s1-dot" cx="43.37" cy="101.89" r=".65"/><path class="p5c29s1-ld" d="M147.40,35.10 L143.65,65.89"/><circle class="p5c29s1-dot" cx="143.65" cy="65.89" r=".65"/><path class="p5c29s1-ld" d="M101.72,26.90 L101.72,58.96"/><circle class="p5c29s1-dot" cx="101.72" cy="58.96" r=".65"/><path class="p5c29s1-ld" d="M81.91,42.90 L81.91,68.11"/><circle class="p5c29s1-dot" cx="81.91" cy="68.11" r=".65"/><path class="p5c29s1-ld" d="M149.40,151.10 L110.15,86.39"/><circle class="p5c29s1-dot" cx="110.15" cy="86.39" r=".65"/><path class="p5c29s1-ld" d="M149.40,123.10 L118.58,96.85"/><circle class="p5c29s1-dot" cx="118.58" cy="96.85" r=".65"/><path class="p5c29s1-ld" d="M44.20,129.10 L60.69,120.17"/><circle class="p5c29s1-dot" cx="60.69" cy="120.17" r=".65"/>
+<g class="p5c29s1-call"><circle cx="3.75" cy="160.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="161.00">1</text><text class="p5c29s1-t" x="6.40" y="161.00">Street door and passage <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="164.05">A passage led from the street</text><text class="p5c29s1-c" x="6.40" y="167.10">to the courtyard</text></g><g class="p5c29s1-call"><circle cx="151.75" cy="138.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="151.75" y="139.00">2</text><text class="p5c29s1-t" x="154.40" y="139.00">Courtyard <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="154.40" y="142.05">Small and open, on the</text><text class="p5c29s1-c" x="154.40" y="145.10">south side of the house</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="146.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="147.00">3</text><text class="p5c29s1-t" x="6.40" y="147.00">Main room <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="150.05">Faces the courtyard</text><text class="p5c29s1-c" x="6.40" y="153.10">from the north</text></g><g class="p5c29s1-call"><circle cx="125.75" cy="157.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="125.75" y="158.00">4</text><text class="p5c29s1-t" x="128.40" y="158.00">Shop <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="128.40" y="161.05">Its own street door, well and</text><text class="p5c29s1-c" x="128.40" y="164.10">cistern; presumably rented out</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="71.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="72.00">5</text><text class="p5c29s1-t" x="6.40" y="72.00">Bathroom? <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="75.05">A small room with a drain:</text><text class="p5c29s1-c" x="6.40" y="78.10">probably a bathroom</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="55.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="56.00">6</text><text class="p5c29s1-t" x="6.40" y="56.00">Weaving room <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="59.05">Loomweights were found here;</text><text class="p5c29s1-c" x="6.40" y="62.10">the loom is reconstructed</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="87.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="88.00">7</text><text class="p5c29s1-t" x="6.40" y="88.00">Walls and floors <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="91.05">Sun-dried mud brick on a low</text><text class="p5c29s1-c" x="6.40" y="94.10">stone base; floors of rolled</text><text class="p5c29s1-c" x="6.40" y="97.15">clay over hard earth</text></g><g class="p5c29s1-call"><circle cx="149.75" cy="35.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="149.75" y="36.00">8</text><text class="p5c29s1-t" x="152.40" y="36.00">Roof <tspan class="p5c29s1-mk">○</tspan></text><text class="p5c29s1-c" x="152.40" y="39.05">Clay tiles, probably sloping</text><text class="p5c29s1-c" x="152.40" y="42.10">in toward the courtyard</text></g><g class="p5c29s1-call"><circle cx="99.75" cy="19.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="99.75" y="20.00">9</text><text class="p5c29s1-t" x="102.40" y="20.00">Upper floor and stair <tspan class="p5c29s1-mk">○</tspan></text><text class="p5c29s1-c" x="102.40" y="23.05">Probable, the excavators think,</text><text class="p5c29s1-c" x="102.40" y="26.10">though no stairs were found</text></g><g class="p5c29s1-call"><circle cx="53.75" cy="35.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="53.75" y="36.00">10</text><text class="p5c29s1-t" x="56.40" y="36.00">Painted plaster <tspan class="p5c29s1-mk">○</tspan></text><text class="p5c29s1-c" x="56.40" y="39.05">Red above a white band,</text><text class="p5c29s1-c" x="56.40" y="42.10">as at Olynthus</text></g><g class="p5c29s1-call"><circle cx="151.75" cy="151.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="151.75" y="152.00">11</text><text class="p5c29s1-t" x="154.40" y="152.00">Well <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="154.40" y="155.05">Courtyard wells averaged</text><text class="p5c29s1-c" x="154.40" y="158.10">about 10 m deep</text></g><g class="p5c29s1-call"><circle cx="151.75" cy="123.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="151.75" y="124.00">12</text><text class="p5c29s1-t" x="154.40" y="124.00">Brazier <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="154.40" y="127.05">Cooking on an open hearth or a</text><text class="p5c29s1-c" x="154.40" y="130.10">portable brazier; no chimney</text><text class="p5c29s1-c" x="154.40" y="133.15">has been found</text></g><g class="p5c29s1-call"><circle cx="3.75" cy="129.05" r="1.75" fill="#1D5C85"/><text class="p5c29s1-n" x="3.75" y="130.00">13</text><text class="p5c29s1-t" x="6.40" y="130.00">Next door: House D <tspan class="p5c29s1-mk">●</tspan></text><text class="p5c29s1-c" x="6.40" y="133.05">A bronze workshop. Someone here</text><text class="p5c29s1-c" x="6.40" y="136.10">cursed three bronze founders</text><text class="p5c29s1-c" x="6.40" y="139.15">by name on a lead tablet</text></g>
 <g class="p5c29s1-legend">
 <text class="p5c29s1-c" x="140" y="12"><tspan class="p5c29s1-mk">●</tspan> found by the excavators</text>
 <text class="p5c29s1-c" x="140" y="15.2"><tspan class="p5c29s1-mk">○</tspan> reconstructed</text>
@@ -2758,49 +2759,46 @@
   <!-- ===================== RIGHT PAGE ===================== -->
   <div class="text cols-2" style="grid-column: c13 / c20e; grid-row: r1 / r4e">
     <h3>Water first</h3>
-    <p>Some houses had a well in the courtyard; from the 300s BCE, rainwater cisterns became more common. Otherwise water was carried home in jars from a public fountain house. The Agora’s southeast fountain house, built in the late 500s BCE, is the strongest candidate for the famous Enneakrounos, the “Nine Spouts”. Thucydides says its water was used “before marriage and for other sacred purposes” (trans. R. Crawley, 1874). Drainage was primitive: early houses had cesspits, and Athens had no public latrines until Roman times.</p>
+    <p>Some houses had a well in the courtyard; from the 300s BCE, rainwater cisterns became more common. Otherwise water was carried home in jars from a public fountain house. The Agora’s southeast fountain house, built in the late 500s BCE, is the strongest candidate for the famous Enneakrounos, the “Nine Spouts”. Drainage was primitive: early houses had cesspits, and Athens had no public latrines until Roman times.</p>
     <h3 class="p5c29s1-brk">Bread and relish</h3>
-    <p>Modern estimates suggest that grain, as barley meal and wheat bread, gave most of the food energy, perhaps 70–75 percent. Plato imagines a simple city eating barley meal and wheat loaves with salt, olives, cheese, onions and greens, and figs, chickpeas and beans for dessert. Glaucon objects: <span class="p5c29s1-q">“Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?”</span> (<i>Republic</i> 372d, trans. B. Jowett, 1892).</p>
-    <p>Fish was the luxury: comic poets mocked politicians who spent heavily on it. Meat came mostly from festival sacrifices <span class="xref" data-chapter="12">Chapter 12</span>.</p>
+    <p>Modern estimates suggest grain gave most of the food energy, perhaps 70–75 percent. Plato imagines a simple city eating barley meal and wheat loaves with salt, olives, cheese, onions and greens, then figs, chickpeas and beans. Glaucon objects: <span class="p5c29s1-q">“Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?”</span> (<i>Republic</i> 372d, tr. B. Jowett, 1892).</p>
+    <p>Fish was a luxury; comic poets mocked politicians who spent heavily on it. Meat came mostly from festival sacrifices <span class="xref" data-chapter="12">Chapter 12</span>.</p>
   </div>
 
   <figure class="fig" style="grid-column: c21 / c24e; grid-row: r1 / r4e">
     <img data-img="c29s1-fountain-hydria" style="--pos: 50% 42%" alt="Black-figure water jar painted with women carrying jars at a fountain house">
-    <figcaption><b>At the fountain.</b> Women wait with jars at a fountain house, painted on an Athenian water jar (hydria) of about 510–500 BCE, two generations before House C. Metropolitan Museum, New York.</figcaption>
+    <figcaption><b>At the fountain.</b> Women wait with jars at a fountain house, painted on an Athenian water jar (hydria) of about 510–500 BCE, two generations before House C. Metropolitan Museum.</figcaption>
   </figure>
 
-  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r5 / r7e">
+  <figure class="fig" style="grid-column: c13 / c16e; grid-row: r5 / r8e">
     <img data-img="c29s1-brazier-agora" style="--pos: 50% 58%" alt="Clay brazier with holes for air, a covered pan on top">
     <figcaption><b>Kitchen to go.</b> Clay brazier with a covered pan, Ancient Agora Museum, Athens. Food was cooked on an open hearth or a portable brazier like this.</figcaption>
   </figure>
 
-  <div class="p5c29s1-blk" style="grid-column: c13 / c16e; grid-row: r8 / r10e">
+  <div class="p5c29s1-blk p5c29s1-who" style="grid-column: c13 / c18e; grid-row: r9 / r10e">
     <h3>Who did the work?</h3>
-    <p>Spinning, weaving and fetching water fell to women and, in families that could afford them, to enslaved servants. In Xenophon’s ideal household, written up in the 300s BCE, a bolted door divides the women’s rooms from the men’s, and he says why: to stop goods being carried out unseen and to keep the servants from having children without the master’s consent <span class="xref" data-chapter="30">Chapter 30</span>.</p>
+    <p>Spinning, weaving and fetching water fell to women and, where families could afford them, to enslaved servants. In Xenophon’s ideal household, written in the 300s BCE, a bolted door divides women’s rooms from men’s, he says, to stop goods being carried out unseen and to keep servants from having children without the master’s consent <span class="xref" data-chapter="30">Chapter 30</span>.</p>
   </div>
 
-  <div class="p5c29s1-blk p5c29s1-wool" style="grid-column: c17 / c24e; grid-row: r5 / r6e">
+  <div class="p5c29s1-blk p5c29s1-who" style="grid-column: c19 / c24e; grid-row: r9 / r10e">
+    <h3>Workshop homes</h3>
+    <p>At the edge of the Agora, a small house held hobnails, bone boot eyelets and a cup scratched “Simon’s”: probably the shop of Simon the shoemaker, whom later writers describe as a friend of Socrates. The excavators judged this “ramshackle establishment” probably typical of many at Athens.</p>
+  </div>
+
+  <div class="p5c29s1-blk p5c29s1-wool" style="grid-column: c17 / c20e; grid-row: r5 / r8e">
     <h3>A rectangle of wool</h3>
-    <div class="p5c29s1-two"><p>Men wore a short tunic under a <i>himation</i>, a woolen cloak also worn by women. Workers and craftsmen wore the <i>exomis</i>, a short tunic. Thucydides says rich old men had only lately given up linen tunics and “fastening a knot of their hair with a tie of golden grasshoppers” (trans. R. Crawley, 1874).</p></div>
-  </div>
-
-  <figure class="fig" style="grid-column: c17 / c20e; grid-row: r7 / r10e">
-    <img data-img="c29s1-onos" style="--pos: 50% 55%" alt="Half-cylinder of painted clay ending in a woman's head">
-    <figcaption><b>Knee guard.</b> Women spun and wove at home. This clay <i>onos</i> covered the knee while wool was prepared, and is painted with women at that work. Athens, about 510–500 BCE. Metropolitan Museum.</figcaption>
-  </figure>
-
-  <figure class="p5c29s1-himfig" style="grid-column: c21 / c24e; grid-row: r7 / r10e">
-<svg class="p5c29s1-him" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.67 81" width="60.67mm" height="81mm" role="img" aria-label="Diagram: one rectangle of wool, seven or eight feet long, worn as a cloak">
-<text class="p5c29s1-ti" x="0" y="3.4">How a rectangle became a cloak</text>
-<rect x="1" y="8" width="44" height="17" fill="#E7DCC4" stroke="#3A2E25" stroke-width=".25"/>
-<path d="M1,8 h44 M1,25 h44" stroke="#B79A72" stroke-width=".9"/>
-<line x1="1" y1="28.4" x2="45" y2="28.4" stroke="#5A5048" stroke-width=".2"/>
-<line x1="1" y1="27.3" x2="1" y2="29.5" stroke="#5A5048" stroke-width=".2"/><line x1="45" y1="27.3" x2="45" y2="29.5" stroke="#5A5048" stroke-width=".2"/>
-<text class="p5c29s1-c" x="23" y="32.4" text-anchor="middle">7–8 feet (about 2.1–2.4 m)</text>
-<text class="p5c29s1-c" x="49" y="15.4">uncut</text>
-<text class="p5c29s1-c" x="49" y="18.6">wool</text>
-<path d="M23,35.5 v5 m-1.5,-1.7 l1.5,1.7 l1.5,-1.7" fill="none" stroke="#5A5048" stroke-width=".3"/>
-<g transform="translate(23,43) scale(1.25)">
+    <div class="p5c29s1-two"><p>Men wore a short tunic under a <i>himation</i>, a woolen cloak also worn by women. Workers and craftsmen wore the <i>exomis</i>, a short tunic. Thucydides says rich old men had only lately given up linen tunics and “fastening a knot of their hair with a tie of golden grasshoppers” (tr. R. Crawley, 1874).</p></div>
+<svg class="p5c29s1-him" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.67 38" width="60.67mm" height="38mm" role="img" aria-label="Diagram: one uncut rectangle of wool, seven or eight feet long, worn as a cloak over a short tunic">
+<text class="p5c29s1-ti" x="0" y="3.6">How a rectangle became a cloak</text>
+<rect x="0.5" y="9" width="34" height="13" fill="#E7DCC4" stroke="#3A2E25" stroke-width=".25"/>
+<path d="M0.5,9 h34 M0.5,22 h34" stroke="#B79A72" stroke-width=".8"/>
+<text class="p5c29s1-c" x="17.5" y="16.6" text-anchor="middle">uncut wool</text>
+<line x1="0.5" y1="25.2" x2="34.5" y2="25.2" stroke="#5A5048" stroke-width=".2"/>
+<line x1="0.5" y1="24.1" x2="0.5" y2="26.3" stroke="#5A5048" stroke-width=".2"/><line x1="34.5" y1="24.1" x2="34.5" y2="26.3" stroke="#5A5048" stroke-width=".2"/>
+<text class="p5c29s1-c" x="17.5" y="29.4" text-anchor="middle">7–8 feet</text>
+<text class="p5c29s1-c" x="17.5" y="32.6" text-anchor="middle">(about 2.1–2.4 m)</text>
+<path d="M37,15.5 h5 m-1.7,-1.5 l1.7,1.5 l-1.7,1.5" fill="none" stroke="#5A5048" stroke-width=".3"/>
+<g transform="translate(52,5.2) scale(1.0)">
 <circle cx="0" cy="2.6" r="2.2" fill="#B07A55" stroke="#3A2E25" stroke-width=".15"/>
 <path d="M-2.2,2.4 a2.2,2.2 0 0 1 4.4,0 q-1,-.7 -2.2,-.5Z" fill="#3A2A20"/>
 <path d="M-0.7,4.6 h1.4 v1 h-1.4Z" fill="#B07A55"/>
@@ -2811,13 +2809,18 @@
 <path d="M4,6.6 L6.1,14.6 L5.0,15 L3.6,9.6Z" fill="#B07A55"/>
 <path d="M-2.4,29 v1.6 M2.2,29 v1.6" stroke="#B07A55" stroke-width=".9"/>
 </g>
-<text class="p5c29s1-c" x="31" y="62"><tspan x="31" dy="0">worn over a</tspan><tspan x="31" dy="3.2">short tunic</tspan></text>
 </svg>
+  </div>
+
+  <figure class="fig" style="grid-column: c21 / c24e; grid-row: r5 / r8e">
+    <img data-img="c29s1-onos" style="--pos: 50% 55%" alt="Half-cylinder of painted clay ending in a woman's head">
+    <figcaption><b>Knee guard.</b> Women spun and wove at home. This clay <i>onos</i> covered the knee while wool was prepared, and is painted with women at that work. Athens, about 510–500 BCE. Metropolitan Museum.</figcaption>
   </figure>
 
-  <aside class="box myth" style="grid-column: c13 / c24e; grid-row: r11 / r12e">
+
+  <aside class="box myth" style="grid-column: c13 / c24e; grid-row: r11 / r12e; align-self: end">
     <p class="claim">Greek houses were built of marble.</p>
-    <p class="truth">Ordinary Athenian houses had walls of sun-dried mud brick on a low stone base, and clay floors. Even the rich owned little: the property lists of 414 BCE show chairs, chests, couches, beds, tables and lampstands, and count doors as furniture.</p>
+    <p class="truth">Ordinary Athenian houses were sun-dried mud brick on a low stone base, with clay floors. Even the rich owned little: lists of 414 BCE show chairs, chests, couches, beds, tables and lampstands, and count doors as furniture.</p>
   </aside>
 
 </section>
