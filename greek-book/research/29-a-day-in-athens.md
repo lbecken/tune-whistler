@@ -114,7 +114,7 @@ Sum check: 5 × 17 = 85 m against a block length of 86.6 m; 2 × 17 = 34 m again
    - **Verifier [OK]:** Crawley (Gutenberg #7142) 4.16 opened: "two quarts of barley meal, one pint of wine, and a piece of meat for each man, and half the same quantity for a servant." Label: Sparta at Pylos, 425.
 
 [FIXED] 1.25 **Bread and "relish" (opson).** In Plato's simple city, people eat "barley-meal and flour of wheat… noble cakes and loaves". The relish is "salt, and olives, and cheese… roots and herbs", with a dessert of "figs, and peas, and beans… myrtle-berries and acorns". Glaucon calls it "a city of pigs". — Plato *Republic* 372a–d, Jowett 1892 vol. III, pp. 53–54 — high for the wording — [LIT]. An imagined city, but it shows what counted as plain food. Dakyns renders opson "dainty" at *Mem.* 3.14.
-   - **Verifier [FIXED]:** Jowett 1892 vol. III p. 53 (Rep. 372a–d) scan opened. Bread and relish wording confirmed. Correction: Jowett has no "'Tis a city of pigs, Socrates." The printed words are: "Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?" Note the same passage has the simple citizens "reclining the while upon beds strewn with yew or myrtle". Label: literary.
+   - **Verifier [FIXED]:** Jowett 1892 vol. III p. 53 (Rep. 372a–d) scan opened. Bread and relish wording confirmed. Correction: "'Tis a city of pigs, Socrates." is not Plato in translation: it is Jowett's own summary in the Introduction's marginal "Analysis 370–375" (scan, front matter p. xxxiii area). The translation itself (p. 53) reads: "Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?" Note the same passage has the simple citizens "reclining the while upon beds strewn with yew or myrtle". Label: literary.
 
 [HEDGE] 1.26 **Maza (barley cake).** How it was made: **UNVERIFIED**. Say "barley cakes and wheat bread" (1.25).
    - **Verifier [HEDGE]:** How maza was made: still not opened; CUT the word and the method. Barley meal and wheat loaves are secure: Plato Rep. 372b (Jowett p. 53); Thuc. 4.16; Ath. Pol. 51.3 (Kenyon p. 93: millers sell "barley meal", bakers "loaves"). Safe: "barley meal and wheat bread".
@@ -603,7 +603,7 @@ The full wording of each is given in the claim cited; quote from there.
 8. Hesiod in Athenaeus 10.426c (Yonge 1854, vol. II p. 672): "three parts of water" (1.32).
    - **Verifier [OK] Yonge p. 672.**
 9. Plato, *Republic* 372d (Jowett vol. III p. 54): "'Tis a city of pigs, Socrates." (1.25).
-   - **Verifier [FIXED]:** misquotation. Jowett vol. III p. 53: "Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?"
+   - **Verifier [FIXED]:** the quoted words are Jowett's paraphrase in his Introduction (Analysis 370–375), not his translation of Plato. Translation, Jowett vol. III p. 53: "Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?"
 10. AIO, IG I³ 421 n. 4 (trans. S. D. Lambert and R. Osborne, CC BY-SA): "Prices range from 72 dr. for a Carian boy to 360 dr. for a Carian goldsmith" (2.19). Credit AIO and the translators.
    - **Verifier [OK]:** exact. Credit: "Attic Inscriptions Online, trans. S. D. Lambert and R. Osborne".
 11. Agora XIV p. 179 (ASCSA, CC BY-NC-ND; not public domain): "there was no such thing as a typical Athenian house." One line only, credited.
@@ -763,7 +763,7 @@ Verifier: independent adversarial check, 13 Dec 2026. All 93 numbered claims (1.
 ### Corrections (before → after → source)
 
 1. **"Spartans called a neat drink 'a Cleomenes'" (1.34; striking details)** → they "call for 'a Scythian cup'" — Herodotus 6.84, Godley Loeb III (1922) pp. 233–235; Athenaeus 10.427b (Yonge II p. 673: "Episcythising").
-2. **Plato *Republic* 372d "'Tis a city of pigs, Socrates" (1.25; quotation 9)** → "Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?" — Jowett 1892 vol. III p. 53.
+2. **Plato *Republic* 372d "'Tis a city of pigs, Socrates" (1.25; quotation 9)** → "Yes, Socrates, he said, and if you were providing for a city of pigs, how else would you feed the beasts?" — Jowett 1892 vol. III p. 53. The dossier's words are Jowett's paraphrase in his Introduction (Analysis 370–375), not the translation.
 3. **Alcaeus' "one and two" = 2 : 1 water to wine (1.33; N31)** → Athenaeus says some deny it is a mixing ratio; use Anacreon's "Ten cyathi of water pure, / And five of richest Chian wine" — Yonge II pp. 673, 679–680.
 4. **House median 410 dr as a 414 price (2.21; N16; striking detail)** → median of seven poletai sales from Tables A **and D** (D = 4th century); a 414 house sold for 105 dr — Pritchett, Hesperia 25 (1956) p. 275.
 5. **Xenophon's bolted door as evidence of secluding wives (1.18)** → the same sentence gives the reason: to stop goods being carried out and servants breeding without consent — Dakyns 1897 vol. III pt 1 p. 240.

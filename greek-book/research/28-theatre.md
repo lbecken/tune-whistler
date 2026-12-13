@@ -971,6 +971,7 @@ Do not draw: crane (*mechane*) or roll-out platform (*ekkyklema*) on Epidauros (
 | p2-c12-s1-gifts-for-the-gods | "At Epidauros the sick slept in Asclepius' sanctuary…" | Spelling *Epidauros* |
 | p2-c12-s2, p3-c13-s2, p2-c12-s2 | Delphi and Dodona theaters (images); "Priene, a later town: about 6,500 seats" | Comparison bar may use Priene 6,500 |
 | p5-c00-opener | "28 The Theatre: The Dionysia, masks and chorus, and why tragedy still works." | Chapter title "The Theatre"; running text "theater" |
+| p5-c32-s1-healers (new, being written) | "In 420/19 BCE… Asclepius came to Athens. An inscription says a man named Telemachos brought him… Later writers said Sophocles housed the god [xref Chapter 28]; the inscription names only Telemachos." | Ch. 32 points here: Ch. 28 should carry one sentence (summary point 31a). Other new Part V spreads (p5-c26-s1/-s2/-s3, p5-c31-s1/-s2/-s3) checked: their Mythbusters (lottery, ostracism, democracy for all, red figures, hollow bronzes, Roman copies) do not overlap; p5-c26-s1 quotes *Acharnians* (Starkie 1909) on the Pnyx rope: Ch. 28 must not reuse that passage. |
 | p5-c25-s2 | Mythbuster on Aspasia ("comic poets who mocked Pericles") | Do not repeat |
 | p5-c30-s1 | Mythbuster "Athenian women were locked indoors"; Thesmophoria | The women-in-the-audience box must not repeat "locked indoors"; cross-ref Ch. 30 |
 
@@ -1033,6 +1034,7 @@ Also safe: Q1, Q2, Q3, Q4, Q14, Q16, Q19, Q20, Q21. No crude Aristophanes anywhe
 29. Aeschylus died at Gela in Sicily in 456 or 455 BCE. The story that an eagle dropped a tortoise on his head is a late legend.
 30. Sophocles wrote 123 plays and won 24 times, says an ancient dictionary (another ancient writer says 18). Seven of his tragedies survive.
 31. He also served Athens as a general, sailing with Pericles in the war against Samos in 440 BCE.
+31a. Plutarch repeats "a story, still well attested, that Sophocles, during his life, was blessed with the friendship of Aesculapius" (*Numa* 4.6, tr. B. Perrin, 1914, checked in the printed scan); later writers said he gave the healing god a home when Asclepius' cult came to Athens in 420/19 BCE (Chapter 32). Keep it as a story.
 32. *Antigone*, probably staged in 441 BCE: "Wonders are many, and none is more wonderful than man" (tr. R. C. Jebb, 1891).
 33. Nobody knows when *Oedipus the King* was first staged; an ancient note says it lost.
 34. *Philoctetes* won first prize in 409 BCE, when Sophocles was, by tradition, 87; the date of *Ajax* is unknown.
