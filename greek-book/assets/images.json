@@ -5521,12 +5521,18 @@
     "source": "https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg/1920px-Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg",
-    "width": 1607,
-    "height": 2600,
+    "width": 1549,
+    "height": 2295,
     "note": "",
     "ref": "File:Reggio Calabria - Museo archeologico nazionale - Bronzi di Riace - 02.jpg",
     "credit": "Own work",
     "assessment": "QI",
+    "crop": [
+      0.126,
+      0,
+      0.807,
+      0.739
+    ],
     "sourceSize": [
       4168,
       6743

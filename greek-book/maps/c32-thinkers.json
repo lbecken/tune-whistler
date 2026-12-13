@@ -99,12 +99,11 @@
   {
    "text": "← Leontini, Sicily:\nGorgias",
    "kind": "note",
-   "lon": 21.0,
-   "lat": 36.78,
+   "lon": 20.9,
+   "lat": 36.8,
    "size": 7,
    "symbol": "none",
-   "anchor": "start",
-   "halo": "sea"
+   "dx": 13
   }
  ]
 }
