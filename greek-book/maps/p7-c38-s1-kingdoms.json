@@ -2,13 +2,13 @@
  "title": "The kingdoms of Alexander’s successors, about 275 BCE",
  "description": "Map from Greece and Egypt to the borders of India about 275 BCE. Kingdoms are shown as soft washes with no frontier lines, because no frontiers are known. Purple: the Antigonids in Macedonia under Antigonus Gonatas (capital star at Pella), lighter over Thessaly and Demetrias. Teal: the Ptolemies under Ptolemy II along the Nile (Alexandria, Memphis), with Cyrene under Magas hatched, and Cyprus, Phoenicia and southern Syria fading because they were fought over. Ochre: the Seleucids under Antiochus I, from the edge of Ionia through Lydia, Syria (Antioch, Apamea, where the 500 elephants were kept) and Mesopotamia (Seleucia on the Tigris, Babylon) to Susa and Ecbatana, fading eastward; Bactria faint, breaking away about 250 to 240. Grey dots: Athens, the Achaean League (refounded about 280), Delphi (Gauls driven off 279), independent Rhodes, Lysimacheia in Thrace, where no kingdom is drawn. Olive dot: Pergamon under Philetaerus. Brown hatching: the Galatians, settling from 278, around Ancyra. Battles: Ipsus 301 and Corupedium 281, near Magnesia (site uncertain). Mauryan India east of the Seleucid lands. Modern coastline. Coordinates from Pleiades.",
  "size": [
-  311,
+  327,
   112
  ],
  "bbox": [
   19.6,
   27.3,
-  73.6,
+  75.4,
   43.3
  ],
  "fit": "cover",
@@ -79,13 +79,6 @@
    "rotate": -38
   },
   {
-   "text": "Indus",
-   "kind": "river",
-   "lon": 71.2,
-   "lat": 30.2,
-   "rotate": -62
-  },
-  {
    "text": "ANTIGONIDS",
    "kind": "region",
    "lon": 22.1,
@@ -121,8 +114,8 @@
   {
    "text": "BACTRIA",
    "kind": "region",
-   "lon": 67.0,
-   "lat": 36.3,
+   "lon": 66.6,
+   "lat": 35.75,
    "color": "#A8701A",
    "size": 7.6,
    "sub": "breaks away about 250–240",
@@ -131,11 +124,11 @@
   {
    "text": "MAURYAN INDIA",
    "kind": "region",
-   "lon": 68.4,
-   "lat": 33.3,
+   "lon": 70.3,
+   "lat": 33.9,
    "color": "#6A625B",
    "size": 7.8,
-   "sub": "Chandragupta’s empire",
+   "sub": "kingdom of Chandragupta",
    "subSize": 7
   },
   {
@@ -322,7 +315,7 @@
    "kind": "city",
    "color": "#7A4E2A",
    "symbolColor": "#7A4E2A",
-   "pos": "W"
+   "pos": "N"
   },
   {
    "text": "Antioch",
@@ -925,7 +918,7 @@
   "title": "The kingdoms of Alexander’s successors",
   "subtitle": "about 275 BCE",
   "position": [
-   224,
+   240,
    4
   ],
   "size": 14
@@ -933,7 +926,7 @@
  "legend": {
   "title": null,
   "position": [
-   243,
+   259,
    68
   ],
   "width": 64,

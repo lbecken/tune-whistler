@@ -23,7 +23,7 @@
     .p7c38s1 svg.p7c38s1-strip .p7c38s1-st-src { font-size: 2.5px; fill: #5A5048; }
 
     /* body */
-    .p7c38s1 .p7c38s1-body { font-size: 8.7pt; line-height: 12pt; }
+    .p7c38s1 .p7c38s1-body { font-size: 9pt; line-height: 12.6pt; }
     .p7c38s1 .p7c38s1-body h3 { margin-top: 0; }
     .p7c38s1 .box.myth { gap: 2.4mm; }
     .p7c38s1 .box.myth .claim { font-size: 10.5pt; line-height: 13pt; }
@@ -43,7 +43,7 @@
     .p7c38s1 .p7c38s1-k { background: #EFE7D6; border-left: 2.2mm solid var(--k); padding: 2.2mm 3mm 2.2mm 3mm; display: flex; flex-direction: column; gap: 1.1mm; min-height: 0; }
     .p7c38s1 .p7c38s1-k h3 { font: 700 10pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--k); margin: 0; }
     .p7c38s1 .p7c38s1-k .p7c38s1-where { font: 600 7.6pt/9.6pt var(--f-sans); color: var(--ink); }
-    .p7c38s1 .p7c38s1-k p { font: 400 8.3pt/11.1pt var(--f-serif); color: var(--ink); margin: 0; }
+    .p7c38s1 .p7c38s1-k p { font: 400 8.6pt/11.6pt var(--f-serif); color: var(--ink); margin: 0; }
     .p7c38s1 .p7c38s1-k .p7c38s1-end { font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink-soft); margin-top: auto; border-top: .25mm solid rgba(90, 80, 72, .35); padding-top: 1mm; }
     .p7c38s1 .p7c38s1-k .p7c38s1-end b { color: var(--k); }
     .p7c38s1 .p7c38s1-kp { display: grid; grid-template-columns: 1fr 19mm; column-gap: 2.6mm; }
@@ -55,19 +55,20 @@
     /* coin band */
     .p7c38s1 .p7c38s1-coins { display: flex; flex-direction: column; gap: 2.4mm; min-height: 0; border-top: .6mm solid var(--accent); padding-top: 2mm; }
     .p7c38s1 .p7c38s1-coins h2 { font: 600 15pt/1.05 var(--f-display); color: var(--ink); margin: 0; }
-    .p7c38s1 .p7c38s1-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2mm; }
+    .p7c38s1 .p7c38s1-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.6mm; }
     .p7c38s1 .p7c38s1-coin { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 1.4mm; }
-    .p7c38s1 .p7c38s1-coin img { width: 17mm; height: 17mm; object-fit: cover; display: block; border-radius: 50%; }
+    .p7c38s1 .p7c38s1-disc { width: 20.5mm; height: 20.5mm; border-radius: 50%; overflow: hidden; display: block; }
+    .p7c38s1 .p7c38s1-disc img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(var(--s, 1.08)); }
     .p7c38s1 .p7c38s1-coin figcaption { font: 400 7pt/8.6pt var(--f-sans); color: var(--ink-soft); text-align: center; }
     .p7c38s1 .p7c38s1-coin figcaption b { color: var(--ink); font-weight: 600; }
 
     /* Rosetta */
-    .p7c38s1 .p7c38s1-ros { display: grid; grid-template-columns: 30mm 1fr; column-gap: 3mm; border-top: .6mm solid var(--accent); padding-top: 2mm; min-height: 0; }
-    .p7c38s1 .p7c38s1-ros img { width: 30mm; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
+    .p7c38s1 .p7c38s1-ros { display: grid; grid-template-columns: 23mm 1fr; column-gap: 3mm; border-top: .6mm solid var(--accent); padding-top: 2mm; min-height: 0; }
+    .p7c38s1 .p7c38s1-ros img { width: 23mm; height: 100%; object-fit: cover; object-position: 50% 40%; display: block; }
     .p7c38s1 .p7c38s1-ros h2 { font: 600 15pt/1.05 var(--f-display); color: var(--ink); margin: 0 0 1.2mm; }
-    .p7c38s1 .p7c38s1-ros .text { font-size: 8.2pt; line-height: 11pt; }
+    .p7c38s1 .p7c38s1-ros .text { font-size: 8.4pt; line-height: 11.4pt; }
     .p7c38s1 .p7c38s1-ros .text p + p { text-indent: 0; margin-top: 1mm; }
-    .p7c38s1 .p7c38s1-next { font: 600 8.4pt/11pt var(--f-sans); color: var(--accent); margin-top: 1.4mm; }
+    .p7c38s1 .p7c38s1-next { font: 600 8.4pt/11pt var(--f-sans); color: var(--accent); margin: 0; text-align: right; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -78,7 +79,7 @@
   </header>
   <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r3e; align-self: end">When Alexander died at Babylon in June 323 BCE, he left no adult heir. His generals fought for forty years. <b>By about 275, three dynasties founded by them ruled from Greece to the borders of India.</b></p>
 
-  <figure class="map natural" data-svg="assets/maps/p7-c38-s1-kingdoms.svg" style="grid-column: c1 / c18e; grid-row: r4 / r9e; align-self: start"></figure>
+  <figure class="map natural" data-svg="assets/maps/p7-c38-s1-kingdoms.svg" style="grid-column: c1 / c19e; grid-row: r4 / r9e; align-self: start"></figure>
 
   <div class="text p7c38s1-body p7c38s1-low" style="grid-column: c1 / c4e; grid-row: r9 / r12e">
     <h3>The end of Alexander’s family</h3>
@@ -93,7 +94,7 @@
   <section class="p7c38s1-blk p7c38s1-low" style="grid-column: c9 / c12e; grid-row: r9 / r12e">
     <h2>Elephants and machines</h2>
     <div class="text">
-      <p>Seleucus gave his easternmost lands to the Indian king Chandragupta “upon terms of intermarriage and of receiving in exchange five hundred elephants” (Strabo, tr. H. L. Jones, 1930). Demetrius “the Besieger” built siege towers. Plutarch makes his <i>helepolis</i> (“city-taker”) at Rhodes 66 cubits high; Vitruvius says 125 or 135 feet (copies of Vitruvius differ). Rhodes held out.</p>
+      <p>Seleucus gave his easternmost lands to the Indian king Chandragupta “upon terms of intermarriage and of receiving in exchange five hundred elephants” (Strabo, tr. H. L. Jones, 1930). At Rhodes, says Plutarch, the siege tower of Demetrius “the Besieger” stood 66 cubits high; Vitruvius says 125 or 135 feet (copies of Vitruvius differ). Rhodes held out.</p>
     </div>
     <figure class="p7c38s1-ele">
       <img data-img="c38s1-myrina-elephant" alt="Small clay figure of an elephant carrying a tower and a rider, trampling a fallen warrior">
@@ -107,80 +108,85 @@
 <svg class="p7c38s1-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 59.5" role="img" aria-labelledby="p7c38s1-st-t p7c38s1-st-d">
 <title id="p7c38s1-st-t">Who got what: the Successors, 323 to about 275 BCE</title>
 <desc id="p7c38s1-st-d">Five lanes across five moments: 323, Alexander dies at Babylon; 306, the generals call themselves kings; 301, the battle of Ipsus; 281, the battle of Corupedium; about 275, three dynasties. Alexander's family (grey): two kings and one regent, Perdiccas, with Antipater holding Macedonia; about 310 Cassander has Roxane and the boy king murdered, and the lane ends. Antigonus the One-Eyed (purple) holds much of Asia Minor; in 306 his son Demetrius wins off Salamis and both are hailed kings; at Ipsus in 301 Antigonus, over 80, is killed and elephants cut off Demetrius; about 275 Demetrius's son Antigonus Gonatas rules Macedonia: the Antigonids. Lysimachus holds Thrace, becomes king, and is killed by Seleucus in 281; his lane ends, and a twig leads to Pergamon, where Philetaerus kept Lysimachus's fortress and treasure. Ptolemy (teal) holds Egypt, where Perdiccas invades in 321/320 and fails; he loses his fleet off Salamis and becomes king; in 281 his son Ptolemy Keraunos murders Seleucus; about 275 Ptolemy II rules from Alexandria: the Ptolemies. Seleucus (ochre) commands the Companion cavalry, becomes king, gets 500 elephants from India, says Strabo, wins at Corupedium in 281 and is murdered months later; about 275 Antiochus I rules from Syria to Iran: the Seleucids. The columns are not to scale in time.</desc>
-<text class="p7c38s1-st-h" x="0" y="5.2">Who got what</text>
-<text class="p7c38s1-st-hs" x="33" y="5.2">The Successors, 323 to about 275 BCE, after Diodorus 18–19 (paraphrase), Plutarch’s <tspan font-style="italic">Demetrius</tspan> and Strabo. Columns are moments, not to scale.</text>
-<line x1="0" y1="7.2" x2="190" y2="7.2" stroke="#1E1A17" stroke-width=".3"/>
-<line x1="27.00" y1="8.4" x2="27.00" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
-<text class="p7c38s1-st-yr" x="27.80" y="11.6">323 <tspan class="p7c38s1-st-sm">Alexander dies at Babylon</tspan></text>
-<line x1="59.60" y1="8.4" x2="59.60" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
-<text class="p7c38s1-st-yr" x="60.40" y="11.6">306 <tspan class="p7c38s1-st-sm">Generals become kings</tspan></text>
-<line x1="92.20" y1="8.4" x2="92.20" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
-<text class="p7c38s1-st-yr" x="93.00" y="11.6">301 <tspan class="p7c38s1-st-sm">Battle of Ipsus</tspan></text>
-<line x1="124.80" y1="8.4" x2="124.80" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
-<text class="p7c38s1-st-yr" x="125.60" y="11.6">281 <tspan class="p7c38s1-st-sm">Battle of Corupedium</tspan></text>
-<line x1="157.40" y1="8.4" x2="157.40" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
-<text class="p7c38s1-st-yr" x="158.20" y="11.6">about 275 <tspan class="p7c38s1-st-sm">Three dynasties</tspan></text>
-<circle cx="1.35" cy="9.75" r="1.2" fill="#F5EFE2" stroke="#1E1A17" stroke-width=".4"/><path d="M.78 9.18l1.14 1.14M.78 10.32l1.14 -1.14" stroke="#1E1A17" stroke-width=".4"/>
-<text class="p7c38s1-st-sm" x="3.4" y="10.6">a ruler dies</text>
-<path d="M.3 11.95l2.1 2.1M.3 14.05l2.1 -2.1" stroke="#1E1A17" stroke-width=".5"/>
-<text class="p7c38s1-st-sm" x="3.4" y="13.9">a line ends</text>
-<text class="p7c38s1-st-ln" x="0" y="17.30" fill="#7E8790">Alexander’s family</text>
-<line x1="27.00" y1="15.65" x2="57.20" y2="15.65" stroke="#7E8790" stroke-width="1.3"/>
-<path d="M57.40 14.55l2.2 2.2M57.40 16.75l2.2 -2.2" stroke="#7E8790" stroke-width=".6"/>
-<text class="p7c38s1-st-c" x="27.80" y="19.40">Two kings, regent Perdiccas;</text>
-<text class="p7c38s1-st-c" x="27.80" y="22.25">Antipater: Macedonia</text>
-<text class="p7c38s1-st-c" x="60.40" y="19.40">c. 310: Cassander has Roxane</text>
-<text class="p7c38s1-st-c" x="60.40" y="22.25">and the boy murdered</text>
-<text class="p7c38s1-st-ln" x="0" y="26.30" fill="#5B3A7A">Antigonus, Demetrius</text>
-<line x1="27.00" y1="24.65" x2="190.00" y2="24.65" stroke="#5B3A7A" stroke-width="1.3"/>
-<path d="M187.60 23.15L190.00 24.65L187.60 26.15Z" fill="#5B3A7A"/>
-<circle cx="93.95" cy="24.65" r="1.35" fill="#F5EFE2" stroke="#5B3A7A" stroke-width=".45"/><path d="M93.30 24.00l1.3 1.3M93.30 25.30l1.3 -1.3" stroke="#5B3A7A" stroke-width=".45"/>
-<text class="p7c38s1-st-c" x="27.80" y="28.40">Antigonus the One-Eyed: much</text>
-<text class="p7c38s1-st-c" x="27.80" y="31.25">of Asia Minor</text>
-<text class="p7c38s1-st-c" x="60.40" y="28.40">Demetrius wins off Salamis;</text>
-<text class="p7c38s1-st-c" x="60.40" y="31.25">both hailed kings</text>
-<text class="p7c38s1-st-c" x="93.00" y="28.40">Antigonus, over 80, killed;</text>
-<text class="p7c38s1-st-c" x="93.00" y="31.25">Demetrius cut off</text>
-<text class="p7c38s1-st-dyn" x="158.20" y="28.65" fill="#5B3A7A">ANTIGONIDS</text>
-<text class="p7c38s1-st-sm" x="158.20" y="31.25">Antigonus Gonatas, Macedonia</text>
-<text class="p7c38s1-st-ln" x="0" y="35.30" fill="#93805F">Lysimachus</text>
-<line x1="27.00" y1="33.65" x2="122.40" y2="33.65" stroke="#93805F" stroke-width="1.3"/>
-<path d="M122.60 32.55l2.2 2.2M122.60 34.75l2.2 -2.2" stroke="#93805F" stroke-width=".6"/>
-<text class="p7c38s1-st-c" x="27.80" y="37.40">Lysimachus: Thrace</text>
-<text class="p7c38s1-st-c" x="60.40" y="37.40">king</text>
-<text class="p7c38s1-st-c" x="125.60" y="37.40">killed in battle by Seleucus</text>
-<text class="p7c38s1-st-ln" x="0" y="44.30" fill="#1F7A6E">Ptolemy</text>
-<line x1="27.00" y1="42.65" x2="190.00" y2="42.65" stroke="#1F7A6E" stroke-width="1.3"/>
-<path d="M187.60 41.15L190.00 42.65L187.60 44.15Z" fill="#1F7A6E"/>
+<text class="p7c38s1-st-h" x="0" y="4.9">Who got what</text>
+<text class="p7c38s1-st-hs" x="190" y="4.9" text-anchor="end">323 to about 275 BCE, after Diodorus 18–19 (paraphrase), Plutarch’s <tspan font-style="italic">Demetrius</tspan> and Strabo. Not to scale in time.</text>
+<line x1="0" y1="6.6" x2="190" y2="6.6" stroke="#1E1A17" stroke-width=".3"/>
+<line x1="27.00" y1="7.6" x2="27.00" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
+<text class="p7c38s1-st-yr" x="27.80" y="10.5">323 <tspan class="p7c38s1-st-sm">Alexander dies</tspan></text>
+<line x1="59.60" y1="7.6" x2="59.60" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
+<text class="p7c38s1-st-yr" x="60.40" y="10.5">306 <tspan class="p7c38s1-st-sm">Generals become kings</tspan></text>
+<line x1="92.20" y1="7.6" x2="92.20" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
+<text class="p7c38s1-st-yr" x="93.00" y="10.5">301 <tspan class="p7c38s1-st-sm">Battle of Ipsus</tspan></text>
+<line x1="124.80" y1="7.6" x2="124.80" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
+<text class="p7c38s1-st-yr" x="125.60" y="10.5">281 <tspan class="p7c38s1-st-sm">Battle of Corupedium</tspan></text>
+<line x1="157.40" y1="7.6" x2="157.40" y2="59.00" stroke="#CDBFAE" stroke-width=".25"/>
+<text class="p7c38s1-st-yr" x="158.20" y="10.5">about 275 <tspan class="p7c38s1-st-sm"></tspan></text>
+<circle cx="1.35" cy="8.35" r="1.1" fill="#F5EFE2" stroke="#1E1A17" stroke-width=".4"/><path d="M.83 7.83l1.04 1.04M.83 8.87l1.04 -1.04" stroke="#1E1A17" stroke-width=".4"/>
+<text class="p7c38s1-st-sm" x="3.2" y="9.2">a ruler dies</text>
+<path d="M.35 10.15l2 2M.35 12.15l2 -2" stroke="#1E1A17" stroke-width=".5"/>
+<text class="p7c38s1-st-sm" x="3.2" y="12.0">a line ends</text>
+<text class="p7c38s1-st-ln" x="0" y="15.50" fill="#7E8790">Alexander’s family</text>
+<line x1="27.00" y1="13.85" x2="57.20" y2="13.85" stroke="#7E8790" stroke-width="1.3"/>
+<path d="M57.40 12.75l2.2 2.2M57.40 14.95l2.2 -2.2" stroke="#7E8790" stroke-width=".6"/>
+<text class="p7c38s1-st-c" x="27.80" y="17.40">Two kings, one regent</text>
+<text class="p7c38s1-st-c" x="27.80" y="20.20">(Perdiccas). Antipater</text>
+<text class="p7c38s1-st-c" x="27.80" y="23.00">holds Macedonia</text>
+<text class="p7c38s1-st-c" x="60.40" y="17.40">c. 310: Cassander has</text>
+<text class="p7c38s1-st-c" x="60.40" y="20.20">Roxane and the boy</text>
+<text class="p7c38s1-st-c" x="60.40" y="23.00">murdered</text>
+<text class="p7c38s1-st-ln" x="0" y="26.70" fill="#5B3A7A">Antigonus</text>
+<text class="p7c38s1-st-sm" x="0" y="29.60">and his son Demetrius</text>
+<line x1="27.00" y1="25.05" x2="190.00" y2="25.05" stroke="#5B3A7A" stroke-width="1.3"/>
+<path d="M187.60 23.55L190.00 25.05L187.60 26.55Z" fill="#5B3A7A"/>
+<circle cx="93.95" cy="25.05" r="1.35" fill="#F5EFE2" stroke="#5B3A7A" stroke-width=".45"/><path d="M93.30 24.40l1.3 1.3M93.30 25.70l1.3 -1.3" stroke="#5B3A7A" stroke-width=".45"/>
+<text class="p7c38s1-st-c" x="27.80" y="28.60">Antigonus the One-Eyed:</text>
+<text class="p7c38s1-st-c" x="27.80" y="31.40">much of Asia Minor</text>
+<text class="p7c38s1-st-c" x="60.40" y="28.60">Demetrius wins off</text>
+<text class="p7c38s1-st-c" x="60.40" y="31.40">Salamis; both hailed kings</text>
+<text class="p7c38s1-st-c" x="93.00" y="28.60">Antigonus, over 80,</text>
+<text class="p7c38s1-st-c" x="93.00" y="31.40">killed; Demetrius cut off</text>
+<text class="p7c38s1-st-dyn" x="158.20" y="28.45" fill="#5B3A7A">ANTIGONIDS</text>
+<text class="p7c38s1-st-sm" x="158.20" y="30.95">Antigonus Gonatas</text>
+<text class="p7c38s1-st-ln" x="0" y="35.60" fill="#93805F">Lysimachus</text>
+<line x1="27.00" y1="33.95" x2="122.40" y2="33.95" stroke="#93805F" stroke-width="1.3"/>
+<path d="M122.60 32.85l2.2 2.2M122.60 35.05l2.2 -2.2" stroke="#93805F" stroke-width=".6"/>
+<text class="p7c38s1-st-c" x="27.80" y="37.50">Lysimachus: Thrace</text>
+<text class="p7c38s1-st-c" x="60.40" y="37.50">king</text>
+<text class="p7c38s1-st-c" x="125.60" y="37.50">killed in battle by</text>
+<text class="p7c38s1-st-c" x="125.60" y="40.30">Seleucus</text>
+<text class="p7c38s1-st-ln" x="0" y="44.50" fill="#1F7A6E">Ptolemy</text>
+<line x1="27.00" y1="42.85" x2="190.00" y2="42.85" stroke="#1F7A6E" stroke-width="1.3"/>
+<path d="M187.60 41.35L190.00 42.85L187.60 44.35Z" fill="#1F7A6E"/>
 <text class="p7c38s1-st-c" x="27.80" y="46.40">Ptolemy: Egypt. Perdiccas</text>
-<text class="p7c38s1-st-c" x="27.80" y="49.25">invades, 321/320, and fails</text>
-<text class="p7c38s1-st-c" x="60.40" y="46.40">loses his fleet off Salamis;</text>
-<text class="p7c38s1-st-c" x="60.40" y="49.25">king soon after</text>
+<text class="p7c38s1-st-c" x="27.80" y="49.20">invades and fails, 321/320</text>
+<text class="p7c38s1-st-c" x="60.40" y="46.40">loses his fleet off</text>
+<text class="p7c38s1-st-c" x="60.40" y="49.20">Salamis; king soon after</text>
 <text class="p7c38s1-st-c" x="125.60" y="46.40">his son Ptolemy Keraunos</text>
-<text class="p7c38s1-st-c" x="125.60" y="49.25">murders Seleucus</text>
-<text class="p7c38s1-st-dyn" x="158.20" y="46.65" fill="#1F7A6E">PTOLEMIES</text>
-<text class="p7c38s1-st-sm" x="158.20" y="49.25">Ptolemy II, Alexandria</text>
-<text class="p7c38s1-st-ln" x="0" y="53.30" fill="#A8701A">Seleucus</text>
-<line x1="27.00" y1="51.65" x2="190.00" y2="51.65" stroke="#A8701A" stroke-width="1.3"/>
-<path d="M187.60 50.15L190.00 51.65L187.60 53.15Z" fill="#A8701A"/>
-<circle cx="126.55" cy="51.65" r="1.35" fill="#F5EFE2" stroke="#A8701A" stroke-width=".45"/><path d="M125.90 51.00l1.3 1.3M125.90 52.30l1.3 -1.3" stroke="#A8701A" stroke-width=".45"/>
-<text class="p7c38s1-st-c" x="27.80" y="55.40">Seleucus: commands the</text>
-<text class="p7c38s1-st-c" x="27.80" y="58.25">Companion cavalry</text>
-<text class="p7c38s1-st-c" x="60.40" y="55.40">king</text>
-<text class="p7c38s1-st-c" x="93.00" y="55.40">500 elephants from India,</text>
-<text class="p7c38s1-st-c" x="93.00" y="58.25">says Strabo</text>
-<text class="p7c38s1-st-c" x="125.60" y="55.40">wins; murdered months later</text>
-<text class="p7c38s1-st-dyn" x="158.20" y="55.65" fill="#A8701A">SELEUCIDS</text>
-<text class="p7c38s1-st-sm" x="158.20" y="58.25">Antiochus I, Syria to Iran</text>
-<path d="M118.80 33.65C128.80 33.65 137.73 33.65 144.73 33.65H156.40" fill="none" stroke="#6B7A2A" stroke-width=".7" stroke-dasharray="1.3 .7"/>
-<text class="p7c38s1-st-dyn" x="158.20" y="34.65" fill="#6B7A2A">PERGAMON</text>
-<text class="p7c38s1-st-sm" x="158.20" y="37.40">Philetaerus keeps Lysimachus’s</text>
-<text class="p7c38s1-st-sm" x="158.20" y="40.10">fortress and treasure</text>
+<text class="p7c38s1-st-c" x="125.60" y="49.20">murders Seleucus</text>
+<text class="p7c38s1-st-dyn" x="158.20" y="46.25" fill="#1F7A6E">PTOLEMIES</text>
+<text class="p7c38s1-st-sm" x="158.20" y="48.75">Ptolemy II, Alexandria</text>
+<text class="p7c38s1-st-ln" x="0" y="53.40" fill="#A8701A">Seleucus</text>
+<line x1="27.00" y1="51.75" x2="190.00" y2="51.75" stroke="#A8701A" stroke-width="1.3"/>
+<path d="M187.60 50.25L190.00 51.75L187.60 53.25Z" fill="#A8701A"/>
+<circle cx="126.55" cy="51.75" r="1.35" fill="#F5EFE2" stroke="#A8701A" stroke-width=".45"/><path d="M125.90 51.10l1.3 1.3M125.90 52.40l1.3 -1.3" stroke="#A8701A" stroke-width=".45"/>
+<text class="p7c38s1-st-c" x="27.80" y="55.30">Seleucus: commands the</text>
+<text class="p7c38s1-st-c" x="27.80" y="58.10">Companion cavalry</text>
+<text class="p7c38s1-st-c" x="60.40" y="55.30">king</text>
+<text class="p7c38s1-st-c" x="93.00" y="55.30">500 elephants from India,</text>
+<text class="p7c38s1-st-c" x="93.00" y="58.10">says Strabo</text>
+<text class="p7c38s1-st-c" x="125.60" y="55.30">wins; murdered months</text>
+<text class="p7c38s1-st-c" x="125.60" y="58.10">later</text>
+<text class="p7c38s1-st-dyn" x="158.20" y="55.15" fill="#A8701A">SELEUCIDS</text>
+<text class="p7c38s1-st-sm" x="158.20" y="57.65">Antiochus I</text>
+<path d="M125.40 33.95H156.40" fill="none" stroke="#6B7A2A" stroke-width=".7" stroke-dasharray="1.3 .7"/>
+<text class="p7c38s1-st-dyn" x="158.20" y="35.25" fill="#6B7A2A">PERGAMON</text>
+<text class="p7c38s1-st-sm" x="158.20" y="37.70">Philetaerus keeps</text>
+<text class="p7c38s1-st-sm" x="158.20" y="40.40">Lysimachus’s treasure</text>
 </svg>
 <!-- STRIP:END -->
   </figure>
 
-  <div class="p7c38s1-cards" style="grid-column: c19 / c24e; grid-row: r4 / r9e">
+  <div class="p7c38s1-cards" style="grid-column: c20 / c24e; grid-row: r4 / r9e">
     <article class="p7c38s1-k" style="--k: #5B3A7A">
       <h3>Antigonids</h3>
       <div class="p7c38s1-where">Macedonia, around Pella</div>
@@ -196,24 +202,25 @@
     <article class="p7c38s1-k" style="--k: #A8701A">
       <h3>Seleucids</h3>
       <div class="p7c38s1-where">Syria to Iran, from Antioch and Seleucia on the Tigris</div>
-      <p>Demetrius’s courtiers mocked Seleucus as “Master of the Elephants” (Plutarch, tr. B. Perrin, 1920). Strabo says he kept 500 at Apamea. Bactria broke away about 250–240.</p>
+      <p>Demetrius’s courtiers mocked Seleucus as “Master of the Elephants” (Plutarch, tr. B. Perrin, 1920). Bactria broke away about <span style="white-space: nowrap">250–240</span>.</p>
       <div class="p7c38s1-end"><b>End:</b> 64/63 BCE, after about 240 years <span class="xref" data-chapter="42">Chapter 42</span></div>
     </article>
   </div>
 
-  <section class="p7c38s1-coins p7c38s1-low" style="grid-column: c13 / c18e; grid-row: r9 / r12e">
+  <section class="p7c38s1-coins p7c38s1-low" style="grid-column: c13 / c19e; grid-row: r9 / r12e">
     <h2>Faces on the money</h2>
     <div class="p7c38s1-row">
-      <figure class="p7c38s1-coin"><img data-img="c38s1-lysimachus-coin" alt="Silver coin: head of Alexander with a curling ram's horn"><figcaption><b>Alexander</b> with horns of Ammon: Lysimachus, 297–281 BCE. Chicago</figcaption></figure>
-      <figure class="p7c38s1-coin"><img data-img="c38s1-ptolemy1-alexander-coin" alt="Silver coin: head of Alexander wearing an elephant's scalp"><figcaption><b>Alexander</b> in an elephant scalp: Ptolemy I, 306 BCE. Cleveland</figcaption></figure>
-      <figure class="p7c38s1-coin"><img data-img="c38s1-demetrius-coin" alt="Silver coin: head of a young king wearing a diadem"><figcaption><b>Demetrius</b> the Besieger, 289–288 BCE. Chicago</figcaption></figure>
-      <figure class="p7c38s1-coin"><img data-img="c38s1-arsinoe-coin" alt="Gold coin: head of a veiled queen with a diadem"><figcaption><b>Arsinoe II,</b> struck long after her death, 205–145 BCE. Cleveland</figcaption></figure>
-      <figure class="p7c38s1-coin"><img data-img="c38s1-ptolemy2-arsinoe-coin" alt="Gold coin: two overlapping heads, a king and a queen"><figcaption><b>Ptolemy II and Arsinoe II,</b> after 270 BCE. Chicago</figcaption></figure>
+      <figure class="p7c38s1-coin"><span class="p7c38s1-disc" style="--s: 1.09"><img data-img="c38s1-lysimachus-coin" alt="Silver coin: head of Alexander with a curling ram's horn"></span><figcaption><b>Alexander</b> with horns of Ammon: Lysimachus, 297–281 BCE. Chicago</figcaption></figure>
+      <figure class="p7c38s1-coin"><span class="p7c38s1-disc" style="--s: 1.06"><img data-img="c38s1-ptolemy1-alexander-coin" alt="Silver coin: head of Alexander wearing an elephant's scalp"></span><figcaption><b>Alexander</b> in an elephant scalp: Ptolemy I, 306 BCE. Cleveland</figcaption></figure>
+      <figure class="p7c38s1-coin"><span class="p7c38s1-disc" style="--s: 1.09"><img data-img="c38s1-demetrius-coin" alt="Silver coin: head of a young king wearing a diadem"></span><figcaption><b>Demetrius</b> the Besieger, 289–288 BCE. Chicago</figcaption></figure>
+      <figure class="p7c38s1-coin"><span class="p7c38s1-disc" style="--s: 1.17"><img data-img="c38s1-arsinoe-coin" alt="Gold coin: head of a veiled queen with a diadem"></span><figcaption><b>Arsinoe II,</b> struck long after her death, 205–145 BCE. Cleveland</figcaption></figure>
+      <figure class="p7c38s1-coin"><span class="p7c38s1-disc" style="--s: 1.09"><img data-img="c38s1-ptolemy2-arsinoe-coin" alt="Gold coin: two overlapping heads, a king and a queen"></span><figcaption><b>Ptolemy II and Arsinoe II,</b> after 270 BCE. Chicago</figcaption></figure>
     </div>
     <p class="p7c38s1-see"><b>Elsewhere:</b> Alexander’s death and body <span class="xref" data-chapter="37">Chapter 37</span> · Pergamon’s altar and the Colossus of Rhodes <span class="xref" data-chapter="41">Chapter 41</span> · Rome, Pyrrhus and Cleopatra <span class="xref" data-chapter="42">Chapter 42</span></p>
+    <p class="p7c38s1-next">Next: the Greek Far East ▶</p>
   </section>
 
-  <section class="p7c38s1-ros p7c38s1-low" style="grid-column: c19 / c24e; grid-row: r9 / r12e">
+  <section class="p7c38s1-ros p7c38s1-low" style="grid-column: c20 / c24e; grid-row: r9 / r12e">
     <img data-img="c38s1-rosetta-stone" alt="A broken dark stone slab covered with three bands of carved writing, in a museum case">
     <div>
       <h2>The Rosetta Stone</h2>
@@ -221,7 +228,6 @@
         <p>A priests’ decree of 196 BCE honoring the 13-year-old Ptolemy V, in three scripts: hieroglyphs, Demotic (everyday Egyptian writing) and Greek (the government’s language). French soldiers found it near el-Rashid (Rosetta) in 1799; it has been in the British Museum since 1802.</p>
         <p>Petitions in Egypt call it a spoil of war and ask for its return; the museum says the 1801 treaty that passed it to Britain was signed by a representative of Egypt.</p>
       </div>
-      <p class="p7c38s1-next">Next: the Greek Far East ▶</p>
     </div>
   </section>
 

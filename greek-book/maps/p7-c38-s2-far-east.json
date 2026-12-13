@@ -1,0 +1,343 @@
+{
+ "title": "Greeks in Bactria and India, 3rd–1st centuries BCE",
+ "description": "Locator map of Central Asia and northern India. A faint rust wash marks the Greek kingdoms of Bactria and India (approximate, no frontiers known). Numbered places match the panels: 1 Ai Khanoum on the Oxus, a Greek city of about 290 to 145 BCE with the Delphic maxims; 2 Bactria, with Bactra (Balkh); 3 Old Kandahar, Ashoka's Greek edicts, 3rd century BCE; 4 Sagala, Menander's city in the Questions of King Milinda (probable site); 5 the Heliodorus pillar at Besnagar near Vidisha, 2nd century BCE, set up by a man of Taxila; 6 Gandhara, Buddhist sculpture of the 1st to 3rd centuries CE. Pataliputra, the Mauryan capital, lies to the east. An inset shows the distance from Athens. Coordinates from Pleiades. Modern coastline and rivers.",
+ "size": [
+  125.4,
+  101.9
+ ],
+ "bbox": [
+  61.6,
+  21.2,
+  87.0,
+  40.6
+ ],
+ "fit": "cover",
+ "accent": "#1F6F78",
+ "layers": {
+  "relief": true,
+  "rivers": {
+   "names": [
+    "Amu Darya",
+    "Indus"
+   ],
+   "maxRank": 99
+  }
+ },
+ "areas": [
+  {
+   "coords": [
+    [
+     64.6,
+     36.6
+    ],
+    [
+     65.6,
+     37.7
+    ],
+    [
+     66.8,
+     38.2
+    ],
+    [
+     68.4,
+     38.3
+    ],
+    [
+     69.9,
+     38.0
+    ],
+    [
+     71.2,
+     37.3
+    ],
+    [
+     71.4,
+     36.3
+    ],
+    [
+     71.0,
+     35.4
+    ],
+    [
+     72.4,
+     35.0
+    ],
+    [
+     73.8,
+     34.6
+    ],
+    [
+     75.2,
+     33.2
+    ],
+    [
+     75.4,
+     32.0
+    ],
+    [
+     74.4,
+     31.5
+    ],
+    [
+     73.0,
+     31.9
+    ],
+    [
+     71.6,
+     32.6
+    ],
+    [
+     70.4,
+     33.6
+    ],
+    [
+     69.0,
+     34.2
+    ],
+    [
+     67.6,
+     34.9
+    ],
+    [
+     66.0,
+     35.4
+    ],
+    [
+     64.9,
+     35.8
+    ]
+   ],
+   "color": "#B5623A",
+   "opacity": 0.3,
+   "edge": "none",
+   "smooth": 0.5
+  }
+ ],
+ "labels": [
+  {
+   "text": "Oxus",
+   "kind": "river",
+   "lon": 64.9,
+   "lat": 38.75,
+   "rotate": -38,
+   "sub": null
+  },
+  {
+   "text": "Indus",
+   "kind": "river",
+   "lon": 69.6,
+   "lat": 27.6,
+   "rotate": -62
+  },
+  {
+   "text": "BACTRIA",
+   "kind": "region",
+   "lon": 67.9,
+   "lat": 35.75,
+   "color": "#8A4526",
+   "size": 8,
+   "weight": 700
+  },
+  {
+   "text": "GANDHARA",
+   "kind": "region",
+   "lon": 72.2,
+   "lat": 35.55,
+   "color": "#8A4526",
+   "size": 7.6,
+   "weight": 700,
+   "sub": "Buddhist sculpture, 1st–3rd c. CE",
+   "subSize": 7
+  },
+  {
+   "text": "MAURYAN INDIA",
+   "kind": "region",
+   "lon": 81.6,
+   "lat": 27.6,
+   "color": "#6A625B",
+   "size": 8
+  },
+  {
+   "text": "Ai Khanoum",
+   "kind": "major",
+   "lon": 69.41,
+   "lat": 37.17,
+   "pos": "NE",
+   "sub": "Greek city, about 290–145 BCE"
+  },
+  {
+   "text": "Bactra (Balkh)",
+   "kind": "city",
+   "lon": 66.9,
+   "lat": 36.77,
+   "pos": "W"
+  },
+  {
+   "text": "Old Kandahar",
+   "kind": "major",
+   "lon": 65.66,
+   "lat": 31.6,
+   "pos": "S",
+   "sub": "Ashoka’s Greek edicts, 3rd c. BCE"
+  },
+  {
+   "text": "Taxila",
+   "kind": "city",
+   "lon": 72.83,
+   "lat": 33.76,
+   "pos": "W",
+   "sub": "home of Heliodorus"
+  },
+  {
+   "text": "Sagala?",
+   "kind": "site",
+   "lon": 74.54,
+   "lat": 32.24,
+   "pos": "SE",
+   "sub": "Menander’s city (Milinda)"
+  },
+  {
+   "text": "Besnagar (Vidisha)",
+   "kind": "major",
+   "lon": 77.81,
+   "lat": 23.52,
+   "pos": "E",
+   "sub": "Heliodorus pillar, 2nd c. BCE"
+  },
+  {
+   "text": "Pataliputra",
+   "kind": "city",
+   "lon": 85.14,
+   "lat": 25.61,
+   "pos": "S",
+   "sub": "Mauryan capital"
+  }
+ ],
+ "markers": [
+  {
+   "type": "badge",
+   "n": "1",
+   "lon": 69.41,
+   "lat": 37.17,
+   "dx": -3.6,
+   "dy": 2.6,
+   "color": "#1F6F78"
+  },
+  {
+   "type": "badge",
+   "n": "2",
+   "lon": 67.9,
+   "lat": 35.75,
+   "dx": -9.5,
+   "dy": 0,
+   "color": "#1F6F78"
+  },
+  {
+   "type": "badge",
+   "n": "3",
+   "lon": 65.66,
+   "lat": 31.6,
+   "dx": -3.8,
+   "dy": -1.6,
+   "color": "#1F6F78"
+  },
+  {
+   "type": "badge",
+   "n": "4",
+   "lon": 74.54,
+   "lat": 32.24,
+   "dx": -3.6,
+   "dy": 1.6,
+   "color": "#1F6F78"
+  },
+  {
+   "type": "badge",
+   "n": "5",
+   "lon": 77.81,
+   "lat": 23.52,
+   "dx": -3.8,
+   "dy": 0,
+   "color": "#1F6F78"
+  },
+  {
+   "type": "badge",
+   "n": "6",
+   "lon": 72.2,
+   "lat": 35.55,
+   "dx": -10.5,
+   "dy": 0,
+   "color": "#1F6F78"
+  }
+ ],
+ "legend": {
+  "title": null,
+  "position": [
+   3,
+   73
+  ],
+  "width": 47,
+  "size": 7,
+  "noteSize": 7,
+  "items": [
+   {
+    "area": 0,
+    "text": "Greek kingdoms of Bactria and India (approximate)"
+   },
+   {
+    "symbol": "dot",
+    "text": "Place located"
+   },
+   {
+    "symbol": "ring",
+    "text": "Probable site"
+   },
+   {
+    "badge": "1",
+    "color": "#1F6F78",
+    "text": "Panel on these pages"
+   }
+  ],
+  "note": "No frontiers are known. Places: Pleiades. Modern coastline and rivers."
+ },
+ "scalebar": {
+  "position": [
+   55,
+   95
+  ],
+  "km": 500,
+  "miles": true,
+  "box": false
+ },
+ "inset": {
+  "bbox": [
+   17.0,
+   22.0,
+   92.0,
+   47.0
+  ],
+  "size": [
+   44,
+   19
+  ],
+  "position": [
+   78,
+   3
+  ],
+  "labels": [
+   {
+    "text": "Athens",
+    "lon": 23.72,
+    "lat": 37.97,
+    "kind": "city",
+    "size": 7
+   },
+   {
+    "text": "Ai Khanoum",
+    "lon": 69.41,
+    "lat": 37.17,
+    "kind": "city",
+    "size": 7
+   }
+  ]
+ }
+}

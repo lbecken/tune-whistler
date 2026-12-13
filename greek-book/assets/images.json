@@ -7194,6 +7194,102 @@
       4288
     ]
   },
+  "c38s2-atlas-hercules": {
+    "file": "assets/img/c38s2-atlas-hercules.jpg",
+    "title": "Winged Atlas-Hercules, Gandhara, 200s CE (Cleveland 2011.136)",
+    "author": "Pakistan, Gandhara, Gandhara period",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/2011.136",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/2011.136/2011.136_print.jpg",
+    "width": 2600,
+    "height": 2467,
+    "note": "",
+    "ref": "169251",
+    "credit": "Cleveland Museum of Art, Gift of Maxeen and John Flower in honor of Dr. Stanislaw Czuma (2011.136)",
+    "sourceSize": [
+      3400,
+      3226
+    ]
+  },
+  "c38s2-cybele-disk": {
+    "file": "assets/img/c38s2-cybele-disk.jpg",
+    "title": "Gilded silver disk with Cybele, Ai Khanoum, late 3rd–early 2nd century BCE (Kabul, National Museum of Afghanistan)",
+    "author": "Marco Prins",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Ai_Khanum,_disk_with_Cybele_1.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ai_Khanum%2C_disk_with_Cybele_1.jpg",
+    "width": 2000,
+    "height": 1935,
+    "note": "",
+    "ref": "File:Ai Khanum, disk with Cybele 1.jpg",
+    "credit": "https://commons.wikimedia.org/wiki/File:Ai_Khanum,_disk_with_Cybele.jpg#%7B%7Bint%3Afiledesc%7D%7D",
+    "sourceSize": [
+      2000,
+      1935
+    ]
+  },
+  "c38s2-demetrius-coin": {
+    "file": "assets/img/c38s2-demetrius-coin.jpg",
+    "title": "Tetradrachm Coin of Demetrios I, 200–190 BCE (Cleveland 1999.318)",
+    "author": "Afghanistan, Bactria, Indo-Greek",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1999.318",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1999.318/1999.318_print.jpg",
+    "width": 2600,
+    "height": 1270,
+    "note": "",
+    "ref": "161219",
+    "credit": "Cleveland Museum of Art, John L. Severance Fund (1999.318)",
+    "sourceSize": [
+      3400,
+      1661
+    ]
+  },
+  "c38s2-eucratides-gold": {
+    "file": "assets/img/c38s2-eucratides-gold.jpg",
+    "title": "Gold 20-stater of Eucratides I, c. 170–135 BCE, BnF Monnaies, médailles et antiques",
+    "author": "Eucratides I / BnF",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Monnaie_de_Bactriane,_Eucratide_I,_2_faces.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Monnaie_de_Bactriane%2C_Eucratide_I%2C_2_faces.jpg/3840px-Monnaie_de_Bactriane%2C_Eucratide_I%2C_2_faces.jpg",
+    "width": 2600,
+    "height": 1244,
+    "note": "",
+    "ref": "File:Monnaie de Bactriane, Eucratide I, 2 faces.jpg",
+    "credit": "This file comes from Gallica Digital Library and is available under the digital ID btv1b8510709q",
+    "assessment": "VI",
+    "sourceSize": [
+      6740,
+      3224
+    ]
+  },
+  "c38s2-standing-buddha": {
+    "file": "assets/img/c38s2-standing-buddha.jpg",
+    "title": "Standing Buddha, Gandhara, Kushan period, 150–200 CE (Cleveland 1972.43)",
+    "author": "Pakistan, Gandhara, Kushan period",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1972.43",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1972.43/1972.43_print.jpg",
+    "width": 1556,
+    "height": 2600,
+    "note": "",
+    "ref": "147010",
+    "credit": "Cleveland Museum of Art, Gift of Morris and Eleanor Everett in memory of Flora Morris Everett (1972.43)",
+    "sourceSize": [
+      2035,
+      3400
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
