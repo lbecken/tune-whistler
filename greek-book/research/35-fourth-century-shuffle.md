@@ -101,13 +101,13 @@ Format: **claim** — source (URL + locus) — confidence — note.
 1.11 **Xenophon's entry.** "There was a man in the army named Xenophon, an Athenian, who was neither general nor captain nor private". He came as Proxenus's guest-friend; Socrates had advised him to consult Delphi. — Anab. 3.1.4–7, Brownson vol. II — high. **This is the basis of the Mythbuster (1.38).**
 
 1.12 **Elections in the night.** New generals were chosen:
-- Timasion of Dardanus in place of Clearchus.
-- Xanthicles of Achaea in place of Socrates.
-- Cleanor of Orchomenus in place of Agias.
-- Philesius of Achaea in place of Menon.
-- Xenophon the Athenian in place of Proxenus.
+- "Timasion the Dardanian in place of Clearchus".
+- "Xanthicles the Achaean in place of Socrates".
+- "Cleanor the Arcadian in place of Agias".
+- "Philesius the Achaean in place of Menon".
+- "Xenophon the Athenian in place of Proxenus".
 
-— Anab. 3.1.47, Brownson vol. II p. 437 — high. Cheirisophus the Lacedaemonian spoke first (3.2.1) and led the vanguard; Xenophon took the rear (3.2.37).
+— Anab. 3.1.47, Brownson vol. II p. 437 (wording checked) — high. The elections took place at night, before day broke (3.2.1). Cheirisophus the Lacedaemonian spoke first (3.2.1) and led the vanguard; Xenophon took the rear (3.2.37).
 
 1.13 **The Lotus-eaters speech.** Xenophon warned that if the men learned to live in idleness among Persian luxury, "we may, like the lotus-eaters, forget our homeward way". — Anab. 3.2.25, Brownson vol. II p. 449 — high. It deliberately echoes *Odyssey* 9 (see Connections, EPIC).
 
@@ -136,12 +136,12 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 1.23 **The cairn and the guide.** The men piled a great cairn of stones topped with captured shields. They paid the guide with a horse, a silver bowl, a Persian dress and ten darics. He asked especially for rings. — Anab. 4.7.25–27, Brownson vol. III p. 77 — high.
 
-1.24 **Where is Theches?** The location is **conjectural**. — J. Brennan and C. Tuplin, "Theches: an elusive mountain", *Anatolian Studies* 73 (2023) 129–149 (CC BY) — high (for the state of the question).
-- The leading candidate rests on an assumed Roman road: T. B. Mitford, *Anatolian Studies* 50 (2000) 127–131, the ridge around Deveboynu Tepe, about 20 km SSW of Maçka.
-- Brennan and Tuplin discuss İskobel yayla (trig point 40.685 N, 39.691 E) and Madur Dağı (2,742 m; 40.652 N, 40.041 E), among others. Manfredi proposed the Zigana area.
-- Diodorus 14.29 calls the mountain "Khēnion" and puts it fifteen days out, usually treated as manuscript errors.
-- N. G. L. Hammond, *Archaeology* (online, 7 April 1997), reports Mitford's site "30 miles south of Trabzon" with a cairn-like base about 40 ft across — low/medium.
-- **Map: an area symbol labeled "Theches (location uncertain)", roughly 40.6–40.7 N, 39.6–40.1 E. No pin.**
+1.24 **Where is Theches? Unknown.** Brennan and Tuplin call every location **conjectural**. — J. Brennan and C. Tuplin, "Theches: an elusive mountain", *Anatolian Studies* 73 (2023) 129–149 (CC BY) — high (for the state of the question).
+- The leading candidate rests on an assumed Roman road: T. B. Mitford, *AS* 50 (2000) 127–131, the ridge near Deveboynu Tepe, about 20 km SSW of Maçka.
+- Others discussed: İskobel yayla (40.685 N, 39.691 E); Madur Dağı (2,742 m; 40.652 N, 40.041 E); Zigana (Manfredi).
+- Diodorus 14.29 calls the mountain "Khēnion", 15 days from the sea, usually taken as manuscript errors.
+- Hammond (*Archaeology* online, 7 Apr 1997) reports Mitford's site "30 miles south of Trabzon", with a cairn-like base — low/medium.
+- **Map: an uncertainty area of about 40.6–40.7 N, 39.6–40.1 E, labeled "Theches (location uncertain)". No pin.**
 
 1.25 **They were not yet at the coast.** From Theches it was still three stages and ten parasangs through the Macronians, then "two stages, seven parasangs, and reached the sea at Trapezus, an inhabited Greek city on the Euxine Sea, a colony of the Sinopeans". — Anab. 4.8.1, 4.8.22, Brownson vol. III pp. 79, 87 — high. Trapezus is Pleiades **857359** (41.00, 39.72), not 570746.
 
@@ -208,33 +208,21 @@ Sources: Brownson vols. II–III (stage lines checked in the scan text; section 
 
 — medium.
 
-1.37 **Exile and Scillus.**
-- The Spartans settled him at Scillus "near Olympia". He built a small temple of Artemis copying the one at Ephesus ("although small as compared with great"), with a cypress-wood image. It stood about 20 stadia from the temple of Zeus. Hunting parties went to Pholoe. — Anab. 5.3.7–13, Brownson vol. III pp. 117–119 — high.
-- Xenophon quotes the inscribed tablet: "THE PLACE IS SACRED TO ARTEMIS. HE WHO HOLDS IT AND ENJOYS ITS FRUITS MUST OFFER THE TITHE EVERY YEAR IN SACRIFICE, AND FROM THE REMAINDER MUST KEEP THE TEMPLE IN REPAIR. IF ANY ONE LEAVE THESE THINGS UNDONE, THE GODDESS WILL LOOK TO IT." — high.
-- Reasons for the exile differ: Pausanias says it was "for joining Cyrus", and the Eleans later took Scillus back (Paus. 5.6.4–6, Frazer 1898 p. 244). Diogenes says "for siding with Sparta" (DL 2.51). Brownson's note says it was "probably due to his taking part in the expedition of Cyrus".
-- Scillus is Pleiades 570674 (37.61, 21.61), about 4 km from Olympia, 570531, as a straight line. 20 stadia is about 3.6 km, a good match.
-- **Was Xenophon at the Olympic Games?** No source opened says so. Write "not known".
-- His wife was Philesia; his sons Gryllus and Diodorus were "trained in Sparta" (DL 2.52–54). **Gryllus fell at Mantinea in 362** (DL 2.54; Paus. 8.11.6, 9.15.5). That gives the chapter a neat bookend.
-- Xenophon dedicated an offering at Delphi in the Athenian treasury, inscribed with his and Proxenus's names (Anab. 5.3.5).
+1.37 **Exile and Scillus.** The Spartans settled Xenophon at Scillus "near Olympia". There he built a small temple of Artemis copying the one at Ephesus ("although small as compared with great"), with a cypress-wood image, about 20 stadia from the temple of Zeus, and hunted on Pholoe. — Anab. 5.3.7–13, Brownson vol. III pp. 117–119 — high.
+- Tablet: "THE PLACE IS SACRED TO ARTEMIS. HE WHO HOLDS IT AND ENJOYS ITS FRUITS MUST OFFER THE TITHE EVERY YEAR IN SACRIFICE, AND FROM THE REMAINDER MUST KEEP THE TEMPLE IN REPAIR. IF ANY ONE LEAVE THESE THINGS UNDONE, THE GODDESS WILL LOOK TO IT." (5.3.13)
+- Why exiled: "for joining Cyrus" (Paus. 5.6.4–6, Frazer 1898 p. 244, who adds that the Eleans later recovered Scillus), or "for siding with Sparta" (DL 2.51). Brownson's note leans to Cyrus.
+- Scillus is Pleiades 570674 (37.61, 21.61), about 4 km in a straight line from Olympia (570531). 20 stadia is about 3.6 km.
+- Whether he attended the Olympic Games: **not known** (no source opened says so).
+- His wife was Philesia; his sons Gryllus and Diodorus were "trained in Sparta" (DL 2.52–54). **Gryllus fell at Mantinea in 362** (DL 2.54; Paus. 8.11.6), a neat bookend.
+- He made an offering at Delphi in the Athenian treasury, inscribed with his name and Proxenus's (Anab. 5.3.5).
 
 1.38 **MYTHBUSTER (Spread 1): "Xenophon led the Ten Thousand."** Xenophon joined as Proxenus's guest, "neither general nor captain nor private" (3.1.4). After the murders he was one of five replacement generals (3.1.47). The Spartan Cheirisophus led the van and was the senior figure on the march; Xenophon commanded the rear. He became the most prominent leader later, partly because he wrote the book. — Brownson vol. II — high. This is distinct from all other chapters' Mythbusters (Ch16's Mythbusters concern Sparta; Ch34's concern Socrates).
 
 ### 1J. Reliability
 
-1.39 **Written decades later, in the third person, and possibly under a pen-name.**
-- In the *Hellenica* Xenophon refers readers to an account of the expedition "written by Themistogenes the Syracusan" (*Hell.* 3.1.2, Brownson vol. I p. 175). Brownson's note: Themistogenes is "unknown except for this reference. It would seem that Xenophon's own Anabasis was not published at the time".
-- Brownson's Introduction dates composition "soon after" Xenophon's return to Greece in 394, with publication c. 370; most scholars suspect "Themistogenes" was Xenophon's own pen-name. That view is UNVERIFIED in a source opened; present it as a suggestion.
-- The third person (it is always "Xenophon said") makes the self-portrait look objective. Nobody else's full account survives to check it.
+1.39 **Written decades later, in the third person.** The *Hellenica* refers readers to an account "written by Themistogenes the Syracusan" (*Hell.* 3.1.2, Brownson vol. I p. 175). Brownson's note: "unknown except for this reference. It would seem that Xenophon's own Anabasis was not published at the time". Brownson dates composition soon after 394 and publication c. 370. Many suspect "Themistogenes" was Xenophon's pen-name (**UNVERIFIED** in a source opened). The third person ("Xenophon said") makes the self-portrait look objective, and no other full account survives to check it. — high (facts); medium (dating).
 
-— high (facts); medium (dating).
-
-1.40 **The lost rival: Sophaenetus of Stymphalus.**
-- He was an Arcadian general on the march (Anab. 1.2.9 and later).
-- A historian Sophaenetus of Stymphalus is catalogued as TLG 1683 with fragments (Perseus catalog, "Sophaenetus Stymphalicus").
-- Scholars since Gwynn (*CQ* 23, 1929, 39–40; I saw only the abstract) have asked whether Diodorus's different version (book 14) goes back via Ephorus to Sophaenetus, which would explain differences such as "Khēnion" and the fifteen days.
-- **The fragments (said to be four citations in Stephanus of Byzantium, FGrHist 109) are UNVERIFIED; I did not open them.**
-
-— medium/low. Print "a rival account by another general, Sophaenetus, was written but is lost apart from scraps".
+1.40 **The lost rival: Sophaenetus of Stymphalus**, an Arcadian general on the march (Anab. 1.2.9). He is catalogued as a historian with fragments (Perseus catalog, "Sophaenetus Stymphalicus", TLG 1683). Since Gwynn (*CQ* 23, 1929, 39–40; abstract only) scholars have asked whether Diodorus 14 goes back to him via Ephorus. **The fragments (FGrHist 109) were not opened: UNVERIFIED.** Print "a rival general's account is lost apart from scraps". — medium/low.
 
 ---
 
@@ -344,12 +332,7 @@ These deliberately reverse the grievances of the 5th-century empire. — AIO IG 
 
 2.32 **Command dispute.** Diodorus says the boeotarchs were split three to three until a seventh decided for battle. Pausanias also has seven boeotarchs, and lets the Thespians who wished to leave depart before the fight. — Diod. 15.52–53 (paraphrase); Paus. 9.13.6–8, Frazer p. 460 — medium.
 
-2.33 **The trophy.** The Thebans' victory monument survives at the site. It was excavated and rebuilt by A. Orlandos (around 1958–1961):
-- a round base about 3.20 m in diameter, with a triglyph frieze;
-- above it, blocks carved with Spartan shields in relief, each about 1 m across;
-- the bronze trophy on top restored from coin images.
-
-— LMU Munich, "Antikes Boiotien" excursion booklet (2001) — **low** (a student handbook; no excavator's report opened). Pleiades 680601466 "Leuctra tropaion" (38.26, 23.17) — high (location). **Dimensions are UNVERIFIED against Orlandos; do not print figures until the verifier finds an excavator or handbook source.** It is a Greek state site: **permissions flag**.
+2.33 **The trophy.** The Thebans' victory monument stands at the site, rebuilt by A. Orlandos (c. 1958–61) from original blocks. It has a round base with a triglyph frieze, blocks carved with Spartan shields, and a restored trophy on top. — LMU Munich "Antikes Boiotien" excursion booklet (2001) — **low**. Pleiades 680601466 "Leuctra tropaion" (38.26, 23.17) — high (location). The booklet's dimensions (base about 3.20 m across; shields about 1 m) are **UNVERIFIED against Orlandos: do not print them.** **Permissions flag** (Greek state site).
 
 ### 2I. Into the Peloponnese: Messenia freed
 
@@ -375,7 +358,7 @@ Pleiades Messene 570479 (37.18, 21.92), Ithome 570318.
 
 — high. **Ch16 owns the helot system; this Mythbuster is about 369 only and is distinct from Ch16's.**
 
-2.40 **Was "oblique order" an invention?** The tradition (Plutarch, Diodorus) credits Epaminondas with a slanting advance led by a deep wing. Some modern scholars (e.g. V. D. Hanson, "Epameinondas, the Battle of Leuktra (371 B.C.), and the 'Revolution' in Greek Battle Tactics", *Classical Antiquity* 7, 1988, 190–207) argue that deep Theban columns were traditional (Delium 424 had 25 deep) and the "revolution" is overstated. — Hanson cited via Romm's bibliography; **Hanson not opened: UNVERIFIED.** Delium's 25 deep is Thuc. 4.93.4 (not re-opened here; check against Ch33). **Print as "a famous tactic; how new it was is debated".**
+2.40 **Was "oblique order" new?** The tradition (Plutarch, Diodorus) credits Epaminondas with a slanting advance led by a deep wing. V. D. Hanson (*Classical Antiquity* 7, 1988, 190–207) argues that deep Theban columns were traditional (Delium 424: 25 deep, Thuc. 4.93) and the "revolution" is overstated. — Hanson known only from Romm's bibliography; **not opened (UNVERIFIED)**. Print "a famous tactic; how new it was is debated".
 
 ### 2J. Mantinea (362) and the end of the Hellenica
 
@@ -626,13 +609,10 @@ The full wording is given in the claims cited; copy it from there.
 
 ## CONNECTIONS
 
-**Printed facts this chapter must agree with:**
-- p3-c16-s1: about 8,000 (480), fewer than 1,000 after Leuctra, 700/400.
-- p3-c16-s2: Xenophon "an Athenian admirer living under Spartan protection"; Agesilaus lame.
-- p3-c16-s3: Classical Sparta 480–371; Cynisca as Agesilaus's sister (a possible one-line callback).
-- p5-c30-s1: *Oeconomicus*, which shows Xenophon the country gentleman, written on his estate. Scillus explains where (Anab. 5.3.7–13); make the link but do not repeat the bride quotation.
-- p5-c25-s1: Long Walls of c. 458–457. Ch35 covers the 393 rebuild only.
-- p2-c12-s2: the seer story from the *Anabasis*. Do not reuse it.
+**Printed facts** are listed in the header. In addition:
+- Link Scillus to the *Oeconomicus* (p5-c30-s1) as the country estate, without repeating the bride quotation.
+- Do not reuse the *Anabasis* seer story (p2-c12-s2).
+- Cynisca (p3-c16-s3) gives a possible one-line callback.
 
 **Ownership of overlaps:**
 - **Ch16 owns** the helot system, the krypteia, mess dues, the 8,000-to-under-1,000 chart and Agesilaus's lameness. **Ch35 owns** the Leuctra narrative, Messene's refoundation, Cinadon, and the land-concentration explanation.
@@ -656,7 +636,7 @@ The full wording is given in the claims cited; copy it from there.
 
 ## SENSITIVE TOPICS
 
-- **The Sacred Band as couples.** Plutarch says "some say that this band was composed of lovers and beloved". Suggested wording for 15-year-olds: "Plutarch says the Band was made up of pairs of lovers, each fighting beside the man he loved, so that no one would shame himself in front of his partner." One or two plain sentences, without speculation. Ch16 already prints Spartan pederasty.
+- **The Sacred Band as couples.** Plutarch says "some say that this band was composed of lovers and beloved". Suggested wording for 15-year-olds: "Plutarch says some people described the Band as made up of pairs of lovers, each fighting beside the man he loved." One or two plain sentences, without speculation. Ch16 already prints Spartan pederasty.
 - **Slaves and camp followers.** Slaves died in the snow alongside the soldiers (4.5.4). Mention them; the army included many non-soldiers.
 - **Violence:**
   - Menon's year of torture (2.6.29): optional, one clause.
