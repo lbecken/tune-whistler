@@ -16,7 +16,7 @@
 
     /* jury-size chart */
     .p5c26s2 .p5c26s2-chart svg { width: 100%; height: auto; display: block; }
-    .p5c26s2 .p5c26s2-chart .p5c26s2-num { font: 700 4.6px var(--f-display); fill: var(--ink); }
+    .p5c26s2 .p5c26s2-chart .p5c26s2-num { font: 700 3.9px var(--f-display); fill: var(--ink); }
     .p5c26s2 .p5c26s2-chart .p5c26s2-t { font: 400 2.75px var(--f-sans); fill: var(--ink-soft); }
     .p5c26s2 .p5c26s2-chart .p5c26s2-bar { fill: var(--accent); }
     .p5c26s2 .p5c26s2-chart .p5c26s2-bar.p5c26s2-pale { fill: #8FB0C6; }
@@ -25,7 +25,7 @@
 
     /* juror's kit */
     .p5c26s2 .p5c26s2-kit { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; min-height: 0; }
-    .p5c26s2 .p5c26s2-kit .card > img { --img-h: 46%; }
+    .p5c26s2 .p5c26s2-kit .card > img { flex-basis: 56%; height: 56%; }
     .p5c26s2 .p5c26s2-kit .card-body p { margin: 0 0 1.4mm; }
     .p5c26s2 .p5c26s2-kit .p5c26s2-q { font: italic 400 9pt/11.6pt var(--f-serif); color: var(--ink); }
     .p5c26s2 .p5c26s2-kit .p5c26s2-obj { margin-top: auto; padding-top: 1.4mm; border-top: .25mm solid var(--rule); font-size: 7.2pt; line-height: 9.4pt; color: var(--ink-soft); }
@@ -39,52 +39,56 @@
     .p5c26s2 ol.steps { font-size: 8.2pt; line-height: 11pt; gap: 2.2mm; }
     .p5c26s2 .p5c26s2-after { font: 400 8.2pt/11pt var(--f-sans); margin: 0; color: var(--ink); }
 
-    .p5c26s2 .p5c26s2-story { background: var(--paper-deep); padding: 3mm 3.4mm; display: grid; grid-template-columns: 34mm 1fr; column-gap: 3.4mm; min-height: 0; }
+    .p5c26s2 .p5c26s2-story { background: var(--paper-deep); padding: 3mm 3.4mm; display: grid; grid-template-columns: 30mm 1fr; column-gap: 3.4mm; min-height: 0; }
     .p5c26s2 .p5c26s2-story figure { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; }
     .p5c26s2 .p5c26s2-story figure img { width: 100%; height: 30mm; object-fit: cover; object-position: 50% 45%; }
     .p5c26s2 .p5c26s2-story figcaption { font: 400 7.2pt/9.4pt var(--f-sans); color: var(--ink-soft); }
     .p5c26s2 .p5c26s2-story figcaption b { color: var(--ink); }
-    .p5c26s2 .p5c26s2-story h3 { font: 600 14pt/1.05 var(--f-display); margin: 1.4mm 0 1.4mm; color: var(--ink); }
+    .p5c26s2 .p5c26s2-story h3 { font: 600 13pt/1.05 var(--f-display); margin: 1.2mm 0 1.2mm; color: var(--ink); }
     .p5c26s2 .p5c26s2-story p { font: 400 8pt/10.8pt var(--f-sans); margin: 0 0 1.2mm; color: var(--ink); }
-    .p5c26s2 .p5c26s2-story .p5c26s2-q { font: italic 400 9.6pt/12.2pt var(--f-serif); }
+    .p5c26s2 .p5c26s2-story .p5c26s2-q { font: italic 400 9pt/11.4pt var(--f-serif); }
+    .p5c26s2 .box.myth .claim { font-size: 13pt; line-height: 16pt; }
+    .p5c26s2 .box.myth .truth { font-size: 9pt; line-height: 12.4pt; }
   </style>
 
   <!-- ===================== LEFT PAGE: THE COURTS ===================== -->
-  <header class="chapter-head" style="grid-column: c1 / c12e; grid-row: r1 / r2e">
+  <div class="stack" style="grid-column: c1 / c12e; grid-row: r1 / r3e">
+  <header class="chapter-head">
     <div class="kicker">Chapter 26 · Democracy</div>
     <h1>Judged by the Crowd</h1>
   </header>
 
-  <p class="standfirst" style="grid-column: c1 / c10e; grid-row: r3 / r3e; align-self: start">Athens had no professional judges. <b>Hundreds of ordinary citizens</b> decided each case. For most of the 400s BCE they could also vote to send one powerful man away for ten years.</p>
+  <p class="standfirst" style="max-width: 150mm">Athens had no professional judges. <b>Hundreds of ordinary citizens</b> decided each case. For most of the 400s BCE they could also vote a powerful man out of the city for ten years.</p>
+  </div>
 
-  <div class="p5c26s2-sec p5c26s2-body" style="grid-column: c1 / c8e; grid-row: r4 / r6e">
+  <div class="p5c26s2-sec p5c26s2-body" style="grid-column: c1 / c7e; grid-row: r4 / r5e">
     <div class="p5c26s2-lbl">The people’s courts</div>
     <div class="p5c26s2-cols">
-      <p>By the 300s BCE, 6,000 jurors were enrolled each year: any citizen over 30 who owed the state nothing. Picked by lot on the day, with the machine on the previous pages, they filled courts of 201 to 1,501 men.</p>
-      <p>No professional judge directed the jurors, and no paid lawyer spoke. People pleaded for themselves, though some bought speeches from speechwriters. Jurors voted without discussing the case. Jury pay began in the 450s BCE. The most famous trial, Socrates’, is in <span class="xref" data-chapter="34">Chapter 34</span>.</p>
+      <p>By the 300s BCE, 6,000 jurors were enrolled each year: any citizen over 30 who owed the state nothing. Allotted on the day by the machine on the previous pages, they filled courts of 201 to 1,501 men.</p>
+      <p>No professional judge directed the jurors, and no paid lawyer spoke. People pleaded for themselves, though some bought speeches from speechwriters. Jurors voted without discussing the case. Jury pay began in the 450s BCE. For Socrates’ trial, see <span class="xref" data-chapter="34">Chapter 34</span>.</p>
     </div>
   </div>
 
-  <div class="p5c26s2-sec p5c26s2-chart" style="grid-column: c9 / c12e; grid-row: r4 / r6e">
+  <div class="p5c26s2-sec p5c26s2-chart" style="grid-column: c8 / c12e; grid-row: r4 / r5e">
     <div class="p5c26s2-lbl">Jury sizes <span>· by the 300s BCE</span></div>
-    <svg viewBox="0 0 60 50" role="img" aria-label="Bar chart of jury sizes: 201 and 401 jurors for private cases, usually 501 for public cases, up to 1,501 for the biggest trials">
-      <line class="p5c26s2-axis" x1="0.2" y1="0" x2="0.2" y2="50"/>
-      <text class="p5c26s2-num" x="1.4" y="5">201</text>
-      <text class="p5c26s2-t" x="11.6" y="5">private case, up to 1,000 drachmas</text>
-      <rect class="p5c26s2-bar p5c26s2-pale" x="0.2" y="6.6" width="7.8" height="3.4" rx=".6"/>
-      <text class="p5c26s2-num" x="1.4" y="17">401</text>
-      <text class="p5c26s2-t" x="11.6" y="17">private case, over 1,000 drachmas</text>
-      <rect class="p5c26s2-bar p5c26s2-pale" x="0.2" y="18.6" width="15.6" height="3.4" rx=".6"/>
-      <text class="p5c26s2-num" x="1.4" y="29">501</text>
-      <text class="p5c26s2-t" x="11.6" y="29">most public cases</text>
-      <rect class="p5c26s2-bar" x="0.2" y="30.6" width="19.5" height="3.4" rx=".6"/>
-      <text class="p5c26s2-num" x="1.4" y="41">1,501</text>
-      <text class="p5c26s2-t" x="15" y="41">the biggest trials</text>
-      <rect class="p5c26s2-bar" x="0.2" y="42.6" width="58.4" height="3.4" rx=".6"/>
+    <svg viewBox="0 0 76 31" role="img" aria-label="Bar chart of jury sizes: 201 and 401 jurors for private cases, usually 501 for public cases, up to 1,501 for the biggest trials">
+      <line class="p5c26s2-axis" x1="0.2" y1="0" x2="0.2" y2="31"/>
+      <text class="p5c26s2-num" x="1.4" y="4.4">201</text>
+      <text class="p5c26s2-t" x="10.4" y="4.4">private case, up to 1,000 drachmas</text>
+      <rect class="p5c26s2-bar p5c26s2-pale" x="0.2" y="5.6" width="10" height="2.4" rx=".5"/>
+      <text class="p5c26s2-num" x="1.4" y="12">401</text>
+      <text class="p5c26s2-t" x="10.4" y="12">private case, over 1,000 drachmas</text>
+      <rect class="p5c26s2-bar p5c26s2-pale" x="0.2" y="13.2" width="19.9" height="2.4" rx=".5"/>
+      <text class="p5c26s2-num" x="1.4" y="19.6">501</text>
+      <text class="p5c26s2-t" x="10.4" y="19.6">most public cases</text>
+      <rect class="p5c26s2-bar" x="0.2" y="20.8" width="24.9" height="2.4" rx=".5"/>
+      <text class="p5c26s2-num" x="1.4" y="27.2">1,501</text>
+      <text class="p5c26s2-t" x="13.4" y="27.2">the biggest trials</text>
+      <rect class="p5c26s2-bar" x="0.2" y="28.4" width="74.6" height="2.4" rx=".5"/>
     </svg>
   </div>
 
-  <div class="p5c26s2-sec" style="grid-column: c1 / c12e; grid-row: r7 / r12e; gap: 2.6mm">
+  <div class="p5c26s2-sec" style="grid-column: c1 / c12e; grid-row: r6 / r12e; gap: 2.6mm">
     <div class="p5c26s2-lbl">A juror’s kit <span>· details mostly from Aristotle, about 330 BCE</span></div>
     <div class="p5c26s2-kit" style="flex: 1 1 auto">
       <article class="card">
@@ -107,7 +111,7 @@
         <img data-img="c26s2-klepsydra" style="--pos: 50% 62%" alt="A white clay pot with two handles, painted with Greek letters and two Xs, and a small spout at the base">
         <div class="card-body">
           <h4>The water clock</h4>
-          <p>Speeches were timed by water running out of a pot. The original, marked for the tribe Antiochis, held “two choes” (about six quarts): about six minutes.</p>
+          <p>Water running out of a pot timed each speech. The original, marked for the tribe Antiochis, held “two choes” (about six quarts): about six minutes.</p>
           <p class="p5c26s2-obj"><b>Modern reconstruction</b> of an original of about 400 BCE. Agora Museum, Athens.</p>
         </div>
       </article>
@@ -125,12 +129,12 @@
     <h3>190 votes, 14 hands</h3>
     <div class="facts">
       <div class="fact"><div class="big">190</div><div class="lbl">ostraka naming <b>Themistocles</b></div></div>
-      <div class="fact"><div class="big">14</div><div class="lbl">different <b>handwritings</b></div></div>
+      <div class="fact"><div class="big">14</div><div class="lbl"><b>handwritings</b></div></div>
       <div class="fact"><div class="big">51</div><div class="lbl">written by <b>one man</b></div></div>
     </div>
     <div class="p5c26s2-body">
       <p>Their excavator (Broneer, 1938) thought Themistocles’ opponents prepared them for the vote of 482 BCE, to hand to voters who could not write, and never used them. Others see organized campaigning.</p>
-      <p>Thousands more survive: 1,145 catalogued from the Agora, and roughly 8,500 from one Kerameikos deposit, probably of 471 BCE.</p>
+      <p>Thousands survive: 1,145 catalogued from the Agora, and roughly 8,500 from one Kerameikos deposit, probably of 471 BCE.</p>
     </div>
   </div>
 
@@ -138,7 +142,7 @@
     <div class="p5c26s2-lbl">How an ostracism worked</div>
     <ol class="steps">
       <li><b>The question</b><span>Each year the Assembly voted on whether to hold one.</span></li>
-      <li><b>The sherds</b><span>Voters scratched a name on a potsherd, an <i>ostrakon</i>, and brought it to a fenced-off space in the Agora, Plutarch says.</span></li>
+      <li><b>The sherds</b><span>Voters scratched a name on a potsherd, an <i>ostrakon</i>, and brought it to a fenced-off space in the Agora.</span></li>
       <li><b>The count</b><span>Plutarch says at least 6,000 ostraka had to be cast; another ancient writer seems to say one man needed 6,000 votes. Historians still disagree.</span></li>
       <li><b>Ten years away</b><span>The top name left for ten years, keeping his property and its income.</span></li>
     </ol>

@@ -31,7 +31,7 @@ lab({ text: 'Athens', kind: 'capital', lon: 23.72, lat: 37.97, color: B, symbolC
 const DOT = [];
 const dot = (o, role) => { const l = lab({ kind: 'city', color: role === 'red' ? R : role === 'grey' ? G : role === 'persia' ? P : B, ...o }); DOT.push(role); return l; };
 dot({ text: 'Aegina', lon: 23.42, lat: 37.75 }, 'member');
-dot({ text: 'Naxos', lon: 25.48, lat: 37.06, sub: 'revolt about 470–466', subSize: S }, 'member');
+dot({ text: 'Naxos', lon: 25.48, lat: 37.06, sub: 'revolt about 470;\ndate uncertain', subSize: S }, 'member');
 dot({ text: 'Andros', lon: 24.83, lat: 37.82 }, 'member');
 dot({ text: 'Chalcis', lon: 23.62, lat: 38.46, sub: 'Euboea revolts 446', subSize: S }, 'member');
 dot({ text: 'Carystus', lon: 24.43, lat: 38.03 }, 'member');

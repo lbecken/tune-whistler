@@ -1,7 +1,12 @@
+#!/bin/bash
+# Rebuild the Chapter 25 spread 1 map: spec -> map.mjs -> hand-finishing -> spread build and lint.
+# Run from anywhere: bash maps/scripts/athenian-empire/go.sh
 set -e
-cd /home/user/tune-whistler/greek-book
-node /tmp/claude-0/s/569447175945/scratchpad/w25s1/genspec.mjs maps/athenian-empire.json /tmp/claude-0/s/569447175945/scratchpad/w25s1/roles.json
-node tools/map.mjs maps/athenian-empire.json 2>&1 | grep -v "^map" || true
-node /tmp/claude-0/s/569447175945/scratchpad/w25s1/finish.mjs assets/maps/athenian-empire.svg /tmp/claude-0/s/569447175945/scratchpad/w25s1/roles.json assets/maps/p5-c25-s1-athenian-empire.svg
-node tools/build.mjs --only p5-c25-s1 --no-pdf --png | tail -1 && node tools/lint.mjs --only p5-c25-s1 ; python3 tools/scopecheck.py | tail -1
-sed 's#<head>#<head><base href="file:///home/user/tune-whistler/greek-book/dist/">#' dist/book.html > /tmp/claude-0/s/569447175945/scratchpad/w25s1/book.html
+D="$(cd "$(dirname "$0")" && pwd)"
+cd "$D/../../.."
+node "$D/genspec.mjs" maps/athenian-empire.json "$D/roles.json"
+node tools/map.mjs maps/athenian-empire.json
+node "$D/finish.mjs" assets/maps/athenian-empire.svg "$D/roles.json" assets/maps/p5-c25-s1-athenian-empire.svg
+node tools/build.mjs --only p5-c25-s1 --no-pdf --png | tail -1
+node tools/lint.mjs --only p5-c25-s1 || true
+python3 tools/scopecheck.py | tail -1

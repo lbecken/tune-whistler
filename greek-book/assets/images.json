@@ -5585,6 +5585,93 @@
     "note": "",
     "ref": "https://1.api.artsmia.org/full/3520.jpg"
   },
+  "c32s1-hippocrates-ostia": {
+    "file": "assets/img/c32s1-hippocrates-ostia.jpg",
+    "title": "Roman portrait bust traditionally identified as Hippocrates, 2nd c. CE, Museo Ostiense",
+    "author": "Sailko",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Busto_di_ippocrate,_II_secolo,_dalla_tomba_di_iulia_procula_nella_necropoli_di_portoi_all%27isola_sacra.JPG",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Busto_di_ippocrate%2C_II_secolo%2C_dalla_tomba_di_iulia_procula_nella_necropoli_di_portoi_all%27isola_sacra.JPG/1920px-Busto_di_ippocrate%2C_II_secolo%2C_dalla_tomba_di_iulia_procula_nella_necropoli_di_portoi_all%27isola_sacra.JPG",
+    "width": 1753,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Busto di ippocrate, II secolo, dalla tomba di iulia procula nella necropoli di portoi all'isola sacra.JPG",
+    "credit": "Own work",
+    "sourceSize": [
+      2816,
+      4176
+    ]
+  },
+  "c32s1-incubation-relief": {
+    "file": "assets/img/c32s1-incubation-relief.jpg",
+    "title": "Votive relief: Asclepius tends a sleeping patient, marble, Archaeological Museum of Piraeus 405",
+    "author": "Furius",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Votive_relief_depicting_incubation_(Piraeus_Museum_405_%3D_IG_II3_4_885).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Votive_relief_depicting_incubation_%28Piraeus_Museum_405_%3D_IG_II3_4_885%29.jpg/3840px-Votive_relief_depicting_incubation_%28Piraeus_Museum_405_%3D_IG_II3_4_885%29.jpg",
+    "width": 2600,
+    "height": 1453,
+    "note": "",
+    "ref": "File:Votive relief depicting incubation (Piraeus Museum 405 = IG II3 4 885).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      3849,
+      2151
+    ]
+  },
+  "c32s1-votive-eyes": {
+    "file": "assets/img/c32s1-votive-eyes.jpg",
+    "title": "Limestone plaque with two eyes, Cypriot, 480–310 BCE, Met 74.51.5167",
+    "author": "Cypriot, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/244047",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP204731.jpg",
+    "width": 2000,
+    "height": 1624,
+    "note": "",
+    "ref": "244047",
+    "credit": "The Metropolitan Museum of Art, The Cesnola Collection, Purchased by subscription, 1874–76 (74.51.5167)"
+  },
+  "c32s1-votive-leg": {
+    "file": "assets/img/c32s1-votive-leg.jpg",
+    "title": "Votive lower left leg, limestone, Cypriot, 4th or 3rd c. BCE, Met 74.51.5179",
+    "author": "Cypriot, Classical ?",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/244059",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP263946.jpg",
+    "width": 2000,
+    "height": 1647,
+    "note": "",
+    "ref": "244059",
+    "credit": "The Metropolitan Museum of Art, The Cesnola Collection, Purchased by subscription, 1874–76 (74.51.5179)"
+  },
+  "c32s2-democritus-terbrugghen": {
+    "file": "assets/img/c32s2-democritus-terbrugghen.jpg",
+    "title": "Hendrick ter Brugghen, Democritus, 1628, Rijksmuseum (an imagined portrait)",
+    "author": "Hendrick ter Brugghen",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Democritus_Rijksmuseum_SK-A-2783.jpeg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Democritus_Rijksmuseum_SK-A-2783.jpeg/3840px-Democritus_Rijksmuseum_SK-A-2783.jpeg",
+    "width": 2127,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Democritus Rijksmuseum SK-A-2783.jpeg",
+    "credit": "http://www.rijksmuseum.nl/collectie/SK-A-2783",
+    "sourceSize": [
+      4300,
+      5256
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
