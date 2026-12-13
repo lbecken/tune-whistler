@@ -1,0 +1,1 @@
+cd /tmp/claude-0/s/569447175945/scratchpad/w27s1 && python3 -I tools/gen.py tpl.html /home/user/tune-whistler/greek-book/spreads/p5-c27-s1-building-programme.html && cd /home/user/tune-whistler/greek-book && node tools/build.mjs --only p5-c27-s1 --no-pdf --png 2>&1 | tail -1 && node tools/lint.mjs --only p5-c27-s1 ; python3 tools/scopecheck.py | tail -1
