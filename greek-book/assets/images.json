@@ -5192,6 +5192,160 @@
       2560
     ]
   },
+  "c26s1-kleroterion": {
+    "file": "assets/img/c26s1-kleroterion.jpg",
+    "title": "Kleroterion (allotment machine), Agora Museum, Athens",
+    "author": "Zde",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kleroterion,_AGMA,_225287.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Kleroterion%2C_AGMA%2C_225287.jpg/3840px-Kleroterion%2C_AGMA%2C_225287.jpg",
+    "width": 2600,
+    "height": 1730,
+    "note": "",
+    "ref": "File:Kleroterion, AGMA, 225287.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.07,
+      0.03,
+      0.8,
+      0.8
+    ],
+    "sourceSize": [
+      5419,
+      3606
+    ]
+  },
+  "c26s1-pnyx": {
+    "file": "assets/img/c26s1-pnyx.jpg",
+    "title": "The Pnyx, with the speakers' platform and the Acropolis behind",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Acropolis_and_the_Orator%27s_Bema_on_the_Pnyx_on_December_16,_2019.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_Acropolis_and_the_Orator%27s_Bema_on_the_Pnyx_on_December_16%2C_2019.jpg/3840px-The_Acropolis_and_the_Orator%27s_Bema_on_the_Pnyx_on_December_16%2C_2019.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:The Acropolis and the Orator's Bema on the Pnyx on December 16, 2019.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      6000,
+      4000
+    ]
+  },
+  "c26s2-aristides": {
+    "file": "assets/img/c26s2-aristides.jpg",
+    "title": "Ostrakon naming Aristides son of Lysimachus, Ancient Agora Museum, Athens",
+    "author": "Nikos Kitsakis",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aristides_Ostrakon_at_the_Stoa_of_Attalos_Museum.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Aristides_Ostrakon_at_the_Stoa_of_Attalos_Museum.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Aristides Ostrakon at the Stoa of Attalos Museum.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2881,
+      2161
+    ]
+  },
+  "c26s2-ballots": {
+    "file": "assets/img/c26s2-ballots.jpg",
+    "title": "Bronze jurors' ballots, 4th century BCE, Ancient Agora Museum, Athens",
+    "author": "Dorieo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Athenian_oficial_secret_ballots_-_AGMA.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Athenian_oficial_secret_ballots_-_AGMA.jpg/3840px-Athenian_oficial_secret_ballots_-_AGMA.jpg",
+    "width": 2600,
+    "height": 1112,
+    "note": "",
+    "ref": "File:Athenian oficial secret ballots - AGMA.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4650,
+      1989
+    ]
+  },
+  "c26s2-klepsydra": {
+    "file": "assets/img/c26s2-klepsydra.jpg",
+    "title": "Water clock (klepsydra), modern reconstruction of a clay original of about 400 BCE, Ancient Agora Museum, Athens",
+    "author": "Dorieo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AGMA_Klepsydra_-_Water_Clock_2.JPG",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/AGMA_Klepsydra_-_Water_Clock_2.JPG/3840px-AGMA_Klepsydra_-_Water_Clock_2.JPG",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:AGMA Klepsydra - Water Clock 2.JPG",
+    "credit": "Own work",
+    "sourceSize": [
+      4000,
+      3000
+    ]
+  },
+  "c26s2-pinakion-met": {
+    "file": "assets/img/c26s2-pinakion-met.jpg",
+    "title": "Bronze juror's identification ticket, Attic, 4th century BCE, Metropolitan Museum of Art 07.286.95",
+    "author": "Greek, Attic, Late Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247975",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP20406.jpg",
+    "width": 1968,
+    "height": 1736,
+    "note": "",
+    "ref": "247975",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.95)"
+  },
+  "c26s2-well-ostraka": {
+    "file": "assets/img/c26s2-well-ostraka.jpg",
+    "title": "Ostraka naming Themistocles, from a well on the north slope of the Acropolis, Ancient Agora Museum, Athens",
+    "author": "Dorieo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ostraka_in_the_Ancient_Agora_Museum_05.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ostraka_in_the_Ancient_Agora_Museum_05.jpg/3840px-Ostraka_in_the_Ancient_Agora_Museum_05.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Ostraka in the Ancient Agora Museum 05.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4000,
+      3000
+    ]
+  },
+  "c26s3-tyranny-law-relief": {
+    "file": "assets/img/c26s3-tyranny-law-relief.jpg",
+    "title": "Law against tyranny, 337/336 BCE: relief of Democracy crowning the People (Demos), Agora Museum, Athens (Agora I 6524)",
+    "author": "Furius",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:IG_II3_1_320_(1).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/IG_II3_1_320_%281%29.jpg/1280px-IG_II3_1_320_%281%29.jpg",
+    "width": 1016,
+    "height": 2600,
+    "note": "",
+    "ref": "File:IG II3 1 320 (1).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2345,
+      6000
+    ]
+  },
   "c30s1-loom": {
     "file": "assets/img/c30s1-loom.jpg",
     "title": "Women weaving at an upright loom, lekythos attributed to the Amasis Painter, c. 550–530 BCE (Met 31.11.10)",
@@ -5248,6 +5402,188 @@
     "ref": "253505",
     "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1936 (36.11.1)",
     "assessment": "highlight"
+  },
+  "c30s2-washery": {
+    "file": "assets/img/c30s2-washery.jpg",
+    "title": "Restored ore washery beside the ancient theatre of Thorikos, Laurion district",
+    "author": "Dr Peter Tzeferis",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ancient_Theatre_of_Thorikos_and_Level_washery.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Ancient_Theatre_of_Thorikos_and_Level_washery.jpg/3840px-Ancient_Theatre_of_Thorikos_and_Level_washery.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "File:Ancient Theatre of Thorikos and Level washery.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4896,
+      3672
+    ]
+  },
+  "c31s1-kalpis": {
+    "file": "assets/img/c31s1-kalpis.jpg",
+    "title": "Red-figure hydria (kalpis) attributed to the Berlin Painter, Athens, c. 500 BCE (Met 10.210.19)",
+    "author": "Attributed to the Berlin Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248307",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP358961.jpg",
+    "width": 2600,
+    "height": 2457,
+    "note": "",
+    "ref": "248307",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1910 (10.210.19)"
+  },
+  "c31s1-kalpis-scene": {
+    "file": "assets/img/c31s1-kalpis-scene.jpg",
+    "title": "Greek warrior and Amazon archer, shoulder of a red-figure hydria (kalpis) attributed to the Berlin Painter, c. 500 BCE (Met 10.210.19), detail",
+    "author": "Attributed to the Berlin Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248307",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP358961.jpg",
+    "width": 2421,
+    "height": 1070,
+    "note": "",
+    "ref": "248307",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1910 (10.210.19)",
+    "crop": [
+      0.19,
+      0.205,
+      0.62,
+      0.29
+    ]
+  },
+  "c31s1-onesimos-cup": {
+    "file": "assets/img/c31s1-onesimos-cup.jpg",
+    "title": "Herakles, interior of a red-figure kylix signed by Euphronios as potter, attributed to Onesimos, c. 490 BCE (Met 12.231.2)",
+    "author": "The Metropolitan Museum of Art",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/248698",
+    "origin": "url",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-18104-002.jpg",
+    "width": 2600,
+    "height": 1950,
+    "note": "",
+    "ref": "https://images.metmuseum.org/CRDImages/gr/original/DP-18104-002.jpg"
+  },
+  "c31s2-artemision-god": {
+    "file": "assets/img/c31s2-artemision-god.jpg",
+    "title": "The god from Artemision (Zeus or Poseidon), bronze, c. 460 BCE, National Archaeological Museum, Athens, X 15161",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Bronze_Zeus_or_Poseidon_NAMA_X_15161_Athens_Greece.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Bronze_Zeus_or_Poseidon_NAMA_X_15161_Athens_Greece.jpg",
+    "width": 2600,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Bronze Zeus or Poseidon NAMA X 15161 Athens Greece.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      3150,
+      3150
+    ]
+  },
+  "c31s2-charioteer": {
+    "file": "assets/img/c31s2-charioteer.jpg",
+    "title": "The Charioteer of Delphi, bronze, c. 478–474 BCE, Delphi Archaeological Museum",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Aurige._Mus%C3%A9e_Delphes._Gr%C3%A8ce.png",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Aurige._Mus%C3%A9e_Delphes._Gr%C3%A8ce.png/1920px-Aurige._Mus%C3%A9e_Delphes._Gr%C3%A8ce.png",
+    "width": 1800,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Aurige. Musée Delphes. Grèce.png",
+    "credit": "Own work",
+    "assessment": "FP QI",
+    "sourceSize": [
+      4500,
+      6500
+    ]
+  },
+  "c31s2-riace-warrior": {
+    "file": "assets/img/c31s2-riace-warrior.jpg",
+    "title": "One of the two Riace warriors, bronze, c. 460–430 BCE, Museo Archeologico Nazionale, Reggio Calabria",
+    "author": "Benjamin Smith",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg/1920px-Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg",
+    "width": 1607,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Reggio Calabria - Museo archeologico nazionale - Bronzi di Riace - 02.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      4168,
+      6743
+    ]
+  },
+  "c31s3-athlete-strut": {
+    "file": "assets/img/c31s3-athlete-strut.jpg",
+    "title": "Statue of an Athlete, Roman, 1–100 CE, marble, Cleveland Museum of Art 1924.1046",
+    "author": "Cleveland Museum of Art",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1924.1046",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1924.1046/1924.1046_print.jpg",
+    "width": 1378,
+    "height": 2600,
+    "note": "",
+    "ref": "105967",
+    "credit": "Cleveland Museum of Art, Gift of the John Huntington Art and Polytechnic Trust (1924.1046)",
+    "sourceSize": [
+      1802,
+      3400
+    ]
+  },
+  "c31s3-discobolus": {
+    "file": "assets/img/c31s3-discobolus.jpg",
+    "title": "Roman marble copy of Myron's Discobolus (the Lancellotti Discobolus), Palazzo Massimo, Rome",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG/1920px-Discobolus_in_National_Roman_Museum_Palazzo_Massimo_alle_Terme.JPG",
+    "width": 1555,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Discobolus in National Roman Museum Palazzo Massimo alle Terme.JPG",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      3235,
+      5409
+    ]
+  },
+  "c31s3-doryphoros-mia": {
+    "file": "assets/img/c31s3-doryphoros-mia.jpg",
+    "title": "The Doryphoros (after Polykleitos), Roman copy in Pentelic marble, 27 BCE–68 CE, Minneapolis Institute of Art 86.6",
+    "author": "Minneapolis Institute of Art",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://collections.artsmia.org/art/3520",
+    "origin": "url",
+    "originalUrl": "https://1.api.artsmia.org/full/3520.jpg",
+    "width": 1952,
+    "height": 2600,
+    "note": "",
+    "ref": "https://1.api.artsmia.org/full/3520.jpg"
   },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
