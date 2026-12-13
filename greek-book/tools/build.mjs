@@ -461,6 +461,7 @@ async function downsampleForPrint(page, htmlPath, profileName) {
   for (const it of svgImgs) {
     const buf = Buffer.from(it.href.slice(it.href.indexOf(',') + 1), 'base64');
     let meta; try { meta = await sharp(buf).metadata(); } catch { continue; }
+    if (!(it.w > 0 && it.h > 0)) continue; // not rendered directly (in <defs>/<pattern>, used via <use>): leave as is
     const s = Math.max(it.w / meta.width, it.h / meta.height);
     const want = Math.ceil(meta.width * s * P.ppi / 96);
     const resize = want < meta.width * 0.85;
