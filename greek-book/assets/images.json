@@ -7016,6 +7016,42 @@
       3168
     ]
   },
+  "c37s2-cartouche-block": {
+    "file": "assets/img/c37s2-cartouche-block.jpg",
+    "title": "Block with cartouche of Alexander the Great or his son Alexander IV of Macedon, 332–305 BCE",
+    "author": "Ptolemaic Period",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/551617",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/eg/original/DP236822.jpg",
+    "width": 1951,
+    "height": 2600,
+    "note": "",
+    "ref": "551617",
+    "credit": "The Metropolitan Museum of Art, Purchase, Fletcher Fund and The Guide Foundation Inc. Gift, 1966 (66.99.133)"
+  },
+  "c37s2-lysimachus-coin": {
+    "file": "assets/img/c37s2-lysimachus-coin.jpg",
+    "title": "Silver tetradrachm of Lysimachos, 297–281 BCE",
+    "author": "Greek, Macedonian, Hellenistic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247148",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-19392-001.jpg",
+    "width": 1800,
+    "height": 1800,
+    "note": "",
+    "ref": "247148",
+    "credit": "The Metropolitan Museum of Art, Gift of J. Pierpont Morgan, 1905 (05.44.430)",
+    "crop": [
+      0.27,
+      0.205,
+      0.45,
+      0.6
+    ]
+  },
   "c38s1-arsinoe-coin": {
     "file": "assets/img/c38s1-arsinoe-coin.jpg",
     "title": "Octodrachm: Head of Arsinoe II, r. (obverse), 205–145 BCE",
@@ -7037,23 +7073,22 @@
   },
   "c38s1-demetrius-coin": {
     "file": "assets/img/c38s1-demetrius-coin.jpg",
-    "title": "Silver tetradrachm of Demetrios Poliorketes, ca. 289–288 BCE",
-    "author": "Hellenistic",
-    "license": "Public domain (CC0)",
+    "title": "Tetradrachm (Coin) Portraying Demetrios I of Macedonia, 289–288 BCE (AIC 1922.4909)",
+    "author": "Art Institute of Chicago",
+    "license": "CC0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://www.metmuseum.org/art/collection/search/255258",
-    "origin": "met",
-    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-19391-001.jpg",
-    "width": 1815,
-    "height": 1815,
+    "source": "https://www.artic.edu/artworks/5726",
+    "origin": "url",
+    "originalUrl": "https://www.artic.edu/iiif/2/26cbc76d-b2e1-ae16-4c86-e6525242e30e/full/3000,/0/default.jpg",
+    "width": 1156,
+    "height": 1156,
     "note": "",
-    "ref": "255258",
-    "credit": "The Metropolitan Museum of Art, Gift of C. Ruxton Love Jr., 1967 (67.265.30)",
+    "ref": "https://www.artic.edu/iiif/2/26cbc76d-b2e1-ae16-4c86-e6525242e30e/full/3000,/0/default.jpg",
     "crop": [
-      0.2546,
-      0.1913,
-      0.4538,
-      0.6051
+      0.0593,
+      0.1124,
+      0.3853,
+      0.7062
     ]
   },
   "c38s1-lysimachus-coin": {
@@ -7094,22 +7129,6 @@
       2955,
       3047
     ]
-  },
-  "c38s1-ptolemy-face": {
-    "file": "assets/img/c38s1-ptolemy-face.jpg",
-    "title": "Face attributed to Ptolemy II Philadelphos or a contemporary, 284–246 BCE",
-    "author": "Ptolemaic Period",
-    "license": "Public domain (CC0)",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://www.metmuseum.org/art/collection/search/548230",
-    "origin": "met",
-    "originalUrl": "https://images.metmuseum.org/CRDImages/eg/original/DP-24213-001.jpg",
-    "width": 1948,
-    "height": 2600,
-    "note": "",
-    "ref": "548230",
-    "credit": "The Metropolitan Museum of Art, Gift of The Egyptian Research Account and British School of Archaeology in Egypt, 1912 (12.187.31)",
-    "assessment": "highlight"
   },
   "c38s1-ptolemy1-alexander-coin": {
     "file": "assets/img/c38s1-ptolemy1-alexander-coin.jpg",
