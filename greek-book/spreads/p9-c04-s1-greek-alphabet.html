@@ -18,8 +18,8 @@
     .p9c04s1 .p9c04s1-tab table { width: 100%; height: 100%; border-collapse: collapse; table-layout: fixed; }
     .p9c04s1 .p9c04s1-tab col.lt { width: 27mm; }
     .p9c04s1 .p9c04s1-tab col.nm { width: 15.5mm; }
-    .p9c04s1 .p9c04s1-tab col.tr { width: 13mm; }
-    .p9c04s1 .p9c04s1-tab col.sd { width: 45mm; }
+    .p9c04s1 .p9c04s1-tab col.tr { width: 15.5mm; }
+    .p9c04s1 .p9c04s1-tab col.sd { width: 43mm; }
     .p9c04s1 .p9c04s1-tab col.md { width: 23mm; }
     .p9c04s1 .p9c04s1-tab th { font: 700 7.6pt/1.15 var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); text-align: left; vertical-align: bottom; padding: 0 1.6mm 1.3mm 0; border-bottom: .5mm solid var(--accent); }
     .p9c04s1 .p9c04s1-tab th.md { color: var(--sea, #14425F); }
@@ -47,7 +47,7 @@
     .p9c04s1 .p9c04s1-origin { display: grid; grid-template-columns: 1fr 86mm; column-gap: 5mm; border-top: .6mm solid var(--accent); padding-top: 1.8mm; }
     .p9c04s1 .p9c04s1-origin h2 { font: 600 17pt/1 var(--f-display); margin: 0 0 1.4mm; color: var(--ink); }
     .p9c04s1 .p9c04s1-origin p { margin: 0; font: 400 8pt/10.4pt var(--f-sans); color: var(--ink); }
-    .p9c04s1 .p9c04s1-strip { display: grid; grid-template-columns: 14mm repeat(5, 1fr); grid-template-rows: repeat(3, auto); align-items: center; row-gap: .6mm; background: var(--paper-deep); padding: 1.8mm 2.4mm 1.8mm; }
+    .p9c04s1 .p9c04s1-strip { display: grid; grid-template-columns: 18mm repeat(5, 1fr); grid-template-rows: repeat(3, auto); align-items: center; row-gap: .6mm; background: var(--paper-deep); padding: 1.8mm 2.4mm 1.8mm; }
     .p9c04s1 .p9c04s1-strip .lb { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
     .p9c04s1 .p9c04s1-strip .c { text-align: center; line-height: 1; }
     .p9c04s1 .p9c04s1-strip .c.p .p9c04s1-ph { font-size: 15pt; color: var(--ink); }
@@ -57,7 +57,7 @@
     .p9c04s1 .p9c04s1-strip .c.g::before, .p9c04s1 .p9c04s1-strip .c.l::before { content: "\2193"; display: block; font: 400 7.6pt/1 var(--f-sans); color: var(--ink-soft); margin-bottom: .3mm; }
 
     /* bottom boxes */
-    .p9c04s1 .box { padding: 2.6mm 3.4mm 3mm; gap: 1.4mm; font: 400 8pt/10.4pt var(--f-sans); }
+    .p9c04s1 .box { padding: 2.8mm 3.6mm 3mm; gap: 1.8mm; font: 400 8.6pt/11.4pt var(--f-sans); }
     .p9c04s1 .box h3 { font-size: 13.5pt; line-height: 14pt; }
     .p9c04s1 .box p { margin: 0; }
     .p9c04s1 .box .gr { font-size: 10pt; }
@@ -65,7 +65,7 @@
     .p9c04s1 .p9c04s1-pairs table { width: 100%; border-collapse: collapse; }
     .p9c04s1 .p9c04s1-pairs th { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); text-align: left; padding: 0 1.4mm 1mm 0; border-bottom: .35mm solid var(--accent); }
     .p9c04s1 .p9c04s1-pairs th.md { color: var(--sea, #14425F); }
-    .p9c04s1 .p9c04s1-pairs td { font: 400 8pt/10pt var(--f-sans); padding: .5mm 1.4mm .5mm 0; border-bottom: .2mm solid var(--rule); vertical-align: baseline; }
+    .p9c04s1 .p9c04s1-pairs td { font: 400 8.4pt/10.6pt var(--f-sans); padding: .8mm 1.4mm .8mm 0; border-bottom: .2mm solid var(--rule); vertical-align: baseline; }
     .p9c04s1 .p9c04s1-pairs td.g { font: 400 13pt/1 var(--f-greek); color: var(--accent); white-space: nowrap; }
     .p9c04s1 .p9c04s1-pairs td.md { color: var(--sea, #14425F); font-weight: 600; }
 
@@ -73,10 +73,10 @@
     .p9c04s1 .p9c04s1-try { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 1fr; column-gap: 5mm; row-gap: 1.4mm; }
     .p9c04s1 .p9c04s1-try::before { grid-column: 1 / -1; }
     .p9c04s1 .p9c04s1-try h3 { margin-bottom: .6mm; }
-    .p9c04s1 .p9c04s1-read ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.2mm 3mm; counter-reset: rd; }
+    .p9c04s1 .p9c04s1-read ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm 3mm; counter-reset: rd; }
     .p9c04s1 .p9c04s1-read li { counter-increment: rd; display: flex; align-items: baseline; gap: 1.2mm; }
     .p9c04s1 .p9c04s1-read li::before { content: counter(rd); font: 700 7.6pt/1 var(--f-sans); color: var(--accent); }
-    .p9c04s1 .p9c04s1-read li .gr { font-size: 12.5pt; letter-spacing: .06em; color: var(--ink); }
+    .p9c04s1 .p9c04s1-read li .gr { font-size: 14pt; letter-spacing: .06em; color: var(--ink); }
     .p9c04s1 .p9c04s1-ans { margin-top: 1.6mm; transform: rotate(180deg); font: 400 7.6pt/9.4pt var(--f-sans); color: var(--ink-soft); }
     .p9c04s1 .p9c04s1-name ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .6mm 3mm; }
     .p9c04s1 .p9c04s1-name li { font: 400 7.8pt/9.6pt var(--f-sans); margin: 0; }
@@ -85,10 +85,12 @@
     .p9c04s1 .p9c04s1-name li .gr { font-size: 10pt; color: var(--accent); }
     .p9c04s1 .p9c04s1-demo { display: flex; gap: 4mm; margin-top: 1.4mm; }
     .p9c04s1 .p9c04s1-demo span { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .1em; }
-    .p9c04s1 .p9c04s1-demo span .gr { display: block; font: 400 14pt/1 var(--f-greek); letter-spacing: .05em; color: var(--accent); margin-top: .8mm; }
+    .p9c04s1 .p9c04s1-demo span .gr { display: block; font: 400 16pt/1 var(--f-greek); letter-spacing: .05em; color: var(--accent); margin-top: .8mm; }
 
+    .p9c04s1 .p9c04s1-read, .p9c04s1 .p9c04s1-name { display: flex; flex-direction: column; min-height: 0; }
+    .p9c04s1 .p9c04s1-read .p9c04s1-ans, .p9c04s1 .p9c04s1-name .p9c04s1-demo { margin-top: auto; }
     .p9c04s1 .p9c04s1-coin { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; }
-    .p9c04s1 .p9c04s1-coin img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+    .p9c04s1 .p9c04s1-coin img { display: block; width: 100%; height: 40mm; object-fit: cover; object-position: 50% 50%; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -96,56 +98,55 @@
     <div class="kicker">Reference</div>
     <h1>The Greek Alphabet</h1>
   </header>
-  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Twenty-four letters, and you know half of them already. Use them to <b>sound out the Greek in this book</b>, read a coin or a pot, and write your own name.</p>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">Twenty-four letters, half of them familiar. Use them to <b>sound out the Greek in this book</b>, read a coin or a pot, and write your own name.</p>
 
   <div class="p9c04s1-tab" style="grid-column: c1 / c12e; grid-row: r3 / r9e">
     <table>
       <colgroup><col class="lt"><col class="nm"><col class="tr"><col class="sd"><col class="md"><col class="ex"></colgroup>
       <thead><tr><th>Letter</th><th>Name</th><th>In this book</th><th>Sound in Athens</th><th class="md">Greek today</th><th>A word from this book</th></tr></thead>
       <tbody>
-        <tr><td class="lt"><span class="cap">Α</span><span class="sm">α</span></td><td class="nm">alpha</td><td class="tr">a</td><td class="sd">a in <b>father</b>; also short</td><td class="md same">same</td><td class="ex"><span class="gr">ἀρετή</span> <i>aretē</i>, excellence <span class="xref" data-chapter="7">Chapter 7</span></td></tr>
+        <tr><td class="lt"><span class="cap">Α</span><span class="sm">α</span></td><td class="nm">alpha</td><td class="tr">a</td><td class="sd">a in <b>father</b>; also short</td><td class="md same">–</td><td class="ex"><span class="gr">ἀρετή</span> <i>aretē</i>, excellence <span class="xref" data-chapter="7">Chapter 7</span></td></tr>
         <tr><td class="lt"><span class="cap">Β</span><span class="sm">β</span></td><td class="nm">beta</td><td class="tr">b</td><td class="sd">b in <b>beg</b></td><td class="md">v</td><td class="ex"><span class="gr">βασιλεύς</span> <i>basileus</i>, king <span class="xref" data-chapter="3">Chapter 3</span></td></tr>
-        <tr><td class="lt"><span class="cap">Γ</span><span class="sm">γ</span></td><td class="nm">gamma</td><td class="tr">g<small>n before γ κ ξ χ</small></td><td class="sd">g in <b>go</b>; before γ κ ξ χ, n in <b>think</b></td><td class="md">y before e, i; else a soft gh</td><td class="ex"><span class="gr">γένος</span> <i>genos</i>, race <span class="xref" data-chapter="9">Chapter 9</span></td></tr>
+        <tr><td class="lt"><span class="cap">Γ</span><span class="sm">γ</span></td><td class="nm">gamma</td><td class="tr">g<small>or n</small></td><td class="sd">g in <b>go</b>; before γ κ ξ χ, n in <b>think</b></td><td class="md">y before e, i; else a soft gh</td><td class="ex"><span class="gr">γένος</span> <i>genos</i>, race <span class="xref" data-chapter="9">Chapter 9</span></td></tr>
         <tr><td class="lt"><span class="cap">Δ</span><span class="sm">δ</span></td><td class="nm">delta</td><td class="tr">d</td><td class="sd">d in <b>dig</b></td><td class="md">th in then</td><td class="ex"><span class="gr">δῆμος</span> <i>dēmos</i>, the people <span class="xref" data-chapter="26">Chapter 26</span></td></tr>
-        <tr><td class="lt"><span class="cap">Ε</span><span class="sm">ε</span></td><td class="nm">epsilon</td><td class="tr">e</td><td class="sd">e in <b>met</b></td><td class="md same">same</td><td class="ex"><span class="gr">ἐξωμίς</span> <i>exōmis</i>, a short tunic <span class="xref" data-chapter="29">Chapter 29</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ε</span><span class="sm">ε</span></td><td class="nm">epsilon</td><td class="tr">e</td><td class="sd">e in <b>met</b></td><td class="md same">–</td><td class="ex"><span class="gr">ἐξωμίς</span> <i>exōmis</i>, a short tunic <span class="xref" data-chapter="29">Chapter 29</span></td></tr>
         <tr><td class="lt"><span class="cap">Ζ</span><span class="sm">ζ</span></td><td class="nm">zeta</td><td class="tr">z</td><td class="sd">probably zd, as in <b>wisdom</b></td><td class="md">z</td><td class="ex"><span class="gr">Ζεύς</span> Zeus, king of gods and men <span class="xref" data-chapter="9">Chapter 9</span></td></tr>
         <tr><td class="lt"><span class="cap">Η</span><span class="sm">η</span></td><td class="nm">eta</td><td class="tr">ē</td><td class="sd">long open e, nearly as in <b>where</b></td><td class="md">ee</td><td class="ex"><span class="gr">Ἥρα</span> <i>Hēra</i>, queen of the gods <span class="xref" data-chapter="9">Chapter 9</span></td></tr>
         <tr><td class="lt"><span class="cap">Θ</span><span class="sm">θ</span></td><td class="nm">theta</td><td class="tr">th</td><td class="sd">t with a puff of breath, as in <b>hothouse</b></td><td class="md">th in thin</td><td class="ex"><span class="gr">θεά</span> <i>thea</i>, goddess <span class="xref" data-chapter="7">Chapter 7</span></td></tr>
-        <tr><td class="lt"><span class="cap">Ι</span><span class="sm">ι</span></td><td class="nm">iota</td><td class="tr">i</td><td class="sd">i in <b>police</b>; also short</td><td class="md same">same</td><td class="ex"><span class="gr">ἱστορίη</span> <i>historiē</i>, inquiry <span class="xref" data-chapter="24">Chapter 24</span></td></tr>
-        <tr><td class="lt"><span class="cap">Κ</span><span class="sm">κ</span></td><td class="nm">kappa</td><td class="tr">k</td><td class="sd">k in <b>kin</b></td><td class="md same">same</td><td class="ex"><span class="gr">κλέος</span> <i>kleos</i>, glory <span class="xref" data-chapter="7">Chapter 7</span></td></tr>
-        <tr><td class="lt"><span class="cap">Λ</span><span class="sm">λ</span></td><td class="nm">lambda</td><td class="tr">l</td><td class="sd">l in <b>let</b></td><td class="md same">same</td><td class="ex"><span class="gr">Λακωνικός</span> <i>lakōnikos</i>, Spartan <span class="xref" data-chapter="16">Chapter 16</span></td></tr>
-        <tr><td class="lt"><span class="cap">Μ</span><span class="sm">μ</span></td><td class="nm">mu</td><td class="tr">m</td><td class="sd">m in <b>met</b></td><td class="md same">same</td><td class="ex"><span class="gr">μῆτις</span> <i>mētis</i>, cunning intelligence <span class="xref" data-chapter="8">Chapter 8</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ι</span><span class="sm">ι</span></td><td class="nm">iota</td><td class="tr">i</td><td class="sd">i in <b>police</b>; also short</td><td class="md same">–</td><td class="ex"><span class="gr">ἱστορίη</span> <i>historiē</i>, inquiry <span class="xref" data-chapter="24">Chapter 24</span></td></tr>
+        <tr><td class="lt"><span class="cap">Κ</span><span class="sm">κ</span></td><td class="nm">kappa</td><td class="tr">k</td><td class="sd">k in <b>kin</b></td><td class="md same">–</td><td class="ex"><span class="gr">κλέος</span> <i>kleos</i>, glory <span class="xref" data-chapter="7">Chapter 7</span></td></tr>
+        <tr><td class="lt"><span class="cap">Λ</span><span class="sm">λ</span></td><td class="nm">lambda</td><td class="tr">l</td><td class="sd">l in <b>let</b></td><td class="md same">–</td><td class="ex"><span class="gr">Λακωνικός</span> <i>lakōnikos</i>, Spartan <span class="xref" data-chapter="16">Chapter 16</span></td></tr>
+        <tr><td class="lt"><span class="cap">Μ</span><span class="sm">μ</span></td><td class="nm">mu</td><td class="tr">m</td><td class="sd">m in <b>met</b></td><td class="md same">–</td><td class="ex"><span class="gr">μῆτις</span> <i>mētis</i>, cunning intelligence <span class="xref" data-chapter="8">Chapter 8</span></td></tr>
       </tbody>
     </table>
   </div>
 
-  <aside class="box" data-label="Marks above the letters" style="grid-column: c1 / c6e; grid-row: r10 / r12e">
-    <p><b>Rough breathing <span class="gr big">῾</span></b> is an h. Greek has no letter h, so this mark over a first vowel does the job: <span class="gr">Ἑλλάς</span> <i>Hellas</i>, <span class="gr">Ὅμηρος</span> Homer, <span class="gr">ὁπλίτης</span> hoplite. A word starting with υ or ρ always has it: hy-, rh-. The mark began as half an H.</p>
-    <p><b>Smooth breathing <span class="gr big">᾿</span></b> means no h at all: <span class="gr">ἀρετή</span>.</p>
+  <aside class="box" data-label="Marks above the letters" style="justify-content: space-between; grid-column: c1 / c6e; grid-row: r10 / r12e">
+    <p><b>Rough breathing</b> <span class="gr big">ἁ</span> is an h. Greek has no letter h, so this mark over a first vowel does the job: <span class="gr">Ἑλλάς</span> <i>Hellas</i>, <span class="gr">Ὅμηρος</span> Homer, <span class="gr">ὁπλίτης</span> hoplite. The mark began as half an H.</p>
+    <p><b>Smooth breathing</b> <span class="gr big">ἀ</span> means no h at all: <span class="gr">ἀρετή</span> <i>aretē</i>.</p>
     <p><b>Accents</b> marked pitch: acute <span class="gr big">ά</span> high, grave <span class="gr big">ὰ</span> low, circumflex <span class="gr big">ᾶ</span> rising and falling. Today they mark stress.</p>
     <p>Athenians wrote capitals only, with no marks. Aristophanes of Byzantium is said to have invented the accent marks <span class="xref" data-chapter="39">Chapter 39</span>; small letters became a book hand in the 800s CE.</p>
   </aside>
 
   <aside class="box p9c04s1-pairs" data-label="Pairs that surprise" style="grid-column: c7 / c12e; grid-row: r10 / r12e">
     <table>
-      <thead><tr><th>Pair</th><th>Sound in Athens</th><th class="md">Today</th></tr></thead>
+      <colgroup><col style="width: 15mm"><col><col style="width: 21mm"></colgroup><thead><tr><th>Pair</th><th>Sound in Athens</th><th class="md">Today</th></tr></thead>
       <tbody>
-        <tr><td class="g">γγ γκ</td><td>ng, nk: <span class="gr">ἄγγελος</span> <i>angelos</i>, messenger; <span class="gr">Σφίγξ</span> Sphinx</td><td class="md">ng, g</td></tr>
+        <tr><td class="g">γγ γκ</td><td>ng, nk: <span class="gr">ἄγγελος</span> <i>angelos</i>, messenger; <span class="gr">Σφίγξ</span> Sphinx</td><td class="md">ng</td></tr>
         <tr><td class="g">αι</td><td>ai as in <b>Cairo</b></td><td class="md">e</td></tr>
         <tr><td class="g">ει</td><td>ei as in <b>vein</b></td><td class="md">ee</td></tr>
         <tr><td class="g">οι</td><td>oi as in <b>soil</b></td><td class="md">ee</td></tr>
         <tr><td class="g">ου</td><td>oo as in <b>moon</b></td><td class="md">oo</td></tr>
-        <tr><td class="g">αυ ευ</td><td>ow as in <b>out</b>; e + oo</td><td class="md">av, ev</td></tr>
+        <tr><td class="g">αυ ευ</td><td>ow as in <b>out</b>; e + oo</td><td class="md">av, ev or af, ef</td></tr>
       </tbody>
     </table>
-    <p>Alone, υ is our y: <span class="gr">τύραννος</span> <i>tyrannos</i>, tyrant. After α, ε or ο it is written u: <i>aulos</i>, <i>kouroi</i>.</p>
   </aside>
 
   <!-- ===================== RIGHT PAGE ===================== -->
   <div class="p9c04s1-origin" style="grid-column: c13 / c24e; grid-row: r1 / r2e">
     <div>
       <h2>Where it came from</h2>
-      <p>From the Phoenicians. Phoenician had 22 letters, all consonants. The Greeks turned letters for sounds Greek lacked into vowels, and added new letters at the end, most scholars say around 800 BCE. Some of the oldest Greek writing is on the Dipylon jug and Nestor’s Cup <span class="xref" data-chapter="6">Chapter 6</span>. Greek had been written once before, in Linear B, a script of syllables later forgotten <span class="xref" data-chapter="3">Chapter 3</span>. Athens adopted these 24 letters officially in 403/2 BCE. Where they went next: <span class="xref" data-chapter="45">Chapter 45</span></p>
+      <p>From the Phoenicians. Phoenician had 22 letters, all consonants. The Greeks turned letters for sounds Greek lacked into vowels, and added new letters at the end: most scholars say around 800 BCE, some much earlier. Among the oldest Greek writing are the Dipylon jug and Nestor’s Cup <span class="xref" data-chapter="6">Chapter 6</span>. Greek had been written once before, in Linear B, a script of syllables later forgotten <span class="xref" data-chapter="3">Chapter 3</span>. Where they went next: <span class="xref" data-chapter="45">Chapter 45</span></p>
     </div>
     <div class="p9c04s1-strip" aria-label="Five letters from Phoenician to Greek to the Latin alphabet">
       <span class="lb">Phoenician</span>
@@ -166,26 +167,26 @@
       <colgroup><col class="lt"><col class="nm"><col class="tr"><col class="sd"><col class="md"><col class="ex"></colgroup>
       <thead><tr><th>Letter</th><th>Name</th><th>In this book</th><th>Sound in Athens</th><th class="md">Greek today</th><th>A word from this book</th></tr></thead>
       <tbody>
-        <tr><td class="lt"><span class="cap">Ν</span><span class="sm">ν</span></td><td class="nm">nu</td><td class="tr">n</td><td class="sd">n in <b>net</b></td><td class="md same">same</td><td class="ex"><span class="gr">νόστος</span> <i>nostos</i>, homecoming <span class="xref" data-chapter="8">Chapter 8</span></td></tr>
-        <tr><td class="lt"><span class="cap">Ξ</span><span class="sm">ξ</span></td><td class="nm">xi</td><td class="tr">x</td><td class="sd">x in <b>lax</b></td><td class="md same">same</td><td class="ex"><span class="gr">ξενία</span> <i>xenia</i>, guest-friendship <span class="xref" data-chapter="8">Chapter 8</span></td></tr>
-        <tr><td class="lt"><span class="cap">Ο</span><span class="sm">ο</span></td><td class="nm">omicron</td><td class="tr">o</td><td class="sd">short o, as in <b>obey</b></td><td class="md same">same</td><td class="ex"><span class="gr">ὄστρακον</span> <i>ostrakon</i>, potsherd <span class="xref" data-chapter="26">Chapter 26</span></td></tr>
-        <tr><td class="lt"><span class="cap">Π</span><span class="sm">π</span></td><td class="nm">pi</td><td class="tr">p</td><td class="sd">p in <b>pet</b></td><td class="md same">same</td><td class="ex"><span class="gr">πόλις</span> <i>polis</i>, city-state <span class="xref" data-chapter="13">Chapter 13</span></td></tr>
-        <tr><td class="lt"><span class="cap">Ρ</span><span class="sm">ρ</span></td><td class="nm">rho</td><td class="tr">r<small>rh at the start</small></td><td class="sd">r in <b>run</b></td><td class="md same">same</td><td class="ex"><span class="gr">κράτος</span> <i>kratos</i>, power <span class="xref" data-chapter="26">Chapter 26</span></td></tr>
-        <tr><td class="lt"><span class="cap">Σ</span><span class="sm">σ ς</span><span class="fin">ς at the end of a word</span></td><td class="nm">sigma</td><td class="tr">s</td><td class="sd">s in <b>such</b></td><td class="md same">same</td><td class="ex"><span class="gr">κόσμος</span> <i>kosmos</i>, chief official <span class="xref" data-chapter="13">Chapter 13</span></td></tr>
-        <tr><td class="lt"><span class="cap">Τ</span><span class="sm">τ</span></td><td class="nm">tau</td><td class="tr">t</td><td class="sd">t in <b>tar</b></td><td class="md same">same</td><td class="ex"><span class="gr">τύραννος</span> <i>tyrannos</i>, a man who ruled alone <span class="xref" data-chapter="15">Chapter 15</span></td></tr>
-        <tr><td class="lt"><span class="cap">Υ</span><span class="sm">υ</span></td><td class="nm">upsilon</td><td class="tr">y<small>u in pairs</small></td><td class="sd">ee said with rounded lips, as in French <b>tu</b></td><td class="md">ee</td><td class="ex"><span class="gr">Ὕδρα</span> Hydra, the many-headed monster <span class="xref" data-chapter="10">Chapter 10</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ν</span><span class="sm">ν</span></td><td class="nm">nu</td><td class="tr">n</td><td class="sd">n in <b>net</b></td><td class="md same">–</td><td class="ex"><span class="gr">νόστος</span> <i>nostos</i>, homecoming <span class="xref" data-chapter="8">Chapter 8</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ξ</span><span class="sm">ξ</span></td><td class="nm">xi</td><td class="tr">x</td><td class="sd">x in <b>lax</b></td><td class="md same">–</td><td class="ex"><span class="gr">ξενία</span> <i>xenia</i>, guest-friendship <span class="xref" data-chapter="8">Chapter 8</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ο</span><span class="sm">ο</span></td><td class="nm">omicron</td><td class="tr">o</td><td class="sd">short o, as in <b>obey</b></td><td class="md same">–</td><td class="ex"><span class="gr">ὄστρακον</span> <i>ostrakon</i>, potsherd <span class="xref" data-chapter="26">Chapter 26</span></td></tr>
+        <tr><td class="lt"><span class="cap">Π</span><span class="sm">π</span></td><td class="nm">pi</td><td class="tr">p</td><td class="sd">p in <b>pet</b></td><td class="md same">–</td><td class="ex"><span class="gr">πόλις</span> <i>polis</i>, city-state <span class="xref" data-chapter="13">Chapter 13</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ρ</span><span class="sm">ρ</span></td><td class="nm">rho</td><td class="tr">r<small>rh at start</small></td><td class="sd">r in <b>run</b>; <span class="gr">Ρ</span> is our R</td><td class="md same">–</td><td class="ex"><span class="gr">κράτος</span> <i>kratos</i>, power <span class="xref" data-chapter="26">Chapter 26</span></td></tr>
+        <tr><td class="lt"><span class="cap">Σ</span><span class="sm">σ ς</span><span class="fin">ς at word end</span></td><td class="nm">sigma</td><td class="tr">s</td><td class="sd">s in <b>such</b></td><td class="md same">–</td><td class="ex"><span class="gr">κόσμος</span> <i>kosmos</i>, chief official <span class="xref" data-chapter="13">Chapter 13</span></td></tr>
+        <tr><td class="lt"><span class="cap">Τ</span><span class="sm">τ</span></td><td class="nm">tau</td><td class="tr">t</td><td class="sd">t in <b>tar</b></td><td class="md same">–</td><td class="ex"><span class="gr">τύραννος</span> <i>tyrannos</i>, a man who ruled alone <span class="xref" data-chapter="15">Chapter 15</span></td></tr>
+        <tr><td class="lt"><span class="cap">Υ</span><span class="sm">υ</span></td><td class="nm">upsilon</td><td class="tr">y<small>u in pairs</small></td><td class="sd">ee said with rounded lips, as in French <b>tu</b></td><td class="md">ee</td><td class="ex"><span class="gr">Ὕδρα</span> Hydra, many-headed monster <span class="xref" data-chapter="10">Chapter 10</span></td></tr>
         <tr><td class="lt"><span class="cap">Φ</span><span class="sm">φ</span></td><td class="nm">phi</td><td class="tr">ph</td><td class="sd">p with a puff of breath, as in <b>upheaval</b></td><td class="md">f</td><td class="ex"><span class="gr">Ἀφροδίτη</span> <i>Aphroditē</i>, goddess of love <span class="xref" data-chapter="9">Chapter 9</span></td></tr>
         <tr><td class="lt"><span class="cap">Χ</span><span class="sm">χ</span></td><td class="nm">chi</td><td class="tr">ch</td><td class="sd">k with a puff of breath, as in <b>backhand</b></td><td class="md">ch in loch</td><td class="ex"><span class="gr">χώρα</span> <i>chōra</i>, farmland and villages <span class="xref" data-chapter="13">Chapter 13</span></td></tr>
-        <tr><td class="lt"><span class="cap">Ψ</span><span class="sm">ψ</span></td><td class="nm">psi</td><td class="tr">ps</td><td class="sd">ps in <b>lapse</b></td><td class="md same">same</td><td class="ex"><span class="gr">ἔγραψεν</span> <i>egrapsen</i>, painted (me) <span class="xref" data-chapter="31">Chapter 31</span></td></tr>
-        <tr><td class="lt"><span class="cap">Ω</span><span class="sm">ω</span></td><td class="nm">omega</td><td class="tr">ō</td><td class="sd">long open o, between <b>awe</b> and <b>oh</b></td><td class="md">o, like ο</td><td class="ex"><span class="gr">κυκεών</span> <i>kykeōn</i>, barley drink <span class="xref" data-chapter="11">Chapter 11</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ψ</span><span class="sm">ψ</span></td><td class="nm">psi</td><td class="tr">ps</td><td class="sd">ps in <b>lapse</b></td><td class="md same">–</td><td class="ex"><span class="gr">ἔγραψεν</span> <i>egrapsen</i>, painted (me) <span class="xref" data-chapter="31">Chapter 31</span></td></tr>
+        <tr><td class="lt"><span class="cap">Ω</span><span class="sm">ω</span></td><td class="nm">omega</td><td class="tr">ō</td><td class="sd">long open o, between <b>awe</b> and <b>oh</b></td><td class="md">o, like ο</td><td class="ex"><span class="gr">κυκεών</span> <i>kykeōn</i>, Demeter’s drink <span class="xref" data-chapter="11">Chapter 11</span></td></tr>
       </tbody>
     </table>
-    <p class="p9c04s1-note"><b>Sounds</b> after H. W. Smyth, <i>A Greek Grammar for Colleges</i>, 1920; approximations for English speakers. θ, φ and χ took their later sounds (th, f, ch) after about 300 CE: English words use those. <b>Greek today</b> after A. Thumb, <i>Handbook of the Modern Greek Vernacular</i>, 1912. Names keep their familiar forms: Κύκλωψ is Cyclops.</p>
+    <p class="p9c04s1-note"><b>Sounds</b> after H. W. Smyth, <i>A Greek Grammar for Colleges</i>, 1920; approximations for English speakers. θ, φ and χ probably took their later sounds (th, f, ch) after 300 CE; English uses those. <b>Greek today</b> after A. Thumb, <i>Handbook of the Modern Greek Vernacular</i>, 1912; – means no change.</p>
   </div>
 
   <figure class="p9c04s1-coin" style="grid-column: c13 / c15e; grid-row: r10 / r12e">
     <img data-img="c14s2-coin-athens-owl" alt="Silver coin with an owl and the letters ΑΘΕ">
-    <figcaption class="caption"><b>Read it yourself.</b> ΑΘΕ, the start of Athens’ name, on an owl coin of c. 490 BCE. Athens wrote Ε for η until 403/2 BCE. Art Institute, Chicago <span class="xref" data-chapter="14">Chapter 14</span></figcaption>
+    <figcaption class="caption"><b>Read it yourself.</b> ΑΘΕ, for Athens, on a coin of c. 490 BCE: old Athens wrote Ε for η. Art Institute, Chicago <span class="xref" data-chapter="14">Chapter 14</span></figcaption>
   </figure>
 
   <aside class="box p9c04s1-try" data-label="Try it" style="grid-column: c16 / c24e; grid-row: r10 / r12e">
@@ -201,15 +202,15 @@
         <li><span class="gr">ΗΡΟΔΟΤΟϹ</span></li>
         <li><span class="gr">ΑΦΡΟΔΙΤΗ</span></li>
       </ol>
-      <p class="p9c04s1-ans">1 democracy (<i>dēmokratia</i>) · 2 Odysseus · 3 Olympia · 4 Socrates · 5 Cyclops · 6 Alexander · 7 Herodotus, on his bust: Ϲ is a rounded Σ, and no h is written · 8 Aphrodite</p>
+      <p class="p9c04s1-ans">1 democracy · 2 Odysseus · 3 Olympia · 4 Socrates · 5 Cyclops · 6 Alexander · 7 Herodotus, from his bust (Ϲ is a rounded Σ; no h written) · 8 Aphrodite</p>
     </div>
     <div class="p9c04s1-name">
       <h3>Write your name</h3>
       <ul>
         <li><b>c</b> in cat <span class="gr">Κ</span>, in city <span class="gr">Σ</span></li>
-        <li><b>j</b> <span class="gr">Ι</span> (no real match)</li>
+        <li><b>j</b> <span class="gr">Ι</span></li>
         <li><b>w</b> or <b>oo</b> <span class="gr">ΟΥ</span></li>
-        <li><b>v</b> <span class="gr">Β</span>, as Greeks say it now</li>
+        <li><b>v</b> <span class="gr">Β</span> (its sound today)</li>
         <li><b>h</b> rough breathing <span class="gr">῾</span>, or leave it out</li>
         <li><b>ay</b> <span class="gr">ΕΙ</span> · <b>eye</b> <span class="gr">ΑΙ</span></li>
       </ul>
