@@ -1,0 +1,289 @@
+<section class="spread p6c99" data-part="6" data-title="Greeks Against Greeks at a Glance" data-runfoot="Part VI · Greeks Against Greeks at a Glance" data-from="-431" data-to="-336" data-dates="Part VI, 431–336 BCE">
+
+  <style>
+    /* scoped to this spread: the Part VI closing timeline (same system as the Part I–V timelines).
+       War and power above the line, each entry colored by the city that acts (Athens blue, Sparta red,
+       Thebes gold, Macedon purple, grey for both sides); thinkers and writers below in green; the wider world in grey.
+       Two scales: left page 431–399 BCE at 4.6875 mm a year (431 at 46 mm, 399 at 196 mm);
+       right page 399–335 BCE at 2.34375 mm a year (399 at 233 mm, 336 at 380.66 mm). */
+    .p6c99 { --ath: #1D5C85; --spa: #A3232E; --theb: #A47A22; --mac: #5E3F7A; --neu: #6F655C; --thk: #3D6B5C; }
+    .p6c99 > .ev, .p6c99 > .bar, .p6c99 > .tick, .p6c99 > .band, .p6c99 > .lane, .p6c99 > .dot, .p6c99 > .brk, .p6c99 > .lnk, .p6c99 > .note, .p6c99 > .pic, .p6c99 > .gap { position: absolute; z-index: 3; }
+    .p6c99 .xref { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .p6c99 .xref::before { content: "\2192\2009"; }
+    .p6c99 .fwd { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p6c99 .fwd::before { content: "\2192\2009"; }
+
+    /* event cards: the pole is the card's own border; --c is the city color */
+    .p6c99 .ev { --c: var(--neu); box-sizing: border-box; display: flex; flex-direction: column; gap: .9mm;
+      padding: 0 0 0 1.9mm; border-left: .3mm solid var(--c);
+      font: 400 8pt/10.2pt var(--f-serif); color: var(--ink); }
+    .p6c99 .ev.r { border-left: 0; border-right: .3mm solid var(--c); padding: 0 1.9mm 0 0; text-align: right; align-items: flex-end; }
+    .p6c99 .ev time { display: block; font: 700 7.2pt/8.6pt var(--f-sans); letter-spacing: .03em; color: var(--c); }
+    .p6c99 .ev p { margin: 0; }
+    .p6c99 .ev .it { display: flex; flex-direction: column; gap: .5mm; }
+    .p6c99 .ev.r .it { align-items: flex-end; }
+    .p6c99 .ev.grp { gap: 1.6mm; }
+    .p6c99 .ev.up::after, .p6c99 .ev.lo::after { content: ""; position: absolute; width: 1.9mm; height: 1.9mm; border-radius: 50%;
+      background: var(--c); box-shadow: 0 0 0 .45mm var(--paper); left: -1.1mm; }
+    .p6c99 .ev.up::after { bottom: -1mm; }
+    .p6c99 .ev.up.r::after, .p6c99 .ev.lo.r::after { left: auto; right: -1.1mm; }
+    .p6c99 .ath { --c: var(--ath); }
+    .p6c99 .spa { --c: var(--spa); }
+    .p6c99 .theb { --c: var(--theb); }
+    .p6c99 .mac { --c: var(--mac); }
+    .p6c99 .neu { --c: var(--neu); }
+    /* thinkers and writers */
+    .p6c99 .ev.lo { --c: var(--thk); justify-content: flex-start; }
+    .p6c99 .ev.lo::after { top: -1mm; }
+    /* the wider world */
+    .p6c99 .ev.lo.el { --c: var(--ink-soft); }
+    .p6c99 .ev.lo.el time { color: var(--ink); }
+    .p6c99 .ev.nodot::after { display: none; }
+
+    .p6c99 .dot { width: 1.9mm; height: 1.9mm; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 .45mm var(--paper); transform: translate(-50%, -50%); }
+    .p6c99 .dot.lo { --c: var(--thk); }
+
+    .p6c99 .pic { margin: 0; display: flex; flex-direction: column; gap: 1.2mm; }
+    .p6c99 .pic img { display: block; width: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
+    .p6c99 .pic.coin img { width: var(--d); height: var(--d); border-radius: 50%; }
+    .p6c99 .pic figcaption { font: 400 7pt/8.8pt var(--f-sans); color: var(--ink-soft); }
+    .p6c99 .pic figcaption b { color: var(--ink); }
+
+    /* the axis */
+    .p6c99 .bar { background: var(--black-glaze); }
+    .p6c99 .bar.go { background: var(--accent); }
+    .p6c99 .lnk { border-top: .35mm dashed var(--ink-soft); }
+    .p6c99 .tick { font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .03em; transform: translateX(-50%); white-space: nowrap; }
+    .p6c99 .tick.l { transform: none; }
+    .p6c99 .tick.rt { transform: translateX(-100%); }
+
+    /* "who's on top" bands above the axis; lifetimes below it */
+    .p6c99 .band { box-sizing: border-box; padding: 0 1.6mm; display: flex; align-items: center; gap: 1.4mm;
+      font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
+    .p6c99 .band.bwar { background: linear-gradient(to bottom, var(--ath) 0 50%, var(--spa) 50% 100%); }
+    .p6c99 .band.bspa { background: var(--spa); }
+    .p6c99 .band.btheb { background: var(--theb); }
+    .p6c99 .band.bnone { background: #8A8076; }
+    .p6c99 .band.bmac { background: var(--mac); }
+    .p6c99 .band.bsoc { background: #2C5245; }
+    .p6c99 .band.bpla { background: var(--thk); }
+    .p6c99 .band.bari { background: #557F6F; }
+    .p6c99 .band.fade { -webkit-mask: linear-gradient(to right, transparent 0, #000 var(--f, 22mm)); mask: linear-gradient(to right, transparent 0, #000 var(--f, 22mm)); padding-left: var(--f, 22mm); }
+    .p6c99 .band.end { justify-content: flex-end; }
+    .p6c99 .gap { box-sizing: border-box; display: flex; align-items: center; justify-content: center; gap: 1.2mm;
+      font: 700 7pt/1 var(--f-sans); color: var(--thk); letter-spacing: .02em; white-space: nowrap; }
+    .p6c99 .gap::before, .p6c99 .gap::after { content: ""; flex: 1; border-top: .3mm dashed var(--thk); }
+
+    .p6c99 .standfirst b { color: var(--accent); }
+    .p6c99 .standfirst b.thk { color: var(--thk); }
+
+    /* lane labels and notes */
+    .p6c99 .lane { font: 700 7pt/8.6pt var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+    .p6c99 .lane.thk { color: var(--thk); }
+    .p6c99 .lane.el { color: var(--ink-soft); }
+    .p6c99 .note { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink); }
+    .p6c99 .note h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; }
+    .p6c99 .note p { margin: 0; }
+    .p6c99 .note .key { display: grid; grid-template-columns: auto auto; column-gap: 4mm; row-gap: .9mm; margin-top: 1.6mm; justify-content: start; }
+    .p6c99 .note .key span { display: flex; align-items: center; gap: 1.4mm; }
+    .p6c99 .note .key i { flex: none; width: 3mm; height: 3mm; border-radius: 50%; background: var(--c); }
+    .p6c99 .note.hand p { font: italic 400 9pt/12pt var(--f-serif); }
+  </style>
+
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Part VI · Greeks Against Greeks</div>
+    <h1>Greeks Against Greeks at a Glance</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r3e; align-self: start; font-size: 11.5pt; line-height: 15pt">Athens and Sparta wear each other down in a 27-year war; then Sparta, Thebes and Macedon take turns on top. Above the line, <b>war and power</b>; below, <b class="thk">thinkers and writers</b>.</p>
+
+  <!-- lane labels -->
+  <div class="lane" style="left: 12mm; top: 146mm; width: 30mm">War and<br>power ▲</div>
+  <div class="lane" style="left: 12mm; top: 160.4mm; width: 32mm; letter-spacing: .08em">Who’s on top? ▸</div>
+  <div class="lane thk" style="left: 12mm; top: 182mm; width: 32mm">▼ Thinkers<br>and writers</div>
+  <div class="lane el" style="left: 12mm; top: 236mm; width: 32mm">▼ Meanwhile,<br>elsewhere</div>
+
+  <!-- the axis: left page 431–399 (1 cm ≈ 2 years); right page 399–336 (1 cm ≈ 4 years); 399 BCE repeated either side of the spine -->
+  <div class="bar" style="left: 46mm; width: 150mm; top: 165mm; height: 5mm"></div>
+  <div class="lnk" style="left: 196mm; width: 37mm; top: 167.33mm"></div>
+  <div class="bar" style="left: 233mm; width: 147.66mm; top: 165mm; height: 5mm"></div>
+  <div class="bar go" style="left: 380.66mm; width: 33.34mm; top: 165mm; height: 5mm"></div>
+  <svg class="brk" style="position: absolute; z-index: 3; left: 414mm; top: 163.5mm; width: 6mm; height: 8mm" viewBox="0 0 6 8"><path d="M0 0 L6 4 L0 8 Z" fill="var(--accent)"/></svg>
+  <div class="tick l" style="left: 47.4mm; top: 166.25mm">431 BCE</div>
+  <div class="tick" style="left: 74.12mm; top: 166.25mm">425</div>
+  <div class="tick" style="left: 97.56mm; top: 166.25mm">420</div>
+  <div class="tick" style="left: 121mm; top: 166.25mm">415</div>
+  <div class="tick" style="left: 144.44mm; top: 166.25mm">410</div>
+  <div class="tick" style="left: 167.88mm; top: 166.25mm">405</div>
+  <div class="tick rt" style="left: 194.6mm; top: 166.25mm">399</div>
+  <div class="tick l" style="left: 234.4mm; top: 166.25mm">399 BCE</div>
+  <div class="tick" style="left: 254.09mm; top: 166.25mm">390</div>
+  <div class="tick" style="left: 277.53mm; top: 166.25mm">380</div>
+  <div class="tick" style="left: 300.97mm; top: 166.25mm">370</div>
+  <div class="tick" style="left: 324.41mm; top: 166.25mm">360</div>
+  <div class="tick" style="left: 347.84mm; top: 166.25mm">350</div>
+  <div class="tick" style="left: 371.28mm; top: 166.25mm">340</div>
+  <div class="tick rt" style="left: 379.6mm; top: 166.25mm">336</div>
+  <div class="tick l" style="left: 382.6mm; top: 166.25mm">To Part VII</div>
+
+  <!-- who's on top: bands above the axis -->
+  <div class="band bwar" style="left: 46mm; width: 126.56mm; top: 160.3mm; height: 4mm">Athens and Sparta at war, 431–404 BCE</div>
+  <div class="band bspa" style="left: 172.56mm; width: 23.44mm; top: 160.3mm; height: 4mm">Sparta</div>
+  <div class="band bspa" style="left: 233mm; width: 65.62mm; top: 160.3mm; height: 4mm">Sparta on top, 404–371</div>
+  <div class="band btheb" style="left: 298.62mm; width: 21.1mm; top: 160.3mm; height: 4mm">Thebes</div>
+  <div class="band bnone" style="left: 319.72mm; width: 56.25mm; top: 160.3mm; height: 4mm">Nobody on top</div>
+  <div class="band bmac" style="left: 375.97mm; width: 38.03mm; top: 160.3mm; height: 4mm">Philip leads the Greeks</div>
+
+  <!-- lifetimes below the axis: the teacher–pupil chain -->
+  <div class="band bsoc" style="left: 46mm; width: 150mm; top: 170.7mm; height: 4mm">◂ Socrates, about 469–399 BCE</div>
+  <div class="gap" style="left: 233mm; width: 35.16mm; top: 170.7mm; height: 4mm">15 years</div>
+  <div class="band bari" style="left: 268.16mm; width: 145.84mm; top: 170.7mm; height: 4mm">Aristotle, 384–322 BCE ▸</div>
+  <div class="band bpla fade" style="left: 60.06mm; width: 135.94mm; top: 175.2mm; height: 4mm; --f: 21mm">Plato, born about 428 BCE (some say 424/3)</div>
+  <div class="band bpla end" style="left: 233mm; width: 120.7mm; top: 175.2mm; height: 4mm">Plato dies 348/7</div>
+
+  <!-- ============ War and power: left page ============ -->
+  <div class="ev up grp spa" style="left: 46mm; width: 38mm; top: 60mm; height: 99.6mm">
+    <div class="it spa"><time>431 BCE</time><p><b>War breaks out.</b> Thebans attack Plataea by night; Spartans invade Attica. <span class="xref" data-chapter="33">Chapter 33</span></p></div>
+    <div class="it ath"><time>430 BCE</time><p><b>Plague strikes Athens;</b> it returns in 427/6.</p></div>
+    <div class="it ath"><time>Autumn 429 BCE</time><p><b>Pericles dies.</b></p></div>
+  </div>
+  <div class="dot ath" style="left: 50.69mm; top: 159.6mm"></div>
+  <div class="dot ath" style="left: 55.38mm; top: 159.6mm"></div>
+
+  <div class="ev up grp ath" style="left: 64.75mm; width: 27mm; top: 104mm; height: 55.6mm">
+    <div class="it ath"><time>427 BCE</time><p><b>Mytilene</b> is spared by a second vote, a day later.</p></div>
+    <div class="it ath"><time>425 BCE</time><p><b>Spartans surrender</b> on Sphacteria.</p></div>
+  </div>
+  <div class="dot ath" style="left: 74.12mm; top: 159.6mm"></div>
+
+  <div class="ev up grp neu" style="left: 92.88mm; width: 44mm; top: 60mm; height: 99.6mm">
+    <div class="it neu"><time>421 BCE</time><p><b>Peace of Nicias,</b> meant to last fifty years.</p></div>
+    <div class="it ath"><time>416 BCE</time><p><b>Athens destroys</b> neutral Melos.</p></div>
+    <div class="it ath"><time>415–413 BCE</time><p><b>The Sicilian expedition</b> ends in disaster.</p></div>
+    <div class="it spa"><time>413 BCE</time><p><b>Sparta fortifies Decelea</b> in Attica.</p></div>
+  </div>
+  <div class="dot ath" style="left: 116.31mm; top: 159.6mm"></div>
+  <div class="dot ath" style="left: 121mm; top: 159.6mm"></div>
+  <div class="dot spa" style="left: 130.4mm; top: 159.6mm"></div>
+
+  <div class="ev up grp ath" style="left: 139.75mm; width: 31mm; top: 60mm; height: 99.6mm">
+    <div class="it ath"><time>411 BCE</time><p><b>The Four Hundred</b> take power for a few months.</p></div>
+    <div class="it ath"><time>406 BCE</time><p><b>Victory at Arginusae;</b> six generals are executed.</p></div>
+    <div class="it spa"><time>405 BCE</time><p><b>Aegospotami:</b> only nine of 180 ships escape Lysander.</p></div>
+  </div>
+  <div class="dot ath" style="left: 163.19mm; top: 159.6mm"></div>
+  <div class="dot spa" style="left: 167.88mm; top: 159.6mm"></div>
+
+  <div class="ev up r grp spa" style="left: 141.56mm; width: 31mm; top: 116mm; height: 43.6mm">
+    <div class="it spa"><time>Spring 404 BCE</time><p><b>Athens surrenders;</b> the Thirty rule by terror.</p></div>
+    <div class="it ath"><time>403 BCE</time><p><b>Democracy restored,</b> with an amnesty. <span class="xref" data-chapter="33">Chapter 33</span></p></div>
+  </div>
+  <div class="dot ath" style="left: 177.25mm; top: 159.6mm"></div>
+
+  <!-- ============ War and power: right page ============ -->
+  <figure class="pic" style="left: 233mm; top: 13mm; width: 58mm">
+    <img data-img="c34s2-david-death-of-socrates" style="height: 38mm; --pos: 50% 45%" alt="Painting of Socrates sitting up on a prison bed, one hand raised, reaching for a cup held out by a weeping young man; his friends grieve around him">
+    <figcaption><b>A painter’s Socrates.</b> Jacques-Louis David imagined his last hour in 1787. Met, New York.</figcaption>
+  </figure>
+
+  <figure class="pic" style="left: 297mm; top: 13mm; width: 32mm">
+    <img data-img="c35s2-theban-stater" style="height: 15.5mm" alt="Both sides of a silver coin: a figure-of-eight shield, and a mixing bowl with two scroll handles">
+    <figcaption><b>A Boeotian shield</b> on a silver coin of Thebes, 379–338 BCE. Cleveland Museum of Art.</figcaption>
+  </figure>
+
+  <figure class="pic coin" style="left: 336mm; top: 13mm; width: 30mm; --d: 22mm">
+    <img data-img="c36s1-philip-tetradrachm" style="--pos: 50% 50%" alt="Silver coin with the head of a bearded god wearing a wreath, facing right">
+    <figcaption><b>Zeus</b> on a silver coin of Philip II, about 359–355 BCE. Met, New York.</figcaption>
+  </figure>
+
+  <div class="ev up grp spa" style="left: 233mm; width: 36mm; top: 68mm; height: 91.6mm">
+    <div class="it spa"><time>399 BCE</time><p><b>Sparta hires</b> about 6,000 survivors of the Ten Thousand, who fought for Cyrus the Younger at Cunaxa in 401. <span class="xref" data-chapter="35">Chapter 35</span></p></div>
+    <div class="it spa"><time>387/6 BCE</time><p><b>The King’s Peace:</b> the Greeks of Asia go back to Persia; Sparta enforces the rest.</p></div>
+    <div class="it spa"><time>382 BCE</time><p><b>Sparta seizes the Cadmea,</b> the citadel of Thebes; in 379/8 exiles free it.</p></div>
+  </div>
+  <div class="dot spa" style="left: 262.3mm; top: 159.6mm"></div>
+  <div class="dot spa" style="left: 272.84mm; top: 159.6mm"></div>
+
+  <div class="ev up grp theb" style="left: 298.62mm; width: 26.5mm; top: 68mm; height: 91.6mm">
+    <div class="it theb"><time>371 BCE</time><p><b>Leuctra:</b> Thebes breaks the Spartan army. <span class="xref" data-chapter="35">Chapter 35</span></p></div>
+    <div class="it theb"><time>369 BCE</time><p><b>Epaminondas frees Messenia</b> and founds Messene.</p></div>
+    <div class="it theb"><time>362 BCE</time><p><b>Mantinea:</b> Epaminondas wins but is killed.</p></div>
+  </div>
+  <div class="dot theb" style="left: 303.31mm; top: 159.6mm"></div>
+  <div class="dot theb" style="left: 319.72mm; top: 159.6mm"></div>
+
+  <div class="ev up grp mac" style="left: 325.58mm; width: 40mm; top: 68mm; height: 91.6mm">
+    <div class="it mac"><time>360/59 BCE</time><p><b>Philip takes over in Macedon</b> after his brother falls fighting the Illyrians. <span class="xref" data-chapter="36">Chapter 36</span></p></div>
+    <div class="it mac"><time>356 BCE</time><p><b>He works the gold mines</b> of Mount Pangaion. His son Alexander is born.</p></div>
+    <div class="it mac"><time>348 BCE</time><p><b>Olynthus</b> is betrayed to him; its people are sold as slaves.</p></div>
+  </div>
+  <div class="dot mac" style="left: 333.78mm; top: 159.6mm"></div>
+  <div class="dot mac" style="left: 352.53mm; top: 159.6mm"></div>
+
+  <div class="ev up grp mac" style="left: 375.97mm; width: 38mm; top: 13mm; height: 146.6mm">
+    <div class="it mac"><time>August 338 BCE</time><p><b>Chaeronea:</b> Philip beats Athens and Thebes.</p></div>
+    <div class="it mac"><time>338/7 BCE</time><p><b>At Corinth</b> the Greeks make Philip their general for a war on Persia; Sparta refuses.</p></div>
+    <div class="it mac"><time>336 BCE</time><p><b>Philip is stabbed</b> at Aigai by a bodyguard with a grievance against the court. <span class="xref" data-chapter="36">Chapter 36</span></p></div>
+  </div>
+  <div class="dot mac" style="left: 380.66mm; top: 159.6mm"></div>
+
+  <!-- ============ Thinkers and writers: left page ============ -->
+  <div class="ev lo grp" style="left: 74.12mm; width: 40mm; top: 180mm; padding-top: 1.6mm">
+    <div class="it"><time>425 BCE</time><p><b>Aristophanes’ <i>Acharnians</i></b> wins first prize.</p></div>
+    <div class="it"><time>424 BCE</time><p><b>Thucydides</b> comes too late to save Amphipolis; he is exiled for 20 years.</p></div>
+    <div class="it"><time>423 BCE</time><p><b><i>Clouds</i></b> mocks Socrates. <span class="xref" data-chapter="34">Chapter 34</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 78.81mm; top: 180mm"></div>
+  <div class="dot lo" style="left: 83.5mm; top: 180mm"></div>
+
+  <div class="ev lo grp" style="left: 139.75mm; width: 32mm; top: 180mm; padding-top: 1.6mm">
+    <div class="it"><time>411 BCE</time><p><b><i>Lysistrata</i>:</b> women seize the Acropolis treasury.</p></div>
+    <div class="it"><time>Early 405 BCE</time><p><b><i>Frogs</i></b> wins first prize. <span class="xref" data-chapter="33">Chapter 33</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 167.88mm; top: 180mm"></div>
+
+  <!-- ============ Thinkers and writers: right page ============ -->
+  <div class="ev lo" style="left: 233mm; width: 26.5mm; top: 180mm; padding-top: 1.6mm">
+    <time>399 BCE</time><p><b>Socrates</b> is tried for impiety and put to death. <span class="xref" data-chapter="34">Chapter 34</span></p>
+  </div>
+
+  <div class="ev lo" style="left: 261.12mm; width: 38mm; top: 180mm; padding-top: 1.6mm">
+    <time>Around 387 BCE</time><p><b>Plato</b> begins teaching at the Academy.</p>
+  </div>
+
+  <div class="ev lo grp" style="left: 308mm; width: 36mm; top: 180mm; padding-top: 1.6mm">
+    <div class="it"><time>367 BCE</time><p><b>Aristotle,</b> 17, joins the Academy for 20 years.</p></div>
+    <div class="it"><time>362 BCE</time><p><b>Xenophon</b> ends his history at Mantinea. <span class="xref" data-chapter="35">Chapter 35</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 319.72mm; top: 180mm"></div>
+
+  <div class="ev lo grp" style="left: 345.5mm; width: 36mm; top: 180mm; padding-top: 1.6mm">
+    <div class="it"><time>351 BCE</time><p><b>Demosthenes’ <i>First Philippic</i></b> warns Athens about Philip.</p></div>
+    <div class="it"><time>343/2 BCE</time><p><b>Philip hires Aristotle</b> to teach Alexander, then 13. <span class="xref" data-chapter="34">Chapter 34</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 365.42mm; top: 180mm"></div>
+
+  <!-- ============ Meanwhile, elsewhere ============ -->
+  <div class="ev lo el r" style="left: 151.31mm; width: 40mm; top: 180mm; padding-top: 56mm">
+    <time>By about 400 BCE</time><p><b>Egypt</b> has broken free of Persia; it stays free until the 340s.</p>
+  </div>
+  <div class="ev lo el r nodot" style="left: 234.12mm; width: 27mm; top: 180mm; padding-top: 56mm">
+    <time>About 387 BCE</time><p><b>Rome</b> falls to Gauls, says Polybius.</p>
+  </div>
+
+  <!-- notes -->
+  <div class="note" style="left: 12mm; top: 199mm; width: 58mm">
+    <h3>Reading the line</h3>
+    <p>Left page: 1 cm = about 2 years. Right page: 1 cm = about 4 years. Colors show who acts.</p>
+    <div class="key">
+      <span class="ath"><i></i>Athens</span>
+      <span class="spa"><i></i>Sparta</span>
+      <span class="theb"><i></i>Thebes</span>
+      <span class="mac"><i></i>Macedon</span>
+    </div>
+  </div>
+
+  <div class="note hand" style="left: 385mm; top: 186mm; width: 32mm">
+    <h3>What came next</h3>
+    <p>Philip’s son Alexander, Aristotle’s pupil, marches from Macedon to India. <span class="xref" data-chapter="37">Chapter 37</span></p>
+  </div>
+</section>

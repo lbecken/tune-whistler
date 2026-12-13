@@ -1,0 +1,299 @@
+{
+ "title": "The heartland of Macedon",
+ "description": "Inset map of the Thermaic Gulf. Pella, the later capital, and Aigai, the old royal seat; Beroia, Mieza and Dion; Mount Olympus. Pydna, taken 357, and Methone, taken 354, where Philip lost an eye. Potidaea, taken 356 and handed to Olynthus; Olynthus, destroyed 348. Modern coastline.",
+ "size": [
+  78,
+  43
+ ],
+ "bbox": [
+  21.85,
+  40.07,
+  23.62,
+  40.84
+ ],
+ "fit": "cover",
+ "accent": "#6E3B3B",
+ "layers": {
+  "relief": true,
+  "rivers": false
+ },
+ "areas": [
+  {
+   "coords": [
+    [
+     22.66,
+     40.0
+    ],
+    [
+     22.62,
+     40.27
+    ],
+    [
+     22.5,
+     40.32
+    ],
+    [
+     22.48,
+     40.52
+    ],
+    [
+     22.66,
+     40.57
+    ],
+    [
+     22.86,
+     40.64
+    ],
+    [
+     22.96,
+     40.8
+    ],
+    [
+     22.88,
+     41.12
+    ],
+    [
+     22.5,
+     41.3
+    ],
+    [
+     21.95,
+     41.25
+    ],
+    [
+     21.45,
+     41.02
+    ],
+    [
+     21.05,
+     40.72
+    ],
+    [
+     20.98,
+     40.38
+    ],
+    [
+     21.25,
+     40.1
+    ],
+    [
+     21.75,
+     39.97
+    ],
+    [
+     22.3,
+     39.98
+    ]
+   ],
+   "color": "#B9A6CC",
+   "opacity": 0.55,
+   "edge": "band",
+   "band": 4,
+   "smooth": 0.5
+  },
+  {
+   "coords": [
+    [
+     22.92,
+     40.56
+    ],
+    [
+     23.3,
+     40.62
+    ],
+    [
+     23.52,
+     40.5
+    ],
+    [
+     23.5,
+     40.25
+    ],
+    [
+     23.47,
+     40.12
+    ],
+    [
+     23.85,
+     39.97
+    ],
+    [
+     23.72,
+     39.86
+    ],
+    [
+     23.36,
+     40.03
+    ],
+    [
+     23.22,
+     40.18
+    ],
+    [
+     22.95,
+     40.34
+    ]
+   ],
+   "color": "#6E4C93",
+   "opacity": 0.55,
+   "edge": "band",
+   "band": 3,
+   "smooth": 0.4
+  },
+  {
+   "coords": [
+    [
+     23.62,
+     40.76
+    ],
+    [
+     23.7,
+     41.02
+    ],
+    [
+     23.98,
+     41.2
+    ],
+    [
+     24.4,
+     41.17
+    ],
+    [
+     24.58,
+     40.98
+    ],
+    [
+     24.42,
+     40.84
+    ],
+    [
+     24.12,
+     40.76
+    ],
+    [
+     23.88,
+     40.7
+    ]
+   ],
+   "color": "#9479B2",
+   "opacity": 0.6,
+   "edge": "band",
+   "band": 3,
+   "smooth": 0.5
+  }
+ ],
+ "labels": [
+  {
+   "text": "Thermaic Gulf",
+   "kind": "sea",
+   "lon": 22.83,
+   "lat": 40.275,
+   "size": 7,
+   "spacing": 0.12
+  },
+  {
+   "text": "THE HEARTLAND",
+   "kind": "region",
+   "lon": 22.2,
+   "lat": 40.8,
+   "size": 7.2,
+   "color": "#2E2620",
+   "weight": 600
+  },
+  {
+   "text": "Pella",
+   "lon": 22.52,
+   "lat": 40.75,
+   "kind": "capital",
+   "color": "#5B3A7A",
+   "sub": "later capital",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Aigai",
+   "lon": 22.32,
+   "lat": 40.48,
+   "kind": "city",
+   "color": "#5B3A7A",
+   "sub": "old royal seat",
+   "subSize": 7,
+   "pos": "SW",
+   "weight": 600
+  },
+  {
+   "text": "Beroia",
+   "lon": 22.2,
+   "lat": 40.52,
+   "kind": "city",
+   "color": "#2E2620",
+   "pos": "W"
+  },
+  {
+   "text": "Mieza",
+   "lon": 22.12,
+   "lat": 40.64,
+   "kind": "city",
+   "color": "#2E2620",
+   "pos": "N"
+  },
+  {
+   "text": "Dion",
+   "lon": 22.49,
+   "lat": 40.18,
+   "kind": "city",
+   "color": "#2E2620",
+   "pos": "W"
+  },
+  {
+   "text": "Methone",
+   "lon": 22.58,
+   "lat": 40.47,
+   "kind": "city",
+   "color": "#2E2620",
+   "sub": "taken 354:\nPhilip loses an eye",
+   "subSize": 7,
+   "pos": "NE",
+   "weight": 600
+  },
+  {
+   "text": "Pydna",
+   "lon": 22.61,
+   "lat": 40.4,
+   "kind": "city",
+   "color": "#2E2620",
+   "sub": "taken 357",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Olynthus",
+   "lon": 23.35,
+   "lat": 40.3,
+   "kind": "city",
+   "color": "#2E2620",
+   "sub": "destroyed 348",
+   "subSize": 7,
+   "pos": "NW",
+   "weight": 600
+  },
+  {
+   "text": "Potidaea",
+   "lon": 23.33,
+   "lat": 40.19,
+   "kind": "city",
+   "color": "#2E2620",
+   "sub": "taken 356, given to Olynthus",
+   "subSize": 7,
+   "pos": "W"
+  }
+ ],
+ "cartouche": false,
+ "legend": false,
+ "scalebar": {
+  "position": "top-right",
+  "km": 20,
+  "miles": false,
+  "box": false
+ }
+}
