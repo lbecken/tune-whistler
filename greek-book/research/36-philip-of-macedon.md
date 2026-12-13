@@ -540,6 +540,8 @@ A: plan of the 100 m mound with Tombs I–IV, heroon and museum shell. **Positio
 11. **"Olympias (or Alexander) had Philip killed."** Ancient rumour only (Plut. *Alex.* 10; Justin 9.7).
 12. **"Polyaenus 2.2.2"** (Livius) for the feigned retreat: it is 4.2.2.
 
+> **Verifier (popular errors):** **no. 1 is not a myth.** A cavalry charge led by Alexander is a common modern reconstruction (the Museum of Cycladic Art's own press release says Philip gave Alexander "the leadership of the cavalry"). The sources are silent, but under the rule "a standard scholarly reading is not a myth" it cannot be a Mythbuster. Turn it into a "How do we know?" note instead: "No ancient writer says Alexander was on horseback." No. 4: "dead heat" is Godley's translation, but Ch17 ruled the Greek ambiguous, so drop this one. No. 5 is hair-splitting rather than a myth. Nos. 7, 8, 9 and 11 are good. The replacement Mythbusters are in §8 and in the log.
+
 ---
 
 ## 5. STRIKING DETAILS (sourced)
@@ -552,6 +554,8 @@ A: plan of the 100 m mound with Tombs I–IV, heroon and museum shell. **Positio
 - 16-ray and 12-ray stars on the two gold chests (Maniatis 2025).
 - Diodorus and Pausanias disagree on whether Philip raised a trophy (2.10).
 - Theopompus wrote 58 books about Philip, much of it abuse (Polyb. 8.11; Diod. 16.3.8).
+
+> **Verifier (striking details):** all checked except the stars. **The "16-ray and 12-ray stars" are not in Maniatis 2025.** The 16-ray star on the main larnax can be seen in the photographs; print no ray count for the antechamber larnax. Strigils: the MCA room text has "92+ iron strigils" and "just 17 clay vases". For the three messages, add Perrin's own note that the coincidence was probably arranged (Plut. *Alex.* 3.8 n.). Pausanias says no Macedonian king set up trophies (9.40.7–9, Frazer I p. 496).
 
 ---
 
