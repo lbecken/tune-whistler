@@ -45,8 +45,11 @@
     .p7c41s2 .box.myth { gap: 2mm; }
     .p7c41s2 .box.myth .claim { font-size: 13pt; line-height: 16pt; }
     .p7c41s2 .box.myth .truth { font-size: 10pt; line-height: 14pt; }
-    .p7c41s2 .p7c41s2-lamp { margin: 0; display: flex; flex-direction: column; gap: 1.6mm; min-height: 0; }
-    .p7c41s2 .p7c41s2-lamp img { width: 100%; flex: 1; min-height: 0; object-fit: contain; object-position: 50% 0%; display: block; background: linear-gradient(#0F0F0F, #222021); }
+    .p7c41s2 .p7c41s2-lamp { display: grid; grid-template-columns: 46mm 1fr; column-gap: 3.4mm; min-height: 0; padding-top: 2mm; }
+    .p7c41s2 .p7c41s2-lampfig { margin: 0; position: relative; min-height: 0; }
+    .p7c41s2 .p7c41s2-lampfig img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+    .p7c41s2 .p7c41s2-lampside { display: flex; flex-direction: column; justify-content: space-between; gap: 3mm; min-height: 0; }
+    .p7c41s2 .p7c41s2-lampside .p7c41s2-how { margin-top: 0; }
 
     /* ======== the comparison table ======== */
     .p7c41s2 .p7c41s2-tab { display: grid; grid-template-columns: 6.4mm repeat(4, 1fr); grid-template-rows: auto 1fr auto auto auto auto auto auto auto; column-gap: 2.6mm; min-height: 0; }
@@ -103,12 +106,19 @@
   </div>
 
   <!-- frame -->
-  <section class="p7c41s2-pn" style="grid-column: c8 / c12e; grid-row: r4 / r5e">
+  <section class="p7c41s2-pn" style="grid-column: c8 / c12e; grid-row: r4 / r4e">
     <div class="text">
       <p>Athens, home of Plato’s Academy and Aristotle’s Lyceum <span class="xref" data-chapter="34">Chapter 34</span>, still drew them.</p>
     </div>
-    <div class="p7c41s2-how"><b>How do we know?</b>Most of these stories come from Diogenes Laertius, writing probably in the 3rd century CE, 500 years and more later. Many are legend.</div>
   </section>
+
+  <div class="p7c41s2-lamp" style="grid-column: c8 / c12e; grid-row: r5 / r8e">
+    <figure class="p7c41s2-lampfig"><img data-img="c41s2-lampstand" alt="Bronze statuette of a bearded philosopher in a cloak, standing on top of a lamp stand"></figure>
+    <div class="p7c41s2-lampside">
+      <div class="p7c41s2-how"><b>How do we know?</b>Most of these stories come from Diogenes Laertius, writing probably in the 3rd century CE, 500 years and more later. Many are legend.</div>
+      <p class="p7c41s2-cap"><b>What lasted.</b> A philosopher on a Roman bronze lamp stand, late 1st century BCE. Romans in Athens <span class="xref" data-chapter="42">Chapter 42</span></p>
+    </div>
+  </div>
 
   <!-- Diogenes and Alexander -->
   <aside class="p7c41s2-story" style="grid-column: c1 / c6e; grid-row: r9 / r12e">
@@ -144,10 +154,6 @@
     <p class="truth">Today an “epicure” loves fine food. But Epicurus wrote: “By pleasure we mean the absence of pain in the body and of trouble in the soul. It is not an unbroken succession of drinking-bouts and of revelry…” (Letter to Menoeceus, in Diogenes Laertius 10.131–132, tr. R. D. Hicks, 1925). The same letter recommends a simple, inexpensive diet.</p>
   </aside>
 
-  <figure class="p7c41s2-lamp" style="grid-column: c8 / c12e; grid-row: r6 / r8e">
-    <img data-img="c41s2-lampstand" alt="Bronze statuette of a bearded philosopher in a cloak, standing on top of a lamp stand">
-    <figcaption class="p7c41s2-cap"><b>What lasted.</b> A philosopher on a Roman bronze lamp stand, late 1st century BCE. Romans in Athens <span class="xref" data-chapter="42">Chapter 42</span></figcaption>
-  </figure>
 
   <!-- ===================== RIGHT PAGE: the comparison ===================== -->
   <div class="p7c41s2-tab" style="grid-column: c13 / c24e; grid-row: r1 / r12e">
