@@ -275,7 +275,8 @@ The exiles were recalled in 481/0 "on account of the advance of the army of Xerx
 3.2 [OK] **Checked at 18 by the deme.** Demesmen voted on age and free birth. One who appealed and lost "is sold by the state as a slave" (42.1, Kenyon p. 77) — high (4th century). Sensitive: see section 9.
     - **Verifier [OK]:** Kenyon 1895 p. 77, 42.1: 'he is sold by the state as a slave' exact (context: appeal lost). By the 300s BCE.
 
-3.3 Only adult male citizens voted: already printed in Ch. 13. Ch. 26 quantifies it (3.4–3.6).
+3.3 [OK] Only adult male citizens voted: already printed in Ch. 13. Ch. 26 quantifies it (3.4–3.6).
+    - **Verifier [OK]:** p3-c13-s2 prints: 'Only adult male citizens voted. Women of citizen families belonged to the community but had no vote; metics and slaves had none either.' Do not repeat that sentence; quantify instead.
 
 3.4 [HEDGE] **Adult male citizens c. 431 (ranges only).**
 - "ca 43,000 adult male citizens in the year 431" (Hansen 1976 p. 132) — medium.
