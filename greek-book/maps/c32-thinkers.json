@@ -1,0 +1,110 @@
+{
+ "title": "Where the new thinkers came from",
+ "description": "The Aegean about 450 BCE, with the home cities of the thinkers who brought new ideas to Athens: Clazomenae (Anaxagoras), Abdera (Protagoras, Democritus) and Elis (Hippias); Lampsacus, where Anaxagoras died, and Aegospotami, where a stone fell from the sky about 467 BCE. Leontini in Sicily (Gorgias) lies off the map to the west. Coordinates from the Pleiades gazetteer as verified in the Chapter 32 dossier; Elis (Pleiades 570220) checked by the writer.",
+ "size": [
+  109.2,
+  102
+ ],
+ "bbox": [
+  20.9,
+  36.6,
+  28.0,
+  41.25
+ ],
+ "fit": "contain",
+ "accent": "#1D5C85",
+ "layers": {
+  "relief": true
+ },
+ "cartouche": {
+  "title": "Where the Ideas Came From",
+  "subtitle": "c. 480–400 BCE · modern coastline",
+  "position": "top-left",
+  "size": 10.5
+ },
+ "legend": false,
+ "scalebar": {
+  "position": "bottom-right",
+  "miles": true
+ },
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 25.0,
+   "lat": 38.95
+  },
+  {
+   "text": "THRACE",
+   "kind": "region",
+   "lon": 25.6,
+   "lat": 41.12
+  },
+  {
+   "text": "Athens",
+   "kind": "capital",
+   "lon": 23.72,
+   "lat": 37.97,
+   "size": 8.4,
+   "weight": 700,
+   "pos": "SE",
+   "sub": "where they taught",
+   "subSize": 7
+  },
+  {
+   "text": "Clazomenae",
+   "kind": "city",
+   "lon": 26.77,
+   "lat": 38.36,
+   "pos": "N",
+   "sub": "Anaxagoras",
+   "subSize": 7
+  },
+  {
+   "text": "Abdera",
+   "kind": "city",
+   "lon": 24.97,
+   "lat": 40.93,
+   "pos": "SE",
+   "sub": "Protagoras, Democritus",
+   "subSize": 7
+  },
+  {
+   "text": "Elis",
+   "kind": "city",
+   "lon": 21.37,
+   "lat": 37.89,
+   "pos": "E",
+   "sub": "Hippias",
+   "subSize": 7
+  },
+  {
+   "text": "Lampsacus",
+   "kind": "site",
+   "lon": 26.7,
+   "lat": 40.35,
+   "pos": "E",
+   "sub": "Anaxagoras dies",
+   "subSize": 7
+  },
+  {
+   "text": "Aegospotami",
+   "kind": "site",
+   "lon": 26.6,
+   "lat": 40.33,
+   "pos": "W",
+   "sub": "stone falls, c. 467",
+   "subSize": 7
+  },
+  {
+   "text": "← Leontini, Sicily:\nGorgias",
+   "kind": "note",
+   "lon": 21.0,
+   "lat": 36.78,
+   "size": 7,
+   "symbol": "none",
+   "anchor": "start",
+   "halo": "sea"
+  }
+ ]
+}
