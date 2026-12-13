@@ -7025,11 +7025,17 @@
     "source": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_(6000_x_3730).jpg",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Alexander_Mosaic_%286000_x_3730%29.jpg/3840px-Alexander_Mosaic_%286000_x_3730%29.jpg",
-    "width": 3840,
-    "height": 2387,
+    "width": 3694,
+    "height": 2031,
     "note": "",
     "ref": "File:Alexander Mosaic (6000 x 3730).jpg",
     "credit": "https://www.flickr.com/photos/ancientartpodcast/24888809232",
+    "crop": [
+      0,
+      0.075,
+      0.962,
+      0.851
+    ],
     "max": 4800,
     "sourceSize": [
       6000,
@@ -7108,6 +7114,40 @@
       0.205,
       0.45,
       0.6
+    ]
+  },
+  "c37s3-bucephalus-print": {
+    "file": "assets/img/c37s3-bucephalus-print.jpg",
+    "title": "Alexander Mastering Bucephalus, ca. 1540–45, etching (Léon Davent); Metropolitan Museum of Art 337380",
+    "author": "Léon Davent",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/337380",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/dp/original/DP855016.jpg",
+    "width": 1772,
+    "height": 2600,
+    "note": "",
+    "ref": "337380",
+    "credit": "The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1928 (28.91.31)"
+  },
+  "c37s3-getty-hephaistion": {
+    "file": "assets/img/c37s3-getty-hephaistion.jpg",
+    "title": "Portrait of Hephaistion, about 320 BCE, marble; J. Paul Getty Museum 73.AA.28",
+    "author": "J. Paul Getty Museum (Open Content)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Head_of_Hephaistion.jpeg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Head_of_Hephaistion.jpeg/3840px-Head_of_Hephaistion.jpeg",
+    "width": 2002,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Head of Hephaistion.jpeg",
+    "credit": "http://www.getty.edu/art/collection/objects/7037/unknown-maker-portrait-of-hephaistion-greek-about-320-bc/",
+    "sourceSize": [
+      5545,
+      7200
     ]
   },
   "c38s1-arsinoe-coin": {
