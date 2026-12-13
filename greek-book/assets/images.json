@@ -5192,6 +5192,63 @@
       2560
     ]
   },
+  "c30s1-loom": {
+    "file": "assets/img/c30s1-loom.jpg",
+    "title": "Women weaving at an upright loom, lekythos attributed to the Amasis Painter, c. 550–530 BCE (Met 31.11.10)",
+    "author": "Attributed to the Amasis Painter",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253348",
+    "origin": "url",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-32670-002.jpg",
+    "width": 2470,
+    "height": 1680,
+    "note": "Alternate Met view DP-32670-002 (loom side); credit The Metropolitan Museum of Art, Fletcher Fund, 1931 (31.11.10)",
+    "ref": "https://images.metmuseum.org/CRDImages/gr/original/DP-32670-002.jpg",
+    "crop": [
+      0.12,
+      0.3,
+      0.76,
+      0.42
+    ]
+  },
+  "c30s1-spinning-pyxis": {
+    "file": "assets/img/c30s1-spinning-pyxis.jpg",
+    "title": "Pyxis with women and spindle, Painter of Philadelphia 2449, c. 460 BCE (Met 06.1117a, b)",
+    "author": "Attributed to the Painter of Philadelphia 2449",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247535",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-19655-001.jpg",
+    "width": 2600,
+    "height": 1570,
+    "note": "",
+    "ref": "247535",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1117a, b)",
+    "crop": [
+      0.1,
+      0.36,
+      0.8,
+      0.42
+    ]
+  },
+  "c30s1-stele-met": {
+    "file": "assets/img/c30s1-stele-met.jpg",
+    "title": "Grave stele of a young woman and servant, Attic, c. 400–390 BCE (Met 36.11.1)",
+    "author": "Greek, Attic, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253505",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT11989.jpg",
+    "width": 1767,
+    "height": 2600,
+    "note": "",
+    "ref": "253505",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1936 (36.11.1)",
+    "assessment": "highlight"
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",

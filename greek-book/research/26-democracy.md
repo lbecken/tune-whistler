@@ -636,3 +636,230 @@ Leave the Pericles bust (BM, "Pericles Townley BM 549.jpg") to Ch. 25.
 - Livius.org ostracism list (pointer-grade).
 - Pleiades 205264674, 807514119, 97294452, 579885.
 - Commons file pages (section 7).
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 12–13 Dec 2026. Every numbered claim (1.1–1.33, 2.1–2.21, 3.1–3.12; 66) is tagged in place with a **Verifier** note; the victims table, numbers table, both diagrams, the chart, the comparison table, popular errors, striking details, quotations, images, connections, sensitive topics and open questions carry verifier notes too. Sources opened this session: Kenyon 1895 (`aristotleonathen00aris`), Kenyon 1891 (`aristotleonathen00arisrich`), Kenyon 1920 Oxford translation (`worksofaristotle0010wdro`, page images viewed), Ath. Pol. Greek (PerseusDL canonical-greekLit grc2), Perrin II and III, Crawley (Dent [1914]), Dakyns II (1892), Jowett *Republic* (1892) and *Politics* (1885), Starkie *Acharnians* (1909), Smyth Aeschylus I (1922), Godley III, Dakyns *Memorabilia* (Gutenberg #1177), Avalon *Federalist* 10, Hansen GRBS 17 (1976), Broneer Hesperia 7 (1938), Akrigg 2019 ch. 4 (Cambridge PDF), Lang/Camp *Athenian Citizen* (Picture Book 4, 2004, agathe.gr PDF), BMCR reviews by Sickinger (2020.08.16), Simonton (2020.10.40) and Hunt (2006.06.02), Agora object records (I 3965, I 3967, I 3272, I 2539, I 6524, B 146, B 728, B 822, B 1055, B 1056, P 2084) and the Tholos monument record, Met API 247975, Pleiades JSON, Commons API. Not openable: Gomme 1933 (archive.org restricted), Blok's review (Utrecht 403), Brenne previews, Philochorus, Dow 1939, Bishop 1970, Agora XXV/XXVIII, Camp *Short Guide*, ASCSA 2018 interview.
+
+**Tally (numbered claims): 38 OK, 9 FIXED, 18 HEDGE, 1 CUT.** Sub-points cut inside claims: Cleon's 3 obols; Hansen/Blok 25,000 councillors needed; Kagan's "nine certain"; Megacles ">4000 votes"; Themistocles 1,611 Kerameikos ostraka; Callias and Callixenus as ostracized; Alcibiades the elder (from the safe list); Geraestus/Scyllaeum; the Tholos ΔΕ cup; "enslaved men held the rope"; the "1 in 10" share. Section-level: victims table 7 OK, 2 HEDGE, 3 CUT; numbers table 15 OK, 1 FIXED, 9 HEDGE; centrepiece HEDGE (usable with changes); kleroterion diagram FIXED; chart FIXED; comparison table FIXED (4 cells); popular errors 7 OK, 3 HEDGE; striking details 8 OK, 3 HEDGE; images 26 confirmed, 2 title corrections, 0 failures, 5 alternatives added; coordinates 4 OK.
+
+### 1. Corrections (before → after → source)
+
+1. **Ath. Pol. 21.4 quotation (1.2).** "…each should have a share of all these localities" → **"…each should have one portion in each of these three divisions"** (Kenyon 1895 p. 37).
+2. **Kenyon for chs 63.5–69 (2.5, 2.9, 2.10).** "cannot be quoted" → Kenyon's **1920 Oxford translation** (PD; *Works of Aristotle* X) contains them; quotable as "tr. F. G. Kenyon, 1920", or keep paraphrase. The 1891 first edition stops where 1895 does (checked).
+3. **Share of people who could vote (3.6; chart).** "1 in 6 to 1 in 10" → **"one in four at most, perhaps one in six or seven"** (arithmetic in section 2 note; Akrigg 2019; Hansen 1976).
+4. **Ostrakon deposit (2.16).** "over 8,500" → **"roughly 8,500"** found 1966–69 (Sickinger BMCR 2020.08.16).
+5. **Assembly pay (diagram panel, table).** "c. 400" → **"in the 390s BCE"** (Kenyon 1895 p. 77 n.: three obols "shortly before … 392").
+6. **Plutarch loci/pages.** Aristides anecdote *Arist.* 7.6, p. 233 → **7.7, pp. 233–235**; *Nic.* 11 p. ~252 → **p. 251** (Perrin).
+7. **Old Oligarch page/wording (3.7).** "a slave will not step aside to let you pass" → full Dakyns wording **"…to let you pass him in the street"**, **p. 278**.
+8. **Smyth *Suppliants* (1.13).** page "not fixed" → **p. 65** (Greek p. 64).
+9. **President's keys (1.19).** "keys of the treasuries and records" → **"the keys of the sanctuaries in which the treasures and public records of the state are preserved"** (Kenyon 1895 p. 83).
+10. **Kleroterion mechanics (2.5; diagram).** Added: five bars per room, two rooms per tribe; one white die per five tickets; court counters lettered from lambda; coloured staffs (Kenyon 1920).
+11. **Image titles.** #19 `…Water Clock 1.JPG` (uppercase); #26 confirmed `Θόλος Αρχαίας Αγοράς 1149.jpg`; #28 `…Ure Museum.JPG`.
+12. **Comparison table.** Dates "c. 450–322" → "400s–300s BCE"; pay cell; "constitutional rights" → "rights protected by law"; "small juries" → "juries".
+
+### 2. Cuts
+
+- Cleon raised jury pay from 2 to 3 obols (scholion; not opened).
+- Callias "the Mede", Callixenus and Alcibiades the elder as ostracized (Livius only).
+- Megacles' ">4,000 votes" and Themistocles' 1,611 Kerameikos ostraka (Brenne previews not opened).
+- "Enslaved men held the red rope" (Picture Book 4 only; no ancient source opened).
+- Geraestus/Scyllaeum exile limits (disputed text).
+- Blok/Hansen "25,000 citizens needed to fill the Council"; Kagan 1961 "nine certain".
+- The Tholos ΔΕ cup; "Limos" ostrakon unless re-checked (ASCSA 2018).
+- "6,000 needed for the vote on whether to hold an ostracism" (Hansen 1976 p. 120: unfounded).
+- Building dates for the Old/New Bouleuterion and Eponymous Heroes (Camp not opened).
+- "Herodotus uses 'democracy' of the Ionian cities" as Mythbuster support.
+
+### 3. Residual risks the writers must hedge
+
+**Spread 1**
+- Almost every number (40 Assemblies, prytany lengths, pay rates, 6,000 jurors aged 30, 201/401/501 juries, allotment machine, ballots) is **by the 300s BCE** (Aristotle, about 330). Only these are 5th-century: Cleisthenes' tribes/trittyes/demes/Council of 500 (508/7); generals by tribe (c. 501); first ostracism 488/7; archons by lot 487/6; Ephialtes 462/1; jury pay (450s); citizen-mother law 451/0; "Councillors of the Bean" and Council pay (by 411); ruddled rope (425); Pnyx I.
+- Assembly attendance: Hansen's 6,000 is a maximum for Pnyx I, and his capacity figures are disputed.
+- The red rope: Aristophanes (425) and a scholion; who held it is uncertain.
+- Councillors aged 30: implied by Xenophon only.
+- Thuc. 2.65.9 ("first citizen") belongs to Ch. 25.
+
+**Spread 2**
+- Ostracism quorum: Plutarch (6,000 in all) vs. Philochorus (apparently 6,000 against one man). Print both.
+- Dates: Themistocles "about 471", Hyperbolus "about 417–415", Thucydides son of Melesias "about 443".
+- Broneer's well: that the 190 ostraka were prepared for 482 and never used is Broneer's interpretation (1938); helpers for people who could not write vs. organised campaigns is open. Kerameikos: 28 matching-hand groups (Brenne via Sickinger).
+- Objects: kleroteria all 4th century or later (I 3967 is 3rd century, Council use); bronze tickets and ballots 4th century; the ballot box late 5th century; the klepsydra original about 400 BCE, displayed as a reconstruction.
+- Speech times in "minutes" are modern conversions (2 choes ≈ 6 min, Picture Book 4).
+
+**Spread 3**
+- Population: ranges only; no total (Akrigg 400,000+ vs. printed Ch. 13 150,000–250,000). **Final-pass flag for Ch. 13:** its chart prints 30,000–60,000 adult male citizens with "Everyone perhaps 150,000–250,000" for the 400s; at 60,000 men, citizen families alone would be about 200,000–240,000, and Akrigg argues 400,000 or more for 431. Ch. 26 should avoid printing any total.
+- Old Oligarch: unknown author, later 400s; hostile witness.
+- Plato and Aristotle quotations are critics' views; label as such.
+
+### 4. Verified coordinates (Pleiades JSON reprPoint, opened 13 Dec 2026; 2 decimals)
+
+| Place | Pleiades ID | Lat, Lon | Status |
+|---|---|---|---|
+| Pnyx | 205264674 | 37.97, 23.72 | OK |
+| Agora of Athens | 807514119 | 37.98, 23.72 | OK |
+| Kerameikos | 97294452 | 37.98, 23.72 | OK |
+| Athenae | 579885 | 37.97, 23.72 | OK |
+
+### 5. Safe for the diagrams
+
+**Centrepiece "How Athenian democracy fitted together — as Aristotle describes it, about 330 BCE"**
+
+| Element | Figure | Source | Certainty |
+|---|---|---|---|
+| Citizens | men 18+, citizen father and mother; checked by the deme | Ath. Pol. 42.1 | attested (300s) |
+| Demes | about 140 | Picture Book 4 p. 10; Ch. 15 | approximate |
+| Trittyes | 30 (10 city, 10 coast, 10 inland) | 21.4 | attested (508/7) |
+| Tribes | 10, one trittys from each region; heroes chosen by Delphi from 100 names | 21.4–6 | attested |
+| Council | 500 = 50 × 10, by lot, aged 30+, at most twice in life | 43.2, 62.3; Xen. *Mem.* 1.2.35 | attested (age implied) |
+| Prytanies | 4 × 36 + 6 × 35 = 354 days | 43.2 | attested (300s) |
+| President | one day and one night, once in a life; keys and seal; a third of the prytanes sleep in the Tholos | 44.1 | attested (300s) |
+| Assembly | Pnyx, 40 meetings a year, show of hands; agenda from Council | 43.3–6, 45.4 | attested (300s) |
+| Courts | 6,000 jurors aged 30+; juries of 201/401 (private), usually 501 (public), up to 1,501 | 24.3, 53.3, 63.3, 68.1 | attested (68.1 damaged) |
+| Magistrates | mostly allotted, one year, often boards of ten; about 700 at home | 43.1, 24.3 | attested / approximate |
+| Elected | 10 generals, re-electable; a few finance officers | 43.1, 61, 62.3 | attested |
+| Checks | dokimasia before office; euthyna after; ostracism question in 6th prytany | 45.3, 48, 54–55, 43.5 | attested |
+| Outside the system (greyed) | women, metics, enslaved people: no vote, no office, no jury | 42.1 | attested |
+| Must NOT draw | a parliament/president; Areopagus above the Assembly; 6,000 at every meeting; 5th-century meeting counts; deme quotas as numbers | | |
+
+**Kleroterion diagram** (label "as described about 330 BCE; reconstruction")
+
+| Element | Status | Source |
+|---|---|---|
+| Stone slab with columns of slots; side tube | attested (text + I 3967) | Ath. Pol. 64; Agora I 3967 |
+| Five columns (bars) per machine, two per tribe | attested (text) | Ath. Pol. 64.2; Picture Book 4 p. 24 |
+| Ticket: name, father, deme, section letter A–K | attested | 63.4; B 822; Met 07.286.95 |
+| Dice, white and black; one white per five tickets; white row serves, black row goes home | attested | 64.2–3 (Kenyon 1920 and note) |
+| Court counter lettered from lambda; coloured staff | attested | 63.2, 64.4–65.2 |
+| Funnel top, release device bottom | reconstructed | Picture Book 4 p. 26; Dow/Bishop unopened |
+| Do NOT show | 5th-century date; a crank; tube dimensions; I 3967's 11 rows as the lawcourt machine | |
+
+### 6. Already-printed overlaps
+
+See the verifier note under Connections (exact wording). Summary: p3-c15-s2 (508/7, ten tribes, Council of 500, about 140 demes, first ostracism 488/7 Hipparchus son of Charmus; thetes "a seat in the Assembly and the juries"); p3-c13-s2 (ostracisms in the Agora; "Only adult male citizens voted…"; population chart); p3-c13-s1 (citizens' city-names); p4-c21-s1 (Mardonius' democracies, 492); p4-c23-s1 (paid rowers; "rowing-pad and the oar"; pointer to Ch. 26); p4-c23-s2 (Aristides "the best and the justest man at Athens"); p4-c23-s3 (Themistocles "Later ostracized…"); p4-c99-timeline (Themistocles ostrakon caption "Themistocles son of Neocles"; image p4tl-ostrakon-themistocles). Broneer's 190 ostraka in 14 hands: **not printed anywhere**. Only conflict: population total (Ch. 13), flagged above.
+
+### 7. Safe-to-print summary (final wording; BCE; American spelling as in the printed spreads)
+
+**Spread 1 — How it worked**
+1. In 508/7 BCE Cleisthenes reorganized the Athenians into ten new tribes, "with the object of intermixing the members of the different tribes, so that more persons might have a share in the franchise" (Aristotle, *Athenian Constitution* 21, tr. Kenyon, 1895).
+2. He split Attica's roughly 140 villages and city wards (demes) into 30 groups: ten in and around the city, ten on the coast and ten inland. Each tribe got one group from each region, so every tribe mixed townsmen, farmers and fishermen.
+3. Men were known by their deme, like a surname: "Pericles son of Xanthippus, of Cholargus".
+4. The ten tribes were named after heroes picked by the oracle at Delphi from a list of 100.
+5. Each tribe sent 50 men a year to a Council of 500, chosen by lot. By Aristotle's time no one could serve more than twice in his life, and councillors had to be at least 30.
+6. By the 300s BCE each tribe's 50 took turns as the Council's standing committee for a tenth of the year (35 or 36 days). They ate together in the round Tholos, built about 470 BCE.
+7. Every day one of them was drawn by lot to be president for "a night and a day". He held the public seal and the keys of the temples where the city's money and records were kept, and he could never hold the post again.
+8. The Assembly met on the Pnyx hill. By the 300s BCE it met 40 times a year, four times in each tenth of the year. How often it met in the 400s is not known.
+9. The Assembly could vote only on matters the Council had first prepared and put on its agenda (by the 300s BCE).
+10. Any citizen had the right to speak, and votes were taken by show of hands. In Aeschylus' play *The Suppliants* (probably the 460s BCE), the air "bristled with right hands held aloft" as an assembly voted (tr. H. W. Smyth, 1922).
+11. In the 400s BCE the meeting place on the Pnyx probably held about 6,000 people, on one modern estimate. The Assembly was open to all citizens, but most did not attend.
+12. For a few special decisions, at least 6,000 citizens had to take part (by the 300s BCE).
+13. In 425 BCE Aristophanes joked that citizens gossiped in the marketplace and "up and down they scamper from the ruddled rope" (tr. W. J. M. Starkie, 1909): a rope smeared with red paint swept them toward the Assembly. An ancient note says anyone it marked was fined.
+14. There was no pay for going to the Assembly in Pericles' time. It began in the 390s BCE, at one obol, then two, then three. By Aristotle's day it was a drachma, and nine obols for the main meeting.
+15. Almost all officials were chosen by lot, usually for one year and often in boards of ten. Only the ten generals and a few finance officers were elected (by the 300s BCE).
+16. Aristotle wrote that "the appointment of magistrates by lot is democratical, and the election of them oligarchical" (*Politics*, tr. B. Jowett, 1885). To Athenians, elections favored the rich and famous; the lottery was the democratic method.
+17. Generals could be re-elected every year. Plutarch says Pericles held power for fifteen years "by means of his annual tenure of the office of general" (tr. B. Perrin, 1916). (Ch. 25 territory: use only if Ch. 25 does not.)
+18. Before taking office, a man was questioned in public: "Who is your father, and of what deme? … who is your mother?", whether he treated his parents well, paid his taxes and had served in the army, and finally: "Does anyone wish to make any accusation against this man?" (*Athenian Constitution* 55, tr. Kenyon, 1895). It tested birth and behavior, not skill.
+19. After his year, every official's accounts were checked, and any citizen could bring a charge.
+20. The lottery came in stages: generals one per tribe from about 501 BCE; the nine archons chosen by lot from 487/6; the Areopagus council stripped of most powers by Ephialtes in 462/1.
+21. Pericles introduced pay for jurors in the 450s BCE; critics said it lowered the quality of juries.
+22. By 411 BCE councillors were paid and were called "the Councillors of the Bean" (Thucydides, tr. R. Crawley), after the beans used in their lottery.
+23. Aristotle claims that in the 470s more than 20,000 Athenians lived on public pay, including "6,000 jurymen, 1,600 bowmen, 1,200 Knights, 500 members of the Council" (*Athenian Constitution* 24, tr. Kenyon, 1895), a rough, round total.
+24. By the 300s BCE jurors received three obols a day, councillors five and archons four. A drachma (six obols) was about a skilled worker's daily wage in the late 400s.
+
+**Spread 2 — Juries and ostracism**
+25. Any citizen over 30 who owed the state nothing could be a juror; 6,000 were enrolled each year (by the 300s BCE).
+26. Juries were huge: 201 or 401 citizens for private cases, usually 501 for public ones, and up to 1,501 for the biggest trials. A tied vote went in favor of the defendant.
+27. There was no professional judge to direct the jurors and no paid lawyer in court. People spoke for themselves, though some bought speeches from professional speechwriters. Jurors voted without discussing the case.
+28. Each juror had a ticket with his name, his father's name, his deme and a letter from A to K. Surviving tickets, from the 300s BCE, are bronze strips about 11 cm long.
+29. On a court day, the tickets were slotted into a stone allotment machine (kleroterion). Black and white dice dropped down a tube decided, row by row, who served: white, the row of five men was in; black, they went home (described about 330 BCE).
+30. Each chosen juror then drew a lettered token telling him which court to go to, so no one could know in advance who would judge a case.
+31. The marble kleroterion in the Agora Museum (inventory I 3967), 0.59 m tall as preserved and 0.73 m wide, has eleven rows of slots. It dates from the 200s BCE and was probably used for Council business.
+32. Speeches were timed by a water clock. The Agora's example, marked with the tribe name Antiochis and "two choes" (about six quarts), dates from about 400 BCE; it ran for about six minutes. The one on display is a modern reconstruction.
+33. In big cases each side got ten choes of water (very roughly half an hour) plus three for a reply; the clock was stopped while laws and evidence were read (by the 300s BCE).
+34. Jurors voted with two bronze discs: one with a hollow axle (for the prosecutor) and one with a solid axle (for the defendant). Holding them with fingers over the axle ends, each dropped the one that counted into a bronze urn and the other into a wooden one: "'The pierced ballot for the plaintiff, the solid for the defendant'" (*Athenian Constitution* 68, tr. Kenyon, 1920).
+35. Some surviving ballots, from the 300s BCE, are stamped "public ballot" and measure about 6 cm across.
+36. Ostracism was a vote to send a powerful man away. Each year the Assembly voted on whether to hold one.
+37. Plutarch says: "Each voter took an ostrakon, or potsherd, wrote on it the name of that citizen whom he wished to remove from the city, and brought it to a place in the agora which was all fenced about with railings" (tr. B. Perrin, 1914).
+38. Plutarch says the vote counted only if at least 6,000 ostraka were cast; another ancient writer seems to say one man needed 6,000 votes against him. Historians still disagree.
+39. The man with most votes had to leave for ten years, but kept his property and its income, and faced no charge or trial. Plutarch: "ostracism was not a penalty" (tr. B. Perrin, 1914).
+40. Aristotle says the law was aimed at men who might become tyrants, because Peisistratus had used his position as a popular leader and general to seize power.
+41. The first man ostracized was Hipparchus son of Charmus, in 488/7 BCE; others included Megacles, Xanthippus (Pericles' father), Aristides (482), Themistocles (about 471), Cimon (461) and Thucydides son of Melesias (about 443). Only about ten ostracisms are securely known.
+42. The last was Hyperbolus, about 417–415 BCE, when the rivals Nicias and Alcibiades combined their supporters against him, Plutarch says. Ostracism was never used again.
+43. Plutarch tells that a voter who could not write asked Aristides himself to write "Aristides" on his sherd; asked what Aristides had done to him, the man said: "'None whatever … I don't even know the fellow, but I am tired of hearing him everywhere called "The Just."'" (tr. B. Perrin, 1914). Plutarch wrote nearly 600 years later.
+44. Thousands of ostraka survive: 1,145 catalogued from the Agora and more than 9,000 from the Kerameikos, about 8,500 of them from one deposit probably of 471 BCE.
+45. In 1937 a well on the north slope of the Acropolis yielded 190 ostraka with Themistocles' name, written by only 14 hands (one man wrote 51). They were made on matching new cups and bowls (Broneer, 1938).
+46. Their excavator thought Themistocles' opponents prepared them for the vote of 482 BCE, to hand to citizens who could not write, and that they were never used. Others see such batches as organized campaigning.
+47. Votes were cast against Pericles too, but he was never ostracized. One ostrakon calls a man named Kallixenos "the traitor".
+48. After counting, ostraka were treated like rubbish; many were shoveled into potholes in the roads.
+
+**Spread 3 — Who was left out, and us**
+49. From 451/0 BCE, on Pericles' motion, only men with an Athenian father and an Athenian mother could be citizens (Ch. 25 gives the story).
+50. At 18 a young man's deme voted on his age and free birth. By the 300s BCE, one who appealed and lost "is sold by the state as a slave" (tr. Kenyon, 1895).
+51. Around 431 BCE there were perhaps 40,000–60,000 adult male citizens (modern estimates).
+52. Modern estimates for enslaved people in Attica range from about 20,000 to about 115,000; for adult metics (free foreigners), from about 10,000 to 30,000, with some estimates much higher. No census survives for 431 BCE.
+53. Only adult male citizens voted: fewer than one person in four in Attica, and perhaps only one in six or seven.
+54. Women of citizen families could not vote, speak in the Assembly or sit on juries; metics and enslaved people had no political rights at all (Ch. 30 tells their lives).
+55. A hostile Athenian, the "Old Oligarch", admitted: "it is the people who man the fleet, and put round the city her girdle of power" (tr. H. G. Dakyns, 1892).
+56. Thucydides has Pericles say: "Its administration favours the many instead of the few; this is why it is called a democracy" (tr. R. Crawley).
+57. The word *dēmokratia* joins *dēmos*, "the people", and *kratos*, "power".
+58. Plato mocked democracy as "a charming form of government, full of variety and disorder, and dispensing a sort of equality to equals and unequals alike" (tr. B. Jowett, 1892).
+59. Aristotle: "One principle of liberty is for all to rule and be ruled in turn" (*Politics*, tr. B. Jowett, 1885).
+60. Modern democracies mostly elect representatives; Athenian citizens voted in person and filled most offices by lottery. In 1787 James Madison argued that such a "pure democracy" could "admit of no cure for the mischiefs of faction" (*Federalist* 10).
+
+**Mythbusters (one per spread, distinct from Ch. 25's):**
+- S1: MYTH "Democracy means elections." TRUTH: In Athens most officials were picked by lottery; Aristotle called election the oligarchic method (items 15–16).
+- S2: MYTH "Ostracism was a punishment for crimes." TRUTH: No charge, no trial, property kept, home after ten years (item 39; word it "not a punishment for a crime").
+- S3: MYTH "Athens invented democracy for everyone." TRUTH: Only adult male citizens, perhaps one person in four to seven, could vote (items 51–54).
+
+### 8. Do not print
+
+- "Enslaved men herded citizens with the rope" as fact.
+- "1 in 6 to 1 in 10"; any single population figure; any total population for 431 (conflicts with Ch. 13).
+- "6,000 had to attend every Assembly"; 6,000 for the preliminary ostracism vote.
+- Assembly pay "c. 400" (use 390s); pay rates, 40 meetings, 201/501 juries or the allotment machine as Pericles' Athens without "by the 300s BCE".
+- Cleon raising jury pay; Callias, Callixenus or Alcibiades the elder as ostracized; Megacles' 4,000 votes; Geraestus/Scyllaeum.
+- Thuc. 2.65.9 "first citizen" (Ch. 25's); *Per.* 16.3 if Ch. 25 uses it; the "rowing-pad" quote (printed).
+- "Kenyon 1895" credit for anything from chs 63.5–69 (credit "tr. Kenyon, 1920" or paraphrase).
+- Picture Book 4 sentences verbatim (copyright); "four times a month" (its error).
+- The displayed klepsydra as an ancient original; I 3967 as a 5th-century or lawcourt machine.
+- Themistocles "exiled for pro-Persian sympathies" as the reason for his ostracism.
+- Building dates for the Bouleuteria and Eponymous Heroes (unchecked).
+
+### 9. Image list (verified; (a) museum record opened, (b) Commons page/API only; all thumbnails listed were viewed)
+
+| id suggestion | File / record | Author, licence | Status | Caption facts (safe) | Flags |
+|---|---|---|---|---|---|
+| c26s2-ostraka-themistocles | `File:Ostraka against Themistocles, 482 BC, Agora Museum Athens, 080634.jpg` (3471×2311) | Zde, CC BY-SA 4.0 | (b), viewed | Ostraka with Themistocles' name on cup bases, Agora Museum, Athens; probably from Broneer's well | Greek state; do not print "482" as fact (Broneer's dating) |
+| c26s2-well-ostraka | `File:Ostraka prepared for an ostracism of Themistocles from a well … (13896444280).jpg` (3857×3264) | Carole Raddato, CC BY-SA 2.0 | (b), viewed | Ostraka naming Themistocles, from a well on the Acropolis north slope (found 1937), Agora Museum | Greek state |
+| alt | `File:Ostraka in the Ancient Agora Museum 05.jpg` (4000×3000) | Dorieo, CC BY-SA 4.0 | (b) | same deposit | Greek state |
+| alt | `File:Ostrakon with the name of Themistokles.JPG` (2288×1712) | Han borg, PD (uploader's claim) | (b), viewed | Themistocles kylix-base ostrakon | not the printed file, but same subject as p4tl: avoid |
+| c26s2-aristides | `File:Aristides Ostrakon at the Stoa of Attalos Museum.jpg` (2881×2161) | Nikos Kitsakis, CC BY 4.0 | (b), viewed | "Aristeides son of Lysimachos", Agora Museum; Aristides ostracized 482 BCE | Greek state |
+| alt | `File:AGMA Ostrakon Cimon.jpg` (800×506) | Marsyas, CC BY-SA 2.5 | (b) | Cimon ostrakon, Agora Museum; ostracized 461 | low-res |
+| c26s2-pericles-ostrakon | `File:Perikles Ostracization.jpg` (1280×851) | Wally Gobetz, CC BY 2.0 | (b) | Ostrakon naming Pericles, Agora Museum; he was never ostracized | Greek state; Ch. 25 also lists it: Ch. 26 owns |
+| alt | `File:Ostraka against Megacles.jpg` (3954×2418) | Tilemahos Efthimiadis, CC BY 2.0 | (b) | Ostraka naming Megacles son of Hippocrates, Museum of Cycladic Art (display), Athens | museum identification not confirmed |
+| c26s2-ostraka-mixed | `File:Ostraka in the Ancient Agora Museum 03.jpg` (4000×3000) | Dorieo, CC BY-SA 4.0 | (b), viewed | Ostraka with several names, Agora Museum | Greek state; name identifications per Commons only |
+| alt | `File:11 - Stoà of Attalus Museum - Ostracism against Xanthippos (484 BC) …jpg` (1015×808) | G. Dall'Orto, PD | (b) | Xanthippus ostrakon, Agora Museum | low-res |
+| alt (not Greek state) | `File:Ancient Greece Ostraca for Ostracism (27964951973).jpg` (5184×3456) | Gary Todd, CC0 | (b) | Ostraka, Museum of Cycladic Art, Athens | names not identified |
+| c26s2-kleroterion | `File:Kleroterion, AGMA, 225287.jpg` (5419×3606) | Zde, CC BY-SA 4.0 | (b) viewed; record I 3967 (a) | Marble allotment machine, 200s BCE, Agora Museum; 0.59 × 0.73 m as preserved; eleven rows of slots | Greek state; match to I 3967 by shape only |
+| alt | `File:AGMA Kleroterion 2.jpg` (4000×2638) / `File:AGMA Kleroterion 1.jpg` (2852×2236) | Dorieo CC BY-SA 3.0 / Sharon Mollerus CC BY 2.0 | (b) | same | |
+| alt | `File:Kleroterion or allotment machine … 162 BC.jpg` (2925×4000) | TimeTravelRome, CC BY 2.0 | (b) | Allotment machine, Epigraphic Museum, Athens (EM 13255), Hellenistic | date per Commons only |
+| alt (not Greek state) | `File:Reconstructed Kleroterions in the Ure Museum.JPG` (2558×3805) | Philafrenzy, CC0 | (b) | Modern reconstructions, Ure Museum, University of Reading | label "modern model" |
+| c26s2-ballots | `File:Athenian oficial secret ballots - AGMA.jpg` (4650×1989) | Dorieo, CC BY-SA 4.0 | (b) viewed; B 728/B 1055 (a) | Bronze jurors' ballots, 300s BCE, about 6 cm across; hollow axle = guilty, solid = not guilty; Agora Museum | Greek state |
+| alt | `File:Athenian Secret Ballot.jpg` (2084×894) | Sharon Mollerus, CC BY 2.0 | (b) | same | |
+| **c26s2-pinakion-met (best licence)** | Met 07.286.95 (objectID 247975; image DP20406) | The Met, CC0 | (a) API + image viewed | Bronze juror's identification ticket, Attic, 300s BCE, 2.2 × 11.4 cm, Metropolitan Museum of Art, New York | none |
+| alt | `File:Bronze pinakia, AGMA, 225284.jpg` (3760×2501) | Zde, CC BY-SA 4.0 | (b) viewed | Bronze jurors' tickets, Agora Museum; caption "300s BCE" | Greek state |
+| alt (BM) | `File:Pinakion Archilochos.jpg` (1929×411) | Drono1, CC BY-SA 3.0 | (b) | Bronze juror's ticket of Archilochus of Phaleron, about 370–362 BCE, British Museum (per Commons) | BM photo terms; not confirmed on BM site |
+| c26s2-klepsydra | `File:AGMA Klepsydra - Water Clock 1.JPG` (6700×5025; also `…2.JPG`) | Dorieo, CC BY-SA 4.0 | (b) viewed; P 2084 (a) | Modern reconstruction of a clay water clock of about 400 BCE marked for the tribe Antiochis; holds 2 choes (about six quarts), about six minutes; Agora Museum | Greek state; must say "reconstruction" |
+| alt | `File:AGMA Clepsydre.jpg` (800 px), Marsyas CC BY-SA 2.5; `File:3206 - Athens - Stoà of Attalus Museum - Water clock (reconstruction) …jpg` (1880×2816), G. Dall'Orto, "Attribution" | | (b) | same | |
+| c26s1-pnyx | `File:The Pnyx plateau on 23 September 2018.jpg` (6000×4000) | George E. Koronaios, CC0 | (b) | The Pnyx with the speakers' platform, Acropolis behind; visible remains mostly from the rebuilding of about 330 BCE | Greek site |
+| alt | `File:Pnyx Bema 1.jpg` (4000×3000) | Tomisti, CC BY-SA 4.0 | (b) | Speakers' platform (bema), Pnyx; 300s BCE phase | |
+| c26s1-tholos | `File:Θόλος Αρχαίας Αγοράς 1149.jpg` (4632×3464) | C messier, CC BY-SA 4.0 | (b) | Foundations of the Tholos, Agora, built about 470 BCE (Agora record) | Greek site |
+| alt | `File:Tholos del Agora de Atenas.JPG` (1280×960) | Dorieo, CC BY-SA 4.0 | (b) | same | |
+| alt | `File:Athens Agora Eponymous Heroes S end.jpg` / `File:Athens Agora New Bouleuterion from S.jpg` | Mark Landon, CC BY 4.0 (1991 photos) | (b) | Monument of the Eponymous Heroes (tribal notice board) / site of the New Council House, Agora | no dates in caption |
+| c26s1-tyranny-law | `File:IG II3 1 320 (1).jpg` (2345×6000) | Furius, CC0 | (b) viewed; record I 6524 (a) | Law against tyranny, 337/336 BCE: relief of Democracy crowning the People (Demos); marble, 1.57 m tall; Agora Museum | Greek state; it is 4th-century |
+| alt (illustration) | `File:Aristides and the Citizens.jpg` (1557×2177) | W. Rainey (1900), PD | (b) | "A 1900 imagining of Plutarch's story" | |
+| do NOT use | `File:Ostracon with the name of Themistocles.jpg`, `File:AGMA Ostrakon Thémistocle 2.jpg` | Marsyas | (b) | already used (p4tl) / same object | |
+
+Images: 28 wishlist items, all confirmed to exist (2 after title-case corrections; #26 and #28 now resolved); 0 failed; 5 alternatives added.
