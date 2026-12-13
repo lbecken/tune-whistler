@@ -47,8 +47,5 @@
   }
  ],
  "legend": false,
- "scalebar": {
-  "position": "top-right",
-  "km": 1
- }
+ "scalebar": false
 }
