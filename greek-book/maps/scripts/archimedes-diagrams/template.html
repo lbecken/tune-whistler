@@ -1,0 +1,139 @@
+<section class="spread p7c40s1" data-part="7" data-chapter="40" data-title="The Great Age of Science" data-from="-300" data-to="-212" data-dates="Euclid to Archimedes, about 300–212 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 40, spread 1 (p7-c40-s1): Euclid I.1 diagram, Archimedes diagram panel, palimpsest */
+    .p7c40s1 .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p7c40s1 .xref::before { content: "\2192\2009"; }
+    .p7c40s1 .chapter-head h1 { font-size: 50pt; line-height: 46pt; }
+    .p7c40s1 .chapter-head .dates { font-size: 13pt; }
+    .p7c40s1 .standfirst { font-size: 13pt; line-height: 17.4pt; }
+
+    .p7c40s1 .p7c40s1-col { display: flex; flex-direction: column; gap: 3.2mm; min-height: 0; }
+    .p7c40s1 .p7c40s1-body { font-size: 9pt; line-height: 12.5pt; }
+    .p7c40s1 .p7c40s1-body h3 { margin-top: 1.4mm; }
+    .p7c40s1 .p7c40s1-body h3:first-child { margin-top: 0; }
+    .p7c40s1 .p7c40s1-body p + p { text-indent: 0; margin-top: 1.2mm; }
+    .p7c40s1 .p7c40s1-sec { font: 600 16pt/1.05 var(--f-display); color: var(--ink); margin: 0; border-top: .6mm solid var(--accent); padding-top: 2mm; }
+
+    .p7c40s1 .p7c40s1-fig { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; }
+    .p7c40s1 .p7c40s1-fig img { width: 100%; display: block; object-fit: cover; }
+    .p7c40s1 .p7c40s1-fig figcaption { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); }
+    .p7c40s1 .p7c40s1-fig figcaption b { color: var(--ink); }
+    .p7c40s1 .p7c40s1-pap img { height: 48mm; object-position: 50% 45%; }
+    .p7c40s1 .p7c40s1-west img { height: 104mm; object-position: 86% 50%; }
+
+    /* Euclid I.1 */
+    .p7c40s1 svg.p7c40s1-euc { display: block; width: 93mm; height: auto; margin-top: auto; flex-shrink: 0; }
+    .p7c40s1 svg.p7c40s1-euc text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eh { font-size: 2.6px; font-weight: 700; letter-spacing: .14em; fill: #0F6B6B; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-esrc { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.6px; font-style: italic; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eq { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.75px; font-style: italic; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-el { font-size: 2.6px; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eb { font-size: 2.6px; font-weight: 700; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-pt { font-family: 'Source Serif 4', Georgia, serif; font-size: 3.2px; font-style: italic; font-weight: 600; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-eb2 { font-weight: 700; fill: #0F6B6B; }
+    .p7c40s1 svg.p7c40s1-euc .p7c40s1-stepn { font-size: 2.6px; font-weight: 700; fill: #0F6B6B; }
+
+    /* Archimedes panel */
+    .p7c40s1 svg.p7c40s1-arch { display: block; width: 190mm; height: auto; }
+    .p7c40s1 svg.p7c40s1-arch text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-dt { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 7.4px; font-weight: 600; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-tag { font-size: 2.55px; font-weight: 700; letter-spacing: .16em; fill: #F5EFE2; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-cap { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.8px; font-style: italic; fill: #3A322C; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-badge { font-size: 2.8px; font-weight: 700; fill: #F5EFE2; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-h { font-size: 2.9px; font-weight: 700; letter-spacing: .14em; fill: #0F6B6B; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-src { font-family: 'Source Serif 4', Georgia, serif; font-size: 2.55px; font-style: italic; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-what { font-size: 2.95px; font-weight: 700; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-lb { font-size: 2.65px; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-lbb { font-size: 2.6px; font-weight: 700; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-lab { font-size: 2.55px; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-sm { font-size: 2.55px; fill: #5A5048; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-wt { font-size: 2.6px; font-weight: 700; fill: #F5EFE2; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-rec { font-size: 2.5px; font-weight: 700; letter-spacing: .08em; fill: #B9502B; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-fr { font-family: 'Source Serif 4', Georgia, serif; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-fr2 { font-family: 'Source Serif 4', Georgia, serif; font-size: 4.2px; }
+    .p7c40s1 svg.p7c40s1-arch .p7c40s1-gk { font-family: 'Gentium Book Plus', 'Source Serif 4', serif; }
+
+    /* palimpsest */
+    .p7c40s1 .p7c40s1-pal { background: #EFE7D6; border-top: .6mm solid var(--accent); padding: 2.6mm 3.4mm 3mm; display: grid; grid-template-columns: 44mm 1fr; grid-template-rows: auto auto 1fr; column-gap: 3.6mm; min-height: 0; }
+    .p7c40s1 .p7c40s1-pal .p7c40s1-lbl { grid-column: 1 / -1; font: 700 7pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.6mm; }
+    .p7c40s1 .p7c40s1-pal figure { margin: 0; display: flex; flex-direction: column; gap: 1.4mm; min-height: 0; }
+    .p7c40s1 .p7c40s1-pal figure img { width: 44mm; flex: 1; min-height: 0; object-fit: cover; object-position: 50% 20%; display: block; }
+    .p7c40s1 .p7c40s1-pal figcaption { font: 400 7.2pt/9.2pt var(--f-sans); color: var(--ink-soft); }
+    .p7c40s1 .p7c40s1-pal figcaption b { color: var(--ink); }
+    .p7c40s1 .p7c40s1-pal h2 { grid-column: 1 / -1; font: 600 17pt/1.05 var(--f-display); color: var(--ink); margin: 0 0 2mm; }
+    .p7c40s1 .p7c40s1-pal .text { font-size: 8.6pt; line-height: 11.5pt; }
+    .p7c40s1 .p7c40s1-pal .text p + p { text-indent: 0; margin-top: 1.2mm; }
+
+    .p7c40s1 .box.myth { gap: 2.4mm; }
+    .p7c40s1 .box.myth .claim { font-size: 11.5pt; line-height: 14pt; }
+    .p7c40s1 .box.myth .truth { font-size: 9.1pt; line-height: 13pt; }
+    .p7c40s1 .p7c40s1-next { font: 600 8.4pt/11pt var(--f-sans); color: var(--accent); margin: 0; text-align: right; }
+  </style>
+
+  <!-- ===================== LEFT PAGE ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r3e; align-self: start">
+    <div class="kicker">Chapter 40</div>
+    <h1>The Great Age of Science</h1>
+    <div class="dates">Euclid and Archimedes</div>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r3e; align-self: end">Euclid worked in Alexandria, where the Ptolemies housed scholars in their Museum <span class="xref" data-chapter="39">Chapter 39</span>. Archimedes wrote to Alexandria from Syracuse. <b>One gathered geometry into a book; the other used it to weigh, measure and build.</b></p>
+
+  <div class="p7c40s1-col" style="grid-column: c1 / c6e; grid-row: r4 / r12e">
+    <figure class="p7c40s1-fig p7c40s1-pap">
+      <img data-img="c40s1-euclid-papyrus" alt="A torn brown papyrus scrap with lines of Greek capitals and, at lower right, a small square diagram divided into rectangles">
+      <figcaption><b>One of the oldest pieces of the <i>Elements</i>:</b> Book II, Proposition 5, on papyrus from Oxyrhynchus, Egypt. The museum dates it 3rd–4th century CE; others, about 100 CE. Penn Museum.</figcaption>
+    </figure>
+    <div class="text p7c40s1-body">
+      <h3>Euclid the unknown</h3>
+      <p>Euclid worked in Alexandria about 300 BCE, under Ptolemy I; his birthplace, birth and death are not known. Our source, Proclus, wrote some 750 years later and, as T. L. Heath noted in 1908, “proceeds by inference”.</p>
+      <p>Proclus says Euclid “put together the Elements, collecting many of Eudoxus’ theorems, perfecting many of Theaetetus’” (tr. Heath, 1908): 13 books, 465 propositions in the standard edition.</p>
+      <p>In a story told later, Euclid tells Ptolemy I there is no royal road to geometry. Stobaeus tells it of Menaechmus and Alexander; he and Proclus wrote in the 5th century CE.</p>
+    </div>
+<!--EUCLID-->
+  </div>
+
+  <div class="p7c40s1-col" style="grid-column: c7 / c12e; grid-row: r4 / r12e">
+    <figure class="p7c40s1-fig p7c40s1-west">
+      <img data-img="c40s1-west-cicero-tomb" alt="Painting: a man in a white toga points at an overgrown tomb while workmen clear the bushes and a crowd looks on">
+      <figcaption><b>Cicero finds the tomb.</b> In 75 BCE, 137 years after the siege, Cicero found it overgrown and knew it by “the figure of a sphere and a cylinder upon it” (tr. Yonge, 1877). Benjamin West’s painting; Yale University Art Gallery.</figcaption>
+    </figure>
+    <div class="text p7c40s1-body">
+      <h3>Archimedes of Syracuse</h3>
+      <p>Archimedes died in Syracuse, his home city, when Rome took it in 212 BCE. Tzetzes, about 1,350 years later, says he was 75, so he was born about 287.</p>
+      <p>His machines defended the city. Polybius, about 60–70 years later, describes “an iron hand swung on a chain” that lifted ships (tr. Shuckburgh, 1889). For Rome’s side, see <span class="xref" data-chapter="42">Chapter 42</span>.</p>
+      <h3>Death in the dust</h3>
+      <p>Livy, about 190 years later, says “it is recorded” that a soldier “who did not know who he was” killed Archimedes, “intent on some figures which he had described in the dust” (tr. Spillan &amp; Edmonds, 1849). The last words came later: “Stand away, fellow, from my diagram” is from Tzetzes (tr. Heath, 1897). “Do not disturb my circles” is in no ancient text.</p>
+    </div>
+  </div>
+
+  <!-- ===================== RIGHT PAGE ===================== -->
+  <figure style="grid-column: c13 / c24e; grid-row: r1 / r8e; margin: 0">
+<!--ARCH-->
+  </figure>
+
+  <section class="p7c40s1-pal" style="grid-column: c13 / c19e; grid-row: r9 / r12e">
+    <div class="p7c40s1-lbl">Object in focus</div>
+    <h2>The Archimedes Palimpsest</h2>
+    <figure>
+      <img data-img="c40s1-palimpsest-floating-bodies" alt="A parchment page in false color: dark lines of writing run down the page, with faint reddish lines of older writing running across it">
+      <figcaption><b>Two books in one.</b> Prayers run down the page; <i>On Floating Bodies</i> runs across it, its erased letters shown by combining ultraviolet and visible-light images in false color.</figcaption>
+    </figure>
+    <div>
+      <div class="text">
+        <p>A palimpsest is a reused parchment book, its first text scraped off. A 10th-century copy of Archimedes’ works became a prayer book dated 13 April 1229.</p>
+        <p>The scholar J. L. Heiberg read the old text in Constantinople in 1906–08. Then came damage and forged pictures. Sold in 1998 to a private collector, the book was imaged at the Walters Art Museum, Baltimore, from 1999.</p>
+        <p>It is the only source for his <i>Method</i> and <i>Stomachion</i>, and the only Greek copy of <i>On Floating Bodies</i>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="p7c40s1-col" style="grid-column: c20 / c24e; grid-row: r9 / r12e">
+    <aside class="box myth" style="flex: 1">
+      <p class="claim">Archimedes burned the Roman fleet with mirrors.</p>
+      <p class="truth">No writer within about 350 years mentions burning ships; Polybius, Livy and Plutarch describe claws, cranes and catapults. Lucian and Galen, about 370 years on, say he set ships on fire but not how. A solar reflector first appears in Cassius Dio, about 400 years later; Anthemius of Tralles (about 500 CE) first describes mirrors. In 2005 MIT students set a still mock-up alight; a real boat was only charred.</p>
+    </aside>
+    <p class="p7c40s1-next">Next: measuring the Earth ▶</p>
+  </div>
+
+</section>
