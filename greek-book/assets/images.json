@@ -6877,6 +6877,74 @@
       1646
     ]
   },
+  "c36s1-amyntas-stater": {
+    "file": "assets/img/c36s1-amyntas-stater.jpg",
+    "title": "Silver stater of Amyntas III, 389–369 BCE, probably Pella, Cleveland Museum of Art 1916.990",
+    "author": "Greek, Macedonian, probably minted at Pella (Macedonia), reign of Amyntas III",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1916.990",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1916.990/1916.990_print.jpg",
+    "width": 2600,
+    "height": 1299,
+    "note": "",
+    "ref": "97399",
+    "credit": "Cleveland Museum of Art, Gift of J. H. Wade (1916.990)",
+    "sourceSize": [
+      3400,
+      1699
+    ]
+  },
+  "c36s1-demosthenes-head": {
+    "file": "assets/img/c36s1-demosthenes-head.jpg",
+    "title": "Marble head of Demosthenes, Roman, 2nd century CE, Metropolitan Museum of Art 2012.479.9",
+    "author": "Roman, Imperial",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/257882",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP326692.jpg",
+    "width": 1951,
+    "height": 2600,
+    "note": "",
+    "ref": "257882",
+    "credit": "The Metropolitan Museum of Art, Gift of Renée E. and Robert A. Belfer, 2012 (2012.479.9)"
+  },
+  "c36s1-philip-gold": {
+    "file": "assets/img/c36s1-philip-gold.jpg",
+    "title": "Small gold coin, Pella, c. 345–336 BCE, reign of Philip II, Cleveland Museum of Art 1942.163",
+    "author": "Greek, Macedonian, minted at Pella (Macedonia), reign of Philip II",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1942.163",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1942.163/1942.163_print.jpg",
+    "width": 1768,
+    "height": 828,
+    "note": "",
+    "ref": "121788",
+    "credit": "Cleveland Museum of Art, Gift of Mrs. Charles William Wason (1942.163)",
+    "sourceSize": [
+      1768,
+      828
+    ]
+  },
+  "c36s1-philip-tetradrachm": {
+    "file": "assets/img/c36s1-philip-tetradrachm.jpg",
+    "title": "Silver tetradrachm of Philip II, ca. 359–355 BCE, Metropolitan Museum of Art 2021.40.81",
+    "author": "Greek, Macedon",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/330165",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/KN371a.jpg",
+    "width": 1441,
+    "height": 1371,
+    "note": "",
+    "ref": "330165",
+    "credit": "The Metropolitan Museum of Art, Bequest of Nanette B. Kelekian, 2020 (2021.40.81)"
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
