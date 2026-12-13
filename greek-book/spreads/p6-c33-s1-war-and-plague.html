@@ -33,7 +33,7 @@
     .p6c33s1 .p6c33s1-ways p i { font-family: var(--f-serif); }
     /* the plague column: black-glaze panel */
     .p6c33s1 .p6c33s1-dark { background: #241C18; }
-    .p6c33s1 .p6c33s1-plague { color: #EDE5D6; display: flex; flex-direction: column; gap: 3mm; }
+    .p6c33s1 .p6c33s1-plague { color: #EDE5D6; display: flex; flex-direction: column; gap: 3mm; padding-bottom: 4mm; }
     .p6c33s1 .p6c33s1-plague .p6c33s1-ph { margin: 0; font: 600 30pt/1 var(--f-display); color: #F5EFE2; }
     .p6c33s1 .p6c33s1-plague .p6c33s1-pk { margin: 0 0 -1mm; font: 700 7.5pt/1 var(--f-sans); letter-spacing: .2em; text-transform: uppercase; color: #D9A48C; }
     .p6c33s1 .p6c33s1-plague .p6c33s1-pd { margin: -1.4mm 0 0; font: 600 7.6pt/1.2 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: #B9AE9E; }
@@ -42,13 +42,14 @@
     .p6c33s1 .p6c33s1-plague .text p:first-child::first-letter { color: #D9A48C; }
     .p6c33s1 .p6c33s1-plague .text b { color: #F5EFE2; }
     .p6c33s1 .p6c33s1-plague figure { margin: 0; }
-    .p6c33s1 .p6c33s1-plague figure img { display: block; width: 100%; height: 57mm; object-fit: cover; }
+    .p6c33s1 .p6c33s1-plague figure img { display: block; width: 100%; height: 59mm; object-fit: cover; }
     .p6c33s1 .p6c33s1-plague figcaption { margin-top: 1.6mm; font: 400 7.5pt/9.8pt var(--f-sans); color: #CFC5B5; }
     .p6c33s1 .p6c33s1-plague figcaption b { color: #F5EFE2; }
     .p6c33s1 .p6c33s1-plague .pull { margin: 0; }
     .p6c33s1 .p6c33s1-plague .pull blockquote { color: #F5EFE2; font-size: 14pt; line-height: 17pt; }
     .p6c33s1 .p6c33s1-plague .pull cite { color: #B9AE9E; }
-    .p6c33s1 .p6c33s1-plague .box.myth { color: var(--ink); }
+    .p6c33s1 .p6c33s1-plague .box.myth { color: var(--ink); margin-top: auto; }
+    .p6c33s1 .p6c33s1-plague .p6c33s1-pk .xref { color: inherit; }
   </style>
 
   <!-- ===== the war map ===== -->
@@ -95,13 +96,12 @@
       <text x="0" y="55" class="p6c33s1-big" fill="#1D5C85">13,000</text><text x="46" y="50">hoplites, plus</text><text x="46" y="58.5">16,000 on guard</text>
       <text x="0" y="71" class="p6c33s1-big" fill="#1D5C85">1,200</text><text x="38" y="70.5">cavalry; 1,600 archers</text>
       <text x="0" y="87" class="p6c33s1-big" fill="#1D5C85">6,000</text><text x="38" y="82">talents of silver</text><text x="38" y="90.5">on the Acropolis</text>
-      <text x="111" y="23" class="p6c33s1-it">Its allies’ hoplite armies:</text>
+      <text x="111" y="23" class="p6c33s1-it">Sparta’s allies:</text>
       <text x="111" y="36">All the Peloponnesians except</text>
       <text x="111" y="45">Argos and the Achaeans (only</text>
       <text x="111" y="54">Pellene at first), plus Megara,</text>
       <text x="111" y="63">Boeotia, Locris, Phocis,</text>
       <text x="111" y="72">Ambracia, Leucas, Anactorium</text>
-      <text x="111" y="87" class="p6c33s1-it">Thucydides gives no total.</text>
       <path d="M108 17V108" stroke="#2E2620" stroke-opacity=".25" stroke-width=".5"/>
       <text x="0" y="106" class="p6c33s1-it">Thucydides 2.13</text><text x="111" y="106" class="p6c33s1-it">Thucydides 2.9</text>
     </svg>
@@ -111,7 +111,7 @@
   <!-- ===== the plague: dark panel ===== -->
   <div class="p6c33s1-dark z-back" style="grid-column: c18 / bleed-r; grid-row: bleed-t / r12e; margin-left: -4mm"></div>
   <div class="p6c33s1-plague" style="grid-column: c18 / c24e; grid-row: r1 / r12e">
-    <p class="p6c33s1-pk">Athens, 430–426 BCE</p>
+    <p class="p6c33s1-pk">Athens, 430–426 BCE · Greek doctors: <span class="xref" data-chapter="32">Chapter 32</span></p>
     <h2 class="p6c33s1-ph">The plague</h2>
     <figure>
       <img data-img="c33s1-sweerts-plague" style="object-position: 62% 60%" alt="A crowded painted street scene of the sick and dying before classical buildings, with a man in blue at the center">
@@ -130,7 +130,7 @@
     </figure>
     <aside class="box myth">
       <p class="claim">Scientists proved the plague of Athens was typhoid.</p>
-      <p class="truth">A 2006 DNA test of three teeth from a mass grave pointed to typhoid. Other scientists replied that it proved nothing, and new papers still suggest typhoid, plague or other bacteria. Nobody knows. (Greek doctors: <span class="xref" data-chapter="32">Chapter 32</span>.)</p>
+      <p class="truth">A 2006 DNA test of three teeth from a mass grave pointed to typhoid. Other scientists replied that it proved nothing, and new papers still suggest typhoid, plague or other bacteria. Nobody knows.</p>
     </aside>
   </div>
 

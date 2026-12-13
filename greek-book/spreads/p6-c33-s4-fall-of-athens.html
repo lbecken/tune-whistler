@@ -17,7 +17,7 @@
     .p6c33s4 .p6c33s4-night { background: #1F2A36; color: #F5EFE2; padding: 4.2mm 5mm 4.4mm; display: flex; flex-direction: column; gap: 2.4mm; min-height: 0; }
     .p6c33s4 .p6c33s4-night h2 { font: 600 17pt/1 var(--f-display); color: #F5EFE2; margin: 0; }
     .p6c33s4 .p6c33s4-night .label { color: #D9B76A; }
-    .p6c33s4 .p6c33s4-night blockquote { margin: 0; font: italic 500 17pt/19.5pt var(--f-display); color: #F5EFE2; }
+    .p6c33s4 .p6c33s4-night blockquote { margin: 0; font: italic 500 21pt/23pt var(--f-display); color: #F5EFE2; }
     .p6c33s4 .p6c33s4-night blockquote::before { content: "\201C"; } .p6c33s4 .p6c33s4-night blockquote::after { content: "\201D"; }
     .p6c33s4 .p6c33s4-night cite { font: 600 7pt/9pt var(--f-sans); letter-spacing: .03em; color: #CFC5B3; font-style: normal; }
     .p6c33s4 .p6c33s4-night p { font: 400 9.2pt/13.2pt var(--f-serif); margin: 0; color: #EDE6D8; }
@@ -32,8 +32,10 @@
     .p6c33s4 figcaption { font: 400 7.4pt/9.8pt var(--f-sans); color: var(--ink-soft); margin: 0; }
     .p6c33s4 figcaption b { color: var(--ink); }
     .p6c33s4 .p6c33s4-coins { margin: 0; display: flex; flex-direction: column; gap: 2mm; min-height: 0; }
-    .p6c33s4 .p6c33s4-coins .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; }
-    .p6c33s4 .p6c33s4-coins img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; display: block; }
+    .p6c33s4 .p6c33s4-coins .pair { position: relative; flex: 1 1 auto; min-height: 0; }
+    .p6c33s4 .p6c33s4-coins img { position: absolute; width: 34mm; height: 34mm; object-fit: cover; border-radius: 50%; display: block; }
+    .p6c33s4 .p6c33s4-coins img:first-child { left: 2mm; top: 0; }
+    .p6c33s4 .p6c33s4-coins img:last-child { right: 2mm; bottom: 0; box-shadow: 0 0 0 1.2mm var(--paper); }
 
     /* bottom right */
     .p6c33s4 .box.myth .claim { font-size: 10pt; line-height: 13pt; }
@@ -41,7 +43,7 @@
     .p6c33s4 .p6c33s4-next { font: italic 400 9.4pt/13.4pt var(--f-serif); color: var(--ink); margin: 0; border-top: .25mm solid var(--rule); padding-top: 2mm; }
 
     /* STRIP-CSS */
-    .p6c33s4 svg.p6c33s4-strip { display: block; width: 408mm; height: 101.8mm; overflow: visible; }
+    .p6c33s4 svg.p6c33s4-strip { display: block; width: 408mm; height: 80.6mm; overflow: visible; }
     .p6c33s4 svg.p6c33s4-strip text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
     .p6c33s4 svg .p6c33s4-hd { font-size: 2.6px; font-weight: 700; letter-spacing: .16em; fill: #6E3B3B; }
     .p6c33s4 svg .p6c33s4-note { font-size: 2.6px; font-style: italic; fill: #5A5048; }
@@ -66,8 +68,10 @@
     .p6c33s4 svg .p6c33s4-yr { font-weight: 700; fill: #6E3B3B; font-variant-numeric: lining-nums; }
     .p6c33s4 svg .p6c33s4-evk .p6c33s4-yr { fill: #B9502B; }
     .p6c33s4 svg .p6c33s4-mk-b { fill: #B8892B; }
-    .p6c33s4 svg .p6c33s4-mk-f { fill: #F5EFE2; }
-    .p6c33s4 svg .p6c33s4-mk-h { fill: #B8892B; }
+    
+    .p6c33s4 svg .p6c33s4-mk-h { fill: #4A2E1E; }
+    .p6c33s4 svg .p6c33s4-mk-m { fill: #4A2E1E; }
+    .p6c33s4 svg .p6c33s4-mk-s { fill: none; stroke: #4A2E1E; stroke-width: .35; stroke-linecap: round; }
     .p6c33s4 svg .p6c33s4-mkl { stroke: #B8892B; stroke-width: .3; stroke-dasharray: .5 .6; }
     .p6c33s4 svg .p6c33s4-mkt { fill: #B8892B; }
     .p6c33s4 svg .p6c33s4-play { font-family: 'Source Serif 4', Georgia, serif; font-style: italic; font-size: 3.3px; font-weight: 600; }
@@ -85,37 +89,36 @@
       <div class="kicker">Chapter 33 · The Peloponnesian War</div>
       <h1>Nine More Years, and a Fleet on the Beach</h1>
     </header>
-    <p class="standfirst">Sicily did not finish Athens. It fought on for nine more years, with a Spartan fort in Attica and Persian money paying Sparta’s rowers. <b>Then, in 405 BCE, it lost almost its whole fleet in one battle.</b></p>
+    <p class="standfirst">Athens fought on for nine more years after Sicily, against a Spartan fort in Attica and Persian money. <b>Then, in 405 BCE, it lost almost its whole fleet.</b></p>
   </div>
 
   <div class="p6c33s4-blk" style="grid-column: c8 / c12e; grid-row: r1 / r4e">
     <h2>A fort, a coup, and Persian gold</h2>
-    <p>From 413 BCE Spartan troops held a fort at Decelea, about 21 km from Athens, all year round. More than 20,000 slaves deserted, Thucydides says. <span class="xref" data-chapter="30">Chapter 30</span></p>
-    <p>In 411 a group of oligarchs, the Four Hundred, briefly ended the democracy: “it was no light matter to deprive the Athenian people of its freedom, almost a hundred years after the deposition of the tyrants”, Thucydides comments (8.68 · tr. Richard Crawley).</p>
-    <p>Then Persian money changed the war. The Spartan admiral Lysander asked Prince Cyrus to “Add an obol” to the rowers’ pay, raising it from three obols to four (Xenophon, <i>Hellenica</i> 1.5 · tr. H. G. Dakyns, 1890).</p>
+    <p>From 413 BCE a Spartan fort at Decelea, about 21 km from Athens, was held all year round, and more than 20,000 slaves deserted. <span class="xref" data-chapter="30">Chapter 30</span></p>
+    <p>In 411 the Four Hundred, oligarchs, briefly ended the democracy. Thucydides: “it was no light matter to deprive the Athenian people of its freedom, almost a hundred years after the deposition of the tyrants” (8.68 · tr. Richard Crawley).</p>
+    <p>Persian money changed the war. Lysander, the Spartan admiral, asked Prince Cyrus to “Add an obol” to the rowers’ pay, raising it from three obols to four (Xenophon, <i>Hellenica</i> 1.5 · tr. H. G. Dakyns, 1890).</p>
   </div>
 
   <!-- ===================== TOP RIGHT ===================== -->
-  <div class="p6c33s4-blk" style="grid-column: c13 / c17e; grid-row: r1 / r4e">
+  <div class="p6c33s4-blk" style="grid-column: c13 / c16e; grid-row: r1 / r4e">
     <h2>Victory, then a trial</h2>
-    <p>At Arginusae in 406 more than 150 Athenian ships, some rowed by slaves, beat 120. The Athenians lost 25 ships; the other side lost 9 Spartan and more than 60 allied ships, Xenophon says. Aristophanes’ <i>Frogs</i> says the slaves who fought there were freed.</p>
-    <p>Then the Assembly turned on its own commanders. It condemned eight generals for not rescuing the shipwrecked, and the six who were in Athens were executed. <span class="xref" data-chapter="34">Chapter 34</span></p>
+    <p>At Arginusae in 406 more than 150 Athenian ships, some rowed by slaves, beat 120. <i>Frogs</i> says the slaves who fought were freed.</p>
+    <p>The Assembly then condemned eight generals for not rescuing shipwrecked men; the six in Athens were executed. <span class="xref" data-chapter="34">Chapter 34</span></p>
   </div>
 
-  <div class="p6c33s4-night" style="grid-column: c18 / c24e; grid-row: r1 / r4e">
-    <span class="label">405–404 BCE</span>
-    <h2>The night no one slept</h2>
+  <div class="p6c33s4-night" style="grid-column: c17 / c24e; grid-row: r1 / r4e">
+        <h2>The night no one slept</h2>
     <blockquote>It was night when the Paralus reached Athens… On that night no man slept.</blockquote>
     <cite>Xenophon, <i>Hellenica</i> 2.2.3 · tr. H. G. Dakyns, 1890</cite>
     <div class="p6c33s4-rule"></div>
-    <p>At Aegospotami in 405, Lysander caught the Athenian fleet on the beach. Only nine of its 180 ships escaped. When the news came, Xenophon says, a wail ran from Piraeus up the Long Walls to the city, and Athenians feared they would suffer what they had done to Melos.</p>
-    <p>In spring 404 Athens surrendered. The Long Walls and the walls of Piraeus came down “to the accompaniment of female flute-players” (<i>Hellenica</i> 2.2.23 · tr. Dakyns).</p>
+    <p>At Aegospotami in 405 Lysander caught the Athenian fleet on the beach; only nine of 180 ships escaped. Athens feared it would suffer what it had done to Melos.</p>
+    <p>In spring 404 Athens surrendered. The Long Walls and Piraeus walls came down “to the accompaniment of female flute-players” (<i>Hellenica</i> 2.2.23 · tr. Dakyns).</p>
   </div>
 
   <!-- ===================== THE STRIP ===================== -->
   <div class="p6c33s4-stripbox" style="grid-column: c1 / c24e; grid-row: r5 / r8e">
 <!-- STRIP-SVG -->
-<svg class="p6c33s4-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408.0 101.8" role="img" aria-labelledby="p6c33s4-st p6c33s4-sd">
+<svg class="p6c33s4-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408.0 80.6" role="img" aria-labelledby="p6c33s4-st p6c33s4-sd">
 <title id="p6c33s4-st">The Peloponnesian War on one strip, 431 to 403 BCE</title>
 <desc id="p6c33s4-sd">A timeline in two scales. The left page runs from 431 to 413 BCE in three phases that historians name the Archidamian War and the Peace of Nicias and Sicily; the right page shows the last ten years, the Decelean or Ionian War of 413 to 404 and its aftermath to 403, drawn larger. Events are flagged above and below the band; masks mark four comedies by Aristophanes: Acharnians, 425, first prize; Peace, 421, second; Lysistrata, 411, result not recorded; Frogs, 405, first prize.</desc>
 <text class="p6c33s4-hd" x="0" y="3.1">THE WHOLE WAR, 431–404 BCE</text>
@@ -123,218 +126,218 @@
 <text class="p6c33s4-hd" x="218" y="3.1">THE LAST TEN YEARS, DRAWN LARGER</text>
 <line class="p6c33s4-hr" x1="0" y1="5.2" x2="190" y2="5.2"/>
 <line class="p6c33s4-hr" x1="218" y1="5.2" x2="408" y2="5.2"/>
-<text class="p6c33s4-lane" x="0" y="12.4">ON STAGE</text>
-<text class="p6c33s4-lanes" x="0" y="16.0">Aristophanes’ war comedies</text>
-<rect class="p6c33s4-ph1" x="4.00" y="48.5" width="99.20" height="11.0"/>
-<text class="p6c33s4-phn" x="6.00" y="52.10">ARCHIDAMIAN WAR · 431–421</text>
-<rect class="p6c33s4-ph2" x="103.20" y="48.5" width="86.80" height="11.0"/>
-<text class="p6c33s4-phn" x="105.20" y="52.10">PEACE OF NICIAS AND SICILY · 421–413</text>
-<rect class="p6c33s4-ph3" x="218.00" y="48.5" width="158.04" height="11.0"/>
-<text class="p6c33s4-phn" x="220.00" y="52.10">DECELEAN (IONIAN) WAR · 413–404</text>
-<rect class="p6c33s4-ph4" x="376.04" y="48.5" width="28.56" height="11.0"/>
-<text class="p6c33s4-phn" x="378.04" y="52.10">AFTERMATH</text>
-<path class="p6c33s4-brk" d="M190 48.5 l1.4 2.75 l-1.4 2.75 l1.4 2.75 l-1.4 2.75"/>
-<path class="p6c33s4-brk" d="M218 48.5 l-1.4 2.75 l1.4 2.75 l-1.4 2.75 l1.4 2.75"/>
-<text class="p6c33s4-yt" x="7.67" y="57.60" text-anchor="middle">431</text>
-<line class="p6c33s4-tk" x1="11.44" y1="57.90" x2="11.44" y2="59.50"/>
-<text class="p6c33s4-yt" x="16.40" y="57.60" text-anchor="middle">430</text>
-<line class="p6c33s4-tk" x1="21.36" y1="57.90" x2="21.36" y2="59.50"/>
-<text class="p6c33s4-yt" x="26.32" y="57.60" text-anchor="middle">429</text>
-<line class="p6c33s4-tk" x1="31.28" y1="57.90" x2="31.28" y2="59.50"/>
-<text class="p6c33s4-yt" x="36.24" y="57.60" text-anchor="middle">428</text>
-<line class="p6c33s4-tk" x1="41.20" y1="57.90" x2="41.20" y2="59.50"/>
-<text class="p6c33s4-yt" x="46.16" y="57.60" text-anchor="middle">427</text>
-<line class="p6c33s4-tk" x1="51.12" y1="57.90" x2="51.12" y2="59.50"/>
-<text class="p6c33s4-yt" x="56.08" y="57.60" text-anchor="middle">426</text>
-<line class="p6c33s4-tk" x1="61.04" y1="57.90" x2="61.04" y2="59.50"/>
-<text class="p6c33s4-yt" x="66.00" y="57.60" text-anchor="middle">425</text>
-<line class="p6c33s4-tk" x1="70.96" y1="57.90" x2="70.96" y2="59.50"/>
-<text class="p6c33s4-yt" x="75.92" y="57.60" text-anchor="middle">424</text>
-<line class="p6c33s4-tk" x1="80.88" y1="57.90" x2="80.88" y2="59.50"/>
-<text class="p6c33s4-yt" x="85.84" y="57.60" text-anchor="middle">423</text>
-<line class="p6c33s4-tk" x1="90.80" y1="57.90" x2="90.80" y2="59.50"/>
-<text class="p6c33s4-yt" x="95.76" y="57.60" text-anchor="middle">422</text>
-<line class="p6c33s4-tk" x1="100.72" y1="57.90" x2="100.72" y2="59.50"/>
-<text class="p6c33s4-yt" x="105.68" y="57.60" text-anchor="middle">421</text>
-<line class="p6c33s4-tk" x1="110.64" y1="57.90" x2="110.64" y2="59.50"/>
-<text class="p6c33s4-yt" x="115.60" y="57.60" text-anchor="middle">420</text>
-<line class="p6c33s4-tk" x1="120.56" y1="57.90" x2="120.56" y2="59.50"/>
-<text class="p6c33s4-yt" x="125.52" y="57.60" text-anchor="middle">419</text>
-<line class="p6c33s4-tk" x1="130.48" y1="57.90" x2="130.48" y2="59.50"/>
-<text class="p6c33s4-yt" x="135.44" y="57.60" text-anchor="middle">418</text>
-<line class="p6c33s4-tk" x1="140.40" y1="57.90" x2="140.40" y2="59.50"/>
-<text class="p6c33s4-yt" x="145.36" y="57.60" text-anchor="middle">417</text>
-<line class="p6c33s4-tk" x1="150.32" y1="57.90" x2="150.32" y2="59.50"/>
-<text class="p6c33s4-yt" x="155.28" y="57.60" text-anchor="middle">416</text>
-<line class="p6c33s4-tk" x1="160.24" y1="57.90" x2="160.24" y2="59.50"/>
-<text class="p6c33s4-yt" x="165.20" y="57.60" text-anchor="middle">415</text>
-<line class="p6c33s4-tk" x1="170.16" y1="57.90" x2="170.16" y2="59.50"/>
-<text class="p6c33s4-yt" x="175.12" y="57.60" text-anchor="middle">414</text>
-<line class="p6c33s4-tk" x1="180.08" y1="57.90" x2="180.08" y2="59.50"/>
-<text class="p6c33s4-yt" x="185.04" y="57.60" text-anchor="middle">413</text>
-<text class="p6c33s4-yt" x="230.22" y="57.60" text-anchor="middle">413</text>
-<line class="p6c33s4-tk" x1="236.60" y1="57.90" x2="236.60" y2="59.50"/>
-<text class="p6c33s4-yt" x="245.00" y="57.60" text-anchor="middle">412</text>
-<line class="p6c33s4-tk" x1="253.40" y1="57.90" x2="253.40" y2="59.50"/>
-<text class="p6c33s4-yt" x="261.80" y="57.60" text-anchor="middle">411</text>
-<line class="p6c33s4-tk" x1="270.20" y1="57.90" x2="270.20" y2="59.50"/>
-<text class="p6c33s4-yt" x="278.60" y="57.60" text-anchor="middle">410</text>
-<line class="p6c33s4-tk" x1="287.00" y1="57.90" x2="287.00" y2="59.50"/>
-<text class="p6c33s4-yt" x="295.40" y="57.60" text-anchor="middle">409</text>
-<line class="p6c33s4-tk" x1="303.80" y1="57.90" x2="303.80" y2="59.50"/>
-<text class="p6c33s4-yt" x="312.20" y="57.60" text-anchor="middle">408</text>
-<line class="p6c33s4-tk" x1="320.60" y1="57.90" x2="320.60" y2="59.50"/>
-<text class="p6c33s4-yt" x="329.00" y="57.60" text-anchor="middle">407</text>
-<line class="p6c33s4-tk" x1="337.40" y1="57.90" x2="337.40" y2="59.50"/>
-<text class="p6c33s4-yt" x="345.80" y="57.60" text-anchor="middle">406</text>
-<line class="p6c33s4-tk" x1="354.20" y1="57.90" x2="354.20" y2="59.50"/>
-<text class="p6c33s4-yt" x="362.60" y="57.60" text-anchor="middle">405</text>
-<line class="p6c33s4-tk" x1="371.00" y1="57.90" x2="371.00" y2="59.50"/>
-<text class="p6c33s4-yt" x="379.40" y="57.60" text-anchor="middle">404</text>
-<line class="p6c33s4-tk" x1="387.80" y1="57.90" x2="387.80" y2="59.50"/>
-<text class="p6c33s4-yt" x="396.20" y="57.60" text-anchor="middle">403</text>
-<g class="p6c33s4-mask">
-<circle class="p6c33s4-mk-b" cx="62.03" cy="13.60" r="4.1"/>
-<path class="p6c33s4-mk-f" d="M59.33 11.70 C59.43 10.30 64.63 10.30 64.73 11.70 C64.93 14.20 63.93 16.60 62.03 16.70 C60.13 16.60 59.13 14.20 59.33 11.70 Z"/>
-<path class="p6c33s4-mk-h" d="M60.18 12.70 Q60.93 11.70 61.58 12.70 Q60.93 13.20 60.18 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M63.88 12.70 Q63.13 11.70 62.48 12.70 Q63.13 13.20 63.88 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M60.33 14.30 Q62.03 16.80 63.73 14.30 Q62.03 15.20 60.33 14.30 Z"/>
+<text class="p6c33s4-lane" x="0" y="11.0">ON STAGE</text>
+<text class="p6c33s4-lanes" x="0" y="14.6">Aristophanes’ war comedies</text>
+<rect class="p6c33s4-ph1" x="4.00" y="38.5" width="99.20" height="10.5"/>
+<text class="p6c33s4-phn" x="6.00" y="42.10">ARCHIDAMIAN WAR · 431–421</text>
+<rect class="p6c33s4-ph2" x="103.20" y="38.5" width="86.80" height="10.5"/>
+<text class="p6c33s4-phn" x="105.20" y="42.10">PEACE OF NICIAS AND SICILY · 421–413</text>
+<rect class="p6c33s4-ph3" x="218.00" y="38.5" width="158.04" height="10.5"/>
+<text class="p6c33s4-phn" x="220.00" y="42.10">DECELEAN (IONIAN) WAR · 413–404</text>
+<rect class="p6c33s4-ph4" x="376.04" y="38.5" width="28.56" height="10.5"/>
+<text class="p6c33s4-phn" x="378.04" y="42.10">AFTERMATH</text>
+<path class="p6c33s4-brk" d="M190 38.5 l1.4 2.75 l-1.4 2.75 l1.4 2.75 l-1.4 2.75"/>
+<path class="p6c33s4-brk" d="M218 38.5 l-1.4 2.75 l1.4 2.75 l-1.4 2.75 l1.4 2.75"/>
+<text class="p6c33s4-yt" x="7.67" y="47.10" text-anchor="middle">431</text>
+<line class="p6c33s4-tk" x1="11.44" y1="47.40" x2="11.44" y2="49.00"/>
+<text class="p6c33s4-yt" x="16.40" y="47.10" text-anchor="middle">430</text>
+<line class="p6c33s4-tk" x1="21.36" y1="47.40" x2="21.36" y2="49.00"/>
+<text class="p6c33s4-yt" x="26.32" y="47.10" text-anchor="middle">429</text>
+<line class="p6c33s4-tk" x1="31.28" y1="47.40" x2="31.28" y2="49.00"/>
+<text class="p6c33s4-yt" x="36.24" y="47.10" text-anchor="middle">428</text>
+<line class="p6c33s4-tk" x1="41.20" y1="47.40" x2="41.20" y2="49.00"/>
+<text class="p6c33s4-yt" x="46.16" y="47.10" text-anchor="middle">427</text>
+<line class="p6c33s4-tk" x1="51.12" y1="47.40" x2="51.12" y2="49.00"/>
+<text class="p6c33s4-yt" x="56.08" y="47.10" text-anchor="middle">426</text>
+<line class="p6c33s4-tk" x1="61.04" y1="47.40" x2="61.04" y2="49.00"/>
+<text class="p6c33s4-yt" x="66.00" y="47.10" text-anchor="middle">425</text>
+<line class="p6c33s4-tk" x1="70.96" y1="47.40" x2="70.96" y2="49.00"/>
+<text class="p6c33s4-yt" x="75.92" y="47.10" text-anchor="middle">424</text>
+<line class="p6c33s4-tk" x1="80.88" y1="47.40" x2="80.88" y2="49.00"/>
+<text class="p6c33s4-yt" x="85.84" y="47.10" text-anchor="middle">423</text>
+<line class="p6c33s4-tk" x1="90.80" y1="47.40" x2="90.80" y2="49.00"/>
+<text class="p6c33s4-yt" x="95.76" y="47.10" text-anchor="middle">422</text>
+<line class="p6c33s4-tk" x1="100.72" y1="47.40" x2="100.72" y2="49.00"/>
+<text class="p6c33s4-yt" x="105.68" y="47.10" text-anchor="middle">421</text>
+<line class="p6c33s4-tk" x1="110.64" y1="47.40" x2="110.64" y2="49.00"/>
+<text class="p6c33s4-yt" x="115.60" y="47.10" text-anchor="middle">420</text>
+<line class="p6c33s4-tk" x1="120.56" y1="47.40" x2="120.56" y2="49.00"/>
+<text class="p6c33s4-yt" x="125.52" y="47.10" text-anchor="middle">419</text>
+<line class="p6c33s4-tk" x1="130.48" y1="47.40" x2="130.48" y2="49.00"/>
+<text class="p6c33s4-yt" x="135.44" y="47.10" text-anchor="middle">418</text>
+<line class="p6c33s4-tk" x1="140.40" y1="47.40" x2="140.40" y2="49.00"/>
+<text class="p6c33s4-yt" x="145.36" y="47.10" text-anchor="middle">417</text>
+<line class="p6c33s4-tk" x1="150.32" y1="47.40" x2="150.32" y2="49.00"/>
+<text class="p6c33s4-yt" x="155.28" y="47.10" text-anchor="middle">416</text>
+<line class="p6c33s4-tk" x1="160.24" y1="47.40" x2="160.24" y2="49.00"/>
+<text class="p6c33s4-yt" x="165.20" y="47.10" text-anchor="middle">415</text>
+<line class="p6c33s4-tk" x1="170.16" y1="47.40" x2="170.16" y2="49.00"/>
+<text class="p6c33s4-yt" x="175.12" y="47.10" text-anchor="middle">414</text>
+<line class="p6c33s4-tk" x1="180.08" y1="47.40" x2="180.08" y2="49.00"/>
+<text class="p6c33s4-yt" x="185.04" y="47.10" text-anchor="middle">413</text>
+<text class="p6c33s4-yt" x="230.22" y="47.10" text-anchor="middle">413</text>
+<line class="p6c33s4-tk" x1="236.60" y1="47.40" x2="236.60" y2="49.00"/>
+<text class="p6c33s4-yt" x="245.00" y="47.10" text-anchor="middle">412</text>
+<line class="p6c33s4-tk" x1="253.40" y1="47.40" x2="253.40" y2="49.00"/>
+<text class="p6c33s4-yt" x="261.80" y="47.10" text-anchor="middle">411</text>
+<line class="p6c33s4-tk" x1="270.20" y1="47.40" x2="270.20" y2="49.00"/>
+<text class="p6c33s4-yt" x="278.60" y="47.10" text-anchor="middle">410</text>
+<line class="p6c33s4-tk" x1="287.00" y1="47.40" x2="287.00" y2="49.00"/>
+<text class="p6c33s4-yt" x="295.40" y="47.10" text-anchor="middle">409</text>
+<line class="p6c33s4-tk" x1="303.80" y1="47.40" x2="303.80" y2="49.00"/>
+<text class="p6c33s4-yt" x="312.20" y="47.10" text-anchor="middle">408</text>
+<line class="p6c33s4-tk" x1="320.60" y1="47.40" x2="320.60" y2="49.00"/>
+<text class="p6c33s4-yt" x="329.00" y="47.10" text-anchor="middle">407</text>
+<line class="p6c33s4-tk" x1="337.40" y1="47.40" x2="337.40" y2="49.00"/>
+<text class="p6c33s4-yt" x="345.80" y="47.10" text-anchor="middle">406</text>
+<line class="p6c33s4-tk" x1="354.20" y1="47.40" x2="354.20" y2="49.00"/>
+<text class="p6c33s4-yt" x="362.60" y="47.10" text-anchor="middle">405</text>
+<line class="p6c33s4-tk" x1="371.00" y1="47.40" x2="371.00" y2="49.00"/>
+<text class="p6c33s4-yt" x="379.40" y="47.10" text-anchor="middle">404</text>
+<line class="p6c33s4-tk" x1="387.80" y1="47.40" x2="387.80" y2="49.00"/>
+<text class="p6c33s4-yt" x="396.20" y="47.10" text-anchor="middle">403</text>
+<g class="p6c33s4-mask" transform="translate(62.03 12.00)">
+<path class="p6c33s4-mk-b" d="M-4.3 -2.6 C-4.6 -5.2 4.6 -5.2 4.3 -2.6 C4.9 -0.6 4.4 1.6 3.2 2.8 C2.5 4.6 1.2 5.4 0 5.6 C-1.2 5.4 -2.5 4.6 -3.2 2.8 C-4.4 1.6 -4.9 -0.6 -4.3 -2.6 Z"/>
+<path class="p6c33s4-mk-s" d="M-3.3 -2.0 Q-2.0 -3.6 -0.6 -2.3 M3.3 -2.0 Q2.0 -3.6 0.6 -2.3"/>
+<ellipse class="p6c33s4-mk-h" cx="-1.75" cy="-1.0" rx="0.85" ry="0.6"/><ellipse class="p6c33s4-mk-h" cx="1.75" cy="-1.0" rx="0.85" ry="0.6"/>
+<path class="p6c33s4-mk-s" d="M0 -1.6 Q-0.5 0.4 0 0.9"/>
+<path class="p6c33s4-mk-m" d="M-2.5 1.5 Q0 0.7 2.5 1.5 Q1.9 4.1 0 4.2 Q-1.9 4.1 -2.5 1.5 Z"/>
 </g>
-<text class="p6c33s4-play" x="67.43" y="13.20">Acharnians</text>
-<text class="p6c33s4-res" x="67.43" y="16.90"><tspan class="p6c33s4-yr">425</tspan> first prize</text>
-<line class="p6c33s4-mkl" x1="62.03" y1="18.20" x2="62.03" y2="21.20"/>
-<path class="p6c33s4-mkt" d="M60.73 48.50 L63.33 48.50 L62.03 50.20 Z"/>
-<g class="p6c33s4-mask">
-<circle class="p6c33s4-mk-b" cx="103.20" cy="13.60" r="4.1"/>
-<path class="p6c33s4-mk-f" d="M100.50 11.70 C100.60 10.30 105.80 10.30 105.90 11.70 C106.10 14.20 105.10 16.60 103.20 16.70 C101.30 16.60 100.30 14.20 100.50 11.70 Z"/>
-<path class="p6c33s4-mk-h" d="M101.35 12.70 Q102.10 11.70 102.75 12.70 Q102.10 13.20 101.35 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M105.05 12.70 Q104.30 11.70 103.65 12.70 Q104.30 13.20 105.05 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M101.50 14.30 Q103.20 16.80 104.90 14.30 Q103.20 15.20 101.50 14.30 Z"/>
+<text class="p6c33s4-play" x="67.43" y="11.60">Acharnians</text>
+<text class="p6c33s4-res" x="67.43" y="15.30"><tspan class="p6c33s4-yr">425</tspan> first prize</text>
+<line class="p6c33s4-mkl" x1="62.03" y1="18.20" x2="62.03" y2="20.60"/>
+<path class="p6c33s4-mkt" d="M60.73 38.50 L63.33 38.50 L62.03 40.20 Z"/>
+<g class="p6c33s4-mask" transform="translate(103.20 12.00)">
+<path class="p6c33s4-mk-b" d="M-4.3 -2.6 C-4.6 -5.2 4.6 -5.2 4.3 -2.6 C4.9 -0.6 4.4 1.6 3.2 2.8 C2.5 4.6 1.2 5.4 0 5.6 C-1.2 5.4 -2.5 4.6 -3.2 2.8 C-4.4 1.6 -4.9 -0.6 -4.3 -2.6 Z"/>
+<path class="p6c33s4-mk-s" d="M-3.3 -2.0 Q-2.0 -3.6 -0.6 -2.3 M3.3 -2.0 Q2.0 -3.6 0.6 -2.3"/>
+<ellipse class="p6c33s4-mk-h" cx="-1.75" cy="-1.0" rx="0.85" ry="0.6"/><ellipse class="p6c33s4-mk-h" cx="1.75" cy="-1.0" rx="0.85" ry="0.6"/>
+<path class="p6c33s4-mk-s" d="M0 -1.6 Q-0.5 0.4 0 0.9"/>
+<path class="p6c33s4-mk-m" d="M-2.5 1.5 Q0 0.7 2.5 1.5 Q1.9 4.1 0 4.2 Q-1.9 4.1 -2.5 1.5 Z"/>
 </g>
-<text class="p6c33s4-play" x="108.60" y="13.20">Peace</text>
-<text class="p6c33s4-res" x="108.60" y="16.90"><tspan class="p6c33s4-yr">421</tspan> placed second</text>
-<line class="p6c33s4-mkl" x1="103.20" y1="18.20" x2="103.20" y2="21.20"/>
-<path class="p6c33s4-mkt" d="M101.90 48.50 L104.50 48.50 L103.20 50.20 Z"/>
-<g class="p6c33s4-mask">
-<circle class="p6c33s4-mk-b" cx="256.76" cy="13.60" r="4.1"/>
-<path class="p6c33s4-mk-f" d="M254.06 11.70 C254.16 10.30 259.36 10.30 259.46 11.70 C259.66 14.20 258.66 16.60 256.76 16.70 C254.86 16.60 253.86 14.20 254.06 11.70 Z"/>
-<path class="p6c33s4-mk-h" d="M254.91 12.70 Q255.66 11.70 256.31 12.70 Q255.66 13.20 254.91 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M258.61 12.70 Q257.86 11.70 257.21 12.70 Q257.86 13.20 258.61 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M255.06 14.30 Q256.76 16.80 258.46 14.30 Q256.76 15.20 255.06 14.30 Z"/>
+<text class="p6c33s4-play" x="108.60" y="11.60">Peace</text>
+<text class="p6c33s4-res" x="108.60" y="15.30"><tspan class="p6c33s4-yr">421</tspan> placed second</text>
+<line class="p6c33s4-mkl" x1="103.20" y1="18.20" x2="103.20" y2="20.60"/>
+<path class="p6c33s4-mkt" d="M101.90 38.50 L104.50 38.50 L103.20 40.20 Z"/>
+<g class="p6c33s4-mask" transform="translate(256.76 12.00)">
+<path class="p6c33s4-mk-b" d="M-4.3 -2.6 C-4.6 -5.2 4.6 -5.2 4.3 -2.6 C4.9 -0.6 4.4 1.6 3.2 2.8 C2.5 4.6 1.2 5.4 0 5.6 C-1.2 5.4 -2.5 4.6 -3.2 2.8 C-4.4 1.6 -4.9 -0.6 -4.3 -2.6 Z"/>
+<path class="p6c33s4-mk-s" d="M-3.3 -2.0 Q-2.0 -3.6 -0.6 -2.3 M3.3 -2.0 Q2.0 -3.6 0.6 -2.3"/>
+<ellipse class="p6c33s4-mk-h" cx="-1.75" cy="-1.0" rx="0.85" ry="0.6"/><ellipse class="p6c33s4-mk-h" cx="1.75" cy="-1.0" rx="0.85" ry="0.6"/>
+<path class="p6c33s4-mk-s" d="M0 -1.6 Q-0.5 0.4 0 0.9"/>
+<path class="p6c33s4-mk-m" d="M-2.5 1.5 Q0 0.7 2.5 1.5 Q1.9 4.1 0 4.2 Q-1.9 4.1 -2.5 1.5 Z"/>
 </g>
-<text class="p6c33s4-play" x="262.16" y="13.20">Lysistrata</text>
-<text class="p6c33s4-res" x="262.16" y="16.90"><tspan class="p6c33s4-yr">411</tspan> no prize recorded</text>
-<line class="p6c33s4-mkl" x1="256.76" y1="18.20" x2="256.76" y2="21.20"/>
-<path class="p6c33s4-mkt" d="M255.46 48.50 L258.06 48.50 L256.76 50.20 Z"/>
-<g class="p6c33s4-mask">
-<circle class="p6c33s4-mk-b" cx="355.88" cy="13.60" r="4.1"/>
-<path class="p6c33s4-mk-f" d="M353.18 11.70 C353.28 10.30 358.48 10.30 358.58 11.70 C358.78 14.20 357.78 16.60 355.88 16.70 C353.98 16.60 352.98 14.20 353.18 11.70 Z"/>
-<path class="p6c33s4-mk-h" d="M354.03 12.70 Q354.78 11.70 355.43 12.70 Q354.78 13.20 354.03 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M357.73 12.70 Q356.98 11.70 356.33 12.70 Q356.98 13.20 357.73 12.70 Z"/>
-<path class="p6c33s4-mk-h" d="M354.18 14.30 Q355.88 16.80 357.58 14.30 Q355.88 15.20 354.18 14.30 Z"/>
+<text class="p6c33s4-play" x="262.16" y="11.60">Lysistrata</text>
+<text class="p6c33s4-res" x="262.16" y="15.30"><tspan class="p6c33s4-yr">411</tspan> no prize recorded</text>
+<line class="p6c33s4-mkl" x1="256.76" y1="18.20" x2="256.76" y2="20.60"/>
+<path class="p6c33s4-mkt" d="M255.46 38.50 L258.06 38.50 L256.76 40.20 Z"/>
+<g class="p6c33s4-mask" transform="translate(355.88 12.00)">
+<path class="p6c33s4-mk-b" d="M-4.3 -2.6 C-4.6 -5.2 4.6 -5.2 4.3 -2.6 C4.9 -0.6 4.4 1.6 3.2 2.8 C2.5 4.6 1.2 5.4 0 5.6 C-1.2 5.4 -2.5 4.6 -3.2 2.8 C-4.4 1.6 -4.9 -0.6 -4.3 -2.6 Z"/>
+<path class="p6c33s4-mk-s" d="M-3.3 -2.0 Q-2.0 -3.6 -0.6 -2.3 M3.3 -2.0 Q2.0 -3.6 0.6 -2.3"/>
+<ellipse class="p6c33s4-mk-h" cx="-1.75" cy="-1.0" rx="0.85" ry="0.6"/><ellipse class="p6c33s4-mk-h" cx="1.75" cy="-1.0" rx="0.85" ry="0.6"/>
+<path class="p6c33s4-mk-s" d="M0 -1.6 Q-0.5 0.4 0 0.9"/>
+<path class="p6c33s4-mk-m" d="M-2.5 1.5 Q0 0.7 2.5 1.5 Q1.9 4.1 0 4.2 Q-1.9 4.1 -2.5 1.5 Z"/>
 </g>
-<text class="p6c33s4-play" x="361.28" y="13.20">Frogs</text>
-<text class="p6c33s4-res" x="361.28" y="16.90"><tspan class="p6c33s4-yr">405</tspan> first prize</text>
-<line class="p6c33s4-mkl" x1="355.88" y1="18.20" x2="355.88" y2="21.20"/>
-<path class="p6c33s4-mkt" d="M354.58 48.50 L357.18 48.50 L355.88 50.20 Z"/>
-<line class="p6c33s4-ld" x1="4.00" y1="48.50" x2="4.00" y2="23.60"/>
-<circle class="p6c33s4-dot" cx="4.00" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="5.10" y="26.00" text-anchor="start"><tspan class="p6c33s4-yr">431</tspan> Thebans attack Plataea</text>
-<text class="p6c33s4-ev" x="5.10" y="29.45" text-anchor="start">by night; war begins</text>
-<line class="p6c33s4-ld" x1="10.45" y1="48.50" x2="10.45" y2="33.20"/>
-<circle class="p6c33s4-dot" cx="10.45" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="11.55" y="35.60" text-anchor="start"><tspan class="p6c33s4-yr">431/0</tspan> Funeral Oration</text>
-<line class="p6c33s4-ld" x1="28.80" y1="48.50" x2="28.80" y2="38.80"/>
-<circle class="p6c33s4-dot" cx="28.80" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="29.90" y="41.20" text-anchor="start"><tspan class="p6c33s4-yr">429</tspan> Pericles dies (autumn)</text>
-<line class="p6c33s4-ld" x1="50.13" y1="48.50" x2="50.13" y2="44.20"/>
-<circle class="p6c33s4-dot" cx="50.13" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="51.23" y="46.60" text-anchor="start"><tspan class="p6c33s4-yr">427/6</tspan> Plague returns</text>
-<line class="p6c33s4-ld" x1="79.89" y1="48.50" x2="79.89" y2="23.60"/>
-<circle class="p6c33s4-dot" cx="79.89" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="80.99" y="26.00" text-anchor="start"><tspan class="p6c33s4-yr">424/3</tspan> Brasidas takes Amphipolis;</text>
-<text class="p6c33s4-ev" x="80.99" y="29.45" text-anchor="start">Thucydides exiled</text>
-<line class="p6c33s4-ld" x1="95.76" y1="48.50" x2="95.76" y2="33.20"/>
-<circle class="p6c33s4-dot" cx="95.76" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="96.86" y="35.60" text-anchor="start"><tspan class="p6c33s4-yr">422</tspan> Brasidas and Cleon</text>
-<text class="p6c33s4-ev" x="96.86" y="39.05" text-anchor="start">killed at Amphipolis</text>
-<line class="p6c33s4-ld" x1="103.20" y1="48.50" x2="103.20" y2="44.20"/>
-<circle class="p6c33s4-dot" cx="103.20" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="104.30" y="46.60" text-anchor="start"><tspan class="p6c33s4-yr">421</tspan> Peace of Nicias</text>
-<line class="p6c33s4-ld" x1="186.53" y1="48.50" x2="186.53" y2="23.60"/>
-<circle class="p6c33s4-dot" cx="186.53" cy="48.50" r="0.95"/>
-<text class="p6c33s4-ev" x="185.43" y="26.00" text-anchor="end"><tspan class="p6c33s4-yr">413</tspan> Eclipse, 27 August;</text>
-<text class="p6c33s4-ev" x="185.43" y="29.45" text-anchor="end">army destroyed in Sicily</text>
-<line class="p6c33s4-ld" x1="6.48" y1="59.50" x2="6.48" y2="92.80"/>
-<circle class="p6c33s4-dot" cx="6.48" cy="59.50" r="0.95"/>
-<text class="p6c33s4-ev" x="7.58" y="95.00" text-anchor="start"><tspan class="p6c33s4-yr">431</tspan> First Spartan invasion of</text>
-<text class="p6c33s4-ev" x="7.58" y="98.45" text-anchor="start">Attica, under King Archidamus</text>
-<line class="p6c33s4-ld" x1="15.41" y1="59.50" x2="15.41" y2="83.20"/>
-<circle class="p6c33s4-dot" cx="15.41" cy="59.50" r="0.95"/>
-<text class="p6c33s4-ev" x="16.51" y="85.40" text-anchor="start"><tspan class="p6c33s4-yr">430</tspan> Plague breaks out</text>
-<line class="p6c33s4-ld" x1="46.16" y1="59.50" x2="46.16" y2="71.80"/>
-<circle class="p6c33s4-dot" cx="46.16" cy="59.50" r="0.95"/>
-<text class="p6c33s4-ev" x="47.26" y="74.00" text-anchor="start"><tspan class="p6c33s4-yr">427</tspan> Mytilene: death vote reversed</text>
-<text class="p6c33s4-ev" x="47.26" y="77.45" text-anchor="start">next day; civil war at Corcyra</text>
-<line class="p6c33s4-ld" x1="66.00" y1="59.50" x2="66.00" y2="62.00"/>
-<circle class="p6c33s4-dot" cx="66.00" cy="59.50" r="0.95"/>
-<text class="p6c33s4-ev" x="67.10" y="64.20" text-anchor="start"><tspan class="p6c33s4-yr">425</tspan> Pylos and Sphacteria</text>
-<line class="p6c33s4-ld" x1="155.28" y1="59.50" x2="155.28" y2="62.00"/>
-<circle class="p6c33s4-dot" cx="155.28" cy="59.50" r="0.95"/>
-<text class="p6c33s4-ev" x="154.18" y="64.20" text-anchor="end"><tspan class="p6c33s4-yr">416</tspan> Melos</text>
-<line class="p6c33s4-ld" x1="164.70" y1="59.50" x2="164.70" y2="71.80"/>
-<circle class="p6c33s4-dot" cx="164.70" cy="59.50" r="0.95"/>
-<text class="p6c33s4-ev" x="163.60" y="74.00" text-anchor="end"><tspan class="p6c33s4-yr">415</tspan> Herms mutilated;</text>
-<text class="p6c33s4-ev" x="163.60" y="77.45" text-anchor="end">fleet sails for Sicily</text>
-<line class="p6c33s4-ld" x1="175.12" y1="59.50" x2="175.12" y2="83.20"/>
-<circle class="p6c33s4-dot" cx="175.12" cy="59.50" r="0.95"/>
-<text class="p6c33s4-ev" x="174.02" y="85.40" text-anchor="end"><tspan class="p6c33s4-yr">414</tspan> Siege of Syracuse;</text>
-<text class="p6c33s4-ev" x="174.02" y="88.85" text-anchor="end">Gylippus arrives</text>
-<circle class="p6c33s4-dot" cx="98.00" cy="91.70" r="0.95"/><text class="p6c33s4-key" x="100.00" y="92.60">event</text>
-<circle class="p6c33s4-dotk" cx="112.00" cy="91.70" r="1.4"/><text class="p6c33s4-key" x="114.40" y="92.60">the fleet lost</text>
-<path class="p6c33s4-mkt" d="M96.70 95.60 L99.30 95.60 L98.00 97.30 Z"/><text class="p6c33s4-key" x="100.00" y="97.20">a comedy staged (masks, top)</text>
-<line class="p6c33s4-ld" x1="224.00" y1="48.50" x2="224.00" y2="23.80"/>
-<circle class="p6c33s4-dot" cx="224.00" cy="48.50" r="0.95"/>
-<text class="p6c33s4-evr" x="225.10" y="26.20" text-anchor="start"><tspan class="p6c33s4-yr">413</tspan> Sparta fortifies Decelea,</text>
-<text class="p6c33s4-evr" x="225.10" y="29.85" text-anchor="start">about 21 km from Athens</text>
-<line class="p6c33s4-ld" x1="275.24" y1="48.50" x2="275.24" y2="23.80"/>
-<circle class="p6c33s4-dot" cx="275.24" cy="48.50" r="0.95"/>
-<text class="p6c33s4-evr" x="276.34" y="26.20" text-anchor="start"><tspan class="p6c33s4-yr">410</tspan> Athenian victory</text>
-<text class="p6c33s4-evr" x="276.34" y="29.85" text-anchor="start">at Cyzicus</text>
-<line class="p6c33s4-ld" x1="397.88" y1="48.50" x2="397.88" y2="23.80"/>
-<circle class="p6c33s4-dot" cx="397.88" cy="48.50" r="0.95"/>
-<text class="p6c33s4-evr" x="396.78" y="26.20" text-anchor="end"><tspan class="p6c33s4-yr">403</tspan> Democracy restored,</text>
-<text class="p6c33s4-evr" x="396.78" y="29.85" text-anchor="end">with an amnesty</text>
-<line class="p6c33s4-ld" x1="385.28" y1="48.50" x2="385.28" y2="33.60"/>
-<circle class="p6c33s4-dot" cx="385.28" cy="48.50" r="0.95"/>
-<text class="p6c33s4-evr" x="384.18" y="36.00" text-anchor="end"><tspan class="p6c33s4-yr">404/3</tspan> The Thirty rule;</text>
-<text class="p6c33s4-evr" x="384.18" y="39.65" text-anchor="end">Thrasybulus seizes Phyle</text>
-<line class="p6c33s4-ld" x1="376.04" y1="48.50" x2="376.04" y2="44.10"/>
-<circle class="p6c33s4-dot" cx="376.04" cy="48.50" r="0.95"/>
-<text class="p6c33s4-evr" x="374.94" y="46.50" text-anchor="end"><tspan class="p6c33s4-yr">Spring 404</tspan> Athens surrenders; Long Walls pulled down</text>
-<line class="p6c33s4-ld" x1="260.96" y1="59.50" x2="260.96" y2="62.20"/>
-<circle class="p6c33s4-dot" cx="260.96" cy="59.50" r="0.95"/>
-<text class="p6c33s4-evr" x="262.06" y="64.40" text-anchor="start"><tspan class="p6c33s4-yr">411</tspan> The Four Hundred briefly</text>
-<text class="p6c33s4-evr" x="262.06" y="68.05" text-anchor="start">end the democracy</text>
-<line class="p6c33s4-ld" x1="328.16" y1="59.50" x2="328.16" y2="95.20"/>
-<circle class="p6c33s4-dot" cx="328.16" cy="59.50" r="0.95"/>
-<text class="p6c33s4-evr" x="329.26" y="97.40" text-anchor="start"><tspan class="p6c33s4-yr">407</tspan> Alcibiades returns to Athens</text>
-<line class="p6c33s4-ld" x1="341.60" y1="59.50" x2="341.60" y2="84.00"/>
-<circle class="p6c33s4-dot" cx="341.60" cy="59.50" r="0.95"/>
-<text class="p6c33s4-evr" x="342.70" y="86.20" text-anchor="start"><tspan class="p6c33s4-yr">406</tspan> Notion: 15 Athenian ships</text>
-<text class="p6c33s4-evr" x="342.70" y="89.85" text-anchor="start">lost (some date it 407)</text>
-<line class="p6c33s4-ld" x1="348.32" y1="59.50" x2="348.32" y2="73.40"/>
-<circle class="p6c33s4-dot" cx="348.32" cy="59.50" r="0.95"/>
-<text class="p6c33s4-evr" x="349.42" y="75.60" text-anchor="start"><tspan class="p6c33s4-yr">406</tspan> Arginusae: victory;</text>
-<text class="p6c33s4-evr" x="349.42" y="79.25" text-anchor="start">six generals executed</text>
-<line class="p6c33s4-ld p6c33s4-ldk" x1="365.96" y1="59.50" x2="365.96" y2="62.20"/>
-<circle class="p6c33s4-dotk" cx="365.96" cy="59.50" r="1.55"/>
-<text class="p6c33s4-evr p6c33s4-evk" x="367.06" y="64.40" text-anchor="start"><tspan class="p6c33s4-yr">405</tspan> Aegospotami: only nine</text>
-<text class="p6c33s4-evr p6c33s4-evk" x="367.06" y="68.05" text-anchor="start">of 180 ships escape</text>
-<text class="p6c33s4-big" x="224" y="91.0">27</text>
-<text class="p6c33s4-bigl" x="242.5" y="83.6">years of war, spring 431</text>
-<text class="p6c33s4-bigl" x="242.5" y="87.4">to spring 404, as</text>
-<text class="p6c33s4-bigl" x="242.5" y="91.2">Thucydides counts it</text>
+<text class="p6c33s4-play" x="361.28" y="11.60">Frogs</text>
+<text class="p6c33s4-res" x="361.28" y="15.30"><tspan class="p6c33s4-yr">405</tspan> first prize</text>
+<line class="p6c33s4-mkl" x1="355.88" y1="18.20" x2="355.88" y2="20.60"/>
+<path class="p6c33s4-mkt" d="M354.58 38.50 L357.18 38.50 L355.88 40.20 Z"/>
+<line class="p6c33s4-ld" x1="4.00" y1="38.50" x2="4.00" y2="19.40"/>
+<circle class="p6c33s4-dot" cx="4.00" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="5.10" y="21.80" text-anchor="start"><tspan class="p6c33s4-yr">431</tspan> Thebans attack Plataea</text>
+<text class="p6c33s4-ev" x="5.10" y="25.25" text-anchor="start">by night; war begins</text>
+<line class="p6c33s4-ld" x1="10.45" y1="38.50" x2="10.45" y2="27.00"/>
+<circle class="p6c33s4-dot" cx="10.45" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="11.55" y="29.40" text-anchor="start"><tspan class="p6c33s4-yr">431/0</tspan> Funeral Oration</text>
+<line class="p6c33s4-ld" x1="28.80" y1="38.50" x2="28.80" y2="30.70"/>
+<circle class="p6c33s4-dot" cx="28.80" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="29.90" y="33.10" text-anchor="start"><tspan class="p6c33s4-yr">429</tspan> Pericles dies (autumn)</text>
+<line class="p6c33s4-ld" x1="50.13" y1="38.50" x2="50.13" y2="34.40"/>
+<circle class="p6c33s4-dot" cx="50.13" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="51.23" y="36.80" text-anchor="start"><tspan class="p6c33s4-yr">427/6</tspan> Plague returns</text>
+<line class="p6c33s4-ld" x1="79.89" y1="38.50" x2="79.89" y2="19.40"/>
+<circle class="p6c33s4-dot" cx="79.89" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="80.99" y="21.80" text-anchor="start"><tspan class="p6c33s4-yr">424/3</tspan> Brasidas takes Amphipolis;</text>
+<text class="p6c33s4-ev" x="80.99" y="25.25" text-anchor="start">Thucydides exiled</text>
+<line class="p6c33s4-ld" x1="95.76" y1="38.50" x2="95.76" y2="27.00"/>
+<circle class="p6c33s4-dot" cx="95.76" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="96.86" y="29.40" text-anchor="start"><tspan class="p6c33s4-yr">422</tspan> Brasidas and Cleon</text>
+<text class="p6c33s4-ev" x="96.86" y="32.85" text-anchor="start">killed at Amphipolis</text>
+<line class="p6c33s4-ld" x1="103.20" y1="38.50" x2="103.20" y2="34.40"/>
+<circle class="p6c33s4-dot" cx="103.20" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="104.30" y="36.80" text-anchor="start"><tspan class="p6c33s4-yr">421</tspan> Peace of Nicias</text>
+<line class="p6c33s4-ld" x1="186.53" y1="38.50" x2="186.53" y2="19.40"/>
+<circle class="p6c33s4-dot" cx="186.53" cy="38.50" r="0.95"/>
+<text class="p6c33s4-ev" x="185.43" y="21.80" text-anchor="end"><tspan class="p6c33s4-yr">413</tspan> Eclipse, 27 August;</text>
+<text class="p6c33s4-ev" x="185.43" y="25.25" text-anchor="end">army destroyed in Sicily</text>
+<line class="p6c33s4-ld" x1="6.48" y1="49.00" x2="6.48" y2="72.40"/>
+<circle class="p6c33s4-dot" cx="6.48" cy="49.00" r="0.95"/>
+<text class="p6c33s4-ev" x="7.58" y="74.60" text-anchor="start"><tspan class="p6c33s4-yr">431</tspan> First Spartan invasion of</text>
+<text class="p6c33s4-ev" x="7.58" y="78.05" text-anchor="start">Attica, under King Archidamus</text>
+<line class="p6c33s4-ld" x1="15.41" y1="49.00" x2="15.41" y2="66.80"/>
+<circle class="p6c33s4-dot" cx="15.41" cy="49.00" r="0.95"/>
+<text class="p6c33s4-ev" x="16.51" y="69.00" text-anchor="start"><tspan class="p6c33s4-yr">430</tspan> Plague breaks out</text>
+<line class="p6c33s4-ld" x1="46.16" y1="49.00" x2="46.16" y2="58.40"/>
+<circle class="p6c33s4-dot" cx="46.16" cy="49.00" r="0.95"/>
+<text class="p6c33s4-ev" x="47.26" y="60.60" text-anchor="start"><tspan class="p6c33s4-yr">427</tspan> Mytilene: death vote reversed</text>
+<text class="p6c33s4-ev" x="47.26" y="64.05" text-anchor="start">next day; civil war at Corcyra</text>
+<line class="p6c33s4-ld" x1="66.00" y1="49.00" x2="66.00" y2="51.20"/>
+<circle class="p6c33s4-dot" cx="66.00" cy="49.00" r="0.95"/>
+<text class="p6c33s4-ev" x="67.10" y="53.40" text-anchor="start"><tspan class="p6c33s4-yr">425</tspan> Pylos and Sphacteria</text>
+<line class="p6c33s4-ld" x1="155.28" y1="49.00" x2="155.28" y2="51.20"/>
+<circle class="p6c33s4-dot" cx="155.28" cy="49.00" r="0.95"/>
+<text class="p6c33s4-ev" x="154.18" y="53.40" text-anchor="end"><tspan class="p6c33s4-yr">416</tspan> Melos</text>
+<line class="p6c33s4-ld" x1="164.70" y1="49.00" x2="164.70" y2="58.40"/>
+<circle class="p6c33s4-dot" cx="164.70" cy="49.00" r="0.95"/>
+<text class="p6c33s4-ev" x="163.60" y="60.60" text-anchor="end"><tspan class="p6c33s4-yr">415</tspan> Herms mutilated;</text>
+<text class="p6c33s4-ev" x="163.60" y="64.05" text-anchor="end">fleet sails for Sicily</text>
+<line class="p6c33s4-ld" x1="175.12" y1="49.00" x2="175.12" y2="66.80"/>
+<circle class="p6c33s4-dot" cx="175.12" cy="49.00" r="0.95"/>
+<text class="p6c33s4-ev" x="174.02" y="69.00" text-anchor="end"><tspan class="p6c33s4-yr">414</tspan> Siege of Syracuse;</text>
+<text class="p6c33s4-ev" x="174.02" y="72.45" text-anchor="end">Gylippus arrives</text>
+<circle class="p6c33s4-dot" cx="100.00" cy="70.70" r="0.95"/><text class="p6c33s4-key" x="102.00" y="71.60">event</text>
+<circle class="p6c33s4-dotk" cx="114.00" cy="70.70" r="1.4"/><text class="p6c33s4-key" x="116.40" y="71.60">the fleet lost</text>
+<path class="p6c33s4-mkt" d="M98.70 74.60 L101.30 74.60 L100.00 76.30 Z"/><text class="p6c33s4-key" x="102.00" y="76.20">a comedy staged (masks, top)</text>
+<line class="p6c33s4-ld" x1="224.00" y1="38.50" x2="224.00" y2="19.40"/>
+<circle class="p6c33s4-dot" cx="224.00" cy="38.50" r="0.95"/>
+<text class="p6c33s4-evr" x="225.10" y="21.80" text-anchor="start"><tspan class="p6c33s4-yr">413</tspan> Sparta fortifies Decelea,</text>
+<text class="p6c33s4-evr" x="225.10" y="25.45" text-anchor="start">about 21 km from Athens</text>
+<line class="p6c33s4-ld" x1="275.24" y1="38.50" x2="275.24" y2="19.40"/>
+<circle class="p6c33s4-dot" cx="275.24" cy="38.50" r="0.95"/>
+<text class="p6c33s4-evr" x="276.34" y="21.80" text-anchor="start"><tspan class="p6c33s4-yr">410</tspan> Athenian victory</text>
+<text class="p6c33s4-evr" x="276.34" y="25.45" text-anchor="start">at Cyzicus</text>
+<line class="p6c33s4-ld" x1="397.88" y1="38.50" x2="397.88" y2="19.40"/>
+<circle class="p6c33s4-dot" cx="397.88" cy="38.50" r="0.95"/>
+<text class="p6c33s4-evr" x="396.78" y="21.80" text-anchor="end"><tspan class="p6c33s4-yr">403</tspan> Democracy restored,</text>
+<text class="p6c33s4-evr" x="396.78" y="25.45" text-anchor="end">with an amnesty</text>
+<line class="p6c33s4-ld" x1="385.28" y1="38.50" x2="385.28" y2="26.80"/>
+<circle class="p6c33s4-dot" cx="385.28" cy="38.50" r="0.95"/>
+<text class="p6c33s4-evr" x="384.18" y="29.20" text-anchor="end"><tspan class="p6c33s4-yr">404/3</tspan> The Thirty rule;</text>
+<text class="p6c33s4-evr" x="384.18" y="32.85" text-anchor="end">Thrasybulus seizes Phyle</text>
+<line class="p6c33s4-ld" x1="376.04" y1="38.50" x2="376.04" y2="34.50"/>
+<circle class="p6c33s4-dot" cx="376.04" cy="38.50" r="0.95"/>
+<text class="p6c33s4-evr" x="374.94" y="36.90" text-anchor="end"><tspan class="p6c33s4-yr">Spring 404</tspan> Athens surrenders; Long Walls pulled down</text>
+<line class="p6c33s4-ld" x1="260.96" y1="49.00" x2="260.96" y2="51.40"/>
+<circle class="p6c33s4-dot" cx="260.96" cy="49.00" r="0.95"/>
+<text class="p6c33s4-evr" x="262.06" y="53.60" text-anchor="start"><tspan class="p6c33s4-yr">411</tspan> The Four Hundred briefly</text>
+<text class="p6c33s4-evr" x="262.06" y="57.25" text-anchor="start">end the democracy</text>
+<line class="p6c33s4-ld" x1="328.16" y1="49.00" x2="328.16" y2="77.20"/>
+<circle class="p6c33s4-dot" cx="328.16" cy="49.00" r="0.95"/>
+<text class="p6c33s4-evr" x="329.26" y="79.40" text-anchor="start"><tspan class="p6c33s4-yr">407</tspan> Alcibiades returns to Athens</text>
+<line class="p6c33s4-ld" x1="341.60" y1="49.00" x2="341.60" y2="68.40"/>
+<circle class="p6c33s4-dot" cx="341.60" cy="49.00" r="0.95"/>
+<text class="p6c33s4-evr" x="342.70" y="70.60" text-anchor="start"><tspan class="p6c33s4-yr">406</tspan> Notion: 15 Athenian ships</text>
+<text class="p6c33s4-evr" x="342.70" y="74.25" text-anchor="start">lost (some date it 407)</text>
+<line class="p6c33s4-ld" x1="348.32" y1="49.00" x2="348.32" y2="59.90"/>
+<circle class="p6c33s4-dot" cx="348.32" cy="49.00" r="0.95"/>
+<text class="p6c33s4-evr" x="349.42" y="62.10" text-anchor="start"><tspan class="p6c33s4-yr">406</tspan> Arginusae: victory;</text>
+<text class="p6c33s4-evr" x="349.42" y="65.75" text-anchor="start">six generals executed</text>
+<line class="p6c33s4-ld p6c33s4-ldk" x1="365.96" y1="49.00" x2="365.96" y2="51.40"/>
+<circle class="p6c33s4-dotk" cx="365.96" cy="50.40" r="1.55"/>
+<text class="p6c33s4-evr p6c33s4-evk" x="367.06" y="53.60" text-anchor="start"><tspan class="p6c33s4-yr">405</tspan> Aegospotami: only nine</text>
+<text class="p6c33s4-evr p6c33s4-evk" x="367.06" y="57.25" text-anchor="start">of 180 ships escape</text>
+<text class="p6c33s4-big" x="224" y="76.0">27</text>
+<text class="p6c33s4-bigl" x="242.5" y="68.6">years of war, spring 431</text>
+<text class="p6c33s4-bigl" x="242.5" y="72.4">to spring 404, as</text>
+<text class="p6c33s4-bigl" x="242.5" y="76.2">Thucydides counts it</text>
 </svg>
 <!-- /STRIP-SVG -->
   </div>
@@ -342,15 +345,15 @@
   <!-- ===================== BOTTOM LEFT ===================== -->
   <figure class="p6c33s4-actor" style="grid-column: c1 / c3e; grid-row: r9 / r12e">
     <img data-img="c33s4-comic-actor" alt="Small orange clay figure of a comic actor wrapped in a cloak, one hand raised to a grinning, bearded mask.">
-    <figcaption><b>A comic actor</b> in his mask: a clay statuette 10.8 cm tall, from Attica, late 5th or early 4th century BCE. Metropolitan Museum of Art.</figcaption>
+    <figcaption><b>A comic actor,</b> masked. Clay, 10.8 cm tall, Attica, late 5th or early 4th century BCE. Metropolitan Museum of Art.</figcaption>
   </figure>
 
   <div class="p6c33s4-blk" style="grid-column: c4 / c8e; grid-row: r9 / r12e">
     <h2>Laughing through the war</h2>
-    <p>Aristophanes kept Athens laughing at its war. <span class="xref" data-chapter="28">Chapter 28</span> In <i>Lysistrata</i> (411) the women seize the treasury on the Acropolis, and Lysistrata would untangle the war like wool:</p>
+    <p>In Aristophanes’ <i>Lysistrata</i> (411) <span class="xref" data-chapter="28">Chapter 28</span> the women seize the Acropolis treasury, and Lysistrata would untangle the war like wool:</p>
     <p class="p6c33s4-q">Just as a woman, with nimble dexterity, / thus with her hands disentangles a skein…</p>
     <p class="p6c33s4-src">tr. B. B. Rogers, 1924</p>
-    <p style="text-indent: 0; margin-top: 1.2mm"><i>Frogs</i> (405, first prize) compares the city’s leaders to coins: Athens spends “the worthless pinchbeck coins of yesterday” and ignores its “ancient coinage, and the newly-minted gold” (tr. Rogers, 1919).</p>
+    <p style="text-indent: 0; margin-top: 1.2mm"><i>Frogs</i> (405, first prize) compares leaders to coins: Athens spends “the worthless pinchbeck coins of yesterday”, not its “ancient coinage, and the newly-minted gold” (tr. Rogers, 1919).</p>
   </div>
 
   <figure class="p6c33s4-coins" style="grid-column: c9 / c12e; grid-row: r9 / r12e">
@@ -358,20 +361,20 @@
       <img data-img="c33s4-owl-tetradrachm" alt="Worn silver coin with a helmeted head in profile.">
       <img data-img="c33s4-owl-tetradrachm-rev" alt="The other side of the coin: an owl with large eyes, an olive sprig and Greek letters.">
     </div>
-    <figcaption><b>Athenian silver.</b> Both sides of a tetradrachm, 24 mm across, minted in Attica about 440–404 BCE: the coins of the war years. Metropolitan Museum of Art.</figcaption>
+    <figcaption><b>Athenian silver.</b> A tetradrachm, both sides, 24 mm, Attica, about 440–404 BCE. Metropolitan Museum of Art.</figcaption>
   </figure>
 
   <!-- ===================== BOTTOM RIGHT ===================== -->
   <div class="p6c33s4-blk" style="grid-column: c13 / c18e; grid-row: r9 / r12e">
     <h2>Terror and a promise to forget</h2>
-    <p>The Thirty ruled by terror. Aristotle says they “put to death not less than fifteen hundred persons” (<i>Constitution of the Athenians</i> 35 · tr. F. G. Kenyon, 1895). Thrasybulus seized the fort of Phyle with about 70 men. At Munychia, Critias, one of the Thirty’s leaders, was killed. <span class="xref" data-chapter="34">Chapter 34</span></p>
-    <p>In 403 the democracy was restored, with an amnesty. Xenophon gives the oath sworn two years later, when the last holdouts at Eleusis were reconciled: “We will remember past offences no more” (<i>Hellenica</i> 2.4.43 · tr. Dakyns). After one man who broke it was executed, Aristotle says, “no one ever again broke the amnesty” (40 · tr. Kenyon).</p>
+    <p>The Thirty ruled by terror. Aristotle says they “put to death not less than fifteen hundred persons” (<i>Constitution of the Athenians</i> 35 · tr. F. G. Kenyon, 1895). Thrasybulus seized Phyle with about 70 men; at Munychia, Critias, a leader of the Thirty, was killed. <span class="xref" data-chapter="34">Chapter 34</span></p>
+    <p>In 403 the democracy was restored, with an amnesty. Two years later, when the last holdouts at Eleusis were reconciled, Xenophon gives the oath: “We will remember past offences no more” (<i>Hellenica</i> 2.4.43 · tr. Dakyns). After one man who broke it was executed, Aristotle says, “no one ever again broke the amnesty” (40 · tr. Kenyon).</p>
   </div>
 
   <div class="stack" style="grid-column: c19 / c24e; grid-row: r9 / r12e">
     <aside class="box myth">
       <p class="claim">Sparta destroyed Athens in 404 BCE.</p>
-      <p class="truth">Corinth and Thebes wanted Athens destroyed. Sparta refused. Athens had to give up all but 12 ships, and only the Long Walls and the walls of Piraeus came down. The city itself stood (Xenophon, <i>Hellenica</i> 2.2.19–23).</p>
+      <p class="truth">Corinth and Thebes wanted Athens destroyed; Sparta refused. Athens kept only 12 ships, and only the Long Walls and Piraeus walls came down (Xenophon, <i>Hellenica</i> 2.2.19–23).</p>
     </aside>
     <p class="p6c33s4-next">The Athens that put Socrates on trial in 399 BCE was this bruised, restored democracy. <span class="xref" data-chapter="34">Chapter 34</span></p>
   </div>
