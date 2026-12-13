@@ -5482,25 +5482,6 @@
       3933
     ]
   },
-  "c27s4-archer-elgin-room": {
-    "file": "assets/img/c27s4-archer-elgin-room.jpg",
-    "title": "Archibald Archer, The Temporary Elgin Room, 1819 (British Museum)",
-    "author": "Archibald Archer",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:%27The_Trustees_in_the_Temporary_Elgin_Room,_1819.jpg",
-    "origin": "commons",
-    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%27The_Trustees_in_the_Temporary_Elgin_Room%2C_1819.jpg",
-    "width": 1960,
-    "height": 1390,
-    "note": "",
-    "ref": "File:'The Trustees in the Temporary Elgin Room, 1819.jpg",
-    "credit": "The British Museum http://www.britishmuseum.org/research/collection_online/collection_object_details.aspx?objectId=1618415&partId=1",
-    "sourceSize": [
-      1960,
-      1390
-    ]
-  },
   "c27s4-bridges-nike": {
     "file": "assets/img/c27s4-bridges-nike.jpg",
     "title": "G. W. Bridges, Temple of Wingless Victory, Lately Restored, 1848",
@@ -5533,6 +5514,69 @@
     "sourceSize": [
       1267,
       875
+    ]
+  },
+  "c27s4-caryatid-bm": {
+    "file": "assets/img/c27s4-caryatid-bm.jpg",
+    "title": "The Erechtheion Caryatid in the British Museum, London",
+    "author": "Peter O'Connor aka anemoneprojectors",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Erechtheum_Caryatid,_British_Museum_(26950536276).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/The_Erechtheum_Caryatid%2C_British_Museum_%2826950536276%29.jpg/1920px-The_Erechtheum_Caryatid%2C_British_Museum_%2826950536276%29.jpg",
+    "width": 1461,
+    "height": 2600,
+    "note": "",
+    "ref": "File:The Erechtheum Caryatid, British Museum (26950536276).jpg",
+    "credit": "The Erechtheum Caryatid, British Museum",
+    "sourceSize": [
+      2259,
+      4020
+    ]
+  },
+  "c27s4-caryatids-museum": {
+    "file": "assets/img/c27s4-caryatids-museum.jpg",
+    "title": "Five Caryatids of the Erechtheion in the Acropolis Museum, Athens",
+    "author": "Yair-haklai",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Caryatids_of_Erechtheum_in_the_Acropolis_Museum_(Athens).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Caryatids_of_Erechtheum_in_the_Acropolis_Museum_%28Athens%29.jpg/3840px-Caryatids_of_Erechtheum_in_the_Acropolis_Museum_%28Athens%29.jpg",
+    "width": 2600,
+    "height": 1466,
+    "note": "",
+    "ref": "File:Caryatids of Erechtheum in the Acropolis Museum (Athens).jpg",
+    "credit": "Own work",
+    "crop": [
+      0.12,
+      0.12,
+      0.74,
+      0.88
+    ],
+    "sourceSize": [
+      4608,
+      2184
+    ]
+  },
+  "c27s4-dodwell-removal": {
+    "file": "assets/img/c27s4-dodwell-removal.jpg",
+    "title": "Edward Dodwell, removal of marbles from the Parthenon in 1801 (published 1819–21)",
+    "author": "Edward Dodwell",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Removal_of_marbles_from_the_Parthenon_in_1801.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Removal_of_marbles_from_the_Parthenon_in_1801.jpg",
+    "width": 2600,
+    "height": 1989,
+    "note": "",
+    "ref": "File:Removal of marbles from the Parthenon in 1801.jpg",
+    "credit": "https://transliconog.hypotheses.org/kommentierte-bilder-2/1801-removal-of-sculptures-from-the-parthenon-by-lord-elgins-men",
+    "sourceSize": [
+      3255,
+      2490
     ]
   },
   "c27s4-museum-building": {
@@ -5744,6 +5788,65 @@
     "sourceSize": [
       4608,
       3073
+    ]
+  },
+  "c29s1-brazier-agora": {
+    "file": "assets/img/c29s1-brazier-agora.jpg",
+    "title": "Clay brazier with covered pan (lopas), Ancient Agora Museum, Athens",
+    "author": "-- Xocolatl 08:39, 15 April 2008 (UTC)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Lopas_Athens_Stoa_Museum.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Lopas_Athens_Stoa_Museum.jpg",
+    "width": 1480,
+    "height": 1506,
+    "note": "",
+    "ref": "File:Lopas Athens Stoa Museum.jpg",
+    "credit": "Own work",
+    "crop": [
+      0.06,
+      0.1,
+      0.86,
+      0.86
+    ],
+    "sourceSize": [
+      1721,
+      1751
+    ]
+  },
+  "c29s1-fountain-hydria": {
+    "file": "assets/img/c29s1-fountain-hydria.jpg",
+    "title": "Women at a fountain house, Attic black-figure hydria, Class of Hamburg 1917.477, c. 510–500 BCE (Met 06.1021.77)",
+    "author": "Attributed to the Class of Hamburg 1917.477",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247244",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP102371.jpg",
+    "width": 2384,
+    "height": 2600,
+    "note": "",
+    "ref": "247244",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1021.77)"
+  },
+  "c29s1-lamp-cleveland": {
+    "file": "assets/img/c29s1-lamp-cleveland.jpg",
+    "title": "Black-gloss oil lamp, Attic, 400s BCE (Cleveland 1986.1041)",
+    "author": "Greek, Attic",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1986.1041",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1986.1041/1986.1041_print.jpg",
+    "width": 2600,
+    "height": 2039,
+    "note": "",
+    "ref": "152919",
+    "credit": "Cleveland Museum of Art, Gift of Jack E. and Gail Oettinger (1986.1041)",
+    "sourceSize": [
+      3400,
+      2666
     ]
   },
   "c29s2-douris-school-cup": {
