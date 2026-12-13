@@ -1,0 +1,725 @@
+{
+ "title": "The Athenian empire, about 450–431 BCE",
+ "description": "Athens and its tribute-paying allies (blue), the ship-providing allies Chios, Lesbos, Samos (to 439) and Corcyra, Athens’ other allies, Sparta and the Peloponnesian League with its allies in 431 BCE (red), neutrals (grey), the League treasury on Delos, revolts, Athenian settlements and battles against Persia. Sides as in 431 BCE (Thucydides 2.9). Coordinates: Pleiades, as verified in the Chapter 25 dossier.",
+ "size": [
+  432,
+  178.4
+ ],
+ "bbox": [
+  19.2,
+  34.75,
+  40.4,
+  41.65
+ ],
+ "fit": "cover",
+ "accent": "#1D5C85",
+ "layers": {
+  "relief": true
+ },
+ "gutter": {
+  "at": "center",
+  "width_mm": 24
+ },
+ "legend": false,
+ "scalebar": {
+  "position": [
+   150,
+   166
+  ],
+  "km": 100,
+  "miles": true
+ },
+ "labels": [
+  {
+   "text": "AEGEAN SEA",
+   "kind": "sea",
+   "lon": 25.05,
+   "lat": 39.25
+  },
+  {
+   "text": "IONIAN SEA",
+   "kind": "sea",
+   "lon": 19.75,
+   "lat": 37.9,
+   "rotate": -62
+  },
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 27.6,
+   "lat": 35.25
+  },
+  {
+   "text": "BLACK SEA",
+   "kind": "sea",
+   "lon": 31.3,
+   "lat": 41.45
+  },
+  {
+   "kind": "region",
+   "color": "#1D5C85",
+   "size": 8.4,
+   "italic": true,
+   "spacing": 0.22,
+   "text": "THRACE",
+   "lon": 24.35,
+   "lat": 41.25
+  },
+  {
+   "kind": "region",
+   "color": "#1D5C85",
+   "size": 8.4,
+   "italic": true,
+   "spacing": 0.22,
+   "text": "HELLESPONT",
+   "lon": 27,
+   "lat": 41.3
+  },
+  {
+   "kind": "region",
+   "color": "#1D5C85",
+   "size": 8.4,
+   "italic": true,
+   "spacing": 0.22,
+   "text": "IONIA",
+   "lon": 27.75,
+   "lat": 38.05
+  },
+  {
+   "kind": "region",
+   "color": "#1D5C85",
+   "size": 8.4,
+   "italic": true,
+   "spacing": 0.22,
+   "text": "CARIA",
+   "lon": 28.55,
+   "lat": 37.35
+  },
+  {
+   "kind": "region",
+   "color": "#1D5C85",
+   "size": 8.4,
+   "italic": true,
+   "spacing": 0.22,
+   "text": "ISLANDS",
+   "lon": 24.95,
+   "lat": 37.62
+  },
+  {
+   "text": "THESSALY",
+   "kind": "region",
+   "lon": 22.3,
+   "lat": 39.44,
+   "color": "#4F86B0",
+   "sub": "ally of Athens",
+   "subSize": 7
+  },
+  {
+   "text": "ACARNANIA",
+   "kind": "region",
+   "lon": 21.15,
+   "lat": 38.72,
+   "color": "#4F86B0",
+   "size": 7.4
+  },
+  {
+   "text": "PHOCIS",
+   "kind": "region",
+   "lon": 22.55,
+   "lat": 38.6,
+   "color": "#A3232E",
+   "size": 7.4
+  },
+  {
+   "text": "BOEOTIA",
+   "kind": "region",
+   "lon": 23.05,
+   "lat": 38.45,
+   "color": "#A3232E",
+   "size": 7.4
+  },
+  {
+   "text": "ACHAEA",
+   "kind": "region",
+   "lon": 21.95,
+   "lat": 38.12,
+   "color": "#7D746B",
+   "size": 7.4,
+   "sub": "neutral",
+   "subSize": 7
+  },
+  {
+   "text": "PELOPONNESIAN\nLEAGUE",
+   "kind": "region",
+   "lon": 22.05,
+   "lat": 37.45,
+   "color": "#A3232E",
+   "size": 8
+  },
+  {
+   "text": "PERSIAN EMPIRE",
+   "kind": "region",
+   "lon": 29.15,
+   "lat": 39.25,
+   "color": "#7A5A70",
+   "size": 9,
+   "spacing": 0.3
+  },
+  {
+   "text": "CHERSONESE",
+   "kind": "region",
+   "lon": 26.45,
+   "lat": 40.62,
+   "color": "#1D5C85",
+   "size": 7,
+   "spacing": 0.12,
+   "italic": true,
+   "rotate": 38
+  },
+  {
+   "text": "Athens",
+   "kind": "capital",
+   "lon": 23.72,
+   "lat": 37.97,
+   "color": "#1D5C85",
+   "symbolColor": "#1D5C85",
+   "size": 9.5,
+   "pos": "NE"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Aegina",
+   "lon": 23.42,
+   "lat": 37.75
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Naxos",
+   "lon": 25.48,
+   "lat": 37.06,
+   "sub": "revolt about 470–466",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Andros",
+   "lon": 24.83,
+   "lat": 37.82
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Chalcis",
+   "lon": 23.62,
+   "lat": 38.46,
+   "sub": "Euboea revolts 446",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Carystus",
+   "lon": 24.43,
+   "lat": 38.03
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Thasos",
+   "lon": 24.72,
+   "lat": 40.78,
+   "sub": "revolt about 465–463",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Abdera",
+   "lon": 24.97,
+   "lat": 40.93
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Potidaea",
+   "lon": 23.33,
+   "lat": 40.19
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Samothrace",
+   "lon": 25.53,
+   "lat": 40.5
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Byzantium",
+   "lon": 28.97,
+   "lat": 41.01,
+   "sub": "revolt 440",
+   "subSize": 7,
+   "pos": "W"
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Lampsacus",
+   "lon": 26.7,
+   "lat": 40.35
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Cyzicus",
+   "lon": 27.88,
+   "lat": 40.39
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Perinthus",
+   "lon": 27.95,
+   "lat": 40.97
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Abydos",
+   "lon": 26.41,
+   "lat": 40.19
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Tenedos",
+   "lon": 26.04,
+   "lat": 39.82
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Miletus",
+   "lon": 27.28,
+   "lat": 37.53
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Erythrae",
+   "lon": 26.48,
+   "lat": 38.38
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Halicarnassus",
+   "lon": 27.42,
+   "lat": 37.04
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Caunus",
+   "lon": 28.62,
+   "lat": 36.83
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Ialysos",
+   "lon": 28.14,
+   "lat": 36.4
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Lindos",
+   "lon": 28.09,
+   "lat": 36.09
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Phaselis",
+   "lon": 30.55,
+   "lat": 36.52
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Plataea",
+   "lon": 23.27,
+   "lat": 38.22
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Naupactus",
+   "lon": 21.83,
+   "lat": 38.4,
+   "sub": "Messenians",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#1D5C85",
+   "text": "Zacynthus",
+   "lon": 20.78,
+   "lat": 37.78
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Corinth",
+   "lon": 22.88,
+   "lat": 37.91
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Sicyon",
+   "lon": 22.71,
+   "lat": 37.98
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Pellene",
+   "lon": 22.55,
+   "lat": 38.04
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Elis",
+   "lon": 21.37,
+   "lat": 37.89
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Megara",
+   "lon": 23.34,
+   "lat": 37.99,
+   "sub": "revolt 446",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Thebes",
+   "lon": 23.32,
+   "lat": 38.32
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Ambracia",
+   "lon": 20.99,
+   "lat": 39.15
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Leucas",
+   "lon": 20.71,
+   "lat": 38.81
+  },
+  {
+   "kind": "city",
+   "color": "#A3232E",
+   "text": "Anactorium",
+   "lon": 20.84,
+   "lat": 38.92
+  },
+  {
+   "kind": "city",
+   "color": "#7D746B",
+   "text": "Argos",
+   "lon": 22.72,
+   "lat": 37.63,
+   "sub": "neutral",
+   "subSize": 7
+  },
+  {
+   "text": "Melos",
+   "kind": "island",
+   "lon": 24.49,
+   "lat": 36.73,
+   "color": "#7D746B",
+   "sub": "not a member",
+   "subSize": 7
+  },
+  {
+   "text": "Thera",
+   "kind": "island",
+   "lon": 25.43,
+   "lat": 36.42,
+   "color": "#7D746B",
+   "sub": "not a member",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "color": "#7A5A70",
+   "text": "Sardis",
+   "lon": 28.04,
+   "lat": 38.49,
+   "sub": "Persian governor",
+   "subSize": 7
+  },
+  {
+   "text": "Sparta",
+   "kind": "capital",
+   "lon": 22.42,
+   "lat": 37.08,
+   "color": "#A3232E",
+   "symbolColor": "#A3232E"
+  },
+  {
+   "kind": "city",
+   "symbol": "ship",
+   "symbolColor": "#1D5C85",
+   "color": "#1D5C85",
+   "weight": 600,
+   "text": "Chios",
+   "lon": 26.13,
+   "lat": 38.37
+  },
+  {
+   "kind": "city",
+   "symbol": "ship",
+   "symbolColor": "#1D5C85",
+   "color": "#1D5C85",
+   "weight": 600,
+   "text": "Lesbos",
+   "lon": 26.24,
+   "lat": 39.18
+  },
+  {
+   "kind": "city",
+   "symbol": "ship",
+   "symbolColor": "#1D5C85",
+   "color": "#1D5C85",
+   "weight": 600,
+   "text": "Samos",
+   "lon": 26.94,
+   "lat": 37.69,
+   "sub": "ships until 439;\nrevolt 440–439",
+   "subSize": 7
+  },
+  {
+   "kind": "city",
+   "symbol": "ship",
+   "symbolColor": "#1D5C85",
+   "color": "#1D5C85",
+   "weight": 600,
+   "text": "Corcyra",
+   "lon": 19.91,
+   "lat": 39.61,
+   "sub": "ally, not a member",
+   "subSize": 7
+  },
+  {
+   "text": "Delos",
+   "kind": "site",
+   "lon": 25.27,
+   "lat": 37.39,
+   "color": "#1D5C85",
+   "weight": 600,
+   "sub": "League treasury\n478/7–454/3",
+   "subSize": 7
+  },
+  {
+   "text": "Brea",
+   "kind": "city",
+   "symbol": "none",
+   "lon": 23.13,
+   "lat": 40.29,
+   "color": "#1D5C85",
+   "sub": "site approximate",
+   "subSize": 7,
+   "symbolDx": 0
+  },
+  {
+   "text": "Amphipolis",
+   "kind": "city",
+   "lon": 23.84,
+   "lat": 40.83,
+   "color": "#1D5C85",
+   "sub": "founded 437/6",
+   "subSize": 7,
+   "symbol": "none"
+  },
+  {
+   "kind": "battle",
+   "symbolColor": "#2E2620",
+   "color": "#2E2620",
+   "text": "Eurymedon",
+   "lon": 31.17,
+   "lat": 36.94,
+   "sub": "about 469–466;\nsite approximate",
+   "subSize": 7
+  },
+  {
+   "kind": "battle",
+   "symbolColor": "#2E2620",
+   "color": "#2E2620",
+   "text": "Salamis",
+   "lon": 33.9,
+   "lat": 35.18,
+   "sub": "about 450",
+   "subSize": 7
+  },
+  {
+   "kind": "battle",
+   "symbolColor": "#2E2620",
+   "color": "#2E2620",
+   "text": "Kition",
+   "lon": 33.63,
+   "lat": 34.92,
+   "sub": "Cimon dies\nabout 450",
+   "subSize": 7
+  },
+  {
+   "text": "CYPRUS",
+   "kind": "region",
+   "lon": 33,
+   "lat": 35.1,
+   "size": 7.4
+  },
+  {
+   "text": "Rhodes",
+   "kind": "island",
+   "lon": 27.95,
+   "lat": 36.2,
+   "symbol": "none"
+  }
+ ],
+ "markers": [
+  {
+   "type": "triangle",
+   "lon": 25.48,
+   "lat": 37.06,
+   "dx": 0,
+   "dy": 2.6
+  },
+  {
+   "type": "triangle",
+   "lon": 24.72,
+   "lat": 40.78,
+   "dx": 0,
+   "dy": 2.6
+  },
+  {
+   "type": "triangle",
+   "lon": 23.62,
+   "lat": 38.46,
+   "dx": 2.4,
+   "dy": 0
+  },
+  {
+   "type": "triangle",
+   "lon": 23.34,
+   "lat": 37.99,
+   "dx": -2.2,
+   "dy": 1.6
+  },
+  {
+   "type": "triangle",
+   "lon": 26.94,
+   "lat": 37.69,
+   "dx": 0,
+   "dy": 2.8
+  },
+  {
+   "type": "triangle",
+   "lon": 28.97,
+   "lat": 41.01,
+   "dx": 0,
+   "dy": 2.6
+  },
+  {
+   "type": "smalldot",
+   "lon": 25.48,
+   "lat": 37.06,
+   "dx": 2.4,
+   "dy": 0
+  },
+  {
+   "type": "smalldot",
+   "lon": 24.83,
+   "lat": 37.82,
+   "dx": 2.4,
+   "dy": 0
+  },
+  {
+   "type": "smalldot",
+   "lon": 26.35,
+   "lat": 40.45,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "type": "smalldot",
+   "lon": 23.13,
+   "lat": 40.29,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "type": "smalldot",
+   "lon": 23.84,
+   "lat": 40.83,
+   "dx": 0,
+   "dy": 0
+  }
+ ],
+ "routes": [
+  {
+   "points": [
+    [
+     20.6,
+     39.55
+    ],
+    [
+     19.35,
+     39.72
+    ]
+   ],
+   "color": "#1D5C85",
+   "width": 1.2,
+   "style": "dashed",
+   "arrows": "end",
+   "casing": false
+  },
+  {
+   "points": [
+    [
+     32.6,
+     35.6
+    ],
+    {
+     "via": [
+      32.25,
+      35.2
+     ]
+    },
+    [
+     32,
+     34.82
+    ]
+   ],
+   "color": "#1D5C85",
+   "width": 1.2,
+   "style": "dashed",
+   "arrows": "end",
+   "casing": false
+  }
+ ]
+}
