@@ -6865,6 +6865,37 @@
       4000
     ]
   },
+  "p5tl-athena-owl": {
+    "file": "assets/img/p5tl-athena-owl.jpg",
+    "title": "Bronze statuette of Athena flying her owl, Greek, ca. 460 BCE, Metropolitan Museum of Art 50.11.1",
+    "author": "Greek, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/254648",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP324650.jpg",
+    "width": 1951,
+    "height": 2600,
+    "note": "",
+    "ref": "254648",
+    "credit": "The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1950 (50.11.1)"
+  },
+  "p5tl-volute-krater": {
+    "file": "assets/img/p5tl-volute-krater.jpg",
+    "title": "Volute-krater attributed to the Painter of the Woolly Satyrs, Attic, ca. 450 BCE, Metropolitan Museum of Art 07.286.84",
+    "author": "Attributed to the Painter of the Woolly Satyrs",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/247964",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP116941.jpg",
+    "width": 2082,
+    "height": 2600,
+    "note": "",
+    "ref": "247964",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.84)",
+    "assessment": "highlight"
+  },
   "parthenon-west": {
     "file": "assets/img/parthenon-west.jpg",
     "title": "The west front of the Parthenon, Acropolis of Athens",
