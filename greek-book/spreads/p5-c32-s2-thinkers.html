@@ -61,69 +61,70 @@
 <desc id="p5c32s2-d">The Sun, drawn as a huge red-hot stone, shines on a flat, disc-shaped Earth. The Earth’s shadow falls on the Moon, which is made of earth with plains and ravines: an eclipse of the Moon. At right, a burnt stone falls from the sky, as one did at Aegospotami about 467 BCE.</desc>
 <defs>
  <radialGradient id="p5c32s2-bg" cx="35%" cy="55%" r="70%"><stop offset="0" stop-color="#22303F"/><stop offset="1" stop-color="#141B24"/></radialGradient>
- <radialGradient id="p5c32s2-glow"><stop offset="0" stop-color="#FFD36B" stop-opacity=".55"/><stop offset=".6" stop-color="#F08A2E" stop-opacity=".18"/><stop offset="1" stop-color="#F08A2E" stop-opacity="0"/></radialGradient>
- <radialGradient id="p5c32s2-sun" cx="40%" cy="38%" r="65%"><stop offset="0" stop-color="#FFE7A0"/><stop offset=".45" stop-color="#F5A23A"/><stop offset="1" stop-color="#C2501E"/></radialGradient>
- <linearGradient id="p5c32s2-umbra" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#05080C" stop-opacity=".9"/><stop offset="1" stop-color="#05080C" stop-opacity=".55"/></linearGradient>
- <linearGradient id="p5c32s2-tail" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD36B" stop-opacity="0"/><stop offset=".75" stop-color="#F5A23A" stop-opacity=".7"/><stop offset="1" stop-color="#FFE7A0" stop-opacity=".95"/></linearGradient>
+ <radialGradient id="p5c32s2-glow"><stop offset="0" stop-color="#FFD36B" stop-opacity=".5"/><stop offset=".55" stop-color="#F08A2E" stop-opacity=".16"/><stop offset="1" stop-color="#F08A2E" stop-opacity="0"/></radialGradient>
+ <radialGradient id="p5c32s2-sun" cx="40%" cy="36%" r="68%"><stop offset="0" stop-color="#FFE9A8"/><stop offset=".4" stop-color="#F6A83E"/><stop offset=".85" stop-color="#D0611F"/><stop offset="1" stop-color="#A9461A"/></radialGradient>
+ <linearGradient id="p5c32s2-umbra" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#05080C" stop-opacity=".92"/><stop offset="1" stop-color="#05080C" stop-opacity=".5"/></linearGradient>
+ <linearGradient id="p5c32s2-tail" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD36B" stop-opacity="0"/><stop offset=".7" stop-color="#F5A23A" stop-opacity=".6"/><stop offset="1" stop-color="#FFE7A0" stop-opacity=".95"/></linearGradient>
+ <radialGradient id="p5c32s2-rock" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#5A4636"/><stop offset="1" stop-color="#241B15"/></radialGradient>
 </defs>
 <rect width="190" height="101.85" fill="url(#p5c32s2-bg)"/>
 
 <text class="kick" x="7" y="9.5">DIAGRAM</text>
 <text class="ttl" x="7" y="17">Anaxagoras’ sky</text>
 
-<!-- sun: a red-hot stone -->
-<circle cx="27" cy="52" r="22" fill="url(#p5c32s2-glow)"/>
-<path d="M27 38 C33 37.6 38.6 40.4 40.4 45 C42.4 50 41.4 56.4 37.6 60.6 C34 64.6 28.2 66.4 22.8 65.4 C17.4 64.4 13.6 60.2 13.2 54.6 C12.8 49 14.6 43.4 18.8 40.4 C21.2 38.8 24 38.1 27 38 Z" fill="url(#p5c32s2-sun)"/>
-<g fill="#A8431A" opacity=".45">
- <path d="M21 45 c1.6-.8 3.4-.4 3.8 .8 c.4 1.2-1 2.4-2.8 2.4 c-1.4 0-2.2-2.4-1-3.2z"/>
- <path d="M31.5 55 c1.8-.4 3.4 .6 3.2 1.8 c-.2 1.4-2.2 2-3.6 1.4 c-1-.4-.8-2.9 .4-3.2z"/>
- <path d="M19 57 c1-.6 2.4-.2 2.6 .8 c.2 .8-.8 1.6-1.8 1.4 c-1-.2-1.4-1.6-.8-2.2z"/>
- <path d="M33 44 c.9-.3 1.8 .2 1.7 .9 c-.1 .7-1.1 1-1.8 .7 c-.6-.3-.5-1.4 .1-1.6z"/>
+<!-- sun: a red-hot stone, lumpy outline -->
+<circle cx="29" cy="50" r="27" fill="url(#p5c32s2-glow)"/>
+<path d="M29 31.2 C36.4 30.6 43.6 34.2 46.4 40.4 C48.8 45.6 48.4 52.6 45.6 57.8 C42.4 63.8 36 68.6 29.2 68.8 C22.2 69 15.6 65.4 12.8 59.4 C10.4 54.4 10.6 47.6 13 42.4 C15.8 36.4 22 31.8 29 31.2 Z" fill="url(#p5c32s2-sun)"/>
+<g fill="#9E3F17" opacity=".42">
+ <path d="M20.4 40.6 c2.2-1 4.6-.4 5.1 1.1 c.5 1.6-1.4 3.2-3.8 3.2 c-1.9 0-3-3.2-1.3-4.3z"/>
+ <path d="M34.6 53.4 c2.4-.5 4.6 .8 4.3 2.4 c-.3 1.9-3 2.7-4.8 1.9 c-1.4-.6-1.1-3.9 .5-4.3z"/>
+ <path d="M18.2 55.6 c1.4-.8 3.2-.3 3.5 1.1 c.3 1.1-1.1 2.2-2.4 1.9 c-1.4-.3-1.9-2.2-1.1-3z"/>
+ <path d="M36.4 39.8 c1.2-.4 2.4 .3 2.3 1.2 c-.1 .9-1.5 1.3-2.4 .9 c-.8-.4-.7-1.9 .1-2.1z"/>
+ <path d="M27.6 62 c1.6-.4 3 .4 2.8 1.4 c-.2 1-1.9 1.4-3 .9 c-.9-.4-.7-2 .2-2.3z"/>
 </g>
 
-<!-- rays and the Earth's shadow -->
-<path class="ray" d="M27 38 L72 45.2 L124 53.5"/>
-<path class="ray" d="M27 66 L72 58.8 L124 50.5"/>
-<path d="M72 45.2 L124 52.6 L124 51.4 Z" fill="none"/>
-<path d="M72.6 45.4 L122 52 L122 52 L72.6 58.6 Z" fill="url(#p5c32s2-umbra)"/>
-<text class="soft" x="84" y="52.9">the Earth’s shadow</text>
+<!-- rays grazing the Earth's rim, and its shadow -->
+<path class="ray" d="M44.2 41.2 H123 M45.4 58.8 H123"/>
+<path class="ray" d="M41.4 35 H123 M42.6 65 H123" style="opacity:.35"/>
+<path d="M74.6 41.3 H123 V58.7 H74.6 Z" fill="url(#p5c32s2-umbra)"/>
+<text class="soft" x="80" y="56.6">the Earth’s shadow</text>
 
-<!-- earth: a flat disc -->
-<ellipse cx="73.2" cy="52" rx="2.1" ry="6.8" fill="#54432F"/>
-<ellipse cx="72" cy="52" rx="2.1" ry="6.8" fill="#8E9B6B" stroke="#5D6A44" stroke-width=".2"/>
+<!-- earth: a flat disc, turned toward us -->
+<ellipse cx="75.6" cy="50" rx="2.6" ry="8.8" fill="#54432F"/>
+<ellipse cx="74" cy="50" rx="2.6" ry="8.8" fill="#8E9B6B" stroke="#5D6A44" stroke-width=".2"/>
 
-<!-- moon: earth, with plains and ravines, in the shadow -->
-<circle cx="110" cy="52" r="3.4" fill="#6E6A62"/>
-<path d="M107.6 50.6 q1.2 .6 2.2 -.2 M109.6 53.6 q1 .4 2 -.4 M111.2 50 q.6 .6 1.2 .4" stroke="#3F3B35" stroke-width=".3" fill="none"/>
-<circle cx="110" cy="52" r="3.4" fill="#05080C" opacity=".45"/>
+<!-- moon: earth, with plains and ravines, darkened in the shadow -->
+<circle cx="112" cy="50" r="4.4" fill="#77726A"/>
+<path d="M109 48.4 q1.4 .7 2.6 -.2 M110.6 52.4 q1.3 .5 2.6 -.5 M113.2 47.6 q.8 .8 1.6 .5 M108.8 51 q.5 .4 1 .1" stroke="#3F3B35" stroke-width=".35" fill="none"/>
+<circle cx="112" cy="50" r="4.4" fill="#05080C" opacity=".42"/>
 
 <!-- labels -->
-<text class="nm mid" x="27" y="75">SUN</text>
-<text class="mid" x="27" y="78.8">a red-hot stone, bigger</text>
-<text class="mid" x="27" y="82.4">than the Peloponnese</text>
+<text class="nm mid" x="29" y="77.6">SUN</text>
+<text class="mid" x="29" y="81.4">a red-hot stone, bigger</text>
+<text class="mid" x="29" y="85">than the Peloponnese</text>
 
-<text class="nm mid" x="72" y="36.6">EARTH</text>
-<text class="mid" x="72" y="40.4">flat, as he still thought</text>
+<text class="nm mid" x="74" y="30.6">EARTH</text>
+<text class="mid" x="74" y="34.4">flat, as he still thought</text>
 
-<text class="nm mid" x="110" y="36.6">MOON</text>
-<text class="mid" x="110" y="40.4">made of earth, with</text>
-<text class="mid" x="110" y="44">plains and ravines</text>
+<text class="nm mid" x="112" y="30.6">MOON</text>
+<text class="mid" x="112" y="34.4">made of earth, with</text>
+<text class="mid" x="112" y="38">plains and ravines</text>
 
-<text class="nm mid" x="110" y="64">ECLIPSE</text>
-<text class="mid" x="110" y="67.8">the Earth blocks</text>
-<text class="mid" x="110" y="71.4">the Sun’s light</text>
+<text class="nm mid" x="112" y="63.6">ECLIPSE</text>
+<text class="mid" x="112" y="67.4">the Earth blocks</text>
+<text class="mid" x="112" y="71">the Sun’s light</text>
 
 <line class="div" x1="127" y1="7" x2="127" y2="96"/>
 
 <!-- the stone from the sky -->
 <text class="kick" x="132" y="9.5">A STONE FROM THE SKY</text>
-<path d="M181 12 L152.6 40.6 L150.4 38.4 Z" fill="url(#p5c32s2-tail)"/>
-<circle cx="150" cy="41.2" r="6" fill="url(#p5c32s2-glow)"/>
-<path d="M146.2 39.4 L149 36.8 L153.2 37.4 L155 40.6 L153.6 44.4 L149.4 45.6 L146 43.8 Z" fill="#3A2E25" stroke="#F5A23A" stroke-width=".35"/>
-<path d="M148.4 39.6 L150.6 41.2 M151.8 38.8 L152.6 42.2" stroke="#1E1712" stroke-width=".3"/>
-<text class="nm" x="160" y="44">C. 467 BCE</text>
-<text x="160" y="47.8">Aegospotami,</text>
-<text x="160" y="51.4">Thrace</text>
+<path d="M185 14 L155.2 47.6 L151.6 44 Z" fill="url(#p5c32s2-tail)"/>
+<circle cx="151.4" cy="48.6" r="10" fill="url(#p5c32s2-glow)"/>
+<path d="M145.4 45.6 L149.6 41.6 L155.6 42.4 L158.4 47.2 L156.6 53 L150.4 55 L145.2 52.4 L144 48.6 Z" fill="url(#p5c32s2-rock)" stroke="#F5A23A" stroke-width=".4"/>
+<path d="M148.2 45.4 L151.4 48.2 L150.6 51.6 M153.8 44.6 L155 49.6" stroke="#160F0B" stroke-width=".35" fill="none"/>
+<text class="nm" x="163" y="52">C. 467 BCE</text>
+<text x="163" y="55.8">Aegospotami,</text>
+<text x="163" y="59.4">Thrace</text>
 </svg>
     <p class="cap main"><b>A modern diagram, not to scale.</b> A later summary of his views says the Sun and stars are “fiery stones”. His Earth was flat; a round Earth is first clearly stated by Plato, in the 300s BCE. <span class="xref" data-chapter="34">Chapter 34</span></p>
     <p class="cap stone">A burnt-looking stone “a waggon-load in size” fell from the sky, says Pliny (tr. Bostock and Riley, 1855). Later writers claimed Anaxagoras had predicted it; Pliny himself doubted that.</p>

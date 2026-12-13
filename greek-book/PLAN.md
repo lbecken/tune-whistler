@@ -126,7 +126,7 @@ Cover · Title and dedication · Contents and how to use this book · **Prologue
 25. **Athens Takes the Lead** (2) — the Delian League becomes an empire; Pericles; Aspasia.
 26. **Democracy: Power to (Some of) the People** (3) — Assembly, Council, lottery machines, juries of hundreds, ostracism; who was left out; how it differs from ours. *Object in focus: ostraka with Themistocles' name.*
 27. **The Acropolis** (4) — the building programme; the Parthenon's architecture and optical tricks; the three orders; frieze, metopes and pediments; the statues were painted. *Big question: the Parthenon Marbles.*
-28. **The Theatre** (3) — the Dionysia, masks and chorus, Aeschylus, Sophocles, Euripides, Aristophanes; anatomy of a theatre (Epidaurus); why tragedy still works.
+28. **The Theater** (3) — the Dionysia, masks and chorus, Aeschylus, Sophocles, Euripides, Aristophanes; anatomy of a theatre (Epidaurus); why tragedy still works.
 29. **A Day in Athens** (3) — house, food, clothes, school, money, the gymnasium, the symposium, the agora.
 30. **The Other Greeks** (2) — women's lives, enslaved people (including the Laurion silver mines), metics; the people democracy stood on.
 31. **Clay, Bronze and Marble** (3) — how a red-figure vase was made and how to read one; lost-wax bronze; from stiff kouros to living bodies; the Riace warriors.
