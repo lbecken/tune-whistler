@@ -1,0 +1,115 @@
+<section class="spread p5c28s3" data-part="5" data-chapter="28" data-title="The Theater" data-from="-325" data-to="-150" data-dates="Epidauros, late 300s – 100s BCE">
+
+  <style>
+    /* scoped to this spread (p5-c28-s3): annotated photo, plan of Epidauros, Athens inset, afterlife strip */
+    .p5c28s3 .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p5c28s3 .xref::before { content: "\2192\2009"; }
+    .p5c28s3 .chapter-head h1 { font-size: 44pt; line-height: .95; }
+    .p5c28s3 .standfirst { font-size: 12.4pt; line-height: 16.4pt; margin: 0; }
+    .p5c28s3 .p5c28s3-main p { margin: 0; }
+    .p5c28s3 .p5c28s3-lab { font: 700 7.5pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+    .p5c28s3 .p5c28s3-sub { font: 400 7.6pt/1.25 var(--f-sans); font-style: italic; color: var(--ink-soft); }
+
+    /* hero pins */
+    .p5c28s3 .p5c28s3-pin { position: absolute; display: flex; align-items: center; gap: 1.2mm; transform: translate(-2.2mm, -50%); z-index: 3; }
+    .p5c28s3 .p5c28s3-pin.l { flex-direction: row-reverse; transform: translate(calc(-100% + 2.2mm), -50%); }
+    .p5c28s3 .p5c28s3-pin .num { width: 4.4mm; height: 4.4mm; font-size: 8pt; box-shadow: 0 0 0 .45mm #fff, 0 .3mm 1.2mm rgba(0,0,0,.5); flex: none; }
+    .p5c28s3 .p5c28s3-pin span.t { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .06em; text-transform: uppercase; color: #fff; background: rgba(20,14,10,.72); padding: 1.1mm 1.6mm; white-space: nowrap; }
+    .p5c28s3 .p5c28s3-pin span.t i { text-transform: none; letter-spacing: 0; font-weight: 400; }
+
+    /* plan */
+    .p5c28s3 .p5c28s3-pfig { margin: 0; }
+    .p5c28s3 .p5c28s3-plan, .p5c28s3 .p5c28s3-ath { display: block; overflow: visible; }
+    .p5c28s3 .p5c28s3-plan text, .p5c28s3 .p5c28s3-ath text { font-family: var(--f-sans); fill: #1E1A17; paint-order: stroke; stroke: #F5EFE2; stroke-width: .6px; stroke-linejoin: round; stroke-opacity: .9; }
+    .p5c28s3 .p5c28s3-t { font-size: 2.6px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .p5c28s3 .p5c28s3-c { font-size: 2.55px; font-weight: 400; }
+    .p5c28s3 text.p5c28s3-c { fill: #3A322C; }
+    .p5c28s3 .p5c28s3-ti { font-size: 3.3px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+    .p5c28s3 text.p5c28s3-ti { fill: #1D5C85; }
+    .p5c28s3 .p5c28s3-ts { font-size: 2.6px; font-style: italic; }
+    .p5c28s3 text.p5c28s3-ts { fill: #3A322C; }
+    .p5c28s3 .p5c28s3-dim { font-size: 2.55px; font-weight: 700; text-anchor: middle; }
+    .p5c28s3 text.p5c28s3-dim { fill: #1D5C85; }
+    .p5c28s3 .p5c28s3-sb { font-size: 2.5px; text-anchor: middle; }
+    .p5c28s3 .p5c28s3-nb { font-size: 2.5px; font-weight: 700; text-anchor: middle; }
+    .p5c28s3 text.p5c28s3-nb { fill: #fff; stroke: none; }
+    .p5c28s3 .p5c28s3-hill { font-size: 2.6px; font-style: italic; font-weight: 600; letter-spacing: .14em; text-anchor: middle; }
+    .p5c28s3 text.p5c28s3-hill { fill: #6E5F48; }
+    .p5c28s3 .p5c28s3-plan .e, .p5c28s3 .p5c28s3-ath .e { text-anchor: end; }
+    .p5c28s3 .p5c28s3-plan .m, .p5c28s3 .p5c28s3-ath .m { text-anchor: middle; }
+    .p5c28s3 .p5c28s3-ld { fill: none; stroke: #1E1A17; stroke-width: .2; stroke-linejoin: round; }
+    .p5c28s3 .p5c28s3-dot { fill: #1E1A17; stroke: #F5EFE2; stroke-width: .3; }
+
+    /* Athens inset */
+    .p5c28s3 .p5c28s3-inset { border-top: .6mm solid var(--accent); padding-top: 2.4mm; display: flex; flex-direction: column; gap: 2mm; min-height: 0; }
+    .p5c28s3 .p5c28s3-inset .p5c28s3-ihead { display: flex; align-items: baseline; justify-content: space-between; }
+    .p5c28s3 .p5c28s3-inset h3 { font: 600 15pt/1 var(--f-display); color: var(--ink); margin: 0; }
+    .p5c28s3 .p5c28s3-inset .p5c28s3-tag { font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: #fff; background: #6E5F48; padding: 1mm 1.6mm; }
+    .p5c28s3 .p5c28s3-inset p { margin: 0; font: 400 8pt/10.8pt var(--f-sans); color: var(--ink); }
+
+    /* mythbuster */
+    .p5c28s3 .box.myth .claim { font-size: 10.5pt; line-height: 13pt; }
+    .p5c28s3 .box.myth .truth { font-size: 9pt; line-height: 12.6pt; }
+
+    /* afterlife */
+    .p5c28s3 .p5c28s3-after { border-top: .6mm solid var(--accent); padding-top: 2.4mm; display: flex; flex-direction: column; gap: 2.2mm; }
+    .p5c28s3 .p5c28s3-after .p5c28s3-ahead { display: flex; align-items: baseline; gap: 4mm; }
+    .p5c28s3 .p5c28s3-after h3 { font: 600 15pt/1 var(--f-display); color: var(--ink); margin: 0; }
+    .p5c28s3 .p5c28s3-after .p5c28s3-ahead p { margin: 0; font: 400 7.8pt/1.3 var(--f-sans); color: var(--ink-soft); }
+  </style>
+
+  <!-- hero photograph with numbered pins (numbers match the plan) -->
+  <figure class="hero scrim-top" style="grid-column: bleed-l / spine; grid-row: bleed-t / r7e">
+    <img data-img="c28s3-epidauros-bowl" style="--pos: 0% 50%" alt="A huge bowl of grey limestone seats rising in two tiers around a round, sandy dancing floor, seen from high in the seats; trees and hills behind">
+    <div class="p5c28s3-pin" style="left: 70%; top: 21%"><span class="num">1</span><span class="t">Upper tier</span></div>
+    <div class="p5c28s3-pin" style="left: 58%; top: 33.5%"><span class="num">2</span><span class="t">Walkway</span></div>
+    <div class="p5c28s3-pin" style="left: 46%; top: 52%"><span class="num">3</span><span class="t">Lower tier</span></div>
+    <div class="p5c28s3-pin l" style="left: 83%; top: 71%"><span class="num">5</span><span class="t">Dancing floor</span></div>
+    <figcaption class="left"><b>From the upper seats.</b> The theater at Epidauros today, with lighting set up for the festival at right. The numbers match the plan.</figcaption>
+  </figure>
+
+  <header class="chapter-head on-image" style="grid-column: c1 / c8e; grid-row: r1 / r2e">
+    <div class="kicker">Chapter 28 · The Theater</div>
+    <h1>The Place for Seeing</h1>
+  </header>
+
+  <p class="standfirst" style="grid-column: c1 / c6e; grid-row: r8 / r9e">The great tragedies were first staged in Athens, on wooden seating. The theater most people picture, the stone bowl at Epidauros, came about a century later: 55 rows of seats around a full circle of dancing floor, and a reputation for sound that is only partly true.</p>
+
+  <div class="text p5c28s3-main" style="grid-column: c1 / c6e; grid-row: r10 / r12e">
+    <h3>In the healer’s sanctuary</h3>
+    <p>The theater stands in the sanctuary of Asclepius at Epidauros <span class="xref" data-chapter="12">Chapter 12</span> <span class="xref" data-chapter="32">Chapter 32</span>. Its lower tier, dancing floor and stage building went up in the late 300s BCE; the upper tier came in the 100s BCE. Together the rows held about 13,000 to 14,000 people. Pausanias, writing in the 100s CE, thought it the theater “most especially worth seeing”: “for symmetry and beauty what architect could vie with Polyclitus?” (tr. J. G. Frazer, 1898). He probably meant a later architect of the same name, Polykleitos the Younger.</p>
+  </div>
+
+  <div class="p5c28s3-inset" style="grid-column: c7 / c12e; grid-row: r8 / r12e">
+    <div class="p5c28s3-ihead"><h3>Athens, about 450 BCE</h3><span class="p5c28s3-tag">Reconstruction</span></div>
+<!--ATHENS-->
+    <p><b>Where the plays began.</b> Aeschylus and Sophocles staged their plays on the slope below the Acropolis. The audience sat on wooden seating, facing a simple wooden stage building. Nobody knows whether the dancing floor was round or rectangular. A crane could fly an actor through the air, and a platform could be rolled or swung out of the door to show an indoor scene. The famous stone theaters are about a century younger than the famous plays, as the previous pages showed for Athens.</p>
+  </div>
+
+  <figure class="p5c28s3-pfig" style="grid-column: c13 / c24e; grid-row: r1 / r7e">
+<!--PLAN-->
+  </figure>
+
+  <aside class="box myth" style="grid-column: c13 / c20e; grid-row: r8 / r10e">
+    <p class="claim">At Epidauros a whisper or a dropped coin on stage can be heard in the top row.</p>
+    <p class="truth">In 2017 engineers from Eindhoven University of Technology made thousands of measurements in today’s empty ruin. A coin or tearing paper could be heard only about halfway up, and a whisper only from the front rows. Ordinary speech could not be understood at the top, though a loud, projected voice could. They reported this at a conference, not in a journal. A 2007 computer study found that the stepped rows filter out low background noise more than voices, at least when the theater is not full. Was that planned? “Whether a coincidence or not”, its authors wrote.</p>
+  </aside>
+
+  <figure class="fig" style="grid-column: c21 / c24e; grid-row: r8 / r10e">
+    <img data-img="c28s3-dionysus-theater" style="--pos: 45% 70%" alt="Ruins of a theater seen from above: a paved half-circle floor with a few rows of stone seats around it, trees and paths beyond">
+    <figcaption><b>Athens today.</b> The Theater of Dionysus stands where the great plays were first staged, but its stone seats date from the 300s BCE, and it was altered again in Roman times.</figcaption>
+  </figure>
+
+  <div class="p5c28s3-after" style="grid-column: c13 / c24e; grid-row: r11 / r12e">
+    <div class="p5c28s3-ahead"><h3>Afterlife</h3><p>Stone theaters spread across the Greek world: see Delphi and Dodona <span class="xref" data-chapter="12">Chapter 12</span> and Priene <span class="xref" data-chapter="13">Chapter 13</span>.</p></div>
+    <ol class="timeline">
+      <li class="key"><time>late 300s BCE</time><div><b>Built</b>Lower tier, dancing floor and stage building.</div></li>
+      <li class="key"><time>100s BCE</time><div><b>Enlarged</b>The upper tier adds 21 rows.</div></li>
+      <li><time>1881</time><div><b>Dug out</b>Excavation begins; restorations follow in 1907, 1954–63 and from 1988.</div></li>
+      <li><time>1938</time><div><b>Back on stage</b>Sophocles’ <i>Electra</i>, the first modern performance.</div></li>
+      <li><time>1954–55</time><div><b>Festival</b>The Epidauros Festival uses it from 1954, officially from 1955.</div></li>
+      <li><time>1988</time><div><b>Protected</b>The sanctuary becomes a UNESCO World Heritage Site.</div></li>
+    </ol>
+  </div>
+
+</section>
