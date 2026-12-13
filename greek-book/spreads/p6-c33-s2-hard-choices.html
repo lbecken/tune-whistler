@@ -5,7 +5,7 @@
     .p6c33s2 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
     .p6c33s2 .xref::before { content: "\2192\2009"; }
     .p6c33s2 .chapter-head h1 { line-height: .96; font-size: 62pt; }
-    .p6c33s2 .standfirst { font-size: 12.4pt; line-height: 16.6pt; }
+    .p6c33s2 .standfirst { font-size: 14.6pt; line-height: 19.6pt; margin-top: 2mm; }
     .p6c33s2 .p6c33s2-lbl { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
     .p6c33s2 .p6c33s2-lbl span { font-weight: 400; letter-spacing: .02em; text-transform: none; color: var(--ink-soft); }
     .p6c33s2 .p6c33s2-sec { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; flex-direction: column; gap: 2mm; min-height: 0; }
@@ -46,13 +46,13 @@
     .p6c33s2 .p6c33s2-race .p6c33s2-line { stroke: #5A4A3C; stroke-width: .35; fill: none; }
 
     /* the dialogue */
-    .p6c33s2 .p6c33s2-talk { display: grid; grid-template-columns: 1.55fr 1fr; gap: 3mm; }
+    .p6c33s2 .p6c33s2-talk { display: grid; grid-template-columns: 2.1fr 1fr; gap: 3mm; }
     .p6c33s2 .p6c33s2-say { background: var(--paper); border-radius: 1.6mm; padding: 2.4mm 3mm 2.4mm; position: relative; display: flex; flex-direction: column; gap: 1.2mm; }
     .p6c33s2 .p6c33s2-say::after { content: ""; position: absolute; top: -2.4mm; left: 6mm; border: 1.2mm solid transparent; border-bottom: 1.2mm solid var(--paper); }
     .p6c33s2 .p6c33s2-say h4 { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; margin: 0; color: var(--accent); }
     .p6c33s2 .p6c33s2-say.p6c33s2-mel h4 { color: #5A4A3C; }
-    .p6c33s2 .p6c33s2-say blockquote { margin: 0; font: italic 400 12.6pt/15.6pt var(--f-serif); color: var(--ink); }
-    .p6c33s2 .p6c33s2-say p { margin: 0; font: 400 9.4pt/12.6pt var(--f-serif); color: var(--ink); }
+    .p6c33s2 .p6c33s2-say blockquote { margin: 0; font: italic 400 15pt/18.6pt var(--f-serif); color: var(--ink); }
+    .p6c33s2 .p6c33s2-say p { margin: 0; font: 400 10.4pt/14pt var(--f-serif); color: var(--ink); }
 
     /* Thucydides profile */
     .p6c33s2 .p6c33s2-prof { display: grid; grid-template-columns: 37mm 37mm 1fr; column-gap: 3mm; row-gap: 1.4mm; grid-template-rows: 1fr auto; min-height: 0; }
@@ -62,16 +62,17 @@
     .p6c33s2 .p6c33s2-prof h3 { font: 600 19pt/1 var(--f-display); margin: 0; }
     .p6c33s2 .p6c33s2-prof .p6c33s2-life { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
     .p6c33s2 .p6c33s2-q { font-style: italic; }
+    .p6c33s2 .p6c33s2-prof .p6c33s2-bio p { font-size: 9.6pt; line-height: 13.6pt; }
 
     /* lower blocks */
-    .p6c33s2 .p6c33s2-peace p { font-size: 9.4pt; line-height: 13.6pt; }
+    .p6c33s2 .p6c33s2-peace p { font-size: 9.8pt; line-height: 14.2pt; }
     .p6c33s2 .p6c33s2-pylos { display: grid; grid-template-columns: 1fr; grid-template-rows: auto auto 1fr auto; }
     .p6c33s2 .p6c33s2-pylos img { width: 100%; height: 100%; min-height: 0; object-fit: cover; display: block; }
     .p6c33s2 .p6c33s2-pull { margin: 0; display: flex; flex-direction: column; justify-content: center; }
     .p6c33s2 .p6c33s2-pull blockquote { font-size: 16pt; line-height: 19.4pt; margin: 2mm 0; }
     .p6c33s2 .box.myth { gap: 2.4mm; }
-    .p6c33s2 .box.myth .claim { font-size: 12.6pt; line-height: 15.8pt; }
-    .p6c33s2 .box.myth .truth { font-size: 9.2pt; line-height: 12.8pt; }
+    .p6c33s2 .box.myth .claim { font-size: 13.4pt; line-height: 16.8pt; }
+    .p6c33s2 .box.myth .truth { font-size: 9.8pt; line-height: 13.8pt; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -81,13 +82,14 @@
       <h1>Who Lives, Who Dies</h1>
     </header>
     <p class="standfirst">Twice in the war’s middle years, democratic Athens held the fate of a whole city in its hands. <b>An exiled Athenian general wrote down what it did</b>, flattering no one.</p>
+    <div class="p6c33s2-lbl" style="margin-top: auto; padding-bottom: 1.4mm">Two cities, two decisions <span>· read across both pages</span></div>
   </div>
 
   <!-- MYTILENE -->
   <div class="p6c33s2-city" style="grid-column: c1 / c12e; grid-row: r4 / r9e">
     <div class="p6c33s2-cityhead">
       <span class="p6c33s2-n">1</span><h2>Mytilene, 427 BCE</h2><span class="p6c33s2-verdict">spared, a day late</span>
-      <span class="p6c33s2-mk">Map, chapter opening: marker 5</span>
+      <span class="p6c33s2-mk">Map: marker 5</span>
     </div>
     <figure class="p6c33s2-loc">
       <figure class="map natural" data-svg="assets/maps/p6-c33-s2-mytilene.svg"></figure>
@@ -99,29 +101,29 @@
     </dl>
     <div class="p6c33s2-wide p6c33s2-race">
       <div class="p6c33s2-lbl">The race <span>· schematic, not to scale</span></div>
-      <svg viewBox="0 0 188 38" role="img" aria-label="Diagram of two ships racing from Athens to Mytilene: the first carries the death order, the second, sent a day later with the reprieve, arrives just in time">
+      <svg viewBox="0 0 188 44" role="img" aria-label="Diagram of two ships racing from Athens to Mytilene: the first carries the death order, the second, sent a day later with the reprieve, arrives just in time">
         <desc>Schematic race of the two Athenian ships to Mytilene, 427 BCE. No distances or times are shown.</desc>
         <text class="p6c33s2-place" x="2" y="3">ATHENS</text>
-        <line class="p6c33s2-line" x1="2" y1="5" x2="2" y2="37"/>
+        <line class="p6c33s2-line" x1="2" y1="5" x2="2" y2="43"/>
         <text class="p6c33s2-place" x="187" y="3" text-anchor="end">MYTILENE</text>
-        <line class="p6c33s2-line" x1="166" y1="5" x2="166" y2="37" style="stroke-width:.6"/>
-        <line class="p6c33s2-track" x1="2" y1="15" x2="166" y2="15"/>
-        <text x="5" y="12"><tspan class="p6c33s2-b p6c33s2-red">Ship 1</tspan> sails with the order to kill</text>
-        <g transform="translate(157 15) scale(1.35)" class="p6c33s2-red">
+        <line class="p6c33s2-line" x1="166" y1="5" x2="166" y2="43" style="stroke-width:.6"/>
+        <line class="p6c33s2-track" x1="2" y1="17" x2="166" y2="17"/>
+        <text x="5" y="13.6"><tspan class="p6c33s2-b p6c33s2-red">Ship 1</tspan> sails with the order to kill</text>
+        <g transform="translate(157 17) scale(1.35)" class="p6c33s2-red">
           <path d="M-12 -1.4 L5 -1.4 L7.5 -2.8 L6.6 0 Q4 1.6 -9 1.6 Q-11.6 1.2 -12 -1.4 Z"/>
           <path d="M-10 1.6 l-1 2 M-7.5 1.6 l-1 2 M-5 1.6 l-1 2 M-2.5 1.6 l-1 2 M0 1.6 l-1 2 M2.5 1.6 l-1 2" stroke="#6E3B3B" stroke-width=".35"/>
         </g>
-        <text x="168.5" y="14.6" class="p6c33s2-b p6c33s2-red">arrives</text>
-        <text x="168.5" y="18.2" class="p6c33s2-red">first</text>
-        <line class="p6c33s2-track" x1="2" y1="32" x2="166" y2="32"/>
-        <text x="5" y="29"><tspan class="p6c33s2-b p6c33s2-blue">Ship 2</tspan> sent the next day with the reprieve</text>
-        <text class="p6c33s2-it" x="70" y="29">its rowers eat barley-cakes kneaded with oil and wine at their oars</text>
-        <g transform="translate(146 32) scale(1.35)" class="p6c33s2-blue">
+        <text x="168.5" y="16.6" class="p6c33s2-b p6c33s2-red">arrives</text>
+        <text x="168.5" y="20.2" class="p6c33s2-red">first</text>
+        <line class="p6c33s2-track" x1="2" y1="38" x2="166" y2="38"/>
+        <text x="5" y="34.6"><tspan class="p6c33s2-b p6c33s2-blue">Ship 2</tspan> sent the next day with the reprieve</text>
+        <text class="p6c33s2-it" x="56" y="34.6">its rowers eat barley-cakes kneaded with oil and wine at their oars</text>
+        <g transform="translate(146 38) scale(1.35)" class="p6c33s2-blue">
           <path d="M-12 -1.4 L5 -1.4 L7.5 -2.8 L6.6 0 Q4 1.6 -9 1.6 Q-11.6 1.2 -12 -1.4 Z"/>
           <path d="M-10 1.6 l-1 2 M-7.5 1.6 l-1 2 M-5 1.6 l-1 2 M-2.5 1.6 l-1 2 M0 1.6 l-1 2 M2.5 1.6 l-1 2" stroke="#1D5C85" stroke-width=".35"/>
         </g>
-        <text x="168.5" y="31.6" class="p6c33s2-b p6c33s2-blue">arrives</text>
-        <text x="168.5" y="35.2" class="p6c33s2-blue">just in time</text>
+        <text x="168.5" y="37.6" class="p6c33s2-b p6c33s2-blue">arrives</text>
+        <text x="168.5" y="41.2" class="p6c33s2-blue">just in time</text>
       </svg>
     </div>
   </div>
@@ -147,7 +149,7 @@
   <div class="p6c33s2-prof" style="grid-column: c13 / c24e; grid-row: r1 / r3e">
     <img data-img="c33s2-holkham-thucydides" style="--pos: 50% 30%" alt="Photograph of a marble portrait bust of a bearded man with short curly hair, seen from the front">
     <img data-img="c33s2-holkham-thucydides-profile" style="--pos: 40% 30%" alt="The same marble bust photographed in profile, facing left">
-    <p class="p6c33s2-cap"><b>Front and profile.</b> A Roman bust identified as Thucydides (Holkham Hall), photographed in 1878.</p>
+    <p class="p6c33s2-cap"><b>Two views.</b> A Roman bust identified as Thucydides (Holkham Hall), photographed in 1878.</p>
     <div class="p6c33s2-bio p6c33s2-body">
       <div class="p6c33s2-life">The man who wrote it down</div>
       <h3>Thucydides</h3>

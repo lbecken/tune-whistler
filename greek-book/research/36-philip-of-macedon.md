@@ -577,6 +577,16 @@ A: plan of the 100 m mound with Tombs I–IV, heroon and museum shell. **Positio
 
 Paraphrase only: Diodorus, Polyaenus, Athenaeus, Theopompus, Asclepiodotus.
 
+> **Verifier (quotes):** I checked every quote against a page image or a proofread transcription.
+> - Quotes 1, 2, 4, 5, 6, 7, 10 and 11: exact.
+> - Quote 3: exact (LacusCurtius transcription of Perrin; p. 387). It needs the "lovers" context (2.8), so use it with care.
+> - Quote 8: the page is **p. 381**, not 382.
+> - Quote 9: exact. It is on p. 255 and the sentence begins "For I am going…".
+> - Quote 12: **do not quote** (Ch17 ruling).
+> - Quote 13: **misworded.** The AIO text reads: "**and I shall not overthrow** the kingdom of Philip and his descendants, or the constitutions existing in each place when they swore the oaths about the Peace". Translator Stephen Lambert; AIO; CC BY-SA 3.0.
+> - Quote 6: Jowett I p. 172 (V.10). The sentences around it are sexual anecdotes, so quote only this clause.
+> - Asclepiodotus is paraphrase only because the 1928 Illinois Greek Club translation includes A. S. Pease (died 1964).
+
 ---
 
 ## 7. IMAGE WISHLIST
@@ -615,7 +625,17 @@ Status: (a) museum record opened; (b) Commons page/extmetadata only; (c) not ope
 | 28 | "Athenians Beware of Phillip!" | Cleveland 2009.503 | lithograph 1835 | CC0 | a | — |
 | 29 | Philippeion | "Philippeion - Olympia - 2.jpg" | **"-1" is on Ch17's list**; licence unchecked | ? | c | GR |
 
-Avoid: "Dead of the Macedonian Tumulus… Cycladic.jpg" and any bones. Met 330140 is Alexander's stater, not Philip's. No Macedonian coin used so far in the book. Unchecked titles: "Golden Larnax from Vergina, Macedonia - 2024.jpg"; "Pella Lion Hunt Mosaic.jpg"; "Vergina Palace (1990) - 01…06.jpg".
+> **Verifier (images):** the corrected list with statuses is in the Verification log. In brief:
+> - **#3 and #7: do not use.** #3 has a dubious PD claim and is 628 px. #7 is scanned from a 2012 book.
+> - #4: its caption (broken tibia) is unsourced. Use the photo only, with no such caption.
+> - #12: drop the size and "longest".
+> - #29: now opened (Commons): CC BY-SA 4.0, Annatsach 2019. Status (b).
+> - #5, #13 and #21: Commons metadata NOT fetched (HTTP 429).
+> - #27: Rijksmuseum record not opened, so (c).
+> - #17: the file is tagged CC BY-SA 4.0 by its uploader, but it is a redrawing of the 1876 Heuzey and Daumet plate (PD). Prefer a scan of the 1876 book.
+> - **#1, #2, #4, #5 and #6 were taken inside the Royal Tombs museum at Vergina: flag strongly** (Ministry of Culture permission and fees; see Kottaridi 2013's copyright notice).
+>
+> Avoid: "Dead of the Macedonian Tumulus… Cycladic.jpg" and any bones. Met 330140 is Alexander's stater, not Philip's. No Macedonian coin used so far in the book. Unchecked titles: "Golden Larnax from Vergina, Macedonia - 2024.jpg"; "Pella Lion Hunt Mosaic.jpg"; "Vergina Palace (1990) - 01…06.jpg".
 
 ---
 
@@ -641,6 +661,15 @@ Avoid: "Dead of the Macedonian Tumulus… Cycladic.jpg" and any bones. Met 33014
 - **Spread 1: "The sarissa was one standard 6-metre pike."** Ancient writers give 10, 12, 14 or 16 cubits (c. 4.5–7 m) for different centuries; the big Vergina "sarissa head" is probably ceremonial (Theophr. 3.12.2; Polyb. 18.29; Ascl. 5.1; Sekunda 2001).
 - **Spread 2: "Alexander led a cavalry charge that smashed the Sacred Band."** The sources say he led a wing and broke the line first; none mentions horses (Diod. 16.86; Plut. *Alex.* 9.2; Pickard-Cambridge 1914 p. 386 n.).
 - Reserve: "The Lion celebrates Philip's victory."
+
+> **Verifier (connections):** **correction:** `p5-c29-s1-morning-at-home.html` already prints "a planned town laid out from about 430 BCE, destroyed 348". So the sack's date IS printed. Ch36 should add how and why (betrayal, enslavement), not present the date as new. All the other printed lines were re-checked by grep and are quoted correctly. The image registry (`node tools/img.mjs list`) has no Macedonian images, so there is no reuse conflict.
+>
+> **Mythbusters replaced.** Spread 1's pike-length item is hair-splitting. Spread 2's cavalry charge is a standard modern reconstruction, so it is not a myth. Use instead:
+> - **Spread 1: "Philip invented the phalanx."** Close-packed lines of spearmen were centuries old (printed in Ch15). Diodorus credits Philip with organizing the *Macedonian* phalanx, with longer pikes, drill and assemblies (16.3.1–2). Archelaus had already improved the infantry (Thuc. 2.100.2).
+> - **Spread 2: "After Chaeronea Philip abolished democracy in Athens."** He freed the Athenian prisoners without ransom (Diod. 16.87.3). The League oath bound members not to overthrow "the constitutions existing in each place" (IG II³ 1 318, trans. Lambert, AIO).
+> - Reserve: "Alexander or Olympias had Philip killed." This is ancient rumour only (Plut. *Alex.* 10.6; Justin 9.7). It is sensitive, so print it only in the approved form.
+>
+> I found neither in the printed Mythbuster list (grep).
 
 ---
 
@@ -675,6 +704,20 @@ Avoid: "Dead of the Macedonian Tumulus… Cycladic.jpg" and any bones. Met 33014
 15. Lion restoration date; Persephone fresco date.
 16. Frontinus 2.1.9 not opened.
 17. Diod. 16.74–77 and 16.8.3–5 saved but not re-read (medium).
+
+> **Verifier (open questions):**
+> - **Resolved:**
+>   - 2: UNESCO 1996, from UNESCO open data. The museum shelter was built in 1993; the exhibition opened in 1997 (Kottaridi; Ministry).
+>   - 3: Diazoma page opened: found 1982–83.
+>   - 4: Ministry and excavator: built in Philip II's reign.
+>   - 9: Philinna (Yonge's own spelling at 13.578a).
+>   - 10: Asclepiodotus 1928; Pease died 1964, so paraphrase only.
+>   - 14: Justin 9.3.2 checked: thigh wound.
+>   - 16: Frontinus 2.1.9 opened (Bennett 1925).
+> - **Partly resolved:**
+>   - 1: the inauguration on 5 Jan 2024 is reported by AMNA (Greek state news agency) and AP. There is still no official page.
+>   - 17: 16.8.3–5 read (Potidaea given to Olynthus); 16.74–77 not re-read.
+> - **Still open:** 5, 6, 7 (Bartsiokas 2023 and the Liston chapter not opened), 8, 11 (print "August"), 12 (print "probably"), 13, and 15 (Lion re-erected in the early 1900s, from weak sources only; Persephone fresco: Maniatis dates Tomb I to about 350 BCE or later, so print "4th century BCE").
 
 ---
 

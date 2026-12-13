@@ -95,13 +95,6 @@
    "spacing": 0.3
   },
   {
-   "text": "THRACE",
-   "kind": "region",
-   "lon": 26.9,
-   "lat": 41.75,
-   "size": 8
-  },
-  {
    "text": "CARDUCHIANS",
    "kind": "region",
    "lon": 42.95,

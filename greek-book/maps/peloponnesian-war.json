@@ -49,13 +49,13 @@
    "lat": 41.75
   },
   {
-   "text": "PERSIAN EMPIRE",
+   "text": "PERSIAN\nEMPIRE",
    "kind": "region",
-   "lon": 30.6,
-   "lat": 39,
+   "lon": 27.95,
+   "lat": 37.3,
    "color": "#7A5A70",
-   "size": 9,
-   "spacing": 0.3
+   "size": 8,
+   "spacing": 0.24
   },
   {
    "text": "MACEDON",

@@ -4,7 +4,7 @@
 <style>
 #map-peloponnesian-war .map-peloponnesian-war-t0{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-size:9px;font-weight:400;font-style:italic;fill:#1D5C85;letter-spacing:2.7px}
 #map-peloponnesian-war .map-peloponnesian-war-hs{paint-order:stroke;stroke:#D3E2E6;stroke-width:2.6px;stroke-linejoin:round;stroke-opacity:0.75}
-#map-peloponnesian-war .map-peloponnesian-war-t2{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-size:9px;font-weight:400;font-style:normal;fill:#7A5A70;letter-spacing:2.7px}
+#map-peloponnesian-war .map-peloponnesian-war-t2{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-size:8px;font-weight:400;font-style:normal;fill:#7A5A70;letter-spacing:1.92px}
 #map-peloponnesian-war .map-peloponnesian-war-hl{paint-order:stroke;stroke:#F6F0E1;stroke-width:2.2px;stroke-linejoin:round;stroke-opacity:0.62}
 #map-peloponnesian-war .map-peloponnesian-war-t4{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-size:7.4px;font-weight:400;font-style:normal;fill:#7C6347;letter-spacing:1.78px}
 #map-peloponnesian-war .map-peloponnesian-war-t5{font-family:'Source Serif 4','Source Serif Pro',Georgia,serif;font-size:7.4px;font-weight:400;font-style:italic;fill:#1D5C85;letter-spacing:1.78px}
@@ -43,7 +43,7 @@
 <text class="map-peloponnesian-war-t0 map-peloponnesian-war-hs" x="52" y="295.5" text-anchor="middle" transform="rotate(-62 50.6 293.3)">IONIAN SEA</text>
 <text class="map-peloponnesian-war-t0 map-peloponnesian-war-hs" x="475.1" y="491.9" text-anchor="middle">MEDITERRANEAN SEA</text>
 <text class="map-peloponnesian-war-t0 map-peloponnesian-war-hs" x="728.1" y="29.4" text-anchor="middle">BLACK SEA</text>
-<text class="map-peloponnesian-war-t2 map-peloponnesian-war-hl" x="739.8" y="248.5" text-anchor="middle">PERSIAN EMPIRE</text>
+<text class="map-peloponnesian-war-t2 map-peloponnesian-war-hl" x="554.6" y="385.7" text-anchor="middle">PERSIAN</text><text class="map-peloponnesian-war-t2 map-peloponnesian-war-hl" x="554.6" y="394.7" text-anchor="middle">EMPIRE</text>
 <text class="map-peloponnesian-war-t4 map-peloponnesian-war-hl" x="218.3" y="112.4" text-anchor="middle">MACEDON</text>
 <text class="map-peloponnesian-war-t4 map-peloponnesian-war-hl" x="217.5" y="212.1" text-anchor="middle">THESSALY</text>
 <text class="map-peloponnesian-war-t4 map-peloponnesian-war-hl" x="429.9" y="68.8" text-anchor="middle">THRACE</text>
