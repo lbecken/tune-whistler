@@ -17,7 +17,7 @@
     .p7c37s1 .p7c37s1-portrait { margin: 0; display: flex; flex-direction: column; gap: 2mm; min-height: 0; }
     .p7c37s1 .p7c37s1-portrait > img { width: 100%; flex: 1 1 auto; min-height: 0; object-fit: cover; object-position: 50% 40%; display: block; background: #4a4a4c; }
     .p7c37s1 .p7c37s1-coinrow { display: flex; flex-direction: column; gap: 1.4mm; }
-    .p7c37s1 .p7c37s1-coinrow img { width: 36mm; height: 17.6mm; object-fit: contain; display: block; mix-blend-mode: multiply; }
+    .p7c37s1 .p7c37s1-coinrow img { width: 100%; height: 23.3mm; object-fit: contain; display: block; mix-blend-mode: multiply; }
     .p7c37s1 .p7c37s1-cap { font: 400 7.4pt/9.6pt var(--f-sans); color: var(--ink-soft); margin: 0; }
     .p7c37s1 .p7c37s1-cap b { color: var(--ink); }
 
@@ -31,9 +31,10 @@
     .p7c37s1 .p7c37s1-blk { border-top: .6mm solid var(--accent); padding-top: 2mm; display: flex; flex-direction: column; min-height: 0; }
     .p7c37s1 .p7c37s1-lab { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; }
     .p7c37s1 .p7c37s1-blk h2 { font: 600 19pt/1.02 var(--f-display); color: var(--ink); margin: 0 0 1.8mm; }
-    .p7c37s1 .p7c37s1-blk .text p + p { text-indent: 0; margin-top: 1.6mm; }
-    .p7c37s1 .p7c37s1-key { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2.6mm; }
-    .p7c37s1 .p7c37s1-key li { position: relative; padding-left: 7.4mm; font: 400 8.6pt/11.6pt var(--f-sans); color: var(--ink); }
+    .p7c37s1 .p7c37s1-blk .text p + p { text-indent: 0; margin-top: 2mm; }
+    .p7c37s1 .p7c37s1-blk .text { font-size: 10pt; line-height: 14.6pt; }
+    .p7c37s1 .p7c37s1-key { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3.2mm; }
+    .p7c37s1 .p7c37s1-key li { position: relative; padding-left: 8mm; font: 400 9.8pt/13.2pt var(--f-sans); color: var(--ink); }
     .p7c37s1 .p7c37s1-key li b { color: var(--ink); }
     .p7c37s1 .p7c37s1-key li span.p7c37s1-n { position: absolute; left: 0; top: .2mm; width: 5mm; height: 5mm; border-radius: 50%; background: var(--accent); color: #fff; font: 700 7.6pt/5mm var(--f-sans); text-align: center; }
 
@@ -42,11 +43,11 @@
     .p7c37s1 .p7c37s1-charthead { display: flex; align-items: baseline; gap: 4mm; }
     .p7c37s1 .p7c37s1-charthead h2 { font: 600 17pt/1 var(--f-display); color: var(--ink); margin: 0; white-space: nowrap; }
     .p7c37s1 .p7c37s1-charthead p { margin: 0; font: italic 400 8.2pt/1.2 var(--f-serif); color: var(--ink-soft); }
-    .p7c37s1 svg.p7c37s1-chart { display: block; width: 190mm; height: auto; }
+    .p7c37s1 svg.p7c37s1-chart { display: block; width: 190mm; height: 48mm; flex: none; }
     .p7c37s1 svg.p7c37s1-chart text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
     .p7c37s1 svg .p7c37s1-pt { font-size: 3.1px; font-weight: 700; }
     .p7c37s1 svg .p7c37s1-ps { font-size: 2.55px; font-style: italic; fill: #5A5048; }
-    .p7c37s1 svg .p7c37s1-lb { font-size: 2.6px; fill: #3A322C; }
+    .p7c37s1 svg .p7c37s1-lb { font-size: 2.6px; fill: #3A322C; paint-order: stroke; stroke: #F5EFE2; stroke-width: .8px; stroke-linejoin: round; }
     .p7c37s1 svg .p7c37s1-wr { font-weight: 700; fill: #1E1A17; }
     .p7c37s1 svg .p7c37s1-ax { font-size: 2.5px; fill: #5A5048; }
     .p7c37s1 svg .p7c37s1-nt { font-size: 2.55px; fill: #3A322C; }
@@ -54,11 +55,11 @@
     /* who's who */
     .p7c37s1 .p7c37s1-who { border-top: .6mm solid var(--accent); padding-top: 2mm; display: flex; flex-direction: column; gap: 2.2mm; }
     .p7c37s1 .p7c37s1-who p { margin: 0; font: 400 8.3pt/11.2pt var(--f-sans); color: var(--ink); }
-    .p7c37s1 .p7c37s1-who p b { font-weight: 700; color: var(--accent); }
+    .p7c37s1 .p7c37s1-who p b { font-weight: 700; color: var(--accent); margin-right: 1.2mm; }
     .p7c37s1 .p7c37s1-next { font: 600 9.4pt/12.6pt var(--f-serif); color: var(--ink); border-top: .25mm solid var(--rule); padding-top: 1.8mm; margin-top: auto; }
-    .p7c37s1 .box.myth { justify-content: center; gap: 3.4mm; }
-    .p7c37s1 .box.myth .claim { font-size: 13pt; line-height: 16pt; }
-    .p7c37s1 .box.myth .truth { font-size: 9.3pt; line-height: 13pt; }
+    .p7c37s1 .box.myth { gap: 3.6mm; padding-bottom: 5mm; }
+    .p7c37s1 .box.myth .claim { font-size: 15pt; line-height: 18pt; margin-top: 1.5mm; }
+    .p7c37s1 .box.myth .truth { font-size: 10.4pt; line-height: 15.2pt; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -67,38 +68,38 @@
     <h1>Alexander</h1>
     <div class="dates">The young king, 336–333 BCE</div>
   </header>
-  <p class="standfirst" style="grid-column: c1 / c8e; grid-row: r3 / r4e; align-self: start">In 336 BCE Philip’s son became king at 20. In three years he destroyed Thebes, crossed into Asia and beat the Persians twice. <b>The writers who tell his story lived 290 to 450 years later.</b></p>
+  <p class="standfirst" style="grid-column: c1 / c8e; grid-row: r3 / r4e; align-self: start; margin-top: 4mm">In 336 BCE Philip’s son became king at 20. In three years he destroyed Thebes, crossed into Asia and beat the Persians twice. <b>His storytellers wrote about 290 to 450 years later.</b></p>
 
   <figure class="p7c37s1-portrait" style="grid-column: c9 / c11e; grid-row: r1 / r6e">
     <img data-img="c37s1-getty-alexander" alt="Marble head of a young man with thick, wavy hair, the nose and chin damaged, on a dark grey background">
-    <figcaption class="p7c37s1-cap"><b>Marble portrait,</b> about 320 BCE, probably made after his death in 323. Getty Museum.</figcaption>
+    <figcaption class="p7c37s1-cap"><b>Marble portrait,</b> about 320 BCE, probably made after his death in 323. J. Paul Getty Museum.</figcaption>
     <div class="p7c37s1-coinrow">
-      <img data-img="c37s1-heracles-coin" alt="Both sides of a silver coin: a youthful head in a lion-skin cap, and a seated god holding an eagle">
-      <p class="p7c37s1-cap"><b>Not his face.</b> Silver coin of his reign, 336–323 BCE: the young Heracles. Cleveland Museum of Art.</p>
+      <img data-img="c37s1-heracles-coin" alt="Both sides of a coin: a youthful head in profile, and a seated figure holding a bird">
+      <p class="p7c37s1-cap"><b>Not his face.</b> Tetradrachm of his reign, 336–323 BCE: the young Heracles. Cleveland Museum of Art.</p>
     </div>
   </figure>
 
-  <div class="text cols-2 dropcap p7c37s1-body" style="grid-column: c1 / c8e; grid-row: r5 / r9e">
-    <p>Philip was stabbed at Aigai in 336 <span class="xref" data-chapter="36">Chapter 36</span>. His son Alexander became king that year, aged 20, probably in autumn (Arrian; Diodorus). He inherited Philip’s army, with its pike phalanx <span class="xref" data-chapter="36">Chapter 36</span>, and a war on Persia already begun.</p>
+  <div class="text cols-2 dropcap p7c37s1-body" style="grid-column: c1 / c8e; grid-row: r5 / r9e; margin-top: -3mm">
+    <p>Philip was stabbed at Aigai in 336 <span class="xref" data-chapter="36">Chapter 36</span>. Alexander became king that year, aged 20, probably in autumn, going by Arrian’s and Diodorus’s reign lengths. He inherited Philip’s army, with its pike phalanx <span class="xref" data-chapter="36">Chapter 36</span>, and a war on Persia already begun.</p>
     <h3>Thebes destroyed</h3>
-    <p>In 335 Thebes revolted on a false report that Alexander was dead (Arrian). He took the city and had it destroyed. In Justin’s later Roman summary: “The city was in consequence demolished, the lands divided among the conquerors, and the prisoners publicly sold” (tr. J. S. Watson, 1853). Diodorus counts more than 6,000 Thebans killed and more than 30,000 captured; Plutarch, about 30,000 sold. Plutarch says priests, Macedonian guest-friends and the poet Pindar’s descendants were spared.</p>
+    <p>In 335 Thebes revolted on a false report that Alexander was dead (Arrian). He took the city and had it destroyed. In Justin’s later Roman summary: “The city was in consequence demolished, the lands divided among the conquerors, and the prisoners publicly sold” (tr. J. S. Watson, 1853). Diodorus counts more than 6,000 Thebans killed and more than 30,000 captured; Plutarch, about 30,000 sold. Priests, Macedonian guest-friends and the poet Pindar’s descendants were spared (Plutarch).</p>
     <h3>Into Asia</h3>
     <p>In spring 334 he crossed into Asia. At Troy he honored Achilles’ tomb <span class="xref" data-chapter="4">Chapter 4</span> <span class="xref" data-chapter="7">Chapter 7</span>. “There is indeed a report”, Arrian writes, that he called Achilles fortunate to have Homer as the herald of his fame.</p>
     <h3>The Granicus</h3>
-    <p>His first battle came at the river Granicus in spring 334. About 25 Companion cavalry fell in the first charge, says Arrian.</p>
+    <p>His first battle came at the river Granicus in spring 334. Lysippus made bronze statues of the Companion cavalry who fell in the first charge (Arrian).</p>
   </div>
 
   <aside class="box myth" style="grid-column: c19 / c24e; grid-row: r9 / r12e">
     <p class="claim">He simply sliced through the Gordian knot.</p>
-    <p class="truth">One of two ancient accounts. Arrian gives the sword-cut, then: “But Aristobulus says that he pulled out the pin of the wagon-pole, which was a wooden peg driven right through it, holding the cord together.” Plutarch gives both. Arrian: “How Alexander performed the feat in connection with this cord, I cannot affirm with confidence.” (tr. E. J. Chinnock, 1884)</p>
+    <p class="truth">One of two ancient accounts. Arrian gives the sword-cut, then: “But Aristobulus says that he pulled out the pin of the wagon-pole, which was a wooden peg driven right through it, holding the cord together.” Arrian: “How Alexander performed the feat in connection with this cord, I cannot affirm with confidence.” (tr. E. J. Chinnock, 1884)</p>
   </aside>
 
-  <figure class="p7c37s1-chartfig" style="grid-column: c1 / c12e; grid-row: r10 / r12e">
+  <figure class="p7c37s1-chartfig" style="grid-column: c1 / c12e; grid-row: r10 / r12e; margin-top: -7mm">
     <div class="p7c37s1-charthead">
       <h2>Who says how many?</h2>
-      <p>Ancient figures, each chart to its own scale. Modern historians think the true size of Darius’s army cannot be known.</p>
+      <p>Each chart has its own scale. Modern historians think the true size of Darius’s army cannot be known.</p>
     </div>
-<svg class="p7c37s1-chart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 52" role="img" aria-labelledby="p7c37s1-ch-t p7c37s1-ch-d"><title id="p7c37s1-ch-t">Who says how many? Army sizes in the ancient writers</title><desc id="p7c37s1-ch-d">Three bar charts of ancient figures, each on its own scale. Alexander's army crossing to Asia in 334: Arrian, not much above 30,000 foot and over 5,000 horse; Diodorus and Justin, 32,000 foot and 4,500 horse; Plutarch, between 30,000 and 43,000 foot. Persians at the Granicus: Arrian, about 20,000 horse and nearly 20,000 mercenary foot; Diodorus, over 10,000 horse and 100,000 foot. Macedonian dead: about 25 Companions in the first charge (Arrian), 34 in all (Aristobulus, in Plutarch). Darius's army at Issus in 333: Arrian and Plutarch about 600,000; Diodorus and Justin about 500,000; Curtius's list adds up to about 312,000. Dead: about 100,000 Persians (Arrian, Diodorus); about 450 Macedonians (Diodorus) or 280 (Justin).</desc>
+<svg class="p7c37s1-chart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 190 48" role="img" aria-labelledby="p7c37s1-ch-t p7c37s1-ch-d"><title id="p7c37s1-ch-t">Who says how many? Army sizes in the ancient writers</title><desc id="p7c37s1-ch-d">Three bar charts of ancient figures, each on its own scale. Alexander's army crossing to Asia in 334: Arrian, not much above 30,000 foot and over 5,000 horse; Diodorus and Justin, 32,000 foot and 4,500 horse; Plutarch, between 30,000 and 43,000 foot. Persians at the Granicus: Arrian, about 20,000 horse and nearly 20,000 mercenary foot; Diodorus, over 10,000 horse and 100,000 foot. Macedonian dead: about 25 Companions in the first charge (Arrian), 34 in all (Aristobulus, in Plutarch). Darius's army at Issus in 333: Arrian and Plutarch about 600,000; Diodorus and Justin about 500,000; Curtius's list adds up to about 312,000. Dead: about 100,000 Persians (Arrian, Diodorus); about 450 Macedonians (Diodorus) or 280 (Justin).</desc>
 <text class="p7c37s1-pt" x="0.00" y="3.40" text-anchor="start">Alexander’s army crossing to Asia, 334</text>
 <text class="p7c37s1-ps" x="0.00" y="6.90" text-anchor="start">Foot soldiers; cavalry in the label</text>
 <line x1="13.56" y1="11.80" x2="13.56" y2="31.80" stroke="#CDBFA6" stroke-width=".2"/>
@@ -132,7 +133,7 @@
 <line x1="88.67" y1="11.80" x2="88.67" y2="23.20" stroke="#CDBFA6" stroke-width=".2"/>
 <line x1="110.33" y1="11.80" x2="110.33" y2="23.20" stroke="#CDBFA6" stroke-width=".2"/>
 <line x1="132.00" y1="11.80" x2="132.00" y2="23.20" stroke="#CDBFA6" stroke-width=".2"/>
-<text class="p7c37s1-lb" x="67.00" y="10.60" text-anchor="start"><tspan class="p7c37s1-wr">Arrian</tspan>  c. 20,000 horse; nearly 20,000 mercenary foot</text>
+<text class="p7c37s1-lb" x="67.00" y="10.60" text-anchor="start"><tspan class="p7c37s1-wr">Arrian</tspan>  about 20,000 horse; nearly 20,000 mercenary foot</text>
 <rect x="67.00" y="11.90" width="10.83" height="2.60" fill="#8A4F68" />
 <rect x="78.13" y="11.90" width="10.53" height="2.60" fill="#D3B3C1" />
 <text class="p7c37s1-lb" x="67.00" y="19.20" text-anchor="start"><tspan class="p7c37s1-wr">Diodorus</tspan>  over 10,000 horse; 100,000 foot</text>
@@ -170,16 +171,17 @@
 <text class="p7c37s1-ax" x="172.00" y="36.70" text-anchor="middle">400k</text>
 <line x1="189.00" y1="33.30" x2="189.00" y2="34.20" stroke="#5A5048" stroke-width=".2"/>
 <text class="p7c37s1-ax" x="189.00" y="36.70" text-anchor="end">600k</text>
-<text class="p7c37s1-nt" x="138.00" y="41.30" text-anchor="start">Dead: about 100,000 Persians (Arrian, Diodorus);</text>
-<text class="p7c37s1-nt" x="138.00" y="44.40" text-anchor="start">about 450 Macedonians (Diodorus) or 280 (Justin)</text>
+<text class="p7c37s1-nt" x="138.00" y="41.30" text-anchor="start">Dead: about 100,000 Persians (Arrian,</text>
+<text class="p7c37s1-nt" x="138.00" y="44.40" text-anchor="start">Diodorus); about 450 Macedonians</text>
+<text class="p7c37s1-nt" x="138.00" y="47.50" text-anchor="start">(Diodorus) or 280 (Justin)</text>
 </svg>
 
   </figure>
 
   <!-- ===================== RIGHT PAGE ===================== -->
   <figure class="p7c37s1-mosaic" style="grid-column: c12 / bleed-r; grid-row: bleed-t / r6e">
-    <img data-img="c37s1-alexander-mosaic" alt="A crowded battle scene in tiny colored stones: at left a bare-headed rider charges; at right a bearded king in a tall chariot stretches out his arm as his driver whips the horses; a bare tree and many long spears stand against a pale sky; large plain patches mark lost areas">
-    <span class="p7c37s1-pin" style="left: 17.0%; top: 26%">1</span>
+    <img data-img="c37s1-alexander-mosaic" alt="A crowded battle scene in tiny colored stones: at left a bare-headed rider charges; at right a bearded king in a tall chariot stretches out his arm as his driver whips the horses; a bare tree and many long spears stand against a pale sky; there are large plain patches">
+    <span class="p7c37s1-pin" style="left: 17.6%; top: 28.6%">1</span>
     <span class="p7c37s1-pin" style="left: 25.6%; top: 13%">2</span>
     <span class="p7c37s1-pin" style="left: 61%; top: 17%">3</span>
   </figure>
@@ -188,7 +190,7 @@
     <div class="p7c37s1-lab">Object in focus</div>
     <h2>The Alexander Mosaic</h2>
     <div class="text">
-      <p>Found at Pompeii in 1831, in the House of the Faun, it has been in the Naples museum since 1843. About 5.8 × 3.3 m, it is made of about 1.9 million tiny stones.</p>
+      <p>Found at Pompeii in 1831, in the House of the Faun, it has been in the Naples museum since 1843. About 5.8&nbsp;×&nbsp;3.3&nbsp;m, it is made of about 1.9 million tiny stones.</p>
       <p>It was made about 100 BCE as a copy of a lost Greek painting of the late 300s BCE. Pliny says Philoxenus of Eretria painted one of Alexander’s battles with Darius for King Cassander; whether this copies it is a guess.</p>
     </div>
   </div>
@@ -196,7 +198,7 @@
   <div class="p7c37s1-blk" style="grid-column: c19 / c24e; grid-row: r7 / r8e">
     <div class="p7c37s1-lab">What to look for</div>
     <ol class="p7c37s1-key">
-      <li><span class="p7c37s1-n">1</span><b>Alexander,</b> on horseback (detail, below).</li>
+      <li><span class="p7c37s1-n">1</span><b>Alexander,</b> on horseback (detail below).</li>
       <li><span class="p7c37s1-n">2</span><b>The bare tree.</b> Because of it, the scene is usually read as Issus; some scholars say Gaugamela.</li>
       <li><span class="p7c37s1-n">3</span><b>Darius III,</b> in his chariot.</li>
     </ol>
@@ -204,22 +206,22 @@
 
   <figure class="p7c37s1-detail" style="grid-column: c13 / c15e; grid-row: r10 / r12e">
     <img data-img="c37s1-mosaic-alexander-detail" style="--pos: 50% 18%" alt="Close-up of the mosaic: Alexander's face and armor, built up from thousands of tiny colored stones">
-    <figcaption class="p7c37s1-cap"><b>Detail: Alexander.</b> Every speck is one tiny stone.</figcaption>
+    <figcaption class="p7c37s1-cap"><b>Detail: Alexander,</b> in tiny stones.</figcaption>
   </figure>
 
   <div class="p7c37s1-blk" style="grid-column: c16 / c18e; grid-row: r10 / r12e">
     <div class="p7c37s1-lab">November 333 (Arrian)</div>
     <h2>Issus</h2>
     <div class="text">
-      <p>At Issus he met Darius III. Darius fled, and his mother, wife and two daughters were captured (Arrian; Justin).</p>
+      <p>At Issus, Darius III fled, and his mother, wife and two daughters were captured (Arrian; Justin).</p>
     </div>
-    <p class="p7c37s1-next">Next: the march, from Asia Minor to India and back ▶</p>
+    <p class="p7c37s1-next">Next: the march to India and back ▶</p>
   </div>
 
   <div class="p7c37s1-who" style="grid-column: c9 / c11e; grid-row: r7 / r9e">
     <div class="p7c37s1-lab">Who’s who</div>
     <p><b>Parmenion</b> Philip’s general; with Attalus he led an advance force into Asia in spring 336 (Diodorus).</p>
-    <p><b>Hephaestion</b> His closest friend. After Issus, says a report in Arrian, Darius’s mother bowed to him by mistake, and “the king told her she had made no mistake, for Hephaestion was also an Alexander.” (tr. Chinnock, 1884)</p>
+    <p><b>Hephaestion</b> Arrian reports that after Issus, Darius’s mother bowed to him by mistake; “the king told her she had made no mistake, for Hephaestion was also an Alexander.” (tr. E. J. Chinnock, 1884)</p>
   </div>
 
 </section>

@@ -152,8 +152,8 @@
   {
    "text": "MAURYAN INDIA",
    "kind": "region",
-   "lon": 81.6,
-   "lat": 27.6,
+   "lon": 82.6,
+   "lat": 28.9,
    "color": "#6A625B",
    "size": 8
   },
@@ -299,6 +299,15 @@
   ],
   "note": "No frontiers are known. Places: Pleiades. Modern coastline."
  },
+ "cartouche": {
+  "title": "Greeks in Bactria and India",
+  "subtitle": "3rd–1st centuries BCE",
+  "position": [
+   52,
+   70
+  ],
+  "size": 10
+ },
  "scalebar": {
   "position": [
    55,
@@ -307,37 +316,5 @@
   "km": 500,
   "miles": true,
   "box": false
- },
- "inset": {
-  "bbox": [
-   17.0,
-   22.0,
-   92.0,
-   47.0
-  ],
-  "size": [
-   44,
-   19
-  ],
-  "position": [
-   78,
-   3
-  ],
-  "labels": [
-   {
-    "text": "Athens",
-    "lon": 23.72,
-    "lat": 37.97,
-    "kind": "city",
-    "size": 7
-   },
-   {
-    "text": "Ai Khanoum",
-    "lon": 69.41,
-    "lat": 37.17,
-    "kind": "city",
-    "size": 7
-   }
-  ]
  }
 }

@@ -7462,6 +7462,46 @@
       3400
     ]
   },
+  "c39s1-pharos-coin-hadrian": {
+    "file": "assets/img/c39s1-pharos-coin-hadrian.jpg",
+    "title": "Bronze coin of Alexandria, Hadrian year 19 (134/135 CE), reverse: the Pharos with tritons and a statue; Münzkabinett Berlin 18201371",
+    "author": "Reinhard Saczewski",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexandria-_Hadrianus_-_M%C3%BCnzkabinett,_Berlin_-_5473362.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Alexandria-_Hadrianus_-_M%C3%BCnzkabinett%2C_Berlin_-_5473362.jpg",
+    "width": 696,
+    "height": 694,
+    "note": "",
+    "ref": "File:Alexandria- Hadrianus - Münzkabinett, Berlin - 5473362.jpg",
+    "credit": "Onlinesammlung der Staatlichen Museen zu Berlin: 2354200",
+    "crop": [
+      0.515,
+      0,
+      0.485,
+      1
+    ],
+    "sourceSize": [
+      1436,
+      694
+    ]
+  },
+  "c39s1-serapis-bust": {
+    "file": "assets/img/c39s1-serapis-bust.jpg",
+    "title": "Silver bust of Serapis, Roman, 2nd century CE (Met 1991.127)",
+    "author": "Roman, Mid-Imperial",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/255985",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT6658.jpg",
+    "width": 2080,
+    "height": 2600,
+    "note": "",
+    "ref": "255985",
+    "credit": "The Metropolitan Museum of Art, Gift of Jan Mitchell and sons, 1991 (1991.127)"
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
