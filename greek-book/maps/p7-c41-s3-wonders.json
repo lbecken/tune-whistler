@@ -6,10 +6,10 @@
   123
  ],
  "bbox": [
-  19.4,
-  28.4,
-  46.6,
-  41.6
+  19.6,
+  28.5,
+  47.6,
+  42.3
  ],
  "fit": "cover",
  "accent": "#0F6B6B",
@@ -34,15 +34,15 @@
   {
    "text": "AEGEAN\nSEA",
    "kind": "sea",
-   "lon": 25.0,
-   "lat": 38.9,
+   "lon": 25.2,
+   "lat": 39.6,
    "size": 8
   },
   {
    "text": "BLACK SEA",
    "kind": "sea",
-   "lon": 33.5,
-   "lat": 42.6,
+   "lon": 34.5,
+   "lat": 42.05,
    "size": 8
   },
   {
@@ -88,7 +88,7 @@
    "kind": "city",
    "lon": 23.72,
    "lat": 37.97,
-   "pos": "N",
+   "pos": "E",
    "color": "#6A625B",
    "symbolColor": "#6A625B"
   },
@@ -101,7 +101,7 @@
    "badgeColor": "#0F6B6B",
    "sub": "gardens’ existence and\nplace debated",
    "subSize": 7,
-   "pos": "N",
+   "pos": "W",
    "color": "#2E2620",
    "size": 8.4,
    "weight": 600
@@ -171,7 +171,7 @@
    "badgeColor": "#0F6B6B",
    "sub": "ruins",
    "subSize": 7,
-   "pos": "NW",
+   "pos": "NE",
    "color": "#2E2620",
    "size": 8.4,
    "weight": 600
@@ -195,15 +195,18 @@
   "title": "The Seven Wonders",
   "subtitle": "Antipater’s seven, around 100 BCE, and the Lighthouse",
   "position": [
-   4,
-   4
+   62,
+   5
   ],
   "size": 13
  },
  "legend": {
   "title": null,
-  "position": "bottom-right",
-  "width": 60,
+  "position": [
+   128,
+   5
+  ],
+  "width": 58,
   "size": 7,
   "noteSize": 7,
   "items": [
@@ -215,7 +218,7 @@
    {
     "badge": "?",
     "color": "#0F6B6B",
-    "text": "Existence and place debated"
+    "text": "Hollow: existence and place debated"
    },
    {
     "symbol": "dot",
