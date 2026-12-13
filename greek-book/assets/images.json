@@ -7502,6 +7502,88 @@
     "ref": "255985",
     "credit": "The Metropolitan Museum of Art, Gift of Jan Mitchell and sons, 1991 (1991.127)"
   },
+  "c39s2-glass-inkwell": {
+    "file": "assets/img/c39s2-glass-inkwell.jpg",
+    "title": "Glass inkwell, 1st century CE, Metropolitan Museum 91.1.1334",
+    "author": "Roman, Early Imperial",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/245722",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP255746.jpg",
+    "width": 1920,
+    "height": 1840,
+    "note": "",
+    "ref": "245722",
+    "credit": "The Metropolitan Museum of Art, Edward C. Moore Collection, Bequest of Edward C. Moore, 1891 (91.1.1334)",
+    "crop": [
+      0.18,
+      0.3,
+      0.64,
+      0.46
+    ]
+  },
+  "c39s2-hawara-homer": {
+    "file": "assets/img/c39s2-hawara-homer.jpg",
+    "title": "Homer, Iliad 2.757–775, papyrus, 2nd century CE (Hawara Homer), Bodleian Library, Oxford",
+    "author": "Homer",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Homer,_Iliad,_Papyrus_Hawara_24-28.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Homer%2C_Iliad%2C_Papyrus_Hawara_24-28.jpg",
+    "width": 2600,
+    "height": 1608,
+    "note": "",
+    "ref": "File:Homer, Iliad, Papyrus Hawara 24-28.jpg",
+    "credit": "2d copy",
+    "sourceSize": [
+      2653,
+      1641
+    ]
+  },
+  "c39s2-papyrus-letter": {
+    "file": "assets/img/c39s2-papyrus-letter.jpg",
+    "title": "Papyrus letter in Greek, early 3rd century CE, Metropolitan Museum 25.8",
+    "author": "Roman, Egyptian, Late Imperial",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/251788",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP137338.jpg",
+    "width": 2017,
+    "height": 2600,
+    "note": "",
+    "ref": "251788",
+    "credit": "The Metropolitan Museum of Art, Gift of M. Nahman, 1925 (25.8)",
+    "crop": [
+      0.12,
+      0.09,
+      0.78,
+      0.75
+    ]
+  },
+  "c39s2-reed-pen": {
+    "file": "assets/img/c39s2-reed-pen.jpg",
+    "title": "Pen, reed, Roman Period, Metropolitan Museum 97.4.101",
+    "author": "Roman Period",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/568215",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/eg/original/97.4.101_EGDP020150.jpg",
+    "width": 2600,
+    "height": 509,
+    "note": "",
+    "ref": "568215",
+    "credit": "The Metropolitan Museum of Art, Gift of Egypt Exploration Fund, 1897 (97.4.101)",
+    "crop": [
+      0.16,
+      0.4,
+      0.68,
+      0.2
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",

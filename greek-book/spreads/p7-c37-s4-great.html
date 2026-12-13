@@ -16,12 +16,12 @@
     .p7c37s4 .box.how li { font-size: 8.4pt; line-height: 11pt; }
     .p7c37s4 .ar { color: var(--accent); font-style: normal; }
     /* the big question */
-    .p7c37s4 .bigq { grid-template-rows: auto auto auto auto; row-gap: 3mm; }
+    .p7c37s4 .bigq { grid-template-rows: auto auto auto auto; row-gap: 2.2mm; }
     .p7c37s4 .bigq > .question { flex-direction: row; align-items: baseline; gap: 5mm; flex-wrap: wrap; }
     .p7c37s4 .bigq > .question::before { flex-basis: 100%; }
     .p7c37s4 .bigq > .question h3 { font-size: 34pt; line-height: 30pt; }
     .p7c37s4 .bigq > .question p { margin: 0; font: italic 400 10pt/13pt var(--f-serif); color: var(--ink-soft); }
-    .p7c37s4 .bigq > .side { font-size: 9.4pt; line-height: 13pt; }
+    .p7c37s4 .bigq > .side { font-size: 9.2pt; line-height: 12.6pt; }
     .p7c37s4 .bigq > .side ul { gap: 1.5mm; }
     .p7c37s4 .p7c37s4-more { font: 400 9pt/12.4pt var(--f-sans); border-top: .3mm solid var(--rule); padding-top: 2mm; }
     .p7c37s4 .p7c37s4-more h4 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink); margin: 0 0 1.4mm; }
@@ -57,12 +57,14 @@
     .p7c37s4 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
     .p7c37s4 .xref::before { content: "\2192\2009"; }
     .p7c37s4 .p7c37s4-next .xref { font-size: 8.4pt; }
+    .p7c37s4 .p7c37s4-coin { margin: 0 0 0 4mm; display: flex; align-items: center; gap: 3mm; }
+    .p7c37s4 .p7c37s4-coin img { width: 22mm; height: 22mm; margin: -2.5mm; clip-path: circle(33% at 50% 50%); object-fit: cover; display: block; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
   <figure class="hero p7c37s4-hero" style="grid-column: bleed-l / spine; grid-row: bleed-t / r5e; --pos: 40% 60%">
     <img data-img="c37s4-alexander-sarcophagus" alt="A marble sarcophagus shaped like a temple, with a carved pediment and a frieze of horsemen and foot soldiers in battle">
-    <figcaption class="left"><b>Not his coffin.</b> The Alexander Sarcophagus, found at Sidon in 1887, shows Alexander in its carvings; who was buried in it is disputed. Istanbul Archaeology Museums.</figcaption>
+    <figcaption class="left"><b>Not his coffin.</b> The Alexander Sarcophagus, found at Sidon in 1887, shows Alexander; who was buried in it is disputed. Istanbul Archaeology Museums.</figcaption>
   </figure>
 
   <header class="chapter-head p7c37s4-head" style="grid-column: c1 / c6e; grid-row: r6 / r6e; align-self: start; margin-top: 3mm">
@@ -77,7 +79,7 @@
     <p>He died on 10 or 11 June 323. “He lived thirty-two years, and had reached the eighth month of his thirty-third year” (Arrian, tr. E. J. Chinnock, 1884).</p>
     <p>Arrian and Plutarch follow the royal “Journals”: drinking, then a fever that grew day by day. He lost his voice; his soldiers filed past his bed.</p>
     <h3>Poison?</h3>
-    <p>Arrian reports rumors of poison only so as not to seem ignorant of them. Modern doctors have proposed several illnesses, and some a poison; none can be proved.</p>
+    <p>Arrian reports poison rumors only to avoid seeming ignorant of them. Modern doctors have proposed several illnesses, and some a poison; none can be proved.</p>
     <figure class="p7c37s4-bust" style="margin-top: auto">
       <img data-img="c37s4-bust-egypt" alt="Small dark bronze bust of a young man wearing an Egyptian royal headcloth">
       <figcaption class="p7c37s4-cap"><b>The legend.</b> Later centuries told his life as a legend, the <i>Alexander Romance</i>, in many languages. Egypt, 150 BCE–200 CE. Metropolitan Museum of Art.</figcaption>
@@ -109,9 +111,10 @@
     <div class="question"><h3>Great?</h3></div>
     <div class="side for"><h4>What he did</h4><ul>
       <li>King at 20, dead at 32, he took his army from Macedon to India and back, 334–323 <span class="ar">◀</span></li>
-      <li>He beat Darius III at Issus and Gaugamela <span class="ar">◀</span></li>
-      <li>He treated the captured King Porus as a king (Arrian) <span class="ar">◀</span></li>
-      <li>Plutarch claims “above seventy cities” (tr. J. Philips, rev. W. W. Goodwin, 1874); one leading modern study (P. M. Fraser, 1996) accepts about nine. Herat, Kandahar and Khujand, like Alexandria, are still cities on or near the sites.</li></ul></div>
+      <li>Beat Darius III at Issus and Gaugamela <span class="ar">◀</span></li>
+      <li>Treated the captured King Porus as a king (Arrian) <span class="ar">◀</span></li>
+      <li>Plutarch claims “above seventy cities” (tr. J. Philips, rev. W. W. Goodwin, 1874); one leading modern study (P. M. Fraser, 1996) accepts about nine. Herat, Kandahar and Khujand, like Alexandria, are still cities on or near the sites.</li></ul>
+      <figure class="p7c37s4-coin"><img data-img="c37s4-gold-stater" alt="Worn gold coin showing a head in a crested helmet"><figcaption class="p7c37s4-cap"><b>Gold in his name.</b> Stater, 336–323 BCE. Metropolitan Museum of Art.</figcaption></figure></div>
     <div class="side against"><h4>What it cost</h4><ul>
       <li><b>Thebes, 335:</b> razed; about 30,000 sold (Plutarch) <span class="ar">◀</span></li>
       <li><b>Tyre, 332:</b> about 8,000 killed (Arrian); 2,000 crucified, say Diodorus and Curtius <span class="ar">◀</span></li>
@@ -125,7 +128,7 @@
     </div>
     <div class="p7c37s4-more">
       <h4>Ancient verdicts</h4>
-      <p>Diodorus judged that he did greater deeds than any king before him (paraphrase). Arrian admired him, but also blamed him.</p>
+      <p>Diodorus: he did greater deeds than any king before him (paraphrase). Arrian admired him, but also blamed him.</p>
     </div>
     <div class="verdict">Weigh both columns, check who says what, and decide.</div>
   </div>
