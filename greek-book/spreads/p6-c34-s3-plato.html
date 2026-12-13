@@ -4,7 +4,7 @@
     /* scoped to this spread: Chapter 34, spread 3 (p6-c34-s3), Plato and the Cave */
     .p6c34s3 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
     .p6c34s3 .xref::before { content: "\2192\2009"; }
-    .p6c34s3 .chapter-head h1 { line-height: .96; font-size: 52pt; }
+    .p6c34s3 .chapter-head h1 { line-height: .96; font-size: 60pt; }
     .p6c34s3 .standfirst { margin: 0; }
     .p6c34s3 .p6c34s3-lbl { font: 700 7.2pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0; }
     .p6c34s3 .p6c34s3-lbl span { font-weight: 400; letter-spacing: .02em; text-transform: none; color: var(--ink-soft); }
@@ -16,7 +16,12 @@
     .p6c34s3 .p6c34s3-one { column-count: 1; }
     .p6c34s3 .p6c34s3-body h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; break-after: avoid; }
     .p6c34s3 .p6c34s3-body h3:not(:first-child) { margin-top: 3.4mm; }
-    .p6c34s3 .p6c34s3-body p { font: 400 9.1pt/13pt var(--f-serif); margin: 0; }
+    .p6c34s3 .p6c34s3-body p { font: 400 9.5pt/13.7pt var(--f-serif); margin: 0; }
+    .p6c34s3 .p6c34s3-one p { font-size: 9.1pt; line-height: 13pt; }
+    .p6c34s3 .p6c34s3-one { display: flex; flex-direction: column; }
+    .p6c34s3 .p6c34s3-map { margin: auto 0 0; width: 60.7mm; }
+    .p6c34s3 .p6c34s3-map svg { display: block; width: 60.7mm; height: auto; }
+    .p6c34s3 .p6c34s3-map figcaption { font: 400 7.2pt/9.4pt var(--f-sans); color: var(--ink-soft); margin-top: 1mm; }
     .p6c34s3 .p6c34s3-body p + p { text-indent: 4mm; }
 
     /* portrait */
@@ -70,20 +75,20 @@
     .p6c34s3 .p6c34s3-key p, .p6c34s3 .p6c34s3-back p { font: 400 8.8pt/12.4pt var(--f-serif); margin: 0; }
     .p6c34s3 .p6c34s3-eq { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 2.4mm; margin-top: auto; }
     .p6c34s3 .p6c34s3-eq + .p6c34s3-eq { margin-top: 0; }
-    .p6c34s3 .p6c34s3-eq div { background: var(--paper-deep); padding: 1.6mm 2.4mm; font: 700 8pt/10pt var(--f-sans); color: var(--ink); display: flex; align-items: center; gap: 2mm; }
+    .p6c34s3 .p6c34s3-eq div { background: var(--paper-deep); padding: 2.4mm 2.4mm; min-height: 14mm; box-sizing: border-box; font: 700 8.4pt/10.4pt var(--f-sans); color: var(--ink); display: flex; align-items: center; gap: 2mm; }
     .p6c34s3 .p6c34s3-eq div span { font-weight: 400; color: var(--ink-soft); font-size: 7.4pt; }
-    .p6c34s3 .p6c34s3-eq svg { width: 7mm; height: 7mm; flex: none; }
+    .p6c34s3 .p6c34s3-eq svg { width: 9mm; height: 9mm; flex: none; }
     .p6c34s3 .p6c34s3-eq i { font: 400 12pt/1 var(--f-sans); color: var(--accent); font-style: normal; }
-    .p6c34s3 .p6c34s3-big { font: italic 400 17pt/1.15 var(--f-serif); color: var(--accent); margin: 0; }
+    .p6c34s3 .p6c34s3-big { font: italic 400 23pt/1.1 var(--f-serif); color: var(--accent); margin: 0; }
   </style>
 
   <!-- ===== LEFT PAGE ===== -->
-  <header class="chapter-head" style="grid-column: c1 / c8e; grid-row: r1 / r2e">
+  <header class="chapter-head" style="grid-column: c1 / c8e; grid-row: r1 / r3e">
     <div class="kicker">Chapter 34 · Socrates, Plato, Aristotle</div>
     <h1>Shadows on the Wall</h1>
   </header>
 
-  <p class="standfirst" style="grid-column: c1 / c8e; grid-row: r3 / r4e; align-self: start">Socrates wrote nothing. His pupil Plato wrote dialogues, opened a school and drew a picture of the mind that people still argue with: <b>prisoners in a cave, watching shadows</b>.</p>
+  <p class="standfirst" style="grid-column: c1 / c8e; grid-row: r4 / r4e; align-self: start">Socrates wrote nothing. His pupil Plato wrote dialogues, opened a school and drew a picture of the mind that people still argue with: <b>prisoners in a cave, watching shadows</b>.</p>
 
   <figure class="p6c34s3-por" style="grid-column: c9 / c12e; grid-row: r1 / r4e">
     <img data-img="c34s3-plato-capitoline" style="--pos: 50% 30%; object-position: 50% 30%" alt="Marble head of a bearded man with wavy hair, a portrait of Plato">
@@ -102,6 +107,7 @@
     <h3>Three trips to Syracuse</h3>
     <p>Plato went to Syracuse three times, about 388, 367 and 361 BCE (the first visit may be legend). All ended badly. The story goes that Dionysius I had him “carried… to Aegina and there sold” as a slave; friends paid his ransom (Plutarch, <i>Dion</i> 5, tr. B. Perrin, 1918).</p>
     <p>Thirteen letters under his name survive; most scholars think many or most are not his.</p>
+    <figure class="map natural p6c34s3-map" data-svg="assets/maps/p6-c34-s3-syracuse.svg"></figure>
   </div>
 
   <aside class="box myth" style="grid-column: c21 / c24e; grid-row: r10 / r12e">

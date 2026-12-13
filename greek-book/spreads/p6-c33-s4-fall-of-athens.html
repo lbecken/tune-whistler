@@ -10,14 +10,14 @@
     .p6c33s4 .p6c33s4-blk h2 { font: 600 17pt/1 var(--f-display); color: var(--ink); margin: 0 0 2mm; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
     .p6c33s4 .p6c33s4-blk p { font: 400 9.4pt/13.6pt var(--f-serif); margin: 0; color: var(--ink); }
     .p6c33s4 .p6c33s4-blk p + p { text-indent: 4mm; }
-    .p6c33s4 .p6c33s4-src { font: 600 7pt/9pt var(--f-sans) !important; letter-spacing: .02em; color: var(--ink-soft) !important; }
-    .p6c33s4 .p6c33s4-q { font: italic 400 10pt/13.4pt var(--f-serif); margin: 1.4mm 0 .6mm; padding-left: 3mm; border-left: .7mm solid var(--accent); color: var(--ink); }
+    .p6c33s4 .p6c33s4-blk p.p6c33s4-src { text-indent: 0; padding-left: 3.7mm; font: 600 7pt/9pt var(--f-sans) !important; letter-spacing: .02em; color: var(--ink-soft) !important; }
+    .p6c33s4 .p6c33s4-blk p.p6c33s4-q { font: italic 400 10.4pt/13.8pt var(--f-serif); text-indent: 0; margin: 1.2mm 0 .5mm; padding-left: 3mm; border-left: .7mm solid var(--accent); color: var(--ink); }
 
     /* night panel */
     .p6c33s4 .p6c33s4-night { background: #1F2A36; color: #F5EFE2; padding: 4.2mm 5mm 4.4mm; display: flex; flex-direction: column; gap: 2.4mm; min-height: 0; }
     .p6c33s4 .p6c33s4-night h2 { font: 600 17pt/1 var(--f-display); color: #F5EFE2; margin: 0; }
     .p6c33s4 .p6c33s4-night .label { color: #D9B76A; }
-    .p6c33s4 .p6c33s4-night blockquote { margin: 0; font: italic 500 21pt/23pt var(--f-display); color: #F5EFE2; }
+    .p6c33s4 .p6c33s4-night blockquote { margin: 0; font: italic 500 22pt/24.5pt var(--f-display); color: #F5EFE2; }
     .p6c33s4 .p6c33s4-night blockquote::before { content: "\201C"; } .p6c33s4 .p6c33s4-night blockquote::after { content: "\201D"; }
     .p6c33s4 .p6c33s4-night cite { font: 600 7pt/9pt var(--f-sans); letter-spacing: .03em; color: #CFC5B3; font-style: normal; }
     .p6c33s4 .p6c33s4-night p { font: 400 9.2pt/13.2pt var(--f-serif); margin: 0; color: #EDE6D8; }
@@ -38,10 +38,20 @@
     .p6c33s4 .p6c33s4-coins img:last-child { right: 2mm; bottom: 0; box-shadow: 0 0 0 1.2mm var(--paper); }
 
     /* bottom right */
-    .p6c33s4 .box.myth .claim { font-size: 10pt; line-height: 13pt; }
-    .p6c33s4 .box.myth .truth { font-size: 8.6pt; line-height: 11.8pt; }
-    .p6c33s4 .p6c33s4-next { font: italic 400 9.4pt/13.4pt var(--f-serif); color: var(--ink); margin: 0; border-top: .25mm solid var(--rule); padding-top: 2mm; }
+    .p6c33s4 .box.myth .claim { font-size: 12pt; line-height: 15pt; }
+    .p6c33s4 .box.myth .truth { font-size: 10pt; line-height: 14pt; }
+    .p6c33s4 .p6c33s4-next { margin-top: auto !important; font: italic 400 11pt/15pt var(--f-serif); color: var(--ink); margin: 0; border-top: .25mm solid var(--rule); padding-top: 2mm; }
 
+    .p6c33s4 svg.p6c33s4-arg { display: block; width: 60.7mm; height: 33mm; margin-top: auto; padding-top: 2mm; }
+    .p6c33s4 svg.p6c33s4-arg text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p6c33s4 svg .p6c33s4-ah { font-size: 2.5px; font-weight: 700; letter-spacing: .14em; fill: #6E3B3B; }
+    .p6c33s4 svg .p6c33s4-al { font-size: 2.85px; font-weight: 600; }
+    .p6c33s4 svg .p6c33s4-an { font-family: 'Source Serif 4', Georgia, serif; font-size: 3.6px; font-weight: 600; font-variant-numeric: lining-nums; }
+    .p6c33s4 svg .p6c33s4-as { font-size: 2.55px; fill: #5A5048; }
+    .p6c33s4 svg .p6c33s4-ab { fill: #1D5C85; }
+    .p6c33s4 svg .p6c33s4-abl { fill: #1D5C85; fill-opacity: .28; stroke: #1D5C85; stroke-width: .25; }
+    .p6c33s4 svg .p6c33s4-ar { fill: #B9502B; }
+    .p6c33s4 svg .p6c33s4-arl { fill: #B9502B; fill-opacity: .28; stroke: #B9502B; stroke-width: .25; }
     /* STRIP-CSS */
     .p6c33s4 svg.p6c33s4-strip { display: block; width: 408mm; height: 80.6mm; overflow: visible; }
     .p6c33s4 svg.p6c33s4-strip text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
@@ -104,6 +114,20 @@
     <h2>Victory, then a trial</h2>
     <p>At Arginusae in 406 more than 150 Athenian ships, some rowed by slaves, beat 120. <i>Frogs</i> says the slaves who fought were freed.</p>
     <p>The Assembly then condemned eight generals for not rescuing shipwrecked men; the six in Athens were executed. <span class="xref" data-chapter="34">Chapter 34</span></p>
+    <svg class="p6c33s4-arg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60.7 33" role="img" aria-labelledby="p6c33s4-at">
+<title id="p6c33s4-at">Ships at Arginusae, 406 BCE, as Xenophon gives them: Athens more than 150, of which 25 were lost; the other side 120, of which 9 Spartan and more than 60 allied ships were lost.</title>
+<text class="p6c33s4-ah" x="0" y="2.8">SHIPS AT ARGINUSAE, XENOPHON SAYS</text>
+<text class="p6c33s4-al" x="0" y="9.0">Athens</text>
+<rect class="p6c33s4-ab" x="0" y="10.2" width="41.67" height="4.2"/>
+<rect class="p6c33s4-abl" x="41.67" y="10.2" width="8.33" height="4.2"/>
+<text class="p6c33s4-an" x="51.20" y="13.6">150+</text>
+<text class="p6c33s4-as" x="41.67" y="17.6">25 lost</text>
+<text class="p6c33s4-al" x="0" y="22.4">Sparta and its allies</text>
+<rect class="p6c33s4-ar" x="0" y="23.6" width="17.00" height="4.2"/>
+<rect class="p6c33s4-arl" x="17.00" y="23.6" width="23.00" height="4.2"/>
+<text class="p6c33s4-an" x="41.20" y="27.0">120</text>
+<text class="p6c33s4-as" x="17.00" y="31.0">9 Spartan + more than 60 allied lost</text>
+</svg>
   </div>
 
   <div class="p6c33s4-night" style="grid-column: c17 / c24e; grid-row: r1 / r4e">
@@ -205,7 +229,6 @@
 </g>
 <text class="p6c33s4-play" x="67.43" y="11.60">Acharnians</text>
 <text class="p6c33s4-res" x="67.43" y="15.30"><tspan class="p6c33s4-yr">425</tspan> first prize</text>
-<line class="p6c33s4-mkl" x1="62.03" y1="18.20" x2="62.03" y2="20.60"/>
 <path class="p6c33s4-mkt" d="M60.73 38.50 L63.33 38.50 L62.03 40.20 Z"/>
 <g class="p6c33s4-mask" transform="translate(103.20 12.00)">
 <path class="p6c33s4-mk-b" d="M-4.3 -2.6 C-4.6 -5.2 4.6 -5.2 4.3 -2.6 C4.9 -0.6 4.4 1.6 3.2 2.8 C2.5 4.6 1.2 5.4 0 5.6 C-1.2 5.4 -2.5 4.6 -3.2 2.8 C-4.4 1.6 -4.9 -0.6 -4.3 -2.6 Z"/>
@@ -216,7 +239,6 @@
 </g>
 <text class="p6c33s4-play" x="108.60" y="11.60">Peace</text>
 <text class="p6c33s4-res" x="108.60" y="15.30"><tspan class="p6c33s4-yr">421</tspan> placed second</text>
-<line class="p6c33s4-mkl" x1="103.20" y1="18.20" x2="103.20" y2="20.60"/>
 <path class="p6c33s4-mkt" d="M101.90 38.50 L104.50 38.50 L103.20 40.20 Z"/>
 <g class="p6c33s4-mask" transform="translate(256.76 12.00)">
 <path class="p6c33s4-mk-b" d="M-4.3 -2.6 C-4.6 -5.2 4.6 -5.2 4.3 -2.6 C4.9 -0.6 4.4 1.6 3.2 2.8 C2.5 4.6 1.2 5.4 0 5.6 C-1.2 5.4 -2.5 4.6 -3.2 2.8 C-4.4 1.6 -4.9 -0.6 -4.3 -2.6 Z"/>
@@ -227,7 +249,6 @@
 </g>
 <text class="p6c33s4-play" x="262.16" y="11.60">Lysistrata</text>
 <text class="p6c33s4-res" x="262.16" y="15.30"><tspan class="p6c33s4-yr">411</tspan> no prize recorded</text>
-<line class="p6c33s4-mkl" x1="256.76" y1="18.20" x2="256.76" y2="20.60"/>
 <path class="p6c33s4-mkt" d="M255.46 38.50 L258.06 38.50 L256.76 40.20 Z"/>
 <g class="p6c33s4-mask" transform="translate(355.88 12.00)">
 <path class="p6c33s4-mk-b" d="M-4.3 -2.6 C-4.6 -5.2 4.6 -5.2 4.3 -2.6 C4.9 -0.6 4.4 1.6 3.2 2.8 C2.5 4.6 1.2 5.4 0 5.6 C-1.2 5.4 -2.5 4.6 -3.2 2.8 C-4.4 1.6 -4.9 -0.6 -4.3 -2.6 Z"/>
@@ -238,7 +259,6 @@
 </g>
 <text class="p6c33s4-play" x="361.28" y="11.60">Frogs</text>
 <text class="p6c33s4-res" x="361.28" y="15.30"><tspan class="p6c33s4-yr">405</tspan> first prize</text>
-<line class="p6c33s4-mkl" x1="355.88" y1="18.20" x2="355.88" y2="20.60"/>
 <path class="p6c33s4-mkt" d="M354.58 38.50 L357.18 38.50 L355.88 40.20 Z"/>
 <line class="p6c33s4-ld" x1="4.00" y1="38.50" x2="4.00" y2="19.40"/>
 <circle class="p6c33s4-dot" cx="4.00" cy="38.50" r="0.95"/>
@@ -353,7 +373,9 @@
     <p>In Aristophanes’ <i>Lysistrata</i> (411) <span class="xref" data-chapter="28">Chapter 28</span> the women seize the Acropolis treasury, and Lysistrata would untangle the war like wool:</p>
     <p class="p6c33s4-q">Just as a woman, with nimble dexterity, / thus with her hands disentangles a skein…</p>
     <p class="p6c33s4-src">tr. B. B. Rogers, 1924</p>
-    <p style="text-indent: 0; margin-top: 1.2mm"><i>Frogs</i> (405, first prize) compares leaders to coins: Athens spends “the worthless pinchbeck coins of yesterday”, not its “ancient coinage, and the newly-minted gold” (tr. Rogers, 1919).</p>
+    <p style="text-indent: 0; margin-top: 1.2mm"><i>Frogs</i> (405, first prize) compares leaders to coins: Athens spends</p>
+    <p class="p6c33s4-q">the worthless pinchbeck coins of yesterday</p>
+    <p style="text-indent: 0">not its “ancient coinage, and the newly-minted gold” (tr. Rogers, 1919).</p>
   </div>
 
   <figure class="p6c33s4-coins" style="grid-column: c9 / c12e; grid-row: r9 / r12e">
@@ -368,7 +390,10 @@
   <div class="p6c33s4-blk" style="grid-column: c13 / c18e; grid-row: r9 / r12e">
     <h2>Terror and a promise to forget</h2>
     <p>The Thirty ruled by terror. Aristotle says they “put to death not less than fifteen hundred persons” (<i>Constitution of the Athenians</i> 35 · tr. F. G. Kenyon, 1895). Thrasybulus seized Phyle with about 70 men; at Munychia, Critias, a leader of the Thirty, was killed. <span class="xref" data-chapter="34">Chapter 34</span></p>
-    <p>In 403 the democracy was restored, with an amnesty. Two years later, when the last holdouts at Eleusis were reconciled, Xenophon gives the oath: “We will remember past offences no more” (<i>Hellenica</i> 2.4.43 · tr. Dakyns). After one man who broke it was executed, Aristotle says, “no one ever again broke the amnesty” (40 · tr. Kenyon).</p>
+    <p>In 403 the democracy was restored, with an amnesty. Two years later, when the last holdouts at Eleusis were reconciled, Xenophon gives the oath:</p>
+    <p class="p6c33s4-q">We will remember past offences no more</p>
+    <p class="p6c33s4-src"><i>Hellenica</i> 2.4.43 · tr. Dakyns</p>
+    <p style="text-indent: 0; margin-top: 1.2mm">After one man who broke it was executed, Aristotle says, “no one ever again broke the amnesty” (40 · tr. Kenyon).</p>
   </div>
 
   <div class="stack" style="grid-column: c19 / c24e; grid-row: r9 / r12e">

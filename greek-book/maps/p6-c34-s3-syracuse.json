@@ -2,16 +2,16 @@
  "title": "Athens, Aegina and Syracuse",
  "description": "Locator for Plato's three trips to Syracuse. Coordinates from the Pleiades gazetteer as verified in the Chapter 34 dossier (Athens 579885, Aegina 579844, Syracuse 462503). Modern coastline.",
  "size": [60.7, 27],
- "bbox": [12.6, 36.0, 24.1, 38.6],
+ "bbox": [12.6, 35.5, 24.1, 38.6],
  "fit": "contain",
  "accent": "#6E3B3B",
  "layers": { "relief": true },
  "legend": false,
  "cartouche": false,
- "scalebar": { "position": "bottom-left", "miles": false },
+ "scalebar": { "position": "bottom-left", "miles": false, "km": 200, "box": false },
  "labels": [
   { "text": "Athens", "kind": "capital", "lon": 23.72, "lat": 37.97, "pos": "NW", "size": 7.6 },
   { "text": "Aegina", "kind": "city", "lon": 23.49, "lat": 37.73, "pos": "SW", "size": 7.2 },
-  { "text": "Syracuse", "kind": "major", "lon": 15.28, "lat": 37.07, "pos": "E", "size": 8, "weight": 700, "color": "#6E3B3B" }
+  { "text": "Syracuse", "kind": "major", "lon": 15.28, "lat": 37.07, "pos": "NE", "size": 8, "weight": 700, "color": "#6E3B3B" }
  ]
 }
