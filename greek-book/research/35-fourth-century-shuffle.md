@@ -2,7 +2,7 @@
 
 Researcher: first-pass deep research, 13 Dec 2026. Brief (PLAN.md line 140; Part VI addendum): Spread 1, Xenophon and the Ten Thousand (401–399 BCE); Spread 2, Sparta on top and Sparta's fall (404–362 BCE), with Leuctra, Messene, Mantinea and the Sacred Band.
 
-**How this was checked.** Every source cited was opened in this session; section 11 lists them. Ancient texts were read in djvu OCR of archive.org scans of the printed editions, or in LacusCurtius transcriptions of the printed Loebs, which mark page numbers. Gutenberg texts were used only to find passages, never for wording. Wikipedia was used as a pointer only. Anything I did not check is marked **UNVERIFIED**.
+**How this was checked.** Every source was opened this session. Ancient texts were read in archive.org scans (djvu OCR) of the printed editions, or in LacusCurtius transcriptions of the printed Loebs. Gutenberg was used only to find passages. Anything I did not check is marked **UNVERIFIED**.
 
 **Quotation editions (all public domain; wording copied from the scan named):**
 - **Xenophon, Anabasis (Dakyns).** H. G. Dakyns, *The Works of Xenophon* vol. I, Macmillan 1890. Scan: archive.org `cu31924072144953` (Cornell copy). Dakyns died 1911.
@@ -20,7 +20,7 @@ Researcher: first-pass deep research, 13 Dec 2026. Brief (PLAN.md line 140; Part
   - Vol. X (1921, *Cleomenes*): LacusCurtius.
 - **Pausanias.** J. G. Frazer, *Pausanias's Description of Greece* vol. I, 1898 (archive.org Toronto scan, djvu OCR).
 - **Aristotle, Politics.** B. Jowett, Oxford 1885, vol. I. Scan: `politicsofaristo01arisuoft`.
-- **Isocrates.** G. Norlin, Loeb vol. I, 1928. Norlin died 1942, so the book is PD in the USA (1928 + 95 years) and PD in life+70 countries. The Part VI list does not name Isocrates, so **ask the editor before quoting**; paraphrase is safe.
+- **Isocrates.** G. Norlin, Loeb vol. I, 1928 (Norlin died 1942; PD in the USA and in life+70 countries). Isocrates is not on the Part VI list, so **ask the editor before quoting**.
 - **Diogenes Laertius.** R. D. Hicks, Loeb 1925 (Hicks died 1929), scan of the 1959 reprint. The heading "XENOPHON (426?–354 B.C.)" is the editor's, not Diogenes's.
 - **Diodorus.** Read in the Loeb vol. VII (1952) transcription on LacusCurtius. I believe the translator is C. L. Sherman, but the LacusCurtius pages I saved do not name him: confirm. This is **in copyright: paraphrase only**, as the addendum requires. Booth 1814 was not opened.
 - **Inscriptions.** AIO translations, credited (Lambert and Rhodes, CC BY-SA).
@@ -28,12 +28,12 @@ Researcher: first-pass deep research, 13 Dec 2026. Brief (PLAN.md line 140; Part
 **Translator slips found (print the corrected figure):**
 - (a) **Perrin, *Pelopidas* 20.1**: the English says Cleombrotus invaded with "two thousand men-at-arms and a thousand horse". Perrin's own facing Greek reads ὁπλίτας μυρίους, which is **10,000 hoplites**. Print 10,000 and cite the Greek.
 - (b) **Dakyns 1890, note on Anab. 5.5.4**: says "eighteen thousand stades". The Greek and Brownson give **18,600**, which equals 620 × 30.
-- (c) **Grand totals at Anab. 7.8.26 disagree**: Brownson's text reads "two hundred and fifteen stages, one thousand, one hundred and fifty parasangs, or thirty-four thousand, two hundred and fifty-five stadia". But 1,150 × 30 = 34,500, not 34,255. Dakyns's note gives 1,155 parasangs and 34,650 stades. That is what the sum of the two earlier totals gives: 535 + 620 = 1,155, and 16,050 + 18,600 = 34,650. The manuscripts are muddled, and most editors think these summary sentences are later additions anyway (Dakyns's note on 2.2.6 calls one "possibly an editor's note"). **Do not print a grand total as Xenophon's.**
+- (c) **Grand totals at Anab. 7.8.26 disagree**: Brownson's text reads "two hundred and fifteen stages, one thousand, one hundred and fifty parasangs, or thirty-four thousand, two hundred and fifty-five stadia". But 1,150 × 30 = 34,500, not 34,255. Dakyns's note gives 1,155 parasangs and 34,650 stades. That is what the sum of the two earlier totals gives: 535 + 620 = 1,155, and 16,050 + 18,600 = 34,650. The summaries may be later additions (Dakyns's note on 2.2.6 says the same of one). **Do not print a grand total as Xenophon's.**
 
 **Bracketed matter is not Xenophon's:**
 - Brownson's "[18,600 stadia = c. 2050 English miles]" is the translator's note.
 - Brownson's note at *Hell.* 3.3.5 on the "demoralising influence of wealth and luxury" is the translator's.
-- Jowett's bracket "[at the time of the Theban invasion]" in *Politics* 1270a is Jowett's gloss. The Greek says only that Sparta fell below 1,000 men; the timing is implied by context.
+- Jowett's square-bracketed "[at the time of the Theban invasion]" in *Politics* 1270a is the translator's addition.
 
 **Chronology followed.**
 - Traditional (Koch 1850, Rennell) for the march: Sardis in spring 401 (Koch: 6 March); Cunaxa early September 401; Theches about January–February 400. A minority model is noted at 1.8.
