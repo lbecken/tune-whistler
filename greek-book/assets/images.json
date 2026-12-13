@@ -5245,11 +5245,17 @@
     "source": "https://commons.wikimedia.org/wiki/File:Aristides_Ostrakon_at_the_Stoa_of_Attalos_Museum.jpg",
     "origin": "commons",
     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Aristides_Ostrakon_at_the_Stoa_of_Attalos_Museum.jpg",
-    "width": 2600,
-    "height": 1950,
+    "width": 1930,
+    "height": 972,
     "note": "",
     "ref": "File:Aristides Ostrakon at the Stoa of Attalos Museum.jpg",
     "credit": "Own work",
+    "crop": [
+      0.17,
+      0.27,
+      0.67,
+      0.45
+    ],
     "sourceSize": [
       2881,
       2161
@@ -5536,17 +5542,17 @@
     "source": "https://commons.wikimedia.org/wiki/File:Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg/1920px-Reggio_Calabria_-_Museo_archeologico_nazionale_-_Bronzi_di_Riace_-_02.jpg",
-    "width": 1549,
-    "height": 2295,
+    "width": 1501,
+    "height": 2221,
     "note": "",
     "ref": "File:Reggio Calabria - Museo archeologico nazionale - Bronzi di Riace - 02.jpg",
     "credit": "Own work",
     "assessment": "QI",
     "crop": [
-      0.126,
-      0,
-      0.807,
-      0.739
+      0.158,
+      0.012,
+      0.782,
+      0.715
     ],
     "sourceSize": [
       4168,
