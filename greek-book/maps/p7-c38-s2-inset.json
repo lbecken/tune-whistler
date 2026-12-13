@@ -1,0 +1,70 @@
+{
+ "title": "Where the main map lies: from Athens to Ai Khanoum",
+ "description": "Small locator map from the Aegean to India. A box marks the area of the main map; Athens and Ai Khanoum are dotted. Modern coastline.",
+ "size": [
+  52,
+  24
+ ],
+ "bbox": [
+  18.5,
+  19.0,
+  91.5,
+  45.5
+ ],
+ "fit": "cover",
+ "accent": "#0F6B6B",
+ "layers": {
+  "relief": false,
+  "lakes": true,
+  "minorIslands": false
+ },
+ "areas": [
+  {
+   "coords": [
+    [
+     61.6,
+     21.2
+    ],
+    [
+     87.0,
+     21.2
+    ],
+    [
+     87.0,
+     40.6
+    ],
+    [
+     61.6,
+     40.6
+    ]
+   ],
+   "color": "#0F6B6B",
+   "opacity": 0.12,
+   "clipToLand": false,
+   "edge": "line",
+   "stroke": "#0F6B6B",
+   "dash": "none",
+   "strokeWidth": 0.9
+  }
+ ],
+ "labels": [
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "S",
+   "size": 7
+  },
+  {
+   "text": "Ai Khanoum",
+   "kind": "city",
+   "lon": 69.41,
+   "lat": 37.17,
+   "pos": "N",
+   "size": 7
+  }
+ ],
+ "legend": false,
+ "scalebar": false
+}

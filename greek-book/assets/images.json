@@ -7016,6 +7016,64 @@
       3168
     ]
   },
+  "c37s1-alexander-mosaic": {
+    "file": "assets/img/c37s1-alexander-mosaic.jpg",
+    "title": "The Alexander Mosaic, from the House of the Faun, Pompeii, c. 100 BCE; Naples museum",
+    "author": "Lucas",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_(6000_x_3730).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Alexander_Mosaic_%286000_x_3730%29.jpg/3840px-Alexander_Mosaic_%286000_x_3730%29.jpg",
+    "width": 3840,
+    "height": 2387,
+    "note": "",
+    "ref": "File:Alexander Mosaic (6000 x 3730).jpg",
+    "credit": "https://www.flickr.com/photos/ancientartpodcast/24888809232",
+    "max": 4800,
+    "sourceSize": [
+      6000,
+      3730
+    ]
+  },
+  "c37s1-getty-alexander": {
+    "file": "assets/img/c37s1-getty-alexander.jpg",
+    "title": "Portrait of Alexander the Great, about 320 BCE, Parian marble; J. Paul Getty Museum 73.AA.27",
+    "author": "J. Paul Getty Museum",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Alexander_the_Great_-_Getty_Museum_(73.AA.27).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Portrait_of_Alexander_the_Great_-_Getty_Museum_%2873.AA.27%29.jpg/3840px-Portrait_of_Alexander_the_Great_-_Getty_Museum_%2873.AA.27%29.jpg",
+    "width": 2280,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Portrait of Alexander the Great - Getty Museum (73.AA.27).jpg",
+    "credit": "The Getty Center, Object 103SXY This image was taken from the Getty Research Institute 's Open Content Program, which states the following regarding their assessment that no known copyright restricti…",
+    "sourceSize": [
+      6726,
+      7668
+    ]
+  },
+  "c37s1-heracles-coin": {
+    "file": "assets/img/c37s1-heracles-coin.jpg",
+    "title": "Tetradrachm of Alexander III, Head of Young Herakles / Zeus, 336–323 BCE, Amphipolis; Cleveland Museum of Art 1941.294",
+    "author": "Greek, Macedonian, minted at Amphipolis (Macedonia), reign of Alexander III [The Great]",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1941.294",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1941.294/1941.294_print.jpg",
+    "width": 2600,
+    "height": 1274,
+    "note": "",
+    "ref": "120471",
+    "credit": "Cleveland Museum of Art, Gift of Dr. Jacob Hirsch (1941.294)",
+    "sourceSize": [
+      3400,
+      1666
+    ]
+  },
   "c37s2-cartouche-block": {
     "file": "assets/img/c37s2-cartouche-block.jpg",
     "title": "Block with cartouche of Alexander the Great or his son Alexander IV of Macedon, 332–305 BCE",

@@ -115,9 +115,9 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 > **Verifier:** Page image of Heath, *Works* p. 93: "less than 3 1/7 but greater than 3 10/71" ✔ (Heath's italic statement). 96-gon confirmed in the proof. 3 10/71 = 3.140845; 3 1/7 = 3.142857 ✔. Archimedes' own surviving text.
 
-[HEDGE] 1.23 **His favourite result: a cylinder just enclosing a sphere has 1½ times the sphere's volume, and also 1½ times its surface (counting the cylinder's ends).** — *Sphere and Cylinder* I, preface, Heath, *Works* p. 1. — High. — Ratio 3:2 for both.
+[HEDGE] 1.23 **His favorite result: a cylinder just enclosing a sphere has 1½ times the sphere's volume, and also 1½ times its surface (counting the cylinder's ends).** — *Sphere and Cylinder* I, preface, Heath, *Works* p. 1. — High. — Ratio 3:2 for both.
 
-> **Verifier:** Heath, *Works* p. 1 (Sphere and Cylinder preface): cylinder "half as large again" as the sphere in volume and in surface "[including its bases]" ✔. "Favourite" is an inference from the tomb story (Heath p. xviii: "from which we may infer"). Print "the result he seems to have prized most".
+> **Verifier:** Heath, *Works* p. 1 (Sphere and Cylinder preface): cylinder "half as large again" as the sphere in volume and in surface "[including its bases]" ✔. "Favorite" is an inference from the tomb story (Heath p. xviii: "from which we may infer"). Print "the result he seems to have prized most".
 
 [FIXED] 1.24 **He asked for that figure, a sphere inside a cylinder, on his tomb. Cicero, as quaestor in Sicily in 75 BCE, about 137 years after Archimedes' death, found the tomb overgrown near the Achradina gate, recognized it by the sphere and cylinder, and had it cleared.** — Plutarch, *Marc.* 17.7, Perrin p. 481 (the request); Cicero, *Tusc.* 5.23 (64–66), tr. Yonge 1877 (the discovery, Cicero's own account); quaestorship year from Perrin's note. — High (that Cicero says so).
 
@@ -205,7 +205,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 > **Verifier:** MIT 2.009 pages (2.009_gallery path) opened: autumn 2005, Killian Court, 127 one-foot mirrors at about 100 ft, red-oak mock-up, ignition; aim "not to make a decision on the myth". San Francisco test 22 Oct 2005 with MythBusters (aired 25 Jan 2006): about 300 bronze mirrors, charring, then a small open flame and a hole of about 10 inches; rated "busted". The "150 ft" target distance was not found: cut.
 
-**MYTHBUSTER s1 (verifier: now the alternative; the burning mirrors are preferred, see the Verification log): "Archimedes shouted Eureka in the bath."** Only Vitruvius tells it, about 190 years later. The overflow method he describes would show a difference of less than half a millimetre (1.21). Archimedes' own Floating Bodies I.7 points to a better method, weighing the crown in water (1.19). Verdict: a good story, probably improved; we can't know whether it happened. **Alternative:** the burning mirrors (1.42–1.43).
+**MYTHBUSTER s1 (verifier: now the alternative; the burning mirrors are preferred, see the Verification log): "Archimedes shouted Eureka in the bath."** Only Vitruvius tells it, about 190 years later. The overflow method he describes would show a difference of less than half a millimeter (1.21). Archimedes' own Floating Bodies I.7 points to a better method, weighing the crown in water (1.19). Verdict: a good story, probably improved; we can't know whether it happened. **Alternative:** the burning mirrors (1.42–1.43).
 
 ---
 
@@ -264,7 +264,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 > **Verifier:** Heath, *Aristarchus* (1913) p. 304 (OCR): wording verbatim, including "rotates, at the same time, about its own axis" ✔. No trial recorded. Plutarch about 370 years later.
 
-[FIXED] 2.13 **His one surviving book, *On the Sizes and Distances of the Sun and Moon*, does not mention a Sun-centred system. It uses geometry: at half moon the Sun–Moon–Earth angle is a right angle, and he took the Moon–Earth–Sun angle as 87°. From this he proved the Sun is between 18 and 20 times farther away than the Moon.** — Heath, *Aristarchus* pp. ~353 (hypotheses), 377 (Prop. 7). — High. — The method is correct, but the angle is really about 89°51′, so the true ratio is about 390. Right method, impossible-to-measure input.
+[FIXED] 2.13 **His one surviving book, *On the Sizes and Distances of the Sun and Moon*, does not mention a Sun-centered system. It uses geometry: at half moon the Sun–Moon–Earth angle is a right angle, and he took the Moon–Earth–Sun angle as 87°. From this he proved the Sun is between 18 and 20 times farther away than the Moon.** — Heath, *Aristarchus* pp. ~353 (hypotheses), 377 (Prop. 7). — High. — The method is correct, but the angle is really about 89°51′, so the true ratio is about 390. Right method, impossible-to-measure input.
 
 > **Verifier:** Heath, *Aristarchus* p. ~353 (hypothesis 4: "less than a quadrant by one-thirtieth of a quadrant" = 87°) and p. 377 (Prop. 7) ✔. 1/cos 87° = 19.1 ✔. True angle about 89.85°; true Sun/Moon distance ratio 149.6 million ÷ 384,400 km ≈ 389, so "about 390", not "about 400". Aristarchus' own surviving text.
 
@@ -280,7 +280,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 > **Verifier:** Heath, *Aristarchus* p. ~306 (OCR): "No one after Seleucus is mentioned by name as having accepted the doctrine of Aristarchus" ✔.
 
-[HEDGE] 2.17 **Why did astronomers reject it? Mainly for technical reasons. A Sun-centred system with circular orbits did not predict planetary positions better (it failed to "save the phenomena"), and the stars showed no parallax. Hipparchus kept the Earth at the centre and used epicycles, which worked.** — Heath, *Aristarchus* pp. 308–309. — High (Heath's analysis).
+[HEDGE] 2.17 **Why did astronomers reject it? Mainly for technical reasons. A Sun-centered system with circular orbits did not predict planetary positions better (it failed to "save the phenomena"), and the stars showed no parallax. Hipparchus kept the Earth at the centre and used epicycles, which worked.** — Heath, *Aristarchus* pp. 308–309. — High (Heath's analysis).
 
 > **Verifier:** Heath's analysis (pp. 308–309) not reread page by page. It is the mainstream explanation, but present it as historians' explanation, not as what ancient astronomers said.
 
@@ -706,8 +706,8 @@ Status key: **(a)** museum or owner record opened; **(b)** Commons page only; **
    > *Verifier:* REJECTED unless licensed: Digital Bodleian is CC BY-NC 4.0; the Commons PD tag does not override the holder's terms for a book for sale.
 7.4 First printed Euclid, Venice: Erhard Ratdolt, 1482. "File:Euclide, Elementa geometriae, 1482.jpg", 2281×1383, CC0. LoC page images also PD. **(b)**
    > *Verifier:* Commons-only, 2281×1383, CC0.
-7.5 Archimedes Palimpsest leaf, multispectral pseudocolour: e.g. "File:Cambridge recto pseudocolor R-UVR G-WB B-WB (9737160344).jpg", 8160×10880, CC BY 2.0 (Ryan Baumann, from the Walters/OPenn CC BY 3.0 release). **(a)** OPenn ReadMe opened. Credit "The Walters Art Museum / Archimedes Palimpsest Project".
-   > *Verifier:* Licence of the release confirmed (OPenn ReadMe: CC BY 3.0). The Commons file is the Cambridge leaf (CUL Add. 1879.23), Ryan Baumann's pseudocolour, CC BY 2.0. Prefer a Walters folio straight from OPenn (CC BY 3.0).
+7.5 Archimedes Palimpsest leaf, multispectral pseudocolor: e.g. "File:Cambridge recto pseudocolor R-UVR G-WB B-WB (9737160344).jpg", 8160×10880, CC BY 2.0 (Ryan Baumann, from the Walters/OPenn CC BY 3.0 release). **(a)** OPenn ReadMe opened. Credit "The Walters Art Museum / Archimedes Palimpsest Project".
+   > *Verifier:* Licence of the release confirmed (OPenn ReadMe: CC BY 3.0). The Commons file is the Cambridge leaf (CUL Add. 1879.23), Ryan Baumann's pseudocolor, CC BY 2.0. Prefer a Walters folio straight from OPenn (CC BY 3.0).
 7.6 Hieron II silver coin (32 litrai), ArchaiOptix, Berlin Münzkabinett 18203196, 2801×2801, CC BY-SA 4.0. **(b)**
    > *Verifier:* Commons-only, 2801×2801, CC BY-SA 4.0 (ArchaiOptix). Berlin record not opened.
 7.7 Hieron II bronze, Munich Staatliche Münzsammlung, ArchaiOptix, 3648×4560, CC BY-SA 4.0. **(b)**
@@ -817,6 +817,8 @@ Count: 39 numbered candidates ✔ (≥30). None added to the registry.
 
 ## 10. OPEN QUESTIONS AND UNVERIFIED ITEMS
 
+> *Verifier:* Resolved: Roberts d. 1927 (but wording unchecked; Spillan & Edmonds used); Cicero's quaestorship 75 BCE; the Pliny 2.24 sentence; the Vitruvius and Euclid page images; the constellations in the 2022 fragment (only Corona Borealis is from the palimpsest); the precession arithmetic. Still open: see "Open questions remaining" in the Verification log.
+
 - **Translators:** Roberts (Livy) and Holmes (Tertullian) death years UNVERIFIED; if Roberts is not cleared, use Spillan & Edmonds 1849.
 - **Dates:** Cicero's quaestorship (75 BCE); the season of Syracuse's fall; Bessel's parallax (1838); Cleomedes' century; the Dion organ (do not print); Benjamin West's painting.
 - **Wording:** the origin of "Noli turbare circulos meos"; the full Pliny 2.24 sentence (copy from Perseus); the Vitruvius and Euclid OCR passages (check page images).
@@ -850,3 +852,394 @@ Count: 39 numbered candidates ✔ (≥30). None added to the registry.
 - Greene, K. *EcHR* 53 (2000) (abstract); Wilson, A. *JRS* 92 (2002) (abstract); Masià, R. *AHES* 69 (2015) (metadata only).
 
 **Websites and records:** archimedespalimpsest.org and OPenn (ReadMe, record e2748); Rorres (NYU) crown pages; MIT 2.009 death-ray pages; Joyce (Clark); Casselman (UBC); Clay Mathematics Institute; AMRP site; ESAG release 9 July 2025; Pleiades; NASA Earth fact sheet; APS News June 2006; Met, Cleveland and Commons records (section 7).
+
+---
+
+## Verification log
+
+Verifier: independent adversarial pass, 13 Dec 2026, done in two sittings (the first ran out of context; no work was repeated). I edited only this file. Nothing was committed.
+
+**Method.**
+- Every numbered claim was re-checked in the source the dossier names. Where possible I used a page image of the printed translation:
+  - Heath, *Works of Archimedes* (1897): pp. xviii, xix, 1, 93, 192, 222, 258, read from page images; the other pages from OCR.
+  - Heath, *Euclid* I–II (1908): pp. 1, 154, 155, 241, 412.
+  - Morgan's Vitruvius (1914): p. 254, plus OCR of pp. 253–301.
+  - Archive.org scans: Perrin's Loeb vol. V (1917), Bostock & Riley vol. 1 (1855), the Harper 1888 reprint of Yonge's Cicero, and ANF 3 (1885).
+  - Read from OCR or transcriptions, not page images: Heath, *Method* (1912), *Aristarchus* (1913) and *HGM* II (1921); Gutenberg transcriptions of Shuckburgh (Polybius), Spillan & Edmonds (Livy) and Woodcroft/Greenwood (Heron).
+  - The Latin Library (Valerius Maximus); LacusCurtius (Perrin; Spencer's Celsus).
+- Modern work:
+  - Opened in full: Freeth et al. 2021 (CC BY); Jones 2020 (*ISAW Papers* 17); Freeth & Jones 2012 (*ISAW Papers* 4); Jones 2016 (*Almagest* 7, PDF); Tupikova & Geus 2013 (MPIWG 439); Malin & Dickens 2024 (*Horological Journal*); Woan & Bayley (arXiv 2403.00040); Szigety & Arenas (arXiv 2504.00327).
+  - Also opened in full: the archimedespalimpsest.org history pages; the OPenn Palimpsest ReadMe; the OPenn E02748 record; the ESAG release; the MIT 2.009 pages; MacTutor (Eratosthenes, Hipparchus, Apollonius, Heron, Aristarchus); Longrigg's DSB "Herophilus".
+  - Abstracts or press only: *Nature* 2006 and 2008; JHA 2022 (Crossref) with the CNRS release and the FU blog; von Staden 1992 (Europe PMC); Masià 2015; Rance 2023; Finley, Greene and Wilson.
+- Coordinates were re-fetched from Pleiades JSON. Museum records came from the Met API (v1.1) and the Cleveland open-access API. Commons metadata came from the Commons API, which was rate-limited (HTTP 429).
+- I redid all the arithmetic myself (see the claims and the Numbers table).
+- Blocked: Perseus (405), Scaife, PMC, SAGE, Springer, Smithsonian, Yale, UNIGE.
+
+### Tally
+
+| Tag | Count | Claims |
+|---|---|---|
+| [OK] | 49 | 1.1, 1.2, 1.3, 1.5, 1.6, 1.7, 1.10, 1.12, 1.13, 1.17, 1.18, 1.19, 1.21, 1.22, 1.25, 1.28, 1.29, 1.34, 1.35, 1.36, 1.37, 1.41, 2.2, 2.8, 2.9, 2.10, 2.12, 2.14, 2.15, 2.16, 2.18, 2.19, 2.22, 2.25, 3.2, 3.3, 3.8, 3.9, 3.10, 3.15, 3.16, 4.4, 4.7, 4.8, 4.9, 4.10, 4.12, 4.14, 4.15 |
+| [FIXED] | 28 | 1.15, 1.16, 1.20, 1.24, 1.26, 1.27, 1.31, 1.32, 1.33, 1.42, 1.43, 2.4, 2.6, 2.7, 2.13, 2.20, 2.21, 2.24, 3.1, 3.7, 3.11, 3.19, 4.1, 4.3, 4.6, 4.13, 4.16, 4.17 |
+| [HEDGE] | 21 | 1.4, 1.8, 1.9, 1.23, 1.30, 1.38, 1.39, 1.40, 2.1, 2.3, 2.11, 2.17, 3.4, 3.5, 3.6, 3.12, 3.14, 3.17, 3.18, 4.2, 4.5 |
+| [CUT] | 0 whole claims | 11 sub-points cut (see Cuts) |
+| **Total** | **98** | 49 + 28 + 21 = 98 ✔ (S1 41 + S2 23 + S3 18 + S4 16 = 98 ✔) |
+
+### Corrections (before → after, source)
+
+| # | Claim | Before | After | Source checked |
+|---|---|---|---|---|
+| 1 | 1.20 | Crown compared with "an equal weight of gold" | **Two masses, one gold and one silver**, each the crown's weight; overflow of each compared with the crown's | Vitruvius 9 pref. 11–12, Morgan pp. 253–254 |
+| 2 | 1.33 | "Tzetzes and Zonaras" both say "Stand away, fellow, from my diagram" | The wording is **Tzetzes'** (*Chil.* 2.35.135). Zonaras adds "at my head and not at my line", which Heath calls "far-fetched". "Noli turbare circulos meos" is in no ancient text | Heath *Works* p. xviii (image) |
+| 3 | 2.24 | Fragment gives Corona Borealis; "four" constellations unverified | **Only Corona Borealis (fol. 53v) is from the palimpsest.** The Great Bear, Little Bear and Draco come from the Latin *Aratus Latinus* | CNRS release 18 Oct 2022; FU Berlin blog |
+| 4 | Mythbuster s2 / 2.6 | Bust "within 1%" | "Within 1%" is a scholarly reading (252,000 × 157.5 m = −0.8%), not a myth. The new Mythbuster is the **well**: Pliny's well is unconnected to Eratosthenes | Pliny 2.183, Bostock & Riley p. 107; Heath *HGM* II pp. 106–107 |
+| 5 | 4.16(b) | 2025 study implies the device may never have worked | The jamming result holds only **if** Edmunds's error values are right, and the authors give "strong reasons to question" them | Szigety & Arenas, arXiv 2504.00327 |
+| 6 | 4.3 | "probable date Saturday 18 May" alongside a popular 17 May | Print **"May 1902"**. Jones: probably 18 May (Julian), possibly 20 May; "17 May" is "one day too early". Valerios was Spyridon's cousin | Jones, *Almagest* 7 (2016) |
+| 7 | 4.6 | "half-silvered ball (about 6 mm)" | "half-black, half-white ball"; no size | Freeth & Jones 2012; Freeth 2021 |
+| 8 | 1.43 | MythBusters target "about 150 ft" | Distance not found: cut. MIT used about 100 ft; the SF test used about 300 bronze mirrors | MIT 2.009 pages |
+| 9 | 1.42 | Story "first appears in Lucian and Galen… Anthemius… Tzetzes and Zonaras" | Lucian and Galen (2nd c. CE) say he burned ships, with no clear method. **Cassius Dio** (early 3rd c., about 400 years later) has the reflector. Anthemius (about 500 CE) describes mirrors explicitly | Heath pp. xxi–xxii; Rance, CQ 73 (2023) |
+| 10 | 1.15 | "ignoble and vulgar", Perrin p. 481, 17.3–4 | **p. 479**, 17.4 | Perrin scan |
+| 11 | 1.16 | Lever quote without Heath's brackets | Brackets "[Prop. 6]", "[Prop. 7]" restored, or shown by ellipses | Heath p. 192 (image) |
+| 12 | 1.32 | "All agree Marcellus turned away" | "It is generally agreed" | Perrin p. 487 |
+| 13 | 1.31, 1.27 | Livy quoted from Roberts 1912 | Roberts is PD (d. 1927) but his wording is unchecked; now quoted from **Spillan & Edmonds 1849** | Gutenberg #10907 |
+| 14 | 1.24 | Cicero's quaestorship UNVERIFIED | **75 BCE** (137 years after 212) | Perrin's note |
+| 15 | 1.26 | Cicero quote "tr. Yonge" as Cicero's own words | Speaker is Philus in a dialogue; "tr. Barham rev. Yonge, 1877" | Harper 1888 reprint scan |
+| 16 | 2.7 | 157.5 m "about 2% short"; range −2% to +16% | 1.6% short (250,000) or 0.8% short (252,000); 185 m +15.6%; full range −7.2% to +32% | Tupikova & Geus pp. 20–21; my arithmetic |
+| 17 | 2.20 | Hipparchus 46″/yr; true 50.26″ | Roughly 43–47″ (Heath's computation; MacTutor's 46″ sits beside its own "1° a century"); Ptolemy 36″; true ≈ 50.3″; cycle ≈ 25,800 years | Heath *HGM* II; MacTutor |
+| 18 | 2.13 | True Sun/Moon distance ratio "about 400" | about 390 (149.6 million ÷ 384,400) | arithmetic |
+| 19 | 3.1 | He "noticed air pushing as a counterweight" | A mirror with a hidden lead counterweight pushed air out of a pipe with a sound. "Commentaries" is at 10.7.5, not 10.7.4. Date: under Ptolemy II | Morgan pp. 273–274, 298; Heath *HGM* II |
+| 20 | 3.11 | Temple doors | "a small temple": a **model** on a pedestal | Woodcroft 1851 §37 |
+| 21 | 3.7 | Pupil story "came from a misreading" | It rests on weak evidence (a manuscript title and a much later writer); Heath: "we cannot safely conclude" | Woodcroft preface; Heath *HGM* II |
+| 22 | 3.19 | "Rationalist" doctors | Celsus' "Dogmatists" (paraphrase: "one school of doctors") | Spencer's Celsus, proem 23 |
+| 23 | 4.1 | "about 60 BCE (±10 years)" | "a little after 70 BCE, about 60 BCE"; "±10" is in neither source | Jones 2020; Freeth & Jones 2012 |
+| 24 | 4.13 | "Jones' dating of the dials' starting points to 205 BCE" | The eclipse epoch is from Carman & Evans and Freeth; Jones's work is on the calendar epoch; all give 205 BCE | Jones 2020 |
+| 25 | 4.17 | ESAG release "9 July 2025" | **9 October 2025**; partners confirmed | ESAG page |
+| 26 | 2.21, 2.6, 2.4 | Pliny via Perseus, partial | Full sentences from the printed scan, p. 69 and p. 107; modern section numbers 2.95, 2.183, 2.247 | Bostock & Riley vol. 1 scan |
+| 27 | 2.1 | Librarian "about 235 BCE" | "about 240 BCE" (MacTutor; an inference from Callimachus' death) | MacTutor |
+| 28 | 1.8 | "The oldest surviving piece" | "One of the oldest" | OPenn; Casselman |
+| 29 | Images 7.8, 7.20, 7.3 | Listed as usable | 7.8 is the wrong object (a 1932 print, in copyright); 7.20 duplicates c38s1-arsinoe-coin; 7.3 is CC BY-NC at the Bodleian | CMA API; registry; Digital Bodleian |
+| 30 | 7.18 | "globe and sundial" | globe on a base; no sundial seen; 03.14.2, ca. 50–40 BCE | Met record |
+
+### Cuts (sub-points; do not print)
+
+- "6 mm" Moon ball, and "half-silvered" (4.6; striking details).
+- "about 150 ft" MythBusters target (1.43).
+- "±10 years" for the wreck (4.1).
+- "17 May 1902" (4.3).
+- "September 888" and "14 nomismata" for D'Orville 301 (1.9).
+- Knox and Christens-Barry as named imagers (1.38): not confirmed.
+- Natalie Tchernetska, 2002, as the identifier of the Hyperides speeches (1.40): not checked.
+- Netz's quotation "the first person ever to consider an infinite numerosity" (1.39): not reopened.
+- "600" victims of Herophilus (popular error 4.17).
+- Drachmann's quoted phrases ("we know nothing at all about him"; "and none other during the 500 years"; "ill-founded speculation"; "most are playthings"): not reopened, so paraphrase only (3.6, 3.8, 3.14).
+- The per-book proposition counts (1.4): print only the total.
+
+### Residual risks
+
+- **Livy wording.** The safe text now quotes Spillan & Edmonds (1849). Roberts (1912) is PD but unchecked. Don't mix the two translations.
+- **Polybius, Shuckburgh and Heron/Woodcroft** were checked only in Gutenberg transcriptions. A proof-check against a page image is advisable for any printed quote.
+- **Heron's date.** "62 CE" rests on one eclipse identification, which Masià (2015) disputes; I saw his abstract only. "1st century CE" is safe.
+- **The Hipparchus fragment.** I saw the abstract and press only. The paper's figures are NC.
+- **The calendar-ring debate.** The objections (Freeth, Edmunds) are known from press reports I could not open.
+- **Herophilus' discoveries** rest on one DSB article. The DSB article on Erasistratus did not load, so 3.18 is essentially unchecked.
+- **Cleomedes' scaphe** is not checked against a text of Cleomedes.
+- **Eratosthenes' dates.** Ch39's verifier aligned to "about 276–195 BCE" to match this chapter; MacTutor gives 194. Keep 195 book-wide (both are "about").
+- **"Hipparchus of Nicaea"** must always carry "of Nicaea" (Ch15 prints the tyrant Hipparchus).
+
+### Coordinates (Pleiades reprPoint, re-fetched; 2 decimals)
+
+| Place | Pleiades ID | Pleiades title | Lat, Lon | Matches dossier? |
+|---|---|---|---|---|
+| Syracuse | 462503 | Syracusae/Syrakousai | 37.07, 15.28 | ✔ |
+| Alexandria | 727070 | Alexandria | 31.20, 29.91 | ✔ |
+| Syene | 786123 | Syene | 24.09, 32.90 | ✔ |
+| Cyrene | 373778 | Cyrene | 32.82, 21.86 | ✔ |
+| Samos | 599925 | Samos (settlement) | 37.69, 26.94 | ✔ |
+| Perge | 639048 | Perge | 36.96, 30.85 | ✔ |
+| Nicaea | 511268 | Helikore/Nicaea | 40.43, 29.71 | ✔ |
+| Rhodes | 590030 | Rhodos (settlement) | 36.44, 28.23 | ✔ |
+| Chalcedon | 520988 | Chalcedon | 41.00, 29.02 | ✔ |
+| Byzantium | 520985 | Byzantium | 41.01, 28.97 | ✔ |
+| Iulis (Ceos) | 570314 | Ioulis | 37.64, 24.34 | ✔ |
+| Antikythera wreck | 333218450 | Antikythera shipwreck | 35.88, 23.32 | ✔ |
+| Seleucia on the Tigris | 894084 | Seleucia/Sliq Kharawta | 33.10, 44.52 | ✔ (the Tigris city) |
+
+Derived: Syene–Alexandria 843.5 km straight; 790 km north–south (7.11°); longitude difference 2.99°.
+
+### Safe for the diagram 1 (s1: lever, buoyancy, pi, sphere and cylinder)
+
+| Element | Status | Do not draw |
+|---|---|---|
+| Lever balancing when weight × distance match | from the text (*Equilibrium of Planes* I.6–7, Heath p. 192) | a fulcrum under the Earth as if Archimedes drew it |
+| "Give me a place to stand" | from the text, but a late report (Pappus VIII, about 530 years later) | the line as his own written words |
+| Body in water lighter by the water displaced | from the text (*Floating Bodies* I.7, Heath p. 258) | — |
+| Crown weighed in water on a balance | reconstruction (Heath p. 259; the poem *de ponderibus*, about 500 CE) | label "one way he might have done it" |
+| Crown overflow with gold AND silver masses | from the text, but a late story (Vitruvius, about 190 years later) | a bathtub scene as fact |
+| Polygons around and inside a circle, 6 → 12 → 24 → 48 → 96 sides | from the text (*Measurement of a Circle* 3, Heath pp. 93–97) | drawing a 96-gon as if you could see it differ from the circle; say "doubling to 96" |
+| 3 10/71 < π < 3 1/7 | from the text (Heath p. 93) | decimals printed as his |
+| Cylinder = 1½ × sphere in volume and in surface (with ends) | from the text (*Sphere and Cylinder* I, preface, Heath p. 1) | — |
+| Tomb column with sphere and cylinder | from the text (Cicero, *Tusc.* 5.64–66; Plutarch 17.7) | any detail of the column beyond "a small column" with the figure |
+
+**Must be labelled reconstruction:** the crown weighed in water; any drawing of the claw, the cranes or the planetarium sphere.
+
+### Safe for the diagram 2 (s2: Eratosthenes)
+
+| Element | Status | Do not draw |
+|---|---|---|
+| Sun overhead at Syene at noon, midsummer | from the text (Cleomedes 1.10, via Heath *HGM* II p. 106; a later report, 200–400 years) | a well (not in Cleomedes) |
+| Shadow at Alexandria = 1/50 circle = 7.2° | from the text (Cleomedes) | a specific instrument as certain: "shadow-stick or bowl sundial" |
+| Parallel sunlight; alternate angles | from the text (Cleomedes' argument) | — |
+| 5,000 stades; 250,000 total | from the text (Cleomedes) | pacers or "bematists" measuring it |
+| 252,000 | from the text (Strabo, Theon, Pliny 2.247) | — |
+| Alexandria about 3° west of Syene; Syene 0.37° north of the tropic | certain from the object (Pleiades coordinates; obliquity about 240 BCE) | — |
+| Answer in km | reconstruction (the stade is unknown): "about 37,000–53,000 km; close to 40,000 km if his stade was the short one" | a single km figure as his |
+
+**Must be labelled reconstruction:** any km conversion. Mark the drawing "not to scale".
+
+### Safe for the diagram 3 (s2: Aristarchus)
+
+| Element | Status | Do not draw |
+|---|---|---|
+| Half moon: Sun–Moon–Earth = 90° | from the text (*Sizes and Distances*, hypothesis 3, Heath 1913) | — |
+| Moon–Earth–Sun = 87° | from the text (hypothesis 4: "less than a quadrant by one-thirtieth of a quadrant") | — |
+| Sun 18–20 × farther than the Moon | from the text (Prop. 7, Heath p. 377) | — |
+| True angle about 89°51′; true ratio about 390 | certain (modern astronomy) | — |
+| Sun-centered system | from the text, but reported (Archimedes, *Sand-Reckoner*, Heath p. 222); not in *Sizes and Distances* | putting a Sun-centered sketch in the same panel as if from the same book |
+
+**Must be labelled:** "not to scale".
+
+### Safe for the diagram 4 (s3: aeolipile)
+
+| Element | Status | Do not draw |
+|---|---|---|
+| Cauldron AB, lid CD, tube EFG, ball HK, pivot LM, two bent pipes opposite ways | from the text (*Pneumatics* §50, tr. Greenwood 1851, p. 72) | — |
+| Ball spins from steam | from the text | belts, wheels or any work being done |
+| Name "aeolipile" | not Heron's: Vitruvius 1.6.2 used *eolipilae* for non-spinning bronze balls; moderns apply it to Heron's device | "steam engine" (the 1851 editor's heading) |
+| 1851 woodcut | certain from the object (Woodcroft 1851 fig. 50) | — |
+| Museum models (Kotsanas, Thessaloniki) | reconstruction (modern makers) | — |
+
+**Must be labelled reconstruction:** all 3-D models.
+
+### Safe for the diagram 5 (s3: temple doors)
+
+| Element | Status | Do not draw |
+|---|---|---|
+| A small model temple on a pedestal, altar ED | from the text (§37, p. 57) | a full-size or named temple |
+| Globe H; siphon KLM; vessel NX on chains; lead counterweight | from the text | — |
+| Quicksilver as an alternative | from the text | — |
+| Coin vessel (§21): coin on a plate, lever, valve | from the text (§21, p. 37) | a modern coin slot design |
+
+**Must be labelled reconstruction:** any color cutaway beyond the 1851 woodcuts.
+
+### Safe for the diagram 6 (s4: Antikythera mechanism)
+
+| Element | Status | Do not draw |
+|---|---|---|
+| Fragment A with 27 gears; 82 fragments; 30 gears | certain from the object (Freeth 2021) | 32 gears (as some Commons captions say) |
+| Back plate about 31.5 × 17 cm | certain from the object (Jones 2020) | a depth |
+| Zodiac dial 360°; movable 365-day Egyptian ring | certain from the object (Freeth & Jones 2012) | — |
+| Ring's hole count (about 354) | reconstruction from measurement (BTDR; Woan & Bayley; Malin & Dickens), debated | — |
+| Moon pointer, pin-and-slot | certain from the object (*Nature* 2006) | — |
+| Moon phase ball, half black, half white | certain from the object (traces; Freeth & Jones 2012) | a size |
+| Metonic 5-turn spiral; Saros 4-turn spiral with glyphs; Games dial; Exeligmos dial | certain from the object (*Nature* 2008; Exeligmos pointer hub survives) | — |
+| Callippic dial | reconstruction (conjectural) | — |
+| Five planets on the front; planetary gearing | reconstruction (Freeth et al. 2021); Venus 462 and Saturn 442 years are from the text (front cover inscription) | — |
+| Dragon hand (nodes) | reconstruction (hypothetical, Freeth 2021) | — |
+| Hand crank | reconstruction (only the keyway survives) | — |
+| Wooden case | certain from the object (wood traces, Freeth & Jones 2012) | its exact size |
+
+**Must be labelled reconstruction:** all planetary gearing, the Callippic dial, the dragon hand, the crank, any complete model (Freeth 2021 Fig. 4; Price replica; the Commons physical model).
+
+### Already printed (do not contradict)
+
+| File | Exact wording | Ch40 action |
+|---|---|---|
+| p3-c19-s2-numbers-rivers-paradoxes.html (`data-chapter="40"`) | "A later Pythagorean, Philolaus, set the earth circling a central fire; Copernicus named him a forerunner. Chapter 40" | Keep the promise in s2 (2.18) |
+| p3-c19-s2 | "The earliest surviving proof is Euclid's, about 300 BCE" | Consistent |
+| p1-c04-s1 | "1184/3 BCE Eratosthenes: the date that became standard" | Cross-refer only |
+| p2-c08-s1 | Eratosthenes' cobbler and the bag of winds | Optional nod |
+| p5-c31-s2-bronze | "Until 2010 only two, Antikythera and Artemisium, were known to hold bronzes." | Consistent |
+| p5-c32-s2-thinkers | Meton "19 years 235 months 6,940 days"; "a round Earth is first clearly stated by Plato, in the 300s BCE" | Metonic dial callback; no flat-Earth myth |
+| p5-c32-s1-healers | Galen made the humours standard "about 600 years later Chapter 43" | Don't explain Galen |
+| p6-c34-s3-plato | Phaedo round Earth, "The first clear statement Chapter 32"; geometry-over-the-door myth busted | Don't repeat |
+| p6-c34-s4-aristotle | "dissected many animals"; Lyceum 335 | Herophilus = first systematic human dissection, consistent |
+| p3-c17-s3 | YEAR 1 Isthmian, Olympic; YEAR 2 Nemean; YEAR 3 Isthmian, Pythian; YEAR 4 Nemean | Games dial matches; add Naa (yr 2) and Halieia (yr 4) |
+| p3-c15-s2 | Hipparchus the tyrant's brother; Hipparchus son of Charmus | Always "Hipparchus of Nicaea" |
+| Ch33 s3 registry | c33s3-syracuse-dekadrachm (Met 05.44.295); c33s3-ear-of-dionysius | Use Hieron II coins instead |
+| Ch38 s1 registry | c38s1-arsinoe-coin (CMA 1965.552) | Do not reuse (image 7.20 rejected) |
+
+### Mythbusters (one per spread; checked against "a standard scholarly reading is not a myth")
+
+- **SPREAD 1: "Archimedes burned the Roman fleet with mirrors."** Polybius (about 60–70 years later), Livy and Plutarch describe claws, cranes and catapults, and none mentions burning. Lucian and Galen (2nd century CE, about 370 years later) say he set ships on fire without saying how. A solar reflector first appears in Cassius Dio (early 3rd century CE, about 400 years later, known through the 12th-century writers Zonaras and Tzetzes). Anthemius of Tralles (about 500 CE) is the first to describe mirrors explicitly. In 2005 MIT students lit a still mock-up with 127 mirrors at about 100 feet. A boat test with MythBusters only charred the hull and raised a small flame. Verdict: a late legend. Sources: Heath, *Works* pp. xxi–xxii; Rance, CQ 73 (2023); MIT 2.009 pages. (Alternative: Eureka, 1.20–1.21.)
+- **SPREAD 2: "Eratosthenes looked down a well at Syene."** The only detailed account of his method, Cleomedes' (written 200–400 years later), uses shadows: no shadow at Syene, a shadow of 1/50 of a circle at Alexandria. Pliny (77 CE) mentions a well at Syene "sunk for the purpose of the experiment", lit to the bottom at the solstice, but he never names Eratosthenes. Modern books merged the two. Sources: Pliny 2.183, tr. Bostock & Riley 1855, p. 107; Heath *HGM* II pp. 106–107.
+- **SPREAD 3: "Heron invented the steam engine."** Heron's own words are "Place a cauldron over a fire: a ball shall revolve on a pivot" (§50, tr. Greenwood, 1851). He describes a spinning ball that did no work. The heading "The Steam-Engine" was added by the 1851 English editor, who was collecting material for a history of the steam engine. Vitruvius (1st century BCE) already describes bronze steam-blowing balls, his *eolipilae*. Sources: Woodcroft 1851 §50 and preface; Vitruvius 1.6.2 (Morgan p. 25).
+- **SPREAD 4: "The Antikythera mechanism is too advanced to be Greek: aliens, a time machine or a modern fake."** The wreck is dated by pottery and coins to about 60 BCE. Its Greek inscriptions use 2nd–1st-century BCE letter forms. Its cycles are Babylonian (Saros, Metonic), and its Moon gearing follows Hipparchus' theory. Cicero describes geared spheres by Archimedes and Posidonius. Jones (2020) answers the claims that it is not ancient in a dedicated appendix. Sources: Jones, *ISAW Papers* 17 (2020); *Nature* 2006, 2008; Freeth & Jones 2012. (Alternative: "Valerios Stais found it": it was his cousin Spyridon; Jones 2016.)
+
+### Safe-to-print summary
+
+Each point names what it rests on. "Own text" means the scientist's surviving work; otherwise the reporter and how much later he wrote.
+
+**SPREAD 1 — Euclid and Archimedes**
+1. Euclid worked at Alexandria about 300 BCE, under Ptolemy I. His birthplace, birth and death are not known. (Proclus, about 750 years later, who himself "proceeds by inference", tr. Heath, 1908.)
+2. Proclus says Euclid "put together the Elements, collecting many of Eudoxus' theorems, perfecting many of Theaetetus'" (tr. Heath, 1908). (Proclus, about 750 years later.)
+3. "There is no royal road to geometry" is a story told later, of Euclid and Ptolemy and also of Menaechmus and Alexander. (Proclus; Stobaeus; both 5th century CE.)
+4. The *Elements* has 13 books and 465 propositions in the standard edition. (Own text, modern count.)
+5. Postulate 1: "To draw a straight line from any point to any point" (tr. Heath, 1908). (Own text.)
+6. Postulate 5, the parallel postulate, in Heath's words (tr. Heath, 1908). (Own text.)
+7. Book I Proposition 1: "On a given finite straight line to construct an equilateral triangle," done with two circles (tr. Heath, 1908). (Own text.)
+8. Book IX Proposition 20: "Prime numbers are more than any assigned multitude of prime numbers" (tr. Heath, 1908); in modern words, there is no largest prime. (Own text.)
+9. One of the oldest surviving pieces of the *Elements* is a papyrus from Oxyrhynchus, now in the Penn Museum, showing Book II Prop. 5 with a diagram. It dates to about 100 CE or later. (The object; dates disputed.)
+10. Archimedes was from Syracuse and died there when the Romans took the city in 212 BCE. He was said to be 75, so he was born about 287 BCE. (Age: Tzetzes, about 1,350 years later; the year from Livy and Polybius.)
+11. He wrote to Eratosthenes in Alexandria: the *Method* opens "Archimedes to Eratosthenes greeting" (tr. Heath, 1912). (Own text.)
+12. Law of the lever: "Two magnitudes, whether commensurable … or incommensurable …, balance at distances reciprocally proportional to the magnitudes" (tr. Heath, 1897). (Own text.)
+13. "Give me a place to stand on, and I can move the earth" (tr. Heath, 1897) is reported by Pappus, about 530 years later. Plutarch's version: "if there were another world, and he could go to it, he could move this" (tr. Perrin, 1917). (About 300 years later.)
+14. Plutarch says he moved a loaded three-masted ship single-handed with "a system of compound pulleys" (tr. Perrin, 1917). (About 300 years later.)
+15. Floating Bodies I.7: a solid in a fluid is "lighter than its true weight by the weight of the fluid displaced" (tr. Heath, 1897). (Own text.)
+16. The Eureka story is told only by Vitruvius, about 190 years later: he "rushed home naked" shouting "Εὕρηκα, εὕρηκα" (tr. Morgan, 1914), then compared the water spilled by the crown and by equal weights of gold and silver.
+17. A modern calculation shows the overflow method would raise the water by less than half a millimeter; weighing in water shows the difference easily. (Rorres; verifier's arithmetic.)
+18. He trapped pi: "less than 3 1/7 but greater than 3 10/71" (tr. Heath, 1897), using polygons of 96 sides. (Own text.)
+19. A cylinder around a sphere has 1½ times its volume and 1½ times its surface, counting the ends. (Own text.)
+20. Cicero, as quaestor in Sicily in 75 BCE, found his tomb overgrown, with "the figure of a sphere and a cylinder upon it" (tr. Yonge, 1877). (Cicero's own account, 137 years later.)
+21. In the *Sand-Reckoner* he showed the universe would hold fewer than 10^63 grains of sand, and invented a way to name such numbers. (Own text.)
+22. In a dialogue by Cicero, a speaker recalls Archimedes' geared sphere showing the Sun, Moon and planets, which Marcellus took to Rome. (Cicero, about 160 years later, at second hand.)
+23. His machines defended Syracuse: catapults "to suit every range", loopholes "about as big as the palm of the hand", and "an iron hand swung on a chain" that lifted ships (tr. Shuckburgh, 1889). (Polybius, about 60–70 years later.)
+24. Marcellus joked that Archimedes "was using his ships to ladle out the sea-water" (tr. Shuckburgh, 1889). (Polybius.)
+25. Roman soldiers fled at "a bit of rope or a stick of timber" over the wall (tr. Perrin, 1917). (Plutarch, about 300 years later.)
+26. Livy reports that "it is recorded" Archimedes, "intent on some figures which he had described in the dust", was killed by a soldier "who did not know who he was" (tr. Spillan & Edmonds, 1849). (About 190 years later.)
+27. Plutarch gives three different versions of the killing. "It is generally agreed", he says, that Marcellus turned from the killer "as from a polluted person" (tr. Perrin, 1917).
+28. The last words grew over time: "Please, don't disturb that" in Valerius Maximus (about 240 years later), and "Stand away, fellow, from my diagram" in Tzetzes (12th century; tr. Heath, 1897).
+29. A 10th-century copy of his works was scraped and reused for a prayer book dated 13 April 1229. (Palimpsest Project.)
+30. Heiberg read it in Constantinople in 1906–08. After damage and forged pictures, it was sold in 1998 to a private collector and imaged at the Walters Art Museum, Baltimore, from 1999. (Palimpsest Project.)
+31. It is the only source for the *Method* and the *Stomachion* and the only Greek *On Floating Bodies*. (Palimpsest Project.)
+32. In the *Method* he wrote that "certain things first became clear to me by a mechanical method, although they had to be demonstrated by geometry afterwards" (tr. Heath, 1912). (Own text.)
+33. The burning mirrors are a late legend: no writer within about 350 years mentions burning ships. (Heath; Rance 2023.)
+
+**SPREAD 2 — Measuring the cosmos**
+34. Eratosthenes of Cyrene (about 276–195 BCE) became head of the Library at Alexandria about 240 BCE. He was nicknamed "Beta" and "Pentathlos". (Later biographical tradition, via MacTutor.)
+35. His book on the Earth is lost. The method survives in Cleomedes, 200–400 years later.
+36. Cleomedes' account: no shadow at Syene at noon at midsummer; at Alexandria the shadow showed 1/50 of a circle (7.2°); the distance was 5,000 stades, so the circumference was 250,000 stades.
+37. Later writers give 252,000 stades, 700 stades to a degree. (Strabo, Theon, Pliny.)
+38. How close he came depends on the length of his stade, which nobody knows. With one proposed stade he was within about 2%; with the common Attic stade he was about 16% too high. (Modern scholarship.)
+39. His inputs had errors that partly cancelled: Alexandria is about 3° west of Syene, not due north, and Syene lies slightly north of the tropic. (Modern coordinates.)
+40. He also devised the "sieve" for finding prime numbers. (Nicomachus, about 350 years later.)
+41. Aristarchus of Samos (about 310–230 BCE) said "the earth revolves about the sun in the circumference of a circle" (tr. Heath, 1897). (Archimedes' report, written in Aristarchus' lifetime or just after.)
+42. Aristarchus said the stars were so far away that the Earth's orbit was tiny by comparison. Star parallax was not measured until the 1800s.
+43. Plutarch says the Stoic Cleanthes thought Aristarchus should be charged with impiety "for putting in motion the Hearth of the Universe" (tr. Heath, 1913). No trial is recorded. (About 370 years later.)
+44. In his surviving book, Aristarchus measured an 87° angle at half moon and proved the Sun is 18–20 times farther away than the Moon. The true figure is about 390. (Own text.)
+45. Only one later supporter is named, Seleucus of Seleucia (about 150 BCE). (Heath, from Plutarch and others.)
+46. Copernicus, about 1,800 years later, named Philolaus a forerunner (Chapter 19); Aristarchus had gone further and put the Sun at the centre.
+47. Hipparchus of Nicaea observed at Alexandria (146 BCE) and Rhodes (127–126 BCE). (Ptolemy's reports, about 280 years later.)
+48. He discovered precession, the slow drift of the stars' positions. (Ptolemy's report.)
+49. Pliny says he catalogued the stars, "the heavens being thus left as an inheritance" (tr. Bostock & Riley, 1855). (About 200 years later.)
+50. Only his *Commentary on Aratus and Eudoxus* survives whole. (Own text.)
+51. In 2022 multispectral imaging revealed star coordinates for Corona Borealis, probably from Hipparchus' catalogue, under later writing in a palimpsest held at the Museum of the Bible. (JHA 2022; CNRS.)
+52. Apollonius of Perga wrote the *Conics* and gave us the words parabola, ellipse and hyperbola; four books survive in Greek, three more in Arabic. (Own text and Arabic translations.)
+
+**SPREAD 3 — Machines and bodies**
+53. Ctesibius of Alexandria (3rd century BCE) was a barber's son who "discovered the natural pressure of the air and pneumatic principles" (tr. Morgan, 1914). (Vitruvius, about 240 years later.)
+54. Vitruvius credits him with the first water organs, water clocks with an outlet of gold or gemstone, and a bronze force pump with two cylinders. (About 240 years later.)
+55. Vitruvius mentions "blackbirds singing by means of waterworks" (tr. Morgan, 1914).
+56. Heron of Alexandria probably lived in the 1st century CE. (Inferred from an eclipse in his own text; disputed.)
+57. Heron's *Pneumatics* describes dozens of air-, water- and steam-driven devices, mostly temple wonders and toys. (Own text.)
+58. "Place a cauldron over a fire: a ball shall revolve on a pivot" (tr. Greenwood, 1851): steam escaping from two bent pipes spins a hollow ball. (Own text.)
+59. A coin vessel: drop in "a coin of five drachms" and a measure of water flows (tr. Greenwood, 1851). (Own text.)
+60. A fire on the altar of a small model temple drives water into a hanging vessel that pulls the doors open. (Own text.)
+61. "The Steam-Engine" is a heading added by the 1851 English editor; Heron's ball did no work. (The 1851 edition.)
+62. Vitruvius describes a cart that drops a pebble every Roman mile: 400 turns of a 12½-foot wheel. (Vitruvius, 1st century BCE.)
+63. Herophilus of Chalcedon worked at Alexandria under the first two Ptolemies. His books are lost. (Galen, Rufus and others, centuries later.)
+64. He and Erasistratus were the first, and the last, ancient scientists to dissect human bodies systematically. (von Staden 1992, from the ancient reports.)
+65. Herophilus named the duodenum and told sensory nerves from motor nerves. (Later medical writers, via Longrigg.)
+66. Celsus, about 300 years later, says some doctors claimed the two men cut open living criminals; we can't be sure.
+
+**SPREAD 4 — The Antikythera mechanism**
+67. A ship sank off Antikythera a little after 70 BCE, about 60 BCE, dated by its pottery and coins. (The objects.)
+68. Sponge divers from Symi found it in 1900; it was salvaged in 1900–1901. (Contemporary reports.)
+69. In May 1902 the politician Spyridon Stais noticed a gear wheel among the finds in Athens. (Newspapers of 1902, via Jones.)
+70. Today: 82 fragments, about a third of the original, with 30 bronze gearwheels, 27 of them in Fragment A. (The object.)
+71. The back plate was about 31.5 × 17 cm, and the gears were in a wooden case, turned by hand. (The object.)
+72. Front: a zodiac dial of 360° and a movable 365-day Egyptian calendar ring; a half-black, half-white ball showed the Moon's phase. (The object.)
+73. A pin-and-slot gear made the Moon pointer speed up and slow down, following Hipparchus' lunar theory. (The object.)
+74. Back: a 5-turn spiral of 235 months (the 19-year cycle of Chapter 32) and a 4-turn spiral of 223 months for eclipses. (The object.)
+75. A small dial tracked the four-year cycle of games: Olympia, Isthmia, Nemea and Pythia, plus Naa at Dodona and Halieia at Rhodes. (The object.)
+76. Its month names are Corinthian; where it was made is not known. (The object.)
+77. It was made in the 2nd or early 1st century BCE. (Letter forms and dial epochs.)
+78. Scientists still argue whether the calendar ring had about 354 holes (a lunar year) or 365, and how accurately the mechanism worked. (Studies of 2020–2025.)
+
+Count: 78 points (S1 33, S2 19, S3 14, S4 12) ✔ within 65–80. Checked against the Corrections, Cuts and Residual risks: no point uses a cut item; 56 uses "probably"; 65 avoids the unverified brain and eye claims; 38 avoids "within 1%"; 26 uses Spillan & Edmonds, not Roberts.
+
+### Do not print
+
+- Any name or price for the 1998 buyer of the palimpsest, or details of lawsuits or theft claims.
+- Anything about the Museum of the Bible beyond "held at the Museum of the Bible".
+- Details of vivisection; any number of victims ("600").
+- "Noli turbare circulos meos" as ancient.
+- "Eureka" or the mirrors as fact.
+- "Eratosthenes looked down a well".
+- "Within 1%" as plain fact.
+- A single km figure as Eratosthenes' own.
+- "Heron invented the steam engine"; "Heron, pupil of Ctesibius"; "62 CE" as certain.
+- "6 mm moon ball", "half-silvered", "±10 years", "17 May 1902", "Valerios Stais discovered it", "32 gears", "150 ft".
+- "First major underwater excavation" as fact.
+- "Archimedes made the Antikythera mechanism"; a Syracuse origin as fact.
+- The Farnese Atlas as preserving Hipparchus' catalogue.
+- The Hipparchus fragment as covering "four constellations"; the JHA figures (NC licence).
+- Image 7.8 (wrong object, in copyright), 7.20 (duplicate), and 7.3 (NC) unless licensed.
+- Copernicus quotations; Netz quotations; Drachmann quotations (not reopened).
+- The Dion organ's date.
+
+### Verified images
+
+| # | Holder's record wording (or Commons title) | Licence as displayed | Pixels | PERM | Status |
+|---|---|---|---|---|---|
+| 7.1 | OPenn: P.Penn. Museum inv. E02748, "Elements 2.5", "3rd-4th CE", Oxyrhynchos | CC BY-SA 2.0 (OPenn); CC BY-SA 4.0 (Commons copy) | 6014×4842 master; 3745×2322 Commons | no | confirmed |
+| 7.2 | "P. Oxy. I 29.jpg" | PD | 1694×1032 | no | Commons-only |
+| 7.3 | "Euclid, Elements 10, appendix.jpg" (D'Orville 301 fol. 268r) | PD on Commons; CC BY-NC 4.0 at Digital Bodleian | 2103×2555 | no | rejected (NC) unless licensed |
+| 7.4 | "Euclide, Elementa geometriae, 1482.jpg" | CC0 | 2281×1383 | no | Commons-only |
+| 7.5 | OPenn Archimedes Palimpsest release (Toth & Emery 2008): "Creative Commons Attribution 3.0 Unported"; Commons "Cambridge recto pseudocolor…" | CC BY 3.0 / CC BY 2.0 | 8160×10880 (Commons) | no | confirmed (licence) |
+| 7.6 | Hieron II 32 litrai, Berlin 18203196 (ArchaiOptix) | CC BY-SA 4.0 | 2801×2801 | no | Commons-only |
+| 7.7 | Hieron II bronze, Munich (ArchaiOptix) | CC BY-SA 4.0 | 3496×3496 | no | Commons-only |
+| 7.8 | CMA 1998.326 "En Promenade" (1932 print) | copyrighted | — | no | rejected |
+| 7.9 | Benjamin West, "Cicero Discovering the Tomb of Archimedes", Yale 1963.49 | PD | 1920×1308 | no | Commons-only (Yale blocked) |
+| 7.10 | death "mosaic", Commons: "18th century copy or falsification" | PD | 1570×1200 | no | Commons-only (Mythbuster caption) |
+| 7.11 | Degeorge 1815; Giordano (National Trust 609024) | PD | 1200×1084; 1200×989 | no | Commons-only |
+| 7.13 | Archimedes *Opera*, Basel 1544, p. 55 | PD | 886×1239 | no | Commons-only |
+| 7.14 | Wellcome V0024611 | CC BY 4.0 | 1728×2576 | no | Commons-only |
+| 7.15 | "Bunbury Vol 1 Map 10 Eratosthenes p 660.jpg" | PD | 2383×1610 | no | Commons-only |
+| 7.16 | "Codex Climaci Rescriptus.jpg" (Green Collection) | CC BY-SA 3.0 | 3000×4000 | no | Commons-only |
+| 7.17 | Farnese Atlas (Carlo Raso, Flickr); "MAN Atlante fronte…" | PD Mark; CC BY-SA 4.0 | 3805×4994; 2112×2816 | **yes** (Italy) | Commons-only |
+| 7.18 | Met 03.14.2 "Wall painting fragment from the peristyle of the Villa of P. Fannius Synistor at Boscoreale", ca. 50–40 BCE | Public Domain | 2860×3792 | no | confirmed |
+| 7.19 | Met 30.115.21 gold oktadrachm of Ptolemy IV, 221–204 BCE | Public Domain | 3248×3184 | no | confirmed |
+| 7.20 | CMA 1965.552 Arsinoe II octodrachm | CC0 | — | no | rejected (duplicate of c38s1-arsinoe-coin) |
+| 7.21 | Woodcroft 1851 fig. 50 (Gutenberg #77400) | PD | 802×904 | no | confirmed (Gutenberg) |
+| 7.22 | Woodcroft 1851 fig. 21; fig. 37 | PD | 612×937; 1141×1292 | no | confirmed (Gutenberg) |
+| 7.23 | "Heron - automatische Tempeltür.png" | PD | 1268×1420 | no | Commons-only |
+| 7.24 | "PSM V12 D025 Grecian idea of steam engine.jpg" | PD | 1198×1662 | no | Commons-only (Mythbuster) |
+| 7.25 | Kotsanas aeolipile files | CC BY-SA 4.0; CC BY 4.0 | 2448×3264; 4000×6000 | no (private museum) | Commons-only |
+| 7.26 | Kotsanas temple doors | — | — | no | could not check |
+| 7.27 | Thessaloniki aeolipile reconstruction | CC BY-SA 4.0 | 2571×3648 | no | Commons-only |
+| 7.28 | Met 74.51.5327 scalpel; 74.51.5435 forceps; 74.51.5511 scalpel/dissector (Roman, 1st–3rd c. CE) | Public Domain | 1848×880; 1920×920; 1976×1376 | no | confirmed |
+| 7.29 | Dion hydraulis | CC BY-SA 4.0 | 2075×2941 | **yes** | Commons-only |
+| 7.30–7.33 | Logg Tandy fragments A front/back, B, D, G | CC BY 4.0 / CC BY-SA 4.0 | 3648×3648; 3405×3554; 4000×4000; 2028×2439; 3718×3238 | **yes** | Commons-only |
+| 7.34 | Joy of Museums display view | CC BY-SA 4.0 | 4772×2385 | **yes** | Commons-only |
+| 7.35 | Freeth et al. 2021 Fig. 4 | CC BY 4.0 | 2006×2437 | no | confirmed (paper) |
+| 7.36 | "Reconstruction of the Antikythera mechanism (7751351552).jpg" | CC BY-SA 2.0 | 2736×3648 | no | Commons-only |
+| 7.37 | "NAMA Machine d'Anticythère 5.jpg" | CC BY 2.5 | 1000×1802 | **yes** | Commons-only |
+| 7.38 | "Antikythera Ephebe Portrait.jpg" (Nikos Kitsakis) | CC BY 4.0 | 3024×3780 | **yes** | Commons-only |
+| 7.39 | "Statue of a youth-Antikythera wreck-NAMA 5744.jpg" | CC BY-SA 4.0 | 939×2809 | **yes** | Commons-only |
+
+Tally: confirmed 8 rows (7.1, 7.5, 7.18, 7.19, 7.21, 7.22, 7.28, 7.35; 7.21–7.22 via Gutenberg, 7.5 is the release licence); rejected 3 (7.3, 7.8, 7.20); could not check 1 (7.26); Commons-only for the remaining 22 rows. No item has entered the registry.
+
+### Open questions remaining
+
+1. Roberts's Livy wording (Perseus blocked): use Spillan & Edmonds unless someone checks Roberts against print.
+2. A page-image proof of Shuckburgh (Polybius) and of Woodcroft (Heron) quotations.
+3. The scaphe in Cleomedes; Strabo's well (17.1.48).
+4. Erasistratus (DSB page failed); Herophilus on the brain and the eye.
+5. Philo's Arabic survivals; the Heron *Dioptra* hodometer.
+6. Masià 2015 (full paper); Sidoli 2011 on Heron's date.
+7. The Hipparchus paper's full text (SAGE blocked).
+8. The press objections in the calendar-ring debate (Freeth, Edmunds).
+9. Bessel 1838; the "first major underwater excavation" label; Turner's redating of P.Oxy. 29 and older Euclid ostraca.
+10. The death mosaic's date and holder; the date of West's painting; the Berlin and Munich coin records.
+11. Image 7.26 (Kotsanas temple doors).
+12. Eratosthenes' death year, 195 vs 194: kept at 195 to match Ch39.
