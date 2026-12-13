@@ -937,3 +937,214 @@ Do not use: `Peplos scene BM EastV cropped.JPG` (Ch. 27's topic); `Agrileza Lato
 - Metropolitan Museum Open Access API records: 31.11.10, 56.11.1, 36.11.1, 06.1021.52, 10.210.13, 06.1021.298, 1972.118.148, 54.11.7, 06.1169, 10.210.38, 11.100.2, 04.17.1.
 - Wikimedia Commons file pages as listed in section 7.
 - The book's own dossiers: research/01-land-and-sea.md, 13-city-state.md, 23-salamis-and-plataea.md, 25-athens-takes-the-lead.md, 27-acropolis.md; and spreads/ files listed in section 8.
+
+---
+
+## Verification log
+
+Verifier: independent adversarial check, 12–13 Dec 2026. Every numbered claim (89: 1.1–1.39 and 2.1–2.54, withdrawn numbers excepted) is tagged in place with a **Verifier** note. The numbers table, map table, cutaway spec, Erechtheion chart, popular errors, striking details, quotations, image wishlist and open questions carry block notes. Sources opened this session include: archive.org scans of Crawley (Everyman text), Marchant's *Oeconomicus* (1923 plates) and *Scripta Minora* (1925, page image p. 209 viewed), Dakyns vol. II (1892), Jowett's *Politics* I (1885), Kenyon 2nd ed. (1895), Freese's *Rhetoric* (1926), Coleridge's Euripides I (1891), Rogers' *Aristophanes* III (1927 reprint), Perrin's *Lives* I (1914), Godley III, Evelyn-White's Hesiod (1920), Ardaillon 1897 (page image p. 67 viewed); Perseus Greek of Thuc. 7.27.5 and English of Isaeus 10.10, Dem. 36, 45, 57, Lysias 12, 24, Pliny *NH* 34; Babbitt's *Moralia* II on LacusCurtius; Jowett's *Republic* (Gutenberg); AIO pages for IG I³ 421, 476, 546, 794, IG II² 1553, CEG 2.569, RO 25; Suda On Line μ 819; Akrigg 2019 ch. 4 (Cambridge PDF); Morin, Herbach & Rosenthal 2012 (HMS PDF); Perlman 1983 (GRBS PDF); Foxhall, CHS *Classics@* 1.2; BMCR 1992.03.04, 1999.06.12, 2004.06.09, 2006.01.20, 2007.08.43; ASCSA Agora Bone Well pages; the 2016 Thorikos press releases; Met API records; Commons file data via tools/img.mjs; Pleiades JSON.
+
+**Tally (numbered claims): 42 OK, 18 FIXED, 29 HEDGE, 0 CUT** as whole claims. Sub-points cut inside claims: the "few days' grain" gloss (1.2), "over 40"/"dozens" priesthoods (1.25), the Pausanias "handmaid" link (1.26), Perlman's supposed "aristocratic girls only" (1.29), pillar-removal lease rule (2.29), the Anakeion (2.14), "360s" date (2.48), Lauffer as the headline figure (2.36), "five triremes" (2.11), "living independently" (2.50). Other blocks: numbers table 26 OK, 8 FIXED, 9 HEDGE, 2 CUT (45 rows); map 10 OK + 3 added; cutaway rows 9 OK, 5 FIXED, 1 HEDGE; popular errors 7 OK, 1 HEDGE, 1 CUT, 2 owned elsewhere; quotations 17 OK, 2 FIXED, 1 added; images 9 OK, 3 FIXED, 7 HEDGE, 3 CUT, 4 NOT checked, 5 added.
+
+### 1. Corrections (before → after → source)
+
+1. **Marchant's printed text (2.35, Q11).** "let them out to Sosias the Thracian" → the book prints **"Socias the Thracian"** (misprint), then "Sosias" (Marchant 1925, p. 209, page image). Quote around the misprint (wording in 2.35).
+2. **Pasion (2.11).** "gave 1,000 shields and five triremes" → "gave a thousand shields and five times served as trierarch, equipping and manning the ships at his own expense" (Dem. 45.85). Phormion verified (Dem. 36.4, 36.48).
+3. **Laurion workforce (2.36).** Lauffer's 35,000 as the one figure → **modern estimates for peak years range from about 11,000 (Conophagos) to 30,000** (Akrigg 2019, p. 96); Sargent 15,000–20,000.
+4. **Women and land (1.5).** "could not normally own land" → whether the law forbade it is debated; Foxhall: the view "that women could not legally own land is probably wrong" (CHS).
+5. **Brauron (1.30, error 10).** "only a selection of girls (Perlman)" → ancient commentators say a decree required **all** girls to serve; Perlman reasons on that basis; how many really served is debated. Mythbuster 10 cut.
+6. **Republic setting (2.52).** "Cephalus' house" → **the house of Polemarchus** in Piraeus, where Cephalus was (Plato, *Rep.* 328b, Jowett).
+7. **Theseion sale right (2.20).** "standard" → Plutarch, *On Superstition* 4 (tr. Babbitt 1928): a law let hopeless slaves "demand a sale"; he does not name Athens or the Theseion.
+8. **Partitioned shafts (2.27).** attested → notches attested, wooden partition a **reconstruction** (Morin 2012: "hypothesis").
+9. **Cisterns (2.32).** "possibly OCR errors" → page image shows Ardaillon printed these capacities; three of four contradict his dimensions (488.5 vs 579; 256 vs 239; 437 vs 421 m³). Dimensions only.
+10. **Thorikos "30 cm / 5 km" (2.23).** UNVERIFIED → both are in the fuller 2016 press release; the 3200 BCE date is explicitly a hypothesis.
+11. **Hunter quotation (1.23).** "earlier writers confused ideal with reality" → Hunter says it of **Tetlow (2005)**, noting decades of work "distinguishing separation from seclusion".
+12. **Cohen quotation (1.22).** Cohen's words → reviewer Lang's summary.
+13. **Lysimache (1.26).** source → Pliny *NH* 34.76 (Bostock & Riley): "priestess of Minerva sixty-four years"; Pausanias' "handmaid" unlinked.
+14. **Epikleros (1.6).** "the archon assigned her" → the archon ratified the family's arrangement (epidikasia); disputes went to court (Foxhall).
+15. **Kephisodoros list (2.2).** "a man from Melite" → "**Maltese man or woman**"; Lydian woman "≥85 dr 1 ob" (AIO). Sum re-checked: 2,512 dr 1 ob minimum.
+16. **Translator (1.19).** E. McArthur → **Mills McArthur** (AIO).
+17. **Medea page (1.34).** p. 40 → **pp. 39–40**.
+18. **Ardaillon pages.** Pillars "~pp. 52–54" → **pp. 53–54**; lamps pp. 22–23; shift inference c. p. 93 (Ardaillon's inference from lamp oil and Pliny on Spain).
+19. **Daremberg–Saglio drawings (images 17–18).** "Ardaillon 1897" → Commons gives **Daremberg–Saglio** as the source.
+20. **Onos 06.1021.52 (1.13).** "used when preparing wool" plus implied scene → Met title "leg guard used in carding wool"; its painting is a chariot scene.
+
+### 2. Cuts
+
+- "Over 40 priesthoods" and "dozens" (no source).
+- "The leases forbade removing the supporting pillars" (no source opened).
+- Mythbuster "every girl had to be a bear" (not a popular error; a scholarly debate in which the ancient sources say all).
+- Erechtheion worker count chart for Ch. 30 (Ch. 27 owns; Kuznetsov/Epstein vs Randall disagree).
+- Met 1972.118.148 (no record found), Thorikos theatre photo 640×480, NM 12883 (Ch. 18).
+- Gloss "a family's grain for a few days" (1.2); "a tenth of her earnings" as fact (1.16).
+- The Anakeion as the slave-hiring place (2.14).
+
+### 3. Residual risks the writers must hedge
+
+- Marriage ages: "usually mid-teens"; Xenophon's "not yet fifteen" is one literary household.
+- Seclusion: the ideal was real for rich families; separation not seclusion is the modern consensus, but say "historians now think", not "the myth is false" flatly.
+- Slave numbers: ranges with names; never one number. Laurion workforce: "about 11,000 to 30,000 at the busiest times (modern estimates)".
+- The 20,000 deserters: Thucydides' figure; a "big number" (Akrigg); not said to be miners.
+- Torture: never shown carried out in our speeches; scholars differ on what that means.
+- Thorikos 3200 BCE: "the excavators suggest".
+- Lamp-shift: Ardaillon's estimate.
+- Children in the mines: Ardaillon's analogy only; omit.
+- Hegeso maid, Phrygia, Phanostrate, Smikythe: status "probably"/"perhaps"/unknown as noted.
+- Pasion's origin ("probably Phoenician") and citizenship date: not re-verified.
+- Old Oligarch date "probably 420s".
+- Copyright: Marchant (d. 1960) 1923 and 1925 Loebs are PD in the US, not yet in life+70 countries: add to the PLAN.md credits list. Freese (d. 1930), Rogers (d. 1919), Perrin, Babbitt (d. 1935), Dakyns, Jowett, Kenyon, Crawley, Coleridge, Godley, Bostock & Riley: PD. AIO translations: CC BY-SA, credit each time. DeWitt (Dem.) and Lamb (Lysias) 1930s: paraphrase only.
+
+### 4. Verified coordinates (Pleiades JSON reprPoint, re-opened 12 Dec 2026)
+
+| Place | Pleiades ID | Lat, long | Note |
+|---|---|---|---|
+| Athens | 579885 | 37.97, 23.72 | |
+| Piraeus (Peiraieus) | 580062 | 37.94, 23.64 | Cephalus' family; Kephisodoros |
+| Laurion (region label) | 580010 | 37.72, 23.99 | label as region |
+| Mine of Laureion | 963101176 | 37.70, 24.01 | mine symbol |
+| Thorikos | 580119 | 37.74, 24.05 | theatre 375191030, mine 503211161, quarter 772835485 same point |
+| Anaphlystos | 579866 | 37.74, 23.95 | |
+| Brauron | 579879 | 37.93, 23.99 | sanctuary of Artemis |
+| Decelea (Dekeleia) | 579907 | 38.13, 23.79 | Ch. 33 owns |
+| Acharnai (Menidi) | 579842 | 38.08, 23.73 | Pleiades "Acharnai (N)" |
+
+### 5. Safe for the cutaway: Laurion mine and washery
+
+Depths must be shortened and the caption must say so. Nothing in the drawing may be labelled with a workforce number.
+
+| Element | Status | Dimensions / details | Source |
+|---|---|---|---|
+| Vertical shaft, square or rectangular, perfectly vertical | attested (Laurion, many) | usually 1.90 × 1.30 m, largest 2 × 1.90 m; label "up to about 100 m and more" (deepest 119 m) | Ardaillon pp. 27, 31; Morin 2012 (Spitharopoussi 25–105 m) |
+| Wooden ladders fixed in notches cut in the shaft wall; rock-cut steps at the mouth | attested (notches); ladders' form reconstructed | — | Ardaillon p. 28 |
+| Shaft split by a wooden partition (climbing side and hoisting side) | **reconstructed** from wall notches | 0.4 × 1.3 m and 1.3 × 1.3 m | Morin 2012 |
+| Hoist (windlass) at shaft head | **reconstructed** | simple wooden windlass, labelled "reconstruction" | none attests the form |
+| Galleries following the ore | attested | height 0.6–1.0 m (never over 1 m), width 0.6–0.9 m | Ardaillon p. 24 |
+| Large worked-out chamber with ore pillars left as supports | attested | pillars often 8–10 m high, squat, sometimes like two cones | Ardaillon pp. 53–54 |
+| Miner kneeling or lying at the face with iron point (pointerolle), hammer, pick | attested (tools found, tool marks) | — | Ardaillon pp. 20–24 |
+| Clay lamp held or set in a wall niche | attested | small, deeper than household lamps; about 10 hours of oil | Ardaillon pp. 22–23 |
+| Carrier with a sack or basket of ore on his back | attested (role, comic nickname) | — | Ardaillon pp. 23, 91 |
+| Second shaft / linked galleries moving air | **reconstructed** (Morin's interpretation) | — | Morin 2012 |
+| Surface: crushing in stone mortars and hand mills | attested (workshops) | — | Ardaillon pp. 62–63, 92 |
+| Washery: raised reservoir → sloping washing floor → channel round the floor through three settling basins → water lifted back | attested (many at Laurion; restored examples at Thorikos) | from about 4 m to over 15 m a side; walls of small slabs in mortar; waterproof plaster 2–10 cm | Ardaillon pp. 64–65 |
+| Rainwater cistern, plastered, with a small settling basin and a plank roof | attested | e.g. Mégala Pevka 10.90 × 8.30 m, 5.40 m deep; round cistern at Syntérini Ø 6.95 m, 6.75 m deep with 18 rock-cut steps; settling basin 2–5 m³. **No capacities** | Ardaillon pp. 66–67 (page image) |
+| Smelting furnace | attested near the washeries (type) | set apart, labelled "nearby", form simplified | PECS (not re-opened) |
+| Layout of shaft, washery and cistern in one view | **reconstructed** | — | illustrator, after Ardaillon / Daremberg–Saglio plan fig. 5009 |
+
+**Must NOT be drawn:** chains or shackles; whips in use; children or women underground; the "30 cm" Thorikos figure as a classical gallery height; timber props, rails, pit-ponies; a "20,000" or any workforce label; capacities on cisterns.
+
+### 6. Already-printed overlaps (spreads/)
+
+Every pointer to Chapter 30 (`data-chapter="30"`), exact printed wording:
+1. `p4-c23-s1-wooden-wall.html`: "…Herodotus wrote that the war with Aegina “saved Hellas, by compelling the Athenians to become seamen” (tr. Godley). Who dug the silver is told in <span class="xref" data-chapter="30">Chapter 30</span>" — **S2 must deliver** the Laurion workers.
+2. `p2-c08-s4-women-and-ithaca.html`: "After the suitors die, Eurycleia names 12 enslaved women as disloyal, and Telemachus hangs them 22.421–473. … Real lives show through: wool, weaving, laundry, and a son telling his mother that “speech shall be for men” 1.358–359. Chapter 30" — S1 should contain one line on wool work/laundry (Smikythe, the Met loom vase) to answer it.
+3. `p2-c08-s3-epic-and-homer.html`: label "Ithaca … Women, slaves: Chapter 30".
+4. `p0-c01-s2-nine-sagas.html` (Saga 4, Circe): "Chapters 8 and 30"; (Saga 9, Ithaca): "Chapters 3 and 30". The Circe pointer has no obvious target in Ch. 30: either Ch. 30 includes one line on women in Homer vs. real Athens, or the pointer should be reviewed at final pass.
+
+Other overlaps: galley-slave Mythbuster and "slaves deserting the fleet in 414" (p4-c23-s1) — do not repeat; owls of Laurion silver c. 520 (p3-c14-s2); Laurion lead at Artemis Orthia (p3-c16-s3); "No vote, no office, like women everywhere in Greece" and Xenophon's "elsewhere in Greece… girls worked wool" (p3-c16-s3); helots "not bought and sold one by one like slaves at Athens" (p3-c16-s1); slaves "estimates from 20,000 to over 100,000. An ancient figure of 400,000 slaves is rejected" and "metics and slaves had none either" (p3-c13-s2); Hansen's "as foreign to the ancient Greeks as abolishing slavery" (p3-c13-s1); "Lysimache served Athena Polias for 64 years. Athena Nike's priestess, chosen by lot…" (p2-c12-s1); Dodona tablet "Will Kittos get the freedom from Dionysios that Dionysios promised him?" (p2-c12-s2, "Enslaved man · c. 350 BCE") — a possible back-reference for S2's freedom box; Medea in p2-c10-s2 (431 BCE); Gortyn code and Solon's end of debt-slavery (p3-c15-s2). No contradictions with the dossier found.
+
+Other dossiers: Ch. 25 owns Thuc. 2.45 (same Crawley wording) and the 451/0 law; Ch. 27 owns the Erechtheion accounts and the "Slaves built the Parthenon" Mythbuster; **Ch. 29 duplicates** *Oec.* 7.5–6 (Dakyns' wording), the Attic Stelai prices, the Erechtheion wage and Met 06.1021.77 — the coordinator must assign each once (suggest: slave prices and the bride's age to Ch. 30; the house, the bolted door and the fountain to Ch. 29); Ch. 32 owns Phanostrate.
+
+**Mythbusters (one per spread, distinct from all printed and neighbouring ones):** S1 "Athenian women were locked indoors" (real popular error; correction: the ideal existed for the rich, but poor citizen women sold goods and worked as nurses and in vineyards, women dedicated offerings, held priesthoods and ran festivals). S2 "Athenian slavery was mild" (real popular error, built on the Old Oligarch; correction: Nicias' contractor had to replace men who died or ran away; killing a slave was tried as a lesser homicide; slaves' evidence was valid only under torture; even a trusted public coin-tester could be given fifty lashes).
+
+### 7. Safe-to-print summary (final wording; BCE; American spelling)
+
+**Spread 1 — Women in classical Athens**
+
+1. Almost everything written about Athenian women was written by men; women's own voices survive mainly in short inscriptions on offerings and gravestones.
+2. Every Athenian woman had a male guardian (*kyrios*): her father, then her husband, or her nearest male relative. He acted for her in law and arranged her marriage.
+3. By law a woman could not make a deal worth more than one *medimnos* (a sack-sized measure) of barley (Isaeus 10.10, paraphrase).
+4. A wife brought a dowry, usually money and goods. If a childless marriage ended, it went back with her to her family, which made divorce costly for a husband.
+5. Women seldom held land in their own name; property usually passed through them to their sons. Whether the law actually forbade women to own land is debated.
+6. If a man died with daughters but no sons, a daughter became an *epikleros*. Her family married her to a close male relative, usually on her father's side, with the approval of the archon, so that the estate would pass to her son.
+7. Girls usually married in their mid-teens, often to men about twice their age. Even Aristotle thought it better for women to marry at "about eighteen years of age, and men at seven and thirty" (tr. B. Jowett, 1885).
+8. In Xenophon's *Oeconomicus*, written in the 300s BCE, the landowner Ischomachus says of his bride: "She was not yet fifteen years old when she came to me, and up to that time she had lived in leading-strings, seeing, hearing and saying as little as possible" (tr. E. C. Marchant, 1923).
+9. Ischomachus teaches that "to the woman it is more honourable to stay indoors than to abide in the fields" (tr. Marchant, 1923). This was the ideal of a rich household.
+10. In his model, the wife runs the house like a queen bee: she directs the servants, stores the harvest and must "take care that the sum laid by for a year be not spent in a month" (tr. Marchant, 1923). The household she ran included enslaved workers.
+11. Spinning and weaving were the central work of women at home. A vase of about 550–530 BCE in New York shows women weaving at an upright loom and folding cloth.
+12. Poorer citizen women could not stay indoors. In a speech of the 340s BCE, a man admits his mother worked as a wet nurse and the family sold ribbons, and says that in the hard years at the end of the war many citizen women worked as nurses, weavers and vineyard laborers (Demosthenes 57, paraphrase).
+13. About 490–480 BCE a washerwoman set up an offering on the Acropolis: "Smikythe the washerwoman (pluntria) dedicated this as a tithe" (Attic Inscriptions Online, tr. E. Stewart).
+14. About 500 BCE a bread-seller named Phrygia gave Athena a small bronze shield. Her name suggests she came from Asia Minor, perhaps as a slave.
+15. Historians now distinguish separation from seclusion: well-off women kept apart from unrelated men, but women still worked, shopped, worshiped and visited in public.
+16. Religion was where women held public office. The priestess of Athena Polias held the city's most honored priesthood; Lysimache served for 64 years, according to Pliny.
+17. Girls from leading families carried sacred objects in processions. Being turned down as a basket-carrier was an insult: Thucydides tells how Hipparchus rejected Harmodius' sister "owing to her unworthiness" (tr. R. Crawley).
+18. At Brauron, girls served Artemis as "bears" in a festival held every four years. Ancient commentators say every girl had to serve before marriage; many historians doubt that all did. Their ages are disputed (between about five and fifteen).
+19. Married citizen women held the Thesmophoria, a three-day autumn festival for Demeter that men could not attend.
+20. Some women could read: vase painters show women holding and reading scrolls.
+21. Childbirth was dangerous. Euripides gives Medea the words: "I would gladly take my stand in battle array three times o'er, than once give birth" (tr. E. P. Coleridge, 1891). [Use only if Ch. 28 does not take Medea.]
+22. On the gravestone of Hegeso (about 410–400 BCE), the dead woman sits and takes jewelry from a box held by a servant girl, probably enslaved.
+23. On another Athenian gravestone of the late 400s BCE, the grandmother Ampharete holds her grandchild; the verse says she holds her daughter's dead child as she held it in life (paraphrase).
+
+**Spread 2 — Enslaved people, metics and the Laurion mines**
+
+24. Most enslaved people in Athens were foreigners, bought and sold as property. When the city auctioned the goods of men condemned for sacrilege in 414 BCE, the lists included 44 people: Thracians, Carians, Syrians, Scythians, Illyrians and others, and a few Greeks.
+25. One metic in Piraeus, Kephisodoros, owned at least 16 enslaved people; they sold for between 72 drachmas (a small Carian child) and 301 drachmas (a Syrian man). Elsewhere a Carian goldsmith fetched 360.
+26. A skilled builder earned about a drachma a day, so an enslaved adult cost roughly four to ten months' pay.
+27. Herodotus says some Thracians sold their own children "to be carried out of the country" (tr. A. D. Godley). Others became slaves through war, piracy or birth.
+28. No one knows how many enslaved people lived in Attica; modern estimates run from about 20,000 to over 100,000 (see Chapter 13).
+29. Not every family owned slaves: a poor disabled man in a speech of Lysias says he cannot yet afford one.
+30. Lives varied hugely. The city owned public slaves who kept records and tested coins; its police were Scythian archers bought by the city.
+31. In 375 BCE a law said that if the public coin-tester failed to do his job, officials were to "flog him with fifty lashes of the whip" (Attic Inscriptions Online, tr. S. D. Lambert and P. J. Rhodes).
+32. On the Erechtheion in 408/7 BCE, citizens, metics and enslaved craftsmen worked side by side for the same rates, but a slave's pay went to his owner (see Chapter 27).
+33. The law protected slaves as property more than as people. Killing a slave was tried in the same lesser court as accidental killing: "killing a slave or a resident alien or a foreigner, are heard by the court of Palladium" (Aristotle, *Constitution of the Athenians*, tr. F. G. Kenyon, 1895).
+34. A slave's evidence counted in court only if it was taken under torture. In the speeches that survive, torture is offered or demanded as a challenge, but never shown being carried out.
+35. A hostile pamphlet of the late 400s, by an unknown writer often called the "Old Oligarch", complained that at Athens "a blow is illegal, and a slave will not step aside to let you pass him in the street" (tr. H. G. Dakyns, 1892). His reason: you could not tell slaves from poor citizens by their clothes.
+36. A runaway could take refuge at the shrine of Theseus, "a sanctuary and place of refuge for runaway slaves and all men of low estate" (Plutarch, tr. B. Perrin, 1914). Plutarch also mentions a law letting slaves who had lost hope "demand a sale" to a new master.
+37. In 404 BCE the Thirty seized the shield workshop of Lysias and his brother Polemarchus, with 700 shields and 120 slaves, and put Polemarchus to death (Lysias 12, paraphrase).
+38. Laurion, in the hilly south-east tip of Attica, held lead ore rich in silver. Chapter 23 told how its silver paid for the fleet; the people who dug it were overwhelmingly enslaved.
+39. The state owned the mineral rights and leased mines to contractors; it even let foreigners in "on the same terms as are granted to citizens" (Xenophon, tr. E. C. Marchant, 1925).
+40. Rich Athenians rented out gangs of slaves. Nicias, the general, "once owned a thousand men in the mines" and rented them to Sosias the Thracian "on condition that Sosias paid him an obol a day per man net and filled all vacancies as they occurred" (Xenophon, *Ways and Means*, tr. Marchant, 1925). If a worker died or ran away, the contractor had to replace him.
+41. That deal earned Nicias about 166 drachmas a day; Hipponicus' 600 slaves brought in a mina (100 drachmas) a day.
+42. Modern estimates of the number of mine workers in the busiest years range from about 11,000 to 30,000 or more.
+43. Miners cut square, perfectly vertical shafts, usually about 1.9 by 1.3 meters; many reached about 100 meters, and the deepest known is 119 meters. They climbed on wooden ladders set into notches in the rock.
+44. One modern estimate is that sinking a 100-meter shaft by hand took about a year and a half to two years.
+45. The tunnels were never more than a meter high and often only 60 centimeters, so miners worked kneeling, crouching or lying down.
+46. Each miner had a small clay lamp that burned for about ten hours; one historian thinks shifts lasted as long as a lamp.
+47. Air was a constant danger: explorers in 2005 could breathe at 73 meters in one shaft, but the next day could not go below 35 meters without breathing equipment.
+48. Above ground, ore was crushed and washed on plastered washing floors, using rainwater collected in large cisterns, because Laurion has no rivers or springs.
+49. In 413 BCE, after the Spartans fortified Decelea, "more than twenty thousand slaves had deserted, a great part of them artisans" (Thucydides, tr. Crawley). He does not say they were miners, and the figure is a guess.
+50. Some enslaved people were freed. They became metics, not citizens; a few rose high: Pasion, once a slave in a bank, came to own it, gave the city a thousand shields and paid for five warships' service, and was made a citizen (300s BCE).
+51. Metics were free foreigners who settled in Athens. Each needed a citizen sponsor and paid a yearly tax of 12 drachmas (6 for a woman); those who did not pay could be sold as slaves. They served in the army and the fleet.
+52. Cephalus, a Syracusan, came to Athens at Pericles' invitation and lived there thirty years; Plato set his *Republic* in the Piraeus house of Cephalus' son Polemarchus.
+53. A few Greeks attacked slavery in principle. Aristotle reports that "Others affirm that the rule of a master over slaves is contrary to nature … and being an interference with nature is therefore unjust" (tr. Jowett, 1885). He himself argued that some people were slaves "by nature".
+54. Words of the orator Alcidamas, preserved by an ancient commentator: "God has left all men free; Nature has made none a slave" (tr. J. H. Freese, 1926). No one in Athens campaigned to abolish slavery.
+
+### 8. Do not print
+
+- "Over 40" (or any number of) women's priesthoods.
+- "20,000 miners escaped"; any single figure for Attica's slaves or the Laurion workforce stated as fact.
+- Children (or women) working underground; chains, shackles, branding or whipping scenes at Laurion.
+- "30 cm" as the height of classical galleries; cistern capacities.
+- The Erechtheion worker count (23/40/22) in Ch. 30.
+- "Every Athenian girl had to serve at Brauron" as fact, or "only aristocratic girls (Perlman)".
+- "Plato set the *Republic* in Cephalus' house" (it is Polemarchus' house).
+- "Pasion gave five triremes".
+- "Sosias the Thracian" inside quotation marks as Marchant's printed text without the split.
+- Thuc. 2.45 "least talked of" (Ch. 25); the Erechtheion pay details beyond one sentence (Ch. 27); Phanostrate beyond a clause (Ch. 32); the house plan and bolted door (Ch. 29).
+- Infant exposure as common practice; the Agora Bone Well as evidence of infanticide (it is 2nd century BCE and its excavators think the babies died naturally).
+- Rogers' note "Each Athenian girl… had to 'play the bear'".
+- The Old Oligarch as evidence that slavery was mild; "a lawyer's trick" as fact.
+- Calling Phrygia, Phanostrate or Smikythe enslaved as fact.
+- Modern labels for ancient people ("sex workers", "migrants", "trafficking"); use "enslaved", "metic (resident foreigner)", "forced to sell sex".
+
+### 9. Image list (verified items)
+
+| Suggested id | Item | Source / licence | Status | Caption facts / flags |
+|---|---|---|---|---|
+| c30s1-stele-met | Grave stele of a young woman and servant, Met 36.11.1 | Met Open Access, PD | (a), viewed | c. 400–390 BCE; Pentelic marble; H. 178 cm; Metropolitan Museum, New York. Best S1 stele. |
+| c30s1-hegeso | Stele of Hegeso, NAMA 3624 | Commons, Gary Todd, CC0 | (b), viewed | c. 410–400 BCE; marble; from the Kerameikos; National Archaeological Museum, Athens. GR permissions. |
+| c30s1-loom | Lekythos, Amasis Painter, Met 31.11.10 | Met, PD | (a), viewed | c. 550–530 BCE; terracotta; H. 17.1 cm; women weaving at an upright loom; "a century earlier". |
+| c30s1-spinning-pyxis | Pyxis with lid, Painter of Philadelphia 2449, Met 06.1117a, b | Met, PD | (a), viewed | c. 460 BCE; terracotta; women, spindles (Met tags); small (body H. about 8 cm). |
+| c30s1-onos | Onos, Met 06.1021.52 or 10.210.13 | Met, PD | (a) | "leg guard used in carding wool"; 06.1021.52 is painted with a chariot scene. |
+| c30s1-wedding | Lekythos with wedding procession, Met 56.11.1 | Met, PD | (a), viewed | c. 550–530 BCE; H. 17.5 cm. |
+| c30s1-lebes | Lebes gamikos, Naples Painter, Met 06.1021.298 | Met, PD | (a), viewed | c. 420 BCE; H. 43.5 cm. |
+| c30s1-nurse | Old nurse with a child, Met 10.210.38 | Met, PD | (a), viewed | last quarter 4th c. BCE; terracotta; H. 13.7 cm; "a century later"; nurse "often enslaved". |
+| c30s1-reading | Woman reading, hydria (manner of the Niobid Painter), BM | Commons, ArchaiOptix, CC BY-SA 4.0 | (b), viewed | c. 450 BCE; crop the modern label; BM details unconfirmed. |
+| c30s1-spinner-bm | Woman spinning, BM D13 | Commons, Marie-Lan Nguyen, PD | (b), viewed | neutral caption "a woman spinning wool, on an Athenian vase". |
+| c30s1-ampharete | Stele of Ampharete, Kerameikos Museum | Commons, Carthykee, CC BY 4.0 | (b), viewed | late 400s BCE; GR permissions. |
+| c30s2-washery | "Ancient Theatre of Thorikos and Level washery.jpg" | Commons, Dr Peter Tzeferis, CC BY-SA 4.0 | (b), viewed | restored washery beside the theatre of Thorikos; say "restored"; GR site. |
+| c30s2-washery-alt | "Thorikos 1.jpg" | Commons, Alun Salt, CC BY-SA 2.0 | (b), viewed | rectangular washery (restored), Thorikos. |
+| c30s2-gallery | "Lavrio - ancient mine gallery (48931280762).jpg" | Commons, Rab Lawrence, CC BY 2.0 | (b), viewed | gallery mouth near Thorikos; loose modern timber visible; caption neutrally. |
+| c30s2-plan-ds | "Laveries et citernes du laurion.jpeg" | Commons, PD (Daremberg–Saglio fig. 5009) | (b), viewed | 19th-century plan of washeries and cisterns. |
+| c30s2-archer | Boston MFA 01.8074 kylix, Scythian archer | Commons, Mark Landon, CC BY 4.0 | (b) | "a Scythian archer on an Athenian cup"; not a policeman. |
+
+Failed or not to use: Met 1972.118.148 (no record); Thorikos theatre 640×480; "Laurion Washing Site in Thorikos.jpg" and "Mineing Shaft in Throikos.jpg" (720×960); "Ancient Mine Gallery in Lavrio.jpg" (modern beams, watermark); Met 06.1021.77 (Ch. 29); NM 12883 (Ch. 18); Brauron statue, Brauron temple, Lysias bust, Ninnion plaque, Penteskouphia tablet: NOT checked. No open image of shackles or a Laurion miner scene exists that I could find.
