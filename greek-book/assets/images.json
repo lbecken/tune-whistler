@@ -7007,6 +7007,21 @@
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1907 (07.286.84)",
     "assessment": "highlight"
   },
+  "p6open-hoplite-stele": {
+    "file": "assets/img/p6open-hoplite-stele.jpg",
+    "title": "Grave stele with Hoplite Battle Scene, ca. 390 BCE",
+    "author": "Greek, Attic, Classical",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/253611",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DT259950.jpg",
+    "width": 1395,
+    "height": 1861,
+    "note": "",
+    "ref": "253611",
+    "credit": "The Metropolitan Museum of Art, Fletcher Fund, 1940 (40.11.23)"
+  },
   "parthenon-west": {
     "file": "assets/img/parthenon-west.jpg",
     "title": "The west front of the Parthenon, Acropolis of Athens",
