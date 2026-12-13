@@ -5,9 +5,9 @@
     .p7c37s4 .p7c37s4-hero { background: #14100D; }
     .p7c37s4 .p7c37s4-head h1 { font-size: 42pt; line-height: 42pt; white-space: nowrap; }
     .p7c37s4 .p7c37s4-sf { font-size: 13.4pt; line-height: 18pt; margin: 0; align-self: center; }
-    .p7c37s4 .p7c37s4-col h3 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.6mm; }
-    .p7c37s4 .p7c37s4-col p { font: 400 9pt/12.6pt var(--f-serif); margin: 0 0 2.2mm; text-indent: 0; }
-    .p7c37s4 .p7c37s4-col p + h3 { margin-top: 3.4mm; }
+    .p7c37s4 .p7c37s4-col > h3 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.6mm; }
+    .p7c37s4 .p7c37s4-col > p { font: 400 9pt/12.6pt var(--f-serif); margin: 0 0 2.2mm; text-indent: 0; }
+    .p7c37s4 .p7c37s4-col > p + h3 { margin-top: 3.4mm; }
     .p7c37s4 .p7c37s4-bust { margin: 0; display: grid; grid-template-columns: 24mm 1fr; gap: 3mm; align-items: center; border-top: .3mm solid var(--rule); padding-top: 3mm; }
     .p7c37s4 .p7c37s4-bust img { width: 24mm; height: 30mm; object-fit: cover; object-position: 50% 45%; mix-blend-mode: multiply; display: block; }
     .p7c37s4 .p7c37s4-cap { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink-soft); margin: 0; }
@@ -21,7 +21,7 @@
     .p7c37s4 .bigq > .question::before { flex-basis: 100%; }
     .p7c37s4 .bigq > .question h3 { font-size: 34pt; line-height: 30pt; }
     .p7c37s4 .bigq > .question p { margin: 0; font: italic 400 10pt/13pt var(--f-serif); color: var(--ink-soft); }
-    .p7c37s4 .bigq > .side { font-size: 9pt; line-height: 12.4pt; }
+    .p7c37s4 .bigq > .side { font-size: 9.4pt; line-height: 13pt; }
     .p7c37s4 .bigq > .side ul { gap: 1.5mm; }
     .p7c37s4 .p7c37s4-more { font: 400 9pt/12.4pt var(--f-sans); border-top: .3mm solid var(--rule); padding-top: 2mm; }
     .p7c37s4 .p7c37s4-more h4 { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink); margin: 0 0 1.4mm; }
@@ -53,7 +53,10 @@
     .p7c37s4 svg.p7c37s4-tl .p7c37s4-t-kn { font-size: 2.5px; font-style: italic; fill: #5A5048; }
     .p7c37s4 svg.p7c37s4-tl .p7c37s4-t-br { font-size: 2.6px; fill: #0F6B6B; }
     .p7c37s4 .p7c37s4-myth .claim { font-size: 13pt; line-height: 17pt; }
-    .p7c37s4 .p7c37s4-myth .truth { font-size: 10pt; line-height: 14pt; }
+    .p7c37s4 .p7c37s4-myth .truth { font-size: 10.6pt; line-height: 15pt; }
+    .p7c37s4 .xref { font: 700 7.4pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p7c37s4 .xref::before { content: "\2192\2009"; }
+    .p7c37s4 .p7c37s4-next .xref { font-size: 8.4pt; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -72,12 +75,12 @@
   <div class="p7c37s4-col" style="grid-column: c1 / c4e; grid-row: r7 / r12e; padding-top: 8mm; display: flex; flex-direction: column">
     <h3>Babylon, June 323</h3>
     <p>He died on 10 or 11 June 323. “He lived thirty-two years, and had reached the eighth month of his thirty-third year” (Arrian, tr. E. J. Chinnock, 1884).</p>
-    <p>Arrian and Plutarch follow the royal “Journals”: drinking, then a fever that grew day by day. He lost his voice, and his soldiers filed past his bed.</p>
+    <p>Arrian and Plutarch follow the royal “Journals”: drinking, then a fever that grew day by day. He lost his voice; his soldiers filed past his bed.</p>
     <h3>Poison?</h3>
     <p>Arrian reports rumors of poison only so as not to seem ignorant of them. Modern doctors have proposed several illnesses, and some a poison; none can be proved.</p>
     <figure class="p7c37s4-bust" style="margin-top: auto">
       <img data-img="c37s4-bust-egypt" alt="Small dark bronze bust of a young man wearing an Egyptian royal headcloth">
-      <figcaption class="p7c37s4-cap"><b>The legend.</b> Later centuries told his life as a legend, the <i>Alexander Romance</i>, in many languages. Bust from Egypt, 150 BCE–200 CE. Metropolitan Museum of Art.</figcaption>
+      <figcaption class="p7c37s4-cap"><b>The legend.</b> Later centuries told his life as a legend, the <i>Alexander Romance</i>, in many languages. Egypt, 150 BCE–200 CE. Metropolitan Museum of Art.</figcaption>
     </figure>
   </div>
 
@@ -98,7 +101,7 @@
 
   <aside class="box myth p7c37s4-myth" style="grid-column: c9 / c12e; grid-row: r7 / r12e; margin-top: 8mm">
       <p class="claim">He wept because there were no more worlds to conquer.</p>
-      <p class="truth">Plutarch tells the reverse. Told there were countless worlds, he wept: “Do not you think it a matter worthy of lamentation, that, when there is such a vast multitude of them, we have not yet conquered one?” (<i>On Tranquillity of Mind</i> 4, tr. M. Morgan, rev. W. W. Goodwin, 1874). A film line flipped it.</p>
+      <p class="truth">Plutarch tells the reverse: told there were countless worlds, he wept: “Do not you think it a matter worthy of lamentation, that, when there is such a vast multitude of them, we have not yet conquered one?” (<i>On Tranquillity of Mind</i> 4, tr. M. Morgan, rev. W. W. Goodwin, 1874). A film line flipped it.</p>
   </aside>
 
   <!-- ===================== RIGHT PAGE ===================== -->
@@ -124,7 +127,7 @@
       <h4>Ancient verdicts</h4>
       <p>Diodorus judged that he did greater deeds than any king before him (paraphrase). Arrian admired him, but also blamed him.</p>
     </div>
-    <div class="verdict">This book will not decide. Weigh both columns, check who says what, and make your case.</div>
+    <div class="verdict">Weigh both columns, check who says what, and decide.</div>
   </div>
 
   <figure class="p7c37s4-tlfig" style="grid-column: c13 / c24e; grid-row: r7 / r12e; align-self: start">
@@ -147,7 +150,7 @@
 <line x1="129.17" y1="68.7" x2="129.17" y2="71.3" stroke="#1E1A17" stroke-width=".3"/>
 <text class="p7c37s4-t-ax" x="129.17" y="74.60" text-anchor="middle">BCE | CE</text>
 <line x1="164.22" y1="68.7" x2="164.22" y2="71.3" stroke="#1E1A17" stroke-width=".3"/>
-<text class="p7c37s4-t-ax" x="164.22" y="74.60" text-anchor="middle">100 CE</text>
+<text class="p7c37s4-t-ax" x="164.22" y="74.60" text-anchor="middle"></text>
 <rect x="4.40" y="68.4" width="11.57" height="3.2" fill="#5B3A7A"/>
 <rect x="0" y="16" width="79.00" height="31.5" fill="#EFE6D3"/>
 <text class="p7c37s4-t-zt" x="2.20" y="20.60" text-anchor="start">His life, 356–323 BCE</text>
@@ -161,7 +164,7 @@
 <line x1="46.42" y1="35.7" x2="46.42" y2="38.0" stroke="#1E1A17" stroke-width=".3"/>
 <text class="p7c37s4-t-zl" x="46.42" y="41.00" text-anchor="middle"><tspan class="p7c37s4-t-yr">336</tspan></text>
 <text class="p7c37s4-t-zl" x="46.42" y="44.20" text-anchor="middle">king, aged 20</text>
-<line x1="57.03" y1="32.3" x2="57.03" y2="29.6" stroke="#1E1A17" stroke-width=".3"/>
+<line x1="57.03" y1="32.3" x2="57.03" y2="29.60" stroke="#1E1A17" stroke-width=".3"/>
 <text class="p7c37s4-t-zl" x="55.83" y="28.60" text-anchor="end"><tspan class="p7c37s4-t-yr">331</tspan> Gaugamela</text>
 <line x1="74.00" y1="35.7" x2="74.00" y2="38.0" stroke="#1E1A17" stroke-width=".3"/>
 <text class="p7c37s4-t-zl" x="74.00" y="41.00" text-anchor="end"><tspan class="p7c37s4-t-yr">323</tspan></text>
@@ -170,7 +173,7 @@
 <g transform="translate(58.63 27.70) rotate(0)"><rect x="-1.30" y="-1.60" width="2.60" height="3.20" rx="0.42" fill="#C9A574" stroke="#8C6A3C" stroke-width=".3"/><path d="M-0.94 -1.26l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M0.06 -1.26l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.94 -0.35l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M0.72 -0.35l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.94 0.56l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M0.50 0.56l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/></g>
 <line x1="74.00" y1="32.3" x2="74.00" y2="28.0" stroke="#8C6A3C" stroke-width=".35"/>
 <circle cx="74.00" cy="32.3" r=".75" fill="#8C6A3C"/>
-<path d="M74.00 28.00L74.00 20.0L83.50 20.0" stroke="#8C6A3C" stroke-width=".35" fill="none"/>
+<path d="M74.00 28.00L74.00 26.0L85.60 26.0" stroke="#8C6A3C" stroke-width=".35" fill="none"/>
 <g transform="translate(91.00 31.00) rotate(-4)"><rect x="-5.75" y="-7.75" width="11.50" height="15.50" rx="1.84" fill="#C9A574" stroke="#8C6A3C" stroke-width=".3"/><path d="M-4.14 -7.17l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-3.14 -7.17l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.48 -7.17l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.04 -7.17l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 -7.17l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.18 -7.17l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.84 -7.17l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 -5.93l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.48 -5.93l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.04 -5.93l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M0.18 -5.93l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 -5.93l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.84 -5.93l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 -4.69l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.70 -4.69l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.48 -4.69l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.48 -4.69l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 -4.69l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.62 -4.69l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.84 -4.69l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 -3.45l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.92 -3.45l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.92 -3.45l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.26 -3.45l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 -3.45l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.40 -3.45l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.40 -3.45l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 -2.21l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-3.14 -2.21l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.48 -2.21l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.04 -2.21l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 -2.21l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.18 -2.21l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.84 -2.21l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 -0.97l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.48 -0.97l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.04 -0.97l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M0.18 -0.97l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 -0.97l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.84 -0.97l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 0.27l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.70 0.27l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.48 0.27l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.48 0.27l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 0.27l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.62 0.27l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.84 0.27l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 1.51l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.92 1.51l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.92 1.51l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.26 1.51l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 1.51l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.40 1.51l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.40 1.51l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 2.75l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-3.14 2.75l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.48 2.75l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.04 2.75l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 2.75l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.18 2.75l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.84 2.75l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 3.99l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.48 3.99l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.04 3.99l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M0.18 3.99l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 3.99l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.84 3.99l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 5.23l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.70 5.23l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.48 5.23l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.48 5.23l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 5.23l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.62 5.23l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.84 5.23l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-4.14 6.47l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-2.92 6.47l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-1.92 6.47l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M-0.26 6.47l0.49 .35l-0.49 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M1.18 6.47l0.39 .35l-0.39 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M2.40 6.47l0.28 .35l-0.28 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/><path d="M3.40 6.47l0.60 .35l-0.60 .35" fill="none" stroke="#8C6A3C" stroke-width=".22"/></g>
 <text class="p7c37s4-t-cl" x="99.00" y="20.40" text-anchor="start">WRITTEN THAT MONTH</text>
 <text class="p7c37s4-t-cb" x="99.00" y="24.60" text-anchor="start">Babylonian</text>
@@ -230,6 +233,6 @@
 <!-- TL:END -->
   </figure>
 
-  <p class="p7c37s4-next" style="grid-column: c19 / c24e; grid-row: r12 / r12e">Next: his generals fight over his empire <span class="xref" data-chapter="38">Chapter 38</span></p>
+  <p class="p7c37s4-next" style="grid-column: c19 / c24e; grid-row: r12 / r12e">Next: the Successor Kingdoms <span class="xref" data-chapter="38">Chapter 38</span></p>
 
 </section>
