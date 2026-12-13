@@ -61,6 +61,11 @@
     .p5c32s2 .p5c32s2-tlg .firm { fill: #1D5C85; }
     .p5c32s2 .p5c32s2-tlg .approx { fill: #F5EFE2; stroke: #1D5C85; stroke-width: .35; }
     .p5c32s2 .p5c32s2-intro .runin { font: 700 8pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-right: 1.2mm; }
+    .p5c32s2 .p5c32s2-void { margin: 0; flex: 1 1 auto; min-height: 0; display: flex; align-items: center; }
+    .p5c32s2 .p5c32s2-void svg { display: block; width: 100%; height: auto; max-height: 100%; }
+    .p5c32s2 .p5c32s2-vg text { fill: #5A5048; font-size: 2.55px; font-style: italic; }
+    .p5c32s2 .p5c32s2-vg .at > * { fill: #1D5C85; opacity: .85; }
+    .p5c32s2 .p5c32s2-vg .mv path { stroke: #1D5C85; stroke-width: .3; fill: none; stroke-dasharray: .7 .5; opacity: .7; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -90,13 +95,13 @@
 <!-- sun: a red-hot stone, lumpy outline -->
 <circle cx="29" cy="50" r="27" fill="url(#p5c32s2-glow)"/>
 <path d="M29 31.2 C36.4 30.6 43.6 34.2 46.4 40.4 C48.8 45.6 48.4 52.6 45.6 57.8 C42.4 63.8 36 68.6 29.2 68.8 C22.2 69 15.6 65.4 12.8 59.4 C10.4 54.4 10.6 47.6 13 42.4 C15.8 36.4 22 31.8 29 31.2 Z" fill="url(#p5c32s2-sun)"/>
-<g fill="#9E3F17" opacity=".42">
- <path d="M20.4 40.6 c2.2-1 4.6-.4 5.1 1.1 c.5 1.6-1.4 3.2-3.8 3.2 c-1.9 0-3-3.2-1.3-4.3z"/>
- <path d="M34.6 53.4 c2.4-.5 4.6 .8 4.3 2.4 c-.3 1.9-3 2.7-4.8 1.9 c-1.4-.6-1.1-3.9 .5-4.3z"/>
- <path d="M18.2 55.6 c1.4-.8 3.2-.3 3.5 1.1 c.3 1.1-1.1 2.2-2.4 1.9 c-1.4-.3-1.9-2.2-1.1-3z"/>
- <path d="M36.4 39.8 c1.2-.4 2.4 .3 2.3 1.2 c-.1 .9-1.5 1.3-2.4 .9 c-.8-.4-.7-1.9 .1-2.1z"/>
- <path d="M27.6 62 c1.6-.4 3 .4 2.8 1.4 c-.2 1-1.9 1.4-3 .9 c-.9-.4-.7-2 .2-2.3z"/>
+<g fill="#A2451A" opacity=".22">
+ <path d="M18.6 41.2 c2.6-1.4 6-1 7.2 .6 c1 1.4-.4 3-2.6 3.4 c-1.8.3-3.6 1.4-5 .8 c-1.6-.7-1.4-3.8 .4-4.8z"/>
+ <path d="M33.2 52.2 c2.2-1.2 5.6-.6 6.6 1.2 c.9 1.7-.8 3.6-3 3.8 c-2 .2-4.4-.4-4.8-2 c-.3-1.1.2-2.4 1.2-3z"/>
+ <path d="M17 56.4 c1.4-.6 3.2 0 3.4 1.2 c.2 1-1 1.8-2.2 1.7 c-1.3-.1-2.4-2.3-1.2-2.9z"/>
+ <path d="M26.2 61.6 c1.6-.6 3.6-.2 3.8 .9 c.2 1-1.6 1.7-3 1.5 c-1.3-.2-1.9-2-.8-2.4z"/>
 </g>
+<path d="M14.8 47.6 C20 46.2 24 48.8 29.6 47.2 C34 46 38.4 44.6 44.6 46.4" stroke="#FFE2A0" stroke-width=".4" fill="none" opacity=".35"/>
 
 <!-- rays grazing the Earth's rim, and its shadow -->
 <path class="ray" d="M44.2 41.2 H123 M45.4 58.8 H123"/>
@@ -109,7 +114,8 @@
 
 <!-- moon: earth, with plains and ravines, darkened in the shadow -->
 <circle cx="112" cy="50" r="4.4" fill="#77726A"/>
-<path d="M109 48.4 q1.4 .7 2.6 -.2 M110.6 52.4 q1.3 .5 2.6 -.5 M113.2 47.6 q.8 .8 1.6 .5 M108.8 51 q.5 .4 1 .1" stroke="#3F3B35" stroke-width=".35" fill="none"/>
+<path d="M109.4 47.2 c1.2-.7 2.8-.4 3.1 .5 c.3 .9-.9 1.6-2.2 1.6 c-1 0-1.6-1.4-.9-2.1z M111.6 51.2 c1.1-.4 2.4 .1 2.4 .9 c0 .8-1.3 1.3-2.2 1 c-.8-.3-.9-1.6-.2-1.9z" fill="#55514B"/>
+<path d="M108.4 50.2 L109.6 50.8 L109.2 51.8 L110.6 52.8 L110.2 53.8" stroke="#3F3B35" stroke-width=".3" fill="none"/>
 <circle cx="112" cy="50" r="4.4" fill="#05080C" opacity=".42"/>
 
 <!-- labels -->
@@ -179,6 +185,17 @@
       <blockquote>By use there is sweet, by use there is bitter; by use there is warm and by use there is cold; by use there is colour. But in sooth there are atoms and the void.</blockquote>
       <p class="source">Democritus, fragment 125 · tr. J. Burnet, 1914</p>
     </aside>
+    <figure class="p5c32s2-void">
+      <svg class="p5c32s2-g p5c32s2-vg" viewBox="0 0 94 20" preserveAspectRatio="xMidYMid meet" role="img" aria-label="A modern sketch: atoms of many different shapes scattered through empty space, with arrows showing that they move.">
+        <g class="at">
+          <circle cx="8" cy="9" r="2.1"/><path d="M16 5.2 l3.6 .6 l.8 3.4 l-3 1.8 l-2.8-2.2 z"/><rect x="25" y="11" width="3.4" height="3.4" transform="rotate(18 26.7 12.7)"/>
+          <path d="M34 4.6 l4.6 1.2 l-1.6 3.8 z"/><ellipse cx="44" cy="12.6" rx="3" ry="1.5" transform="rotate(-25 44 12.6)"/><path d="M51.6 6 l2.4-1.6 l2.6 1.4 l-.2 3 l-2.6 1.4 l-2.4-1.6 z"/>
+          <circle cx="62" cy="13" r="1.4"/><path d="M68 7.4 q2.4-3 4.8 0 q-2.4 1.6-4.8 0 z"/><rect x="77" y="10.6" width="4.8" height="2.2" rx=".4" transform="rotate(-12 79.4 11.7)"/><path d="M86 5 l3 2 l-1 3.4 l-3.2-.4 z"/>
+        </g>
+        <g class="mv"><path d="M10.6 9.4 l3 .8"/><path d="M28.8 14.6 l2.8 1.4"/><path d="M47.4 11.6 l2.8-1"/><path d="M64 14.4 l2.6 1.6"/><path d="M83 12.6 l2.6-.6"/></g>
+        <text x="47" y="19.2" text-anchor="middle">atoms of countless shapes, moving through the void (modern sketch)</text>
+      </svg>
+    </figure>
     <aside class="box myth">
       <p class="claim">Democritus discovered the atom.</p>
       <p class="truth">Leucippus came first, and nobody discovered anything: their uncuttable atoms of countless shapes were an argument. Nothing was observed until modern chemistry, which borrowed the name.</p>
@@ -238,17 +255,17 @@
 <text class="dt" x="122.5" y="12.6" text-anchor="end">428/7</text><text x="122.5" y="15.8" text-anchor="end">Anaxagoras dies</text>
 <circle class="firm" cx="123.4" cy="8.4" r="1"/>
 <line class="tk" x1="133.7" y1="8.4" x2="133.7" y2="0.6"/>
-<text class="dt" x="134.6" y="2.9">423</text><text x="134.6" y="6.1">Clouds</text>
+<text class="dt" x="134.6" y="2.9">423</text><text x="134.6" y="6.1" font-style="italic">Clouds</text>
 <circle class="firm" cx="133.7" cy="8.4" r="1"/>
 <line class="tk" x1="140.5" y1="8.4" x2="140.5" y2="16.4"/>
 <text class="dt" x="141.4" y="12.6">c. 420</text><text x="141.4" y="15.8">Protagoras dies</text>
 <circle class="approx" cx="140.5" cy="8.4" r="1"/>
 <line class="tk" x1="154.2" y1="8.4" x2="154.2" y2="0.6"/>
-<text class="dt" x="155.1" y="2.9">414</text><text x="155.1" y="6.1">Birds</text>
+<text class="dt" x="155.1" y="2.9">414</text><text x="155.1" y="6.1" font-style="italic">Birds</text>
 <circle class="firm" cx="154.2" cy="8.4" r="1"/>
 <circle class="firm" cx="168" cy="2" r=".9"/><text x="169.6" y="2.9">exact year</text>
 <circle class="approx" cx="168" cy="5.2" r=".9"/><text x="169.6" y="6.1">approximate</text>
-<text class="end" x="188" y="15.8" text-anchor="end">480–400 BCE</text>
+<text class="end" x="188" y="15.8" text-anchor="end">400 BCE</text>
 <text class="end" x="2" y="15.8">480 BCE</text>
 </svg>
   </figure>
