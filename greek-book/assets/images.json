@@ -5097,6 +5097,101 @@
       2620
     ]
   },
+  "c25s1-erechtheid-list": {
+    "file": "assets/img/c25s1-erechtheid-list.jpg",
+    "title": "Casualty list of the tribe Erechtheis, 460/459 BCE (IG I3 1147), Louvre",
+    "author": "Marie-Lan Nguyen",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casualty_list_of_the_Erechtheid_tribe_Louvre_MR1060.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Casualty_list_of_the_Erechtheid_tribe_Louvre_MR1060.jpg/1920px-Casualty_list_of_the_Erechtheid_tribe_Louvre_MR1060.jpg",
+    "width": 1733,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Casualty list of the Erechtheid tribe Louvre MR1060.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5078,
+      7617
+    ]
+  },
+  "c25s1-tribute-stone": {
+    "file": "assets/img/c25s1-tribute-stone.jpg",
+    "title": "Fragments of the first Athenian tribute stele (IG I3 259-272), Epigraphic Museum, Athens",
+    "author": "Marsyas",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:EPMA-IGI(3)259-272-Tribute_list-2.JPG",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/EPMA-IGI%283%29259-272-Tribute_list-2.JPG",
+    "width": 1028,
+    "height": 2600,
+    "note": "",
+    "ref": "File:EPMA-IGI(3)259-272-Tribute list-2.JPG",
+    "credit": "Μαρσύας (29.05.2007)",
+    "sourceSize": [
+      1266,
+      3201
+    ]
+  },
+  "c25s2-aspasia-vatican": {
+    "file": "assets/img/c25s2-aspasia-vatican.jpg",
+    "title": "Herm labelled Aspasia, Roman copy, Vatican Museums",
+    "author": "Jastrow (photograph, 2006)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Aspasie_Pio-Clementino_Inv272.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Aspasie_Pio-Clementino_Inv272.jpg",
+    "width": 1710,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Aspasie Pio-Clementino Inv272.jpg",
+    "credit": "Jastrow (2006)",
+    "sourceSize": [
+      1760,
+      2676
+    ]
+  },
+  "c25s2-foltz": {
+    "file": "assets/img/c25s2-foltz.jpg",
+    "title": "Philipp Foltz, Pericles' Funeral Oration (photograph of the painting, Rijksmuseum)",
+    "author": "Philipp Foltz (painting); Rijksmuseum (photograph)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:PericlesFuneralOrationRijksmuseum.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/PericlesFuneralOrationRijksmuseum.jpg",
+    "width": 1718,
+    "height": 1387,
+    "note": "",
+    "ref": "File:PericlesFuneralOrationRijksmuseum.jpg",
+    "credit": "File:Fotoreproductie_van_een_schilderij,_voorstellende_Pericles_draagt_zijn_grafrede_voor_te_Athene_Das_Zeitalter_des_Pericles_(titel_op_object),_RP-F-2001-7-864-5.jpg",
+    "sourceSize": [
+      1718,
+      1387
+    ]
+  },
+  "c25s2-pericles-vatican": {
+    "file": "assets/img/c25s2-pericles-vatican.jpg",
+    "title": "Herm of Pericles inscribed with his name, Roman copy, Vatican Museums",
+    "author": "Jastrow (photograph, 2006)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pericles_Pio-Clementino_Inv269.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Pericles_Pio-Clementino_Inv269.jpg",
+    "width": 1275,
+    "height": 2560,
+    "note": "",
+    "ref": "File:Pericles Pio-Clementino Inv269.jpg",
+    "credit": "Jastrow (2006)",
+    "sourceSize": [
+      1275,
+      2560
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
@@ -5530,6 +5625,26 @@
     "sourceSize": [
       2631,
       3400
+    ]
+  },
+  "p5open-acropolis-dusk": {
+    "file": "assets/img/p5open-acropolis-dusk.jpg",
+    "title": "The Acropolis of Athens at dusk (photographer's title: from the Pnyx, 2 March 2020)",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Acropolis_of_Athens_from_the_Pnyx_on_March_2,_2020.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Acropolis_of_Athens_from_the_Pnyx_on_March_2%2C_2020.jpg/3840px-The_Acropolis_of_Athens_from_the_Pnyx_on_March_2%2C_2020.jpg",
+    "width": 3840,
+    "height": 2560,
+    "note": "",
+    "ref": "File:The Acropolis of Athens from the Pnyx on March 2, 2020.jpg",
+    "credit": "Own work",
+    "max": 4200,
+    "sourceSize": [
+      6000,
+      4000
     ]
   },
   "parthenon-west": {
