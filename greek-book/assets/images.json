@@ -7016,6 +7016,165 @@
       3168
     ]
   },
+  "c38s1-arsinoe-coin": {
+    "file": "assets/img/c38s1-arsinoe-coin.jpg",
+    "title": "Octodrachm: Head of Arsinoe II, r. (obverse), 205–145 BCE",
+    "author": "Greek, Ptolemaic, minted at Alexandreia (Egypt), reign of Ptolemy V Epiphanes or Ptolemy VI Philometor",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1965.552.a",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1965.552.a/1965.552.a_print.jpg",
+    "width": 2591,
+    "height": 2600,
+    "note": "",
+    "ref": "142027",
+    "credit": "Cleveland Museum of Art, The Norweb Collection (1965.552.a)",
+    "sourceSize": [
+      2974,
+      2984
+    ]
+  },
+  "c38s1-demetrius-coin": {
+    "file": "assets/img/c38s1-demetrius-coin.jpg",
+    "title": "Silver tetradrachm of Demetrios Poliorketes, ca. 289–288 BCE",
+    "author": "Hellenistic",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/255258",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP-19391-001.jpg",
+    "width": 1815,
+    "height": 1815,
+    "note": "",
+    "ref": "255258",
+    "credit": "The Metropolitan Museum of Art, Gift of C. Ruxton Love Jr., 1967 (67.265.30)",
+    "crop": [
+      0.2546,
+      0.1913,
+      0.4538,
+      0.6051
+    ]
+  },
+  "c38s1-lysimachus-coin": {
+    "file": "assets/img/c38s1-lysimachus-coin.jpg",
+    "title": "Tetradrachm (Coin) Portraying Alexander the Great, 297–281 BCE, issued by King Lysimachus of Thrace (AIC 1922.4924)",
+    "author": "Art Institute of Chicago",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.artic.edu/artworks/5764",
+    "origin": "url",
+    "originalUrl": "https://www.artic.edu/iiif/2/eed63520-b035-7587-0d5e-07af9216a627/full/3000,/0/default.jpg",
+    "width": 1140,
+    "height": 1140,
+    "note": "",
+    "ref": "https://www.artic.edu/iiif/2/eed63520-b035-7587-0d5e-07af9216a627/full/3000,/0/default.jpg",
+    "crop": [
+      0.081,
+      0.1443,
+      0.38,
+      0.703
+    ]
+  },
+  "c38s1-myrina-elephant": {
+    "file": "assets/img/c38s1-myrina-elephant.jpg",
+    "title": "Elephant crushing a Galatian warrior, clay figurine group from Myrina, 175–125 BCE, Louvre",
+    "author": "Shonagon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%89l%C3%A9phant_chargeant_un_guerrier_galate_-_Mus%C3%A9e_du_Louvre_AGER_Myrina_131_;_Myr_284.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/%C3%89l%C3%A9phant_chargeant_un_guerrier_galate_-_Mus%C3%A9e_du_Louvre_AGER_Myrina_131_%3B_Myr_284.jpg",
+    "width": 2521,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Éléphant chargeant un guerrier galate - Musée du Louvre AGER Myrina 131 ; Myr 284.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2955,
+      3047
+    ]
+  },
+  "c38s1-ptolemy-face": {
+    "file": "assets/img/c38s1-ptolemy-face.jpg",
+    "title": "Face attributed to Ptolemy II Philadelphos or a contemporary, 284–246 BCE",
+    "author": "Ptolemaic Period",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/548230",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/eg/original/DP-24213-001.jpg",
+    "width": 1948,
+    "height": 2600,
+    "note": "",
+    "ref": "548230",
+    "credit": "The Metropolitan Museum of Art, Gift of The Egyptian Research Account and British School of Archaeology in Egypt, 1912 (12.187.31)",
+    "assessment": "highlight"
+  },
+  "c38s1-ptolemy1-alexander-coin": {
+    "file": "assets/img/c38s1-ptolemy1-alexander-coin.jpg",
+    "title": "Tetradrachm: Head of Alexander III [The Great] (obverse); Athena (reverse), 306 BCE",
+    "author": "Egypt, Greco-Roman period (332 BCE–395 CE), reign of Ptolemy I (303–282 BCE), minted at Alexandria",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://clevelandart.org/art/1916.994",
+    "origin": "cma",
+    "originalUrl": "https://openaccess-cdn.clevelandart.org/1916.994/1916.994_print.jpg",
+    "width": 1700,
+    "height": 1712,
+    "note": "",
+    "ref": "97411",
+    "credit": "Cleveland Museum of Art, Gift of J. H. Wade (1916.994)",
+    "crop": [
+      0,
+      0,
+      0.5,
+      1
+    ],
+    "sourceSize": [
+      3400,
+      1712
+    ]
+  },
+  "c38s1-ptolemy2-arsinoe-coin": {
+    "file": "assets/img/c38s1-ptolemy2-arsinoe-coin.jpg",
+    "title": "Tetradrachm (Coin) Portraying King Ptolemy II Philadelphos and Queen Arsinoe II, after 270 BCE (AIC 1922.4256)",
+    "author": "Art Institute of Chicago",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.artic.edu/artworks/4434",
+    "origin": "url",
+    "originalUrl": "https://www.artic.edu/iiif/2/3ee76f9b-07b9-b84a-39cd-d5833cce8a7c/full/3000,/0/default.jpg",
+    "width": 1077,
+    "height": 1077,
+    "note": "",
+    "ref": "https://www.artic.edu/iiif/2/3ee76f9b-07b9-b84a-39cd-d5833cce8a7c/full/3000,/0/default.jpg",
+    "crop": [
+      0.0417,
+      0.1218,
+      0.359,
+      0.7128
+    ]
+  },
+  "c38s1-rosetta-stone": {
+    "file": "assets/img/c38s1-rosetta-stone.jpg",
+    "title": "The Rosetta Stone, British Museum EA 24, 196 BCE",
+    "author": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rosetta_Stone.JPG",
+    "width": 2222,
+    "height": 2600,
+    "note": "",
+    "ref": "File:Rosetta Stone.JPG",
+    "credit": "Own work",
+    "sourceSize": [
+      3665,
+      4288
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
