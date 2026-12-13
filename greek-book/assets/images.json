@@ -6911,6 +6911,25 @@
     "ref": "257882",
     "credit": "The Metropolitan Museum of Art, Gift of Renée E. and Robert A. Belfer, 2012 (2012.479.9)"
   },
+  "c36s1-pella-site": {
+    "file": "assets/img/c36s1-pella-site.jpg",
+    "title": "Ruins of Pella, Macedonia (photo 2018)",
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Archaeological_Site_of_Pella_by_Joy_of_Museums.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Archaeological_Site_of_Pella_by_Joy_of_Museums.jpg/3840px-Archaeological_Site_of_Pella_by_Joy_of_Museums.jpg",
+    "width": 2600,
+    "height": 1188,
+    "note": "",
+    "ref": "File:Archaeological Site of Pella by Joy of Museums.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5999,
+      2741
+    ]
+  },
   "c36s1-philip-gold": {
     "file": "assets/img/c36s1-philip-gold.jpg",
     "title": "Small gold coin, Pella, c. 345–336 BCE, reign of Philip II, Cleveland Museum of Art 1942.163",
@@ -6934,20 +6953,15 @@
     "file": "assets/img/c36s1-philip-head.jpg",
     "title": "Roman copy of a Greek portrait traditionally identified as Philip II, Ny Carlsberg Glyptotek, Copenhagen",
     "author": "Marie-Lan Nguyen",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Philip_II_of_Macedon_Ny_Carlsberg_Glyptotek_IN2263.jpg",
-    "origin": "commons",
-    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Philip_II_of_Macedon_Ny_Carlsberg_Glyptotek_IN2263.jpg/3840px-Philip_II_of_Macedon_Ny_Carlsberg_Glyptotek_IN2263.jpg",
+    "origin": "url",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Philip_II_of_Macedon_Ny_Carlsberg_Glyptotek_IN2263.jpg",
     "width": 1950,
     "height": 2600,
-    "note": "Commons page: photo licence self|Cc-by-4.0 (artwork PD-old); accession IN 2263 per Commons page",
-    "ref": "File:Philip II of Macedon Ny Carlsberg Glyptotek IN2263.jpg",
-    "credit": "Own work",
-    "sourceSize": [
-      4500,
-      6000
-    ]
+    "note": "Commons: photo licence self|Cc-by-4.0 (artwork PD-old); accession IN 2263 per Commons page",
+    "ref": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Philip_II_of_Macedon_Ny_Carlsberg_Glyptotek_IN2263.jpg"
   },
   "c36s1-philip-tetradrachm": {
     "file": "assets/img/c36s1-philip-tetradrachm.jpg",
