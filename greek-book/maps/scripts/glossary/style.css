@@ -1,0 +1,44 @@
+    /* scoped to this spread: back matter, reference spread 3 (p9-c03-s1): glossary */
+    .p9c03s1 .chapter-head h1 { font-size: 48pt; line-height: 44pt; }
+    .p9c03s1 .standfirst { font-size: 12.4pt; line-height: 16.6pt; margin: 0; }
+    .p9c03s1 .xref { font: 700 7.6pt/1 var(--f-sans); white-space: nowrap; font-style: normal; color: var(--accent); }
+    .p9c03s1 .xref::before { content: "\2192\2009"; }
+    .p9c03s1 .p9c03s1-x1 { color: var(--p1); } .p9c03s1 .p9c03s1-x2 { color: var(--p2); }
+    .p9c03s1 .p9c03s1-x3 { color: var(--p3); } .p9c03s1 .p9c03s1-x4 { color: var(--p4); }
+    .p9c03s1 .p9c03s1-x5 { color: var(--p5); } .p9c03s1 .p9c03s1-x6 { color: var(--p6); }
+    .p9c03s1 .p9c03s1-x7 { color: var(--p7); }
+
+    /* the flowing columns: four per page */
+    .p9c03s1 .p9c03s1-flow { column-count: 4; column-gap: 4mm; column-fill: balance; min-height: 0; padding-bottom: 7mm; box-sizing: border-box; }
+    .p9c03s1 .p9c03s1-g { margin: 0 0 3.2mm; }
+    .p9c03s1 .p9c03s1-head { break-inside: avoid; }
+    .p9c03s1 .p9c03s1-g h2 { display: flex; align-items: baseline; gap: 2mm; margin: 0 0 1.4mm; font: 600 26pt/1 var(--f-display); color: var(--accent); }
+    .p9c03s1 .p9c03s1-g h2::after { content: ""; flex: 1; border-top: .5mm solid var(--accent); transform: translateY(-1.6mm); }
+
+    /* one entry */
+    .p9c03s1 .p9c03s1-e { margin: 0; padding: 1.5mm 0 1.6mm; border-top: .2mm solid var(--rule); break-inside: avoid; font: 400 8pt/10.2pt var(--f-sans); color: var(--ink); }
+    .p9c03s1 .p9c03s1-head .p9c03s1-e { border-top: 0; padding-top: 0; }
+    .p9c03s1 .p9c03s1-t { font: 600 10pt/11.6pt var(--f-serif); color: var(--ink); }
+    .p9c03s1 .p9c03s1-t i { font-family: var(--f-serif); }
+    .p9c03s1 .p9c03s1-pr { font: 400 7.8pt/1 var(--f-sans); color: var(--ink-soft); letter-spacing: .01em; margin-left: .8mm; white-space: nowrap; }
+    .p9c03s1 .p9c03s1-pr b { font-weight: 700; color: var(--ink); font-variant-caps: all-small-caps; letter-spacing: .04em; font-size: 1.12em; }
+    .p9c03s1 .p9c03s1-m { display: block; margin-top: .3mm; }
+    .p9c03s1 .p9c03s1-m i { font-family: var(--f-serif); }
+    .p9c03s1 .p9c03s1-e .xref { margin-left: .4mm; }
+
+    /* the box */
+    .p9c03s1 .p9c03s1-say { break-inside: avoid; margin: 0 0 3.6mm; padding: 2.8mm 3.2mm 3mm; gap: 1.2mm; font: 400 7.8pt/9.8pt var(--f-sans); }
+    .p9c03s1 .p9c03s1-say p { margin: 0; }
+    .p9c03s1 .p9c03s1-say p + p { margin-top: 0; }
+    .p9c03s1 .p9c03s1-say i { font-family: var(--f-serif); }
+
+    /* thumbnail */
+    .p9c03s1 .p9c03s1-thumb { break-inside: avoid; margin: 1mm 0 2mm; }
+    .p9c03s1 .p9c03s1-thumb img { display: block; width: 100%; height: 26mm; object-fit: cover; object-position: var(--pos, 50% 50%); }
+    .p9c03s1 .p9c03s1-thumb figcaption { margin-top: 1.2mm; font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink-soft); }
+    .p9c03s1 .p9c03s1-thumb figcaption b { color: var(--ink); }
+
+    /* foot lines */
+    .p9c03s1 .p9c03s1-foot { align-self: end; margin: 0; padding-top: 1.4mm; border-top: .3mm solid var(--rule); font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+    .p9c03s1 .p9c03s1-foot > span[class^="p9c03s1-x"] { font-weight: 700; }
+    .p9c03s1 .p9c03s1-foot b { color: var(--ink); }
