@@ -1,0 +1,260 @@
+<section class="spread p5c99" data-part="5" data-title="The Golden Age at a Glance" data-runfoot="Part V · The Golden Age at a Glance" data-from="-479" data-to="-431" data-dates="Part V, 479–431 BCE">
+
+  <style>
+    /* scoped to this spread: the Part V closing timeline (same system as the Part I–IV timelines).
+       War and power above the line in the part's blue; building, art, stage and ideas below in terracotta;
+       the wider world in grey. One scale: 479 BCE at 46 mm, 455 at 196 / 233 mm, 431 at 383 mm (6.25 mm a year). */
+    .p5c99 > .ev, .p5c99 > .bar, .p5c99 > .tick, .p5c99 > .band, .p5c99 > .lane, .p5c99 > .dot, .p5c99 > .brk, .p5c99 > .lnk, .p5c99 > .note, .p5c99 > .pic { position: absolute; z-index: 3; }
+    .p5c99 .xref { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; }
+    .p5c99 .xref::before { content: "\2192\2009"; }
+    .p5c99 .fwd { font: 700 7pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p5c99 .fwd::before { content: "\2192\2009"; }
+
+    /* event cards: the pole is the card's own border */
+    .p5c99 .ev { box-sizing: border-box; display: flex; flex-direction: column; gap: .9mm;
+      padding: 0 0 0 1.9mm; border-left: .3mm solid var(--accent);
+      font: 400 8pt/10.2pt var(--f-serif); color: var(--ink); }
+    .p5c99 .ev.r { border-left: 0; border-right: .3mm solid var(--accent); padding: 0 1.9mm 0 0; text-align: right; align-items: flex-end; }
+    .p5c99 .ev time { display: block; font: 700 7.2pt/8.6pt var(--f-sans); letter-spacing: .03em; color: var(--accent); }
+    .p5c99 .ev p { margin: 0; }
+    .p5c99 .ev .it { display: flex; flex-direction: column; gap: .5mm; }
+    .p5c99 .ev.r .it { align-items: flex-end; }
+    .p5c99 .ev.grp { gap: 1.6mm; }
+    .p5c99 .ev.up::after, .p5c99 .ev.lo::after { content: ""; position: absolute; width: 1.9mm; height: 1.9mm; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); left: -1.1mm; }
+    .p5c99 .ev.up::after { bottom: -1mm; }
+    .p5c99 .ev.up.r::after, .p5c99 .ev.lo.r::after { left: auto; right: -1.1mm; }
+    /* building, art, stage and ideas */
+    .p5c99 .ev.lo { justify-content: flex-start; border-color: var(--terracotta); }
+    .p5c99 .ev.lo::after { top: -1mm; background: var(--terracotta); }
+    .p5c99 .ev.lo time { color: var(--terracotta); display: flex; align-items: center; gap: 1mm; }
+    .p5c99 .ev.lo.r time { flex-direction: row-reverse; }
+    .p5c99 .ev time .ic { flex: none; width: 3.4mm; height: 3.4mm; color: var(--terracotta); }
+    /* the wider world */
+    .p5c99 .ev.lo.el { border-color: var(--ink-soft); }
+    .p5c99 .ev.lo.el::after { background: var(--ink-soft); }
+    .p5c99 .ev.lo.el.td::after { background: var(--paper); box-shadow: inset 0 0 0 .35mm var(--ink-soft), 0 0 0 .45mm var(--paper); }
+    .p5c99 .ev.lo.el time { color: var(--ink); }
+
+    .p5c99 .dot { width: 1.9mm; height: 1.9mm; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 .45mm var(--paper); transform: translate(-50%, -50%); }
+    .p5c99 .dot.lo { background: var(--terracotta); }
+
+    .p5c99 .pic { margin: 0; display: flex; flex-direction: column; gap: 1.2mm; }
+    .p5c99 .pic img { display: block; width: 100%; object-fit: cover; object-position: var(--pos, 50% 50%); }
+    .p5c99 .pic figcaption { font: 400 7pt/8.8pt var(--f-sans); color: var(--ink-soft); }
+    .p5c99 .pic figcaption b { color: var(--ink); }
+
+    /* the axis */
+    .p5c99 .bar { background: var(--black-glaze); }
+    .p5c99 .bar.go { background: var(--accent); }
+    .p5c99 .lnk { border-top: .35mm dashed var(--ink-soft); }
+    .p5c99 .tick { font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .03em; transform: translateX(-50%); white-space: nowrap; }
+    .p5c99 .tick.l { transform: none; }
+    .p5c99 .tick.rt { transform: translateX(-100%); }
+
+    /* phase bands: power above the axis, building and art below it */
+    .p5c99 .band { box-sizing: border-box; padding: 0 1.6mm; display: flex; align-items: center; gap: 1.4mm;
+      font: 700 7pt/1 var(--f-sans); color: var(--paper); letter-spacing: .02em; white-space: nowrap; overflow: hidden; }
+    .p5c99 .band .xref { color: var(--paper); opacity: .9; font-weight: 600; }
+    .p5c99 .band.bpre { background: #7C6A55; }
+    .p5c99 .band.bdel { background: #4A7FA3; }
+    .p5c99 .band.bath { background: var(--accent); }
+    .p5c99 .band.bsev { background: #A87A5E; }
+    .p5c99 .band.bpar { background: var(--terracotta); }
+    .p5c99 .band.bpro { background: #8E3B22; }
+
+    .p5c99 .standfirst b { color: var(--accent); }
+    .p5c99 .standfirst b.art { color: var(--terracotta); }
+
+    /* lane labels and notes */
+    .p5c99 .lane { font: 700 7pt/8.6pt var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+    .p5c99 .lane.art { color: var(--terracotta); }
+    .p5c99 .lane.el { color: var(--ink-soft); }
+    .p5c99 .note { font: 400 7.6pt/10pt var(--f-sans); color: var(--ink); }
+    .p5c99 .note h3 { font: 700 7.4pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 1.4mm; }
+    .p5c99 .note p { margin: 0; }
+    .p5c99 .note .key { display: grid; grid-template-columns: auto auto; column-gap: 3mm; row-gap: .8mm; margin-top: 1.6mm; justify-content: start; }
+    .p5c99 .note .key span { display: flex; align-items: center; gap: 1.2mm; }
+    .p5c99 .note .key .ic { width: 3.4mm; height: 3.4mm; color: var(--terracotta); flex: none; }
+    .p5c99 .note.hand p { font: italic 400 9pt/12pt var(--f-serif); }
+  </style>
+
+  <!-- icons: building, art, stage, ideas (drawn for this spread) -->
+  <svg class="p5c99-defs" width="0" height="0" style="position: absolute" aria-hidden="true">
+    <symbol id="p5c99-i-col" viewBox="0 0 10 10"><path d="M1.6 1.2h6.8v1H1.6zM2.4 2.2h5.2v.8H2.4zM3 3h1v5H3zM4.5 3h1v5h-1zM6 3h1v5H6zM2.2 8h5.6v.9H2.2zM1.6 8.9h6.8v.8H1.6z" fill="currentColor"/></symbol>
+    <symbol id="p5c99-i-art" viewBox="0 0 10 10"><circle cx="5" cy="1.7" r="1.15" fill="currentColor"/><path d="M3.7 3.2h2.6l.5 3.1H5.8L5.5 8.2h-1l-.3-1.9H3.2zM2.4 8.5h5.2v1.1H2.4z" fill="currentColor"/></symbol>
+    <symbol id="p5c99-i-stage" viewBox="0 0 10 10"><path d="M1.5 1.4c2.3.8 4.7.8 7 0 .3 3.6-.9 7-3.5 7.4C2.4 8.4 1.2 5 1.5 1.4z" fill="currentColor"/><path d="M2.9 3.7c.5-.4 1.3-.4 1.7 0M5.4 3.7c.5-.4 1.3-.4 1.7 0M3.4 6.1c1 .8 2.2.8 3.2 0" stroke="var(--paper)" stroke-width=".75" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="p5c99-i-idea" viewBox="0 0 10 10"><path d="M5 .6l1 3 3.1.1-2.5 1.9.9 3L5 6.8 2.5 8.6l.9-3L.9 3.7 4 3.6z" fill="currentColor"/></symbol>
+  </svg>
+
+  <header class="chapter-head sm" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Part V · The Golden Age</div>
+    <h1>The Golden Age at a Glance</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r3e; align-self: start; font-size: 11.5pt; line-height: 15pt">Thucydides’ “fifty years” between two wars. Athens turns a league against Persia into an empire and fills its city with temples, plays and ideas. Above the line, <b>war and power</b>; below, <b class="art">building, art, stage and ideas</b>.</p>
+
+  <!-- lane labels -->
+  <div class="lane" style="left: 12mm; top: 146mm; width: 30mm">War and<br>power ▲</div>
+  <div class="lane art" style="left: 12mm; top: 182mm; width: 32mm">▼ Building, art,<br>stage, ideas</div>
+  <div class="lane el" style="left: 12mm; top: 236mm; width: 32mm">▼ Meanwhile,<br>elsewhere</div>
+
+  <!-- the axis: one scale, 6.25 mm a year; 455 BCE repeated either side of the spine -->
+  <div class="bar" style="left: 46mm; width: 150mm; top: 165mm; height: 5mm"></div>
+  <div class="lnk" style="left: 196mm; width: 37mm; top: 167.33mm"></div>
+  <div class="bar" style="left: 233mm; width: 150mm; top: 165mm; height: 5mm"></div>
+  <div class="bar go" style="left: 383mm; width: 31mm; top: 165mm; height: 5mm"></div>
+  <svg class="brk" style="position: absolute; z-index: 3; left: 414mm; top: 163.5mm; width: 6mm; height: 8mm" viewBox="0 0 6 8"><path d="M0 0 L6 4 L0 8 Z" fill="var(--accent)"/></svg>
+  <div class="tick l" style="left: 47.4mm; top: 166.25mm">479 BCE</div>
+  <div class="tick" style="left: 71mm; top: 166.25mm">475</div>
+  <div class="tick" style="left: 102.25mm; top: 166.25mm">470</div>
+  <div class="tick" style="left: 133.5mm; top: 166.25mm">465</div>
+  <div class="tick" style="left: 164.75mm; top: 166.25mm">460</div>
+  <div class="tick rt" style="left: 194.6mm; top: 166.25mm">455</div>
+  <div class="tick l" style="left: 234.4mm; top: 166.25mm">455 BCE</div>
+  <div class="tick" style="left: 264.25mm; top: 166.25mm">450</div>
+  <div class="tick" style="left: 295.5mm; top: 166.25mm">445</div>
+  <div class="tick" style="left: 326.75mm; top: 166.25mm">440</div>
+  <div class="tick" style="left: 358mm; top: 166.25mm">435</div>
+  <div class="tick rt" style="left: 381.6mm; top: 166.25mm">431</div>
+  <div class="tick l" style="left: 386mm; top: 166.25mm">To Part VI</div>
+
+  <!-- phase bands above the axis -->
+  <div class="band bpre" style="left: 46mm; width: 9.4mm; top: 160.3mm; height: 4mm"></div>
+  <div class="band bdel" style="left: 55.4mm; width: 140.6mm; top: 160.3mm; height: 4mm">The Delian League: treasury on Delos</div>
+  <div class="band bdel" style="left: 233mm; width: 9.4mm; top: 160.3mm; height: 4mm"></div>
+  <div class="band bath" style="left: 242.4mm; width: 140.6mm; top: 160.3mm; height: 4mm">Treasury in Athens</div>
+  <!-- bands below the axis -->
+  <div class="band bsev" style="left: 46mm; width: 150mm; top: 170.7mm; height: 4mm">Severe style in sculpture, c. 480–450 BCE</div>
+  <div class="band bsev" style="left: 233mm; width: 31.25mm; top: 170.7mm; height: 4mm">Severe style</div>
+  <div class="band bpar" style="left: 283mm; width: 93.75mm; top: 170.7mm; height: 4mm">The Parthenon is built, c. 447–432 BCE</div>
+  <div class="band bpro" style="left: 345.5mm; width: 31.25mm; top: 175.2mm; height: 4mm">Propylaia, 437–432</div>
+
+  <!-- ============ War and power: left page ============ -->
+  <div class="ev up grp" style="left: 49mm; width: 40mm; top: 60mm; height: 99.6mm">
+    <div class="it"><time>479/8 BCE</time><p><b>Athenians rebuild their wall</b> in haste, even using gravestones.</p></div>
+    <div class="it"><time>478/7 BCE</time><p>Pausanias’ harsh command drives the allies to Athens: the <b>Delian League</b> is founded. First tribute: 460 talents. <span class="xref" data-chapter="25">Chapter 25</span></p></div>
+  </div>
+  <div class="dot" style="left: 55.4mm; top: 159.6mm"></div>
+
+
+  <div class="ev up grp" style="left: 102.25mm; width: 42mm; top: 108mm; height: 51.6mm">
+    <div class="it"><time>About 470 BCE; date uncertain</time><p><b>Naxos</b> tries to leave the League and is forced back.</p></div>
+    <div class="it"><time>About 469–466 BCE</time><p><b>Eurymedon:</b> Cimon wins at sea and on land on one day.</p></div>
+  </div>
+  <div class="dot" style="left: 117.9mm; top: 159.6mm"></div>
+
+  <div class="ev up grp" style="left: 155.4mm; width: 44mm; top: 64mm; height: 95.6mm">
+    <div class="it"><time>462/1 BCE</time><p><b>The reformer Ephialtes</b> strips the Areopagus of most of its powers; later he is murdered. <span class="xref" data-chapter="26">Chapter 26</span></p></div>
+    <div class="it"><time>461 BCE</time><p><b>Cimon is ostracized;</b> Athens allies with Argos and Thessaly.</p></div>
+  </div>
+  <div class="dot" style="left: 158.5mm; top: 159.6mm"></div>
+
+  <div class="ev up grp" style="left: 164.75mm; width: 35mm; top: 112mm; height: 47.6mm">
+    <div class="it"><time>About 460 BCE</time><p><b>An Athenian fleet</b> sails to help Egypt revolt from Persia; about 454 it ends in disaster.</p></div>
+    <div class="it"><time>About 458–457 BCE</time><p><b>Long Walls</b> begun from Athens to the sea.</p></div>
+  </div>
+  <div class="dot" style="left: 180.4mm; top: 159.6mm"></div>
+
+  <!-- ============ War and power: right page ============ -->
+  <figure class="pic" style="left: 233mm; top: 13mm; width: 50mm">
+    <img data-img="p5tl-volute-krater" style="height: 60mm; --pos: 50% 40%" alt="Red-figure mixing bowl with scroll handles, painted with Greeks fighting Amazons on horseback and on foot">
+    <figcaption><b>Battle in clay.</b> Greeks fight Amazons on an Athenian mixing bowl, about 450 BCE. Met, New York.</figcaption>
+  </figure>
+
+  <div class="ev up grp" style="left: 242.4mm; width: 41mm; top: 96mm; height: 63.6mm">
+    <div class="it"><time>454/3 BCE</time><p><b>The League treasury</b> moves to Athens; the first tribute list is carved. <span class="xref" data-chapter="25">Chapter 25</span></p></div>
+    <div class="it"><time>451/0 BCE</time><p><b>Pericles’ law:</b> citizens must have two Athenian parents. <span class="xref" data-chapter="26">Chapter 26</span></p></div>
+  </div>
+  <div class="dot" style="left: 261.1mm; top: 159.6mm"></div>
+
+  <div class="ev up grp" style="left: 289.25mm; width: 40mm; top: 13mm; height: 146.6mm">
+    <div class="it"><time>446 BCE</time><p><b>Euboea and Megara revolt;</b> Pericles reconquers Euboea.</p></div>
+    <div class="it"><time>446/5 BCE</time><p><b>Thirty Years’ Peace</b> between Athens and Sparta. <span class="xref" data-chapter="25">Chapter 25</span></p></div>
+    <div class="it"><time>About 443 BCE</time><p><b>Thucydides son of Melesias</b> is ostracized; Pericles has no rival left. <span class="xref" data-chapter="26">Chapter 26</span></p></div>
+  </div>
+  <div class="dot" style="left: 292.4mm; top: 159.6mm"></div>
+  <div class="dot" style="left: 306mm; top: 159.6mm"></div>
+
+  <figure class="pic" style="left: 334mm; top: 13mm; width: 42mm">
+    <img data-img="p5tl-athena-owl" style="height: 56mm; --pos: 50% 45%" alt="Small bronze statue of Athena in a helmet and long robe, holding an owl up on her raised right hand">
+    <figcaption><b>Athena flies her owl.</b> Bronze, about 460 BCE, 15 cm tall. Met, New York.</figcaption>
+  </figure>
+
+  <div class="ev up" style="left: 329.9mm; width: 46mm; top: 92mm; height: 67.6mm">
+    <time>440–439 BCE</time><p><b>Samos revolts.</b> Pericles takes it after a nine-month siege.</p>
+  </div>
+
+  <div class="ev up" style="left: 342.4mm; width: 36mm; top: 122mm; height: 37.6mm">
+    <time>437/6 BCE</time><p><b>Hagnon</b> founds Amphipolis on the river Strymon.</p>
+  </div>
+
+  <div class="ev up" style="left: 386mm; width: 30mm; top: 13mm; height: 146.6mm">
+    <time>Winter 431/0 BCE</time><p><b>Pericles</b> speaks over the first dead of the war: Thucydides’ Funeral Oration. <span class="xref" data-chapter="25">Chapter 25</span></p>
+  </div>
+
+  <!-- ============ Building, art, stage and ideas: left page ============ -->
+  <div class="ev lo grp" style="left: 102.25mm; width: 29mm; top: 180mm; padding-top: 1.6mm">
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-col"/></svg>c. 470–460 BCE</time><p><b>Painted Stoa and Tholos</b> built in the Agora. <span class="xref" data-chapter="29">Chapter 29</span></p></div>
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-stage"/></svg>468 BCE</time><p><b>Sophocles</b> wins his first victory, Plutarch says.</p></div>
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-idea"/></svg>About 467 BCE</time><p><b>A stone falls from the sky</b> at Aegospotami. <span class="xref" data-chapter="32">Chapter 32</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 114.75mm; top: 180mm"></div>
+  <div class="dot lo" style="left: 121mm; top: 180mm"></div>
+
+  <div class="ev lo grp" style="left: 164.75mm; width: 35mm; top: 180mm; padding-top: 1.6mm">
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-idea"/></svg>About 460 BCE</time><p><b>Democritus</b>, the thinker of atoms, is born. <span class="xref" data-chapter="32">Chapter 32</span></p></div>
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-stage"/></svg>458 BCE</time><p><b>Aeschylus’ <i>Oresteia</i></b> wins first prize: the only Greek trilogy that survives complete. <span class="xref" data-chapter="28">Chapter 28</span></p></div>
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-stage"/></svg>456 or 455 BCE</time><p><b>Aeschylus dies</b> at Gela in Sicily.</p></div>
+  </div>
+  <div class="dot lo" style="left: 177.25mm; top: 180mm"></div>
+  <div class="dot lo" style="left: 192.9mm; top: 180mm"></div>
+
+  <!-- ============ Building, art, stage and ideas: right page ============ -->
+  <div class="ev lo" style="left: 264.25mm; width: 35mm; top: 180mm; padding-top: 1.6mm">
+    <time><svg class="ic"><use href="#p5c99-i-art"/></svg>About 450 BCE</time><p><b>Myron’s bronze Discobolus;</b> about 450–440, Polykleitos’ Doryphoros. Both survive only as Roman copies. <span class="xref" data-chapter="31">Chapter 31</span></p>
+  </div>
+
+  <div class="ev lo r" style="left: 267mm; width: 35.9mm; top: 180mm; padding-top: 33mm">
+    <time><svg class="ic"><use href="#p5c99-i-idea"/></svg>About 444/3 BCE</time><p><b>Athens leads the founding of Thurii</b> in Italy; its laws are said to be by Protagoras.</p>
+  </div>
+
+  <div class="ev lo grp" style="left: 320.5mm; width: 40mm; top: 180mm; padding-top: 1.6mm">
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-stage"/></svg>Probably 441 BCE</time><p><b>Sophocles’ <i>Antigone</i>.</b> In 440 he serves as a general against Samos. <span class="xref" data-chapter="28">Chapter 28</span></p></div>
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-idea"/></svg>About 440–400 BCE</time><p><b>The earliest Hippocratic medical books</b> are probably written. <span class="xref" data-chapter="32">Chapter 32</span></p></div>
+  </div>
+  <div class="dot lo" style="left: 326.75mm; top: 180mm"></div>
+
+  <div class="ev lo r grp" style="left: 341mm; width: 35.75mm; top: 180mm; padding-top: 42mm">
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-art"/></svg>438/7 BCE</time><p><b>Phidias’ gold-and-ivory Athena Parthenos</b> is set up in the Parthenon. <span class="xref" data-chapter="27">Chapter 27</span></p></div>
+    <div class="it"><time><svg class="ic"><use href="#p5c99-i-idea"/></svg>432 BCE</time><p><b>Meton</b> observes the summer solstice at Athens.</p></div>
+  </div>
+  <div class="dot lo" style="left: 342.4mm; top: 180mm"></div>
+
+  <!-- ============ Meanwhile, elsewhere ============ -->
+  <div class="ev lo el td" style="left: 77.25mm; width: 46mm; top: 180mm; padding-top: 56mm">
+    <time>474 BCE, traditional date</time><p><b>Italy:</b> Hieron of Syracuse defeats an Etruscan fleet off Cumae.</p>
+  </div>
+  <div class="ev lo el" style="left: 133.5mm; width: 46mm; top: 180mm; padding-top: 56mm">
+    <time>465 BCE</time><p><b>Persia:</b> Xerxes is murdered; his son Artaxerxes I becomes king.</p>
+  </div>
+  <div class="ev lo el r td" style="left: 230mm; width: 31.1mm; top: 180mm; padding-top: 56mm">
+    <time>451–450 BCE, traditional date</time><p><b>Rome:</b> Livy says ten men write down Rome’s laws: the Twelve Tables.</p>
+  </div>
+
+  <!-- notes -->
+  <div class="note" style="left: 12mm; top: 199mm; width: 60mm">
+    <h3>Reading the line</h3>
+    <p>One scale: 8 years = 5 cm. “c.” = about. Hollow dot = traditional date.</p>
+    <div class="key">
+      <span><svg class="ic"><use href="#p5c99-i-col"/></svg>Building</span>
+      <span><svg class="ic"><use href="#p5c99-i-stage"/></svg>Stage</span>
+      <span><svg class="ic"><use href="#p5c99-i-art"/></svg>Sculpture</span>
+      <span><svg class="ic"><use href="#p5c99-i-idea"/></svg>Ideas and science</span>
+    </div>
+  </div>
+
+  <div class="note hand" style="left: 382mm; top: 186mm; width: 38mm">
+    <h3>What came next</h3>
+    <p>The fifty years end in 431 BCE, when war breaks out between Athens and Sparta. <span class="fwd">Part VI: Greeks Against Greeks</span></p>
+  </div>
+</section>
