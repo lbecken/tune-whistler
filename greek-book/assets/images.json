@@ -5501,6 +5501,21 @@
       1390
     ]
   },
+  "c27s4-bridges-nike": {
+    "file": "assets/img/c27s4-bridges-nike.jpg",
+    "title": "G. W. Bridges, Temple of Wingless Victory, Lately Restored, 1848",
+    "author": "George Wilson Bridges",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/283138",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/ph/original/DP209356.jpg",
+    "width": 2600,
+    "height": 2132,
+    "note": "",
+    "ref": "283138",
+    "credit": "The Metropolitan Museum of Art, Gilman Collection, Purchase, William Talbott Hillman Foundation Gift, 2005 (2005.100.55)"
+  },
   "c27s4-carrey-west-pediment": {
     "file": "assets/img/c27s4-carrey-west-pediment.jpg",
     "title": "North part of the west pediment of the Parthenon, drawing of 1674 traditionally attributed to Jacques Carrey",
@@ -5518,6 +5533,45 @@
     "sourceSize": [
       1267,
       875
+    ]
+  },
+  "c27s4-museum-building": {
+    "file": "assets/img/c27s4-museum-building.jpg",
+    "title": "The Acropolis Museum, Athens, 2023",
+    "author": "philip.mallis",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:New_Acropolis_Museum_building_in_Athens,_Greece.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/New_Acropolis_Museum_building_in_Athens%2C_Greece.jpg/3840px-New_Acropolis_Museum_building_in_Athens%2C_Greece.jpg",
+    "width": 2600,
+    "height": 1528,
+    "note": "",
+    "ref": "File:New Acropolis Museum building in Athens, Greece.jpg",
+    "credit": "https://www.flickr.com/photos/122687277@N03/53297758032/",
+    "sourceSize": [
+      3856,
+      2265
+    ]
+  },
+  "c27s4-restoration-jebulon": {
+    "file": "assets/img/c27s4-restoration-jebulon.jpg",
+    "title": "Restoration work at the west front of the Parthenon",
+    "author": "Jebulon",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Restoration_work_Parthenon_facade_Acropolis_Athens_Greece.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Restoration_work_Parthenon_facade_Acropolis_Athens_Greece.jpg/3840px-Restoration_work_Parthenon_facade_Acropolis_Athens_Greece.jpg",
+    "width": 2600,
+    "height": 1681,
+    "note": "",
+    "ref": "File:Restoration work Parthenon facade Acropolis Athens Greece.jpg",
+    "credit": "Own work",
+    "assessment": "QI",
+    "sourceSize": [
+      4636,
+      2996
     ]
   },
   "c27s4-stuart-revett-east": {
@@ -5633,6 +5687,25 @@
     "sourceSize": [
       3369,
       4710
+    ]
+  },
+  "c28s2-actor-stele": {
+    "file": "assets/img/c28s2-actor-stele.jpg",
+    "title": "Upper part of a marble grave relief: a man holding a theater mask, about 400 BCE, Archaeological Museum of Piraeus",
+    "author": "George E. Koronaios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grave_stele_of_an_actor_(Archaeological_Museum_of_Piraues,_2-12-2023).jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Grave_stele_of_an_actor_%28Archaeological_Museum_of_Piraues%2C_2-12-2023%29.jpg/3840px-Grave_stele_of_an_actor_%28Archaeological_Museum_of_Piraues%2C_2-12-2023%29.jpg",
+    "width": 2600,
+    "height": 2080,
+    "note": "",
+    "ref": "File:Grave stele of an actor (Archaeological Museum of Piraues, 2-12-2023).jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      5000,
+      4000
     ]
   },
   "c28s2-sophocles": {
