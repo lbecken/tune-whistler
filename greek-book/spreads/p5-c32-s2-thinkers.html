@@ -41,11 +41,26 @@
     .p5c32s2 .card h4, .p5c32s2 .card .role { margin-bottom: 0; }
     .p5c32s2 .card .q { font: italic 400 9.4pt/12.2pt var(--f-serif); color: var(--ink); border-left: .7mm solid var(--accent); padding-left: 2.2mm; }
     .p5c32s2 .card .q .src { font: normal 400 7pt/9pt var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
-    .p5c32s2 .card .big { font: 700 34pt/.9 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; margin-top: 1mm; }
+    .p5c32s2 .card .big { font: 700 44pt/.9 var(--f-display); color: var(--accent); font-variant-numeric: lining-nums; margin-top: 1mm; }
     .p5c32s2 .card .big small { font-size: .42em; font-weight: 600; letter-spacing: .02em; }
     .p5c32s2 .card .foot { margin-top: auto !important; font-size: 7.4pt; line-height: 9.8pt; color: var(--ink-soft); border-top: .25mm solid var(--rule); padding-top: 1.4mm; }
 
-    .p5c32s2 .box.myth .claim { font-size: 10.5pt; line-height: 13pt; }
+    .p5c32s2 .box.myth .claim { font-size: 11pt; line-height: 14pt; }
+    .p5c32s2 .box.myth .truth { font-size: 9.2pt; line-height: 12.8pt; }
+    .p5c32s2 .p5c32s2-atoms .box.words blockquote { font-size: 12.4pt; line-height: 16.4pt; }
+    .p5c32s2 .p5c32s2-atoms .box.myth { margin-top: auto; }
+    /* timeline strip */
+    .p5c32s2 .p5c32s2-tl { margin: 0; }
+    .p5c32s2 .p5c32s2-tl svg { display: block; width: 100%; height: 100%; }
+    .p5c32s2 .p5c32s2-tlg text { fill: #1E1A17; font-size: 2.55px; }
+    .p5c32s2 .p5c32s2-tlg .dt { font-weight: 700; fill: #1D5C85; }
+    .p5c32s2 .p5c32s2-tlg .end { fill: #5A5048; font-style: italic; }
+    .p5c32s2 .p5c32s2-tlg .ax { stroke: #1D5C85; stroke-width: .35; }
+    .p5c32s2 .p5c32s2-tlg .rng { stroke: #1D5C85; stroke-width: 1.4; stroke-dasharray: 1.2 .8; opacity: .45; }
+    .p5c32s2 .p5c32s2-tlg .tk { stroke: #9A9088; stroke-width: .2; }
+    .p5c32s2 .p5c32s2-tlg .firm { fill: #1D5C85; }
+    .p5c32s2 .p5c32s2-tlg .approx { fill: #F5EFE2; stroke: #1D5C85; stroke-width: .35; }
+    .p5c32s2 .p5c32s2-intro .runin { font: 700 8pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-right: 1.2mm; }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -143,19 +158,19 @@
         <div class="f"><span class="n">235</span><span class="l">months</span></div>
         <div class="f"><span class="n">6,940</span><span class="l">days</span></div>
       </div>
-      <p>Meton worked out (with Euctemon) this cycle to fit lunar months to the solar year, off by only about half an hour a year. He observed the summer solstice at Athens in 432 BCE; Aristophanes mocked him in <i>Birds</i> (414 BCE).</p>
+      <p>Meton worked out (with Euctemon) this cycle to fit lunar months to the solar year; it was off by only about half an hour a year.</p>
     </aside>
   </div>
 
   <figure class="map natural" data-svg="assets/maps/c32-thinkers.svg" style="grid-column: c7 / c12e; grid-row: r8 / r12e"></figure>
 
   <!-- ===================== RIGHT PAGE ===================== -->
-  <figure class="fig" style="grid-column: c13 / c17e; grid-row: r1 / r6e">
+  <figure class="fig" style="grid-column: c13 / c18e; grid-row: r1 / r7e">
     <img data-img="c32s2-democritus-terbrugghen" style="--pos: 55% 30%" alt="A painted man in a brown cap laughs and looks upward, one arm resting on a globe painted with constellations.">
     <figcaption><b>The laughing philosopher,</b> as Roman writers called him: Hendrick ter Brugghen’s imagined Democritus, 1628. Rijksmuseum.</figcaption>
   </figure>
 
-  <div class="stack" style="grid-column: c18 / c24e; grid-row: r1 / r6e">
+  <div class="stack p5c32s2-atoms" style="grid-column: c19 / c24e; grid-row: r1 / r7e">
     <div class="text">
       <h3>Atoms and the void</h3>
       <p>Leucippus, of whom little is known, and Democritus of Abdera (born about 460 BCE) said everything is made of tiny “uncuttable” (<i>atomos</i>) pieces of countless shapes, moving through empty space. Nobody could see one: atoms were an argument. Even sweetness, said Democritus, exists only “by use”, that is, by custom (<i>nomos</i>):</p>
@@ -166,16 +181,15 @@
     </aside>
     <aside class="box myth">
       <p class="claim">Democritus discovered the atom.</p>
-      <p class="truth">Leucippus came first, and nobody discovered anything: their uncuttable atoms of countless shapes were a philosophical argument. Nothing was observed until modern chemistry, which borrowed the name.</p>
+      <p class="truth">Leucippus came first, and nobody discovered anything: their uncuttable atoms of countless shapes were an argument. Nothing was observed until modern chemistry, which borrowed the name.</p>
     </aside>
   </div>
 
-  <div class="text cols-2 p5c32s2-intro" style="grid-column: c13 / c24e; grid-row: r7 / r7e">
-    <h3>The sophists: wisdom for sale</h3>
-    <p>Sophists were traveling teachers who charged fees to teach public speaking and success; Gorgias of Leontini dazzled Athens as an ambassador in 427 BCE. Plato’s hostile portrait is why “sophist” now means a trickster. Aristophanes’ <i>Clouds</i> mocked Socrates as a sky-gazing teacher of clever argument. <span class="xref" data-chapter="34">Chapter 34</span></p>
+  <div class="text cols-2 p5c32s2-intro" style="grid-column: c13 / c24e; grid-row: r8 / r8e; align-self: center">
+    <p><b class="runin">The sophists: wisdom for sale.</b> Sophists were traveling teachers who charged fees to teach public speaking and success; Gorgias of Leontini dazzled Athens as an ambassador in 427 BCE. Plato’s hostile portrait is why “sophist” now means a trickster. Aristophanes’ <i>Clouds</i> mocked Socrates as a sky-gazing teacher of clever argument. <span class="xref" data-chapter="34">Chapter 34</span></p>
   </div>
 
-  <div class="gallery" style="grid-column: c13 / c24e; grid-row: r8 / r11e; --cols: 3">
+  <div class="gallery" style="grid-column: c13 / c24e; grid-row: r9 / r11e; --cols: 3">
     <article class="card">
       <div class="card-body">
         <h4>Protagoras</h4>
@@ -200,13 +214,43 @@
         <div class="role">Paid by the course</div>
         <div class="big">50 <small>drachmas</small></div>
         <p>Prodicus’ price for one course: about fifty days’ pay for a skilled worker.</p>
-        <p class="foot">Protagoras, says Plato, earned more than the sculptor Phidias “or any ten other statuaries” (tr. Jowett).</p>
+        <p class="foot">Plato says Protagoras out-earned the sculptor Phidias “or any ten other statuaries” (tr. Jowett).</p>
       </div>
     </article>
   </div>
 
   <figure class="p5c32s2-tl" style="grid-column: c13 / c24e; grid-row: r12 / r12e">
-TIMELINE
+<svg class="p5c32s2-g p5c32s2-tlg" viewBox="0 0 190 17.17" role="img" aria-label="Timeline, 480 to 400 BCE: a stone falls at Aegospotami, about 467; Democritus born, about 460; laws for Thurii, said to be by Protagoras, 444/3; Meton observes the solstice, 432; Anaxagoras dies, 428/7; Aristophanes’ Clouds, 423; Protagoras dies, about 420; Aristophanes’ Birds, 414.">
+<line class="ax" x1="2" y1="8.4" x2="188" y2="8.4"/>
+<line class="tk" x1="33.6" y1="8.4" x2="33.6" y2="0.6"/>
+<text class="dt" x="34.5" y="2.9">c. 467</text><text x="34.5" y="6.1">Stone falls</text>
+<circle class="approx" cx="33.6" cy="8.4" r="1"/>
+<line class="tk" x1="49.5" y1="8.4" x2="49.5" y2="0.6"/>
+<text class="dt" x="50.4" y="2.9">c. 460</text><text x="50.4" y="6.1">Democritus born</text>
+<circle class="approx" cx="49.5" cy="8.4" r="1"/>
+<line class="tk" x1="87.0" y1="8.4" x2="87.0" y2="16.4"/>
+<text class="dt" x="86.1" y="12.6" text-anchor="end">444/3</text><text x="86.1" y="15.8" text-anchor="end">Laws for Thurii (Protagoras?)</text>
+<circle class="firm" cx="87.0" cy="8.4" r="1"/>
+<line class="tk" x1="113.2" y1="8.4" x2="113.2" y2="0.6"/>
+<text class="dt" x="114.1" y="2.9">432</text><text x="114.1" y="6.1">Meton’s solstice</text>
+<circle class="firm" cx="113.2" cy="8.4" r="1"/>
+<line class="tk" x1="123.4" y1="8.4" x2="123.4" y2="16.4"/>
+<text class="dt" x="122.5" y="12.6" text-anchor="end">428/7</text><text x="122.5" y="15.8" text-anchor="end">Anaxagoras dies</text>
+<circle class="firm" cx="123.4" cy="8.4" r="1"/>
+<line class="tk" x1="133.7" y1="8.4" x2="133.7" y2="0.6"/>
+<text class="dt" x="134.6" y="2.9">423</text><text x="134.6" y="6.1">Clouds</text>
+<circle class="firm" cx="133.7" cy="8.4" r="1"/>
+<line class="tk" x1="140.5" y1="8.4" x2="140.5" y2="16.4"/>
+<text class="dt" x="141.4" y="12.6">c. 420</text><text x="141.4" y="15.8">Protagoras dies</text>
+<circle class="approx" cx="140.5" cy="8.4" r="1"/>
+<line class="tk" x1="154.2" y1="8.4" x2="154.2" y2="0.6"/>
+<text class="dt" x="155.1" y="2.9">414</text><text x="155.1" y="6.1">Birds</text>
+<circle class="firm" cx="154.2" cy="8.4" r="1"/>
+<circle class="firm" cx="168" cy="2" r=".9"/><text x="169.6" y="2.9">exact year</text>
+<circle class="approx" cx="168" cy="5.2" r=".9"/><text x="169.6" y="6.1">approximate</text>
+<text class="end" x="188" y="15.8" text-anchor="end">480–400 BCE</text>
+<text class="end" x="2" y="15.8">480 BCE</text>
+</svg>
   </figure>
 
 </section>
