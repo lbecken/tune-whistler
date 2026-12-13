@@ -121,7 +121,7 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 [HEDGE] 1.22 **Siege: Amphipolis (357) fell to engines and rams; ladders at Methone.** — Diodorus 16.8.2; Polyaenus 4.2.15 — high / medium. **Torsion catapult and the engineer Polyidus: UNVERIFIED.** Print "siege towers and battering rams".
 
-> **Verifier:** Diodorus 16.8.2 checked ("siege-engines against the walls ... breaching a portion of the wall with his battering rams"); Polyaenus 4.2.15 (ladders at Methone) checked on attalus.org (an adaptation of Shepherd 1793: paraphrase). Siege towers are not in Diodorus 16.8: print "siege engines and battering rams". Torsion catapults: omit.
+> **Verifier:** Diodorus 16.8.2 checked ("siege-engines against the walls ... breaching a portion of the wall with his battering rams"); Polyaenus 4.2.15 (ladders at Methone) checked on attalus.org (an adaptation of Shepherd 1793: paraphrase). Siege towers are not in Diodorus 16.8: for Amphipolis print "siege engines and battering rams". **Towers do appear later:** at Perinthus (341/0) Diodorus 16.74.3–4 has towers "eighty cubits high", rams, saps and "numerous and varied catapults" (paraphrase). So a spread line "by the 340s his army used siege towers, rams and catapults" is safe. "Torsion" catapults and the engineer Polyidus: not checked, omit.
 
 ### 1E. Gold and coins
 
@@ -181,9 +181,9 @@ Format: **claim** — source (URL + locus) — confidence — note.
 
 > **Verifier:** Norlin 1928 vol. I, page images checked: 5.16 is on **p. 255** ("For I am going to advise you to champion the cause of concord among the Hellenes and of a campaign against the barbarian"), but **5.32 is on p. 265**, not 255 ("Argos is the land of your fathers"). Norlin d. 1942: PD.
 
-[HEDGE] 1.36 **Philip failed to take Perinthus and Byzantium (340).** — Diodorus 16.74–77 (saved, not re-read) — medium. Perinthus 511357 (40.97, 27.95); Byzantium 520985 (41.01, 28.97).
+[OK] 1.36 **Philip failed to take Perinthus and Byzantium (340).** — Diodorus 16.74–77 (saved, not re-read) — medium. Perinthus 511357 (40.97, 27.95); Byzantium 520985 (41.01, 28.97).
 
-> **Verifier:** Diodorus 16.74–77 is in the file I opened (archons Nicomachus 341/0 and Theophrastus 340/39) but I did not re-read it in detail; Plutarch *Alex.* 9.1 (Philip's expedition against Byzantium, Perrin's note "In 340 B.C.") checked. Print "In 340 Philip besieged Perinthus and Byzantium and failed to take either".
+> **Verifier:** Diodorus 16.74–77 (Loeb, Welles; LacusCurtius) re-read in the end: siege of Perinthus under the archon Nicomachus (341/0), with "towers eighty cubits high", battering rams, saps and "numerous and varied catapults"; Persian satraps and Byzantium sent help; Philip split his army and besieged Byzantium; under the archon Theophrastus (340/39) Athens sent a fleet, with Chians, Coans and Rhodians, and Philip "broke off the siege of the two cities". Plutarch *Alex.* 9.1 (Perrin's note "In 340 B.C.") checked. Print "In 340 Philip besieged Perinthus and Byzantium and failed to take either"; Persia helped Perinthus (paraphrase).
 
 ---
 
@@ -714,9 +714,9 @@ Status: (a) museum record opened; (b) Commons page/extmetadata only; (c) not ope
 >   - 10: Asclepiodotus 1928; Pease died 1964, so paraphrase only.
 >   - 14: Justin 9.3.2 checked: thigh wound.
 >   - 16: Frontinus 2.1.9 opened (Bennett 1925).
+>   - 17: 16.8.3–5 (Potidaea handed to Olynthus) and 16.74–77 (Perinthus and Byzantium) read.
 > - **Partly resolved:**
 >   - 1: the inauguration on 5 Jan 2024 is reported by AMNA (Greek state news agency) and AP. There is still no official page.
->   - 17: 16.8.3–5 read (Potidaea given to Olynthus); 16.74–77 not re-read.
 > - **Still open:** 5, 6, 7 (Bartsiokas 2023 and the Liston chapter not opened), 8, 11 (print "August"), 12 (print "probably"), 13, and 15 (Lion re-erected in the early 1900s, from weak sources only; Persephone fresco: Maniatis dates Tomb I to about 350 BCE or later, so print "4th century BCE").
 
 ---

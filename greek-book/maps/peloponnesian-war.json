@@ -156,7 +156,7 @@
    "text": "Piraeus",
    "lon": 23.64,
    "lat": 37.94,
-   "pos": "S",
+   "pos": "SE",
    "size": 7
   },
   {
@@ -245,7 +245,7 @@
    "text": "Corinth",
    "lon": 22.88,
    "lat": 37.91,
-   "pos": "SW"
+   "pos": "SE"
   },
   {
    "kind": "city",
