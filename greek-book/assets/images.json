@@ -5499,18 +5499,24 @@
   },
   "c27s4-carrey-west-pediment": {
     "file": "assets/img/c27s4-carrey-west-pediment.jpg",
-    "title": "North part of the west pediment of the Parthenon, drawing of 1674 traditionally attributed to Jacques Carrey",
+    "title": "North part of the west pediment of the Parthenon, drawing of 1674 traditionally attributed to Jacques Carrey (detail)",
     "author": "Jacques Carrey",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Fronton_ouest_nord.jpg",
     "origin": "commons",
     "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Fronton_ouest_nord.jpg",
-    "width": 1267,
-    "height": 875,
+    "width": 557,
+    "height": 350,
     "note": "",
     "ref": "File:Fronton ouest nord.jpg",
     "credit": "Jacques Carrey, Temple de Minerve, à Athènes. Dessiné par ordre de Mr. Nointel Ambassadeur à la Porte. Avant que ce Temple ne fut renversé par une Bombe des Vénitiens. 1674",
+    "crop": [
+      0.52,
+      0.12,
+      0.44,
+      0.4
+    ],
     "sourceSize": [
       1267,
       875
@@ -5850,24 +5856,20 @@
     "ref": "247244",
     "credit": "The Metropolitan Museum of Art, Rogers Fund, 1906 (06.1021.77)"
   },
-  "c29s1-lamp-cleveland": {
-    "file": "assets/img/c29s1-lamp-cleveland.jpg",
-    "title": "Black-gloss oil lamp, Attic, 400s BCE (Cleveland 1986.1041)",
-    "author": "Greek, Attic",
-    "license": "CC0 1.0",
+  "c29s1-onos": {
+    "file": "assets/img/c29s1-onos.jpg",
+    "title": "Terracotta onos (leg guard used in carding wool), Attic, Golonos Group, c. 510–500 BCE (Met 10.210.13)",
+    "author": "Akin to the Golonos Group",
+    "license": "Public domain (CC0)",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://clevelandart.org/art/1986.1041",
-    "origin": "cma",
-    "originalUrl": "https://openaccess-cdn.clevelandart.org/1986.1041/1986.1041_print.jpg",
+    "source": "https://www.metmuseum.org/art/collection/search/248298",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/gr/original/DP119371.jpg",
     "width": 2600,
-    "height": 2039,
+    "height": 2258,
     "note": "",
-    "ref": "152919",
-    "credit": "Cleveland Museum of Art, Gift of Jack E. and Gail Oettinger (1986.1041)",
-    "sourceSize": [
-      3400,
-      2666
-    ]
+    "ref": "248298",
+    "credit": "The Metropolitan Museum of Art, Rogers Fund, 1910 (10.210.13)"
   },
   "c29s2-douris-school-cup": {
     "file": "assets/img/c29s2-douris-school-cup.jpg",
