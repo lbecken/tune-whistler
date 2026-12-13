@@ -6978,6 +6978,63 @@
     "ref": "330165",
     "credit": "The Metropolitan Museum of Art, Bequest of Nanette B. Kelekian, 2020 (2021.40.81)"
   },
+  "c36s2-larnax": {
+    "file": "assets/img/c36s2-larnax.jpg",
+    "title": "Gold chest from the main chamber of Tomb II, Aigai (Vergina), in the Royal Tombs museum",
+    "author": "Sarah Murray",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Philip_II_larnax_vergina_greece.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Philip_II_larnax_vergina_greece.jpg",
+    "width": 1914,
+    "height": 2494,
+    "note": "",
+    "ref": "File:Philip II larnax vergina greece.jpg",
+    "credit": "https://www.flickr.com/photos/sarah_c_murray/3542796664/",
+    "sourceSize": [
+      1914,
+      2494
+    ]
+  },
+  "c36s2-lion": {
+    "file": "assets/img/c36s2-lion.jpg",
+    "title": "The Lion of Chaeronea, over the grave of Theban dead; re-erected in the early 1900s (Calistemon, September 2022)",
+    "author": "Calistemon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lion_of_Chaeronea,_September_2022_03.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lion_of_Chaeronea%2C_September_2022_03.jpg/1920px-Lion_of_Chaeronea%2C_September_2022_03.jpg",
+    "width": 1920,
+    "height": 2560,
+    "note": "",
+    "ref": "File:Lion of Chaeronea, September 2022 03.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      2448,
+      3264
+    ]
+  },
+  "c36s2-palace": {
+    "file": "assets/img/c36s2-palace.jpg",
+    "title": "Palace of Aigai in 2019, during restoration",
+    "author": "Iolchos07",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palais_Aigai.jpg",
+    "origin": "commons",
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palais_Aigai.jpg/3840px-Palais_Aigai.jpg",
+    "width": 2600,
+    "height": 1733,
+    "note": "",
+    "ref": "File:Palais Aigai.jpg",
+    "credit": "Own work",
+    "sourceSize": [
+      4752,
+      3168
+    ]
+  },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",
     "title": "Dionysus sailing among dolphins: the interior of the Dionysus Cup by Exekias, Attic black-figure kylix, c. 540–530 BCE, Staatliche Antikensammlungen, Munich (inv. 2044 / 8729)",
