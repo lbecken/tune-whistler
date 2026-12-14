@@ -4419,7 +4419,7 @@
   "c19s2-empedocles-1580": {
     "file": "assets/img/c19s2-empedocles-1580.jpg",
     "title": "Empedocles, imaginary portrait, line engraving, 1580 (Wellcome Collection V0001766)",
-    "author": "Unknown",
+    "author": "Wellcome Collection",
     "license": "CC BY 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Empedocles._Line_engraving,_1580._Wellcome_V0001766.jpg",
@@ -4815,20 +4815,6 @@
       3987
     ]
   },
-  "c22s2-arrowheads": {
-    "file": "assets/img/c22s2-arrowheads.jpg",
-    "title": "Thermopylae, arrowheads, c. 480 BCE (Athens, National Archaeological Museum)",
-    "author": "Marco Prins / Livius.org",
-    "license": "CC0 1.0",
-    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source": "https://www.livius.org/pictures/greece/thermopylae/thermopylae-arrowheads/",
-    "origin": "url",
-    "originalUrl": "https://www.livius.org/storage/9192/thermopylae_arrowheads_nam1.jpg",
-    "width": 550,
-    "height": 518,
-    "note": "CC0 1.0 as shown on the Livius picture page (creator Marco Prins; museum: Athens, National Archaeological Museum). Greek state museum object: permission under Law 3028/2002 may apply to commercial use. Only 550x518 px available: small use only.",
-    "ref": "https://www.livius.org/storage/9192/thermopylae_arrowheads_nam1.jpg"
-  },
   "c22s2-pass-coastline": {
     "file": "assets/img/c22s2-pass-coastline.jpg",
     "title": "View of the Thermopylae pass at the area of the Phocian wall, looking across the plain",
@@ -4846,6 +4832,31 @@
     "sourceSize": [
       2560,
       1920
+    ]
+  },
+  "c22s2-thermopylae-case": {
+    "file": "assets/img/c22s2-thermopylae-case.jpg",
+    "title": "Iron arrowheads and spearheads from Thermopyles",
+    "author": "Therese Clutario",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iron_arrowheads_and_spearheads_from_Thermopyles.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Iron_arrowheads_and_spearheads_from_Thermopyles.jpg",
+    "width": 1700,
+    "height": 1536,
+    "note": "",
+    "ref": "File:Iron arrowheads and spearheads from Thermopyles.jpg",
+    "credit": "originally posted to Flickr as Finds from Thermopyles",
+    "crop": [
+      0.11,
+      0,
+      0.83,
+      1
+    ],
+    "sourceSize": [
+      2048,
+      1536
     ]
   },
   "c23s1-athlit-ram": {
@@ -8922,23 +8933,29 @@
       3987
     ]
   },
-  "p3-opener-megara-hyblaia-aerial": {
-    "file": "assets/img/p3-opener-megara-hyblaia-aerial.jpg",
-    "title": "Megara Hyblaea vista dall'alto",
+  "p3-opener-megara-hyblaia-street": {
+    "file": "assets/img/p3-opener-megara-hyblaia-street.jpg",
+    "title": "Megara Hyblaea 05",
     "author": "Davide Mauro",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Megara_Hyblaea_vista_dall%27alto.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Megara_Hyblaea_05.jpg",
     "origin": "commons",
-    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Megara_Hyblaea_vista_dall%27alto.jpg",
-    "width": 2495,
-    "height": 2577,
+    "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Megara_Hyblaea_05.jpg/3840px-Megara_Hyblaea_05.jpg",
+    "width": 2600,
+    "height": 2222,
     "note": "",
-    "ref": "File:Megara Hyblaea vista dall'alto.jpg",
+    "ref": "File:Megara Hyblaea 05.jpg",
     "credit": "Own work",
+    "crop": [
+      0.22,
+      0,
+      0.78,
+      1
+    ],
     "sourceSize": [
-      2495,
-      2577
+      4272,
+      2848
     ]
   },
   "p4-opener-gate-all-nations": {
@@ -9403,8 +9420,8 @@
     "file": "assets/img/prologue-tiresias-krater.jpg",
     "title": "Odysseus consults the shade of Tiresias, Lucanian red-figure calyx-krater by the Dolon Painter, c. 380 BCE, Cabinet des Médailles, Paris 422",
     "author": "Dolon Painter; photograph by Marie-Lan Nguyen",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Calyx-krater_BnF_De_Ridder422_side_A_n01.jpg",
     "origin": "commons",
     "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Calyx-krater_BnF_De_Ridder422_side_A_n01.jpg/3840px-Calyx-krater_BnF_De_Ridder422_side_A_n01.jpg",

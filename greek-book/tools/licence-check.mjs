@@ -36,6 +36,9 @@ const OUT = path.resolve(opt('out', path.join(CACHE, 'results.json')));
 const MD = path.resolve(opt('md', path.join(CACHE, 'results.md')));
 const ONLY = opt('only', '') ? String(opt('only')).split(',') : null;
 const REFRESH = !!opt('refresh', false);
+// --verdicts FILE: JSON {id: {status: 'FAIL'|'OK'|..., note: '...'}} recording a human review of flagged files
+// (e.g. a photo of a printed photograph); applied after the automatic checks and shown as "manual".
+const VERDICTS = opt('verdicts', '') ? JSON.parse(fs.readFileSync(path.resolve(String(opt('verdicts'))), 'utf8')) : {};
 const UA = 'BookImageLicenceCheck/1.0 (open-licence re-verification script for an illustrated book; Node.js)';
 const COMMONS_API = 'https://commons.wikimedia.org/w/api.php';
 const LOWRES = 1000;
@@ -145,7 +148,12 @@ function wikitextLicences(wt) {
       if (k) out.add(k);
     }
   }
-  // photo license = {{...}} nested inside Art Photo is caught by the generic scan above (inner template)
+  // token scan catches licences inside nested templates, e.g. {{self|cc-by-sa-4.0|attribution={{...}}}}
+  const lic = text.replace(/<!--[\s\S]*?-->/g, '');
+  for (const m of lic.matchAll(/[{|]\s*(cc-by-sa-\d\.\d|cc-by-\d\.\d|cc-by-n[cd][\w.-]*|cc-zero|cc0|cc-by-sa-all|cc-by-sa \d\.\d)\s*[|}]/gi)) {
+    const k = templateKey(m[1].replace(' ', '-'));
+    if (k) out.add(k);
+  }
   return [...out];
 }
 function templateKey(t) {
@@ -329,7 +337,8 @@ async function checkCommons(items) {
           r.problems.push(`registry gives only the artwork/PD status, but the file page also carries a photo licence ${ccFound.map(pretty).join(' / ')} (3-D object or photographer's own licence): credit the photographer's licence`);
           r.correction = { license: pretty(ccFound[0]), author: m.Artist };
         } else r.status = 'OK';
-        if (regKey !== primary && primary && allowedKey(primary) && r.status === 'OK') r.flags.push(`multi-licensed: registry uses ${pretty(regKey)}, primary metadata licence ${pretty(primary)} (both valid)`);
+        if (regKey === 'pd' && allowedFound.includes('cc0') && r.status === 'OK') r.flags.push('photo is dedicated CC0 (artwork PD): registry "Public domain" is acceptable; "CC0" would be more exact');
+        if (regKey !== primary && primary && allowedKey(primary) && r.status === 'OK' && !(primary === 'pd' && /^by/.test(regKey))) r.flags.push(`multi-licensed: registry uses ${pretty(regKey)}, primary metadata licence ${pretty(primary)} (both valid)`);
       } else if (regKey === 'pd' && metaKeys.has('cc0') || regKey === 'cc0' && metaKeys.has('pd')) {
         r.status = 'DIFFERS_ALLOWED'; r.problems.push(`registry ${r.registryLicence} vs metadata ${pretty(primary)}`); r.correction = { license: m.LicenseShortName || pretty(primary) };
       } else {
@@ -360,15 +369,40 @@ async function checkCommons(items) {
     const descTxt = (m.ImageDescription + ' ' + (v.wt.match(/\|\s*description\s*=([\s\S]{0,800})/i) || [])[1]).replace(/\s+/g, ' ');
     const dm = descTxt.match(DOUBT_RE);
     const noCamera = own && !m.exif.Make && !m.exif.Model;
-    if (dm && own) r.doubts.push(`own-work claim, description mentions "${dm[0]}"`);
+    const filmScan = /scanned with|coolscan|film scan|slide scan|own (slide|negative)/i.test(v.wt);
+    if (dm && own && !(filmScan && /scan/i.test(dm[0]))) r.doubts.push(`own-work claim, description mentions "${dm[0]}"`);
     if (noCamera && dm) r.doubts.push('no camera EXIF (Make/Model) on an own-work file');
     if (/\{\{\s*(delete|copyvio|no permission|no license|no source|npd|nld|nsd|speedy|deletion request|dr)\b/i.test(v.wt)) r.doubts.push('file page carries a deletion / copyright-problem tag');
+    const panelCats = v.cats.concat((v.wt.match(/\[\[Category:[^\]]+\]\]/g) || [])).filter((c) => /(?<!pitsa )panels? and|\bpanels at|posters?|information (boards?|signs?)|display boards?|models at|reproductions? of|photographs? of photographs|book (pages|covers)|scans? of|postcards/i.test(c));
+    if (panelCats.length) r.doubts.push('file is categorised as a panel/print/reproduction: ' + panelCats.join('; '));
+    if (v.cats.length === 0 && /\[\[Category:[^\]]*(Panels|Posters|models at)/i.test(v.wt)) r.doubts.push('panel category in wikitext');
     r.ownWork = own; r.noCameraExif = noCamera;
+    // cross-check with the originating museum's own rights statement, when the file came from one
+    const walters = v.wt.match(/Walters Art Museum (artwork|license)[\s\S]*?accession number\s*=\s*([\w.]+)/i) || (/walters/i.test(v.wt) && v.wt.match(/accession number\s*=\s*([\d.]+)/i));
+    const getty = v.wt.match(/getty\.edu\/art\/collection\/objects?\/(\w+)/i);
+    it.museumCheck = walters ? { kind: 'walters', url: `https://art.thewalters.org/object/${walters[walters.length - 1]}/` } : getty ? { kind: 'getty', url: `https://www.getty.edu/art/collection/${/^\d+$/.test(getty[1]) ? 'objects' : 'object'}/${getty[1]}/` } : null;
   }
 }
 
 // ---------------------------------------------------------------------------
 // museums and other holders
+async function museumCrossCheck(items) {
+  for (const it of items) {
+    if (!it.museumCheck) continue;
+    const r = it.r;
+    try {
+      const rec = await get(it.museumCheck.url, { json: false });
+      const html = rec.body || '';
+      const ccs = [...new Set([...html.matchAll(/creativecommons\.org\/(?:licenses|publicdomain)\/[a-z0-9.\/-]+/gi)].map((m) => m[0]))];
+      const licField = (html.match(/"license":\s*"([^"]+)"/) || [])[1];
+      const keys = (licField ? [licField] : ccs).map(canon);
+      r.museumRights = `${it.museumCheck.kind} page ${it.museumCheck.url}: ${licField ? 'license="' + licField + '"' : 'CC links [' + ccs.join(', ') + ']'}`;
+      if (rec.status >= 400 || !keys.length) r.flags.push('museum cross-check inconclusive: ' + r.museumRights + ' (HTTP ' + rec.status + ')');
+      else if (keys.some((k) => k.startsWith('bad:')) && !keys.some((k) => k === 'cc0' || k === 'pd')) { r.status = 'FAIL'; r.problems.push('originating museum states a restrictive licence: ' + r.museumRights); }
+      else if (keys.includes('cc0') && canon(r.registryLicence) !== 'cc0') r.flags.push('museum confirms CC0 (' + r.museumRights + '); registry could read "CC0"');
+    } catch (e) { r.flags.push(`museum cross-check failed (${e instanceof HostBlocked ? 'host blocked' : e.message})`); }
+  }
+}
 async function checkMet(it) {
   const o = await get(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${it.h.key}`);
   const r = it.r;
@@ -526,6 +560,7 @@ async function main() {
   const commons = items.filter((x) => x.h.holder === 'commons');
   try { if (commons.length) await checkCommons(commons); }
   catch (e) { if (e instanceof HostBlocked) for (const x of commons) { x.r.status = 'UNVERIFIED'; x.r.problems.push('UNVERIFIED (host blocked: ' + e.message + ')'); } else throw e; }
+  await museumCrossCheck(commons);
   const others = items.filter((x) => x.h.holder !== 'commons' && x.h.holder !== 'none');
   let n = 0;
   for (const it of others) {
@@ -550,6 +585,14 @@ async function main() {
       it.r.problems.push(e instanceof HostBlocked ? `UNVERIFIED (host blocked: ${e.message})` : `error: ${e.message}`);
     }
     if (it.r.status === 'DIFFERS_ALLOWED' && !it.r.problems.length) it.r.problems.push(`registry "${it.r.registryLicence}" differs in wording from the holder's statement (${it.r.metaLicence})`);
+  }
+  for (const x of items) {
+    const v = VERDICTS[x.r.id];
+    if (!v) continue;
+    x.r.autoStatus = x.r.status;
+    if (v.status) x.r.status = v.status;
+    x.r.problems.push('manual review: ' + v.note);
+    if (v.correction) x.r.correction = v.correction;
   }
   const res = items.map((x) => x.r);
   await fsp.writeFile(OUT, JSON.stringify(res, null, 2));

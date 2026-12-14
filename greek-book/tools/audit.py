@@ -21,7 +21,7 @@ from collections import defaultdict, Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPREADS = os.path.join(ROOT, 'spreads')
 # spreads still being written or regenerated: skipped
-SKIP = ('p8-c99', 'p9-c06', 'p9-c07', 'p9-c08', 'p0-c00-s1', 'p0-c00-s2')
+SKIP = ('p9-c07', 'p9-c08', 'p0-c00-s2')
 BLOCK = {'p', 'div', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'figcaption', 'td', 'th', 'tr', 'text',
          'blockquote', 'aside', 'section', 'header', 'figure', 'ul', 'ol', 'dt', 'dd', 'br', 'time',
          'table', 'g', 'svg', 'footer', 'caption', 'title', 'desc'}
