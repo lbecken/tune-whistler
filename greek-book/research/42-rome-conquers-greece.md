@@ -51,7 +51,7 @@ Wikipedia was used only as a pointer. Anything not checked is **UNVERIFIED**.
 |---|---|---|
 | Polybius | c. 160s–120s; hostage from 167; at Carthage and Corinth in 146 | 0–80 years (eyewitness 168–146) |
 | Mummius inscription | c. 145–142 | 0–5 years |
-| Cicero | 79–43 | saw Corinth about 67 years after 146 |
+| Cicero | 79–43 | saw Corinth's ruins "when a young man" (c. 79–77, inferred) |
 | Livy | c. 27 BCE – 17 CE | about 190 years after 212; about 125 years after 146 |
 | Horace, *Epistles* 2.1 | c. 12 BCE (approximate) | 134 years after 146 |
 | Strabo | c. 20 CE | quotes Polybius about 165 years later |
@@ -824,7 +824,7 @@ Ptolemy XII (mother of Cleopatra **not known**) → Cleopatra VII. Her children:
 6. Polybius 9.10, I pp. 572–573: "wrong then, and wrong now"; "not with pictures and statues, but with dignity of character and greatness of soul."
 7. Strabo 8.6.23, tr. Jones, 1927, IV p. 201: "saw the soldiers playing dice on these".
 8. Velleius 1.13.4, tr. Shipley, 1924, p. 35: "if they lost them, they would have to replace them by new ones."
-9. Cicero, *Tusc.* 3.22.53, tr. C. D. Yonge, 1853: "I myself was more concerned at the ruined walls of Corinth than the Corinthians themselves were". (Context: Corinthians he met in the Peloponnese "when a young man".)
+9. Cicero, *Tusc.* 3.22.53, tr. C. D. Yonge, 1853: "I myself was more concerned at the ruined walls of Corinth, than the Corinthians themselves were". (Context: Corinthians he met in the Peloponnese "when a young man".)
 10. Plutarch, *Sulla* 13.4, tr. Perrin, 1916, p. 369: "I was not sent to Athens … to learn its history, but to subdue its rebels."
 11. *Sulla* 14.5, p. 371: "he forgave a few for the sake of many, the living for the sake of the dead".
 12. Plutarch, *Cicero* 4.7, tr. Perrin, 1919, p. 93: "Greece I pity for her sad fortune".
@@ -987,12 +987,12 @@ Not opened: Livy 45.34; Kallet-Marx 1995; Romano 1994; Millis 2006; Polybius boo
 
 | Tag | Count | Claims |
 |---|---|---|
-| OK | 51 | 1.2, 1.3, 1.5, 1.8, 1.9, 1.10, 1.12, 1.13, 1.14, 1.15, 1.16, 1.20, 1.21, 1.22, 1.23, 1.25, 1.27, 1.29, 1.34, 1.35, 1.40, 1.42, 1.43; 2.1, 2.3, 2.4, 2.5, 2.6, 2.9, 2.10, 2.11, 2.12, 2.13, 2.14, 2.15, 2.16, 2.17, 2.21, 2.22, 2.23, 2.26, 2.27, 2.28, 2.29, 2.30, 2.31, 2.34, 2.36, 2.39, 2.41, 2.43, 2.44 |
-| FIXED | 24 | 1.1, 1.7, 1.11, 1.18, 1.19, 1.24, 1.26, 1.30, 1.31, 1.36, 1.37, 1.38, 1.39; 2.7, 2.8, 2.20, 2.25, 2.32, 2.33, 2.35, 2.37, 2.40, 2.42 |
+| OK | 52 | 1.2, 1.3, 1.5, 1.8, 1.9, 1.10, 1.12, 1.13, 1.14, 1.15, 1.16, 1.20, 1.21, 1.22, 1.23, 1.25, 1.27, 1.29, 1.34, 1.35, 1.40, 1.42, 1.43; 2.1, 2.3, 2.4, 2.5, 2.6, 2.9, 2.10, 2.11, 2.12, 2.13, 2.14, 2.15, 2.16, 2.17, 2.21, 2.22, 2.23, 2.26, 2.27, 2.28, 2.29, 2.30, 2.31, 2.34, 2.36, 2.39, 2.41, 2.43, 2.44 |
+| FIXED | 23 | 1.1, 1.7, 1.11, 1.18, 1.19, 1.24, 1.26, 1.30, 1.31, 1.36, 1.37, 1.38, 1.39; 2.7, 2.8, 2.20, 2.25, 2.32, 2.33, 2.35, 2.37, 2.40, 2.42 |
 | HEDGE | 11 | 1.4, 1.6, 1.17, 1.28, 1.32, 1.33; 2.2, 2.18, 2.19, 2.24, 2.38 |
 | CUT | 1 | 1.41 |
 
-Total 87 (spread 1: 22 OK, 13 FIXED, 6 HEDGE, 1 CUT, plus 1.23 whose wording was adjusted under OK; spread 2: 29 OK, 10 FIXED, 5 HEDGE).
+Total 87 (spread 1: 23 OK, 13 FIXED, 6 HEDGE, 1 CUT; spread 2: 29 OK, 10 FIXED, 5 HEDGE, 0 CUT). Minor wording or locus changes inside OK claims (1.3, 1.14, 1.23) are listed under Corrections.
 
 ### Corrections
 
@@ -1166,7 +1166,7 @@ Nothing in the safe list below contradicts these.
 9. In one clause: Rome took Syracuse in 212 (Chapter 40).
 10. At Cynoscephalae in Thessaly (197), in mist, Flamininus beat Philip V of Macedon. Flamininus had been made consul "not yet thirty years old" (Plutarch); he was about 31.
 11. Polybius: "the Romans lost seven hundred men; the Macedonians eight thousand killed, and not less than five thousand taken prisoners" (18.27, tr. Shuckburgh, 1889). The Macedonians held their pikes upright to surrender.
-12. Why the legion won (Diagram 1): the phalanx was 16 deep with pikes of 14 cubits, 10 projecting, so five points faced each enemy; but it needed level, clear ground, and it was "exceedingly rare to find a piece of country of twenty stades" like that (Polybius 18.31, tr. Shuckburgh, 1889).
+12. Why the legion won (Diagram 1): the phalanx was 16 deep with pikes of 14 cubits, 10 projecting, so five pike-points stood in front of each man in the front rank; but it needed level, clear ground, and it was "exceedingly rare to find a piece of country of twenty stades" like that (Polybius 18.31, tr. Shuckburgh, 1889).
 13. At the Isthmian Games of 196 a herald declared eight peoples "free, without garrison, or tribute, in full enjoyment of the laws of their respective countries" (Polybius 18.46, tr. Shuckburgh, 1889). The crowd "nearly crushed him to death".
 14. A story Plutarch tells, about 300 years later: the shout was so loud that ravens flying over fell into the stadium.
 15. The catch: Polybius says Flamininus kept Acrocorinth, Chalcis and Demetrias, the forts Philip called "the shackles of Greece"; Plutarch says he got them freed too. The two writers disagree.
@@ -1181,7 +1181,7 @@ Nothing in the safe list below contradicts these.
 24. Pausanias, about 310 years later: most Corinthians fled at nightfall; soon after the battle Mummius stormed the city and set it on fire. "Most of the people found in it were massacred by the Romans, and Mummius sold the women and children" (tr. Frazer, 1898).
 25. Polybius was there. Strabo reports: "he says that he was present and saw paintings that had been flung to the ground and saw the soldiers playing dice on these" (tr. Jones, 1927).
 26. Velleius: "Lucius Mummius destroyed Corinth to her very foundations"; he warned the shippers that "if they lost them, they would have to replace them by new ones" (tr. Shipley, 1924).
-27. Cicero, recalling his youth: "I myself was more concerned at the ruined walls of Corinth than the Corinthians themselves were" (*Tusculans* 3.22.53, tr. C. D. Yonge, 1853).
+27. Cicero, recalling his youth: "I myself was more concerned at the ruined walls of Corinth, than the Corinthians themselves were" (*Tusculans* 3.22.53, tr. C. D. Yonge, 1853; the 1853 printing has the comma).
 28. Mummius's own inscription, the only words from the time: "Under his leadership, auspices and command Achaia was captured and Corinth destroyed" (literal translation).
 29. Corinth was destroyed as a city, but people still lived and worked on the site: excavators find a small, permanent community and pottery made there again within a generation. Julius Caesar refounded it as a Roman colony.
 30. Rome ruled Greece from 146; it was the province of Achaea at the latest by 27 BCE.
