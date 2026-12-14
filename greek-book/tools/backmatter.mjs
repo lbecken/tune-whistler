@@ -484,15 +484,19 @@ ${extraHead}
     return pats.map(p => {
       const lower = /^[a-z]/.test(p) && !t.cs;
       const src = lower ? `[${p[0]}${p[0].toUpperCase()}]${p.slice(1)}` : p;
-      return { re: new RegExp(B + '(?:' + src + ')' + E, 'u'), reCaps: new RegExp(B + '(?:' + src + ')' + E, 'iu') };
+      const re = new RegExp(B + '(?:' + src + ')' + E, 'u');
+      return { re, reCaps: t.cs ? re : new RegExp(B + '(?:' + src + ')' + E, 'iu') };
     });
   };
+  const allowed = (t, s) => (!t.in || t.in.some(x => s.name.startsWith(x))) && (!t.notIn || !t.notIn.some(x => s.name.startsWith(x)));
   const results = [];
   const zero = [];
+  const hitLog = [];
   for (const t of terms) {
     if (t.see) { results.push({ t, see: t.see }); continue; }
     const res = compile(t);
-    const hits = sources.filter(s => { const x = texts.get(s); return res.some(r => r.re.test(x.html) || r.reCaps.test(x.svg)); });
+    const hits = sources.filter(s => { if (!allowed(t, s)) return false; const x = texts.get(s); return res.some(r => r.re.test(x.html) || r.reCaps.test(x.svg)); });
+    hitLog.push(`${t.t}${t.q ? ` (${t.q})` : ''}\t${hits.length}\t${hits.map(s => s.name.replace(/^(p\d-c\d+(?:-s\d+)?).*/, '$1')).join(' ')}`);
     if (!hits.length) { zero.push(t.t + (t.q ? ` (${t.q})` : '')); continue; }
     const pch = new Set([...(t.main || []), pointers.get(fold(t.ww || t.t))].filter(Boolean).map(Number));
     const bold = new Set(hits.filter(s => s.chapter && (pch.has(+s.chapter) || res.some(r => r.re.test(s.title)) || res.some(r => r.re.test(visibleText((s.body.match(/<h1\b[\s\S]*?<\/h1>/i) || [''])[0]))))));
@@ -535,6 +539,7 @@ ${extraHead}
     cssFn: indexCSS, itemsFn: iItems,
   });
   if (browser) await browser.close();
+  if (dumpDir) fs.writeFileSync(path.join(dumpDir, '_hits.tsv'), hitLog.join('\n') + '\n');
 
   // ---------------------------------------------------------- summary
   const licCount = [...licSeen].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ');
