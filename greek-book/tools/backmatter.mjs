@@ -38,7 +38,8 @@ const HEAD_H = 2 * (ROW + GAP);                     // r1 .. r3 (header rows plu
 const PAGE_W = 12 * 12.17 + 11 * 4;                 // c1 .. c12e = 190.04
 const NCOL = 5, CGAP = 3.6;
 const COL_W = (PAGE_W - (NCOL - 1) * CGAP) / NCOL;
-const SAFE = 1.2;                                   // mm left free at the foot of every column
+const SAFE = 1.2;
+const THROUGHOUT = 30;                             // index: a term on more spreads than this prints only its main pages + "and throughout"                                   // mm left free at the foot of every column
 
 // ---------------------------------------------------------------- helpers
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -510,6 +511,7 @@ ${extraHead}
   const results = [];
   const zero = [];
   const hitLog = [];
+  const noMain = [];
   for (const t of terms) {
     if (t.see) { results.push({ t, see: t.see }); continue; }
     const res = compile(t);
@@ -517,7 +519,7 @@ ${extraHead}
     hitLog.push(`${t.t}${t.q ? ` (${t.q})` : ''}\t${hits.length}\t${hits.map(s => s.name.replace(/^(p\d-c\d+(?:-s\d+)?).*/, '$1')).join(' ')}`);
     if (!hits.length) { zero.push(t.t + (t.q ? ` (${t.q})` : '')); continue; }
     const pch = new Set([...(t.main || []), pointers.get(fold(t.ww || t.t))].filter(Boolean).map(Number));
-    const bold = new Set(hits.filter(s => s.chapter && (pch.has(+s.chapter) || res.some(r => r.re.test(s.title)) || res.some(r => r.re.test(visibleText((s.body.match(/<h1\b[\s\S]*?<\/h1>/i) || [''])[0]))))));
+    const bold = new Set(hits.filter(s => (t.ms || []).some(x => s.name.startsWith(x)) || s.chapter && (pch.has(+s.chapter) || res.some(r => r.re.test(s.title)) || res.some(r => r.re.test(visibleText((s.body.match(/<h1\b[\s\S]*?<\/h1>/i) || [''])[0]))))));
     // merge consecutive spreads of the same weight into ranges
     const runs = [];
     for (const s of hits) {
@@ -525,7 +527,9 @@ ${extraHead}
       if (last && last.b === b && s.pages[0] <= last.to + 2 && s.pages[0] > last.to) last.to = s.pages[s.pages.length - 1];
       else runs.push({ from: s.pages[0], to: s.pages[s.pages.length - 1], b });
     }
-    results.push({ t, runs, n: hits.length });
+    const many = hits.length > THROUGHOUT;
+    if (many && !runs.some(u => u.b)) noMain.push(t.t);
+    results.push({ t, runs: many ? runs.filter(u => u.b) : runs, n: hits.length, many });
   }
   const sortKey = t => fold(t.t.replace(/^(the|a) /i, '')).replace(/[^a-z0-9 ]/g, '') + ' ' + fold(t.q || '');
   results.sort((a, b) => sortKey(a.t).localeCompare(sortKey(b.t)));
@@ -536,9 +540,10 @@ ${extraHead}
     for (const r of results) {
       const L = sortKey(r.t)[0].toUpperCase();
       if (L !== letter) { letter = L; items.push({ html: `<h2 class="${S}-h">${L}</h2>`, keep: true, head: true }); }
-      const body = r.see ? ` <i>see</i> ${esc(r.see)}` : ' ' + r.runs.map(u => { const x = range(u.from, u.to); return `<span class="${S}-r">${u.b ? `<b>${x}</b>` : x}</span>`; }).join(', ');
+      const body = r.see ? ` <i>see</i> ${esc(r.see)}` : ' ' + r.runs.map(u => { const x = range(u.from, u.to); return `<span class="${S}-r">${u.b ? `<b>${x}</b>` : x}</span>`; }).join(', ')
+      const thr = r.many ? `${r.runs.length ? ', ' : ''}<span class="${S}-r">and throughout</span>` : '';
       const prev = items[items.length - 1], afterHead = prev && prev.head;
-      items.push({ html: `<p class="${S}-e">${label(r.t).replace('class="Q"', `class="${S}-q"`)}<span class="${S}-p">${body}</span></p>`, keep: afterHead });
+      items.push({ html: `<p class="${S}-e">${label(r.t).replace('class="Q"', `class="${S}-q"`)}<span class="${S}-p">${body}${r.see ? '' : thr}</span></p>`, keep: afterHead });
     }
     return items;
   };
@@ -555,7 +560,7 @@ ${extraHead}
     .${S} .${S}-p i { font-family: var(--f-serif); color: var(--ink); }`;
   const iOut = await render({
     prefix: INDEX_PREFIX, slug: INDEX_SLUG, title: 'Index',
-    standfirst: `People, places, gods, things and ideas, with the pages where they appear. <b>Bold numbers</b> mark the main story; most pages come in pairs because the book is built in two-page spreads.`,
+    standfirst: `People, places, gods, things and ideas, with the pages where they appear. <b>Bold numbers</b> mark the main story; most pages come in pairs because the book is built in two-page spreads. Where a name is on almost every page, only its main story is given, then “and throughout”.`,
     cssFn: indexCSS, itemsFn: iItems,
   });
   if (browser) await browser.close();
@@ -571,8 +576,9 @@ ${extraHead}
   console.log(`credits: ${fieldGaps.length} used images missing author/licence/source${fieldGaps.length ? ': ' + fieldGaps.join(', ') : ''}`);
   console.log(`credits: wrote ${cOut.written.join(', ')}${cOut.removed.length ? `; removed ${cOut.removed.join(', ')}` : ''}; full links -> dist/credits-full.txt`);
   console.log(`index: ${terms.length} terms (${results.filter(r => r.see).length} cross-references), searched ${sources.length} spreads; ${zero.length} with no hits${zero.length ? ': ' + zero.join('; ') : ''}`);
-  const heavy = results.filter(r => r.n > 30).map(r => `${r.t.t} (${r.n})`);
-  if (heavy.length) console.log(`index: on more than 30 spreads: ${heavy.join(', ')}`);
+  const heavy = results.filter(r => r.many).map(r => `${r.t.t} (${r.n})`);
+  if (heavy.length) console.log(`index: on more than ${THROUGHOUT} spreads, printed as main pages + "and throughout": ${heavy.join(', ')}`);
+  if (noMain.length) console.log(`index: WARNING no main treatment found for: ${noMain.join(', ')} (add "main" in tools/index-terms.json)`);
   console.log(`index: wrote ${iOut.written.join(', ')}${iOut.removed.length ? `; removed ${iOut.removed.join(', ')}` : ''}`);
 }
 
