@@ -8235,24 +8235,24 @@
     "credit": "The Metropolitan Museum of Art, Bequest of Cora Timken Burnett, 1956 (57.51.21)",
     "assessment": "highlight"
   },
-  "c43s2-walters-w527-pearl-script": {
-    "file": "assets/img/c43s2-walters-w527-pearl-script.jpg",
-    "title": "Gospel Book, Constantinople, ca. 1000, fol. 3v: pearl script (Walters Art Museum, W.527)",
-    "author": "The Walters Art Museum",
-    "license": "CC BY 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-    "source": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W527/",
+  "c43s2-met-jaharis-lectionary": {
+    "file": "assets/img/c43s2-met-jaharis-lectionary.jpg",
+    "title": "Jaharis Byzantine Lectionary, made in Constantinople, ca. 1100: a text page in minuscule (The Metropolitan Museum of Art, 2007.286)",
+    "author": "The Metropolitan Museum of Art",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/477499",
     "origin": "url",
-    "originalUrl": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/W527/data/W.527/sap/W527_000010_sap.jpg",
-    "width": 1149,
-    "height": 1656,
-    "note": "Digital Walters page text: CC BY 3.0 Unported (as the Ch43 log). The page's DC rights meta tag reads CC BY-NC-SA 3.0: flagged to the editor. Cropped to the page.",
-    "ref": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/W527/data/W.527/sap/W527_000010_sap.jpg",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/md/original/DP345204.jpg",
+    "width": 1815,
+    "height": 2600,
+    "note": "Met Open Access object 477499 (isPublicDomain true); additional image. Replaces the Walters W.527 page, whose metadata rights tag reads CC BY-NC-SA 3.0.",
+    "ref": "https://images.metmuseum.org/CRDImages/md/original/DP345204.jpg",
     "crop": [
+      0.12,
       0.07,
-      0.045,
-      0.87,
-      0.92
+      0.8,
+      0.86
     ]
   },
   "cover-exekias-dionysus-cup": {
