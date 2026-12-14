@@ -22,16 +22,15 @@
     .p0c00s1 .p0c00s1-ded p { margin: 0; font: italic 400 15pt/21pt var(--f-display); color: var(--ink); text-wrap: balance; }
     .p0c00s1 .p0c00s1-ded::before { content: ""; display: block; width: 10mm; height: .35mm; margin: 0 auto 5mm; background: var(--gold); }
 
-    .p0c00s1 .p0c00s1-colo { align-self: stretch; border-top: .25mm solid var(--rule); padding-top: 3.4mm; text-align: left;
-      display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; row-gap: 1.6mm; font: 400 7.6pt/10.2pt var(--f-sans); color: var(--ink-soft); }
+    .p0c00s1 .p0c00s1-colo { width: 104mm; border-top: .25mm solid var(--rule); padding-top: 4mm; display: flex; flex-direction: column; gap: 1.5mm;
+      font: 400 7.6pt/10.2pt var(--f-sans); color: var(--ink-soft); text-wrap: balance; }
     .p0c00s1 .p0c00s1-colo p { margin: 0; }
-    .p0c00s1 .p0c00s1-colo .p0c00s1-yr { grid-column: 1 / -1; font: 700 7.4pt/1.2 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
   </style>
 
   <!-- the painting runs from the left trim across the spine; the right-hand Siren lands on the title page, well clear of the gutter -->
   <figure class="hero p0c00s1-art" style="grid-column: bleed-l / c14e; grid-row: bleed-t / bleed-b">
     <img data-img="cover-waterhouse-ulysses-sirens" alt="Odysseus, tied to the mast of his ship, strains towards the bird-winged Sirens while his crew row on: John William Waterhouse, Ulysses and the Sirens, 1891">
-    <figcaption class="left"><b>Ulysses and the Sirens.</b> John William Waterhouse painted this in 1891 (detail); it hangs in the National Gallery of Victoria, Melbourne. Wax in the crew’s ears, Odysseus tied to the mast, they sail past the singers. <span class="xref" data-chapter="8">Chapter 8</span></figcaption>
+    <figcaption class="left"><b>Ulysses and the Sirens.</b> John William Waterhouse, 1891 (detail); National Gallery of Victoria, Melbourne. Wax in the crew’s ears, Odysseus tied to the mast, they sail past the singers. <span class="xref" data-chapter="8">Chapter 8</span></figcaption>
   </figure>
 
   <div class="p0c00s1-col" style="grid-column: c16 / c24e; grid-row: r1 / r12e">
@@ -49,11 +48,11 @@
     </div>
 
     <div class="p0c00s1-colo">
-      <p class="p0c00s1-yr">Made in 2026.</p>
+      <p>Made in 2026.</p>
       <p>Maps, diagrams and timelines were drawn for this book.</p>
-      <p>Dates are BCE and CE.</p>
       <p>Photographs come from open-access museum collections and photographers who share their work; every picture is credited at the back.</p>
       <p>Ancient texts are quoted from older translations that are free to read; each is credited where it appears.</p>
+      <p>Dates are BCE and CE.</p>
     </div>
   </div>
 

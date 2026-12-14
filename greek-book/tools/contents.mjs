@@ -142,21 +142,21 @@ function buildModel() {
 const THUMB_POS = { 1: '50% 45%', 2: '50% 30%', 3: '50% 50%', 4: '50% 40%', 5: '50% 55%', 6: '50% 30%', 7: '50% 22%', 8: '60% 45%' };
 
 function ribbonSample() {
-  // a small copy of the foot-of-page ribbon: the eight part segments in their proportions, one drawn taller
+  // a small copy of the foot-of-page ribbon (same segment widths as build.mjs), drawn for a Chapter 8 spread:
+  // Part II taller, and the pointer at c. 725–675 BCE, the dates the Odyssey spreads carry
   const list = Object.entries(PARTS).filter(([k]) => k !== '0').map(([k, p]) => ({ n: +k, ...p }));
   const W = 34, tot = list.reduce((s, p) => s + p.w, 0);
-  let x = 0, s = '';
+  { let acc = 0; for (const p of list) { p.x0 = acc / tot * W; acc += p.w; p.x1 = acc / tot * W; } }
+  const X = y => { for (const p of list) if (y <= p.to) return p.x0 + (Math.max(y, p.from) - p.from) / (p.to - p.from) * (p.x1 - p.x0); return W; };
   const cur = 2;
-  let cx0 = 0, cx1 = 0;
+  let s = '';
   for (const p of list) {
-    const w = p.w / tot * W;
     const isCur = p.n === cur;
-    if (isCur) { cx0 = x; cx1 = x + w; }
-    s += `<rect x="${(x + .15).toFixed(2)}" y="${isCur ? 3.4 : 4.3}" width="${(w - .3).toFixed(2)}" height="${isCur ? 3 : 1.4}" style="fill: var(--p${p.n})" opacity="${isCur ? 1 : .62}"/>`;
-    x += w;
+    s += `<rect x="${(p.x0 + .12).toFixed(2)}" y="${isCur ? 4.6 : 5.1}" width="${(p.x1 - p.x0 - .24).toFixed(2)}" height="${isCur ? 2 : 1}" style="fill: var(--p${p.n})" opacity="${isCur ? 1 : .62}"/>`;
   }
-  const b0 = cx0 + (cx1 - cx0) * .55, b1 = cx0 + (cx1 - cx0) * .8;
-  s += `<path d="M${b0.toFixed(2)} 3.4 V1.6 H${b1.toFixed(2)} V3.4" fill="none" stroke="#1E1A17" stroke-width=".3"/>`;
+  const a = X(-725), b = X(-675), m = (a + b) / 2;
+  s += `<path d="M${(m - .8).toFixed(2)} 3.4 L${(m + .8).toFixed(2)} 3.4 L${m.toFixed(2)} 4.5 Z" style="fill: var(--ink)"/>`;
+  s += `<text x="${Math.max(m, 9).toFixed(2)}" y="2.6" text-anchor="middle" class="p0c00s2-rbl">c. 725–675 BCE</text>`;
   return `<svg class="p0c00s2-rib" viewBox="0 0 ${W} 7" aria-hidden="true">${s}</svg>`;
 }
 
@@ -169,7 +169,7 @@ function render(model) {
 
   const partBlock = (p, col) => {
     const chapters = p.chapters.map(c =>
-      `<li><span class="p0c00s2-n">${c.n}</span><span class="p0c00s2-t">${escT(c.title)}</span><span class="p0c00s2-pg">${c.spreads[0].pages[0]}</span></li>`).join('\n          ');
+      `<li><span class="p0c00s2-n">${c.n}</span><span class="p0c00s2-t">${esc(c.title)}</span><span class="p0c00s2-pg">${c.spreads[0].pages[0]}</span></li>`).join('\n          ');
     const extras = p.extras.map(e =>
       `<li class="p0c00s2-tl"><span class="p0c00s2-n"></span><span class="p0c00s2-t">${e.timeline ? '<b>Timeline</b> ' : ''}${esc(e.timeline ? e.title.replace(/^.*?(at a Glance)$/i, (m, g) => cap(g)) : e.title)}</span><span class="p0c00s2-pg">${e.page}</span></li>`).join('\n          ');
     const thumb = p.thumb ? `<img data-img="${esc(p.thumb)}" alt="" style="--pos: ${THUMB_POS[p.n] || '50% 50%'}">` : '';
@@ -255,7 +255,8 @@ function render(model) {
     .p0c00s2 .p0c00s2-key p { margin: 0; font: 400 7.8pt/10.2pt var(--f-sans); color: var(--ink); text-wrap: pretty; }
     .p0c00s2 .p0c00s2-key p b { font-weight: 700; }
     .p0c00s2 .p0c00s2-smp { min-height: 7mm; display: flex; align-items: center; }
-    .p0c00s2 .p0c00s2-rib { width: 34mm; height: 7mm; display: block; }
+    .p0c00s2 .p0c00s2-rib { width: 34mm; height: 7mm; display: block; overflow: visible; }
+    .p0c00s2 .p0c00s2-rbl { font: 700 2.6px var(--f-sans); fill: var(--ink); letter-spacing: .02em; }
     .p0c00s2 .p0c00s2-sw { display: flex; gap: .45mm; width: 34mm; }
     .p0c00s2 .p0c00s2-sw span { flex: 1 1 auto; height: 5.4mm; padding: 0 .5mm; display: grid; place-items: center; font: 700 7.2pt/1 var(--f-display); color: var(--paper); }
     .p0c00s2 .p0c00s2-x { font: 700 8pt/1 var(--f-sans); color: var(--p2); white-space: nowrap; }
@@ -294,12 +295,12 @@ function render(model) {
     <h2>How to Use This Book</h2>
     <div class="p0c00s2-keys">
       <div class="p0c00s2-key"><div class="p0c00s2-smp">${ribbonSample()}</div>
-        <p><b>The timeline ribbon</b> at the foot of the pages runs from 3000 BCE to today. A bracket marks the years the spread is about.</p></div>
+        <p><b>The timeline ribbon</b> at the foot of the pages runs from 3000 BCE to today. A bracket or pointer marks the years the spread is about.</p></div>
       <div class="p0c00s2-key"><div class="p0c00s2-smp"><span class="p0c00s2-hm">we are told · about</span></div>
         <p><b>Honesty markers.</b> Ancient numbers and stories are not always facts: “we are told”, “about” and “probably” show where the evidence is thin.</p></div>
       <div class="p0c00s2-key"><div class="p0c00s2-smp"><div class="p0c00s2-sw">${parts.map(p => `<span style="background: var(--p${p.n})">${esc(p.roman)}</span>`).join('')}</div></div>
         <p><b>Part colors.</b> Each of the ${words[nParts] || nParts} parts has its own color, on the tab at the top of the page and in headings.</p></div>
-      <div class="p0c00s2-key"><div class="p0c00s2-smp"><span class="p0c00s2-src">Homer, <i>Odyssey</i> 8.521–22 (tr. Butcher and Lang, 1879)</span></div>
+      <div class="p0c00s2-key"><div class="p0c00s2-smp"><span class="p0c00s2-src">Homer, <i>Odyssey</i> 8.521–22<br><span class="p0c00s2-nw">(tr. Butcher and Lang, 1879)</span></span></div>
         <p><b>Source credits.</b> Every quotation names its author, the place in the work, its translator and the year of the translation.</p></div>
       <div class="p0c00s2-key"><div class="p0c00s2-smp"><span class="p0c00s2-x">→ Chapter 8</span></div>
         <p><b>Arrows</b> send you to the chapter where a person, place or idea is told in full.</p></div>
