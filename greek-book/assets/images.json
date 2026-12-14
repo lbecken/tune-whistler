@@ -8388,6 +8388,45 @@
       0.92
     ]
   },
+  "c44s2-herculaneum-papyrus": {
+    "file": "assets/img/c44s2-herculaneum-papyrus.jpg",
+    "title": "Charred Herculaneum papyrus fragment PHerc. 1103 (Stabile et al. 2021, Scientific Reports, Fig.; contrast enhanced)",
+    "author": "Sara Stabile, Francesca Palermo, Inna Bukreeva, Daniela Mele, Vincenzo Formoso, Roberto Bartolino & Alessia Cedola",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Herculaneum_papyri.jpg",
+    "origin": "commons",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Herculaneum_papyri.jpg",
+    "width": 903,
+    "height": 1618,
+    "note": "",
+    "ref": "File:Herculaneum papyri.jpg",
+    "credit": "https://www.nature.com/articles/s41598-020-80458-z",
+    "crop": [
+      0.015,
+      0.065,
+      0.45,
+      0.93
+    ],
+    "sourceSize": [
+      2006,
+      1740
+    ]
+  },
+  "c44s2-ink-prediction": {
+    "file": "assets/img/c44s2-ink-prediction.jpg",
+    "title": "Herculaneum fragment results: A reference photograph, B integral texture image, C network-generated ink prediction image, D network-generated photorealistic rendering (Parker et al. 2019, PLoS One 14: e0215775, Fig 5)",
+    "author": "C. S. Parker, S. Parsons, J. Bandy, C. Chapman, F. Coppens, W. B. Seales (Parker et al. 2019, PLoS One 14: e0215775, Fig 5)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://doi.org/10.1371/journal.pone.0215775",
+    "origin": "url",
+    "originalUrl": "https://journals.plos.org/plosone/article/figure/image?size=original&id=10.1371/journal.pone.0215775.g005",
+    "width": 2010,
+    "height": 1185,
+    "note": "",
+    "ref": "https://journals.plos.org/plosone/article/figure/image?size=original&id=10.1371/journal.pone.0215775.g005"
+  },
   "c45s1-british-museum": {
     "file": "assets/img/c45s1-british-museum.jpg",
     "title": "British Museum, London: Ionic colonnade of the south front",
