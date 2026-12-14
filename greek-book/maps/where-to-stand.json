@@ -53,16 +53,16 @@
   {
    "text": "IONIAN SEA",
    "kind": "sea",
-   "lon": 18.2,
-   "lat": 39.15,
+   "lon": 17.95,
+   "lat": 39.35,
    "rotate": -58,
    "size": 9.5
   },
   {
    "text": "MEDITERRANEAN SEA",
    "kind": "sea",
-   "lon": 14.6,
-   "lat": 35.45,
+   "lon": 21.45,
+   "lat": 35.17,
    "size": 9
   },
   {
@@ -71,6 +71,13 @@
    "lon": 24.3,
    "lat": 36.1,
    "size": 7.6
+  },
+  {
+   "text": "ASIA MINOR",
+   "kind": "region",
+   "lon": 28.55,
+   "lat": 38.55,
+   "size": 8.4
   },
   {
    "text": "CRETE",
@@ -198,7 +205,7 @@
    "size": 8.2,
    "weight": 600,
    "gap": 1.6,
-   "pos": "S"
+   "pos": "E"
   },
   {
    "text": "Syracuse",
@@ -210,7 +217,7 @@
    "size": 8.2,
    "weight": 600,
    "gap": 1.6,
-   "pos": "W"
+   "pos": "NW"
   },
   {
    "text": "Olympia",
