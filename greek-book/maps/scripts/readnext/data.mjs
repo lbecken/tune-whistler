@@ -24,7 +24,7 @@ export const homer = [
 export const words = {
   intro: 'Every ancient writer this book quotes is in an old translation, free online, for example at Perseus, LacusCurtius or Project Gutenberg.',
   items: [
-    { yr: '1920<small>–25</small>', t: 'Herodotus', by: 'tr. A. D. Godley · Loeb, 1920–25',
+    { yr: '1920<small>–25</small>', t: 'Herodotus', by: 'tr. A. D. Godley · Loeb, 1920–24',
       why: `A careful inquirer or a teller of tall tales? Read him and decide: Chapters 20 to 23 quote him on the Persian Wars. ${x(24)}` },
     { yr: '1892', t: 'Plato', by: 'tr. B. Jowett, 1892',
       why: `Socrates and his questions, in the translation behind ${x(34)}` },
