@@ -1,0 +1,211 @@
+<section class="spread p8c45s2" data-part="8" data-chapter="45" data-title="Greece Is Everywhere" data-from="1850" data-to="2026" data-dates="From Much Wenlock to EPIC, 1850–2026 CE">
+
+  <style>
+    /* scoped to this spread: Chapter 45, spread 2 (p8-c45-s2): the Games come back; myth retold; EPIC, the ending */
+    .p8c45s2 { --anc: #66752F; --inv: #B9502B; --part: #C9A25A; }
+    .p8c45s2 .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p8c45s2 .xref::before { content: "\2192\2009"; }
+    .p8c45s2 .chapter-head h1 { font-size: 50pt; line-height: .9; }
+    .p8c45s2 .standfirst { font-size: 12.6pt; line-height: 16.6pt; margin: 0; }
+    .p8c45s2 .p8c45s2-cap { font: 400 7.5pt/9.8pt var(--f-sans); color: var(--ink-soft); margin: 0; }
+    .p8c45s2 .p8c45s2-cap b { color: var(--ink); }
+
+    /* band labels */
+    .p8c45s2 .p8c45s2-band { font: 700 7pt/1 var(--f-sans); letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+    .p8c45s2 .p8c45s2-band span { color: var(--ink-soft); margin-right: 1.6mm; }
+
+    /* left column: the story of the revival */
+    .p8c45s2 .p8c45s2-col { display: flex; flex-direction: column; gap: 3.4mm; min-height: 0; border-top: .6mm solid var(--accent); padding-top: 2.2mm; }
+    .p8c45s2 .p8c45s2-col .text { font-size: 9pt; line-height: 12.6pt; }
+    .p8c45s2 .p8c45s2-col .text h3 { margin-top: 2mm; }
+    .p8c45s2 .p8c45s2-col .text h3:first-child { margin-top: 0; }
+    .p8c45s2 .p8c45s2-col .text p + p { text-indent: 0; margin-top: 1.4mm; }
+    .p8c45s2 .p8c45s2-pair { display: grid; grid-template-columns: 17mm 1fr; gap: 2.6mm; align-items: center; }
+    .p8c45s2 .p8c45s2-pair img { width: 17mm; height: 22mm; object-fit: cover; display: block; }
+    .p8c45s2 .p8c45s2-col .box.myth { margin-top: auto; }
+    /* "today" inset on the hero */
+    .p8c45s2 .p8c45s2-inset { margin: 3mm 0 0 0; z-index: 2; align-self: start; background: var(--paper); padding: 1.4mm 1.4mm 2mm; box-shadow: 0 .8mm 2.4mm rgba(20,12,4,.35); display: flex; flex-direction: column; gap: 1.4mm; }
+    .p8c45s2 .p8c45s2-inset img { width: 100%; height: 23mm; object-fit: cover; object-position: 50% 40%; display: block; }
+    .p8c45s2 .p8c45s2-inset figcaption { font: 400 7pt/9pt var(--f-sans); color: var(--ink-soft); }
+    .p8c45s2 .p8c45s2-inset figcaption b { color: var(--ink); }
+
+    /* the sorter: ancient or invented? */
+    .p8c45s2 .p8c45s2-sort { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: flex; flex-direction: column; min-height: 0; }
+    .p8c45s2 .p8c45s2-sort h2 { font: 600 21pt/1 var(--f-display); color: var(--ink); margin: 0; white-space: nowrap; }
+    .p8c45s2 .p8c45s2-sorthead { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; margin-bottom: 2.2mm; }
+    .p8c45s2 .p8c45s2-sorthead p { margin: 0; max-width: 58mm; text-align: right; text-wrap: balance; font: italic 400 8.4pt/11pt var(--f-serif); color: var(--ink-soft); }
+    .p8c45s2 .p8c45s2-rows { list-style: none; margin: 0; padding: 0; display: grid; grid-template-rows: auto repeat(8, 1fr); flex: 1 1 auto; min-height: 0; }
+    .p8c45s2 .p8c45s2-row { display: grid; grid-template-columns: 35mm 27mm 15mm 1fr; column-gap: 3mm; align-items: center; border-bottom: .25mm solid var(--rule); padding: 1mm 0; }
+    .p8c45s2 .p8c45s2-row:last-child { border-bottom: none; }
+    .p8c45s2 .p8c45s2-row.p8c45s2-th { border-bottom: .35mm solid var(--ink); padding: 0 0 1.2mm; font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
+    .p8c45s2 .p8c45s2-th .p8c45s2-a { color: var(--anc); }
+    .p8c45s2 .p8c45s2-th .p8c45s2-i { color: var(--inv); }
+    .p8c45s2 .p8c45s2-item { font: 600 11pt/11.6pt var(--f-display); color: var(--ink); }
+    .p8c45s2 .p8c45s2-item.p8c45s2-long { font-size: 10pt; line-height: 10.8pt; }
+    .p8c45s2 .p8c45s2-sw { display: grid; grid-template-columns: 1fr 1fr; height: 5.2mm; border-radius: 2.6mm; overflow: hidden; background: #E3D8C2; font: 800 7pt/5.2mm var(--f-sans); letter-spacing: .06em; text-transform: uppercase; text-align: center; color: transparent; }
+    .p8c45s2 .p8c45s2-sw span { display: block; }
+    .p8c45s2 .p8c45s2-sw.p8c45s2-on-a span:first-child { background: var(--anc); color: #fff; border-radius: 2.6mm; }
+    .p8c45s2 .p8c45s2-sw.p8c45s2-on-i span:last-child { background: var(--inv); color: #fff; border-radius: 2.6mm; }
+    .p8c45s2 .p8c45s2-sw.p8c45s2-on-p { background: linear-gradient(90deg, #D8C79D, #E8B8A4); }
+    .p8c45s2 .p8c45s2-sw.p8c45s2-on-p span { grid-column: 1 / -1; color: var(--ink); }
+    .p8c45s2 .p8c45s2-yr { font: 600 15pt/1 var(--f-display); color: var(--ink); font-variant-numeric: lining-nums; }
+    .p8c45s2 .p8c45s2-note { font: 400 7.6pt/9.8pt var(--f-sans); color: var(--ink-soft); }
+    .p8c45s2 .p8c45s2-note .xref { font-size: 7pt; }
+
+    /* mythbuster fill */
+    .p8c45s2 .box.myth { font-size: 8.6pt; line-height: 11.8pt; }
+    .p8c45s2 .box.myth .claim { font: italic 400 11pt/14pt var(--f-serif); }
+
+    /* right page: the shelf */
+    .p8c45s2 .p8c45s2-shelfhead { border-top: .6mm solid var(--accent); padding-top: 2.2mm; display: grid; grid-template-columns: 50mm 1fr; column-gap: 5mm; }
+    .p8c45s2 .p8c45s2-shelfhead h2 { font: 600 26pt/1 var(--f-display); color: var(--ink); margin: 1.4mm 0 0; }
+    .p8c45s2 .p8c45s2-shelfhead .text { font-size: 9pt; line-height: 12.6pt; }
+    .p8c45s2 .p8c45s2-shelf { display: flex; flex-direction: column; min-height: 0; }
+    .p8c45s2 .p8c45s2-books { flex: 1 1 auto; min-height: 0; display: flex; align-items: flex-end; gap: 1mm; padding: 0 2mm; }
+    .p8c45s2 .p8c45s2-sp { position: relative; flex: 1 1 0; height: var(--h, 92%); background: var(--c, #6B5B4B); color: #F6EEDD; border-radius: .8mm .8mm 0 0;
+      display: flex; flex-direction: column; align-items: center; padding: 2.2mm 0 0; box-shadow: inset -.8mm 0 0 rgba(0,0,0,.14), inset .5mm 0 0 rgba(255,255,255,.12); }
+    .p8c45s2 .p8c45s2-sp::before { content: ""; position: absolute; left: 0; right: 0; top: 4.2mm; height: .3mm; background: rgba(246,238,221,.45); }
+    .p8c45s2 .p8c45s2-sp .p8c45s2-t { writing-mode: vertical-rl; text-orientation: sideways; flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; justify-content: flex-start; gap: .5mm; padding-top: 3mm; }
+    .p8c45s2 .p8c45s2-sp .p8c45s2-t b { font: 600 10.4pt/1 var(--f-display); letter-spacing: .01em; white-space: nowrap; }
+    .p8c45s2 .p8c45s2-sp .p8c45s2-t i { font: 400 7pt/1 var(--f-sans); font-style: normal; letter-spacing: .03em; opacity: .9; white-space: nowrap; }
+    .p8c45s2 .p8c45s2-sp .p8c45s2-y { width: 100%; text-align: center; font: 700 7pt/1 var(--f-sans); letter-spacing: .02em; padding: 1.4mm 0 1.6mm; border-top: .3mm solid rgba(246,238,221,.45); margin-top: 1.4mm; }
+        .p8c45s2 .p8c45s2-sp.p8c45s2-dot::after { content: ""; position: absolute; top: 1.1mm; left: 50%; width: 1.8mm; height: 1.8mm; margin-left: -.9mm; border-radius: 50%; background: #F2C66B; }
+    .p8c45s2 .p8c45s2-sp.p8c45s2-light { color: var(--ink); }
+    .p8c45s2 .p8c45s2-sp.p8c45s2-light::before, .p8c45s2 .p8c45s2-sp.p8c45s2-light .p8c45s2-y { border-color: rgba(30,26,23,.3); }
+    .p8c45s2 .p8c45s2-sp.p8c45s2-light::before { background: rgba(30,26,23,.3); }
+    .p8c45s2 .p8c45s2-sp.p8c45s2-epic { background: var(--black-glaze); color: #F2D9A0; outline: .3mm solid var(--gold); outline-offset: -.9mm; }
+    .p8c45s2 .p8c45s2-plank { height: 2.6mm; background: linear-gradient(#8A6A45, #6B5034); border-radius: .4mm; box-shadow: 0 .8mm 0 rgba(0,0,0,.08); }
+    .p8c45s2 .p8c45s2-key { display: flex; justify-content: space-between; gap: 4mm; margin-top: 1.8mm; font: 400 7.2pt/1.25 var(--f-sans); color: var(--ink-soft); }
+    .p8c45s2 .p8c45s2-key i { display: inline-block; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: #D9A93F; margin-right: 1.2mm; vertical-align: .1mm; }
+
+    /* EPIC: the ending */
+    .p8c45s2 .box.epic { display: grid; grid-template-columns: 66mm 1fr; grid-template-rows: auto 1fr; column-gap: 6mm; row-gap: 2mm; }
+    .p8c45s2 .box.epic::before { grid-column: 1 / -1; content: "EPIC connection \00b7  The ending"; background-size: calc(100% - 52mm) .3mm; }
+    .p8c45s2 .p8c45s2-elead { display: flex; flex-direction: column; gap: 2.4mm; min-height: 0; }
+    .p8c45s2 .p8c45s2-elead p { margin: 0; font: 400 9.2pt/12.8pt var(--f-serif); }
+    .p8c45s2 .p8c45s2-elead .p8c45s2-close { margin-top: auto; font: italic 500 16pt/19pt var(--f-display); color: #F6E7C1; border-top: .3mm solid var(--gold); padding-top: 2.6mm; }
+    .p8c45s2 .p8c45s2-elead .p8c45s2-next { font: 700 7.4pt/1.2 var(--f-sans); letter-spacing: .06em; color: #F2C66B; }
+    .p8c45s2 .box.epic .xref { color: #F2C66B; }
+    .p8c45s2 .p8c45s2-doors { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 2.2mm; min-height: 0; }
+    .p8c45s2 .p8c45s2-door { position: relative; border: .3mm solid rgba(184,137,43,.75); border-radius: 9mm 9mm .6mm .6mm; padding: 3.2mm 2.4mm 2.2mm; display: flex; flex-direction: column; align-items: center; text-align: center; gap: .9mm; background: rgba(245,239,226,.04); }
+    .p8c45s2 .p8c45s2-door .p8c45s2-n { font: 700 7pt/1 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: #C9B998; }
+    .p8c45s2 .p8c45s2-door h4 { font: italic 600 17pt/1 var(--f-display); margin-top: 1mm !important; color: #F6E7C1; margin: 0; }
+    .p8c45s2 .p8c45s2-door .p8c45s2-od { font: 400 7.6pt/9.6pt var(--f-sans); color: #E4D8C2; }
+    .p8c45s2 .p8c45s2-door .p8c45s2-go { margin-top: auto; font: 700 7.2pt/1 var(--f-sans); color: #F2C66B; border-top: .25mm solid rgba(184,137,43,.6); padding-top: 1.4mm; width: 100%; }
+    .p8c45s2 .p8c45s2-door .p8c45s2-go .xref::before { content: none; }
+    .p8c45s2 .p8c45s2-door .p8c45s2-go::before { content: "Door \2192\2009"; font-weight: 400; color: #C9B998; letter-spacing: .04em; }
+  </style>
+
+  <!-- ===================== LEFT PAGE: THE GAMES COME BACK ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c7e; grid-row: r1 / r2e; align-self: start">
+    <div class="kicker">Chapter 45 · Greece Is Everywhere</div>
+    <h1>Stories That Will Not Stop</h1>
+  </header>
+  <p class="standfirst" style="grid-column: c8 / c12e; grid-row: r1 / r2e; align-self: end">The Greeks’ games came back in 1896, and their myths have never stopped being retold. <b>Each generation takes the old stories and makes them its own.</b></p>
+
+  <figure class="hero scrim-bottom" style="grid-column: bleed-l / c8e; grid-row: r3 / r6e; --pos: 50% 52%">
+    <img data-img="c45s2-meyer-100m-1896" alt="Old photograph: five runners in white crouch at a roped start line in front of a dense crowd and long tiers of seats">
+    <figcaption class="left"><b>On your marks, 1896.</b> The start of the 100 meters in the Panathenaic Stadium, photographed by Albert Meyer.</figcaption>
+  </figure>
+
+  <figure class="p8c45s2-inset" style="grid-column: c1 / c3e; grid-row: r3 / r4e">
+    <img data-img="c45s2-panathenaic-stadium-2018" alt="A long white marble stadium with a horseshoe of seats, seen from the open end on a sunny day">
+    <figcaption><b>The same stadium today.</b> Built under the Athenian Lycurgus in 330/329 BCE; rebuilt in marble with George Averof’s money for 1896; in 2004, the archery and the marathon finish.</figcaption>
+  </figure>
+
+  <div class="p8c45s2-col" style="grid-column: c9 / c12e; grid-row: r3 / r12e">
+    <div class="p8c45s2-band"><span>1</span>The Games come back</div>
+    <div class="text">
+      <h3>Before Athens</h3>
+      <p>Olympian Games began at Much Wenlock, England, in October 1850. Wenlock’s William Penny Brookes sent £10 to Athens in 1859 and hosted Pierre de Coubertin in 1890. Evangelos Zappas’s Olympics were held in Athens in 1859, 1870 and 1875.</p>
+      <h3>The congress</h3>
+      <p>At the Sorbonne Congress, 16–24 June 1894, 78 delegates talked mostly about amateurism. They founded the International Olympic Committee, with Demetrios Vikelas as president, and on 24 June chose Athens.</p>
+      <h3>Athens, 1896</h3>
+      <p>King George I opened the Games on 6 April 1896 (25 March by Greece’s old calendar). About 240 athletes from 14 nations, all men, by the IOC’s count (Olympedia counts 176 from 13) contested 43 events. That day James Connolly won the triple jump: the first modern Olympic champion. Winners got a silver medal and an olive branch; runners-up, copper and laurel.</p>
+    </div>
+    <div class="p8c45s2-pair">
+      <img data-img="c21s2-louis-1896" style="object-position: 50% 22%" alt="Studio portrait of a young man with a moustache in Greek traditional dress">
+      <p class="p8c45s2-cap"><b>Spyridon Louis,</b> a shepherd from Marousi, won the marathon on 10 April 1896 in 2:58:50. <span class="xref" data-chapter="21">Chapter 21</span></p>
+    </div>
+    <aside class="box myth">
+      <p class="claim">Olympic amateurism is an ancient ideal.</p>
+      <p class="truth">At Olympia the prize was a crown of wild olive, but at home came cash, free meals for life and statues. The amateurs-only rule was written in 1894. <span class="xref" data-chapter="17">Chapter 17</span></p>
+    </aside>
+  </div>
+
+  <div class="p8c45s2-sort" style="grid-column: c1 / c8e; grid-row: r7 / r12e">
+    <div class="p8c45s2-sorthead">
+      <h2>Ancient or invented?</h2>
+      <p>What came from Olympia, and what was made up</p>
+    </div>
+    <ol class="p8c45s2-rows">
+      <li class="p8c45s2-row p8c45s2-th"><span>At the Games</span><span>Verdict</span><span>First</span><span>The story</span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item p8c45s2-long">Running, wrestling, boxing, discus, long jump</span><span class="p8c45s2-sw p8c45s2-on-a"><span>Ancient</span><span>Invented</span></span><span class="p8c45s2-yr">1896</span><span class="p8c45s2-note">All at Olympia. <span class="xref" data-chapter="17">Chapter 17</span></span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item">Marathon race</span><span class="p8c45s2-sw p8c45s2-on-i"><span>Ancient</span><span>Invented</span></span><span class="p8c45s2-yr">1896</span><span class="p8c45s2-note">Michel Bréal’s idea. <span class="xref" data-chapter="21">Chapter 21</span></span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item">The flame</span><span class="p8c45s2-sw p8c45s2-on-i"><span>Ancient</span><span>Invented</span></span><span class="p8c45s2-yr">1928</span><span class="p8c45s2-note">First burned at Amsterdam; lit at Olympia by curved mirror and relayed from 1936. <span class="xref" data-chapter="17">Chapter 17</span></span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item">Five rings</span><span class="p8c45s2-sw p8c45s2-on-i"><span>Ancient</span><span>Invented</span></span><span class="p8c45s2-yr">1913</span><span class="p8c45s2-note">The flag first flew in 1920. <span class="xref" data-chapter="17">Chapter 17</span></span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item">Gold, silver, bronze</span><span class="p8c45s2-sw p8c45s2-on-i"><span>Ancient</span><span>Invented</span></span><span class="p8c45s2-yr">1904</span><span class="p8c45s2-note">Olympia gave an olive crown; in 1896 winners got silver. <span class="xref" data-chapter="17">Chapter 17</span></span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item">Women competing</span><span class="p8c45s2-sw p8c45s2-on-p"><span>Not at Olympia</span></span><span class="p8c45s2-yr">1900</span><span class="p8c45s2-note">Girls raced for Hera, but not in the men’s games. <span class="xref" data-chapter="17">Chapter 17</span></span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item">Amateurs only</span><span class="p8c45s2-sw p8c45s2-on-i"><span>Ancient</span><span>Invented</span></span><span class="p8c45s2-yr">1894</span><span class="p8c45s2-note">Fencing excepted. See the Mythbuster.</span></li>
+      <li class="p8c45s2-row"><span class="p8c45s2-item">Teams by nation</span><span class="p8c45s2-sw p8c45s2-on-i"><span>Ancient</span><span>Invented</span></span><span class="p8c45s2-yr">1896</span><span class="p8c45s2-note">New with the modern Games.</span></li>
+    </ol>
+  </div>
+
+  <!-- ===================== RIGHT PAGE: MYTH RETOLD ===================== -->
+  <div class="p8c45s2-shelfhead" style="grid-column: c13 / c24e; grid-row: r1 / r2e">
+    <div>
+      <div class="p8c45s2-band"><span>2</span>The stories retold</div>
+      <h2>Myth retold</h2>
+    </div>
+    <div class="text">
+      <p>Virgil, Dante, Joyce and a songwriter on TikTok all did the same thing: took an old story and asked what it meant for their own time. Opera began in Florence around 1600, from a belief that the Greeks sang their tragedies; Peri’s <i>Euridice</i> (1600), the earliest opera whose music survives, tells of Orpheus and Eurydice, as <i>Hadestown</i> does. Since 1938 Greek plays have been staged again at Epidauros. <span class="xref" data-chapter="28">Chapter 28</span></p>
+    </div>
+  </div>
+
+  <div class="p8c45s2-shelf" style="grid-column: c13 / c24e; grid-row: r2 / r6e; margin-top: 9mm">
+    <div class="p8c45s2-books" role="list" aria-label="A shelf of modern retellings, in order of year">
+      <div class="p8c45s2-sp p8c45s2-light" role="listitem" style="--c: #D9C9A3; --h: 96%"><span class="p8c45s2-t"><b>D’Aulaires’ Book of Greek Myths</b><i>Ingri and Edgar Parin d’Aulaire</i></span><span class="p8c45s2-y">1962</span></div>
+      <div class="p8c45s2-sp" role="listitem" style="--c: #1D5C85; --h: 80%"><span class="p8c45s2-t"><b>The Lightning Thief</b><i>Rick Riordan</i></span><span class="p8c45s2-y">2005</span></div>
+      <div class="p8c45s2-sp p8c45s2-dot" role="listitem" style="--c: #6E3B3B; --h: 74%"><span class="p8c45s2-t"><b>The Penelopiad</b><i>Margaret Atwood</i></span><span class="p8c45s2-y">2005</span></div>
+      <div class="p8c45s2-sp p8c45s2-dot" role="listitem" style="--c: #B8892B; --h: 88%"><span class="p8c45s2-t"><b>The Song of Achilles</b><i>Madeline Miller</i></span><span class="p8c45s2-y">2011</span></div>
+      <div class="p8c45s2-sp" role="listitem" style="--c: #0F6B6B; --h: 70%"><span class="p8c45s2-t"><b>Mythos</b><i>Stephen Fry</i></span><span class="p8c45s2-y">2017</span></div>
+      <div class="p8c45s2-sp p8c45s2-light" role="listitem" style="--c: #EAE0CB; --h: 92%"><span class="p8c45s2-t"><b>The Odyssey</b><i>tr. Emily Wilson</i></span><span class="p8c45s2-y">2017</span></div>
+      <div class="p8c45s2-sp p8c45s2-dot" role="listitem" style="--c: #66752F; --h: 78%"><span class="p8c45s2-t"><b>Circe</b><i>Madeline Miller</i></span><span class="p8c45s2-y">2018</span></div>
+      <div class="p8c45s2-sp p8c45s2-dot" role="listitem" style="--c: #5A5048; --h: 90%"><span class="p8c45s2-t"><b>The Silence of the Girls</b><i>Pat Barker</i></span><span class="p8c45s2-y">2018</span></div>
+      <div class="p8c45s2-sp" role="listitem" style="--c: #A3232E; --h: 76%"><span class="p8c45s2-t"><b>Hadestown</b><i>musical · Anaïs Mitchell</i></span><span class="p8c45s2-y">2019</span></div>
+      <div class="p8c45s2-sp p8c45s2-dot" role="listitem" style="--c: #1F4E6B; --h: 84%"><span class="p8c45s2-t"><b>A Thousand Ships</b><i>Natalie Haynes</i></span><span class="p8c45s2-y">2019</span></div>
+      <div class="p8c45s2-sp p8c45s2-dot" role="listitem" style="--c: #B9502B; --h: 72%"><span class="p8c45s2-t"><b>Ariadne</b><i>Jennifer Saint</i></span><span class="p8c45s2-y">2021</span></div>
+      <div class="p8c45s2-sp p8c45s2-epic" role="listitem" style="--h: 98%"><span class="p8c45s2-t"><b>EPIC: The Musical</b><i>Jorge Rivera-Herrans</i></span><span class="p8c45s2-y">2022–24</span></div>
+      <div class="p8c45s2-sp p8c45s2-light" role="listitem" style="--c: #D3E2E6; --h: 94%"><span class="p8c45s2-t"><b>The Iliad</b><i>tr. Emily Wilson</i></span><span class="p8c45s2-y">2023</span></div>
+      <div class="p8c45s2-sp" role="listitem" style="--c: #5E2B63; --h: 90%"><span class="p8c45s2-t"><b>Hades and Hades II</b><i>games · Supergiant Games</i></span><span class="p8c45s2-y">II: 2025</span></div>
+      <div class="p8c45s2-sp p8c45s2-dot" role="listitem" style="--c: #1E1A17; --h: 86%"><span class="p8c45s2-t"><b>The Odyssey</b><i>film · Christopher Nolan</i></span><span class="p8c45s2-y">2026</span></div>
+    </div>
+    <div class="p8c45s2-plank"></div>
+    <div class="p8c45s2-key">
+      <span><i></i>For older readers. Nolan’s film is rated R; the <em>Hades</em> games are rated T (ESRB).</span>
+    </div>
+  </div>
+
+  <!-- ===================== RIGHT PAGE: EPIC, THE ENDING ===================== -->
+  <aside class="box epic" style="grid-column: c13 / c24e; grid-row: r7 / r12e">
+    <div class="p8c45s2-elead">
+      <h3>Nine sagas, nine doors</h3>
+      <p>This book began, in the Prologue, with EPIC: nine sagas, 40 songs, released between Christmas 2022 and Christmas 2024. Each saga is a door into this book: its part of the Odyssey, and the chapters where that part is told.</p>
+      <p>Homer’s poem blames the crew for their own deaths. Putting that weight on Odysseus is EPIC’s biggest change. <span class="xref" data-chapter="8">Chapter 8</span></p>
+      <p class="p8c45s2-close">EPIC is one more retelling in a chain about 2,700 years long. Homer’s audience, too, knew the story before the singer began.</p>
+      <p class="p8c45s2-next">Next: Greece today, and where to stand</p>
+    </div>
+    <div class="p8c45s2-doors">
+      <div class="p8c45s2-door"><span class="p8c45s2-n">1</span><h4>Troy</h4><span class="p8c45s2-od">Od. 4, 8, 11 · Epic Cycle · Euripides</span><span class="p8c45s2-go">Chapters <span class="xref" data-chapter="4">4</span>, <span class="xref" data-chapter="8">8</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">2</span><h4>Cyclops</h4><span class="p8c45s2-od">Od. 9</span><span class="p8c45s2-go">Chapters <span class="xref" data-chapter="8">8</span>, <span class="xref" data-chapter="10">10</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">3</span><h4>Ocean</h4><span class="p8c45s2-od">Od. 10.1–132</span><span class="p8c45s2-go">Chapter <span class="xref" data-chapter="8">8</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">4</span><h4>Circe</h4><span class="p8c45s2-od">Od. 10.133–574</span><span class="p8c45s2-go">Chapter <span class="xref" data-chapter="8">8</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">5</span><h4>Underworld</h4><span class="p8c45s2-od">Od. 11</span><span class="p8c45s2-go">Chapters <span class="xref" data-chapter="8">8</span>, <span class="xref" data-chapter="11">11</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">6</span><h4>Thunder</h4><span class="p8c45s2-od">Od. 12</span><span class="p8c45s2-go">Chapter <span class="xref" data-chapter="8">8</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">7</span><h4>Wisdom</h4><span class="p8c45s2-od">Od. 1–5, 7</span><span class="p8c45s2-go">Chapter <span class="xref" data-chapter="8">8</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">8</span><h4>Vengeance</h4><span class="p8c45s2-od">Od. 5; 12.426–450</span><span class="p8c45s2-go">Chapter <span class="xref" data-chapter="8">8</span></span></div>
+      <div class="p8c45s2-door"><span class="p8c45s2-n">9</span><h4>Ithaca</h4><span class="p8c45s2-od">Od. 13–24</span><span class="p8c45s2-go">Chapters <span class="xref" data-chapter="3">3</span>, <span class="xref" data-chapter="8">8</span></span></div>
+    </div>
+  </aside>
+
+</section>
