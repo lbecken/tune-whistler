@@ -341,19 +341,29 @@ async function main() {
   const unused = Object.keys(manifest).filter(id => !usedIds.has(id));
   const fieldGaps = [...usedIds.keys()].filter(id => ['author', 'license', 'source'].some(f => !String(manifest[id][f] || '').trim()));
 
-  const groups = [];
+  // credit each picture once, under its first page; later appearances become "Also pp. …"
+  const once = [], byId = new Map();
   for (const c of credits) {
+    const f = byId.get(c.id);
+    if (!f) { byId.set(c.id, c); c.also = new Set(); once.push(c); continue; }
+    for (const pg of c.pages) if (!f.pages.includes(pg)) f.also.add(pg);
+  }
+  const pageList = set => {
+    const ps = [...set].sort((a, b) => a - b), out = [];
+    for (const p of ps) { const l = out[out.length - 1]; if (l && p === l[1] + 1) l[1] = p; else out.push([p, p]); }
+    return out.map(([a, b]) => range(a, b));
+  };
+  const groups = [];
+  for (const c of once) {
     const label = c.pages.length === 1 ? `p. ${c.pages[0]}` : `pp. ${range(c.pages[0], c.pages[c.pages.length - 1])}`;
     let g = groups[groups.length - 1];
     if (!g || g.label !== label) groups.push(g = { label, list: [] });
     g.list.push(c);
   }
   const licSeen = new Map();
-  const firstUse = new Map();
   const centry = (c, S) => {
-    const here = c.pages.length === 1 ? `p. ${c.pages[0]}` : `pp. ${range(c.pages[0], c.pages[c.pages.length - 1])}`;
-    if (firstUse.has(c.id) && firstUse.get(c.id) !== here) { const t = shortTitle(c.m.title || c.id); return `<p class="${S}-e"><b>${esc(t)}${/[.…]$/.test(t) ? '' : '.'}</b> Credited at <span class="${S}-n">${firstUse.get(c.id)}</span>.</p>`; }
-    firstUse.set(c.id, here);
+    const al = pageList(c.also);
+    const also = al.length ? ` <span class="${S}-a">Also ${al.length === 1 && !al[0].includes('–') ? 'p.' : 'pp.'} ${al.map(x => `<span class="${S}-n">${x}</span>`).join(', ')}.</span>` : '';
     const src = shortSource(c.m);
     const lic = shortLicense(c.m.license);
     licSeen.set(lic, (licSeen.get(lic) || 0) + 1);
@@ -363,7 +373,7 @@ async function main() {
     const parts = [`<b>${esc(title)}</b>`];
     if (who) parts.push(esc(who));
     parts.push(esc(curly(src.label)).replace(/\S{24,}/g, w => w.replace(/([\/.])(?=\w)/g, '$1<wbr>')));
-    return `<p class="${S}-e">${parts.map(x => /[.…]$|[.…]<\/b>$/.test(x) ? x + ' ' : x + '. ').join('')}<span class="${S}-l">${esc(lic)}</span></p>`;
+    return `<p class="${S}-e">${parts.map(x => /[.…]$|[.…]<\/b>$/.test(x) ? x + ' ' : x + '. ').join('')}<span class="${S}-l">${esc(lic)}</span>${also}</p>`;
   };
 
   // the maps, diagrams and type
@@ -390,7 +400,7 @@ async function main() {
     const items = [];
     // about block
     const lics = [...new Set(credits.map(c => shortLicense(c.m.license)))].sort((a, b) => (a === 'CC0' ? -2 : a === 'Public domain' ? -1 : 0) - (b === 'CC0' ? -2 : b === 'Public domain' ? -1 : 0) || a.localeCompare(b));
-    items.push({ html: `<div class="${S}-box"><h3>How to read a credit</h3><p><b>What the picture shows.</b> Photographer or artist. Where it comes from, with the museum’s number. <span class="${S}-l">License</span></p><p>Credits run in page order. Where a picture sits on a two-page spread, the spread is given. Full source links: see the book’s credits file.</p></div>` });
+    items.push({ html: `<div class="${S}-box"><h3>How to read a credit</h3><p><b>What the picture shows.</b> Photographer or artist. Where it comes from, with the museum’s number. <span class="${S}-l">License</span></p><p>Credits run in page order. Each picture is credited once, where it first appears; “Also pp.” lists the other pages it is on. Full source links: see the book’s credits file.</p></div>` });
     const keyLines = [];
     if (lics.includes('CC0')) keyLines.push(`<p><span class="${S}-l">CC0</span> Creative Commons CC0 1.0 Universal Public Domain Dedication, creativecommons.org/<wbr>publicdomain/<wbr>zero/<wbr>1.0</p>`);
     if (lics.includes('Public domain')) keyLines.push(`<p><span class="${S}-l">Public domain</span> Out of copyright, or marked public domain by its holder.</p>`);
@@ -422,6 +432,7 @@ async function main() {
     .${S} .${S}-e b { font-weight: 600; color: var(--ink); }
     .${S} .${S}-l { font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
     .${S} .${S}-n { white-space: nowrap; }
+    .${S} .${S}-a { color: var(--ink-soft); }
     .${S} .${S}-box { margin: 0 0 2.6mm; padding: 2mm 2.4mm 2.2mm; background: var(--paper-deep); border-top: .8mm solid var(--accent); font: 400 7pt/8.6pt var(--f-sans); color: var(--ink); }
     .${S} .${S}-box h3 { margin: 0 0 1mm; font: 600 10.5pt/11.5pt var(--f-display); color: var(--ink); }
     .${S} .${S}-box p { margin: 0 0 1mm; overflow-wrap: anywhere; }
@@ -569,7 +580,7 @@ ${extraHead}
   // ---------------------------------------------------------- summary
   const licCount = [...licSeen].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ');
   console.log(`backmatter: ${book.length} spreads, ${totalPages} pages counted (build.mjs rule: left pages even)${bad.length ? `; unreadable: ${bad.join(', ')}` : ''}`);
-  console.log(`credits: ${credits.length} credit lines for ${usedIds.size} images on ${new Set(credits.map(c => c.sp.rel)).size} spreads; ${refineNote}`);
+  console.log(`credits: ${once.length} credit lines (${credits.length - once.length} repeat uses folded into "Also pp.") for ${usedIds.size} images on ${new Set(credits.map(c => c.sp.rel)).size} spreads; ${refineNote}`);
   console.log(`credits: licences printed: ${licCount}`);
   console.log(`credits: ${unused.length} registered but unused${unused.length ? ': ' + unused.join(', ') : ''}`);
   console.log(`credits: ${missing.size} used but not in the registry${missing.size ? ': ' + [...missing].map(([id, f]) => `${id} (${f.join(', ')})`).join(', ') : ''}`);
