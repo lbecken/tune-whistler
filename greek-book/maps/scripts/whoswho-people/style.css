@@ -1,0 +1,51 @@
+    /* scoped to this spread: back matter, reference spread 2 (p9-c02-s1): who's who of the people */
+    .p9c02s1 .chapter-head h1 { font-size: 48pt; line-height: 44pt; }
+    .p9c02s1 .standfirst { font-size: 12.4pt; line-height: 16.6pt; margin: 0; }
+    .p9c02s1 .xref { font: 700 7.6pt/1 var(--f-sans); white-space: nowrap; font-style: normal; color: var(--accent); }
+    .p9c02s1 .xref::before { content: "\2192\2009"; }
+    .p9c02s1 .p9c02s1-x1, .p9c02s1 .p9c02s1-p1 { --pc: var(--p1); } .p9c02s1 .p9c02s1-x2, .p9c02s1 .p9c02s1-p2 { --pc: var(--p2); }
+    .p9c02s1 .p9c02s1-x3, .p9c02s1 .p9c02s1-p3 { --pc: var(--p3); } .p9c02s1 .p9c02s1-x4, .p9c02s1 .p9c02s1-p4 { --pc: var(--p4); }
+    .p9c02s1 .p9c02s1-x5, .p9c02s1 .p9c02s1-p5 { --pc: var(--p5); } .p9c02s1 .p9c02s1-x6, .p9c02s1 .p9c02s1-p6 { --pc: var(--p6); }
+    .p9c02s1 .p9c02s1-x7, .p9c02s1 .p9c02s1-p7 { --pc: var(--p7); } .p9c02s1 .p9c02s1-x8, .p9c02s1 .p9c02s1-p8 { --pc: var(--p8); }
+    .p9c02s1 [class*="p9c02s1-x"] { color: var(--pc); }
+
+    /* flowing columns: four per page */
+    .p9c02s1 .p9c02s1-flow { column-count: 4; column-gap: 4mm; column-fill: balance; min-height: 0; padding-bottom: 7mm; box-sizing: border-box; }
+    .p9c02s1 .p9c02s1-g { margin: 0 0 3.4mm; }
+    .p9c02s1 .p9c02s1-head { break-inside: avoid; }
+    .p9c02s1 .p9c02s1-g h2 { margin: 0 0 1.6mm; padding-top: 1.4mm; border-top: .6mm solid var(--accent); font: 600 13.5pt/14.5pt var(--f-display); color: var(--ink); }
+
+    /* one entry, hung on the date rail */
+    .p9c02s1 .p9c02s1-e { position: relative; margin: 0; padding: 0 0 1.7mm 4.2mm; break-inside: avoid; font: 400 8pt/10.1pt var(--f-sans); color: var(--ink); }
+    .p9c02s1 .p9c02s1-e::before { content: ""; position: absolute; left: 1.05mm; top: 0; bottom: 0; border-left: .3mm solid var(--rule); }
+    .p9c02s1 .p9c02s1-e::after { content: ""; position: absolute; left: 0; top: 1.25mm; width: 2.4mm; height: 2.4mm; border-radius: 50%; background: var(--pc); box-shadow: 0 0 0 .5mm var(--paper); }
+        .p9c02s1 .p9c02s1-head .p9c02s1-e::before { top: 1mm; }
+    .p9c02s1 .p9c02s1-g > .p9c02s1-e:last-child::before { bottom: auto; height: 2mm; }
+    .p9c02s1 .p9c02s1-d { display: inline-block; margin-left: 0; font: 600 7.4pt/9pt var(--f-sans); letter-spacing: .01em; color: var(--pc); font-variant-numeric: lining-nums; }
+    .p9c02s1 .p9c02s1-n { display: inline; font: 600 10.4pt/11.8pt var(--f-serif); color: var(--ink); }
+    .p9c02s1 .p9c02s1-m { display: block; margin-top: .2mm; }
+    .p9c02s1 .p9c02s1-e .xref { margin-left: .3mm; }
+
+    /* entries with a portrait */
+    .p9c02s1 .p9c02s1-ie { display: flow-root; }
+    .p9c02s1 .p9c02s1-ie img { float: right; width: 14mm; height: 17.5mm; object-fit: cover; object-position: var(--pos, 50% 30%); display: block; margin: .8mm 0 .6mm 2.2mm; }
+    .p9c02s1 .p9c02s1-pc { display: block; margin-top: .6mm; font: italic 400 7.2pt/8.8pt var(--f-serif); color: var(--ink-soft); }
+    .p9c02s1 .p9c02s1-pc .xref { font-size: 7.2pt; }
+
+    /* the box */
+    .p9c02s1 .p9c02s1-box { break-inside: avoid; margin: 1mm 0 0; padding: 2.4mm 3mm 2.6mm; background: var(--paper-deep); border-top: 1mm solid var(--accent); font: 400 7.8pt/9.8pt var(--f-sans); color: var(--ink); }
+    .p9c02s1 .p9c02s1-box h3 { margin: 0 0 1.4mm; font: 600 11pt/12.4pt var(--f-display); color: var(--ink); }
+    .p9c02s1 .p9c02s1-box p { margin: 0 0 1.4mm; }
+    .p9c02s1 .p9c02s1-box p:last-child { margin: 0; }
+    .p9c02s1 .p9c02s1-box b { font-weight: 700; }
+
+    /* foot lines */
+    .p9c02s1 .p9c02s1-foot { align-self: end; margin: 0; padding-top: 1.4mm; border-top: .3mm solid var(--rule); font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink-soft); white-space: nowrap; }
+    .p9c02s1 .p9c02s1-foot > span[class^="p9c02s1-x"] { font-weight: 700; }
+    .p9c02s1 .p9c02s1-foot b { color: var(--ink); }
+    .p9c02s1 .p9c02s1-pro { font: 700 7.2pt/1 var(--f-sans); font-style: normal; white-space: nowrap; color: var(--ink-soft); }
+    .p9c02s1 .p9c02s1-pro::before { content: "\2192\2009"; }
+    .p9c02s1 .p9c02s1-ie .p9c02s1-d { display: block; margin-left: 0; }
+    .p9c02s1 .p9c02s1-flow.p9c02s1-full { padding-bottom: 0; }
+    .p9c02s1 .p9c02s1-flow.p9c02s1-tall { padding-bottom: 12mm; }
+    .p9c02s1 .p9c02s1-foot.p9c02s1-two { white-space: normal; }
