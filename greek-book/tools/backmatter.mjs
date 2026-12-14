@@ -560,7 +560,7 @@ ${extraHead}
     .${S} .${S}-p i { font-family: var(--f-serif); color: var(--ink); }`;
   const iOut = await render({
     prefix: INDEX_PREFIX, slug: INDEX_SLUG, title: 'Index',
-    standfirst: `People, places, gods, things and ideas, with the pages where they appear. <b>Bold numbers</b> mark the main story; most pages come in pairs because the book is built in two-page spreads. Where a name is on almost every page, only its main story is given, then “and throughout”.`,
+    standfirst: `People, places, gods, things and ideas. <b>Bold numbers</b> mark the main story. Pages come in pairs, as the book is built in spreads; “and throughout” follows names found almost everywhere.`,
     cssFn: indexCSS, itemsFn: iItems,
   });
   if (browser) await browser.close();
