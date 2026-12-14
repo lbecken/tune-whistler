@@ -269,7 +269,7 @@ LEFT = f'''
   </figure>
   <figure class="fig" style="grid-column: c9 / c12e; grid-row: r7 / r12e">
     <img data-img="c42s2-wounded-amazon" style="--pos: 50% 40%" alt="Marble statue of a wounded Amazon, standing with one arm raised over her head and the other resting on a pillar">
-    <figcaption><b>Roman copy.</b> Many “Greek statues” are Roman copies of lost Greek bronzes, like this wounded Amazon, 1st–2nd century CE. The Met. Afterlife: {xr(45)}</figcaption>
+    <figcaption><b>Roman copy.</b> Many “Greek statues” are Roman copies of lost Greek bronzes, like this wounded Amazon, 1st–2nd century CE. The Met. More copies: {xr(31)}</figcaption>
   </figure>
 '''
 
