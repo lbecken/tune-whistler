@@ -61,8 +61,8 @@
   {
    "text": "MEDITERRANEAN SEA",
    "kind": "sea",
-   "lon": 17.6,
-   "lat": 35.3,
+   "lon": 14.6,
+   "lat": 35.45,
    "size": 9
   },
   {
@@ -71,13 +71,6 @@
    "lon": 24.3,
    "lat": 36.1,
    "size": 7.6
-  },
-  {
-   "text": "TYRRHENIAN\nSEA",
-   "kind": "sea",
-   "lon": 11.9,
-   "lat": 39.6,
-   "size": 8.4
   },
   {
    "text": "CRETE",
@@ -105,9 +98,9 @@
    "size": 8.2,
    "weight": 600,
    "gap": 1.6,
-   "pos": "S",
-   "symbolDx": -2.2,
-   "symbolDy": 2.6
+   "pos": "W",
+   "symbolDx": -2.6,
+   "symbolDy": 2.4
   },
   {
    "text": "Knossos",
@@ -277,9 +270,9 @@
    "size": 8.2,
    "weight": 600,
    "gap": 1.6,
-   "pos": "S",
-   "symbolDx": 1.6,
-   "symbolDy": 2.0
+   "pos": "E",
+   "symbolDx": 1.8,
+   "symbolDy": 1.8
   },
   {
    "text": "Aigai",
@@ -322,10 +315,10 @@
    "kind": "city",
    "lon": 23.72,
    "lat": 37.97,
-   "pos": "N",
+   "pos": "W",
    "size": 8.2,
    "weight": 700,
-   "sub": "sites 4, 13, 17–19: inset",
+   "sub": "see the inset",
    "subSize": 7
   }
  ],
@@ -357,8 +350,8 @@
      37.6
     ],
     [
-     22.69908256880734,
-     37.50476190476191
+     22.680733944954127,
+     37.512087912087914
     ]
    ],
    "color": "#5A4A3C",
@@ -393,8 +386,8 @@
      37.6
     ],
     [
-     23.143394495412846,
-     37.52673992673993
+     23.15256880733945,
+     37.534065934065936
     ]
    ],
    "color": "#5A4A3C",
