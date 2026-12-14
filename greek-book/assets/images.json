@@ -9073,6 +9073,27 @@
       3500
     ]
   },
+  "p8open-robertson-parthenon": {
+    "file": "assets/img/p8open-robertson-parthenon.jpg",
+    "title": "The Acropolis, Athens, early 1850s: salted paper print by James Robertson (Metropolitan Museum of Art 2005.100.1353)",
+    "author": "James Robertson",
+    "license": "Public domain (CC0)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://www.metmuseum.org/art/collection/search/814612",
+    "origin": "met",
+    "originalUrl": "https://images.metmuseum.org/CRDImages/ph/original/DP-19600-057.jpg",
+    "width": 2600,
+    "height": 1919,
+    "note": "",
+    "ref": "814612",
+    "credit": "The Metropolitan Museum of Art, Gilman Collection, Museum Purchase, 2005 (2005.100.1353)",
+    "crop": [
+      0.025,
+      0.03,
+      0.955,
+      0.94
+    ]
+  },
   "parthenon-west": {
     "file": "assets/img/parthenon-west.jpg",
     "title": "The west front of the Parthenon, Acropolis of Athens",

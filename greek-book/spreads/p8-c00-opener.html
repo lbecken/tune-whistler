@@ -1,0 +1,56 @@
+<section class="spread opener p8c00" data-part="8" data-title="The Long Echo" data-from="-146" data-to="2026" data-furniture="none">
+
+  <style>
+    /* scoped to the Part VIII opener; same structure as the Part I–VII openers */
+    .p8c00 { --accent-light: color-mix(in srgb, var(--accent) 36%, #fff); }
+    .p8c00 .part-num { font-size: 112pt; }
+    .p8c00 .part-title { font-size: 50pt; white-space: nowrap; }
+    .p8c00 .col { display: flex; flex-direction: column; gap: 4.5mm; }
+    .p8c00 .col .part-label { margin-bottom: -1.5mm; }
+    .p8c00 .col .strip { margin-top: auto; }
+    .p8c00 .in-part { display: grid; grid-template-columns: 6mm 44mm 1fr; column-gap: 3mm; row-gap: 3.4mm;
+      padding-top: 3.2mm; border-top: .35mm solid rgba(245,239,226,.55); align-items: baseline; }
+    .p8c00 .in-part h4 { grid-column: 1 / -1; font: 700 7pt/1.3 var(--f-sans); letter-spacing: .18em;
+      text-transform: uppercase; color: var(--paper); margin-bottom: .6mm; }
+    .p8c00 .in-part .n { font: 600 italic 13pt/1 var(--f-display); color: var(--accent-light); }
+    .p8c00 .in-part .t { font: 600 10.5pt/1.2 var(--f-display); color: var(--paper); }
+    .p8c00 .in-part .d { font: 400 7.8pt/10.4pt var(--f-sans); color: rgba(245,239,226,.86); }
+    .p8c00 .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent-light); white-space: nowrap; font-style: normal; font-variant: normal; }
+    .p8c00 .xref::before { content: "\2192\2009"; }
+    /* a pale salted-paper print: darken it so the page reads as night */
+    .p8c00 .hero img { filter: brightness(.7) contrast(1.15) saturate(.8); }
+  </style>
+
+  <!-- the photograph fills the right page and bleeds across the gutter; the temple front sits well right of the spine -->
+  <figure class="hero fade-left z-back" style="grid-column: c11 / bleed-r; grid-row: bleed-t / bleed-b; --pos: 45% 50%">
+    <img data-img="p8open-robertson-parthenon" alt="An old sepia photograph of the Parthenon, its broken columns and roofless walls standing above a field of fallen marble blocks">
+    <figcaption><b>The Parthenon, early 1850s.</b> A salted paper print of the Acropolis of Athens by James Robertson: the temple as later centuries inherited it, among its own fallen blocks. Its story: <span class="xref" data-chapter="27">Chapter 27</span>. Metropolitan Museum of Art.</figcaption>
+  </figure>
+
+  <div class="col" style="grid-column: c1 / c9e; grid-row: r1 / r12e">
+    <div class="part-label">Part</div>
+    <div class="part-num">VIII</div>
+    <h1 class="part-title">The Long Echo</h1>
+    <div class="part-dates">146 BCE – today</div>
+
+    <div class="scene" style="max-width: 136mm">
+      <p>146 BCE. Corinth burns. The Greek historian Polybius is there; Strabo reports that he saw paintings flung to the ground and soldiers playing dice on them. Rome now rules Greece. This last part covers more than 2,000 years, and it is not about what the Greeks did. It is about what happened to what they made: conquered, copied, lost, translated, printed, dug up, argued over and sung again. Some of it they had borrowed in the first place: their letters came from the Phoenicians <span class="xref" data-chapter="6">Chapter 6</span>. The chain is long and thin. Almost every ancient line quoted in this book survives because someone, century after century, copied it by hand. All Greek literature that survives from before about 200 BCE would fill about 250 to 380 scrolls <span class="xref" data-chapter="39">Chapter 39</span>. Of Sappho’s roughly 10,000 lines, about 650 survive <span class="xref" data-chapter="18">Chapter 18</span>. The key manuscript of the <i>Iliad</i>, Venetus A, was copied in the late 10th century CE <span class="xref" data-chapter="7">Chapter 7</span>. The <i>Odyssey</i> took shape among singers about 2,700 years ago. Scribes, printers and translators carried it on, a songwriter sang it again, and now it has reached you.</p>
+    </div>
+
+    <div class="in-part">
+      <h4>In this part</h4>
+      <span class="n">42</span><span class="t">Rome Conquers Greece, Greece Conquers Rome</span><span class="d">Elephants in Italy, legion against phalanx, Corinth burned, Greek teachers at Rome, and Cleopatra, the last of the Ptolemies.</span>
+      <span class="n">43</span><span class="t">Byzantium and the Survival of Greek Learning</span><span class="d">Plutarch, Galen and the teacher Hypatia; scribes in Constantinople, translators in Baghdad, and the printing press.</span>
+      <span class="n">44</span><span class="t">Digging Up Greece</span><span class="d">From tunnels at Herculaneum to digs under the sea, and scrolls burned black by Vesuvius that are being read without being opened.</span>
+      <span class="n">45</span><span class="t">Greece Is Everywhere</span><span class="d">Words you already use, the Olympics reborn in 1896, myths retold up to EPIC, and places where you can stand today.</span>
+    </div>
+
+    <div class="strip" style="--n: 3">
+      <h4>Meanwhile, elsewhere in the world</h4>
+      <div><time>Late 700s CE</time><b>Baghdad</b>Scholars begin translating Greek science, medicine and philosophy into Arabic.</div>
+      <div><time>Late 800s CE</time><b>Bulgaria</b>Students of Cyril and Methodius build an alphabet for Slavic languages from Greek capital letters: Cyrillic.</div>
+      <div><time>1175 CE</time><b>Toledo</b>Gerard of Cremona dates his Latin <i>Almagest</i>, translated from Arabic.</div>
+    </div>
+  </div>
+
+</section>

@@ -58,6 +58,8 @@
     .p9c05s1 .p9c05s1-sagas li b { display: block; font: italic 600 10.4pt/1.1 var(--f-display); color: var(--ink); }
     .p9c05s1 .p9c05s1-sagas li b::before { content: counter(saga) "\2002"; font: 700 7.4pt/1 var(--f-sans); font-style: normal; color: var(--accent); }
     .p9c05s1 .p9c05s1-sagas li span { display: block; margin-top: .4mm; font: 400 7.4pt/1.2 var(--f-sans); color: var(--ink-soft); }
+    .p9c05s1 .p9c05s1-sagas li span.p9c05s1-door { font-weight: 700; color: var(--p2); margin-top: .3mm; }
+    .p9c05s1 .p9c05s1-sagas li span.p9c05s1-door::before { content: "\2192\2009"; }
     .p9c05s1 .p9c05s1-sagacap { margin: 1.4mm 0 0; font: 400 7.4pt/9.4pt var(--f-sans); color: var(--ink-soft); }
     .p9c05s1 .p9c05s1-note { margin: 0; font: italic 400 8.4pt/11pt var(--f-serif); color: var(--ink-soft); padding-top: 1.6mm; border-top: .25mm solid var(--rule); }
 
@@ -71,16 +73,16 @@
     .p9c05s1 .p9c05s1-footx { display: flex; flex-direction: column; gap: 1.6mm; }
     .p9c05s1 .p9c05s1-cap { margin: 0; font: 400 7.6pt/9.6pt var(--f-sans); color: var(--ink-soft); }
     .p9c05s1 .p9c05s1-cap b { color: var(--ink); }
-    .p9c05s1 .p9c05s1-epi { margin: 0; }
-    .p9c05s1 .p9c05s1-epi img { height: 100%; }
+    .p9c05s1 .p9c05s1-epi { margin: 0; display: flex; flex-direction: column; min-height: 0; }
+    .p9c05s1 .p9c05s1-epi img { flex: 1 1 auto; min-height: 0; }
     .p9c05s1 .p9c05s1-lookcol { min-height: 0; }
-    .p9c05s1 .p9c05s1-lookcol .p9c05s1-close { margin-top: auto; padding-top: 2.4mm; border-top: .6mm solid var(--accent); }
+    .p9c05s1 .p9c05s1-end { margin-top: auto; display: flex; flex-direction: column; gap: 3.4mm; }
+    .p9c05s1 .p9c05s1-endrule { width: 24mm; border-top: .8mm solid var(--accent); }
     .p9c05s1 .p9c05s1-note i { font-style: normal; }
-    .p9c05s1 .p9c05s1-rc { justify-content: space-between; }
-    .p9c05s1 .p9c05s1-rc .p9c05s1-sec { gap: 2.8mm; }
+
     .p9c05s1 .p9c05s1-three .p9c05s1-it { grid-template-columns: 12mm 1fr; }
-    .p9c05s1 .p9c05s1-look { margin: 0; font: 400 8.8pt/12pt var(--f-sans); }
-    .p9c05s1 .p9c05s1-close { margin: 0; font: italic 400 14pt/17.6pt var(--f-display); color: var(--ink); }
+    .p9c05s1 .p9c05s1-look { margin: 0; font: 400 10pt/14pt var(--f-serif); }
+    .p9c05s1 .p9c05s1-close { margin: 0; font: italic 400 17pt/21pt var(--f-display); color: var(--ink); }
   </style>
 
   <!-- ===================== LEFT PAGE ===================== -->
@@ -125,14 +127,14 @@
   </section>
 
   <!-- ===================== RIGHT PAGE ===================== -->
-  <div class="p9c05s1-col p9c05s1-rc" style="grid-column: c13 / c18e; grid-row: r1 / r9e">
+  <div class="p9c05s1-col p9c05s1-rc" style="grid-column: c13 / c18e; grid-row: r1 / r8e">
     <section class="p9c05s1-sec">
       <h2 class="p9c05s1-h"><span class="p9c05s1-n">4</span>Watch and listen</h2>
       <div class="p9c05s1-epic">
         <p class="p9c05s1-t"><i>EPIC: The Musical</i></p>
         <p class="p9c05s1-by">Jorge Rivera-Herrans · nine sagas, 40 songs, Christmas 2022 to Christmas 2024</p>
         <p class="p9c05s1-why">Go back and listen again, now that you know the story. The <span class="p9c05s1-pro">Prologue</span> matched each saga to its source; <span class="xref p9c05s1-x2" data-chapter="8">Chapter 8</span> set out what the musical keeps, changes and invents. Then read the part of the <i>Odyssey</i> behind each saga:</p>
-        <ol class="p9c05s1-sagas"><li><b>Troy</b><span>Odyssey Books 4, 8, 11</span></li><li><b>Cyclops</b><span>Odyssey Book 9</span></li><li><b>Ocean</b><span>Odyssey 10.1–132</span></li><li><b>Circe</b><span>Odyssey 10.133–574</span></li><li><b>Underworld</b><span>Odyssey Book 11</span></li><li><b>Thunder</b><span>Odyssey Book 12</span></li><li><b>Wisdom</b><span>Odyssey Books 1–5, 7</span></li><li><b>Vengeance</b><span>Odyssey 5; 12.426–450</span></li><li><b>Ithaca</b><span>Odyssey Books 13–24</span></li></ol>
+        <ol class="p9c05s1-sagas"><li><b>Troy</b><span><i>Odyssey</i> Books 4, 8, 11</span><span class="p9c05s1-door">Chapters 4, 8</span></li><li><b>Cyclops</b><span><i>Odyssey</i> Book 9</span><span class="p9c05s1-door">Chapters 8, 10</span></li><li><b>Ocean</b><span><i>Odyssey</i> 10.1–132</span><span class="p9c05s1-door">Chapter 8</span></li><li><b>Circe</b><span><i>Odyssey</i> 10.133–574</span><span class="p9c05s1-door">Chapter 8</span></li><li><b>Underworld</b><span><i>Odyssey</i> Book 11</span><span class="p9c05s1-door">Chapters 8, 11</span></li><li><b>Thunder</b><span><i>Odyssey</i> Book 12</span><span class="p9c05s1-door">Chapter 8</span></li><li><b>Wisdom</b><span><i>Odyssey</i> Books 1–5, 7</span><span class="p9c05s1-door">Chapter 8</span></li><li><b>Vengeance</b><span><i>Odyssey</i> 5; 12.426–450</span><span class="p9c05s1-door">Chapter 8</span></li><li><b>Ithaca</b><span><i>Odyssey</i> Books 13–24</span><span class="p9c05s1-door">Chapters 3, 8</span></li></ol>
       </div>
       <div class="p9c05s1-it"><div class="p9c05s1-yr">2019</div><div class="p9c05s1-bd"><p class="p9c05s1-t"><i>Hadestown</i></p><p class="p9c05s1-by">Anaïs Mitchell; directed by Rachel Chavkin · Broadway, 2019</p><p class="p9c05s1-why">A musical of Orpheus and Eurydice, the myth of Peri’s <i>Euridice</i> (1600), the earliest opera whose music survives. <span class="xref p9c05s1-x2" data-chapter="11">Chapter 11</span></p></div></div>
       <div class="p9c05s1-it"><div class="p9c05s1-yr">2025</div><div class="p9c05s1-bd"><p class="p9c05s1-t"><i>Hades</i> and <i>Hades II</i></p><p class="p9c05s1-by">Supergiant Games · <i>Hades II</i> 2025</p><p class="p9c05s1-why">Games rated T by the ESRB and PEGI 12. The god and his kingdom are in <span class="xref p9c05s1-x2" data-chapter="11">Chapter 11</span></p></div></div>
@@ -141,7 +143,7 @@
     </section>
   </div>
 
-  <div class="p9c05s1-col p9c05s1-rc" style="grid-column: c19 / c24e; grid-row: r1 / r9e">
+  <div class="p9c05s1-col p9c05s1-rc" style="grid-column: c19 / c24e; grid-row: r1 / r8e">
     <section class="p9c05s1-sec">
       <h2 class="p9c05s1-h"><span class="p9c05s1-n">5</span>History, told well</h2>
       <div class="p9c05s1-it"><div class="p9c05s1-yr">2016</div><div class="p9c05s1-bd"><p class="p9c05s1-t"><i>Democracy: A Life</i></p><p class="p9c05s1-by">Paul Cartledge · Oxford University Press, 2016</p><p class="p9c05s1-why">The life of the idea from Athens on; to the Greeks, he says, our elected systems would look like oligarchy. <span class="xref p9c05s1-x5" data-chapter="26">Chapter 26</span></p></div></div>
@@ -150,16 +152,15 @@
     </section>
     <section class="p9c05s1-sec">
       <h2 class="p9c05s1-h"><span class="p9c05s1-n">6</span>Free on the web</h2>
-      <ul class="p9c05s1-web"><li><b>Perseus Digital Library</b>Greek and Latin texts with translations, from Tufts University, in its Scaife Viewer.</li><li><b>Project Gutenberg · LacusCurtius</b>Old translations of Greek and Roman authors, free to read.</li><li><b>The Met and Cleveland Open Access · Getty Open Content</b>Museum photographs free to reuse, many of them in this book.</li><li><b>Google Arts &amp; Culture: Acropolis Museum</b>Hundreds of objects and virtual tours. <span class="xref p9c05s1-x5" data-chapter="27">Chapter 27</span></li><li><b>Beazley Archive</b>The University of Oxford’s database of Greek painted pottery. <span class="xref p9c05s1-x5" data-chapter="31">Chapter 31</span></li><li><b>Pleiades</b>A gazetteer of ancient places, with their maps.</li></ul>
+      <ul class="p9c05s1-web"><li><b>Perseus Digital Library</b>Greek and Latin texts with translations, from Tufts University, in its Scaife Viewer.</li><li><b>Project Gutenberg</b>Butcher and Lang’s <i>Odyssey</i> (no. 1728) and other old translations.</li><li><b>LacusCurtius</b>Greek and Roman authors in old translations, Perrin’s Plutarch among them.</li><li><b>The Met and Cleveland Open Access · Getty Open Content</b>Museum photographs free to reuse, many of them in this book.</li><li><b>Google Arts &amp; Culture: Acropolis Museum</b>Hundreds of objects and virtual tours. <span class="xref p9c05s1-x5" data-chapter="27">Chapter 27</span></li><li><b>Beazley Archive</b>The University of Oxford’s database of Greek painted pottery. <span class="xref p9c05s1-x5" data-chapter="31">Chapter 31</span></li><li><b>Pleiades</b>A gazetteer of ancient places, with their maps.</li></ul>
     </section>
   </div>
 
-  <figure class="p9c05s1-thumb p9c05s1-epi" style="grid-column: c13 / c17e; grid-row: r10 / r12e; --pos: 50% 62%"><img data-img="c28s3-epidauros-bowl"></figure>
-  <section class="p9c05s1-sec p9c05s1-lookcol" style="grid-column: c18 / c24e; grid-row: r10 / r12e">
+  <figure class="p9c05s1-thumb p9c05s1-epi" style="grid-column: c13 / c16e; grid-row: r9 / r12e; --pos: 50% 62%"><img data-img="c28s3-epidauros-bowl"><figcaption><b>Epidauros.</b> Greek plays have been staged here again since 1938. <span class="xref p9c05s1-x5" data-chapter="28">Chapter 28</span></figcaption></figure>
+  <section class="p9c05s1-sec p9c05s1-lookcol" style="grid-column: c17 / c24e; grid-row: r9 / r12e">
     <h2 class="p9c05s1-h"><span class="p9c05s1-n">7</span>Go and look</h2>
     <p class="p9c05s1-look">Where to stand: the sites and museums keyed to this book’s chapters are on the map in <span class="xref p9c05s1-x8" data-chapter="45">Chapter 45</span></p>
-    <p class="p9c05s1-cap"><b>Epidauros.</b> Greek plays have been staged here again since 1938. <span class="xref p9c05s1-x5" data-chapter="28">Chapter 28</span></p>
-    <p class="p9c05s1-close">Homer’s listeners knew the story before the singer began. Now you know it too: pick anything on these two pages and hear it told again.</p>
+    <div class="p9c05s1-end"><div class="p9c05s1-endrule"></div><p class="p9c05s1-close">Homer’s listeners knew the story before the singer began. Now you know it too: pick anything on these two pages and hear it told again.</p></div>
   </section>
 
 </section>
