@@ -1,0 +1,472 @@
+{
+ "title": "Rome comes east, 280–31 BCE",
+ "description": "Map of Italy, Sicily, Carthage, Greece and the Aegean. Rome is marked with a brick-red star. Pyrrhus, king of the Molossians in Epirus (Passaron), crosses to Tarentum in 280 and sails home in 275: plain grey arrows. Battles: Heraclea 280, Ausculum 279, Beneventum 275 in Italy; Cynoscephalae 197 (approximate place), Pydna 168, Corinth 146 and Athens 86 in Greece. Isthmia, where freedom was proclaimed at the Games of 196. Syracuse taken by Rome in 212; Carthage destroyed in 146; Pergamon left to Rome in 133. Pella, royal city of Macedon, in purple. Actium, 31, in grey: next pages. Brick-red arrows from Italy to Greece are schematic: no routes of the Roman armies are known. No frontiers are drawn. Modern coastline. Coordinates from Pleiades.",
+ "size": [
+  343,
+  123
+ ],
+ "bbox": [
+  6.8,
+  36.5,
+  27.0,
+  42.25
+ ],
+ "fit": "cover",
+ "accent": "#8F3A1F",
+ "gutter": {
+  "at": 204,
+  "width_mm": 24
+ },
+ "layers": {
+  "relief": true
+ },
+ "labels": [
+  {
+   "text": "ADRIATIC SEA",
+   "lon": 16.75,
+   "lat": 42.12,
+   "kind": "sea",
+   "rotate": -22,
+   "size": 8.4
+  },
+  {
+   "text": "IONIAN SEA",
+   "lon": 18.9,
+   "lat": 37.35,
+   "kind": "sea"
+  },
+  {
+   "text": "AEGEAN SEA",
+   "lon": 25.1,
+   "lat": 38.6,
+   "kind": "sea",
+   "size": 8.4
+  },
+  {
+   "text": "TYRRHENIAN SEA",
+   "lon": 12.0,
+   "lat": 39.6,
+   "kind": "sea",
+   "size": 8.4
+  },
+  {
+   "text": "ITALY",
+   "lon": 15.7,
+   "lat": 40.75,
+   "kind": "region",
+   "size": 8,
+   "rotate": -35
+  },
+  {
+   "text": "SICILY",
+   "lon": 14.1,
+   "lat": 37.55,
+   "kind": "region",
+   "size": 7.4
+  },
+  {
+   "text": "MACEDON",
+   "lon": 22.9,
+   "lat": 41.4,
+   "kind": "region",
+   "color": "#5B3A7A",
+   "size": 8.6,
+   "weight": 700
+  },
+  {
+   "text": "EPIRUS",
+   "lon": 20.5,
+   "lat": 40.4,
+   "kind": "region",
+   "size": 7.4
+  },
+  {
+   "text": "THESSALY",
+   "lon": 22.15,
+   "lat": 39.62,
+   "kind": "region",
+   "size": 7.2
+  },
+  {
+   "text": "Pyrrhus,\n280 and 275",
+   "lon": 17.75,
+   "lat": 39.22,
+   "kind": "note",
+   "size": 7.2,
+   "color": "#3F5866",
+   "italic": true
+  },
+  {
+   "text": "Rome",
+   "lon": 12.49,
+   "lat": 41.89,
+   "kind": "capital",
+   "color": "#8F3A1F",
+   "symbolColor": "#8F3A1F",
+   "pos": "S",
+   "size": 9.5,
+   "weight": 700
+  },
+  {
+   "text": "Tarentum",
+   "lon": 17.23,
+   "lat": 40.47,
+   "kind": "city",
+   "sub": "Greek Taras",
+   "subSize": 7,
+   "pos": "NE"
+  },
+  {
+   "text": "Heraclea, 280",
+   "lon": 16.67,
+   "lat": 40.22,
+   "kind": "battle",
+   "pos": "SW"
+  },
+  {
+   "text": "Ausculum, 279",
+   "lon": 15.56,
+   "lat": 41.21,
+   "kind": "battle",
+   "pos": "NE"
+  },
+  {
+   "text": "Beneventum, 275",
+   "lon": 14.78,
+   "lat": 41.13,
+   "kind": "battle",
+   "pos": "SW"
+  },
+  {
+   "text": "Syracuse",
+   "lon": 15.28,
+   "lat": 37.07,
+   "kind": "city",
+   "sub": "taken by Rome, 212",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Carthage",
+   "lon": 10.32,
+   "lat": 36.85,
+   "kind": "city",
+   "sub": "burned by Rome, 146",
+   "subSize": 7,
+   "pos": "E"
+  },
+  {
+   "text": "Passaron",
+   "lon": 20.75,
+   "lat": 39.73,
+   "kind": "city",
+   "sub": "home of Pyrrhus",
+   "subSize": 7,
+   "pos": "S",
+   "color": "#6A625B",
+   "symbolColor": "#6A625B"
+  },
+  {
+   "text": "Pella",
+   "lon": 22.52,
+   "lat": 40.75,
+   "kind": "capital",
+   "color": "#5B3A7A",
+   "symbolColor": "#5B3A7A",
+   "pos": "N"
+  },
+  {
+   "text": "Pydna, 168",
+   "lon": 22.61,
+   "lat": 40.4,
+   "kind": "battle",
+   "pos": "E"
+  },
+  {
+   "text": "Cynoscephalae?, 197",
+   "lon": 22.75,
+   "lat": 39.25,
+   "kind": "battle",
+   "pos": "E"
+  },
+  {
+   "text": "Isthmia",
+   "lon": 22.99,
+   "lat": 37.92,
+   "kind": "site",
+   "sub": "Games, 196",
+   "subSize": 7,
+   "pos": "SE"
+  },
+  {
+   "text": "Corinth, 146",
+   "lon": 22.88,
+   "lat": 37.91,
+   "kind": "battle",
+   "pos": "W"
+  },
+  {
+   "text": "Athens, 86",
+   "lon": 23.72,
+   "lat": 37.97,
+   "kind": "battle",
+   "pos": "NE"
+  },
+  {
+   "text": "Actium, 31",
+   "lon": 20.75,
+   "lat": 38.92,
+   "kind": "seabattle",
+   "sub": "next pages",
+   "subSize": 7,
+   "pos": "W",
+   "color": "#8A8178",
+   "symbolColor": "#8A8178"
+  }
+ ],
+ "routes": [
+  {
+   "points": [
+    [
+     20.75,
+     39.73
+    ],
+    {
+     "via": [
+      19.6,
+      40.05
+     ]
+    },
+    {
+     "via": [
+      18.4,
+      40.2
+     ]
+    },
+    [
+     17.3,
+     40.45
+    ]
+   ],
+   "color": "#3F5866",
+   "width": 1.5,
+   "style": "solid",
+   "arrows": "end",
+   "arrowSize": 1.2,
+   "legend": "Pyrrhus to Italy and home, 280–275"
+  },
+  {
+   "points": [
+    [
+     17.3,
+     40.4
+    ],
+    {
+     "via": [
+      18.5,
+      39.55
+     ]
+    },
+    {
+     "via": [
+      19.7,
+      39.45
+     ]
+    },
+    [
+     20.72,
+     39.7
+    ]
+   ],
+   "color": "#3F5866",
+   "width": 1.5,
+   "style": "solid",
+   "arrows": "end",
+   "arrowSize": 1.2
+  },
+  {
+   "points": [
+    [
+     18.8,
+     41.0
+    ],
+    {
+     "via": [
+      20.9,
+      40.75
+     ]
+    },
+    [
+     22.55,
+     39.4
+    ]
+   ],
+   "color": "#8F3A1F",
+   "width": 2.6,
+   "style": "solid",
+   "arrows": "end",
+   "arrowSize": 1.15,
+   "opacity": 0.85,
+   "casing": false,
+   "label": {
+    "text": "197",
+    "at": 0.42,
+    "side": "below"
+   }
+  },
+  {
+   "points": [
+    [
+     18.8,
+     41.3
+    ],
+    {
+     "via": [
+      20.9,
+      41.45
+     ]
+    },
+    [
+     22.4,
+     40.55
+    ]
+   ],
+   "color": "#8F3A1F",
+   "width": 2.6,
+   "style": "solid",
+   "arrows": "end",
+   "arrowSize": 1.15,
+   "opacity": 0.85,
+   "casing": false,
+   "label": {
+    "text": "168",
+    "at": 0.42,
+    "side": "above"
+   }
+  },
+  {
+   "points": [
+    [
+     19.0,
+     38.6
+    ],
+    {
+     "via": [
+      21.3,
+      38.12
+     ]
+    },
+    [
+     22.74,
+     37.97
+    ]
+   ],
+   "color": "#8F3A1F",
+   "width": 2.6,
+   "style": "solid",
+   "arrows": "end",
+   "arrowSize": 1.15,
+   "opacity": 0.85,
+   "casing": false,
+   "label": {
+    "text": "146",
+    "at": 0.42,
+    "side": "below"
+   }
+  },
+  {
+   "points": [
+    [
+     19.0,
+     38.8
+    ],
+    {
+     "via": [
+      21.4,
+      38.5
+     ]
+    },
+    {
+     "via": [
+      23.0,
+      38.28
+     ]
+    },
+    [
+     23.64,
+     38.02
+    ]
+   ],
+   "color": "#8F3A1F",
+   "width": 2.6,
+   "style": "solid",
+   "arrows": "end",
+   "arrowSize": 1.15,
+   "opacity": 0.85,
+   "casing": false,
+   "label": {
+    "text": "86",
+    "at": 0.42,
+    "side": "above"
+   }
+  }
+ ],
+ "cartouche": {
+  "title": "Rome comes east",
+  "subtitle": "280–31 BCE",
+  "position": [
+   6,
+   5
+  ],
+  "size": 15
+ },
+ "legend": {
+  "title": null,
+  "position": [
+   6,
+   40
+  ],
+  "width": 66,
+  "size": 7,
+  "noteSize": 7,
+  "items": [
+   {
+    "symbol": "star",
+    "text": "Rome",
+    "color": "#8F3A1F"
+   },
+   {
+    "symbol": "star",
+    "text": "Royal city of Macedon",
+    "color": "#5B3A7A"
+   },
+   {
+    "symbol": "dot",
+    "text": "Greek city",
+    "color": "#6A625B"
+   },
+   {
+    "symbol": "swords",
+    "text": "Battle or sack, with year BCE"
+   },
+   {
+    "route": 0,
+    "text": "Pyrrhus to Italy and home"
+   },
+   {
+    "route": 2,
+    "text": "Roman armies to Greece"
+   }
+  ],
+  "note": "Roman arrows are schematic: no routes are recorded. Cynoscephalae approximate. No frontiers drawn. Modern coastline."
+ },
+ "scalebar": {
+  "position": [
+   268,
+   111
+  ],
+  "km": 200,
+  "miles": true,
+  "box": false
+ }
+}

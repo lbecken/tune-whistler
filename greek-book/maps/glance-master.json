@@ -1,0 +1,581 @@
+{
+ "title": "The Greek World at a Glance: places where this book’s stories happen",
+ "description": "Shaded-relief map of the central and eastern Mediterranean from Sicily and southern Italy to western Asia Minor, with the Aegean near the center. Each place carries a disc in its part’s color with the number of the chapter that tells its story. A locator strip shows the full reach from Massalia to the Indus. Modern coastline; no borders.",
+ "size": [
+  432,
+  178.4
+ ],
+ "bbox": [
+  9.8,
+  34.75,
+  29.8,
+  41.3
+ ],
+ "fit": "cover",
+ "projection": {
+  "type": "conicConformal",
+  "parallels": [
+   35.8,
+   40.3
+  ],
+  "rotate": [
+   -19.8,
+   0
+  ]
+ },
+ "accent": "#B9502B",
+ "layers": {
+  "relief": true,
+  "rivers": false
+ },
+ "gutter": {
+  "at": "center",
+  "width_mm": 24
+ },
+ "legend": false,
+ "scalebar": {
+  "position": [
+   92,
+   80
+  ],
+  "km": 100,
+  "miles": true,
+  "box": false
+ },
+ "labels": [
+  {
+   "text": "AEGEAN\nSEA",
+   "kind": "sea",
+   "lon": 25.15,
+   "lat": 38.68,
+   "size": 9.5
+  },
+  {
+   "text": "IONIAN SEA",
+   "kind": "sea",
+   "lon": 18.45,
+   "lat": 39.0,
+   "rotate": -58,
+   "size": 9.5
+  },
+  {
+   "text": "MEDITERRANEAN SEA",
+   "kind": "sea",
+   "lon": 22.55,
+   "lat": 34.92,
+   "size": 8.6
+  },
+  {
+   "text": "SEA OF CRETE",
+   "kind": "sea",
+   "lon": 24.6,
+   "lat": 36.05,
+   "size": 7.6
+  },
+  {
+   "text": "TYRRHENIAN\nSEA",
+   "kind": "sea",
+   "lon": 14.05,
+   "lat": 39.45,
+   "size": 8.4
+  },
+  {
+   "text": "PROPONTIS",
+   "kind": "sea",
+   "lon": 28.0,
+   "lat": 40.68,
+   "size": 7,
+   "spacing": 0.2
+  },
+  {
+   "text": "ADRIATIC SEA",
+   "kind": "sea",
+   "lon": 18.35,
+   "lat": 41.0,
+   "size": 7.4,
+   "rotate": -38
+  },
+  {
+   "text": "MACEDON",
+   "kind": "region",
+   "lon": 22.15,
+   "lat": 41.0,
+   "size": 8.4
+  },
+  {
+   "text": "THRACE",
+   "kind": "region",
+   "lon": 25.6,
+   "lat": 41.2,
+   "size": 8.4
+  },
+  {
+   "text": "THESSALY",
+   "kind": "region",
+   "lon": 22.2,
+   "lat": 39.45,
+   "size": 8
+  },
+  {
+   "text": "ATTICA",
+   "kind": "region",
+   "lon": 23.93,
+   "lat": 38.3,
+   "size": 7,
+   "spacing": 0.14
+  },
+  {
+   "text": "PELOPONNESE",
+   "kind": "region",
+   "lon": 22.15,
+   "lat": 37.42,
+   "size": 7.6
+  },
+  {
+   "text": "IONIA",
+   "kind": "region",
+   "lon": 27.95,
+   "lat": 38.15,
+   "size": 8.4
+  },
+  {
+   "text": "ASIA MINOR",
+   "kind": "region",
+   "lon": 29.0,
+   "lat": 39.55,
+   "size": 8.6
+  },
+  {
+   "text": "CRETE",
+   "kind": "region",
+   "lon": 24.05,
+   "lat": 35.22,
+   "size": 8
+  },
+  {
+   "text": "SICILY",
+   "kind": "region",
+   "lon": 14.15,
+   "lat": 37.55,
+   "size": 8
+  },
+  {
+   "text": "MAGNA GRAECIA",
+   "kind": "region",
+   "lon": 16.45,
+   "lat": 40.3,
+   "size": 8.4,
+   "sub": "“Great Greece”"
+  },
+  {
+   "text": "CYCLADES",
+   "kind": "island",
+   "lon": 25.0,
+   "lat": 37.0,
+   "size": 7.2
+  },
+  {
+   "text": "Knossos",
+   "kind": "city",
+   "lon": 25.163,
+   "lat": 35.298,
+   "badge": "2",
+   "badgeColor": "#A9772A",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "S",
+   "weight": 600
+  },
+  {
+   "text": "Thera",
+   "kind": "city",
+   "lon": 25.43,
+   "lat": 36.4,
+   "badge": "2",
+   "badgeColor": "#A9772A",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Mycenae",
+   "kind": "city",
+   "lon": 22.756,
+   "lat": 37.731,
+   "badge": "3",
+   "badgeColor": "#A9772A",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E",
+   "weight": 600
+  },
+  {
+   "text": "Pylos",
+   "kind": "city",
+   "lon": 21.696,
+   "lat": 37.027,
+   "badge": "3",
+   "badgeColor": "#A9772A",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W"
+  },
+  {
+   "text": "Troy",
+   "kind": "city",
+   "lon": 26.239,
+   "lat": 39.957,
+   "badge": "4",
+   "badgeColor": "#A9772A",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W",
+   "weight": 600
+  },
+  {
+   "text": "Ithaca",
+   "kind": "city",
+   "lon": 20.66,
+   "lat": 38.42,
+   "badge": "8",
+   "badgeColor": "#5E2B63",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Mount Olympus",
+   "kind": "city",
+   "lon": 22.358,
+   "lat": 40.086,
+   "badge": "9",
+   "badgeColor": "#5E2B63",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W"
+  },
+  {
+   "text": "Delphi",
+   "kind": "city",
+   "lon": 22.501,
+   "lat": 38.482,
+   "badge": "12",
+   "badgeColor": "#5E2B63",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W"
+  },
+  {
+   "text": "Olympia",
+   "kind": "city",
+   "lon": 21.63,
+   "lat": 37.638,
+   "badge": "17",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W"
+  },
+  {
+   "text": "Sparta",
+   "kind": "city",
+   "lon": 22.4305,
+   "lat": 37.0815,
+   "badge": "16",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "S",
+   "weight": 600
+  },
+  {
+   "text": "Corinth",
+   "kind": "city",
+   "lon": 22.88,
+   "lat": 37.906,
+   "badge": "15",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "NW"
+  },
+  {
+   "text": "Syracuse",
+   "kind": "city",
+   "lon": 15.28,
+   "lat": 37.07,
+   "badge": "14",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E",
+   "weight": 600
+  },
+  {
+   "text": "Miletus",
+   "kind": "city",
+   "lon": 27.278,
+   "lat": 37.53,
+   "badge": "19",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Lesbos",
+   "kind": "city",
+   "lon": 26.2,
+   "lat": 39.2,
+   "badge": "18",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W"
+  },
+  {
+   "text": "Samos",
+   "kind": "city",
+   "lon": 26.94,
+   "lat": 37.69,
+   "badge": "19",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "N"
+  },
+  {
+   "text": "Byzantium",
+   "kind": "city",
+   "lon": 28.977,
+   "lat": 41.008,
+   "badge": "14",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Ephesus",
+   "kind": "city",
+   "lon": 27.341,
+   "lat": 37.941,
+   "badge": "14",
+   "badgeColor": "#B9502B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Marathon",
+   "kind": "city",
+   "lon": 23.98,
+   "lat": 38.12,
+   "badge": "21",
+   "badgeColor": "#A3232E",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Thermopylae",
+   "kind": "city",
+   "lon": 22.536,
+   "lat": 38.797,
+   "badge": "22",
+   "badgeColor": "#A3232E",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Salamis",
+   "kind": "city",
+   "lon": 23.55,
+   "lat": 37.95,
+   "badge": "23",
+   "badgeColor": "#A3232E",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "SE",
+   "symbolDx": -1.9,
+   "symbolDy": 2.7
+  },
+  {
+   "text": "Plataea",
+   "kind": "city",
+   "lon": 23.27,
+   "lat": 38.22,
+   "badge": "23",
+   "badgeColor": "#A3232E",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W",
+   "symbolDx": -4.4,
+   "symbolDy": 0.6
+  },
+  {
+   "text": "Sardis",
+   "kind": "city",
+   "lon": 28.04,
+   "lat": 38.49,
+   "badge": "20",
+   "badgeColor": "#A3232E",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Halicarnassus",
+   "kind": "city",
+   "lon": 27.424,
+   "lat": 37.038,
+   "badge": "24",
+   "badgeColor": "#A3232E",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.7265,
+   "lat": 37.9715,
+   "badge": "25",
+   "badgeColor": "#1D5C85",
+   "size": 8.6,
+   "gap": 1.6,
+   "pos": "E",
+   "weight": 700
+  },
+  {
+   "text": "Delos",
+   "kind": "city",
+   "lon": 25.268,
+   "lat": 37.397,
+   "badge": "25",
+   "badgeColor": "#1D5C85",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Thebes",
+   "kind": "city",
+   "lon": 23.319,
+   "lat": 38.32,
+   "badge": "35",
+   "badgeColor": "#6E3B3B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "N"
+  },
+  {
+   "text": "Chaeronea",
+   "kind": "city",
+   "lon": 22.84,
+   "lat": 38.49,
+   "badge": "36",
+   "badgeColor": "#6E3B3B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "N"
+  },
+  {
+   "text": "Pella",
+   "kind": "city",
+   "lon": 22.524,
+   "lat": 40.76,
+   "badge": "36",
+   "badgeColor": "#6E3B3B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Aigai",
+   "kind": "city",
+   "lon": 22.32,
+   "lat": 40.48,
+   "badge": "36",
+   "badgeColor": "#6E3B3B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "W"
+  },
+  {
+   "text": "Pergamon",
+   "kind": "city",
+   "lon": 27.18,
+   "lat": 39.13,
+   "badge": "38",
+   "badgeColor": "#0F6B6B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  },
+  {
+   "text": "Rhodes",
+   "kind": "city",
+   "lon": 28.23,
+   "lat": 36.44,
+   "badge": "41",
+   "badgeColor": "#0F6B6B",
+   "size": 7.9,
+   "gap": 1.6,
+   "pos": "E"
+  }
+ ],
+ "markers": [
+  {
+   "type": "smalldot",
+   "lon": 23.55,
+   "lat": 37.95,
+   "color": "#2E2620"
+  },
+  {
+   "type": "smalldot",
+   "lon": 23.27,
+   "lat": 38.22,
+   "color": "#2E2620"
+  }
+ ],
+ "routes": [
+  {
+   "points": [
+    [
+     23.55,
+     37.95
+    ],
+    [
+     23.46079812206573,
+     37.83510638297873
+    ]
+   ],
+   "color": "#5A4A3C",
+   "width": 0.5,
+   "casing": false,
+   "arrows": "none",
+   "smooth": false,
+   "style": "solid"
+  },
+  {
+   "points": [
+    [
+     23.27,
+     38.22
+    ],
+    [
+     23.063427230046948,
+     38.19446808510638
+    ]
+   ],
+   "color": "#5A4A3C",
+   "width": 0.5,
+   "casing": false,
+   "arrows": "none",
+   "smooth": false,
+   "style": "solid"
+  }
+ ]
+}

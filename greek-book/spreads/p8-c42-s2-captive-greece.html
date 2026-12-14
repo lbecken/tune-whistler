@@ -1,0 +1,159 @@
+<section class="spread p8c42s2" data-part="8" data-chapter="42" data-title="Rome Conquers Greece, Greece Conquers Rome" data-from="-86" data-to="-19" data-dates="From Sulla’s Athens to the Aeneid, 86–19 BCE">
+
+  <style>
+    /* scoped to this spread: Chapter 42, spread 2 (p8-c42-s2): captive Greece; Cleopatra and Actium */
+    .p8c42s2 { --ptol: #1F7A6E; --rome: #7A2E1F; }
+    .p8c42s2 .xref { font: 700 7.2pt/1 var(--f-sans); color: var(--accent); white-space: nowrap; font-style: normal; }
+    .p8c42s2 .xref::before { content: "\2192\2009"; }
+    .p8c42s2 .chapter-head h1 { font-size: 64pt; line-height: .9; }
+    .p8c42s2 .standfirst { font-size: 13.4pt; line-height: 17.6pt; margin: 0; }
+    .p8c42s2 .text { font-size: 9.2pt; line-height: 12.9pt; }
+    .p8c42s2 .p8c42s2-body { font-size: 9.7pt; line-height: 13.8pt; }
+    .p8c42s2 .text h3 { margin-top: 2.2mm; }
+    .p8c42s2 .text h3:first-child { margin-top: 0; }
+    .p8c42s2 .p8c42s2-lcol { display: flex; flex-direction: column; gap: 6mm; min-height: 0; }
+    .p8c42s2 .p8c42s2-lcol .p8c42s2-gods { margin-top: auto; }
+    .p8c42s2 .p8c42s2-pull { margin: 0; }
+    .p8c42s2 .p8c42s2-pull blockquote { font: italic 500 23pt/27pt var(--f-display); color: var(--ink); }
+    .p8c42s2 .p8c42s2-pull cite { font: 600 7.6pt/1 var(--f-sans); letter-spacing: .04em; color: var(--ink-soft); font-style: normal; }
+    .p8c42s2 .p8c42s2-cap { font: 400 7.5pt/9.8pt var(--f-sans); color: var(--ink-soft); margin: 0; }
+    .p8c42s2 .p8c42s2-cap b { color: var(--ink); }
+
+    /* the twelve gods band */
+    .p8c42s2 .p8c42s2-gods { border-top: .6mm solid var(--accent); padding-top: 2mm; display: flex; flex-direction: column; gap: 2.2mm; min-height: 0; }
+    .p8c42s2 .p8c42s2-gods h2 { font: 600 16pt/1 var(--f-display); color: var(--ink); margin: 0; display: flex; justify-content: space-between; align-items: baseline; }
+    .p8c42s2 .p8c42s2-gods h2 span { font: italic 400 8pt/1 var(--f-sans); color: var(--ink-soft); }
+    .p8c42s2 .p8c42s2-gods p { margin: 0; font: 400 8.6pt/11.8pt var(--f-sans); color: var(--ink); }
+    .p8c42s2 .p8c42s2-couches { display: grid; grid-template-columns: repeat(6, 1fr); gap: 2mm; margin: 0; padding: 0; list-style: none; }
+    .p8c42s2 .p8c42s2-couches li { background: var(--paper-deep); border-radius: 1.2mm; padding: 2.6mm 1mm 2.2mm; text-align: center; font: 600 10.6pt/13pt var(--f-serif); color: var(--ink); }
+    .p8c42s2 .p8c42s2-couches li svg.p8c42s2-kl { display: block; width: 80%; height: auto; margin: 2.6mm auto 0; color: color-mix(in srgb, var(--rome) 75%, transparent); }
+    .p8c42s2 .p8c42s2-couches li span { display: block; font: 400 7pt/1 var(--f-sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); margin: .6mm 0; }
+
+    /* right page */
+    .p8c42s2 .p8c42s2-blk { border-top: .6mm solid var(--ptol); padding-top: 2mm; display: flex; flex-direction: column; min-height: 0; }
+    .p8c42s2 .p8c42s2-blk h2 { font: 600 21pt/1 var(--f-display); color: var(--ink); margin: 0 0 1.8mm; }
+    .p8c42s2 .p8c42s2-blk .text p + p { text-indent: 0; margin-top: 1.5mm; }
+    .p8c42s2 .p8c42s2-fig { margin: 0; display: flex; flex-direction: column; gap: 1.6mm; min-height: 0; border-top: .6mm solid var(--ptol); padding-top: 2mm; }
+    .p8c42s2 .p8c42s2-head { display: flex; align-items: baseline; justify-content: space-between; gap: 3mm; }
+    .p8c42s2 .p8c42s2-head h2 { font: 600 16pt/1 var(--f-display); color: var(--ink); margin: 0; }
+    .p8c42s2 .p8c42s2-tag { font: 700 7pt/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--paper); background: var(--ptol); padding: 1.1mm 1.6mm .9mm; white-space: nowrap; }
+    .p8c42s2 svg.p8c42s2-plan { display: block; width: 93mm; height: auto; }
+    .p8c42s2 svg.p8c42s2-tree { display: block; width: 93mm; height: auto; }
+    .p8c42s2 svg text { font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; fill: #1E1A17; }
+    .p8c42s2 svg .p8c42s2-land { fill: #EAE0CB; }
+    .p8c42s2 svg .p8c42s2-coast { fill: none; stroke: #9C8E78; stroke-width: .35; }
+    .p8c42s2 svg .p8c42s2-water { font-size: 2.8px; font-style: italic; letter-spacing: .1em; fill: #4D6E78; }
+    .p8c42s2 svg .p8c42s2-pl { font-size: 2.9px; font-weight: 700; }
+    .p8c42s2 svg .p8c42s2-sm { font-size: 2.6px; fill: #3A322C; }
+    .p8c42s2 svg .p8c42s2-src { font-size: 2.6px; font-style: italic; font-weight: 600; fill: #5A5048; }
+    .p8c42s2 svg .p8c42s2-pr { font-size: 2.9px; font-weight: 700; fill: #7A2E1F; }
+    .p8c42s2 svg .p8c42s2-lt { font-size: 2.85px; font-weight: 700; fill: #1F7A6E; }
+    .p8c42s2 svg .p8c42s2-lr { font-size: 2.85px; font-weight: 700; fill: #7A2E1F; }
+    .p8c42s2 svg .p8c42s2-ht { font-size: 2.7px; font-weight: 700; letter-spacing: .1em; fill: #1F7A6E; }
+    .p8c42s2 svg .p8c42s2-hr { font-size: 2.7px; font-weight: 700; letter-spacing: .1em; fill: #7A2E1F; }
+    .p8c42s2 svg .p8c42s2-dim { stroke: #1E1A17; stroke-width: .3; }
+    .p8c42s2 svg .p8c42s2-lead { stroke: #5A5048; stroke-width: .25; fill: none; }
+    .p8c42s2 svg .p8c42s2-fl-t { fill: #1F7A6E; fill-opacity: .18; stroke: #1F7A6E; stroke-width: .45; stroke-dasharray: 1.2 .7; }
+    .p8c42s2 svg .p8c42s2-fl-r { fill: #7A2E1F; fill-opacity: .16; stroke: #7A2E1F; stroke-width: .45; stroke-dasharray: 1.2 .7; }
+    .p8c42s2 svg .p8c42s2-fl-c { fill: url(#p8c42s2-hatch); stroke: #1F7A6E; stroke-width: .45; stroke-dasharray: 1.2 .7; }
+    .p8c42s2 svg .p8c42s2-out { fill: none; stroke: #1F7A6E; stroke-width: .6; stroke-dasharray: 1.6 .9; }
+    .p8c42s2 svg .p8c42s2-out2 { fill: none; stroke: #1F7A6E; stroke-width: .4; stroke-dasharray: 1 .8; }
+    .p8c42s2 svg .p8c42s2-tn { font-size: 2.85px; font-weight: 700; }
+    .p8c42s2 svg .p8c42s2-tq { font-size: 2.6px; font-style: italic; fill: #5A5048; }
+    .p8c42s2 svg .p8c42s2-tc { font-size: 3.1px; font-weight: 700; fill: #F5EFE2; }
+    .p8c42s2 svg .p8c42s2-tcs { font-size: 2.6px; fill: #F5EFE2; }
+    .p8c42s2 svg .p8c42s2-tl { stroke: #5A5048; stroke-width: .3; fill: none; }
+
+    .p8c42s2 .box.myth { gap: 2mm; }
+    .p8c42s2 .box.myth .claim { font-size: 14pt; line-height: 17.4pt; }
+    .p8c42s2 .box.myth .truth { font-size: 10.8pt; line-height: 15.8pt; }
+    .p8c42s2 .p8c42s2-how { background: #E3ECE9; border-left: 1.2mm solid var(--ptol); padding: 3.4mm 3.6mm 3.6mm; display: flex; flex-direction: column; gap: 1.4mm; min-height: 0; }
+    .p8c42s2 .p8c42s2-how h3 { font: 700 7pt/1 var(--f-sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ptol); margin: 0; }
+    .p8c42s2 .p8c42s2-how p { margin: 0; font: 400 9.6pt/13.4pt var(--f-serif); color: var(--ink); }
+    .p8c42s2 .p8c42s2-next { font: 600 10pt/13pt var(--f-serif); color: var(--ink); border-top: .25mm solid var(--rule); padding-top: 1.8mm; margin: auto 0 0; }
+  </style>
+
+  <!-- ===================== LEFT PAGE: GREECE CONQUERS ROME ===================== -->
+  <header class="chapter-head" style="grid-column: c1 / c8e; grid-row: r1 / r3e; align-self: start">
+    <div class="kicker">Chapter 42 · Rome Conquers Greece, Greece Conquers Rome</div>
+    <h1>Captive<br>Greece</h1>
+  </header>
+  <div class="p8c42s2-lcol" style="grid-column: c1 / c8e; grid-row: r4 / r12e">
+    <p class="standfirst">Rome conquered Greece; then Greek art, teachers and gods conquered Rome. In Horace’s words:</p>
+    <figure class="pull plain p8c42s2-pull">
+      <blockquote>Greece, the captive, made her savage victor captive, and brought the arts into rustic Latium.</blockquote>
+      <cite>Horace, <i>Epistles</i> 2.1.156, tr. Fairclough, 1926</cite>
+    </figure>
+
+    <div class="text cols-2 p8c42s2-body">
+      <h3>Statues and teachers</h3>
+      <p>Before 211 BCE, when Marcellus brought the statues of Syracuse home, Rome “neither had nor knew about” such works, says Plutarch (tr. Perrin, 1917). Many teachers at Rome were enslaved or freed Greeks. Cato feared that “Rome would lose her empire when she had become infected with Greek letters” (tr. Perrin, 1914).</p>
+      <h3>Romans in Athens</h3>
+      <p>Plato’s Academy ended with Sulla’s siege in 86 <span class="xref" data-chapter="34">Chapter 34</span>; Athens still drew Romans. Young Cicero studied philosophy there and oratory on Rhodes, about 79–77. Hearing him speak Greek, his Rhodian teacher said: “Greece I pity for her sad fortune” (tr. Perrin, 1919).</p>
+      <h3>Homer’s heir</h3>
+      <p>Virgil’s <i>Aeneid</i> (29–19 BCE) <span class="xref" data-chapter="11">Chapter 11</span> made Rome the heir of Troy, with an <i>Odyssey</i>-like voyage and an <i>Iliad</i>-like war. Julius Caesar claimed descent from Aeneas’ son <span class="xref" data-chapter="4">Chapter 4</span>.</p>
+    </div>
+
+    <div class="p8c42s2-gods">
+      <h2>Twelve gods on six couches, 217 BCE <span>Livy 22.10</span></h2>
+      <ul class="p8c42s2-couches">
+        <li>Jupiter<span>&amp;</span>Juno<svg class="p8c42s2-kl" viewBox="0 0 30 8" aria-hidden="true"><path d="M2,1.2 C2,0.4 3.4,0.2 4,1.4 L5,4 L27,4 L27,6 L5,6 Z" fill="currentColor"/><rect x="5" y="6" width="1.2" height="2" fill="currentColor"/><rect x="25.6" y="6" width="1.2" height="2" fill="currentColor"/></svg></li>
+        <li>Neptune<span>&amp;</span>Minerva<svg class="p8c42s2-kl" viewBox="0 0 30 8" aria-hidden="true"><path d="M2,1.2 C2,0.4 3.4,0.2 4,1.4 L5,4 L27,4 L27,6 L5,6 Z" fill="currentColor"/><rect x="5" y="6" width="1.2" height="2" fill="currentColor"/><rect x="25.6" y="6" width="1.2" height="2" fill="currentColor"/></svg></li>
+        <li>Mars<span>&amp;</span>Venus<svg class="p8c42s2-kl" viewBox="0 0 30 8" aria-hidden="true"><path d="M2,1.2 C2,0.4 3.4,0.2 4,1.4 L5,4 L27,4 L27,6 L5,6 Z" fill="currentColor"/><rect x="5" y="6" width="1.2" height="2" fill="currentColor"/><rect x="25.6" y="6" width="1.2" height="2" fill="currentColor"/></svg></li>
+        <li>Apollo<span>&amp;</span>Diana<svg class="p8c42s2-kl" viewBox="0 0 30 8" aria-hidden="true"><path d="M2,1.2 C2,0.4 3.4,0.2 4,1.4 L5,4 L27,4 L27,6 L5,6 Z" fill="currentColor"/><rect x="5" y="6" width="1.2" height="2" fill="currentColor"/><rect x="25.6" y="6" width="1.2" height="2" fill="currentColor"/></svg></li>
+        <li>Vulcan<span>&amp;</span>Vesta<svg class="p8c42s2-kl" viewBox="0 0 30 8" aria-hidden="true"><path d="M2,1.2 C2,0.4 3.4,0.2 4,1.4 L5,4 L27,4 L27,6 L5,6 Z" fill="currentColor"/><rect x="5" y="6" width="1.2" height="2" fill="currentColor"/><rect x="25.6" y="6" width="1.2" height="2" fill="currentColor"/></svg></li>
+        <li>Mercury<span>&amp;</span>Ceres<svg class="p8c42s2-kl" viewBox="0 0 30 8" aria-hidden="true"><path d="M2,1.2 C2,0.4 3.4,0.2 4,1.4 L5,4 L27,4 L27,6 L5,6 Z" fill="currentColor"/><rect x="5" y="6" width="1.2" height="2" fill="currentColor"/><rect x="25.6" y="6" width="1.2" height="2" fill="currentColor"/></svg></li>
+      </ul>
+      <p>Many match the Greek Twelve: Jupiter is Zeus, Juno Hera, Minerva Athena. All pairs: <span class="xref" data-chapter="9">Chapter 9</span> and “Who’s Who: The Gods” at the back.</p>
+    </div>
+  </div>
+
+  <figure class="fig" style="grid-column: c9 / c12e; grid-row: r1 / r6e">
+    <img data-img="c42s2-polyphemus-galatea" style="--pos: 50% 60%" alt="Roman wall painting in greens and blues: a rocky island in a misty landscape, where the Cyclops Polyphemus sits among goats, while the sea nymph Galatea rides a sea creature to the left">
+    <figcaption><b>Greek myth, Roman wall.</b> Polyphemus and Galatea, from a villa near Pompeii, last decade of the 1st century BCE. The Met.</figcaption>
+  </figure>
+  <figure class="fig" style="grid-column: c9 / c12e; grid-row: r7 / r12e">
+    <img data-img="c42s2-wounded-amazon" style="--pos: 50% 40%" alt="Marble statue of a wounded Amazon, standing with one arm raised over her head and the other resting on a pillar">
+    <figcaption><b>Roman copy.</b> Many “Greek statues” are Roman marble copies of lost Greek bronzes, like this wounded Amazon, 1st–2nd century CE. The Met. Afterlife: <span class="xref" data-chapter="45">Chapter 45</span></figcaption>
+  </figure>
+
+  <!-- ===================== RIGHT PAGE: THE LAST HELLENISTIC KINGDOM ===================== -->
+  <div class="p8c42s2-blk" style="grid-column: c13 / c18e; grid-row: r1 / r5e; align-self: start">
+    <h2>The last kingdom</h2>
+    <div class="text p8c42s2-body">
+      <p>Cleopatra VII was the last Ptolemaic ruler, daughter of Ptolemy XII; her mother is not known for certain. In 48 BCE she reached Julius Caesar in Alexandria hidden in “a bed-sack” (tr. Perrin, 1919), not a carpet. Then came Mark Antony. In 32 Rome voted “to wage war against Cleopatra” (tr. Perrin, 1920).</p>
+      <p>Dio dates Actium to 2 September 31 BCE, where this book ends the Hellenistic age <span class="xref" data-chapter="41">Chapter 41</span>. Plutarch says it was “like a land battle; or, to speak more truly, like the storming of a walled town” (<i>Antony</i> 66.2).</p>
+      <p>In Alexandria in 30, after a false report of her death, Antony died by his own sword. Plutarch reports a snake, among other stories, then admits: “But the truth of the matter no one knows” (86.2). After about 275 years, the Ptolemies’ Egypt became a Roman province <span class="xref" data-chapter="38">Chapter 38</span>.</p>
+    </div>
+  </div>
+
+  <figure class="fig" style="grid-column: c19 / c24e; grid-row: r1 / r3e">
+    <img data-img="c42s2-cleopatra-tetradrachm" style="--pos: 50% 50%" alt="Both sides of a silver coin on grey: Cleopatra in profile facing right, with a diadem and pearls, and a Greek legend around her; on the other side, Mark Antony in profile">
+    <figcaption><b>Made in her lifetime.</b> Silver, 37–33 BCE, issued by Mark Antony in Syria: “Queen Cleopatra” in Greek, Antony on the back. Art Institute of Chicago.</figcaption>
+  </figure>
+
+  <figure class="p8c42s2-fig" style="grid-column: c19 / c24e; grid-row: r4 / r6e">
+    <div class="p8c42s2-head"><h2>Cleopatra’s family</h2></div>
+<svg class="p8c42s2-tree" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 50" role="img" aria-label="Family tree of Cleopatra VII. Her father was Ptolemy XII; her mother is not known. With Julius Caesar: Caesarion, said to be Caesar's son, who was killed. With Mark Antony: the twins Alexander Helios and Cleopatra Selene, and Ptolemy Philadelphus. Selene married King Juba."><text x="30" y="4" class="p8c42s2-tn" text-anchor="middle">Ptolemy XII</text><text x="63" y="4" class="p8c42s2-tq" text-anchor="middle">mother not known</text><line x1="41" y1="3" x2="49.6" y2="3" class="p8c42s2-tl"/><line x1="49.6" y1="3" x2="49.6" y2="3" class="p8c42s2-tl"/><line x1="45.5" y1="3" x2="45.5" y2="10.2" class="p8c42s2-tl"/><rect x="28" y="10.4" width="35" height="10.4" rx="1" fill="#1F7A6E"/><text x="45.5" y="15" class="p8c42s2-tc" text-anchor="middle">Cleopatra VII</text><text x="45.5" y="18.6" class="p8c42s2-tcs" text-anchor="middle">died 30 BCE, aged 39</text><text x="11" y="15.6" class="p8c42s2-tn" text-anchor="middle">Julius Caesar</text><text x="81" y="15.6" class="p8c42s2-tn" text-anchor="middle">Mark Antony</text><line x1="21.6" y1="14.6" x2="28" y2="14.6" class="p8c42s2-tl"/><line x1="63" y1="14.6" x2="71.4" y2="14.6" class="p8c42s2-tl"/><line x1="24.8" y1="14.6" x2="24.8" y2="25" class="p8c42s2-tl"/><line x1="11" y1="25" x2="24.8" y2="25" class="p8c42s2-tl"/><line x1="11" y1="25" x2="11" y2="28" class="p8c42s2-tl"/><line x1="67.2" y1="14.6" x2="67.2" y2="25" class="p8c42s2-tl"/><line x1="38" y1="25" x2="82" y2="25" class="p8c42s2-tl"/><line x1="38" y1="25" x2="38" y2="28" class="p8c42s2-tl"/><line x1="60" y1="25" x2="60" y2="28" class="p8c42s2-tl"/><line x1="82" y1="25" x2="82" y2="28" class="p8c42s2-tl"/><text x="11" y="31.6" class="p8c42s2-tn" text-anchor="middle">Caesarion</text><text x="11" y="34.9" class="p8c42s2-tq" text-anchor="middle">“said to be”</text><text x="11" y="38.2" class="p8c42s2-tq" text-anchor="middle">Caesar’s son;</text><text x="11" y="41.5" class="p8c42s2-tq" text-anchor="middle">killed</text><text x="38" y="31.6" class="p8c42s2-tn" text-anchor="middle">Alexander</text><text x="38" y="34.9" class="p8c42s2-tn" text-anchor="middle">Helios</text><text x="60" y="31.6" class="p8c42s2-tn" text-anchor="middle">Cleopatra</text><text x="60" y="34.9" class="p8c42s2-tn" text-anchor="middle">Selene</text><text x="82" y="31.6" class="p8c42s2-tn" text-anchor="middle">Ptolemy</text><text x="82" y="34.9" class="p8c42s2-tn" text-anchor="middle">Philadelphus</text><path d="M38,39.8 L38,41.2 L60,41.2 L60,39.8" class="p8c42s2-tl"/><text x="49" y="44.4" class="p8c42s2-tq" text-anchor="middle">twins</text><text x="60" y="47.8" class="p8c42s2-tq" text-anchor="middle">Selene married King Juba</text></svg>
+  </figure>
+
+  <figure class="p8c42s2-fig" style="grid-column: c13 / c18e; grid-row: r5 / r12e; margin-top: 7mm">
+    <div class="p8c42s2-head"><h2>Actium, 31 BCE</h2><span class="p8c42s2-tag">Schematic plan</span></div>
+<svg class="p8c42s2-plan" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 136" role="img" aria-label="Schematic plan of the battle of Actium, 31 BCE, not to scale. Open sea to the west; to the east a narrow mouth, slightly more than four stadia wide according to Strabo, leads into the Ambracian Gulf, with Cape Actium on its south side. Antony and Cleopatra's fleet stands in a line outside the mouth: Publicola on the right wing, Marcus Octavius and Marcus Insteius in the center, Coelius on the left, with Cleopatra's 60 ships behind the line. Octavian's fleet faces it: Agrippa on the left, Octavian on the right. Arrows show Cleopatra's ships breaking out toward the Peloponnese, with Antony following. On the north shore, Octavian's camp, later the site of his monument with the captured rams and of Nicopolis. Commanders from Plutarch, Antony 65 and 66; ship positions, line lengths and the coastline are reconstructed."><defs><marker id="p8c42s2-ah" viewBox="0 0 6 6" refX="5" refY="3" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#1F7A6E"/></marker><pattern id="p8c42s2-hatch" width="1.6" height="1.6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.6" height="1.6" fill="#1F7A6E" fill-opacity=".12"/><line x1="0" y1="0" x2="0" y2="1.6" stroke="#1F7A6E" stroke-width=".5" stroke-opacity=".6"/></pattern></defs><rect x="0" y="0" width="93" height="136" fill="#D3E2E6"/><path class="p8c42s2-land" d="M56,0 C57,14 59,30 62,44 C63.5,52 64.5,57 66,60.5 C67.5,62 70,61.5 73,59.5 C79,56 86,54.5 93,54.5 L93,0 Z"/><path class="p8c42s2-land" d="M93,84 C86,82 79,80 74,77 C71,75.5 69.4,72.5 68.6,70.6 C67,69.6 65.6,71 65,73.5 C63,82 60,94 57.5,106 C56.5,113 56,119 55.8,136 L93,136 Z"/><path class="p8c42s2-coast" d="M56,0 C57,14 59,30 62,44 C63.5,52 64.5,57 66,60.5 C67.5,62 70,61.5 73,59.5 C79,56 86,54.5 93,54.5"/><path class="p8c42s2-coast" d="M93,84 C86,82 79,80 74,77 C71,75.5 69.4,72.5 68.6,70.6 C67,69.6 65.6,71 65,73.5 C63,82 60,94 57.5,106 C56.5,113 56,119 55.8,136"/><text x="81" y="66.4" class="p8c42s2-water" text-anchor="middle">Ambracian</text><text x="81" y="69.8" class="p8c42s2-water" text-anchor="middle">Gulf</text><line x1="67.3" y1="61.9" x2="68.1" y2="69.9" class="p8c42s2-dim"/><line x1="66.2" y1="62.1" x2="68.4" y2="61.7" class="p8c42s2-dim"/><line x1="67" y1="70.1" x2="69.2" y2="69.7" class="p8c42s2-dim"/><line x1="67.2" y1="53.6" x2="67.3" y2="61.4" class="p8c42s2-lead"/><text x="66.4" y="44.6" class="p8c42s2-sm">Gulf mouth: “slightly</text><text x="66.4" y="47.6" class="p8c42s2-sm">more than four stadia”</text><text x="66.4" y="50.6" class="p8c42s2-sm">wide · <tspan class="p8c42s2-src">Strabo</tspan></text><circle cx="67.2" cy="71.9" r=".85" fill="#1E1A17"/><text x="69.6" y="81.4" class="p8c42s2-pl">Cape Actium</text><line x1="67.6" y1="72.8" x2="70.4" y2="78.6" class="p8c42s2-lead"/><rect x="62.6" y="15.6" width="2.4" height="2.4" fill="#7A2E1F"/><text x="66.8" y="17.8" class="p8c42s2-pr">Octavian’s camp</text><text x="66.8" y="21" class="p8c42s2-sm">later his monument</text><text x="66.8" y="24" class="p8c42s2-sm">with the captured</text><text x="66.8" y="27" class="p8c42s2-sm">rams, and Nicopolis</text><g transform="translate(88,6.4)"><path d="M0,-3.4 L1.7,2.2 L0,1.2 L-1.7,2.2 Z" fill="#1E1A17"/><text x="0" y="6.2" class="p8c42s2-pl" text-anchor="middle">N</text></g><rect x="10.4" y="17" width="3.2" height="95" class="p8c42s2-fl-r"/><rect x="36.4" y="24" width="3.2" height="82" class="p8c42s2-fl-t"/><rect x="42" y="55" width="6" height="8.5" rx=".8" class="p8c42s2-fl-c"/><text x="12" y="8.6" class="p8c42s2-hr" text-anchor="middle">OCTAVIAN</text><text x="12" y="11.8" class="p8c42s2-sm" text-anchor="middle">250 ships</text><text x="38" y="5.4" class="p8c42s2-ht" text-anchor="middle">ANTONY AND</text><text x="38" y="8.6" class="p8c42s2-ht" text-anchor="middle">CLEOPATRA</text><text x="38" y="12.2" class="p8c42s2-sm" text-anchor="middle">“no fewer than five</text><text x="38" y="15.2" class="p8c42s2-sm" text-anchor="middle">hundred fighting ships”</text><text x="41.4" y="28.4" class="p8c42s2-lt">Publicola</text><text x="41.4" y="31.5" class="p8c42s2-sm">right wing</text><text x="41.4" y="41.4" class="p8c42s2-lt">M. Octavius,</text><text x="41.4" y="44.5" class="p8c42s2-lt">M. Insteius</text><text x="41.4" y="47.6" class="p8c42s2-sm">center</text><text x="41.4" y="99.6" class="p8c42s2-lt">Coelius</text><text x="41.4" y="102.7" class="p8c42s2-sm">left wing</text><text x="15.4" y="21.4" class="p8c42s2-lr">Agrippa</text><text x="15.4" y="24.5" class="p8c42s2-sm">left wing</text><text x="15.4" y="106.4" class="p8c42s2-lr">Octavian</text><text x="15.4" y="109.5" class="p8c42s2-sm">right wing</text><text x="42" y="67.4" class="p8c42s2-lt">Cleopatra’s</text><text x="42" y="70.5" class="p8c42s2-sm">60 ships, behind</text><text x="42" y="73.6" class="p8c42s2-sm">the line</text><text x="18" y="62" class="p8c42s2-water">OPEN SEA</text><path d="M42.4,63.8 C39.5,72 35.5,90 32.6,106 C31.6,112 31,117 30.6,121" class="p8c42s2-out" marker-end="url(#p8c42s2-ah)"/><path d="M36.6,90 C33.4,99 29.6,109 26.4,120.6" class="p8c42s2-out2" marker-end="url(#p8c42s2-ah)"/><text x="4" y="127" class="p8c42s2-lt">toward the Peloponnese</text><text x="4" y="130.1" class="p8c42s2-sm">Cleopatra breaks out;</text><text x="4" y="133.1" class="p8c42s2-sm">Antony follows</text><rect x="60.6" y="110" width="31" height="23" fill="#F5EFE2" stroke="#5A5048" stroke-width=".2"/><rect x="62.6" y="112" width="5" height="2.2" class="p8c42s2-fl-t"/><text x="69.0" y="114" class="p8c42s2-sm">Antony and</text><text x="69.0" y="117" class="p8c42s2-sm">Cleopatra</text><rect x="62.6" y="118.8" width="5" height="2.2" class="p8c42s2-fl-r"/><text x="69.0" y="120.8" class="p8c42s2-sm">Octavian</text><text x="62.6" y="124.6" class="p8c42s2-sm">Dashed: positions</text><text x="62.6" y="127.6" class="p8c42s2-sm">reconstructed</text><text x="62.6" y="130.8" class="p8c42s2-src">Names: Plutarch</text></svg>
+    <figcaption class="p8c42s2-cap"><b>Schematic only; no published plan was opened.</b> Ram sockets: <span class="xref" data-chapter="44">Chapter 44</span></figcaption>
+  </figure>
+
+  <aside class="box myth" style="grid-column: c19 / c24e; grid-row: r7 / r9e">
+    <p class="claim">Cleopatra won Caesar and Antony by beauty alone.</p>
+    <p class="truth">Plutarch says “her beauty, as we are told, was in itself not altogether incomparable, nor such as to strike those who saw her; but converse with her had an irresistible charm” (<i>Antony</i> 27.2, tr. Perrin, 1920). Her many languages helped too.</p>
+  </aside>
+
+  <div class="stack" style="grid-column: c19 / c24e; grid-row: r10 / r12e">
+    <aside class="p8c42s2-how">
+      <h3>Sources</h3>
+      <p>Plutarch, a Greek, wrote about 140 years later; his great-grandfather was forced to carry grain to Antony’s fleet. Dio, a Roman senator, about 250 years later. Nothing from her side survives.</p>
+    </aside>
+    <p class="p8c42s2-next">Next: Greeks under Rome <span class="xref" data-chapter="43">Chapter 43</span></p>
+  </div>
+
+</section>
