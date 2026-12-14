@@ -173,6 +173,8 @@ function cleanAuthor(a, museum) {
 function shortTitle(t) {
   let s = String(t || '').replace(/\s+/g, ' ').trim();
   s = s.split(/;\s/)[0];
+  // house style: "c." for circa, American spelling
+  s = s.replace(/\b[Cc]a\. (?=\d)/g, 'c. ').replace(/\b(label|travel|model|marshal)led\b/g, '$1ed').replace(/\bcolour/g, 'color').replace(/\bcentre\b/g, 'center').replace(/\btheatre/g, 'theater').replace(/\bTheatre/g, 'Theater');
   s = s.replace(/\s*\((?:background removed|cropped|detail)\)/gi, '');
   if (s.length > 52) {
     const segs = s.split(/,\s(?![^()]*\))/);
@@ -481,7 +483,9 @@ ${extraHead}
   const termsPath = path.join(ROOT, 'tools/index-terms.json');
   const TJ = JSON.parse(fs.readFileSync(termsPath, 'utf8'));
   const terms = TJ.terms;
-  const sources = book.filter(s => !/^p0-c00-/.test(s.name) && !/contents/i.test(s.name + ' ' + s.title));
+  // not searched: cover, title page and contents (p0-c00-*), the list of sources and notes (citation
+  // apparatus), and the credits and index themselves (not in book)
+  const sources = book.filter(s => !/^p0-c00-/.test(s.name) && !/contents|sources[- ]and[- ]notes/i.test(s.name + ' ' + s.title));
   const texts = new Map(sources.map(s => [s, spreadText(s)]));
   if (dumpDir) { fs.mkdirSync(dumpDir, { recursive: true }); for (const [s, t] of texts) fs.writeFileSync(path.join(dumpDir, s.name + '.txt'), `${s.pages.join('-')} ${s.title}\n${t.html}\n---SVG---\n${t.svg}\n`); }
   // Who's Who and Glossary pointers: entry name -> chapter
