@@ -1,0 +1,60 @@
+<section class="spread p0c00s1" data-part="0" data-title="Title" data-furniture="none">
+
+  <style>
+    /* scoped to the title and dedication spread (p0-c00-s1) */
+    .p0c00s1 { --gold: #B8892B; }
+    .p0c00s1 .p0c00s1-art img { --pos: 46% 50%; }
+    .p0c00s1 .p0c00s1-art::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(to top, rgba(20,16,13,.5) 0%, rgba(20,16,13,0) 26%); }
+    .p0c00s1 .p0c00s1-art figcaption { max-width: 92mm; z-index: 2; }
+    .p0c00s1 .p0c00s1-art .xref { font: 700 7.4pt/1 var(--f-sans); white-space: nowrap; color: #F2D9A0; font-style: normal; }
+    .p0c00s1 .p0c00s1-art .xref::before { content: "\2192\2009"; }
+
+    .p0c00s1 .p0c00s1-col { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .p0c00s1 .p0c00s1-kick { margin-top: 15mm; font: 700 8pt/1.2 var(--f-sans); letter-spacing: .34em; text-transform: uppercase; color: var(--terracotta); padding-left: .34em; }
+    .p0c00s1 .p0c00s1-gk { margin-top: 15mm; font: 400 11pt/1 var(--f-greek); letter-spacing: .08em; color: var(--gold); }
+    .p0c00s1 .p0c00s1-col h1 { margin: 5mm 0 0; font: 600 64pt/.86 var(--f-display); letter-spacing: -.01em; color: var(--ink); white-space: nowrap; }
+    .p0c00s1 .p0c00s1-col .ornament { margin-top: 7mm; color: var(--terracotta); }
+    .p0c00s1 .p0c00s1-sub { margin-top: 6.5mm; font: italic 500 21pt/1.1 var(--f-display); color: var(--terracotta); }
+    .p0c00s1 .p0c00s1-line { margin-top: 3.2mm; font: italic 400 12pt/1.3 var(--f-serif); color: var(--ink-soft); }
+
+    .p0c00s1 .p0c00s1-ded { margin-top: auto; margin-bottom: auto; padding: 0 6mm; }
+    .p0c00s1 .p0c00s1-ded p { margin: 0; font: italic 400 15pt/21pt var(--f-display); color: var(--ink); text-wrap: balance; }
+    .p0c00s1 .p0c00s1-ded::before { content: ""; display: block; width: 10mm; height: .35mm; margin: 0 auto 5mm; background: var(--gold); }
+
+    .p0c00s1 .p0c00s1-colo { align-self: stretch; border-top: .25mm solid var(--rule); padding-top: 3.4mm; text-align: left;
+      display: grid; grid-template-columns: 1fr 1fr; column-gap: 6mm; row-gap: 1.6mm; font: 400 7.6pt/10.2pt var(--f-sans); color: var(--ink-soft); }
+    .p0c00s1 .p0c00s1-colo p { margin: 0; }
+    .p0c00s1 .p0c00s1-colo .p0c00s1-yr { grid-column: 1 / -1; font: 700 7.4pt/1.2 var(--f-sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink); }
+  </style>
+
+  <!-- the painting runs from the left trim across the spine; the right-hand Siren lands on the title page, well clear of the gutter -->
+  <figure class="hero p0c00s1-art" style="grid-column: bleed-l / c14e; grid-row: bleed-t / bleed-b">
+    <img data-img="cover-waterhouse-ulysses-sirens" alt="Odysseus, tied to the mast of his ship, strains towards the bird-winged Sirens while his crew row on: John William Waterhouse, Ulysses and the Sirens, 1891">
+    <figcaption class="left"><b>Ulysses and the Sirens.</b> John William Waterhouse painted this in 1891 (detail); it hangs in the National Gallery of Victoria, Melbourne. Wax in the crew’s ears, Odysseus tied to the mast, they sail past the singers. <span class="xref" data-chapter="8">Chapter 8</span></figcaption>
+  </figure>
+
+  <div class="p0c00s1-col" style="grid-column: c16 / c24e; grid-row: r1 / r12e">
+    <div class="p0c00s1-kick">An illustrated history</div>
+    <h1>Wine-Dark Sea</h1>
+    <div class="ornament" style="--w: 64mm"><i></i></div>
+    <div class="p0c00s1-sub">The Epic Story of Ancient Greece</div>
+    <div class="p0c00s1-line">From the heroes of Troy to the heirs of Alexander</div>
+    <div class="p0c00s1-gk" lang="el">ἐπὶ οἴνοπα πόντον</div>
+
+    <div class="p0c00s1-ded">
+      <!-- DEDICATION -->
+      <p>For a reader who heard the songs first and wanted the whole story.</p>
+      <!-- /DEDICATION -->
+    </div>
+
+    <div class="p0c00s1-colo">
+      <p class="p0c00s1-yr">Made in 2026.</p>
+      <p>Maps, diagrams and timelines were drawn for this book.</p>
+      <p>Dates are BCE and CE.</p>
+      <p>Photographs come from open-access museum collections and photographers who share their work; every picture is credited at the back.</p>
+      <p>Ancient texts are quoted from older translations that are free to read; each is credited where it appears.</p>
+    </div>
+  </div>
+
+</section>

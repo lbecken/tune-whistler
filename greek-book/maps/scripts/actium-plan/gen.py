@@ -297,7 +297,7 @@ RIGHT = f'''
   <figure class="{P}-fig" style="grid-column: c13 / c18e; grid-row: r5 / r12e; margin-top: 13mm">
     <div class="{P}-head"><h2>Actium, 31 BCE</h2><span class="{P}-tag">Schematic plan</span></div>
 {plan_svg()}
-    <figcaption class="{P}-cap"><b>Schematic only; no published plan was opened.</b> Ram sockets: {xr(44)}</figcaption>
+    <figcaption class="{P}-cap"><b>Schematic only:</b> positions and numbers are approximate.</figcaption>
   </figure>
 
   <aside class="box myth" style="grid-column: c19 / c24e; grid-row: r7 / r9e">
