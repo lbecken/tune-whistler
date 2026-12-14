@@ -1,2941 +1,467 @@
 {
  "_about": "Curated index terms for tools/backmatter.mjs. t = heading; q = qualifier printed after a comma; p = regular expressions (JavaScript, Unicode; whole-word; a pattern starting lower-case also matches capitalized); in / notIn = limit to / exclude spreads whose file name starts with one of these prefixes (for names that a pattern alone cannot split); ww = name as printed in the Who's Who or Glossary (bold for that chapter); main = chapters that hold the main treatment; it = italic title; cs = case-sensitive also in map labels; see = cross-reference only.",
  "terms": [
-  {
-   "t": "Homer",
-   "p": [
-    "Homer"
-   ]
-  },
-  {
-   "t": "Hesiod"
-  },
-  {
-   "t": "Archilochus",
-   "ww": "Archilochus of Paros"
-  },
-  {
-   "t": "Sappho"
-  },
-  {
-   "t": "Alcaeus"
-  },
-  {
-   "t": "Tyrtaeus"
-  },
-  {
-   "t": "Pindar"
-  },
-  {
-   "t": "Aeschylus"
-  },
-  {
-   "t": "Sophocles"
-  },
-  {
-   "t": "Euripides"
-  },
-  {
-   "t": "Aristophanes"
-  },
-  {
-   "t": "Menander",
-   "q": "Indo-Greek king",
-   "p": [
-    "Menander|Milinda"
-   ]
-  },
-  {
-   "t": "Herodotus"
-  },
-  {
-   "t": "Thucydides"
-  },
-  {
-   "t": "Xenophon"
-  },
-  {
-   "t": "Polybius"
-  },
-  {
-   "t": "Plutarch"
-  },
-  {
-   "t": "Arrian"
-  },
-  {
-   "t": "Strabo"
-  },
-  {
-   "t": "Diodorus",
-   "q": "of Sicily",
-   "p": [
-    "Diodorus"
-   ]
-  },
-  {
-   "t": "Pausanias",
-   "q": "travel writer",
-   "notIn": [
-    "p4-c23-s3",
-    "p5-c25-s1",
-    "p5-c99"
-   ],
-   "ww": "Pausanias"
-  },
-  {
-   "t": "Pausanias",
-   "q": "Spartan regent",
-   "p": [
-    "regent Pausanias",
-    "Pausanias’ (?:harsh|feet)"
-   ],
-   "in": [
-    "p4-c23-s3",
-    "p5-c25-s1",
-    "p5-c99"
-   ]
-  },
-  {
-   "t": "Pliny the Elder",
-   "p": [
-    "Pliny"
-   ]
-  },
-  {
-   "t": "Cicero"
-  },
-  {
-   "t": "Virgil",
-   "p": [
-    "Virgil|Vergil"
-   ]
-  },
-  {
-   "t": "Livy"
-  },
-  {
-   "t": "Ovid"
-  },
-  {
-   "t": "Vitruvius"
-  },
-  {
-   "t": "Lucian"
-  },
-  {
-   "t": "Apollodorus",
-   "q": "mythographer"
-  },
-  {
-   "t": "Diogenes Laertius"
-  },
-  {
-   "t": "Callimachus",
-   "q": "poet-scholar",
-   "in": [
-    "p7-c39",
-    "p2-c08"
-   ]
-  },
-  {
-   "t": "Callimachus",
-   "q": "polemarch at Marathon",
-   "notIn": [
-    "p7-c39",
-    "p2-c08"
-   ],
-   "ww": "Callimachus"
-  },
-  {
-   "t": "Apollonius of Rhodes",
-   "p": [
-    "Apollonius(?! “the Classifier”|’s Conics|, Conics)"
-   ],
-   "notIn": [
-    "p8-c43"
-   ]
-  },
-  {
-   "t": "Apollonius of Perga",
-   "p": [
-    "Apollonius(?:’s|,) Conics"
-   ]
-  },
-  {
-   "t": "Dionysius of Halicarnassus"
-  },
-  {
-   "t": "Tacitus"
-  },
-  {
-   "t": "Emily Wilson"
-  },
-  {
-   "t": "Dante",
-   "p": [
-    "Dante"
-   ]
-  },
-  {
-   "t": "James Joyce",
-   "p": [
-    "Joyce"
-   ]
-  },
-  {
-   "t": "Lycurgus",
-   "q": "Spartan lawgiver"
-  },
-  {
-   "t": "Draco"
-  },
-  {
-   "t": "Solon"
-  },
-  {
-   "t": "Peisistratus"
-  },
-  {
-   "t": "Hippias",
-   "q": "tyrant of Athens"
-  },
-  {
-   "t": "Hipparchus",
-   "q": "brother of Hippias",
-   "in": [
-    "p3-"
-   ]
-  },
-  {
-   "t": "Harmodius and Aristogeiton",
-   "p": [
-    "Harmodius|Aristogeiton"
-   ]
-  },
-  {
-   "t": "Cleisthenes",
-   "q": "of Athens",
-   "p": [
-    "Cleisthenes(?! Sicyon| of Sicyon)"
-   ],
-   "ww": "Cleisthenes of Athens"
-  },
-  {
-   "t": "Cleisthenes",
-   "q": "of Sicyon",
-   "p": [
-    "Cleisthenes(?= Sicyon| of Sicyon)"
-   ]
-  },
-  {
-   "t": "Periander"
-  },
-  {
-   "t": "Polycrates"
-  },
-  {
-   "t": "Themistocles"
-  },
-  {
-   "t": "Aristides"
-  },
-  {
-   "t": "Miltiades"
-  },
-  {
-   "t": "Cimon"
-  },
-  {
-   "t": "Pericles"
-  },
-  {
-   "t": "Aspasia",
-   "ww": "Aspasia of Miletus"
-  },
-  {
-   "t": "Ephialtes",
-   "q": "Athenian reformer",
-   "notIn": [
-    "p4-"
-   ]
-  },
-  {
-   "t": "Ephialtes",
-   "q": "traitor at Thermopylae",
-   "in": [
-    "p4-"
-   ]
-  },
-  {
-   "t": "Cleon"
-  },
-  {
-   "t": "Nicias"
-  },
-  {
-   "t": "Alcibiades"
-  },
-  {
-   "t": "Brasidas"
-  },
-  {
-   "t": "Lysander"
-  },
-  {
-   "t": "Critias"
-  },
-  {
-   "t": "Thirty Tyrants",
-   "p": [
-    "Thirty Tyrants|the Thirty"
-   ]
-  },
-  {
-   "t": "Demosthenes",
-   "q": "orator"
-  },
-  {
-   "t": "Gorgo"
-  },
-  {
-   "t": "Leonidas",
-   "q": "king of Sparta",
-   "p": [
-    "Leonidas(?! of Rhodes| Rhodes)"
-   ]
-  },
-  {
-   "t": "Cleomenes",
-   "p": [
-    "Cleomenes"
-   ]
-  },
-  {
-   "t": "Epaminondas"
-  },
-  {
-   "t": "Pelopidas"
-  },
-  {
-   "t": "Philip II",
-   "q": "king of Macedon",
-   "p": [
-    "Philip(?! V(?![IVX]))|Philip II"
-   ],
-   "notIn": [
-    "p8-"
-   ]
-  },
-  {
-   "t": "Philip V",
-   "q": "king of Macedon",
-   "p": [
-    "Philip V(?![IVX])"
-   ]
-  },
-  {
-   "t": "Olympias"
-  },
-  {
-   "t": "Alexander the Great",
-   "p": [
-    "Alexander(?! Helios)|Alexandros the Great"
-   ],
-   "notIn": [
-    "p1-",
-    "p2-",
-    "p0-c01"
-   ],
-   "ww": "Alexander"
-  },
-  {
-   "t": "Hephaestion"
-  },
-  {
-   "t": "Roxane"
-  },
-  {
-   "t": "Parmenion"
-  },
-  {
-   "t": "Cleitus"
-  },
-  {
-   "t": "Callisthenes"
-  },
-  {
-   "t": "Nearchus"
-  },
-  {
-   "t": "Porus"
-  },
-  {
-   "t": "Bessus"
-  },
-  {
-   "t": "Perdiccas"
-  },
-  {
-   "t": "Antipater",
-   "q": "regent of Macedonia",
-   "p": [
-    "Antipater(?! of Sidon)"
-   ]
-  },
-  {
-   "t": "Antipater of Sidon"
-  },
-  {
-   "t": "Cassander"
-  },
-  {
-   "t": "Lysimachus"
-  },
-  {
-   "t": "Antigonus",
-   "p": [
-    "Antigonus|Antigonids|Antigonid"
-   ]
-  },
-  {
-   "t": "Seleucus",
-   "p": [
-    "Seleucus|Seleucids|Seleucid"
-   ]
-  },
-  {
-   "t": "Ptolemy I",
-   "q": "king of Egypt",
-   "p": [
-    "Ptolemy I(?![IVX])",
-    "Ptolemy(?= took the body)",
-    "Ptolemy(?=: Egypt)"
-   ]
-  },
-  {
-   "t": "Ptolemy II",
-   "q": "king of Egypt",
-   "p": [
-    "Ptolemy II(?![IVX])"
-   ]
-  },
-  {
-   "t": "Ptolemies",
-   "q": "dynasty",
-   "p": [
-    "Ptolem(?:ies|aic)|Ptolemy (?:III|IV|V|VIII|XII)(?![IVX])"
-   ]
-  },
-  {
-   "t": "Ptolemy",
-   "q": "astronomer and mapmaker",
-   "p": [
-    "Ptolemy(?! [IVX]+(?![\\p{L}])| took| Keraunos| Philadelphus|: Egypt)"
-   ],
-   "in": [
-    "p7-c40-s2",
-    "p8-",
-    "p9-c02"
-   ]
-  },
-  {
-   "t": "Arsinoe II",
-   "p": [
-    "Arsinoe"
-   ]
-  },
-  {
-   "t": "Demetrius the Besieger",
-   "p": [
-    "Demetrius(?! of Phalerum| I(?![IVX])| Chalcondyles| Damilas)"
-   ],
-   "in": [
-    "p7-c38-s1",
-    "p7-c41",
-    "p7-c99"
-   ]
-  },
-  {
-   "t": "Demetrius of Phalerum"
-  },
-  {
-   "t": "Demetrius I",
-   "q": "of Bactria",
-   "p": [
-    "Demetrius I(?![IVX])"
-   ],
-   "in": [
-    "p7-c38-s2"
-   ]
-  },
-  {
-   "t": "Pyrrhus",
-   "q": "of Epirus"
-  },
-  {
-   "t": "Eumenes II",
-   "q": "of Pergamon"
-  },
-  {
-   "t": "Ashoka"
-  },
-  {
-   "t": "Cleopatra VII",
-   "p": [
-    "Cleopatra(?! Selene)"
-   ]
-  },
-  {
-   "t": "Mark Antony"
-  },
-  {
-   "t": "Julius Caesar",
-   "p": [
-    "Julius Caesar|Caesar(?!ea)"
-   ]
-  },
-  {
-   "t": "Augustus",
-   "p": [
-    "Augustus|Octavian"
-   ]
-  },
-  {
-   "t": "Flamininus"
-  },
-  {
-   "t": "Mummius"
-  },
-  {
-   "t": "Sulla"
-  },
-  {
-   "t": "Hadrian"
-  },
-  {
-   "t": "Nero"
-  },
-  {
-   "t": "Constantine"
-  },
-  {
-   "t": "Justinian"
-  },
-  {
-   "t": "Croesus"
-  },
-  {
-   "t": "Cyrus the Great",
-   "p": [
-    "Cyrus(?! the Younger)"
-   ],
-   "notIn": [
-    "p6-"
-   ],
-   "ww": "Cyrus"
-  },
-  {
-   "t": "Cyrus the Younger"
-  },
-  {
-   "t": "Cambyses"
-  },
-  {
-   "t": "Darius I",
-   "p": [
-    "Darius(?! III)"
-   ],
-   "notIn": [
-    "p7-"
-   ]
-  },
-  {
-   "t": "Darius III",
-   "p": [
-    "Darius III",
-    "Darius"
-   ],
-   "in": [
-    "p7-"
-   ]
-  },
-  {
-   "t": "Xerxes"
-  },
-  {
-   "t": "Mardonius"
-  },
-  {
-   "t": "Datis"
-  },
-  {
-   "t": "Artaphernes"
-  },
-  {
-   "t": "Artemisia I",
-   "q": "queen of Halicarnassus",
-   "p": [
-    "Artemisia"
-   ],
-   "notIn": [
-    "p7-"
-   ],
-   "ww": "Artemisia"
-  },
-  {
-   "t": "Artemisia II",
-   "q": "builder of the Mausoleum",
-   "p": [
-    "Artemisia"
-   ],
-   "in": [
-    "p7-"
-   ]
-  },
-  {
-   "t": "Mausolus"
-  },
-  {
-   "t": "Aristagoras"
-  },
-  {
-   "t": "Artaxerxes"
-  },
-  {
-   "t": "Ramesses III",
-   "p": [
-    "Ramesses"
-   ]
-  },
-  {
-   "t": "Thales",
-   "ww": "Thales of Miletus"
-  },
-  {
-   "t": "Anaximander"
-  },
-  {
-   "t": "Anaximenes"
-  },
-  {
-   "t": "Heraclitus"
-  },
-  {
-   "t": "Pythagoras"
-  },
-  {
-   "t": "Parmenides"
-  },
-  {
-   "t": "Zeno of Elea",
-   "p": [
-    "Zeno"
-   ],
-   "in": [
-    "p3-"
-   ]
-  },
-  {
-   "t": "Zeno of Citium",
-   "p": [
-    "Zeno"
-   ],
-   "notIn": [
-    "p3-"
-   ]
-  },
-  {
-   "t": "Empedocles"
-  },
-  {
-   "t": "Anaxagoras"
-  },
-  {
-   "t": "Democritus",
-   "ww": "Democritus of Abdera"
-  },
-  {
-   "t": "Leucippus"
-  },
-  {
-   "t": "Protagoras"
-  },
-  {
-   "t": "Gorgias"
-  },
-  {
-   "t": "Socrates"
-  },
-  {
-   "t": "Xanthippe"
-  },
-  {
-   "t": "Plato"
-  },
-  {
-   "t": "Aristotle"
-  },
-  {
-   "t": "Theophrastus"
-  },
-  {
-   "t": "Diogenes",
-   "q": "of Sinope",
-   "p": [
-    "Diogenes(?! Laertius)"
-   ],
-   "ww": "Diogenes of Sinope"
-  },
-  {
-   "t": "Epicurus"
-  },
-  {
-   "t": "Chrysippus"
-  },
-  {
-   "t": "Hippocrates",
-   "ww": "Hippocrates of Kos"
-  },
-  {
-   "t": "Galen"
-  },
-  {
-   "t": "Herophilus"
-  },
-  {
-   "t": "Euclid"
-  },
-  {
-   "t": "Archimedes"
-  },
-  {
-   "t": "Eratosthenes",
-   "ww": "Eratosthenes of Cyrene"
-  },
-  {
-   "t": "Aristarchus",
-   "q": "of Samos",
-   "p": [
-    "Aristarchus(?! of Samothrace)"
-   ]
-  },
-  {
-   "t": "Hipparchus",
-   "q": "of Nicaea, astronomer",
-   "p": [
-    "Hipparchus"
-   ],
-   "notIn": [
-    "p3-"
-   ]
-  },
-  {
-   "t": "Heron of Alexandria",
-   "p": [
-    "Heron|Hero of Alexandria"
-   ]
-  },
-  {
-   "t": "Ctesibius"
-  },
-  {
-   "t": "Hypatia"
-  },
-  {
-   "t": "Copernicus"
-  },
-  {
-   "t": "Thabit ibn Qurra",
-   "p": [
-    "Thabit"
-   ]
-  },
-  {
-   "t": "Hunayn ibn Ishaq",
-   "p": [
-    "Hunayn"
-   ]
-  },
-  {
-   "t": "Photius"
-  },
-  {
-   "t": "Manuel Chrysoloras",
-   "p": [
-    "Chrysoloras"
-   ]
-  },
-  {
-   "t": "Exekias"
-  },
-  {
-   "t": "Euphronios"
-  },
-  {
-   "t": "Douris"
-  },
-  {
-   "t": "Phidias"
-  },
-  {
-   "t": "Iktinos and Kallikrates",
-   "p": [
-    "Iktinos|Kallikrates"
-   ]
-  },
-  {
-   "t": "Polykleitos"
-  },
-  {
-   "t": "Myron"
-  },
-  {
-   "t": "Praxiteles"
-  },
-  {
-   "t": "Lysippos"
-  },
-  {
-   "t": "Apelles"
-  },
-  {
-   "t": "Milo of Croton",
-   "p": [
-    "Milo"
-   ]
-  },
-  {
-   "t": "Cynisca",
-   "ww": "Cynisca of Sparta"
-  },
-  {
-   "t": "Leonidas of Rhodes",
-   "p": [
-    "Leonidas(?: of)? Rhodes"
-   ]
-  },
-  {
-   "t": "Spyridon Louis"
-  },
-  {
-   "t": "Heinrich Schliemann",
-   "p": [
-    "(?<!Sophia )Schliemann"
-   ]
-  },
-  {
-   "t": "Sophia Schliemann"
-  },
-  {
-   "t": "Frank Calvert",
-   "p": [
-    "Calvert"
-   ]
-  },
-  {
-   "t": "Wilhelm Dörpfeld",
-   "p": [
-    "Dörpfeld"
-   ]
-  },
-  {
-   "t": "Arthur Evans",
-   "p": [
-    "Arthur Evans|Evans(?:’s)?"
-   ]
-  },
-  {
-   "t": "Carl Blegen",
-   "p": [
-    "Blegen"
-   ]
-  },
-  {
-   "t": "Manfred Korfmann",
-   "p": [
-    "Korfmann"
-   ]
-  },
-  {
-   "t": "Michael Ventris",
-   "p": [
-    "Ventris"
-   ]
-  },
-  {
-   "t": "Alice Kober",
-   "p": [
-    "Kober"
-   ]
-  },
-  {
-   "t": "Milman Parry",
-   "p": [
-    "Milman Parry|Parry"
-   ]
-  },
-  {
-   "t": "Spyridon Marinatos",
-   "p": [
-    "Marinatos"
-   ]
-  },
-  {
-   "t": "Lord Elgin",
-   "p": [
-    "Elgin"
-   ]
-  },
-  {
-   "t": "Grenfell and Hunt",
-   "p": [
-    "Grenfell"
-   ]
-  },
-  {
-   "t": "Jorge Rivera-Herrans",
-   "p": [
-    "Rivera-Herrans|Herrans"
-   ]
-  },
-  {
-   "t": "Christopher Nolan",
-   "p": [
-    "Nolan"
-   ]
-  },
-  {
-   "t": "Zeus"
-  },
-  {
-   "t": "Hera"
-  },
-  {
-   "t": "Poseidon"
-  },
-  {
-   "t": "Demeter"
-  },
-  {
-   "t": "Athena",
-   "p": [
-    "Athena|Athene"
-   ]
-  },
-  {
-   "t": "Apollo",
-   "p": [
-    "Apollo(?!nius|dorus)"
-   ]
-  },
-  {
-   "t": "Artemis"
-  },
-  {
-   "t": "Ares"
-  },
-  {
-   "t": "Aphrodite"
-  },
-  {
-   "t": "Hephaestus"
-  },
-  {
-   "t": "Hermes"
-  },
-  {
-   "t": "Dionysus"
-  },
-  {
-   "t": "Hestia"
-  },
-  {
-   "t": "Hades"
-  },
-  {
-   "t": "Persephone"
-  },
-  {
-   "t": "Eros"
-  },
-  {
-   "t": "Gaia"
-  },
-  {
-   "t": "Ouranos"
-  },
-  {
-   "t": "Kronos"
-  },
-  {
-   "t": "Rhea"
-  },
-  {
-   "t": "Titans",
-   "p": [
-    "Titans?"
-   ]
-  },
-  {
-   "t": "Prometheus"
-  },
-  {
-   "t": "Atlas"
-  },
-  {
-   "t": "Pandora"
-  },
-  {
-   "t": "Muses",
-   "p": [
-    "Muses?"
-   ]
-  },
-  {
-   "t": "Fates"
-  },
-  {
-   "t": "Furies"
-  },
-  {
-   "t": "Nike",
-   "q": "goddess",
-   "p": [
-    "Nike(?! of Samothrace)"
-   ]
-  },
-  {
-   "t": "Asclepius"
-  },
-  {
-   "t": "Serapis"
-  },
-  {
-   "t": "Helios"
-  },
-  {
-   "t": "Thetis"
-  },
-  {
-   "t": "Metis"
-  },
-  {
-   "t": "Leto"
-  },
-  {
-   "t": "Typhon"
-  },
-  {
-   "t": "Cyclopes",
-   "p": [
-    "Cyclopes|Cyclops"
-   ]
-  },
-  {
-   "t": "Hundred-Handers",
-   "p": [
-    "Hundred-Hand\\w*"
-   ]
-  },
-  {
-   "t": "Twelve Olympians",
-   "p": [
-    "Olympians?|Twelve Gods|the Twelve"
-   ]
-  },
-  {
-   "t": "Mount Olympus",
-   "p": [
-    "Olympus"
-   ]
-  },
-  {
-   "t": "Ahuramazda",
-   "p": [
-    "Ahuramazda|Auramazda"
-   ]
-  },
-  {
-   "t": "Heracles",
-   "p": [
-    "Heracles|Herakles"
-   ]
-  },
-  {
-   "t": "Hercules",
-   "see": "Heracles"
-  },
-  {
-   "t": "Perseus",
-   "q": "hero",
-   "notIn": [
-    "p8-",
-    "p9-c05",
-    "p5-c27"
-   ]
-  },
-  {
-   "t": "Perseus",
-   "q": "king of Macedon",
-   "p": [
-    "Perseus(?=, last king)"
-   ]
-  },
-  {
-   "t": "Theseus"
-  },
-  {
-   "t": "Jason"
-  },
-  {
-   "t": "Medea"
-  },
-  {
-   "t": "Argonauts",
-   "p": [
-    "Argonauts?|the Argo"
-   ]
-  },
-  {
-   "t": "Atalanta"
-  },
-  {
-   "t": "Bellerophon"
-  },
-  {
-   "t": "Orpheus"
-  },
-  {
-   "t": "Oedipus"
-  },
-  {
-   "t": "Achilles",
-   "p": [
-    "Achilles(?! Painter)"
-   ]
-  },
-  {
-   "t": "Hector"
-  },
-  {
-   "t": "Priam"
-  },
-  {
-   "t": "Paris",
-   "q": "Trojan prince",
-   "p": [
-    "(?<![,·] |In )Paris(?!, BnF| Painter)"
-   ]
-  },
-  {
-   "t": "Helen",
-   "q": "of Troy"
-  },
-  {
-   "t": "Menelaus"
-  },
-  {
-   "t": "Agamemnon"
-  },
-  {
-   "t": "Odysseus",
-   "p": [
-    "Odysseus|Ulysses"
-   ]
-  },
-  {
-   "t": "Ulysses",
-   "see": "Odysseus"
-  },
-  {
-   "t": "Penelope"
-  },
-  {
-   "t": "Telemachus"
-  },
-  {
-   "t": "Ajax"
-  },
-  {
-   "t": "Patroclus"
-  },
-  {
-   "t": "Nestor"
-  },
-  {
-   "t": "Andromache"
-  },
-  {
-   "t": "Cassandra"
-  },
-  {
-   "t": "Aeneas"
-  },
-  {
-   "t": "Hecuba"
-  },
-  {
-   "t": "Laocoön",
-   "p": [
-    "Laocoön|Laocoon"
-   ]
-  },
-  {
-   "t": "Polyphemus"
-  },
-  {
-   "t": "Circe"
-  },
-  {
-   "t": "Calypso"
-  },
-  {
-   "t": "Aeolus"
-  },
-  {
-   "t": "Tiresias"
-  },
-  {
-   "t": "Nausicaa",
-   "p": [
-    "Nausica[aä]"
-   ]
-  },
-  {
-   "t": "Scylla and Charybdis",
-   "p": [
-    "Scylla|Charybdis"
-   ]
-  },
-  {
-   "t": "Sirens",
-   "p": [
-    "Sirens?"
-   ]
-  },
-  {
-   "t": "Lotus-eaters",
-   "p": [
-    "Lotus-eaters|Lotus-Eaters"
-   ]
-  },
-  {
-   "t": "Laestrygonians"
-  },
-  {
-   "t": "Phaeacians",
-   "p": [
-    "Phaeacians?|Scheria"
-   ]
-  },
-  {
-   "t": "Minos"
-  },
-  {
-   "t": "Minotaur"
-  },
-  {
-   "t": "Ariadne"
-  },
-  {
-   "t": "Daedalus"
-  },
-  {
-   "t": "Icarus"
-  },
-  {
-   "t": "Medusa",
-   "p": [
-    "Medusa|Gorgons?"
-   ]
-  },
-  {
-   "t": "Pegasus"
-  },
-  {
-   "t": "Chimera"
-  },
-  {
-   "t": "Hydra"
-  },
-  {
-   "t": "Cerberus"
-  },
-  {
-   "t": "Centaurs",
-   "p": [
-    "Centaurs?"
-   ]
-  },
-  {
-   "t": "Amazons",
-   "p": [
-    "Amazons?"
-   ]
-  },
-  {
-   "t": "Sphinx"
-  },
-  {
-   "t": "Charon"
-  },
-  {
-   "t": "Sisyphus"
-  },
-  {
-   "t": "Tantalus"
-  },
-  {
-   "t": "Europa"
-  },
-  {
-   "t": "Trojan Horse",
-   "p": [
-    "Trojan Horse|wooden horse"
-   ]
-  },
-  {
-   "t": "Trojan War"
-  },
-  {
-   "t": "Underworld"
-  },
-  {
-   "t": "Tartarus"
-  },
-  {
-   "t": "Elysium",
-   "p": [
-    "Elysi\\w+"
-   ]
-  },
-  {
-   "t": "Chaos"
-  },
-  {
-   "t": "Athens",
-   "p": [
-    "Athens|Athenians?"
-   ]
-  },
-  {
-   "t": "Sparta",
-   "p": [
-    "Sparta|Spartans?"
-   ]
-  },
-  {
-   "t": "Thebes",
-   "q": "in Boeotia",
-   "p": [
-    "Thebes|Thebans?"
-   ]
-  },
-  {
-   "t": "Corinth",
-   "p": [
-    "Corinth(?!ian (?:order|capital|column|helmet))|Corinthians"
-   ]
-  },
-  {
-   "t": "Argos"
-  },
-  {
-   "t": "Megara",
-   "p": [
-    "Megara(?! Hyblaia)"
-   ]
-  },
-  {
-   "t": "Delphi"
-  },
-  {
-   "t": "Olympia"
-  },
-  {
-   "t": "Delos"
-  },
-  {
-   "t": "Dodona"
-  },
-  {
-   "t": "Eleusis",
-   "p": [
-    "Eleusis|Eleusinian"
-   ]
-  },
-  {
-   "t": "Epidauros",
-   "p": [
-    "Epidauros|Epidaurus"
-   ]
-  },
-  {
-   "t": "Marathon",
-   "q": "battle and place",
-   "p": [
-    "Marathon"
-   ]
-  },
-  {
-   "t": "Thermopylae"
-  },
-  {
-   "t": "Salamis",
-   "q": "battle",
-   "notIn": [
-    "p7-"
-   ]
-  },
-  {
-   "t": "Plataea",
-   "p": [
-    "Plataea|Plataeans?"
-   ]
-  },
-  {
-   "t": "Artemisium"
-  },
-  {
-   "t": "Mycale"
-  },
-  {
-   "t": "Leuctra"
-  },
-  {
-   "t": "Mantinea"
-  },
-  {
-   "t": "Chaeronea"
-  },
-  {
-   "t": "Mycenae"
-  },
-  {
-   "t": "Tiryns"
-  },
-  {
-   "t": "Pylos"
-  },
-  {
-   "t": "Sphacteria"
-  },
-  {
-   "t": "Ithaca",
-   "p": [
-    "Ithaca|Ithaki"
-   ]
-  },
-  {
-   "t": "Attica"
-  },
-  {
-   "t": "Piraeus"
-  },
-  {
-   "t": "Laurion",
-   "p": [
-    "Laurion|Lavrio"
-   ]
-  },
-  {
-   "t": "Boeotia"
-  },
-  {
-   "t": "Thessaly"
-  },
-  {
-   "t": "Arcadia"
-  },
-  {
-   "t": "Laconia"
-  },
-  {
-   "t": "Messenia",
-   "p": [
-    "Messenia|Messenians?"
-   ]
-  },
-  {
-   "t": "Peloponnese"
-  },
-  {
-   "t": "Euboea"
-  },
-  {
-   "t": "Eretria"
-  },
-  {
-   "t": "Chalcis"
-  },
-  {
-   "t": "Aegina"
-  },
-  {
-   "t": "Macedon",
-   "p": [
-    "Macedon|Macedonia|Macedonians?"
-   ]
-  },
-  {
-   "t": "Pella"
-  },
-  {
-   "t": "Aigai",
-   "p": [
-    "Aigai|Vergina"
-   ]
-  },
-  {
-   "t": "Amphipolis"
-  },
-  {
-   "t": "Olynthus"
-  },
-  {
-   "t": "Potidaea"
-  },
-  {
-   "t": "Thrace",
-   "p": [
-    "Thrace|Thracians?"
-   ]
-  },
-  {
-   "t": "Epirus"
-  },
-  {
-   "t": "Mount Athos",
-   "p": [
-    "Athos"
-   ]
-  },
-  {
-   "t": "Acropolis",
-   "q": "of Athens",
-   "p": [
-    "Acropolis"
-   ]
-  },
-  {
-   "t": "Agora",
-   "q": "of Athens",
-   "p": [
-    "Agora"
-   ]
-  },
-  {
-   "t": "Pnyx"
-  },
-  {
-   "t": "Areopagus"
-  },
-  {
-   "t": "Kerameikos"
-  },
-  {
-   "t": "Long Walls"
-  },
-  {
-   "t": "Crete",
-   "p": [
-    "Crete|Cretans?"
-   ]
-  },
-  {
-   "t": "Knossos"
-  },
-  {
-   "t": "Phaistos"
-  },
-  {
-   "t": "Malia"
-  },
-  {
-   "t": "Thera",
-   "p": [
-    "Thera|Santorini"
-   ]
-  },
-  {
-   "t": "Akrotiri"
-  },
-  {
-   "t": "Cyclades",
-   "p": [
-    "Cyclad\\w+"
-   ]
-  },
-  {
-   "t": "Naxos"
-  },
-  {
-   "t": "Paros"
-  },
-  {
-   "t": "Melos"
-  },
-  {
-   "t": "Samos"
-  },
-  {
-   "t": "Lesbos"
-  },
-  {
-   "t": "Mytilene"
-  },
-  {
-   "t": "Chios"
-  },
-  {
-   "t": "Rhodes",
-   "notIn": [
-    "p3-c17-s3"
-   ]
-  },
-  {
-   "t": "Cyprus"
-  },
-  {
-   "t": "Corcyra",
-   "p": [
-    "Corcyra|Corfu"
-   ]
-  },
-  {
-   "t": "Samothrace"
-  },
-  {
-   "t": "Antikythera",
-   "p": [
-    "Antikythera(?! mechanism| Mechanism)"
-   ]
-  },
-  {
-   "t": "Troy",
-   "p": [
-    "Troy|Trojans?|Ilion|Ilium"
-   ]
-  },
-  {
-   "t": "Hisarlik"
-  },
-  {
-   "t": "Anatolia",
-   "p": [
-    "Anatolia|Asia Minor"
-   ]
-  },
-  {
-   "t": "Ionia",
-   "p": [
-    "Ionia|Ionians?"
-   ]
-  },
-  {
-   "t": "Miletus"
-  },
-  {
-   "t": "Ephesus"
-  },
-  {
-   "t": "Halicarnassus"
-  },
-  {
-   "t": "Sardis"
-  },
-  {
-   "t": "Lydia",
-   "p": [
-    "Lydia|Lydians?"
-   ]
-  },
-  {
-   "t": "Hattusa",
-   "p": [
-    "Hattusa|Hittites?|Hatti"
-   ]
-  },
-  {
-   "t": "Ugarit"
-  },
-  {
-   "t": "Uluburun"
-  },
-  {
-   "t": "Byzantium",
-   "p": [
-    "Byzantium|Byzantine"
-   ]
-  },
-  {
-   "t": "Constantinople",
-   "p": [
-    "Constantinople|Istanbul"
-   ]
-  },
-  {
-   "t": "Hellespont"
-  },
-  {
-   "t": "Black Sea"
-  },
-  {
-   "t": "Persia",
-   "p": [
-    "Persia|Persians?"
-   ]
-  },
-  {
-   "t": "Persepolis"
-  },
-  {
-   "t": "Susa"
-  },
-  {
-   "t": "Babylon",
-   "p": [
-    "Babylon|Babylonians?"
-   ]
-  },
-  {
-   "t": "Egypt",
-   "p": [
-    "Egypt|Egyptians?"
-   ]
-  },
-  {
-   "t": "Memphis"
-  },
-  {
-   "t": "Alexandria",
-   "p": [
-    "Alexandria(?! Eschate| in the Caucasus| Areion| Arachosia| in Aria| in Arachosia| in Carmania)"
-   ]
-  },
-  {
-   "t": "Siwa"
-  },
-  {
-   "t": "Naucratis"
-  },
-  {
-   "t": "Tyre"
-  },
-  {
-   "t": "Gaza"
-  },
-  {
-   "t": "Phoenicia",
-   "p": [
-    "Phoenicia|Phoenicians?"
-   ]
-  },
-  {
-   "t": "Carthage",
-   "p": [
-    "Carthage|Carthaginians?"
-   ]
-  },
-  {
-   "t": "Issus"
-  },
-  {
-   "t": "Granicus"
-  },
-  {
-   "t": "Gaugamela"
-  },
-  {
-   "t": "Hydaspes"
-  },
-  {
-   "t": "Bactria"
-  },
-  {
-   "t": "Ai Khanoum"
-  },
-  {
-   "t": "India",
-   "p": [
-    "India(?!n Ocean)"
-   ]
-  },
-  {
-   "t": "Pergamon"
-  },
-  {
-   "t": "Antioch"
-  },
-  {
-   "t": "Sicily"
-  },
-  {
-   "t": "Syracuse"
-  },
-  {
-   "t": "Akragas"
-  },
-  {
-   "t": "Himera"
-  },
-  {
-   "t": "Gela"
-  },
-  {
-   "t": "Italy"
-  },
-  {
-   "t": "Magna Graecia"
-  },
-  {
-   "t": "Croton"
-  },
-  {
-   "t": "Sybaris"
-  },
-  {
-   "t": "Cumae"
-  },
-  {
-   "t": "Pithekoussai"
-  },
-  {
-   "t": "Massalia",
-   "p": [
-    "Massalia|Marseille"
-   ]
-  },
-  {
-   "t": "Rome",
-   "p": [
-    "Rome|Romans?"
-   ]
-  },
-  {
-   "t": "Actium"
-  },
-  {
-   "t": "Pydna"
-  },
-  {
-   "t": "Herculaneum"
-  },
-  {
-   "t": "Pompeii"
-  },
-  {
-   "t": "Lefkandi"
-  },
-  {
-   "t": "Oxyrhynchus"
-  },
-  {
-   "t": "Parthenon",
-   "main": [
-    27
-   ]
-  },
-  {
-   "t": "Erechtheion"
-  },
-  {
-   "t": "Propylaia"
-  },
-  {
-   "t": "Hephaisteion"
-  },
-  {
-   "t": "Temple of Zeus at Olympia",
-   "p": [
-    "Temple of Zeus"
-   ]
-  },
-  {
-   "t": "Lion Gate"
-  },
-  {
-   "t": "Treasury of Atreus"
-  },
-  {
-   "t": "Grave Circle A",
-   "p": [
-    "Grave Circle"
-   ]
-  },
-  {
-   "t": "Mask of Agamemnon",
-   "p": [
-    "Mask of Agamemnon"
-   ]
-  },
-  {
-   "t": "Priam’s Treasure"
-  },
-  {
-   "t": "Palace of Nestor",
-   "p": [
-    "Palace of Nestor"
-   ]
-  },
-  {
-   "t": "Antikythera mechanism",
-   "p": [
-    "Antikythera mechanism|Antikythera Mechanism|the mechanism"
-   ]
-  },
-  {
-   "t": "Lighthouse of Alexandria",
-   "p": [
-    "Lighthouse|Pharos"
-   ]
-  },
-  {
-   "t": "Library of Alexandria",
-   "p": [
-    "Library"
-   ],
-   "in": [
-    "p7-",
-    "p8-",
-    "p9-c02"
-   ]
-  },
-  {
-   "t": "Museum",
-   "q": "of Alexandria",
-   "p": [
-    "Museum(?! of| in)"
-   ],
-   "in": [
-    "p7-c39",
-    "p7-c40",
-    "p9-c03"
-   ]
-  },
-  {
-   "t": "Seven Wonders",
-   "p": [
-    "Seven Wonders|wonders of the world"
-   ]
-  },
-  {
-   "t": "Colossus of Rhodes",
-   "p": [
-    "Colossus"
-   ]
-  },
-  {
-   "t": "Mausoleum",
-   "q": "at Halicarnassus",
-   "p": [
-    "Mausoleum"
-   ]
-  },
-  {
-   "t": "Temple of Artemis",
-   "q": "at Ephesus",
-   "p": [
-    "Temple of Artemis|Artemision"
-   ]
-  },
-  {
-   "t": "Hanging Gardens of Babylon",
-   "p": [
-    "Hanging Gardens"
-   ]
-  },
-  {
-   "t": "Great Pyramid"
-  },
-  {
-   "t": "Statue of Zeus",
-   "q": "at Olympia",
-   "p": [
-    "Statue of Zeus|statue of Zeus"
-   ]
-  },
-  {
-   "t": "Athena Parthenos"
-  },
-  {
-   "t": "Nike of Samothrace",
-   "p": [
-    "Nike of Samothrace|Victory of Samothrace|Winged Victory"
-   ]
-  },
-  {
-   "t": "Venus de Milo",
-   "p": [
-    "Venus de Milo|Aphrodite of Melos"
-   ]
-  },
-  {
-   "t": "Doryphoros"
-  },
-  {
-   "t": "Discobolus",
-   "p": [
-    "Discobolus|Discus-thrower|Discus Thrower"
-   ]
-  },
-  {
-   "t": "Riace bronzes",
-   "p": [
-    "Riace"
-   ]
-  },
-  {
-   "t": "Kritios Boy",
-   "p": [
-    "Kritios"
-   ]
-  },
-  {
-   "t": "Laocoön group",
-   "p": [
-    "Laocoön group|the Laocoön(?! and)"
-   ]
-  },
-  {
-   "t": "Great Altar of Pergamon",
-   "p": [
-    "Great Altar|Altar of Pergamon"
-   ]
-  },
-  {
-   "t": "Parthenon sculptures",
-   "p": [
-    "Elgin Marbles|Parthenon (?:sculptures|marbles|frieze)"
-   ]
-  },
-  {
-   "t": "Rosetta Stone"
-  },
-  {
-   "t": "Cyrus Cylinder"
-  },
-  {
-   "t": "Phaistos Disc"
-  },
-  {
-   "t": "Chigi vase"
-  },
-  {
-   "t": "François Vase",
-   "p": [
-    "François Vase"
-   ]
-  },
-  {
-   "t": "Euphronios krater",
-   "p": [
-    "Euphronios krater"
-   ]
-  },
-  {
-   "t": "Panathenaic Stadium"
-  },
-  {
-   "t": "Olympieion"
-  },
-  {
-   "t": "Royal Road"
-  },
-  {
-   "t": "Persian Gates"
-  },
-  {
-   "t": "Gate of All Nations"
-  },
-  {
-   "t": "Apadana"
-  },
-  {
-   "t": "Bisitun",
-   "p": [
-    "Bisitun|Behistun"
-   ]
-  },
-  {
-   "t": "Iliad",
-   "it": true
-  },
-  {
-   "t": "Odyssey",
-   "it": true
-  },
-  {
-   "t": "Theogony",
-   "it": true
-  },
-  {
-   "t": "Works and Days",
-   "it": true
-  },
-  {
-   "t": "Homeric Hymns",
-   "p": [
-    "Homeric Hymns?|Hymn to Demeter|Hymn to Aphrodite"
-   ]
-  },
-  {
-   "t": "Oresteia",
-   "it": true
-  },
-  {
-   "t": "Antigone",
-   "it": true
-  },
-  {
-   "t": "Oedipus the King",
-   "it": true,
-   "p": [
-    "Oedipus (?:the King|Rex|Tyrannus)"
-   ]
-  },
-  {
-   "t": "Medea",
-   "see": "Medea"
-  },
-  {
-   "t": "Frogs",
-   "it": true,
-   "p": [
-    "Frogs"
-   ],
-   "in": [
-    "p5-c28",
-    "p9-"
-   ]
-  },
-  {
-   "t": "Clouds",
-   "it": true,
-   "p": [
-    "Clouds"
-   ],
-   "in": [
-    "p5-c28",
-    "p6-c34",
-    "p9-"
-   ]
-  },
-  {
-   "t": "Histories",
-   "it": true,
-   "q": "Herodotus",
-   "p": [
-    "Histories"
-   ]
-  },
-  {
-   "t": "Republic",
-   "it": true,
-   "q": "Plato",
-   "p": [
-    "Republic"
-   ],
-   "in": [
-    "p6-c34",
-    "p9-",
-    "p8-"
-   ]
-  },
-  {
-   "t": "Apology",
-   "it": true,
-   "q": "Plato"
-  },
-  {
-   "t": "Phaedo",
-   "it": true
-  },
-  {
-   "t": "Politics",
-   "it": true,
-   "q": "Aristotle",
-   "p": [
-    "Politics"
-   ],
-   "in": [
-    "p6-c34",
-    "p3-c13",
-    "p9-"
-   ]
-  },
-  {
-   "t": "Anabasis",
-   "it": true
-  },
-  {
-   "t": "Elements",
-   "it": true,
-   "q": "Euclid",
-   "p": [
-    "Elements"
-   ],
-   "in": [
-    "p7-c40",
-    "p8-"
-   ]
-  },
-  {
-   "t": "Almagest",
-   "it": true
-  },
-  {
-   "t": "Geography",
-   "it": true,
-   "q": "Ptolemy",
-   "p": [
-    "Geography"
-   ],
-   "in": [
-    "p8-c43"
-   ]
-  },
-  {
-   "t": "Aeneid",
-   "it": true
-  },
-  {
-   "t": "Argonautica",
-   "it": true
-  },
-  {
-   "t": "Athenian Constitution",
-   "it": true,
-   "p": [
-    "Athenian Constitution|Constitution of the Athenians"
-   ]
-  },
-  {
-   "t": "Archimedes Palimpsest",
-   "p": [
-    "Archimedes Palimpsest|palimpsest"
-   ]
-  },
-  {
-   "t": "Hippocratic Oath",
-   "p": [
-    "Hippocratic Oath|the Oath"
-   ]
-  },
-  {
-   "t": "Linear A"
-  },
-  {
-   "t": "Linear B"
-  },
-  {
-   "t": "alphabet",
-   "p": [
-    "alphabets?"
-   ]
-  },
-  {
-   "t": "papyrus",
-   "p": [
-    "papyrus|papyri"
-   ]
-  },
-  {
-   "t": "Bronze Age"
-  },
-  {
-   "t": "Bronze Age collapse",
-   "p": [
-    "Collapse|collapse"
-   ],
-   "in": [
-    "p1-c05",
-    "p1-c99",
-    "p2-c06"
-   ]
-  },
-  {
-   "t": "Sea Peoples"
-  },
-  {
-   "t": "Dark Age",
-   "p": [
-    "Dark Age|Early Iron Age"
-   ]
-  },
-  {
-   "t": "Archaic period",
-   "p": [
-    "Archaic (?:period|Greece|age)"
-   ]
-  },
-  {
-   "t": "Classical period",
-   "p": [
-    "Classical (?:period|Greece|age|Athens)"
-   ]
-  },
-  {
-   "t": "Hellenistic",
-   "p": [
-    "Hellenistic"
-   ]
-  },
-  {
-   "t": "Ionian Revolt"
-  },
-  {
-   "t": "Persian Wars",
-   "p": [
-    "Persian Wars"
-   ]
-  },
-  {
-   "t": "Peloponnesian War"
-  },
-  {
-   "t": "Sicilian Expedition",
-   "p": [
-    "Sicilian expedition|Sicilian Expedition|expedition to Sicily|To Sicily: the expedition"
-   ]
-  },
-  {
-   "t": "Plague of Athens",
-   "p": [
-    "plague|Plague"
-   ],
-   "in": [
-    "p6-c33",
-    "p6-c99",
-    "p5-c32"
-   ]
-  },
-  {
-   "t": "Ten Thousand",
-   "p": [
-    "Ten Thousand"
-   ]
-  },
-  {
-   "t": "Battle of Salamis",
-   "see": "Salamis"
-  },
-  {
-   "t": "Corinthian War"
-  },
-  {
-   "t": "King’s Peace",
-   "p": [
-    "King’s Peace"
-   ]
-  },
-  {
-   "t": "Peace of Nicias"
-  },
-  {
-   "t": "Olympic Games",
-   "p": [
-    "Olympic Games|Olympics|the Games"
-   ],
-   "main": [
-    17
-   ]
-  },
-  {
-   "t": "Panathenaia",
-   "p": [
-    "Panathenai\\w+"
-   ]
-  },
-  {
-   "t": "Dionysia",
-   "p": [
-    "Dionysia"
-   ]
-  },
-  {
-   "t": "Mysteries",
-   "q": "Eleusinian",
-   "p": [
-    "Mysteries"
-   ]
-  },
-  {
-   "t": "Thesmophoria"
-  },
-  {
-   "t": "Pythian Games",
-   "p": [
-    "Pythian Games"
-   ]
-  },
-  {
-   "t": "polis",
-   "p": [
-    "polis|poleis"
-   ]
-  },
-  {
-   "t": "city-state",
-   "see": "polis"
-  },
-  {
-   "t": "democracy",
-   "p": [
-    "democrac\\w*|democratic"
-   ]
-  },
-  {
-   "t": "ostracism",
-   "p": [
-    "ostracism|ostraci[sz]ed|ostraka|ostracon"
-   ]
-  },
-  {
-   "t": "Assembly",
-   "p": [
-    "Assembly"
-   ]
-  },
-  {
-   "t": "Council of 500",
-   "p": [
-    "Council of 500|Council|boule"
-   ]
-  },
-  {
-   "t": "juries",
-   "p": [
-    "jur(?:y|ies|ors?)"
-   ]
-  },
-  {
-   "t": "archons",
-   "p": [
-    "archons?"
-   ]
-  },
-  {
-   "t": "tyrants",
-   "p": [
-    "tyrants?|tyranny"
-   ]
-  },
-  {
-   "t": "oligarchy",
-   "p": [
-    "oligarch\\w*"
-   ]
-  },
-  {
-   "t": "citizenship",
-   "p": [
-    "citizens?|citizenship"
-   ]
-  },
-  {
-   "t": "women",
-   "p": [
-    "women|woman|wives"
-   ]
-  },
-  {
-   "t": "slavery",
-   "p": [
-    "slaves?|slavery|enslaved"
-   ]
-  },
-  {
-   "t": "metics",
-   "p": [
-    "metics?"
-   ]
-  },
-  {
-   "t": "helots",
-   "p": [
-    "helots?"
-   ]
-  },
-  {
-   "t": "perioikoi"
-  },
-  {
-   "t": "ephors",
-   "p": [
-    "ephors?"
-   ]
-  },
-  {
-   "t": "krypteia"
-  },
-  {
-   "t": "agōgē",
-   "p": [
-    "agōgē|agoge"
-   ]
-  },
-  {
-   "t": "syssitia"
-  },
-  {
-   "t": "hoplites",
-   "p": [
-    "hoplites?"
-   ]
-  },
-  {
-   "t": "phalanx",
-   "p": [
-    "phalanx|phalanxes"
-   ]
-  },
-  {
-   "t": "trireme",
-   "p": [
-    "triremes?"
-   ]
-  },
-  {
-   "t": "sarissa",
-   "p": [
-    "sarissas?"
-   ]
-  },
-  {
-   "t": "Sacred Band"
-  },
-  {
-   "t": "Immortals"
-  },
-  {
-   "t": "Delian League"
-  },
-  {
-   "t": "Peloponnesian League"
-  },
-  {
-   "t": "League of Corinth"
-  },
-  {
-   "t": "Achaean League"
-  },
-  {
-   "t": "Successors",
-   "p": [
-    "Successors"
-   ]
-  },
-  {
-   "t": "colonies",
-   "p": [
-    "colon(?:y|ies|ists)"
-   ]
-  },
-  {
-   "t": "coins",
-   "p": [
-    "coins?|coinage"
-   ]
-  },
-  {
-   "t": "drachma",
-   "p": [
-    "drachmas?|obols?"
-   ]
-  },
-  {
-   "t": "xenia"
-  },
-  {
-   "t": "kleos"
-  },
-  {
-   "t": "nostos"
-  },
-  {
-   "t": "mētis",
-   "p": [
-    "mētis"
-   ]
-  },
-  {
-   "t": "aretē",
-   "p": [
-    "aretē"
-   ]
-  },
-  {
-   "t": "symposium",
-   "p": [
-    "symposi(?:um|a)"
-   ]
-  },
-  {
-   "t": "marriage",
-   "p": [
-    "marriages?|weddings?"
-   ]
-  },
-  {
-   "t": "barbarians",
-   "p": [
-    "barbarians?"
-   ]
-  },
-  {
-   "t": "oracles",
-   "p": [
-    "oracles?"
-   ]
-  },
-  {
-   "t": "Pythia"
-  },
-  {
-   "t": "sacrifice",
-   "p": [
-    "sacrifices?"
-   ]
-  },
-  {
-   "t": "temples",
-   "p": [
-    "temples?"
-   ]
-  },
-  {
-   "t": "proskynesis"
-  },
-  {
-   "t": "philosophy",
-   "p": [
-    "philosoph(?:y|ies|er|ers)"
-   ]
-  },
-  {
-   "t": "Academy",
-   "q": "Plato’s school",
-   "p": [
-    "Academy"
-   ]
-  },
-  {
-   "t": "Lyceum"
-  },
-  {
-   "t": "Stoics",
-   "p": [
-    "Stoics?|Stoicism"
-   ]
-  },
-  {
-   "t": "Epicureans",
-   "p": [
-    "Epicureans?"
-   ]
-  },
-  {
-   "t": "Cynics",
-   "p": [
-    "Cynics?"
-   ]
-  },
-  {
-   "t": "sophists",
-   "p": [
-    "sophists?"
-   ]
-  },
-  {
-   "t": "atoms",
-   "p": [
-    "atoms?|atomists?"
-   ]
-  },
-  {
-   "t": "Forms",
-   "q": "Plato",
-   "p": [
-    "Forms"
-   ],
-   "in": [
-    "p6-c34",
-    "p9-"
-   ]
-  },
-  {
-   "t": "cave",
-   "q": "Plato’s allegory",
-   "p": [
-    "cave"
-   ],
-   "in": [
-    "p6-c34-s3"
-   ]
-  },
-  {
-   "t": "medicine",
-   "p": [
-    "medicine|doctors?"
-   ]
-  },
-  {
-   "t": "mathematics",
-   "p": [
-    "mathematic\\w*|geometry"
-   ]
-  },
-  {
-   "t": "astronomy",
-   "p": [
-    "astronom\\w*"
-   ]
-  },
-  {
-   "t": "pi",
-   "p": [
-    "π|pi(?= \\()"
-   ]
-  },
-  {
-   "t": "tragedy",
-   "p": [
-    "traged(?:y|ies)|tragic"
-   ]
-  },
-  {
-   "t": "comedy",
-   "p": [
-    "comed(?:y|ies)"
-   ]
-  },
-  {
-   "t": "theater",
-   "p": [
-    "theaters?|theatres?"
-   ]
-  },
-  {
-   "t": "chorus",
-   "p": [
-    "chorus|choruses"
-   ]
-  },
-  {
-   "t": "masks",
-   "q": "theater",
-   "p": [
-    "masks?"
-   ],
-   "in": [
-    "p5-c28"
-   ]
-  },
-  {
-   "t": "black-figure"
-  },
-  {
-   "t": "red-figure"
-  },
-  {
-   "t": "kouros",
-   "p": [
-    "kouros|kouroi"
-   ]
-  },
-  {
-   "t": "kore",
-   "p": [
-    "kore|korai"
-   ]
-  },
-  {
-   "t": "contrapposto"
-  },
-  {
-   "t": "Doric",
-   "p": [
-    "Doric"
-   ]
-  },
-  {
-   "t": "Ionic",
-   "p": [
-    "Ionic"
-   ]
-  },
-  {
-   "t": "Corinthian order",
-   "p": [
-    "Corinthian (?:order|capital|column)s?"
-   ]
-  },
-  {
-   "t": "frieze",
-   "p": [
-    "friezes?"
-   ]
-  },
-  {
-   "t": "metopes",
-   "p": [
-    "metopes?"
-   ]
-  },
-  {
-   "t": "pediment",
-   "p": [
-    "pediments?"
-   ]
-  },
-  {
-   "t": "painted sculpture",
-   "p": [
-    "paint(?:ed|ing)? (?:sculpture|statues?|marble)"
-   ]
-  },
-  {
-   "t": "bronze casting",
-   "p": [
-    "lost-wax|casting"
-   ]
-  },
-  {
-   "t": "amphora",
-   "p": [
-    "amphora[es]?"
-   ]
-  },
-  {
-   "t": "krater",
-   "p": [
-    "kraters?"
-   ]
-  },
-  {
-   "t": "hexameter"
-  },
-  {
-   "t": "aoidos",
-   "p": [
-    "aoidos|aoidoi"
-   ]
-  },
-  {
-   "t": "lyre",
-   "p": [
-    "lyres?"
-   ]
-  },
-  {
-   "t": "library",
-   "see": "Library of Alexandria"
-  },
-  {
-   "t": "Renaissance"
-  },
-  {
-   "t": "printing",
-   "p": [
-    "print(?:ing|ed book|er)"
-   ]
-  },
-  {
-   "t": "translation into Arabic",
-   "p": [
-    "Arabic"
-   ]
-  },
-  {
-   "t": "Latin",
-   "p": [
-    "Latin"
-   ]
-  },
-  {
-   "t": "Greek language",
-   "p": [
-    "Greek language|ancient Greek|Modern Greek"
-   ]
-  },
-  {
-   "t": "archaeology",
-   "p": [
-    "archaeolog\\w+"
-   ]
-  },
-  {
-   "t": "radiocarbon dating",
-   "p": [
-    "radiocarbon|carbon-14"
-   ]
-  },
-  {
-   "t": "dendrochronology",
-   "p": [
-    "dendrochronolog\\w+|tree rings?"
-   ]
-  },
-  {
-   "t": "DNA",
-   "p": [
-    "DNA|ancient DNA"
-   ]
-  },
-  {
-   "t": "EPIC: The Musical",
-   "p": [
-    "EPIC"
-   ],
-   "cs": true
-  },
-  {
-   "t": "Olympic Games, modern",
-   "p": [
-    "modern Olympics?|1896"
-   ]
-  },
-  {
-   "t": "marathon race",
-   "p": [
-    "marathon race|marathon runners?|the marathon"
-   ]
-  },
-  {
-   "t": "UNESCO",
-   "p": [
-    "UNESCO|World Heritage"
-   ]
-  },
-  {
-   "t": "Greek War of Independence",
-   "p": [
-    "War of Independence|1821"
-   ]
-  },
-  {
-   "t": "British Museum"
-  },
-  {
-   "t": "Louvre"
-  },
-  {
-   "t": "Metropolitan Museum of Art",
-   "p": [
-    "Metropolitan Museum|the Met"
-   ]
-  },
-  {
-   "t": "National Archaeological Museum",
-   "q": "Athens",
-   "p": [
-    "National Archaeological Museum"
-   ]
-  },
-  {
-   "t": "Acropolis Museum"
-  }
+  {"t": "Homer", "p": ["Homer"]},
+  {"t": "Hesiod"},
+  {"t": "Archilochus", "ww": "Archilochus of Paros"},
+  {"t": "Sappho"},
+  {"t": "Tyrtaeus"},
+  {"t": "Pindar"},
+  {"t": "Aeschylus"},
+  {"t": "Sophocles"},
+  {"t": "Euripides"},
+  {"t": "Aristophanes"},
+  {"t": "Menander", "q": "Indo-Greek king", "p": ["Menander|Milinda"]},
+  {"t": "Herodotus"},
+  {"t": "Thucydides"},
+  {"t": "Xenophon"},
+  {"t": "Polybius"},
+  {"t": "Plutarch"},
+  {"t": "Arrian"},
+  {"t": "Strabo"},
+  {"t": "Diodorus", "q": "of Sicily", "p": ["Diodorus"]},
+  {"t": "Pausanias", "q": "travel writer", "notIn": ["p4-c23-s3", "p5-c25-s1", "p5-c99"], "ww": "Pausanias"},
+  {"t": "Pausanias", "q": "Spartan regent", "p": ["regent Pausanias", "Pausanias’ (?:harsh|feet)"], "in": ["p4-c23-s3", "p5-c25-s1", "p5-c99"]},
+  {"t": "Pliny the Elder", "p": ["Pliny"]},
+  {"t": "Cicero"},
+  {"t": "Virgil", "p": ["Virgil|Vergil"]},
+  {"t": "Callimachus", "q": "poet-scholar", "in": ["p7-c39", "p2-c08"]},
+  {"t": "Callimachus", "q": "polemarch at Marathon", "notIn": ["p7-c39", "p2-c08"], "ww": "Callimachus"},
+  {"t": "Apollonius of Rhodes", "p": ["Apollonius(?! “the Classifier”|’s Conics|, Conics)"], "notIn": ["p8-c43"]},
+  {"t": "Apollonius of Perga", "p": ["Apollonius(?:’s|,) Conics"]},
+  {"t": "Wilson, Emily", "p": ["Emily Wilson"], "ww": "Emily Wilson"},
+  {"t": "Lycurgus", "q": "Spartan lawgiver"},
+  {"t": "Draco"},
+  {"t": "Solon"},
+  {"t": "Peisistratus"},
+  {"t": "Hippias", "q": "tyrant of Athens"},
+  {"t": "Hipparchus", "q": "brother of Hippias", "in": ["p3-"]},
+  {"t": "Harmodius and Aristogeiton", "p": ["Harmodius|Aristogeiton"]},
+  {"t": "Cleisthenes", "q": "of Athens", "p": ["Cleisthenes(?! Sicyon| of Sicyon)"], "ww": "Cleisthenes of Athens"},
+  {"t": "Cleisthenes", "q": "of Sicyon", "p": ["Cleisthenes(?= Sicyon| of Sicyon)"]},
+  {"t": "Themistocles"},
+  {"t": "Aristides"},
+  {"t": "Miltiades"},
+  {"t": "Cimon"},
+  {"t": "Pericles"},
+  {"t": "Aspasia", "ww": "Aspasia of Miletus"},
+  {"t": "Ephialtes", "q": "Athenian reformer", "notIn": ["p4-"]},
+  {"t": "Ephialtes", "q": "traitor at Thermopylae", "in": ["p4-"]},
+  {"t": "Cleon"},
+  {"t": "Nicias"},
+  {"t": "Alcibiades"},
+  {"t": "Brasidas"},
+  {"t": "Lysander"},
+  {"t": "Critias"},
+  {"t": "Thirty Tyrants", "p": ["Thirty Tyrants|the Thirty"]},
+  {"t": "Demosthenes", "q": "orator"},
+  {"t": "Gorgo"},
+  {"t": "Leonidas", "q": "king of Sparta", "p": ["Leonidas(?! of Rhodes| Rhodes)"]},
+  {"t": "Epaminondas"},
+  {"t": "Philip II", "q": "king of Macedon", "p": ["Philip(?! V(?![IVX]))|Philip II"], "notIn": ["p8-"]},
+  {"t": "Philip V", "q": "king of Macedon", "p": ["Philip V(?![IVX])"]},
+  {"t": "Olympias"},
+  {"t": "Alexander the Great", "p": ["Alexander(?! Helios)|Alexandros the Great"], "notIn": ["p1-", "p2-", "p0-c01"], "ww": "Alexander"},
+  {"t": "Hephaestion"},
+  {"t": "Roxane"},
+  {"t": "Porus"},
+  {"t": "Antipater of Sidon"},
+  {"t": "Antigonus", "p": ["Antigonus|Antigonids|Antigonid"]},
+  {"t": "Seleucus", "p": ["Seleucus|Seleucids|Seleucid"]},
+  {"t": "Ptolemy I", "q": "king of Egypt", "p": ["Ptolemy I(?![IVX])", "Ptolemy(?= took the body)", "Ptolemy(?=: Egypt)"]},
+  {"t": "Ptolemy II", "q": "king of Egypt", "p": ["Ptolemy II(?![IVX])"]},
+  {"t": "Ptolemies", "q": "dynasty", "p": ["Ptolem(?:ies|aic)|Ptolemy (?:III|IV|V|VIII|XII)(?![IVX])"]},
+  {"t": "Ptolemy", "q": "astronomer and mapmaker", "p": ["Ptolemy(?! [IVX]+(?![\\p{L}])| took| Keraunos| Philadelphus|: Egypt)"], "in": ["p7-c40-s2", "p8-", "p9-c02"]},
+  {"t": "Demetrius the Besieger", "p": ["Demetrius(?! of Phalerum| I(?![IVX])| Chalcondyles| Damilas)"], "in": ["p7-c38-s1", "p7-c41", "p7-c99"]},
+  {"t": "Demetrius of Phalerum"},
+  {"t": "Pyrrhus", "q": "of Epirus"},
+  {"t": "Ashoka"},
+  {"t": "Cleopatra VII", "p": ["Cleopatra(?! Selene)"]},
+  {"t": "Mark Antony"},
+  {"t": "Caesar, Julius", "p": ["Julius Caesar|Caesar(?!ea)"], "ww": "Julius Caesar"},
+  {"t": "Flamininus"},
+  {"t": "Sulla"},
+  {"t": "Hadrian"},
+  {"t": "Croesus"},
+  {"t": "Cyrus the Great", "p": ["Cyrus(?! the Younger)"], "notIn": ["p6-"], "ww": "Cyrus"},
+  {"t": "Cyrus the Younger"},
+  {"t": "Darius I", "p": ["Darius(?! III)"], "notIn": ["p7-"]},
+  {"t": "Darius III", "p": ["Darius III", "Darius"], "in": ["p7-"]},
+  {"t": "Xerxes"},
+  {"t": "Mardonius"},
+  {"t": "Artemisia I", "q": "queen of Halicarnassus", "p": ["Artemisia"], "notIn": ["p7-"], "ww": "Artemisia"},
+  {"t": "Artemisia II", "q": "builder of the Mausoleum", "p": ["Artemisia"], "in": ["p7-"]},
+  {"t": "Aristagoras"},
+  {"t": "Ramesses III", "p": ["Ramesses"]},
+  {"t": "Thales", "ww": "Thales of Miletus"},
+  {"t": "Anaximander"},
+  {"t": "Heraclitus"},
+  {"t": "Pythagoras"},
+  {"t": "Parmenides"},
+  {"t": "Zeno of Elea", "p": ["Zeno"], "in": ["p3-"]},
+  {"t": "Zeno of Citium", "p": ["Zeno"], "notIn": ["p3-"]},
+  {"t": "Empedocles"},
+  {"t": "Anaxagoras"},
+  {"t": "Democritus", "ww": "Democritus of Abdera"},
+  {"t": "Protagoras"},
+  {"t": "Socrates"},
+  {"t": "Plato"},
+  {"t": "Aristotle"},
+  {"t": "Diogenes", "q": "of Sinope", "p": ["Diogenes(?! Laertius)"], "ww": "Diogenes of Sinope"},
+  {"t": "Epicurus"},
+  {"t": "Hippocrates", "ww": "Hippocrates of Kos"},
+  {"t": "Galen"},
+  {"t": "Euclid"},
+  {"t": "Archimedes"},
+  {"t": "Eratosthenes", "ww": "Eratosthenes of Cyrene"},
+  {"t": "Aristarchus", "q": "of Samos", "p": ["Aristarchus(?! of Samothrace)"]},
+  {"t": "Hipparchus", "q": "of Nicaea, astronomer", "p": ["Hipparchus"], "notIn": ["p3-"]},
+  {"t": "Heron of Alexandria", "p": ["Heron|Hero of Alexandria"]},
+  {"t": "Hypatia"},
+  {"t": "Copernicus"},
+  {"t": "Hunayn ibn Ishaq", "p": ["Hunayn"]},
+  {"t": "Photius"},
+  {"t": "Chrysoloras, Manuel", "p": ["Chrysoloras"], "ww": "Manuel Chrysoloras"},
+  {"t": "Exekias"},
+  {"t": "Euphronios"},
+  {"t": "Phidias"},
+  {"t": "Iktinos and Kallikrates", "p": ["Iktinos|Kallikrates"]},
+  {"t": "Polykleitos"},
+  {"t": "Praxiteles"},
+  {"t": "Milo of Croton", "p": ["Milo"]},
+  {"t": "Cynisca", "ww": "Cynisca of Sparta"},
+  {"t": "Leonidas of Rhodes", "p": ["Leonidas(?: of)? Rhodes"]},
+  {"t": "Louis, Spyridon", "p": ["Spyridon Louis"], "ww": "Spyridon Louis"},
+  {"t": "Schliemann, Heinrich", "p": ["(?<!Sophia )Schliemann"], "ww": "Heinrich Schliemann"},
+  {"t": "Calvert, Frank", "p": ["Calvert"], "ww": "Frank Calvert"},
+  {"t": "Dörpfeld, Wilhelm", "p": ["Dörpfeld"], "ww": "Wilhelm Dörpfeld"},
+  {"t": "Evans, Arthur", "p": ["Arthur Evans|Evans(?:’s)?"], "ww": "Arthur Evans"},
+  {"t": "Blegen, Carl", "p": ["Blegen"], "ww": "Carl Blegen"},
+  {"t": "Korfmann, Manfred", "p": ["Korfmann"], "ww": "Manfred Korfmann"},
+  {"t": "Ventris, Michael", "p": ["Ventris"], "ww": "Michael Ventris"},
+  {"t": "Parry, Milman", "p": ["Milman Parry|Parry"], "ww": "Milman Parry"},
+  {"t": "Marinatos, Spyridon", "p": ["Marinatos"], "ww": "Spyridon Marinatos"},
+  {"t": "Elgin, Lord", "p": ["Elgin"], "ww": "Lord Elgin"},
+  {"t": "Rivera-Herrans, Jorge", "p": ["Rivera-Herrans|Herrans"], "ww": "Jorge Rivera-Herrans"},
+  {"t": "Nolan, Christopher", "p": ["Nolan"], "ww": "Christopher Nolan"},
+  {"t": "Zeus", "main": [9]},
+  {"t": "Hera"},
+  {"t": "Poseidon"},
+  {"t": "Demeter"},
+  {"t": "Athena", "p": ["Athena|Athene"]},
+  {"t": "Apollo", "p": ["Apollo(?!nius|dorus)"]},
+  {"t": "Artemis"},
+  {"t": "Ares"},
+  {"t": "Aphrodite"},
+  {"t": "Hephaestus"},
+  {"t": "Hermes"},
+  {"t": "Dionysus"},
+  {"t": "Hestia"},
+  {"t": "Hades", "main": [11]},
+  {"t": "Persephone"},
+  {"t": "Eros"},
+  {"t": "Gaia"},
+  {"t": "Ouranos"},
+  {"t": "Kronos"},
+  {"t": "Titans", "p": ["Titans?"]},
+  {"t": "Prometheus"},
+  {"t": "Atlas"},
+  {"t": "Pandora"},
+  {"t": "Muses", "p": ["Muses?"]},
+  {"t": "Nike", "q": "goddess", "p": ["Nike(?! of Samothrace)"]},
+  {"t": "Asclepius"},
+  {"t": "Serapis"},
+  {"t": "Thetis"},
+  {"t": "Typhon"},
+  {"t": "Cyclopes", "p": ["Cyclopes|Cyclops"]},
+  {"t": "Twelve Olympians", "p": ["Olympians?|Twelve Gods|the Twelve"]},
+  {"t": "Mount Olympus", "p": ["Olympus"]},
+  {"t": "Heracles", "p": ["Heracles|Herakles"], "main": [10]},
+  {"t": "Hercules", "see": "Heracles"},
+  {"t": "Perseus", "q": "hero", "notIn": ["p8-", "p9-c05", "p5-c27"]},
+  {"t": "Perseus", "q": "king of Macedon", "p": ["Perseus(?=, last king)"]},
+  {"t": "Theseus"},
+  {"t": "Jason"},
+  {"t": "Argonauts", "p": ["Argonauts?|the Argo"]},
+  {"t": "Orpheus"},
+  {"t": "Oedipus"},
+  {"t": "Achilles", "p": ["Achilles(?! Painter)"]},
+  {"t": "Hector"},
+  {"t": "Priam"},
+  {"t": "Paris", "q": "Trojan prince", "p": ["(?<![,·] |In )Paris(?!, BnF| Painter)"]},
+  {"t": "Helen", "q": "of Troy"},
+  {"t": "Menelaus"},
+  {"t": "Agamemnon"},
+  {"t": "Odysseus", "p": ["Odysseus|Ulysses"], "main": [8]},
+  {"t": "Ulysses", "see": "Odysseus"},
+  {"t": "Penelope"},
+  {"t": "Telemachus"},
+  {"t": "Ajax"},
+  {"t": "Patroclus"},
+  {"t": "Nestor"},
+  {"t": "Aeneas"},
+  {"t": "Laocoön", "p": ["Laocoön|Laocoon"]},
+  {"t": "Polyphemus"},
+  {"t": "Circe"},
+  {"t": "Calypso"},
+  {"t": "Aeolus"},
+  {"t": "Tiresias"},
+  {"t": "Nausicaa", "p": ["Nausica[aä]"]},
+  {"t": "Scylla and Charybdis", "p": ["Scylla|Charybdis"]},
+  {"t": "Sirens", "p": ["Sirens?"]},
+  {"t": "Lotus-eaters", "p": ["Lotus-eaters|Lotus-Eaters"]},
+  {"t": "Laestrygonians"},
+  {"t": "Phaeacians", "p": ["Phaeacians?|Scheria"]},
+  {"t": "Minos"},
+  {"t": "Minotaur"},
+  {"t": "Ariadne"},
+  {"t": "Medusa", "p": ["Medusa|Gorgons?"]},
+  {"t": "Pegasus"},
+  {"t": "Hydra"},
+  {"t": "Cerberus"},
+  {"t": "Centaurs", "p": ["Centaurs?"]},
+  {"t": "Amazons", "p": ["Amazons?"]},
+  {"t": "Trojan Horse", "p": ["Trojan Horse|wooden horse"]},
+  {"t": "Trojan War"},
+  {"t": "Underworld"},
+  {"t": "Tartarus"},
+  {"t": "Chaos"},
+  {"t": "Athens", "p": ["Athens|Athenians?"]},
+  {"t": "Sparta", "p": ["Sparta|Spartans?"]},
+  {"t": "Thebes", "q": "in Boeotia", "p": ["Thebes|Thebans?"]},
+  {"t": "Corinth", "p": ["Corinth"]},
+  {"t": "Argos"},
+  {"t": "Megara", "p": ["Megara(?! Hyblaia)"]},
+  {"t": "Delphi", "main": [12]},
+  {"t": "Olympia"},
+  {"t": "Delos"},
+  {"t": "Dodona"},
+  {"t": "Eleusis", "p": ["Eleusis|Eleusinian"]},
+  {"t": "Epidauros", "p": ["Epidauros|Epidaurus"]},
+  {"t": "Marathon", "q": "battle and place", "p": ["Marathon"]},
+  {"t": "Thermopylae"},
+  {"t": "Salamis", "q": "battle", "notIn": ["p7-"]},
+  {"t": "Plataea", "p": ["Plataea|Plataeans?"]},
+  {"t": "Artemisium"},
+  {"t": "Mycale"},
+  {"t": "Leuctra"},
+  {"t": "Chaeronea"},
+  {"t": "Mycenae", "main": [3]},
+  {"t": "Tiryns"},
+  {"t": "Pylos"},
+  {"t": "Sphacteria"},
+  {"t": "Ithaca", "p": ["Ithaca|Ithaki"]},
+  {"t": "Attica"},
+  {"t": "Piraeus"},
+  {"t": "Laurion", "p": ["Laurion|Lavrio"]},
+  {"t": "Boeotia"},
+  {"t": "Thessaly"},
+  {"t": "Messenia", "p": ["Messenia|Messenians?"]},
+  {"t": "Peloponnese"},
+  {"t": "Eretria"},
+  {"t": "Aegina"},
+  {"t": "Macedon", "p": ["Macedon|Macedonia|Macedonians?"]},
+  {"t": "Pella"},
+  {"t": "Aigai", "p": ["Aigai|Vergina"]},
+  {"t": "Amphipolis"},
+  {"t": "Thrace", "p": ["Thrace|Thracians?"]},
+  {"t": "Mount Athos", "p": ["Athos"]},
+  {"t": "Acropolis", "q": "of Athens", "p": ["Acropolis"], "main": [27]},
+  {"t": "Agora", "q": "of Athens", "p": ["Agora"]},
+  {"t": "Areopagus"},
+  {"t": "Kerameikos"},
+  {"t": "Long Walls"},
+  {"t": "Crete", "p": ["Crete|Cretans?"]},
+  {"t": "Knossos", "main": [2]},
+  {"t": "Thera", "p": ["Thera|Santorini"], "main": [2]},
+  {"t": "Akrotiri"},
+  {"t": "Naxos"},
+  {"t": "Melos"},
+  {"t": "Samos"},
+  {"t": "Lesbos"},
+  {"t": "Mytilene"},
+  {"t": "Rhodes", "notIn": ["p3-c17-s3"]},
+  {"t": "Cyprus"},
+  {"t": "Corcyra", "p": ["Corcyra|Corfu"]},
+  {"t": "Troy", "p": ["Troy|Trojans?|Ilion|Ilium"], "main": [4]},
+  {"t": "Anatolia", "p": ["Anatolia|Asia Minor"]},
+  {"t": "Ionia", "p": ["Ionia|Ionians?"]},
+  {"t": "Miletus"},
+  {"t": "Ephesus"},
+  {"t": "Halicarnassus"},
+  {"t": "Sardis"},
+  {"t": "Hattusa", "p": ["Hattusa|Hittites?|Hatti"]},
+  {"t": "Ugarit"},
+  {"t": "Uluburun"},
+  {"t": "Byzantium", "p": ["Byzantium|Byzantine"]},
+  {"t": "Constantinople", "p": ["Constantinople|Istanbul"]},
+  {"t": "Hellespont"},
+  {"t": "Black Sea"},
+  {"t": "Persia", "p": ["Persia|Persians?"], "main": [20]},
+  {"t": "Persepolis", "main": [20]},
+  {"t": "Susa"},
+  {"t": "Babylon", "p": ["Babylon|Babylonians?"]},
+  {"t": "Egypt"},
+  {"t": "Alexandria", "p": ["Alexandria(?! Eschate| in the Caucasus| Areion| Arachosia| in Aria| in Arachosia| in Carmania)"]},
+  {"t": "Siwa"},
+  {"t": "Naucratis"},
+  {"t": "Tyre"},
+  {"t": "Phoenicia", "p": ["Phoenicia|Phoenicians?"]},
+  {"t": "Carthage", "p": ["Carthage|Carthaginians?"]},
+  {"t": "Issus"},
+  {"t": "Granicus"},
+  {"t": "Gaugamela"},
+  {"t": "Hydaspes"},
+  {"t": "Bactria"},
+  {"t": "Ai Khanoum"},
+  {"t": "India", "p": ["India(?!n Ocean)"]},
+  {"t": "Pergamon"},
+  {"t": "Sicily"},
+  {"t": "Syracuse"},
+  {"t": "Italy"},
+  {"t": "Magna Graecia"},
+  {"t": "Massalia", "p": ["Massalia|Marseille"]},
+  {"t": "Rome"},
+  {"t": "Actium"},
+  {"t": "Herculaneum"},
+  {"t": "Lefkandi"},
+  {"t": "Oxyrhynchus"},
+  {"t": "Parthenon", "main": [27]},
+  {"t": "Erechtheion"},
+  {"t": "Propylaia"},
+  {"t": "Hephaisteion"},
+  {"t": "Lion Gate"},
+  {"t": "Treasury of Atreus"},
+  {"t": "Grave Circle A", "p": ["Grave Circle"]},
+  {"t": "Mask of Agamemnon", "p": ["Mask of Agamemnon"]},
+  {"t": "Priam’s Treasure"},
+  {"t": "Antikythera mechanism", "p": ["Antikythera mechanism|Antikythera Mechanism|the mechanism"]},
+  {"t": "Lighthouse of Alexandria", "p": ["Lighthouse|Pharos"]},
+  {"t": "Library of Alexandria", "p": ["Library"], "in": ["p7-", "p8-", "p9-c02"]},
+  {"t": "Museum", "q": "of Alexandria", "p": ["Museum(?! of| in)"], "in": ["p7-c39", "p7-c40", "p9-c03"]},
+  {"t": "Seven Wonders", "p": ["Seven Wonders|wonders of the world"]},
+  {"t": "Colossus of Rhodes", "p": ["Colossus"]},
+  {"t": "Mausoleum", "q": "at Halicarnassus", "p": ["Mausoleum"]},
+  {"t": "Temple of Artemis", "q": "at Ephesus", "p": ["Temple of Artemis|Artemision"]},
+  {"t": "Statue of Zeus", "q": "at Olympia", "p": ["Statue of Zeus|statue of Zeus"]},
+  {"t": "Athena Parthenos"},
+  {"t": "Nike of Samothrace", "p": ["Nike of Samothrace|Victory of Samothrace|Winged Victory"]},
+  {"t": "Venus de Milo", "p": ["Venus de Milo|Aphrodite of Melos"]},
+  {"t": "Doryphoros"},
+  {"t": "Riace bronzes", "p": ["Riace"]},
+  {"t": "Great Altar of Pergamon", "p": ["Great Altar|Altar of Pergamon"]},
+  {"t": "Parthenon sculptures", "p": ["Elgin Marbles|Parthenon (?:sculptures|marbles|frieze)"]},
+  {"t": "Rosetta Stone"},
+  {"t": "Cyrus Cylinder"},
+  {"t": "Phaistos Disc"},
+  {"t": "Chigi vase"},
+  {"t": "Panathenaic Stadium"},
+  {"t": "Royal Road"},
+  {"t": "Bisitun", "p": ["Bisitun|Behistun"]},
+  {"t": "Iliad", "it": true},
+  {"t": "Odyssey", "it": true},
+  {"t": "Theogony", "it": true},
+  {"t": "Works and Days", "it": true},
+  {"t": "Homeric Hymns", "p": ["Homeric Hymns?|Hymn to Demeter|Hymn to Aphrodite"]},
+  {"t": "Oresteia", "it": true},
+  {"t": "Antigone", "it": true},
+  {"t": "Frogs", "it": true, "p": ["Frogs"], "in": ["p5-c28", "p9-"]},
+  {"t": "Clouds", "it": true, "p": ["Clouds"], "in": ["p5-c28", "p6-c34", "p9-"]},
+  {"t": "Republic", "it": true, "q": "Plato", "p": ["Republic"], "in": ["p6-c34", "p9-", "p8-"]},
+  {"t": "Apology", "it": true, "q": "Plato"},
+  {"t": "Anabasis", "it": true},
+  {"t": "Almagest", "it": true},
+  {"t": "Aeneid", "it": true},
+  {"t": "Archimedes Palimpsest", "p": ["Archimedes Palimpsest|palimpsest"]},
+  {"t": "Linear A"},
+  {"t": "Hippocratic Oath", "p": ["Hippocratic Oath"]},
+  {"t": "Hisarlik", "see": "Troy"},
+  {"t": "Linear B", "main": [3]},
+  {"t": "alphabet", "p": ["alphabets?"]},
+  {"t": "Bronze Age"},
+  {"t": "Bronze Age collapse", "p": ["Collapse|collapse"], "in": ["p1-c05", "p1-c99", "p2-c06"]},
+  {"t": "Sea Peoples"},
+  {"t": "Dark Age", "p": ["Dark Age|Early Iron Age"]},
+  {"t": "Hellenistic", "p": ["Hellenistic"]},
+  {"t": "Ionian Revolt"},
+  {"t": "Persian Wars", "p": ["Persian Wars"]},
+  {"t": "Peloponnesian War"},
+  {"t": "Sicilian Expedition", "p": ["Sicilian expedition|Sicilian Expedition|expedition to Sicily|To Sicily: the expedition"]},
+  {"t": "Plague of Athens", "p": ["plague|Plague"], "in": ["p6-c33", "p6-c99", "p5-c32"]},
+  {"t": "Ten Thousand", "p": ["Ten Thousand"]},
+  {"t": "Battle of Salamis", "see": "Salamis"},
+  {"t": "Olympic Games", "p": ["Olympic Games|Olympics|the Games"], "main": [17]},
+  {"t": "Panathenaia", "p": ["Panathenai\\w+"]},
+  {"t": "Dionysia", "p": ["Dionysia"]},
+  {"t": "Mysteries", "q": "Eleusinian", "p": ["Mysteries"]},
+  {"t": "Thesmophoria"},
+  {"t": "polis", "p": ["polis|poleis"]},
+  {"t": "city-state", "see": "polis"},
+  {"t": "democracy", "p": ["democrac\\w*|democratic"]},
+  {"t": "ostracism", "p": ["ostracism|ostraci[sz]ed|ostraka|ostracon"]},
+  {"t": "Assembly", "p": ["Assembly"]},
+  {"t": "Council of 500", "p": ["Council of 500|Council|boule"]},
+  {"t": "juries", "p": ["jur(?:y|ies|ors?)"]},
+  {"t": "tyrants", "p": ["tyrants?|tyranny"]},
+  {"t": "oligarchy", "p": ["oligarch\\w*"]},
+  {"t": "slavery", "p": ["slaves?|slavery|enslaved"]},
+  {"t": "metics", "p": ["metics?"]},
+  {"t": "helots", "p": ["helots?"]},
+  {"t": "perioikoi"},
+  {"t": "ephors", "p": ["ephors?"]},
+  {"t": "krypteia"},
+  {"t": "agōgē", "p": ["agōgē|agoge"]},
+  {"t": "syssitia"},
+  {"t": "hoplites", "p": ["hoplites?"]},
+  {"t": "phalanx", "p": ["phalanx|phalanxes"]},
+  {"t": "trireme", "p": ["triremes?"]},
+  {"t": "sarissa", "p": ["sarissas?"]},
+  {"t": "Sacred Band"},
+  {"t": "Immortals"},
+  {"t": "Delian League"},
+  {"t": "Peloponnesian League"},
+  {"t": "League of Corinth"},
+  {"t": "Successors", "p": ["Successors"]},
+  {"t": "xenia"},
+  {"t": "kleos"},
+  {"t": "nostos"},
+  {"t": "mētis", "p": ["mētis"]},
+  {"t": "aretē", "p": ["aretē"]},
+  {"t": "symposium", "p": ["symposi(?:um|a)"]},
+  {"t": "oracles", "p": ["oracles?"], "main": [12]},
+  {"t": "Pythia"},
+  {"t": "proskynesis"},
+  {"t": "philosophy", "p": ["philosoph(?:y|ies|er|ers)"]},
+  {"t": "Academy", "q": "Plato’s school", "p": ["Academy"]},
+  {"t": "Lyceum"},
+  {"t": "Stoics", "p": ["Stoics?|Stoicism"]},
+  {"t": "Epicureans", "p": ["Epicureans?"]},
+  {"t": "Cynics", "p": ["Cynics?"]},
+  {"t": "sophists", "p": ["sophists?"]},
+  {"t": "atoms", "p": ["atoms?|atomists?"]},
+  {"t": "Forms", "q": "Plato", "p": ["Forms"], "in": ["p6-c34", "p9-"]},
+  {"t": "medicine", "p": ["medicine|doctors?"]},
+  {"t": "tragedy", "p": ["traged(?:y|ies)|tragic"]},
+  {"t": "comedy", "p": ["comed(?:y|ies)"]},
+  {"t": "theater", "p": ["theaters?|theatres?"]},
+  {"t": "black-figure"},
+  {"t": "red-figure"},
+  {"t": "kouros", "p": ["kouros|kouroi"]},
+  {"t": "kore", "p": ["kore|korai"]},
+  {"t": "contrapposto"},
+  {"t": "Doric", "p": ["Doric"]},
+  {"t": "Ionic", "p": ["Ionic"]},
+  {"t": "metopes", "p": ["metopes?"]},
+  {"t": "pediment", "p": ["pediments?"]},
+  {"t": "hexameter"},
+  {"t": "aoidos", "p": ["aoidos|aoidoi"]},
+  {"t": "library", "see": "Library of Alexandria"},
+  {"t": "Renaissance"},
+  {"t": "radiocarbon dating", "p": ["radiocarbon|carbon-14"]},
+  {"t": "dendrochronology", "p": ["dendrochronolog\\w+|tree rings?"]},
+  {"t": "DNA", "p": ["DNA|ancient DNA"]},
+  {"t": "EPIC: The Musical", "p": ["EPIC"], "cs": true},
+  {"t": "Olympic Games, modern", "p": ["modern Olympics?|1896"]},
+  {"t": "marathon race", "p": ["marathon race|marathon runners?|the marathon"]}
  ]
 }

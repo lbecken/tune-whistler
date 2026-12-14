@@ -70,8 +70,7 @@ function readSpread(rel) {
   const tag = open[0], cls = attr(tag, 'class') || '';
   let body = src.slice(src.indexOf(tag) + tag.length);
   const close = body.lastIndexOf('</section>');
-  if (close < 0) return { rel, ok: false };
-  body = body.slice(0, close);
+  body = close < 0 ? '' : body.slice(0, close); // build.mjs still gives such a spread its pages
   return {
     rel, ok: true, name: path.basename(rel, '.html'), body, cls,
     single: /\bsingle\b/.test(cls),
@@ -154,7 +153,7 @@ function shortSource(m) {
 function cleanAuthor(a, museum) {
   let s = String(a || '').replace(/\s+/g, ' ').trim();
   s = s.replace(/https?:\/\/\S+/g, '').replace(/\(?www\.\S+\)?/g, '').replace(/\[\d+\]\s*/g, '');
-  s = s.replace(/^\((uploaded by [^)]+)\)$/i, '$1').replace(/^\s*\(([^)]*)\)\s*$/, '$1');
+  s = s.replace(/\bUser:/g, '').replace(/^\((uploaded by [^)]+)\)$/i, '$1').replace(/^\s*\(([^)]*)\)\s*$/, '$1');
   const w = s.split(' '); if (w.length % 2 === 0 && w.length) { const h = w.length / 2; if (w.slice(0, h).join(' ') === w.slice(h).join(' ')) s = w.slice(0, h).join(' '); }
   s = s.replace(/[.,;:\s]+$/, '').replace(/,\s*,/g, ',').replace(/\(\s*\)/g, '').trim();
   if (/^(unknown|anonymous)( (author|artist|photographer))?$/i.test(s)) s = 'Unknown';
@@ -175,10 +174,10 @@ function shortTitle(t) {
   let s = String(t || '').replace(/\s+/g, ' ').trim();
   s = s.split(/;\s/)[0];
   s = s.replace(/\s*\((?:background removed|cropped|detail)\)/gi, '');
-  if (s.length > 58) {
+  if (s.length > 52) {
     const segs = s.split(/,\s(?![^()]*\))/);
     let out = segs[0];
-    for (const g of segs.slice(1)) { if ((out + ', ' + g).length > 58) break; out += ', ' + g; }
+    for (const g of segs.slice(1)) { if ((out + ', ' + g).length > 52) break; out += ', ' + g; }
     s = out;
   }
   if (s.length > 64) s = s.replace(/\s*\([^)]*\)/g, '');
@@ -347,15 +346,21 @@ async function main() {
     g.list.push(c);
   }
   const licSeen = new Map();
+  const firstUse = new Map();
   const centry = (c, S) => {
+    const here = c.pages.length === 1 ? `p. ${c.pages[0]}` : `pp. ${range(c.pages[0], c.pages[c.pages.length - 1])}`;
+    if (firstUse.has(c.id) && firstUse.get(c.id) !== here) { const t = shortTitle(c.m.title || c.id); return `<p class="${S}-e"><b>${esc(t)}${/[.…]$/.test(t) ? '' : '.'}</b> Credited at <span class="${S}-n">${firstUse.get(c.id)}</span>.</p>`; }
+    firstUse.set(c.id, here);
     const src = shortSource(c.m);
     const lic = shortLicense(c.m.license);
     licSeen.set(lic, (licSeen.get(lic) || 0) + 1);
-    const who = cleanAuthor(c.m.author, src.museum);
-    const parts = [`<b>${esc(shortTitle(c.m.title || c.id))}</b>`];
+    let who = cleanAuthor(c.m.author, src.museum);
+    const title = shortTitle(c.m.title || c.id);
+    if (who && fold(title).includes(fold(who))) who = '';
+    const parts = [`<b>${esc(title)}</b>`];
     if (who) parts.push(esc(who));
-    parts.push(esc(curly(src.label)));
-    return `<p class="${S}-e">${parts.join('. ').replace(/\.\./g, '.')}. <span class="${S}-l">${esc(lic)}</span></p>`;
+    parts.push(esc(curly(src.label)).replace(/\S{24,}/g, w => w.replace(/([\/.])(?=\w)/g, '$1<wbr>')));
+    return `<p class="${S}-e">${parts.map(x => /[.…]$|[.…]<\/b>$/.test(x) ? x + ' ' : x + '. ').join('')}<span class="${S}-l">${esc(lic)}</span></p>`;
   };
 
   // the maps, diagrams and type
@@ -382,8 +387,17 @@ async function main() {
     const items = [];
     // about block
     const lics = [...new Set(credits.map(c => shortLicense(c.m.license)))].sort((a, b) => (a === 'CC0' ? -2 : a === 'Public domain' ? -1 : 0) - (b === 'CC0' ? -2 : b === 'Public domain' ? -1 : 0) || a.localeCompare(b));
-    items.push({ html: `<div class="${S}-box"><h3>How to read a credit</h3><p><b>What the picture shows.</b> Photographer or artist. Where it comes from. <span class="${S}-l">Licence</span></p><p>Museum numbers follow the museum’s name. Credits run in page order; where a picture is on a two-page spread, the spread is given.</p><p>Full source links: see the book’s credits file.</p></div>` });
-    items.push({ html: `<div class="${S}-box ${S}-key"><h3>Licences</h3>${lics.map(l => { const k = licenseKey(l); return `<p><span class="${S}-l">${esc(k.k)}</span> ${esc(k.name)}${k.url ? ` · <span class="${S}-u">${esc(k.url)}</span>` : ''}</p>`; }).join('')}<p>Pictures under a CC BY or CC BY-SA licence may be reused under the same licence, with the credit given here.</p></div>` });
+    items.push({ html: `<div class="${S}-box"><h3>How to read a credit</h3><p><b>What the picture shows.</b> Photographer or artist. Where it comes from, with the museum’s number. <span class="${S}-l">License</span></p><p>Credits run in page order. Where a picture sits on a two-page spread, the spread is given. Full source links: see the book’s credits file.</p></div>` });
+    const keyLines = [];
+    if (lics.includes('CC0')) keyLines.push(`<p><span class="${S}-l">CC0</span> Creative Commons CC0 1.0 Universal Public Domain Dedication, creativecommons.org/<wbr>publicdomain/<wbr>zero/<wbr>1.0</p>`);
+    if (lics.includes('Public domain')) keyLines.push(`<p><span class="${S}-l">Public domain</span> Out of copyright, or marked public domain by its holder.</p>`);
+    for (const [sa, nm, seg] of [['', 'Attribution', 'by'], ['-SA', 'Attribution-ShareAlike', 'by-sa']]) {
+      const vs = lics.map(l => l.match(new RegExp(`^CC BY${sa} (\\d\\.\\d)$`))).filter(Boolean).map(m => m[1]).sort();
+      if (vs.length) keyLines.push(`<p><span class="${S}-l">CC BY${sa} ${vs.join(', ')}</span> Creative Commons ${nm} ${vs.map(v => `${v} ${CC_NAME[v] || ''}`.trim()).join(', ')}. Text at creativecommons.org/<wbr>licenses/<wbr>${seg}/<wbr>${vs[vs.length - 1]} and the other version numbers.</p>`);
+    }
+    const otherL = lics.filter(l => !/^(CC0|Public domain|CC BY(-SA)? \d\.\d)$/.test(l));
+    for (const l of otherL) keyLines.push(`<p><span class="${S}-l">${esc(l)}</span> ${esc(licenseKey(l).name)}</p>`);
+    items.push({ html: `<div class="${S}-box ${S}-key"><h3>Licenses</h3>${keyLines.join('')}<p>Pictures under a CC BY or CC BY-SA license may be reused under the same license, with the credit given here.</p></div>` });
     const mapBits = [];
     mapBits.push('Maps, plans, diagrams and timelines were drawn for this book.');
     if (usesNE) mapBits.push('Coastlines, islands, rivers and lakes: Natural Earth (public domain), naturalearthdata.com.');
@@ -401,10 +415,10 @@ async function main() {
   const creditCSS = S => baseCSS(S) + `
     .${S} .${S}-pg { margin: 1.5mm 0 .5mm; padding-top: .8mm; border-top: .3mm solid var(--accent); font: 700 7pt/8.4pt var(--f-sans); letter-spacing: .06em; color: var(--accent); font-variant-numeric: lining-nums; }
     .${S} .${S}-col > .${S}-pg:first-child { margin-top: 0; }
-    .${S} .${S}-e { margin: 0 0 1.05mm; font: 400 7pt/8.3pt var(--f-sans); color: var(--ink); hyphens: none; overflow-wrap: anywhere; }
+    .${S} .${S}-e { margin: 0 0 .9mm; font: 400 7pt/8.1pt var(--f-sans); color: var(--ink); hyphens: none; overflow-wrap: anywhere; }
     .${S} .${S}-e b { font-weight: 600; color: var(--ink); }
     .${S} .${S}-l { font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
-    .${S} .${S}-u { white-space: nowrap; }
+    .${S} .${S}-n { white-space: nowrap; }
     .${S} .${S}-box { margin: 0 0 2.6mm; padding: 2mm 2.4mm 2.2mm; background: var(--paper-deep); border-top: .8mm solid var(--accent); font: 400 7pt/8.6pt var(--f-sans); color: var(--ink); }
     .${S} .${S}-box h3 { margin: 0 0 1mm; font: 600 10.5pt/11.5pt var(--f-display); color: var(--ink); }
     .${S} .${S}-box p { margin: 0 0 1mm; overflow-wrap: anywhere; }
@@ -454,7 +468,7 @@ ${extraHead}
 
   const cOut = await render({
     prefix: CREDITS_PREFIX, slug: CREDITS_SLUG, title: 'Picture Credits',
-    standfirst: `Every picture in this book, <b>page by page</b>: who made or photographed it, where it comes from, and the licence that lets it be printed here.`,
+    standfirst: `Every picture in this book, <b>page by page</b>: who made or photographed it, where it comes from, and the license that lets it be printed here.`,
     cssFn: creditCSS, itemsFn: cItems,
   });
 
@@ -511,15 +525,16 @@ ${extraHead}
   }
   const sortKey = t => fold(t.t.replace(/^(the|a) /i, '')).replace(/[^a-z0-9 ]/g, '') + ' ' + fold(t.q || '');
   results.sort((a, b) => sortKey(a.t).localeCompare(sortKey(b.t)));
-  const label = t => (t.it ? `<i>${esc(t.t)}</i>` : esc(t.t)) + (t.q ? `<span class="Q">, ${esc(t.q)}</span>` : '');
+  const label = t => (t.it ? `<i>${esc(t.t)}</i>` : esc(t.t)) + (t.q ? `<span class="Q">${/^(of|at|in) /.test(t.q) ? ' ' : ', '}${esc(t.q)}</span>` : '');
   const iItems = S => {
     const items = [];
     let letter = '';
     for (const r of results) {
       const L = sortKey(r.t)[0].toUpperCase();
-      if (L !== letter) { letter = L; items.push({ html: `<h2 class="${S}-h">${L}</h2>`, keep: true }); }
-      const body = r.see ? ` <i>see</i> ${esc(r.see)}` : ' ' + r.runs.map(u => { const x = range(u.from, u.to); return u.b ? `<b>${x}</b>` : x; }).join(', ');
-      items.push({ html: `<p class="${S}-e">${label(r.t).replace('class="Q"', `class="${S}-q"`)}<span class="${S}-p">${body}</span></p>` });
+      if (L !== letter) { letter = L; items.push({ html: `<h2 class="${S}-h">${L}</h2>`, keep: true, head: true }); }
+      const body = r.see ? ` <i>see</i> ${esc(r.see)}` : ' ' + r.runs.map(u => { const x = range(u.from, u.to); return `<span class="${S}-r">${u.b ? `<b>${x}</b>` : x}</span>`; }).join(', ');
+      const prev = items[items.length - 1], afterHead = prev && prev.head;
+      items.push({ html: `<p class="${S}-e">${label(r.t).replace('class="Q"', `class="${S}-q"`)}<span class="${S}-p">${body}</span></p>`, keep: afterHead });
     }
     return items;
   };
@@ -532,6 +547,7 @@ ${extraHead}
     .${S} .${S}-q { color: var(--ink-soft); }
     .${S} .${S}-p { font-variant-numeric: lining-nums tabular-nums; color: var(--ink-soft); }
     .${S} .${S}-p b { font-weight: 700; color: var(--ink); }
+    .${S} .${S}-r { white-space: nowrap; }
     .${S} .${S}-p i { font-family: var(--f-serif); color: var(--ink); }`;
   const iOut = await render({
     prefix: INDEX_PREFIX, slug: INDEX_SLUG, title: 'Index',
