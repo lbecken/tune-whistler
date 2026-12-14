@@ -40,9 +40,11 @@
     .p9c06s1 .p9c06s1-tab td.p9c06s1-t small { font-size: 1em; color: var(--ink-soft); }
     .p9c06s1 .p9c06s1-tab td.p9c06s1-c { font: 600 7.8pt/9.6pt var(--f-sans); color: var(--terracotta); font-variant-numeric: lining-nums; }
     .p9c06s1 .p9c06s1-tab td.p9c06s1-c div + div { margin-top: .5mm; }
-    .p9c06s1 .p9c06s1-more { margin: 0; font: 400 7.8pt/10pt var(--f-sans); color: var(--ink); padding: 1.6mm 0 0; border-top: .25mm solid var(--rule); }
+    .p9c06s1 .p9c06s1-more { margin: 0; font: 400 7.8pt/9.8pt var(--f-sans); color: var(--ink); padding: 1.4mm 0 0; border-top: .25mm solid var(--rule); }
     .p9c06s1 .p9c06s1-more b.p9c06s1-lab { font: 700 7.6pt/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--terracotta); margin-right: 1mm; }
-    .p9c06s1 .p9c06s1-more .p9c06s1-ch { font-weight: 600; color: var(--terracotta); }
+    .p9c06s1 .p9c06s1-tfb { font: 400 7.8pt/10pt var(--f-sans); color: var(--ink); padding: 1.8mm 2.4mm 2mm; background: color-mix(in srgb, var(--paper-deep) 62%, transparent); border-left: .9mm solid var(--terracotta); }
+    .p9c06s1 .p9c06s1-tfb .p9c06s1-lab { display: block; margin-bottom: .8mm; font: 700 7.6pt/1 var(--f-sans); letter-spacing: .12em; text-transform: uppercase; color: var(--terracotta); }
+    .p9c06s1 .p9c06s1-tfb .p9c06s1-ch, .p9c06s1 .p9c06s1-more .p9c06s1-ch { font-weight: 600; color: var(--terracotta); }
 
     /* 3: modern scholarship, nine cards */
     .p9c06s1 .p9c06s1-cards { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 1fr; gap: 3.2mm 4mm; min-height: 0; flex: 1 1 auto; }
@@ -77,6 +79,10 @@
     <h1>Sources and Notes</h1>
   </header>
   <p class="standfirst" style="grid-column: c1 / c6e; grid-row: r3 / r4e; align-self: start">Where this book’s facts come from: <b>the ancient writers it quotes</b>, the modern scholars it leans on and the museums that shared their pictures.</p>
+
+  <aside class="p9c06s1-tfb" style="grid-column: c1 / c6e; grid-row: r4 / r4e; align-self: end">
+    <b class="p9c06s1-lab">Translated for this book</b>Schliemann’s telegram <span class="p9c06s1-ch">3</span> · early inscriptions <span class="p9c06s1-ch">6, 14, 18</span> · lines of the <i>Odyssey</i> <span class="p9c06s1-ch">8</span> · Sappho and Archilochus <span class="p9c06s1-ch">18</span> · Heraclitus on rivers <span class="p9c06s1-ch">19</span>
+  </aside>
 
   <div class="p9c06s1-sec" style="grid-column: c7 / c12e; grid-row: r1 / r4e">
     <h2 class="p9c06s1-h"><span class="p9c06s1-n">1</span>How this book was made</h2>
@@ -133,6 +139,9 @@
           <tr><td class="p9c06s1-a"><b>Isocrates</b></td>
               <td class="p9c06s1-t">G. Norlin, 1928</td>
               <td class="p9c06s1-c">35, 36</td></tr>
+        <tr><td class="p9c06s1-a"><b>Polybius</b></td>
+              <td class="p9c06s1-t">E. S. Shuckburgh, 1889</td>
+              <td class="p9c06s1-c">36, 40, 42</td></tr>
         </tbody>
       </table>
       <table class="p9c06s1-tab">
@@ -178,15 +187,11 @@
           <tr><td class="p9c06s1-a"><b>Cicero</b></td>
               <td class="p9c06s1-t"><div>C. D. Yonge, 1853</div><div>C. W. Keyes, 1928</div></td>
               <td class="p9c06s1-c"><div>40, 41</div><div>24</div></td></tr>
-        <tr><td class="p9c06s1-a"><b>Polybius</b></td>
-              <td class="p9c06s1-t">E. S. Shuckburgh, 1889</td>
-              <td class="p9c06s1-c">36, 40, 42</td></tr>
         </tbody>
       </table>
     </div>
     <p class="p9c06s1-more"><b class="p9c06s1-lab">Also quoted</b>Tyrtaeus (J. Banks, 1853) <span class="p9c06s1-ch">15</span> · Pindar (J. E. Sandys) <span class="p9c06s1-ch">18</span> · Apollonius of Rhodes (R. C. Seaton) and Apollodorus (J. G. Frazer, 1921) <span class="p9c06s1-ch">10</span> · the <i>Hymn to Demeter</i> (H. G. Evelyn-White, 1914) and an Orphic gold tablet (Gilbert Murray, 1903) <span class="p9c06s1-ch">11</span> · the “Old Oligarch” (H. G. Dakyns, 1892) <span class="p9c06s1-ch">26, 30</span> · Demosthenes (A. W. Pickard-Cambridge, 1912) and Theophrastus (Arthur Hort, 1916) <span class="p9c06s1-ch">36</span> · Suetonius (J. C. Rolfe, 1914) <span class="p9c06s1-ch">17</span> · Plautus (H. T. Riley, 1852) <span class="p9c06s1-ch">37</span> · the <i>Questions of King Milinda</i> (T. W. Rhys Davids, 1890) <span class="p9c06s1-ch">38</span> · Athenaeus (C. D. Yonge, 1854), Philo (C. D. Yonge, 1855), the Letter of Aristeas (H. St. J. Thackeray, 1917) and Ammianus (C. D. Yonge, 1862) <span class="p9c06s1-ch">39</span> · Aristarchus (T. L. Heath, 1913), Heron (Greenwood, 1851), Livy (Spillan and Edmonds, 1849) and Tzetzes (T. L. Heath, 1897) <span class="p9c06s1-ch">40</span> · Horace (H. R. Fairclough, 1926) <span class="p9c06s1-ch">42</span> · the church historian Socrates (A. C. Zenos, 1890) and Photius (J. H. Freese, 1920) <span class="p9c06s1-ch">43</span></p>
     <p class="p9c06s1-more"><b class="p9c06s1-lab">Documents</b>Ramesses III at Medinet Habu (J. H. Breasted, 1906) <span class="p9c06s1-ch">5</span> · the Cyrus Cylinder (R. W. Rogers, 1912) and Darius at Behistun (L. W. King and R. C. Thompson, 1907) <span class="p9c06s1-ch">20</span> · Athenian inscriptions (S. Lambert and R. Osborne, Attic Inscriptions Online) <span class="p9c06s1-ch">25, 27, 30, 36</span> · the Besnagar pillar (J. Ph. Vogel, 1912) <span class="p9c06s1-ch">38</span> · papyri from Oxyrhynchus (Grenfell and Hunt, 1898, 1914) <span class="p9c06s1-ch">39</span>. </p>
-    <p class="p9c06s1-more"><b class="p9c06s1-lab">Translated for this book</b>Schliemann’s telegram <span class="p9c06s1-ch">3</span> · early inscriptions <span class="p9c06s1-ch">6, 14, 18</span> · lines of the <i>Odyssey</i> <span class="p9c06s1-ch">8</span> · Sappho and Archilochus <span class="p9c06s1-ch">18</span> · Heraclitus on rivers <span class="p9c06s1-ch">19</span></p>
   </div>
 
   <!-- ===================== RIGHT PAGE ===================== -->
