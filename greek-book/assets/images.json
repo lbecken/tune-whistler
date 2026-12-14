@@ -8244,10 +8244,16 @@
     "source": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W527/",
     "origin": "url",
     "originalUrl": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/W527/data/W.527/sap/W527_000010_sap.jpg",
-    "width": 1321,
-    "height": 1800,
-    "note": "Digital Walters page text: CC BY 3.0 Unported (as the Ch43 log). The page's DC rights meta tag reads CC BY-NC-SA 3.0: flagged to the editor.",
-    "ref": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/W527/data/W.527/sap/W527_000010_sap.jpg"
+    "width": 1149,
+    "height": 1656,
+    "note": "Digital Walters page text: CC BY 3.0 Unported (as the Ch43 log). The page's DC rights meta tag reads CC BY-NC-SA 3.0: flagged to the editor. Cropped to the page.",
+    "ref": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/W527/data/W.527/sap/W527_000010_sap.jpg",
+    "crop": [
+      0.07,
+      0.045,
+      0.87,
+      0.92
+    ]
   },
   "cover-exekias-dionysus-cup": {
     "file": "assets/img/cover-exekias-dionysus-cup.jpg",

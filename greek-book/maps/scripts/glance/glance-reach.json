@@ -1,0 +1,232 @@
+{
+ "title": "The full reach: Massalia to the Indus",
+ "size": [
+  118,
+  44
+ ],
+ "bbox": [
+  2.0,
+  24.0,
+  75.0,
+  46.0
+ ],
+ "fit": "contain",
+ "projection": {
+  "type": "conicEqualArea",
+  "parallels": [
+   28,
+   42
+  ],
+  "rotate": [
+   -39,
+   0
+  ]
+ },
+ "accent": "#B9502B",
+ "layers": {
+  "relief": true,
+  "rivers": {
+   "names": [
+    "Nile",
+    "Euphrates",
+    "Tigris",
+    "Indus"
+   ],
+   "maxRank": 99
+  }
+ },
+ "legend": false,
+ "scalebar": false,
+ "areas": [
+  {
+   "coords": [
+    [
+     9.8,
+     34.75
+    ],
+    [
+     19.8,
+     34.75
+    ],
+    [
+     29.8,
+     34.75
+    ],
+    [
+     29.8,
+     38
+    ],
+    [
+     29.8,
+     41.3
+    ],
+    [
+     19.8,
+     41.3
+    ],
+    [
+     9.8,
+     41.3
+    ],
+    [
+     9.8,
+     38
+    ]
+   ],
+   "color": "#B9502B",
+   "opacity": 0.07,
+   "clip": "none",
+   "edge": "line",
+   "stroke": "#B9502B",
+   "strokeWidth": 0.8,
+   "dash": "none"
+  }
+ ],
+ "labels": [
+  {
+   "text": "BLACK SEA",
+   "kind": "sea",
+   "lon": 34.5,
+   "lat": 43.4,
+   "size": 7
+  },
+  {
+   "text": "EGYPT",
+   "kind": "region",
+   "lon": 29.0,
+   "lat": 27.6,
+   "size": 7.2
+  },
+  {
+   "text": "PERSIA",
+   "kind": "region",
+   "lon": 55.5,
+   "lat": 32.4,
+   "size": 7.2
+  },
+  {
+   "text": "Indus",
+   "kind": "river",
+   "lon": 69.6,
+   "lat": 28.6,
+   "rotate": -62
+  },
+  {
+   "text": "Athens",
+   "kind": "city",
+   "lon": 23.72,
+   "lat": 37.97,
+   "pos": "N",
+   "size": 7,
+   "color": "#5A4A3C",
+   "symbolColor": "#5A4A3C"
+  },
+  {
+   "text": "Massalia",
+   "kind": "city",
+   "lon": 5.38,
+   "lat": 43.3,
+   "badge": "14",
+   "badgeColor": "#B9502B",
+   "size": 7.4,
+   "gap": 1.6,
+   "pos": "N"
+  },
+  {
+   "text": "Cyrene",
+   "kind": "city",
+   "lon": 21.86,
+   "lat": 32.82,
+   "badge": "14",
+   "badgeColor": "#B9502B",
+   "size": 7.4,
+   "gap": 1.6,
+   "pos": "S"
+  },
+  {
+   "text": "Naucratis",
+   "kind": "city",
+   "lon": 30.59,
+   "lat": 30.9,
+   "badge": "14",
+   "badgeColor": "#B9502B",
+   "size": 7.4,
+   "gap": 1.6,
+   "pos": "E",
+   "symbolDx": 2.2,
+   "symbolDy": 2.6
+  },
+  {
+   "text": "Alexandria",
+   "kind": "city",
+   "lon": 29.91,
+   "lat": 31.2,
+   "badge": "39",
+   "badgeColor": "#0F6B6B",
+   "size": 7.4,
+   "gap": 1.6,
+   "pos": "N"
+  },
+  {
+   "text": "Persepolis",
+   "kind": "city",
+   "lon": 52.89,
+   "lat": 29.94,
+   "badge": "20",
+   "badgeColor": "#A3232E",
+   "size": 7.4,
+   "gap": 1.6,
+   "pos": "S"
+  },
+  {
+   "text": "Babylon",
+   "kind": "city",
+   "lon": 44.42,
+   "lat": 32.54,
+   "badge": "37",
+   "badgeColor": "#0F6B6B",
+   "size": 7.4,
+   "gap": 1.6,
+   "pos": "N"
+  },
+  {
+   "text": "Ai Khanoum",
+   "kind": "city",
+   "lon": 69.41,
+   "lat": 37.17,
+   "badge": "38",
+   "badgeColor": "#0F6B6B",
+   "size": 7.4,
+   "gap": 1.6,
+   "pos": "N"
+  }
+ ],
+ "markers": [
+  {
+   "type": "smalldot",
+   "lon": 30.59,
+   "lat": 30.9,
+   "color": "#2E2620"
+  }
+ ],
+ "routes": [
+  {
+   "points": [
+    [
+     30.59,
+     30.9
+    ],
+    [
+     31.847142857142856,
+     29.66190476190476
+    ]
+   ],
+   "color": "#5A4A3C",
+   "width": 0.5,
+   "casing": false,
+   "arrows": "none",
+   "smooth": false,
+   "style": "solid"
+  }
+ ]
+}
