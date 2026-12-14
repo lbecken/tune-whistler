@@ -401,5 +401,100 @@ def main():
                 fn(o)
 
 
+
+# ---------------------------------------------------------------- xref promises
+STOP = set('''The A An In On At Of And But Or For To From With By As It Its This That These Those His Her Their Our
+He She They We You I Chapter Chapters See Part Prologue BCE CE Greek Greeks Athens Athenian Athenians When Where What Who
+Why How After Before Later Most Some Many One Two Three Each Every Here There Then Today Not No More Also Only Even
+Above Below Left Right Top Bottom Next Previous Book Books Museum Metropolitan Art New York British London Paris'''.split())
+
+
+def xref_records():
+    """yield (file, line, chapter_attr, visible_text, block_text, offset) for every span.xref"""
+    out = []
+    for f in spread_files():
+        src, p = parse(f)
+        # rebuild block texts while marking xref runs
+        cur, cur_line, spans, inx_prev = [], None, [], None
+        def flush():
+            if cur:
+                txt = ''.join(t for t, _ in cur)
+                pos = 0
+                marks = []
+                for t, a in cur:
+                    if a is not None:
+                        marks.append((pos, pos + len(t), a))
+                    pos += len(t)
+                # merge consecutive pieces of the same span
+                merged = []
+                for s, e, a in marks:
+                    if merged and merged[-1][2] is a and merged[-1][1] == s:
+                        merged[-1] = (merged[-1][0], e, a)
+                    else:
+                        merged.append((s, e, a))
+                for s, e, a in merged:
+                    out.append((f, a['_line'], a.get('data-chapter'), txt[s:e], txt, s))
+        for line, t, st in p.runs:
+            if t == '\n':
+                flush(); cur = []; continue
+            xa = None
+            for tag, c, a in st:
+                if 'xref' in c:
+                    xa = a
+            if xa is not None and '_line' not in xa:
+                xa['_line'] = line
+            cur.append((t, xa))
+        flush()
+    return out
+
+
+def chapter_texts():
+    d = defaultdict(str)
+    for f in spread_files():
+        m = re.match(r'p\d-c(\d\d)-', f)
+        if m and m.group(1) not in ('00', '99'):
+            d[int(m.group(1))] += '\n' + visible_text(f)
+    return d
+
+
+def check_xrefs(out):
+    recs = xref_records()
+    ct = chapter_texts()
+    for f, line, ch, vis, txt, s in recs:
+        vis_n = re.sub(r'\s+', ' ', vis).strip()
+        try:
+            n = int(ch)
+        except (TypeError, ValueError):
+            out.write(f'BADATTR\t{f}:{line}\t{ch!r}\t{vis_n}\n'); continue
+        nums = [int(x) for x in re.findall(r'\d+', vis_n)]
+        if not (1 <= n <= 45):
+            out.write(f'RANGE\t{f}:{line}\t{n}\t{vis_n}\n')
+        if n not in nums:
+            out.write(f'TEXT\t{f}:{line}\tdata={n}\t{vis_n}\n')
+        own = re.match(r'p\d-c(\d\d)-', f)
+        # the sentence the pointer belongs to: text before the span, minus trailing pointers/punctuation;
+        # if the pointer follows a full stop, it points from the sentence just ended
+        t = re.sub(r'\s+', ' ', txt)
+        pre = t[:s]
+        pre = re.sub(r'(\s*(Chapters?|and|,|·|\(|see|See|More in|More:|→)\s*\d*)+\s*$', '', pre).rstrip(' (·→:')
+        body = pre.rstrip('.;:)” ')
+        cut = max(body.rfind('. '), body.rfind('? '), body.rfind('! '))
+        sent = pre[cut + 1:] if cut >= 0 else pre
+        sent = sent[-200:]
+        if len(sent.strip()) < 3:
+            sent = t[max(0, s - 200):s]
+        keys = [w for w in re.findall(r"\b[A-Z][\w’-]{2,}", sent) if w not in STOP]
+        keys = [re.sub(r'’s?$', '', k) for k in keys if re.sub(r'’s?$', '', k) not in STOP]
+        lower_keys = [w for w in re.findall(r'\b[a-z]{5,}\b', sent) if w not in ('which', 'their', 'about', 'there', 'where', 'later', 'first', 'chapter')][-5:]
+        tgt = ct.get(n, '')
+        hit = [k for k in keys if k in tgt]
+        lh = [k for k in lower_keys if re.search(r'\b' + k[:-1], tgt)]
+        if (keys and not hit) or (not keys and not lh):
+            out.write(f'PROMISE?\t{f}:{line}\t→{n}\tkeys={keys[-5:]}|{lower_keys}\t…{sent[-170:]}\n')
+
+
+CHECKS['xrefs'] = check_xrefs
+
+
 if __name__ == '__main__':
     main()
