@@ -559,7 +559,7 @@
       "pos": "N"
     },
     {
-      "text": "Cythera",
+      "text": "Kythera",
       "kind": "island",
       "lon": 23,
       "lat": 36.26,
@@ -586,7 +586,7 @@
     {
       "badge": 3,
       "text": "Cape Malea",
-      "sub": "storm: blown past Cythera",
+      "sub": "storm: blown past Kythera",
       "kind": "site",
       "lon": 23.2,
       "lat": 36.44,

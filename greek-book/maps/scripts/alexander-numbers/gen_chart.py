@@ -94,10 +94,10 @@ t(x0, ayB + 8.0, "Macedonian dead: about 25 Companions in the", "nt")
 t(x0, ayB + 11.1, "first charge (Arrian); 34 in all (Aristobulus,", "nt")
 t(x0, ayB + 14.2, "in Plutarch)", "nt")
 
-# ---------- panel C: Darius's army at Issus, 333 ----------
+# ---------- panel C: Darius' army at Issus, 333 ----------
 CUR[0] = PWS[2] - 1; L = CUR[0]
 x0 = PWS[0] + PWS[1] + 2 * GAP
-t(x0, 3.4, "Darius’s army at Issus, 333", "pt")
+t(x0, 3.4, "Darius’ army at Issus, 333", "pt")
 t(x0, 6.9, "Whole army", "ps")
 maxv = 600000; ticks = [0, 200000, 400000, 600000]
 grid(x0, rows_y[0] + 1.2, rows_y[2] + 1.4 + BAR_H, maxv, ticks)
@@ -120,8 +120,8 @@ desc = ("Three bar charts of ancient figures, each on its own scale. Alexander's
         "Arrian, not much above 30,000 foot and over 5,000 horse; Diodorus and Justin, 32,000 foot and 4,500 horse; "
         "Plutarch, between 30,000 and 43,000 foot. Persians at the Granicus: Arrian, about 20,000 horse and nearly 20,000 "
         "mercenary foot; Diodorus, over 10,000 horse and 100,000 foot. Macedonian dead: about 25 Companions in the first charge "
-        "(Arrian), 34 in all (Aristobulus, in Plutarch). Darius's army at Issus in 333: Arrian and Plutarch about 600,000; "
-        "Diodorus and Justin about 500,000; Curtius's list adds up to about 312,000. Dead: about 100,000 Persians (Arrian, "
+        "(Arrian), 34 in all (Aristobulus, in Plutarch). Darius' army at Issus in 333: Arrian and Plutarch about 600,000; "
+        "Diodorus and Justin about 500,000; Curtius' list adds up to about 312,000. Dead: about 100,000 Persians (Arrian, "
         "Diodorus); about 450 Macedonians (Diodorus) or 280 (Justin).")
 print(f'<svg class="p7c37s1-chart" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-labelledby="p7c37s1-ch-t p7c37s1-ch-d">'
       f'<title id="p7c37s1-ch-t">Who says how many? Army sizes in the ancient writers</title>'

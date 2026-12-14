@@ -31,7 +31,7 @@ export const words = {
     { yr: 'Loeb', t: 'Plutarch', by: 'tr. B. Perrin · Loeb',
       why: `Our guide to Pericles, Alexander and many more, quoted from Chapter 7 to Chapter 42; free at LacusCurtius. ${x(43)}` },
   ],
-  also: `Also quoted, also free: Hippocrates (tr. F. Adams, 1849) ${x(32)}, Vitruvius (tr. M. H. Morgan, 1914) ${x(40)} and Diogenes Laertius (tr. R. D. Hicks, 1925) ${x(34)}`,
+  also: `Also quoted, also free: Hippocrates (tr. F. Adams, 1849) ${x(32)}, Vitruvius (tr. Morgan, 1914) ${x(40)} and Diogenes Laertius (tr. R. D. Hicks, 1925) ${x(34)}`,
 };
 
 export const myths = [

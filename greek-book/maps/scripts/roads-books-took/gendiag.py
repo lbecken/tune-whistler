@@ -97,7 +97,7 @@ bw = 33.6
 out.append(f'<rect x="{x + .1:.2f}" y="{yy - 1.6:.2f}" width="{bw:.2f}" height="2.6" fill="none" stroke="{LOST}" stroke-width=".24"/>')
 out.append(f'<rect x="{x:.2f}" y="{yy - 1.7:.2f}" width="{bw * .065:.2f}" height="2.8" fill="{GREEK}"/>')
 
-x, yy = row(0, 2, "Photius’s notes", None, ["about 60 non-church works are known only", "from his summaries"])
+x, yy = row(0, 2, "Photius’ notes", None, ["about 60 non-church works are known only", "from his summaries"])
 grid(x, yy - 1.9, ["s"] * 60, cols=23)
 
 x, yy = row(0, 3, "All that survives", 39, ["of Greek literature before about 200 BCE", "would fill about 250 to 380 scrolls"])

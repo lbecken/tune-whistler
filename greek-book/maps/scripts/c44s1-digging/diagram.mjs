@@ -71,7 +71,7 @@ export function diagramSVG() {
   const s = [];
   s.push(`<svg class="${P}-dg" viewBox="0 0 ${DW} ${DH}" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="${P}-dgt ${P}-dgd">`);
   s.push(`<title id="${P}-dgt">Reading the layers (simplified)</title>`);
-  s.push(`<desc id="${P}-dgd">Simplified cross-section of a mound. Lower layers are older than upper ones. Three bands are marked Early, Middle and Late, the division Carl Blegen made at Korakou. A whole pot sits in its layer; small sherds have moved up and one down. A later pit cuts down into older layers. Tools: trowel, brush, measuring grid, labelled finds bag. Side panel, schematic: Troy's nine cities, I to IX, with Schliemann's trench of 1872, 98 feet (30 m) wide at the top and 65 feet (20 m) at the bottom, cut through every layer.</desc>`);
+  s.push(`<desc id="${P}-dgd">Simplified cross-section of a mound. Lower layers are older than upper ones. Three bands are marked Early, Middle and Late, the division Carl Blegen made at Korakou. A whole pot sits in its layer; small sherds have moved up and one down. A later pit cuts down into older layers. Tools: trowel, brush, measuring grid, labeled finds bag. Side panel, schematic: Troy's nine cities, I to IX, with Schliemann's trench of 1872, 98 feet (30 m) wide at the top and 65 feet (20 m) at the bottom, cut through every layer.</desc>`);
   s.push(`<defs><pattern id="${P}-hatch" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="2.2" class="${P}-hl"/></pattern>
 <clipPath id="${P}-clip"><path d="M0 ${surf[0][1]}${smooth(surf)} L${X1} ${YB} L0 ${YB} Z"/></clipPath></defs>`);
 
@@ -155,7 +155,7 @@ export function diagramSVG() {
   s.push(`</g>`);
 
   // under the section: Korakou + honest note
-  s.push(txt(0, 81.2, ['<tspan class="' + P + '-b">Korakou, near Corinth.</tspan> Carl Blegen dug there in', '1915–16 and published in 1921. The order of the layers', 'let him divide the Bronze Age of northeastern', 'Peloponnesos into Early, Middle and Late.'], 'ds'));
+  s.push(txt(0, 81.2, ['<tspan class="' + P + '-b">Korakou, near Corinth.</tspan> Carl Blegen dug there in', '1915–16 and published in 1921. The order of the layers', 'let him divide the Bronze Age of the northeastern', 'Peloponnese into Early, Middle and Late.'], 'ds'));
   s.push(txt(68, 81.2, ['<tspan class="' + P + '-b">Real layers are messy:</tspan> later people dug pits,', 'animals burrowed, and small pieces of pottery can', 'move up or down. Archaeologists read the whole', 'section, not just the order.'], 'ds'));
 
   // ---------- Troy panel (x 140..190) ----------

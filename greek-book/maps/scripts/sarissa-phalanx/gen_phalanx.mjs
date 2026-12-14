@@ -58,13 +58,13 @@ function pike({ bx, by, ang, L, s, ghostTo = 0, head = true, w = 0.05 }) {
 text(0, 6.4, 'dt', 'The sarissa phalanx');
 add(`<rect x="${W - 64}" y="1.2" width="64" height="5" fill="${C.accent}"/>`);
 text(W - 32, 4.55, 'tag', 'RECONSTRUCTION · AFTER POLYBIUS', 'middle');
-text(0, 11.6, 'cap', 'Polybius’s description of the phalanx of his own day, about 150 years after Philip: one file of 16 men, seen from the side, drawn to scale.');
+text(0, 11.6, 'cap', 'Polybius’ description of the phalanx of his own day, about 190 years after Philip: one file of 16 men, seen from the side, drawn to scale.');
 
 // =================================== panel A: the file ===================================
 const s = 8.5, g = 67;               // 8 mm per metre; ground line
 const x1 = 147;                    // front-rank man
 const sp = 2 * CUBIT;              // 3 feet a man = 2 cubits (0.9 m)
-const L = 14 * CUBIT;              // the file is drawn with Polybius's 14 cubits "in practice"
+const L = 14 * CUBIT;              // the file is drawn with Polybius' 14 cubits "in practice"
 const grip = 4 * CUBIT;            // shaft behind the hands
 const rearPikes = [], levelPikes = [], men = [];
 const levelH = (k) => 1.0 + 0.085 * (k - 1);   // stagger the five level pikes so each can be seen
@@ -122,7 +122,7 @@ text((xRear + x1) / 2, by + 3.4, 'lb', '<tspan class="' + P + '-lbb">“Sixteen 
 // rear ranks (top left)
 lines(0, 19.5, 'lbb', ['Ranks 6 to 16']);
 lines(0, 22.8, 'lb', ['slant their pikes up', 'over the men in front.', 'Polybius says this', 'helped to ward off', 'missiles.']);
-lines(0, 39.4, 'sm', ['Drawn with Polybius’s', '14 cubits, his length', '“in practice”. A cubit is', 'taken as about 45 cm;', 'its length is debated.']);
+lines(0, 39.4, 'sm', ['Drawn with Polybius’', '14 cubits, his length', '“in practice”. A cubit is', 'taken as about 45 cm;', 'its length is debated.']);
 // right column, right-aligned
 text(W, 19.5, 'lbb', 'Ranks 1 to 5', 'end');
 lines(W, 22.8, 'lb', ['hold their pikes level, so five', 'points stick out in front of', 'each front-rank man'], 3.15, 'end');
@@ -216,7 +216,7 @@ text(0, top2 + 2, 'h', 'PIKEMAN AND HOPLITE, SAME SCALE');
 
 const svg = `<svg class="${P}-phalanx" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="${P}-ph-t ${P}-ph-d">
 <title id="${P}-ph-t">The sarissa phalanx, after Polybius</title>
-<desc id="${P}-ph-d">Reconstruction drawn from Polybius's description of the phalanx of his own day, about 150 years after Philip. Top: one file of sixteen pikemen seen from the side, to scale, at about 3 feet (0.9 m) a man. The first five ranks hold their pikes level, so five points stick out 10, 8, 6, 4 and 2 cubits (about 4.5, 3.6, 2.7, 1.8 and 0.9 m) ahead of the front man's hands; ranks 6 to 16 slant their pikes up over the men in front, which Polybius says helped to ward off missiles. Each man holds his pike in both hands with 4 cubits of shaft behind them and carries a small bronze shield; the pike has a small iron head (heads found at Olynthus are about 13.5 cm). Bottom left: a pikeman and a hoplite at the same scale: pike about 4.5 to 7 m and shield about 60 cm (a later handbook), against the hoplite's spear of about 2 to 2.5 m and shield of about 90 cm. Bottom right: the ancient lengths compared: Polybius 14 cubits in practice and 16 in the original design; Theophrastus, who lived in Philip's time, 12 cubits; the handbook of Asclepiodotus 10 to 12 cubits; cubits taken at about 45 cm.</desc>
+<desc id="${P}-ph-d">Reconstruction drawn from Polybius' description of the phalanx of his own day, about 190 years after Philip. Top: one file of sixteen pikemen seen from the side, to scale, at about 3 feet (0.9 m) a man. The first five ranks hold their pikes level, so five points stick out 10, 8, 6, 4 and 2 cubits (about 4.5, 3.6, 2.7, 1.8 and 0.9 m) ahead of the front man's hands; ranks 6 to 16 slant their pikes up over the men in front, which Polybius says helped to ward off missiles. Each man holds his pike in both hands with 4 cubits of shaft behind them and carries a small bronze shield; the pike has a small iron head (heads found at Olynthus are about 13.5 cm). Bottom left: a pikeman and a hoplite at the same scale: pike about 4.5 to 7 m and shield about 60 cm (a later handbook), against the hoplite's spear of about 2 to 2.5 m and shield of about 90 cm. Bottom right: the ancient lengths compared: Polybius 14 cubits in practice and 16 in the original design; Theophrastus, who lived in Philip's time, 12 cubits; the handbook of Asclepiodotus 10 to 12 cubits; cubits taken at about 45 cm.</desc>
 ${out.join('\n')}
 </svg>`;
 fs.writeFileSync(process.argv[2], svg);

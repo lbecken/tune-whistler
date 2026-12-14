@@ -229,7 +229,7 @@ function ari() {
   const W = 93, H = 76;
   const { out, add, text, lines, line, leader } = mk();
   text(0, 5.2, 'dt2', 'The half-moon triangle');
-  text(0, 9.2, 'sub', 'From Aristarchus’s own book. Not to scale.');
+  text(0, 9.2, 'sub', 'From Aristarchus’ own book. Not to scale.');
   const DRAWN = 68;                       // drawn angle at the Earth (his 87 deg drawn smaller)
   const E = [7, 54], d = 28.6;
   const ES = d / Math.cos(rad(DRAWN));
@@ -289,7 +289,7 @@ function ari() {
   lines(48, ry + 3.6, 'lb', ['The angle is about 89°51′;', 'the Sun is about 390 times farther.'], 3.2);
 
   return `<svg class="${P}-ari" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="${P}-ari-t ${P}-ari-d">
-<title id="${P}-ari-t">Aristarchus's half-moon triangle</title>
+<title id="${P}-ari-t">Aristarchus' half-moon triangle</title>
 <desc id="${P}-ari-d">Not to scale. Earth, Moon and Sun form a triangle. At half moon the angle at the Moon is a right angle. Aristarchus took the angle at the Earth as 87 degrees, drawn smaller here, and proved that the Sun is 18 to 20 times farther away than the Moon. Today: the angle is about 89 degrees 51 minutes, and the Sun is about 390 times farther away than the Moon.</desc>
 ${out.join('\n')}
 </svg>`;
@@ -333,7 +333,7 @@ function strip() {
   const y2 = 32;
   line(0, y2 - 5.4, W, y2 - 5.4, C.rule, .25);
   text(cA, y2 - 1, 'lbb', 'The Sun’s distance, in Moon distances');
-  text(cA, y2 + 2.3, 'sm', 'Aristarchus’s own book');
+  text(cA, y2 + 2.3, 'sm', 'Aristarchus’ own book');
   text(cB, y2 + 0.6, 'big2', '18–20 times');
   // bars to scale: 18–20 against about 390
   const bx0 = px0, bk = pw / 390;
@@ -345,7 +345,7 @@ function strip() {
   lines(cD, y2 - 1, 'sm', ['Far too small: the true figure is about', '390 (bars drawn to scale).'], 3.0);
   return `<svg class="${P}-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="${P}-st-t ${P}-st-d">
 <title id="${P}-st-t">How far off were they?</title>
-<desc id="${P}-st-d">The Earth's circumference: 250,000 stades in Cleomedes' account of Eratosthenes, 252,000 in Strabo, Theon and Pliny. How close this is depends on the length of his stade, which nobody knows: with one proposed stade he was within about 2 percent; with the common Attic stade, about 16 percent too high. The Sun's distance: Aristarchus's own book gives 18 to 20 times the Moon's distance; the true figure is about 390.</desc>
+<desc id="${P}-st-d">The Earth's circumference: 250,000 stades in Cleomedes' account of Eratosthenes, 252,000 in Strabo, Theon and Pliny. How close this is depends on the length of his stade, which nobody knows: with one proposed stade he was within about 2 percent; with the common Attic stade, about 16 percent too high. The Sun's distance: Aristarchus' own book gives 18 to 20 times the Moon's distance; the true figure is about 390.</desc>
 ${out.join('\n')}
 </svg>`;
 }

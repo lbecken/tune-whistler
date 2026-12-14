@@ -1,6 +1,6 @@
 {
  "title": "Where the founders came from",
- "description": "Map of the eastern Mediterranean and Black Sea coast. Dashed lines link the home towns of the philosophers to Athens, where they taught: Sinope (Diogenes the Cynic), Citium on Cyprus (Zeno the Stoic), Assos (Cleanthes the Stoic), Soli (Chrysippus the Stoic; or Tarsus), Samos (where Epicurus grew up), Mytilene and Lampsacus (Epicurus's first schools). Elis (Pyrrho the Skeptic) has no line. Corinth is marked as the setting of the Diogenes and Alexander story. Coordinates from Pleiades. Modern coastline.",
+ "description": "Map of the eastern Mediterranean and Black Sea coast. Dashed lines link the home towns of the philosophers to Athens, where they taught: Sinope (Diogenes the Cynic), Citium on Cyprus (Zeno the Stoic), Assos (Cleanthes the Stoic), Soli (Chrysippus the Stoic; or Tarsus), Samos (where Epicurus grew up), Mytilene and Lampsacus (Epicurus' first schools). Elis (Pyrrho the Skeptic) has no line. Corinth is marked as the setting of the Diogenes and Alexander story. Coordinates from Pleiades. Modern coastline.",
  "size": [
   109.0,
   84.0
@@ -199,7 +199,7 @@
    "lon": 26.7,
    "lat": 40.35,
    "pos": "E",
-   "sub": "Epicurus’s school",
+   "sub": "Epicurus’ school",
    "subColor": "#5F7A32",
    "size": 7.6,
    "subSize": 7.2
@@ -210,7 +210,7 @@
    "lon": 26.55,
    "lat": 39.11,
    "pos": "E",
-   "sub": "Epicurus’s school",
+   "sub": "Epicurus’ school",
    "subColor": "#5F7A32",
    "size": 7.6,
    "subSize": 7.2

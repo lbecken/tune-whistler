@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """'Who got what' strip for Chapter 38 spread 1 (p7-c38-s1): the Successors, 323 -> 306 -> 301 -> 281 -> about 275 BCE.
-Facts only from the Ch38 verification log: "Safe for the strip diagram" (lanes purple/teal/ochre, Lysimachus's lane ends
+Facts only from the Ch38 verification log: "Safe for the strip diagram" (lanes purple/teal/ochre, Lysimachus' lane ends
 in 281, a Pergamon twig after 281 without a year, 323 "two kings, one regent (Perdiccas)", regents not drawn as kingdoms)
 and Safe-to-print points 2-4, 7, 9-10, 12-15, 17-18, 23.
 Writes the SVG between <!-- STRIP:BEGIN --> and <!-- STRIP:END --> in the spread file.
@@ -129,14 +129,14 @@ for li, L in enumerate(lanes):
         for k, line in enumerate(lines):
             o.append(f'<text class="{P}-st-c" x="{x:.2f}" y="{ly + 3.55 + k * 2.8:.2f}">{esc(line)}</text>')
 
-# Pergamon twig: leaves Lysimachus's lane after 281, no year
+# Pergamon twig: leaves Lysimachus' lane after 281, no year
 li = 2
 y = LANE_YS[li] + 1.25
 x1 = cols[3] + COLW * 0.55
 o.append(f'<path d="M{cols[3] + 0.6:.2f} {y:.2f}H{cols[4] - 1:.2f}" fill="none" stroke="{OLIVE}" stroke-width=".7" stroke-dasharray="1.3 .7"/>')
 o.append(f'<text class="{P}-st-dyn" x="{cols[4] + 0.8:.2f}" y="{y + 1.3:.2f}" fill="{OLIVE}">PERGAMON</text>')
 o.append(f'<text class="{P}-st-sm" x="{cols[4] + 0.8:.2f}" y="{y + 3.75:.2f}">Philetaerus keeps</text>')
-o.append(f'<text class="{P}-st-sm" x="{cols[4] + 0.8:.2f}" y="{y + 6.45:.2f}">Lysimachus’s treasure</text>')
+o.append(f'<text class="{P}-st-sm" x="{cols[4] + 0.8:.2f}" y="{y + 6.45:.2f}">Lysimachus’ treasure</text>')
 
 o.append('</svg>')
 svg = "\n".join(o)

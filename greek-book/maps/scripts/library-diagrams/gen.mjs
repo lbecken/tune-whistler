@@ -154,7 +154,7 @@ async function diagram() {
   const top = 58.5, gap = 5, sw2 = (Wd - 3 * gap) / 4;
   s += `<line x1="0" y1="${top - 4.2}" x2="${Wd}" y2="${top - 4.2}" stroke="${GRID}" stroke-width=".3"/>\n`;
   const st = [
-    { n: 2, title: 'Gather', text: 'A story told by Galen, about 400 years later: Ptolemy III seized books from ships in the harbor, kept the originals and handed back copies. He borrowed Athens’s official copies of Aeschylus, Sophocles and Euripides on a deposit of 15 talents of silver, and kept them; Athens kept the silver. One historian calls Galen’s tales “probably unbelievable”.' },
+    { n: 2, title: 'Gather', text: 'A story told by Galen, about 400 years later: Ptolemy III seized books from ships in the harbor, kept the originals and handed back copies. He borrowed Athens’ official copies of Aeschylus, Sophocles and Euripides on a deposit of 15 talents of silver, and kept them; Athens kept the silver. One historian calls Galen’s tales “probably unbelievable”.' },
     { n: 3, title: 'List', text: 'Callimachus of Cyrene, a poet-scholar (not the Callimachus of Marathon), compiled the _Pinakes_ (“Tables”), a catalogue of Greek writers in 120 books. One historian argues that 120 books were far too few to list hundreds of thousands of rolls.' },
     { n: 4, title: 'Correct', text: 'Editing Homer, scholars marked a line they doubted with a dash in the margin, the obelos, as possibly not genuine. From about 150 BCE, Homer papyri show a standard text replacing the earlier, varied copies.' },
     { n: 5, title: 'Copy, or lose it', text: 'Papyrus rots in damp air. A roll lasted perhaps a century, rarely two or three. No papyri survive at Alexandria itself: a text lived on only if someone copied it again.' },
@@ -208,7 +208,7 @@ async function diagram() {
   }
   return `<svg class="${P}-svg ${P}-diag" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${Wd} ${Hd}" role="img" aria-labelledby="${P}-dg-t ${P}-dg-d">
 <title id="${P}-dg-t">How the Library worked: a diagram</title>
-<desc id="${P}-dg-d">A papyrus roll, drawn not to scale: sheets of papyrus glued edge to edge, never more than twenty to a roll, according to Pliny; one book was one roll. Then four steps: gather (Galen’s stories of books taken from ships and borrowed from Athens), list (Callimachus’s catalogue in 120 books), correct (a dash in the margin, the obelos, marks a doubtful line of Homer), and copy, or lose it (papyrus rots unless recopied).</desc>
+<desc id="${P}-dg-d">A papyrus roll, drawn not to scale: sheets of papyrus glued edge to edge, never more than twenty to a roll, according to Pliny; one book was one roll. Then four steps: gather (Galen’s stories of books taken from ships and borrowed from Athens), list (Callimachus’ catalogue in 120 books), correct (a dash in the margin, the obelos, marks a doubtful line of Homer), and copy, or lose it (papyrus rots unless recopied).</desc>
 ${s}</svg>`;
 }
 

@@ -3,7 +3,7 @@
 Coordinates: ONLY the Pleiades reprPoints in research/42-rome-conquers-greece.md, Verification log, "Coordinates".
 What is shown: the log's "Safe for the map (Map 1, Rome comes east)" table:
  - dated battles 280, 279, 275, 197, 168, 146, 86 (and 31, greyed as "next pages");
- - Pyrrhus's route Epirus -> Tarentum -> back, as a plain arrow (attested in outline only);
+ - Pyrrhus' route Epirus -> Tarentum -> back, as a plain arrow (attested in outline only);
  - Roman army arrows to Greece: schematic, no routes are attested (said so in the key);
  - Cynoscephalae approximate ("?");
  - no modern borders; no province boundaries before 27 BCE (so no areas at all).
@@ -16,7 +16,7 @@ import json, sys
 ROME = "#8F3A1F"      # Rome: brick red-brown (new in Part VIII)
 PURPLE = "#5B3A7A"    # Macedon / Antigonids (house colour)
 GREY = "#6A625B"      # Greek cities and leagues
-PYR = "#3F5866"       # Pyrrhus's route: slate, neutral
+PYR = "#3F5866"       # Pyrrhus' route: slate, neutral
 NEXT = "#8A8178"      # greyed: next pages
 INK = "#2E2620"
 

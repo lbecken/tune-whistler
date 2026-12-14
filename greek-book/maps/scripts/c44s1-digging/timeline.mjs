@@ -36,7 +36,7 @@ export const ENTRIES = [
   { y: 1875, t: '1875', lines: ['German dig at Olympia begins;', 'main finds stay in Greece'], xr: '17' },
   { y: 1891, t: '1891', fixed: true, lines: ['Lost <tspan font-style="italic">Constitution of</tspan>', '<tspan font-style="italic">the Athenians</tspan> published', 'from papyrus'], chars: [22, 24, 12] },
   { y: 1892, t: '1892', lines: ['Kastri houses cleared; Great', 'Excavation at Delphi'], xr: '12' },
-  { y: 1896.5, t: '1896/97', lines: ['Grenfell and Hunt dig', 'Oxyrhynchus’s rubbish mounds'] },
+  { y: 1896.5, t: '1896/97', lines: ['Grenfell and Hunt dig', 'Oxyrhynchus’ rubbish mounds'] },
   { y: 1900, t: '1900', lines: ['Evans begins at Knossos;', 'Antikythera wreck found'], xr: '2, 40', xrPlural: true },
   { y: 1921, t: '1921', lines: ['Blegen’s Korakou report orders', 'the Bronze Age by layers'] },
   { y: 1931, t: '1931', lines: ['Agora dig begins; hundreds', 'of buildings demolished'], xr: '29' },

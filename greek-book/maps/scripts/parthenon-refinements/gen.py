@@ -575,7 +575,7 @@ def build():
     <div class="text">
       <h3>Marble, carts and clamps</h3>
       <p>The marble came from Mount Pentelikon. The building accounts pay for quarrying there and for loading blocks onto wheeled carts.</p>
-      <p>Each column is a stack of drums. No mortar was used: iron clamps and dowels hold the blocks, and the builders sealed the iron in lead, which kept out the rust. Restorers, who now handle over 70,000 pieces, work to a tenth of a millimeter.</p>
+      <p>Each column is a stack of drums. No mortar was used: iron clamps and dowels hold the blocks, and the builders sealed the iron in lead, which kept out the rust. Restorers, who by 2008 were handling over 70,000 pieces, work to a tenth of a millimeter.</p>
     </div>
     <div class="{P}-dhd">
 {dr}

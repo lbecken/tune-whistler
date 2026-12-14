@@ -218,7 +218,7 @@ def strip_svg():
         (382,   UP_B, 'end',   '382', ['Spartans seize the Cadmea,', 'the citadel of Thebes'], RED),
         (378.5, UP_A, 'start', '379/8', ['Theban exiles free', 'the Cadmea'], GOLD),
         (377,   LO,   'start', '377', ['Athens founds a new league', 'to keep Sparta in check'], ATH),
-        (375,   UP_B, 'start', '375', ['Tegyra: Pelopidas’s 300 beat', 'two Spartan divisions'], GOLD),
+        (375,   UP_B, 'start', '375', ['Tegyra: Pelopidas’ 300 beat', 'two Spartan divisions'], GOLD),
         (371,   UP_A, 'start', '371 · LEUCTRA', ['Thebes wins'], GOLD),
         (369.5, LO,   'start', '370/69', ['Thebans and allies', 'invade Laconia'], GOLD),
         (369,   UP_B, 'start', '369', ['Messenia freed;', 'Messene founded'], GOLD),

@@ -94,7 +94,7 @@ cards += [
    it('June 1894', '<b>The Sorbonne Congress</b> founds the IOC and chooses Athens.' + XR(45), X(1894, .47), 'echo'),
    it('6 April 1896', '<b>The first modern Olympics</b> open in Athens.' + XR(45), X(1896, .26), 'echo')]),
  dict(lane='up', x=X(1938), w=27, top=62, items=[
-   it('1938', '<b>Greek plays</b> return to Epidauros.' + XR(45), X(1938), 'echo')]),
+   it('1938', '<b>Greek plays</b> return to Epidauros.' + XR(28), X(1938), 'echo')]),
  dict(lane='up', x=X(2024, 1), w=26, top=104, side='r', items=[
    it('2022–24', '<b><i>EPIC: The Musical</i>:</b> nine sagas, 40 songs.' + XR(45), X(2022, 0), 'echo', rng=(X(2022, 0), X(2024, 1)))]),
  # lower
@@ -116,9 +116,8 @@ cards += [
    it('25 May 1931', '<b>The Agora dig</b> begins in Athens.' + XR(44), X(1931, .4), 'dig'),
    it('1952', '<b>Michael Ventris</b> shows that Linear B is Greek.' + XR(3), X(1952), 'dig'),
    it('1960', '<b>Cape Gelidonya:</b> a wreck excavated on the seabed.' + XR(44), X(1960), 'dig')]),
- dict(lane='lo', x=X(2024, .12), w=30, top=219, side='r', items=[
-   it('October 2023', '<b>First word</b> read inside a closed Herculaneum roll: “purple”.' + XR(44), X(2023, .8), 'dig'),
-   it('February 2024', '<b>More than 2,000 letters</b> read from the same roll.' + XR(44), X(2024, .12), 'dig')]),
+ dict(lane='lo', x=X(2023, .8), w=30, top=219, side='r', items=[
+   it('October 2023', '<b>First word</b> read inside a closed Herculaneum roll: “purple”.' + XR(44), X(2023, .8), 'dig')]),
 ]
 
 # ---------------------------------------------------------------- SVG

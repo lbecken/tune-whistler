@@ -8,8 +8,8 @@ import json, math, sys
 
 OUT = '#B9502B'      # outward march 334-326 (terracotta, as the Ten Thousand outward march)
 RET = '#2E2620'      # the return 326-323 (ink)
-NEAR = '#2B6A8E'     # Nearchus's fleet (sea blue)
-CRAT = '#7A6148'     # Craterus's column (brown-grey)
+NEAR = '#2B6A8E'     # Nearchus' fleet (sea blue)
+CRAT = '#7A6148'     # Craterus' column (brown-grey)
 BADGE = '#0F6B6B'    # Part VII accent (teal)
 PERSIA = '#7A5A70'   # Persia: the outer plum tone of the Ten Thousand map
 MACEDON = '#5B3A7A'  # Macedon purple
@@ -186,11 +186,11 @@ routes = [
     {'color': CRAT, 'width': 1.1, 'style': 'dashed', 'dash': '2.6 1.8', 'tension': 0.45, 'arrows': 'legs', 'casing': False,
      'points': [[68.75, 27.75], V(67.4, 29.6), V(65.66, 31.15), V(63.4, 31.25), V(61.9, 31.7), V(60.7, 30.7), V(59.0, 29.3), [57.4, 28.15]],
      'label': {'text': 'Craterus (route reconstructed)', 'at': 0.8, 'side': 'below', 'offset': 3}},
-    # 10 Nearchus's fleet: Indus delta, along the coast to Harmozeia, to the head of the Gulf and up the Pasitigris toward Susa
+    # 10 Nearchus' fleet: Indus delta, along the coast to Harmozeia, to the head of the Gulf and up the Pasitigris toward Susa
     {'color': NEAR, 'width': 1.3, 'style': 'dotted', 'tension': 0.45, 'arrows': 'end', 'casing': False,
      'points': [[67.59, 24.07], V(66.4, 24.55), V(64.6, 25.0), V(62.2, 24.95), V(59.6, 25.25), V(57.6, 25.6), V(56.75, 26.35), [56.22, 27.16],
                 V(55.4, 26.45), V(54.0, 26.3), V(52.6, 26.6), V(51.3, 27.4), V(50.3, 28.55), V(49.4, 29.5), V(48.4, 30.4), [48.55, 31.55]],
-     'label': {'text': 'Nearchus’s fleet, autumn 325', 'at': 0.22, 'side': 'below', 'offset': 3.4}},
+     'label': {'text': 'Nearchus’ fleet, autumn 325', 'at': 0.22, 'side': 'below', 'offset': 3.4}},
 ]
 
 spec = {

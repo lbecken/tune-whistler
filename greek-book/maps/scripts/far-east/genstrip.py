@@ -66,7 +66,7 @@ row(3, [(X(-300), X(-200), GREEK, False, True, .5, BH)], 'Ashoka’s Greek edict
 # Menander + Heliodorus share a row? keep separate
 row(4, [(X(-175), X(-125), GREEK, True, True, 1, BH)], 'Menander (Milinda): mid-2nd century BCE', 4)
 row(5, [(X(-200), X(-100), GREEK, True, True, .5, BH)], 'Heliodorus pillar: 2nd century BCE', 5)
-# Gandhara: label to the left of the bar, on the same row band as Heliodorus's right side
+# Gandhara: label to the left of the bar, on the same row band as Heliodorus' right side
 yg = 47.0
 bar(yg, X(88), X(300), KUSH, True, False, .55, 3.0, True)
 bar(yg, X(150), X(200), KUSH, False, False, 1, 3.0, True)

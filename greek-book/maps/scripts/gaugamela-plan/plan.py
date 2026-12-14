@@ -2,7 +2,7 @@
 """Schematic battle plan of Gaugamela, 331 BCE, for spread p7-c37-s3 (scope prefix p7c37s3-).
 Writes plan.svg next to this script. Units: mm (viewBox 190 x H), drawn at 190 mm wide.
 Every element follows 'Safe for the plan (Gaugamela, "Schematic only")' in the Verification log of
-research/37-alexander.md: Arrian 3.11-15 (Persian order from Darius's captured written order, via
+research/37-alexander.md: Arrian 3.11-15 (Persian order from Darius' captured written order, via
 Aristobulus). No terrain, no scale, no compass, no site; numbers only as the log words them.
 """
 import os
@@ -66,7 +66,7 @@ def elephant(x, y, col=PLUM_D):
 a(f'<svg class="{P}plan" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" '
   'aria-label="Schematic reconstruction of the battle of Gaugamela, 331 BCE, after Arrian; not to scale, site debated. '
   'Panel A, the armies drawn up: the Persian line, from Darius\'s written order captured afterwards, has its right wing '
-  '(men of Coele-Syria and Mesopotamia, Medes, Parthians, Sacae, Tapurians, Hyrcanians, Albanians), its center (Darius, '
+  '(men of Coele-Syria and Mesopotamia, Medes, Parthians, Saka, Tapurians, Hyrcanians, Albanians), its center (Darius, '
   'his kinsmen, the apple-bearers, Indians, Carians, Mardian archers, with Greek mercenaries facing the phalanx) and its '
   'left wing (Bactrian cavalry, Daae, Arachotians, Persians, Susians, Cadusians). In front stand 50, 50 and 100 scythed '
   'chariots and about 15 elephants. Facing them: Parmenion with the Thessalian cavalry on the left, the phalanx in the '
@@ -96,12 +96,12 @@ a('<g transform="translate(0,10.5)">')
 a(f'<rect x="0" y="0" width="{W}" height="65" rx="1.2" fill="{GROUND}"/>')
 badge(5.0, 5.4, 'A')
 t(9.0, 6.55, 'Drawn up', 'hd')
-t(31.0, 6.55, f'The Persian line as Darius’s written order gave it, “afterwards captured” · {src("Arrian 3.11, citing Aristobulus")}', 'lb')
+t(31.0, 6.55, f'The Persian line as Darius’ written order gave it, “afterwards captured” · {src("Arrian 3.11, citing Aristobulus")}', 'lb')
 
 # Persian blocks
 PY, PH = 10.5, 15.4
 blocks = [
-    (3, 58, 'PERSIAN RIGHT WING', '3.11.4', ['Men of Coele-Syria and Mesopotamia,', 'Medes, Parthians, Sacae, Tapurians,', 'Hyrcanians, Albanians']),
+    (3, 58, 'PERSIAN RIGHT WING', '3.11.4', ['Men of Coele-Syria and Mesopotamia,', 'Medes, Parthians, Saka, Tapurians,', 'Hyrcanians, Albanians']),
     (65, 60, 'CENTER', '3.11.5', ['Darius with his kinsmen and the', '“apple-bearers”; Indians, Carians,', 'Mardian archers']),
     (129, 58, 'PERSIAN LEFT WING', '3.11.3', ['Bactrian cavalry, Daae, Arachotians;', 'Persians, Susians, Cadusians']),
 ]

@@ -8,7 +8,7 @@
 G = []
 
 G.append(('Poets and storytellers', [
- ('Homer', 'poems about 800–600 BCE', 'Poet of the Iliad and the Odyssey, poems grown from songs composed aloud', 8, 'p2-c08-s2 / p2-c06-s2',
+ ('Homer', '8th or 7th century BCE', 'Poet of the Iliad and the Odyssey, poems grown from songs composed aloud', 8, 'p2-c08-s2 / p2-c06-s2',
    ('prologue-homer-bust', '50% 30%', 'Imagined: every portrait was invented later', 0)),
  ('Hesiod', 'around 700 BCE', 'Theogony; the first Greek poet to tell us about himself', 9, 'p2-c09-s1', None),
  ('Archilochus of Paros', '600s BCE', 'Joked that he threw away his shield to save his life', 18, 'p3-c18-s1 / p3-c15-s1', None),
