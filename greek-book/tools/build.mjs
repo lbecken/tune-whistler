@@ -15,7 +15,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
 import { execSync } from 'node:child_process';
-import { PDFDocument, PDFPage } from 'pdf-lib';
+import { PDFDocument, PDFPage, PDFName, PDFHexString } from 'pdf-lib';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -480,10 +480,112 @@ async function downsampleForPrint(page, htmlPath, profileName) {
   }, svgSwaps);
 }
 
+// ---------------------------------------------------------------- navigation: links and bookmarks
+// Links are collected from the laid-out book and written into the PDFs with pdf-lib, so the same data serves the
+// spreads PDF and the pages PDF. Clickable: any element with data-goto="<page number>", every
+// <span class="xref" data-chapter="N">, and the "In this part" lists on the part openers.
+async function collectLinks(page) {
+  return page.evaluate(() => {
+    const out = [];
+    [...document.querySelectorAll('section.spread')].forEach((sec, i) => {
+      const sr = sec.getBoundingClientRect();
+      const add = (el, target) => {
+        for (const r of el.getClientRects()) {
+          if (r.width < 1 || r.height < 1) continue;
+          out.push({ i, x: (r.left - sr.left) / sr.width, y: (r.top - sr.top) / sr.height, w: r.width / sr.width, h: r.height / sr.height, ...target });
+        }
+      };
+      sec.querySelectorAll('[data-goto]').forEach(el => add(el, { page: Number(el.getAttribute('data-goto')) }));
+      sec.querySelectorAll('.xref[data-chapter]').forEach(el => add(el, { chapter: Number(el.getAttribute('data-chapter')) }));
+      sec.querySelectorAll('h4').forEach(h => {
+        if (!/^in this part$/i.test(h.textContent.trim())) return;
+        h.parentElement.querySelectorAll('span.n').forEach(n => {
+          const c = parseInt(n.textContent, 10); if (!c) return;
+          add(n, { chapter: c });
+          const t = n.nextElementSibling; if (t && t.classList.contains('t')) add(t, { chapter: c });
+        });
+      });
+    });
+    return out;
+  });
+}
+
+// mode 'spreads': one PDF page per spread; mode 'pages': one PDF page per book page.
+function addNavigation(doc, spreads, links, outline, mode) {
+  const ctx = doc.context, pages = doc.getPages();
+  const W = 432 * MM, H = 280 * MM, half = W / 2;
+  const byPageNo = new Map(), ofSpread = [];
+  let k = 0;
+  spreads.forEach((sp, i) => {
+    if (mode === 'spreads') { ofSpread.push([pages[i], pages[i]]); sp.pages.forEach(n => byPageNo.set(n, { pg: pages[i], left: 0 })); return; }
+    const L = pages[k++], R = sp.single ? L : pages[k++];
+    ofSpread.push([L, R]);
+    byPageNo.set(sp.pages[0], { pg: L, left: 0 });
+    if (!sp.single) byPageNo.set(sp.pages[1], { pg: R, left: half });
+  });
+  const chapterPage = new Map();
+  for (const sp of spreads) { const c = Number(sp.chapter); if (sp.chapter !== undefined && sp.chapter !== '' && !Number.isNaN(c) && !chapterPage.has(c)) chapterPage.set(c, sp.pages[0]); }
+  const dest = t => ctx.obj([t.pg.ref, 'XYZ', t.left, H, null]);
+
+  const annots = new Map();
+  let made = 0, dead = 0;
+  for (const l of links) {
+    const t = byPageNo.get(l.page ?? chapterPage.get(l.chapter));
+    if (!t) { dead += 1; continue; }
+    const sw = spreads[l.i].single ? half : W;
+    const x0 = l.x * sw, x1 = (l.x + l.w) * sw, y1 = H - l.y * H, y0 = H - (l.y + l.h) * H;
+    const pg = ofSpread[l.i][(x0 + x1) / 2 < half ? 0 : 1];
+    if (t.pg === pg && mode === 'pages') continue;              // a pointer to the page it stands on
+    const a = ctx.register(ctx.obj({ Type: 'Annot', Subtype: 'Link', Rect: [x0 - 0.8, y0 - 0.8, x1 + 0.8, y1 + 0.8], Border: [0, 0, 0], F: 4, Dest: dest(t) }));
+    if (!annots.has(pg)) annots.set(pg, []);
+    annots.get(pg).push(a); made += 1;
+  }
+  for (const pg of pages) { if (annots.has(pg)) pg.node.set(PDFName.of('Annots'), ctx.obj(annots.get(pg))); else pg.node.delete(PDFName.of('Annots')); }
+
+  // bookmarks: [{ title, page, children: [...] }]
+  if (outline && outline.length) {
+    const rootRef = ctx.nextRef();
+    const build = (items, parentRef) => {
+      const refs = items.map(() => ctx.nextRef());
+      items.forEach((it, j) => {
+        const d = { Title: PDFHexString.fromText(it.title), Parent: parentRef };
+        const t = byPageNo.get(it.page); if (t) d.Dest = dest(t);
+        if (j > 0) d.Prev = refs[j - 1];
+        if (j < items.length - 1) d.Next = refs[j + 1];
+        if (it.children && it.children.length) { const kids = build(it.children, refs[j]); d.First = kids[0]; d.Last = kids[kids.length - 1]; d.Count = -kids.length; }
+        ctx.assign(refs[j], ctx.obj(d));
+      });
+      return refs;
+    };
+    const top = build(outline, rootRef);
+    ctx.assign(rootRef, ctx.obj({ Type: 'Outlines', First: top[0], Last: top[top.length - 1], Count: top.length }));
+    doc.catalog.set(PDFName.of('Outlines'), rootRef);
+  }
+  return { made, dead };
+}
+
+// Bookmarks follow the contents page (tools/contents.mjs builds the same model). Full builds only.
+async function buildOutline(spreads) {
+  const { buildModel } = await import('./contents.mjs');
+  const m = buildModel();
+  if (m.spreads.length !== spreads.length) return null;
+  const self = m.spreads.find(s => /^p0-c00-s2-/.test(s.name));
+  const o = [{ title: 'Cover', page: 1 }];
+  if (self) o.push({ title: 'Contents', page: self.pages[0] });
+  for (const f of m.front) o.push({ title: `${f.label ? f.label + ': ' : ''}${f.title}`, page: f.page });
+  for (const p of m.parts) o.push({ title: `Part ${p.roman}: ${p.title}`, page: p.page, children: [
+    ...p.chapters.map(c => ({ title: `${c.n}. ${c.title}`, page: c.spreads[0].pages[0] })),
+    ...p.extras.map(e => ({ title: e.timeline ? `Timeline: ${e.title}` : e.title, page: e.page })) ] });
+  if (m.back.length) o.push({ title: 'Reference', page: m.back[0].page, children: m.back.map(b => ({ title: b.title, page: b.page })) });
+  return o;
+}
+
 async function printPDFs(browser, htmlPath, spreads, base, profile) {
   const page = await openBook(browser, htmlPath);
   await page.emulateMedia({ media: 'print' });
   await downsampleForPrint(page, htmlPath, profile);
+  const links = await collectLinks(page);
+  const outline = await buildOutline(spreads);
   const raw = await page.pdf({ width: '432mm', height: '280mm', printBackground: true, preferCSSPageSize: true, displayHeaderFooter: false, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
   await page.close();
   const W = 432 * MM, H = 280 * MM, half = W / 2;
@@ -493,6 +595,7 @@ async function printPDFs(browser, htmlPath, spreads, base, profile) {
   if (doc.getPageCount() !== spreads.length) throw new Error(`printed ${doc.getPageCount()} PDF pages for ${spreads.length} spreads — a spread is spilling onto an extra page`);
   doc.setTitle('Wine-Dark Sea: The Epic Story of Ancient Greece'); doc.setCreator('tools/build.mjs'); doc.setProducer('Chromium + pdf-lib');
   doc.getPages().forEach((pg, i) => { if (spreads[i].single) box(pg, 0, half); else box(pg, 0, W); });
+  const nav = addNavigation(doc, spreads, links, outline, 'spreads');
   const spreadsPdf = await doc.save();
   fs.writeFileSync(path.join(DIST, `${base}-spreads-${profile}.pdf`), spreadsPdf);
 
@@ -513,7 +616,9 @@ async function printPDFs(browser, htmlPath, spreads, base, profile) {
       insertAt += 1;
     }
   });
+  addNavigation(pd, spreads, links, outline, 'pages');
   fs.writeFileSync(path.join(DIST, `${base}-pages-${profile}.pdf`), await pd.save());
+  console.log(`build: ${nav.made} link(s)${nav.dead ? `, ${nav.dead} with no target` : ''}${outline ? `, ${outline.length} top-level bookmark(s)` : ', no bookmarks (partial build)'}`);
   return [`dist/${base}-spreads-${profile}.pdf`, `dist/${base}-pages-${profile}.pdf`];
 }
 

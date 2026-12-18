@@ -551,7 +551,7 @@ ${extraHead}
     for (const r of results) {
       const L = sortKey(r.t)[0].toUpperCase();
       if (L !== letter) { letter = L; items.push({ html: `<h2 class="${S}-h">${L}</h2>`, keep: true, head: true }); }
-      const body = r.see ? ` <i>see</i> ${esc(r.see)}` : ' ' + r.runs.map(u => { const x = range(u.from, u.to); return `<span class="${S}-r">${u.b ? `<b>${x}</b>` : x}</span>`; }).join(', ')
+      const body = r.see ? ` <i>see</i> ${esc(r.see)}` : ' ' + r.runs.map(u => { const x = range(u.from, u.to); return `<span class="${S}-r" data-goto="${u.from}">${u.b ? `<b>${x}</b>` : x}</span>`; }).join(', ')
       const thr = r.many ? `${r.runs.length ? ', ' : ''}<span class="${S}-r">and throughout</span>` : '';
       const prev = items[items.length - 1], afterHead = prev && prev.head;
       items.push({ html: `<p class="${S}-e">${label(r.t).replace('class="Q"', `class="${S}-q"`)}<span class="${S}-p">${body}${r.see ? '' : thr}</span></p>`, keep: afterHead });

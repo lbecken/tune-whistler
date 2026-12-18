@@ -86,7 +86,7 @@ const firstSeg = s => { const p = (s || '').split(' · '); return p.length > 1 ?
 const entryTitle = sp => sp.title || lastSeg(sp.runfoot) || sp.h1 || sp.name;
 const chapterGroup = sp => (sp.name.match(/^(p\d+-c\d+)/) || [, sp.name])[1];
 
-function buildModel() {
+export function buildModel() {
   const files = listSpreads();
   const spreads = files.map(readSpread);
   const lastPage = paginate(spreads);
@@ -169,13 +169,13 @@ function render(model) {
 
   const partBlock = (p, col) => {
     const chapters = p.chapters.map(c =>
-      `<li><span class="p0c00s2-n">${c.n}</span><span class="p0c00s2-t">${esc(c.title)}</span><span class="p0c00s2-pg">${c.spreads[0].pages[0]}</span></li>`).join('\n          ');
+      `<li data-goto="${c.spreads[0].pages[0]}"><span class="p0c00s2-n">${c.n}</span><span class="p0c00s2-t">${esc(c.title)}</span><span class="p0c00s2-pg">${c.spreads[0].pages[0]}</span></li>`).join('\n          ');
     const extras = p.extras.map(e =>
-      `<li class="p0c00s2-tl"><span class="p0c00s2-n"></span><span class="p0c00s2-t">${e.timeline ? '<b>Timeline</b> ' : ''}${esc(e.timeline ? e.title.replace(/^.*?(at a Glance)$/i, (m, g) => cap(g)) : e.title)}</span><span class="p0c00s2-pg">${e.page}</span></li>`).join('\n          ');
+      `<li class="p0c00s2-tl" data-goto="${e.page}"><span class="p0c00s2-n"></span><span class="p0c00s2-t">${e.timeline ? '<b>Timeline</b> ' : ''}${esc(e.timeline ? e.title.replace(/^.*?(at a Glance)$/i, (m, g) => cap(g)) : e.title)}</span><span class="p0c00s2-pg">${e.page}</span></li>`).join('\n          ');
     const thumb = p.thumb ? `<img data-img="${esc(p.thumb)}" alt="" style="--pos: ${THUMB_POS[p.n] || '50% 50%'}">` : '';
     return `
     <div class="p0c00s2-part" data-p="${p.n}" style="grid-column: ${col}; --pc: var(--p${p.n})">
-      <div class="p0c00s2-head">
+      <div class="p0c00s2-head" data-goto="${p.page}">
         ${thumb ? `<div class="p0c00s2-thumb">${thumb}</div>` : ''}
         <div class="p0c00s2-band">
           <div class="p0c00s2-pl"><span>Part ${esc(p.roman)}</span><span class="p0c00s2-pg">${p.page}</span></div>
@@ -196,9 +196,9 @@ function render(model) {
   const frontList = front.map(f => {
     const lab = f.label && f.label !== lastLabel ? `<span class="p0c00s2-lab">${esc(f.label)}</span>` : '';
     lastLabel = f.label;
-    return `<li${f.label && !lab ? ' class="p0c00s2-cont"' : ''}>${lab}<span class="p0c00s2-t">${esc(f.title)}</span><span class="p0c00s2-pg">${f.page}</span></li>`;
+    return `<li data-goto="${f.page}"${f.label && !lab ? ' class="p0c00s2-cont"' : ''}>${lab}<span class="p0c00s2-t">${esc(f.title)}</span><span class="p0c00s2-pg">${f.page}</span></li>`;
   }).join('\n        ');
-  const backList = back.map(b => `<li><span class="p0c00s2-t">${esc(b.title)}</span><span class="p0c00s2-pg">${b.page}</span></li>`).join('\n        ');
+  const backList = back.map(b => `<li data-goto="${b.page}"><span class="p0c00s2-t">${esc(b.title)}</span><span class="p0c00s2-pg">${b.page}</span></li>`).join('\n        ');
 
   const nParts = parts.length;
   const intro = `${cap(words[nParts] || String(nParts))} parts and ${chapterCount} chapters, in the order things happened, from the Bronze Age to today. Each part has its own color.`;
@@ -283,7 +283,7 @@ function render(model) {
       <h4>Before Part I</h4>
       <ol class="p0c00s2-list">
         ${frontList}
-        <li><span class="p0c00s2-t">How to Use This Book</span><span class="p0c00s2-pg">${model.self.pages[1]}</span></li>
+        <li data-goto="${model.self.pages[1]}"><span class="p0c00s2-t">How to Use This Book</span><span class="p0c00s2-pg">${model.self.pages[1]}</span></li>
       </ol>
     </div>
   </div>
@@ -303,7 +303,7 @@ function render(model) {
       <div class="p0c00s2-key"><div class="p0c00s2-smp"><span class="p0c00s2-src">Homer, <i>Odyssey</i> 8.521–22<br><span class="p0c00s2-nw">(tr. Butcher and Lang, 1879)</span></span></div>
         <p><b>Source credits.</b> Every quotation names its author, the place in the work, its translator and the year of the translation.</p></div>
       <div class="p0c00s2-key"><div class="p0c00s2-smp"><span class="p0c00s2-x">→ Chapter 8</span></div>
-        <p><b>Arrows</b> send you to the chapter where a person, place or idea is told in full.</p></div>
+        <p><b>Arrows</b> send you to the chapter where a person, place or idea is told in full. On a screen, tap one to jump there.</p></div>
       <div class="p0c00s2-key"><div class="p0c00s2-smp"><span class="p0c00s2-ref"><i>xenia</i> <span class="p0c00s2-pr">kseh-<b>nee</b>-ah</span></span></div>
         <p><b>At the back:</b> Who’s Who, a Glossary that tells you how to say each word, the Greek alphabet and What to Read Next.</p></div>
       <div class="p0c00s2-key"><div class="p0c00s2-smp"><div class="p0c00s2-myth"><b>MYTH</b> the popular story<br><b class="p0c00s2-tr">TRUTH</b> the evidence</div></div>
@@ -327,6 +327,7 @@ ${rightBlocks}
 }
 
 // ------------------------------------------------------------ main
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
 const model = buildModel();
 model.self = model.spreads.find(s => s.rel === SELF);
 const rows = [];
@@ -347,4 +348,5 @@ console.log(`contents: ${model.spreads.length} files, ${model.lastPage} pages, $
 if (!DRY) {
   fs.writeFileSync(OUT, render(model));
   console.log(`contents: wrote ${path.relative(ROOT, OUT)}`);
+}
 }
