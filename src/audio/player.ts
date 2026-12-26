@@ -75,6 +75,8 @@ type Session =
   | { kind: 'score'; from: number; spt: number; total: number; loop: boolean }
   | { kind: 'original'; from: number; total: number };
 
+const sleep = (ms: number) => new Promise<void>((r) => setTimeout(r, ms));
+
 class PianoPlayer {
   private sampler: ToneNS.Sampler | null = null;
   private loading: Promise<void> | null = null;
@@ -138,8 +140,43 @@ class PianoPlayer {
     // the next tap: do not wait for that forever.
     const T = Tone ?? (await loadTone());
     if (T.getContext().state === 'running') return;
-    await Promise.race([T.start(), new Promise((r) => setTimeout(r, 1200))]);
+    await Promise.race([T.start(), sleep(1200)]);
     if (T.getContext().state !== 'running') throw new AudioLockedError();
+  }
+
+  /**
+   * iOS can leave the audio context "running" with its clock stopped (WebKit bugs 263627, 276016): nothing
+   * sounds and nothing moves, without any error. Called right after starting a sound: normally
+   * returns within a few ms. If the clock stands still, switches the context off and on, which
+   * lets the scheduled sound go on; if that does not help either, replaces the context and asks
+   * for another tap (a new context may only start inside one).
+   */
+  private async ensureClock(T: typeof ToneNS): Promise<void> {
+    const ctx = T.getContext();
+    // Stopped for another reason (a call, the lock screen): `unlock` handles that on the next tap.
+    if ((await this.clockMoves(ctx)) || ctx.state !== 'running') return;
+    const raw = ctx.rawContext as AudioContext;
+    const restart = raw.suspend().then(() => raw.resume());
+    await Promise.race([restart.catch(() => {}), sleep(1000)]);
+    if (await this.clockMoves(ctx)) return;
+    if (T.getContext() === ctx) {
+      this.stop();
+      this.sampler = null;
+      this.clickSynth = null;
+      this.loading = null;
+      T.setContext(new T.Context(), true);
+      void this.load().catch(() => {});
+    }
+    throw new AudioLockedError();
+  }
+
+  private async clockMoves(ctx: ToneNS.BaseContext): Promise<boolean> {
+    const from = ctx.immediate();
+    for (const end = performance.now() + 700; performance.now() < end; ) {
+      await sleep(30);
+      if (ctx.immediate() !== from) return true;
+    }
+    return false;
   }
 
   async previewNote(midi: number, seconds = 0.5): Promise<void> {
@@ -147,6 +184,7 @@ class PianoPlayer {
     await this.load();
     const T = Tone!;
     this.sampler!.triggerAttackRelease(T.Frequency(midi, 'midi').toFrequency(), seconds, T.now(), 0.75);
+    await this.ensureClock(T);
   }
 
   async playScore(score: Score, o: ScorePlayOptions): Promise<void> {
@@ -214,6 +252,7 @@ class PianoPlayer {
     this.session = { kind: 'score', from, spt, total, loop: !!o.loop };
     transport.start('+0.05');
     this.emit();
+    await this.ensureClock(Tone);
   }
 
   async playOriginal(samples: Float32Array, sampleRate: number, o: OriginalPlayOptions): Promise<void> {
@@ -248,6 +287,7 @@ class PianoPlayer {
     this.session = { kind: 'original', from, total };
     transport.start('+0.05');
     this.emit();
+    await this.ensureClock(Tone);
   }
 
   /** Current playback position: ticks into the score, or seconds into the recording. */

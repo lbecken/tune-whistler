@@ -148,6 +148,12 @@ separated by less than ~10 ms of silence, which no detector can hear as two note
   AudioContext exists before the user taps.
 - Speeds 0.5×–1.25×, loop, metronome, "play from the selected note", and the original recording
   with the same note highlighting.
+- **Stopped audio clock:** iOS can leave the audio context in state "running" with its clock standing
+  still, for example after the app was in the background (WebKit bugs 263627 and 276016, both open).
+  Play then did nothing, without a message. After starting a sound the player now checks that the clock
+  moves; if not, it suspends and resumes the context, and if that fails it makes a new one and asks
+  for another tap. Tested by freezing the clock in Chromium (`npm run smoke`), not yet on an iPhone.
+  The play button shows a spinner while the piano or the recording is loading.
 
 ## D9. Offline support with our own service worker
 

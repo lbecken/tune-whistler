@@ -55,6 +55,8 @@ export function TuneEditor({ id }: { id: string }) {
   const [reviewing, setReviewing] = useState(false);
   const [playingId, setPlayingId] = useState<number | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
+  /** Play was tapped and the sound is not there yet (loading the piano or the recording). */
+  const [starting, setStarting] = useState(false);
   const [source, setSource] = useState<'piano' | 'original'>('piano');
   const [loop, setLoop] = useState(false);
   const [sheet, setSheet] = useState<'tune' | 'export' | 'more' | null>(null);
@@ -131,6 +133,7 @@ export function TuneEditor({ id }: { id: string }) {
         stop();
         return;
       }
+      setStarting(true);
       try {
         if (source === 'original' || opts.fromSec !== undefined) {
           const unlock = player.unlock(); // inside the tap, before any await
@@ -161,6 +164,8 @@ export function TuneEditor({ id }: { id: string }) {
         }
       } catch (e) {
         toast(e instanceof AudioLockedError ? 'Tap play again to start the sound.' : 'Playback failed. Tap play again.');
+      } finally {
+        setStarting(false);
       }
     },
     [tune, source, selNote, settings.playbackSpeed, settings.playMetronome, loop, loadAudio, stop],
@@ -513,8 +518,20 @@ export function TuneEditor({ id }: { id: string }) {
                 <AudioLines size={17} />
               </button>
             </div>
-            <button className="play-btn" onClick={() => void play()} aria-label={isPlaying ? 'Stop' : 'Play'} disabled={score.notes.length === 0 && source === 'piano'}>
-              {isPlaying ? <Pause size={26} fill="currentColor" /> : <Play size={26} fill="currentColor" style={{ marginLeft: 3 }} />}
+            <button
+              className="play-btn"
+              onClick={() => void play()}
+              aria-label={isPlaying ? 'Stop' : 'Play'}
+              aria-busy={starting && !isPlaying}
+              disabled={score.notes.length === 0 && source === 'piano'}
+            >
+              {isPlaying ? (
+                <Pause size={26} fill="currentColor" />
+              ) : starting ? (
+                <span className="spinner" />
+              ) : (
+                <Play size={26} fill="currentColor" style={{ marginLeft: 3 }} />
+              )}
             </button>
             <button
               className="speed-btn"

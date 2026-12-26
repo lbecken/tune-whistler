@@ -202,6 +202,59 @@ try {
   check(true, 'the tune is saved and listed after a reload');
   if (shots) await shot('10-library');
 
+  // Rename, back to the list, open again, play; with the audio clock stopped although the context
+  // says "running", as iOS does at times (it moves again once the context was off and on).
+  const freezeClock = (forGood) =>
+    page.evaluate((forGood) => {
+      const clock = (window.__clock ??= Object.getOwnPropertyDescriptor(BaseAudioContext.prototype, 'currentTime').get);
+      const suspend = (window.__suspend ??= AudioContext.prototype.suspend);
+      const frozen = new Map();
+      const thawed = new WeakSet();
+      const until = performance.now() + 100; // contexts made later than this work
+      Object.defineProperty(BaseAudioContext.prototype, 'currentTime', {
+        configurable: true,
+        get() {
+          const t = clock.call(this);
+          if (!frozen.has(this) && !thawed.has(this)) {
+            if (performance.now() < until) frozen.set(this, t);
+            else thawed.add(this);
+          }
+          return frozen.get(this) ?? t;
+        },
+      });
+      AudioContext.prototype.suspend = function () {
+        if (!forGood) {
+          frozen.delete(this);
+          thawed.add(this);
+        }
+        return suspend.call(this);
+      };
+    }, forGood);
+  await page.click('.tune-item');
+  await page.waitForSelector('.score-host svg');
+  await page.fill('.title-input', 'My song');
+  await page.click('button[aria-label="Back to library"]');
+  await page.click('.tune-item:has-text("My song")');
+  await page.waitForSelector('.score-host svg');
+  await page.click('button[aria-label="Play"]');
+  await page.waitForSelector('.score-host .tw-playing', { timeout: 15000 });
+  await page.click('button[aria-label="Stop"]');
+  check(true, 'a renamed tune plays after opening it again');
+  await freezeClock(false);
+  await page.click('button[aria-label="Play"]');
+  await page.waitForSelector('.score-host .tw-playing', { timeout: 5000 });
+  await page.click('button[aria-label="Stop"]');
+  check(true, 'a stopped audio clock is started again');
+  await freezeClock(true);
+  await page.click('button[aria-label="Play"]');
+  await page.waitForSelector('.toast:has-text("Tap play again")', { timeout: 5000 });
+  await page.click('button[aria-label="Play"]');
+  await page.waitForSelector('.score-host .tw-playing', { timeout: 15000 });
+  await page.click('button[aria-label="Stop"]');
+  check(true, 'if that does not help, the next tap plays with a new audio context');
+  await page.click('button[aria-label="Back to library"]');
+  await page.waitForSelector('.tune-item');
+
   await page.click('button[aria-label="Settings"]');
   await page.waitForSelector('text=Sheet music');
   if (shots) await shot('11-settings');
