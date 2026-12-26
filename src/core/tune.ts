@@ -14,13 +14,14 @@ import {
   type UserDetectionOptions,
   detectWithEngine,
   detectionMatches,
+  sharesFrames,
   tuneEngine,
   userDetectionOptions,
 } from './engine';
 
 /**
  * A pitch track as stored in IndexedDB (structured clone): the arrays trimmed to their length.
- * `onset` (engine v3) is the onset strength the note stage needs to re-detect with another
+ * `onset` (engines v3 and v4) is the onset strength the note stage needs to re-detect with another
  * sensitivity; tracks stored before it existed lack it.
  */
 export type StoredFrames = Omit<FrameTrack, 'length'>;
@@ -221,14 +222,25 @@ export function retranscribe(tune: TuneRecord, rhythm: Partial<RhythmSettings>, 
 
 /**
  * Re-runs note detection on the stored pitch track (e.g. with a different sensitivity), with the
- * note stage of the engine that made the stored frames (for v3 that is segmentNotes, which uses
+ * note stage of the engine that made the stored frames (for v3 and v4 that is segmentNotes, which uses
  * the stored onset curve, or its level-rise fallback for a track stored without one). Only the
  * user-level options are taken from `user` (the rest from the tune's current options).
  * `detected`: the same detection already computed elsewhere (the analysis worker).
+ * `engine`: another engine's note stage, if it works on the same kind of pitch track (v3 → v4:
+ * an older tune gets the join step without analysing its recording again).
  */
-export function redetect(tune: TuneRecord, frames: FrameTrack, user: Partial<NoteDetectionOptions> = {}, detected?: EngineDetection): TuneRecord {
-  const detection = detectionFor(tuneEngine(tune), frames, tuneUserOptions(tune, user), detected);
-  return retranscribe({ ...tune, detection }, {});
+export function redetect(
+  tune: TuneRecord,
+  frames: FrameTrack,
+  user: Partial<NoteDetectionOptions> = {},
+  detected?: EngineDetection,
+  engine: Engine = tuneEngine(tune),
+): TuneRecord {
+  const from = tuneEngine(tune);
+  if (!sharesFrames(from, engine)) throw new Error(`a ${from} pitch track cannot be used by engine ${engine}`);
+  const detection = detectionFor(engine, frames, tuneUserOptions(tune, user), detected);
+  const analysis = engine === from ? {} : { analysis: { ...tune.analysis, engine } };
+  return retranscribe({ ...tune, ...analysis, detection }, {});
 }
 
 /**

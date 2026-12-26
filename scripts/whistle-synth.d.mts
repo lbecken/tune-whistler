@@ -93,3 +93,7 @@ export function timeMelody(
 ): SynthNote[];
 export function encodeWav(samples: Float32Array, sampleRate: number): Uint8Array;
 export const MELODIES: Record<'odeToJoy' | 'twinkle' | 'jacques' | 'birthday', Array<[number, number]>>;
+/** A rest in seconds, or a note as [seconds, MIDI pitch] points from 0 s. */
+export type CurvePart = number | Array<[number, number]>;
+export function synthCurves(parts: readonly CurvePart[], sampleRate?: number): Float32Array;
+export const SLIDING_TAKE: readonly CurvePart[];

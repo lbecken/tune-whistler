@@ -31,6 +31,8 @@ export interface ScoreNote {
   dur: number;
   /** Where this note came from in the recording (seconds), if it was detected. */
   src?: { start: number; end: number; cents: number; clarity: number };
+  /** The user looked at this note and kept or fixed it: no more hints about it (src/core/checks.ts). */
+  checked?: true;
 }
 
 export interface Score {
@@ -95,6 +97,29 @@ export function emptyScore(): Score {
   return { qpm: 100, meter: { num: 4, den: 4 }, key: { fifths: 0, mode: 'major' }, pickup: 0, notes: [], nextId: 1 };
 }
 
+/**
+ * Where the notes sound in the recording (those that come from it). Halves made by splitting a
+ * note before splits divided `src` both carry the whole note's: they share it by written length.
+ */
+export function soundingNotes(score: Score): Array<{ id: number; midi: number; start: number; end: number }> {
+  const out: Array<{ id: number; midi: number; start: number; end: number }> = [];
+  const notes = score.notes.filter((n) => n.src);
+  for (let i = 0; i < notes.length; ) {
+    const { start, end } = notes[i].src!;
+    let j = i + 1;
+    while (j < notes.length && notes[j].src!.start === start) j++;
+    const total = notes.slice(i, j).reduce((t, n) => t + n.dur, 0);
+    let at = start;
+    for (const n of notes.slice(i, j)) {
+      const to = j - i === 1 ? end : at + ((end - start) * n.dur) / total;
+      out.push({ id: n.id, midi: n.midi, start: at, end: to });
+      at = to;
+    }
+    i = j;
+  }
+  return out;
+}
+
 // ---------------------------------------------------------------------------------------------
 // Edits. All return a new score and never mutate the input.
 
@@ -109,7 +134,15 @@ function clampMidi(m: number): number {
 export function transposeNote(score: Score, id: number, semitones: number): Score {
   return withNotes(
     score,
-    score.notes.map((n) => (n.id === id ? { ...n, midi: clampMidi(n.midi + semitones) } : n)),
+    score.notes.map((n) => (n.id === id ? { ...n, midi: clampMidi(n.midi + semitones), checked: true } : n)),
+  );
+}
+
+/** The user says this note is right as it is. */
+export function markChecked(score: Score, id: number): Score {
+  return withNotes(
+    score,
+    score.notes.map((n) => (n.id === id ? { ...n, checked: true } : n)),
   );
 }
 
@@ -186,28 +219,59 @@ export function deleteNoteRipple(score: Score, id: number): Score {
   );
 }
 
-/** Joins a note into the previous one (fixes a note split in two by a wobble). */
+/** How long a note sounded: in the recording if known for both, else as written. */
+function longerOf(a: ScoreNote, b: ScoreNote): ScoreNote {
+  const len = (n: ScoreNote) => (a.src && b.src ? n.src!.end - n.src!.start : n.dur);
+  return len(b) > len(a) ? b : a;
+}
+
+/**
+ * Joins a note into the previous one (fixes a note split in two by a slide or a wobble). The
+ * longer of the two gives the pitch: the shorter piece is usually the slide (DECISIONS.md D22).
+ */
 export function mergeWithPrevious(score: Score, id: number): Score {
   const idx = score.notes.findIndex((n) => n.id === id);
   if (idx <= 0) return score;
   const prev = score.notes[idx - 1];
   const note = score.notes[idx];
-  const merged: ScoreNote = { ...prev, dur: note.start + note.dur - prev.start };
+  const main = longerOf(prev, note);
+  const merged: ScoreNote = { ...prev, midi: main.midi, dur: note.start + note.dur - prev.start, checked: true };
+  if (prev.src && note.src) merged.src = { ...main.src!, start: prev.src.start, end: note.src.end };
   return withNotes(
     score,
     score.notes.filter((_, i) => i !== idx).map((n) => (n.id === prev.id ? merged : n)),
   );
 }
 
-/** Splits a note into two halves (fixes a repeated note heard as one). */
-export function splitNote(score: Score, id: number, grid = SIXTEENTH): Score {
+/** Where and into what to split a note: `at` in the recording (s), pitches relative to the note. */
+export interface SplitPoint {
+  at: number;
+  before: number;
+  after: number;
+}
+
+/**
+ * Splits a note in two (fixes a repeated note heard as one): at `point` if given, on the nearest
+ * grid line inside the note, else in the middle.
+ */
+export function splitNote(score: Score, id: number, grid = SIXTEENTH, point?: SplitPoint): Score {
   const idx = score.notes.findIndex((n) => n.id === id);
   if (idx < 0) return score;
   const note = score.notes[idx];
   if (note.dur < 2 * grid) return score;
-  const first = Math.max(grid, Math.round(note.dur / 2 / grid) * grid);
-  const a: ScoreNote = { ...note, dur: first };
-  const b: ScoreNote = { ...note, id: score.nextId, start: note.start + first, dur: note.dur - first };
+  const src = note.src;
+  const share = point && src && src.end > src.start ? (point.at - src.start) / (src.end - src.start) : 0.5;
+  const last = Math.ceil(note.dur / grid - 1) * grid; // the second note keeps at least part of a grid step
+  const first = Math.max(grid, Math.min(last, Math.round((note.dur * share) / grid) * grid));
+  const at = point && src ? Math.max(src.start, Math.min(src.end, point.at)) : src && src.start + ((src.end - src.start) * first) / note.dur;
+  const half = (from: ScoreNote, delta: number, start?: number, end?: number): ScoreNote => ({
+    ...from,
+    midi: clampMidi(from.midi + delta),
+    checked: true,
+    ...(src ? { src: { ...src, start: start ?? src.start, end: end ?? src.end } } : {}),
+  });
+  const a = half({ ...note, dur: first }, point?.before ?? 0, src?.start, at);
+  const b = half({ ...note, id: score.nextId, start: note.start + first, dur: note.dur - first }, point?.after ?? 0, at, src?.end);
   const notes = score.notes.slice();
   notes.splice(idx, 1, a, b);
   return { ...withNotes(score, notes), nextId: score.nextId + 1 };

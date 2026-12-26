@@ -126,7 +126,9 @@ real clips decide whether a change is accepted.
   barlines) or when the tune was read at half/double speed.
 - **rhythm exact** – clips with no interval or length error and no missing/extra/merged/split note.
 
-Pipeline `v3` is the app's default engine: the `v2` analysis plus onset strength, the notes found
+Pipeline `v4` is the app's default engine: `v3` plus the join step (D22), whose training used the
+hard groups' default seeds. Real whistles against hand-measured notes: `WHISTLE_DATA=… npm run
+bench:whistles` (see bench/whistles.bench.ts). Pipeline `v3`: the `v2` analysis plus onset strength, the notes found
 by one global search (`segmentNotes`, DECISIONS.md D18) instead of `detectNotes`, and the metrical
 rhythm stage (D19). `v3n` is the same notes with the greedy rhythm stage (D5).
 

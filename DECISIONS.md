@@ -357,7 +357,7 @@ working (shown as "New (earlier version)", re-detected with v2's options).
   whistles; whether reverberant real rooms split whistles like the synthesiser's; the routing and
   voicing thresholds against real noise.
 
-## D18. Note segmentation as one global search (engine `v3`, "New", the default; bench pipeline `v3n`)
+## D18. Note segmentation as one global search (engine `v3`, the default until D22; bench pipeline `v3n`)
 
 `detectNotes` makes its decisions locally and in order: split at level dips, cut at pitch jumps,
 then glue, trim and filter. A wrong early decision cannot be undone by a later one. On the
@@ -768,8 +768,51 @@ never digital silence.
   `tests/dropout.test.ts` documents that it gives two notes), near-zero but noisy blocks,
   repeated (duplicated) blocks, clicks. Gaps > 40 ms are heard as breaks.
 
+## D22. Joining split notes (engine `v4`, "New", the default) and the correction screen
+
+The owner's main complaint: one whistled note comes out as two. Measured on real whistles (Belyk et
+al. 2018, Zenodo 5001716, CC0: people of all skill levels repeating five-note melodies, pitches
+measured by hand), v3 made 45 extra notes per 100. Three in four were a step to a neighbouring
+semitone: v3 puts sound on a semitone grid and lets a note at another pitch start without an attack,
+so slides and drift become chains of notes. Research and alternatives:
+`reports/Stopping split whistle notes.md`.
+
+- **Join step** (`src/dsp/join.ts`), after `segmentNotes`: for every boundary with a gap ≤ 0.15 s, the
+  probability that a new note starts there, from 14 inputs (pitch step and its speed, how long each
+  side holds still, level dip, onset strength, lengths, gap, pitch ranges). The least likely one below
+  `joinBelow` (0.5) is removed, its neighbours are judged again, and so on. A joined note takes the
+  pitch it holds longest and remembers its most likely `cut`.
+- **Model** (`src/dsp/joinModel.ts`, 11 kB, generated): 80 decision trees of depth 3. Trained on 16
+  whistlers (odd ids), hard synthetic whistles and hums and clean synthetic takes. The first version,
+  a logistic regression on the same inputs, did as well on real whistles but lost twice as many real
+  notes in smooth, fast playing. Adding the take's typical note length did not help the trees.
+- **Results**, per 100 notes, on data not used for training or choosing (v3 → v4). 13 other whistlers,
+  547 takes: extra 45.3 → 5.5, missing 0.2 → 0.3, wrong pitch 0.6 → 1.2, fixes 46.1 → 7.0 (worst
+  whistler 83 → 15), right number of notes in 9% → 76% of takes. Sung takes of the same study (262,
+  no singing in the training): fixes 32.7 → 8.0, so voice takes are joined too.
+- **Cost:** real notes lost on new hard synthetic takes 4.5 → 8.3 (whistle) and 3.9 → 8.0 (hum), mostly
+  short repeated notes and semitone slurs under 0.2 s. The benchmark's hard groups: note errors 4.9 →
+  6.4% and 4.8 → 7.9% (their seeds are in the training set, so new takes are the fairer number). The
+  real takes are slow five-note melodies: fast real whistling is not covered yet.
+- **Engines:** v4's pitch track is v3's, so a v3 tune is updated from its stored track (`redetect` with
+  an engine, `sharesFrames`): the editor offers it, unless the tune was edited. v3 stays selectable as
+  "Previous". Settings saved when v3 was the default move to v4 once (`engineGeneration`).
+- **Notes to check** (`src/core/checks.ts`). Each has a likely fix, taken with one tap. Share of notes
+  marked and how often that is right, on the training whistlers: probably the same note as the one
+  before, 4.1%, 90%; may not be a note, 0.9%, two in three; between two semitones (≥ 40 cents), 6.1%,
+  not measurable there; joined but maybe two notes, 2.8%, nearly always a false alarm on these slow
+  melodies but 79% right on hard synthetic takes, cut in the right place. A fixed or kept note is
+  `checked` and not marked again.
+- **Join** now takes the longer note's pitch: right in 121 of 138 real doubles, the first note's (the
+  old rule) in 80. **Split** cuts a joined note where it was joined, with both pitches.
+- **Fewer / more notes** slider: seven join strengths from 0.9 to 0 (v3's notes), one undo step.
+- **Pitch view** shows and edits the score's notes (before: the detected ones) at written pitch. Each
+  note is a transparent button over the canvas; only the selected one takes vertical drags
+  (`touch-action: pan-x`), so scrolling the page or the roll never changes a note by accident.
+
 ## Not yet / ideas
 
 - Real-device tuning of thresholds with recordings of the owner's whistling (collected with D15).
+- Fit the join step to the owner's own whistling (their corrections, kept on the device).
 - Triplets in simple meters and swing; tempo changes within a tune.
 - Choice of playback instrument; chord suggestions; MIDI import.

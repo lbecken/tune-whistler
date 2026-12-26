@@ -1,6 +1,6 @@
 // IndexedDB storage. Three stores, so the library list loads only small records:
 //   tunes  – TuneRecord (title, detected notes, score, settings)
-//   frames – the pitch track (for the pitch view and re-detection; with engine v3 also its onset
+//   frames – the pitch track (for the pitch view and re-detection; with engines v3 and v4 also its onset
 //            curve, which re-detection needs; tracks stored before it lack it)
 //   audio  – the original recording as a 16-bit WAV Blob
 // See DECISIONS.md D10.

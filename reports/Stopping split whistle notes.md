@@ -93,3 +93,9 @@ The rest of your wish list is already in place: static site on GitHub Pages, rec
 - The training labels were made automatically from the hand-measured pitches. The final scores were not.
 - Rhythm was not tested.
 - `ml_and_real_data.md` advises a classifier for same-pitch splits only. The measurements above came later and show that neighbouring-pitch splits matter far more.
+
+## Update: what was built
+
+Steps 1 and 2 are in the app. The shipped join step uses small decision trees instead of the logistic regression tested
+above: the same quality on real whistles (7.0 instead of 7.6 fixes per 100 notes on the held-out whistlers) while losing
+about half as many real notes in smooth, fast playing. Numbers and reasons: DECISIONS.md, D22.

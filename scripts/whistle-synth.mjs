@@ -881,3 +881,45 @@ export const MELODIES = {
     [81, 0.75], [81, 0.25], [83, 1], [81, 1], [88, 1], [86, 2],
   ],
 };
+
+/**
+ * A take from pitch curves, for notes synthWhistle cannot make: ones that slide or drift inside.
+ * Each part is a rest (seconds) or one sounding note: [seconds, MIDI pitch] points, joined by
+ * straight lines, the first at 0 s. Detached notes, a quiet noise floor, no other realism.
+ */
+export function synthCurves(parts, sampleRate = 48000) {
+  const r = rng(7);
+  const out = [];
+  let phase = 0;
+  for (const part of parts) {
+    const rest = typeof part === 'number';
+    const n = Math.round((rest ? part : part[part.length - 1][0]) * sampleRate);
+    for (let i = 0, k = 0; i < n; i++) {
+      let x = 0.0004 * (r() - 0.5);
+      if (!rest) {
+        const t = i / sampleRate;
+        while (k < part.length - 2 && t >= part[k + 1][0]) k++;
+        const [[t0, m0], [t1, m1]] = [part[k], part[k + 1]];
+        phase += (2 * Math.PI * 440 * 2 ** ((m0 + ((m1 - m0) * (t - t0)) / (t1 - t0) - 69) / 12)) / sampleRate;
+        const edge = Math.min(1, i / (0.02 * sampleRate), (n - i) / (0.03 * sampleRate));
+        x += 0.3 * edge * Math.sin(phase);
+      }
+      out.push(x);
+    }
+  }
+  return Float32Array.from(out);
+}
+
+/**
+ * Six whistled notes: C6, a D6 that starts a semitone low and slides up, E6, an F6 that sags to
+ * its end, a D6 half-way to D♯6, C6. The note search alone hears eight.
+ */
+export const SLIDING_TAKE = [
+  0.4,
+  [[0, 84], [0.5, 84]], 0.2,
+  [[0, 85], [0.3, 86], [0.75, 86]], 0.2,
+  [[0, 88], [0.5, 88]], 0.2,
+  [[0, 89], [0.45, 89], [0.75, 87.9]], 0.2,
+  [[0, 86.45], [0.5, 86.45]], 0.2,
+  [[0, 84], [0.7, 84]], 0.4,
+];

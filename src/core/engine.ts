@@ -1,4 +1,4 @@
-// Recognition engines (DECISIONS.md D17, D18): what turns a recording into a pitch track, and how
+// Recognition engines (DECISIONS.md D17, D18, D22): what turns a recording into a pitch track, and how
 // that track is turned into notes. The one place that defines an engine; the app (recording,
 // import, re-analysis, re-detection, the analysis worker) and the benchmark pipelines all use it.
 // Pure and Node-compatible.
@@ -7,37 +7,40 @@
 //             a pitch-adaptive level) → detectNotes with dips measured unsmoothed against the
 //             median level. Never offered for new tunes; tunes made with it keep working.
 //   v3      – v2's analysis plus the onset strength from the audio → segmentNotes (the global
-//             note search), then the metrical rhythm stage (D19). The default.
+//             note search), then the metrical rhythm stage (D19).
+//   v4      – v3 plus the join step (D22): boundaries that are probably not a new note are removed,
+//             so one whistled note stays one note. Same pitch track as v3. The default.
 import { type RoutingEvidence, type TakeSource, analyzeTake, analyzeTakeAsync } from '../dsp/analyze';
 import { DEFAULT_DETECTION, type DetectedNote, type NoteDetectionOptions, type NoteDetectionResult, detectNotes } from '../dsp/notes';
 import { type FrameTrack, analyzeBuffer, analyzeBufferChunks } from '../dsp/pitch';
+import { DEFAULT_JOIN_BELOW, joinSplitNotes } from '../dsp/join';
 import { segmentNotes } from '../dsp/segment';
 import type { TranscribeOptions } from '../music/quantize';
 
-export type Engine = 'classic' | 'v2' | 'v3';
+export type Engine = 'classic' | 'v2' | 'v3' | 'v4';
 
 /** The engines offered for new recordings, imports and re-analysis (Settings, the tune sheet). */
-export const ENGINES: readonly Engine[] = ['v3', 'classic'];
+export const ENGINES: readonly Engine[] = ['v4', 'v3', 'classic'];
 
 /** The engine of new tunes unless the user picked another. */
-export const DEFAULT_ENGINE: Engine = 'v3';
+export const DEFAULT_ENGINE: Engine = 'v4';
 
 /** Names for people who are not signal-processing experts. */
-export const ENGINE_LABEL: Record<Engine, string> = { v3: 'New', v2: 'New (earlier version)', classic: 'Classic' };
+export const ENGINE_LABEL: Record<Engine, string> = { v4: 'New', v3: 'Previous', v2: 'Earlier version', classic: 'Classic' };
 
 /** How a tune's stored pitch track was made. Tunes from before engines existed lack it: classic. */
 export interface TuneAnalysis {
   engine: Engine;
-  /** v2, v3: where the take was routed. */
+  /** v2 and later: where the take was routed. */
   source?: TakeSource;
-  /** v2, v3: the routing decision's evidence. */
+  /** v2 and later: the routing decision's evidence. */
   routing?: RoutingEvidence;
   /** Set when the chosen engine failed and the take was kept with the classic one instead. */
   fallback?: string;
 }
 
-/** The detection options the user controls (Settings and the tune's sensitivity slider). */
-export type UserDetectionOptions = Pick<NoteDetectionOptions, 'a4' | 'sensitivity' | 'minNoteSec' | 'followDrift'>;
+/** The detection options the user controls (Settings and the tune's sensitivity and note-count sliders). */
+export type UserDetectionOptions = Pick<NoteDetectionOptions, 'a4' | 'sensitivity' | 'minNoteSec' | 'followDrift' | 'joinBelow'>;
 
 /** Only the user-level fields of `o` (anything engine-specific is dropped), defaults for the rest. */
 export function userDetectionOptions(o: Partial<NoteDetectionOptions>): UserDetectionOptions {
@@ -46,7 +49,13 @@ export function userDetectionOptions(o: Partial<NoteDetectionOptions>): UserDete
     sensitivity: o.sensitivity ?? DEFAULT_DETECTION.sensitivity,
     minNoteSec: o.minNoteSec ?? DEFAULT_DETECTION.minNoteSec,
     followDrift: o.followDrift ?? DEFAULT_DETECTION.followDrift,
+    ...(o.joinBelow !== undefined ? { joinBelow: o.joinBelow } : {}),
   };
+}
+
+/** The user-level options without the ones only the join step has. */
+function withoutJoin({ joinBelow: _, ...rest }: UserDetectionOptions): UserDetectionOptions {
+  return rest;
 }
 
 /** What the analysis of a take gives an engine's note stage. */
@@ -60,7 +69,7 @@ interface TakeResult {
  * An engine: its three stages. `analyze` turns audio into a frame track (sync for the benchmark,
  * the tests and the analysis worker; async, yielding to the event loop, for the main thread), `detect` turns a frame track
  * into notes (also used on stored tracks when the user re-detects), and `transcribe` holds the
- * engine's own options for the rhythm stage (v3: the metrical model, D19; classic and v2: the
+ * engine's own options for the rhythm stage (v3 and v4: the metrical model, D19; classic and v2: the
  * greedy tempo search, D5). Every path that makes or remakes a score spreads them.
  */
 export interface EngineDescriptor {
@@ -84,14 +93,14 @@ export const ENGINE_DEFS: Record<Engine, EngineDescriptor> = {
       return { frames: run.track };
     },
     analyzeAsync: async (samples, sampleRate, onProgress) => ({ frames: await analyzeBuffer(samples, sampleRate, onProgress) }),
-    detectionOptions: (user) => ({ ...user }),
+    detectionOptions: withoutJoin,
     detect: detectNotes,
     transcribe: {},
   },
   v2: {
     analyze: (samples, sampleRate, onProgress) => analyzeTake(samples, sampleRate, {}, onProgress),
     analyzeAsync: (samples, sampleRate, onProgress) => analyzeTakeAsync(samples, sampleRate, {}, onProgress),
-    detectionOptions: (user) => ({ ...user, ...V2_DIPS }),
+    detectionOptions: (user) => ({ ...withoutJoin(user), ...V2_DIPS }),
     detect: detectNotes,
     transcribe: {},
   },
@@ -99,12 +108,29 @@ export const ENGINE_DEFS: Record<Engine, EngineDescriptor> = {
     analyze: (samples, sampleRate, onProgress) => analyzeTake(samples, sampleRate, { onsets: true }, onProgress),
     analyzeAsync: (samples, sampleRate, onProgress) => analyzeTakeAsync(samples, sampleRate, { onsets: true }, onProgress),
     // segmentNotes takes only the user-level options; the onset curve comes with the frames.
-    detectionOptions: (user) => ({ ...user }),
+    detectionOptions: withoutJoin,
     detect: (frames, options) => segmentNotes(frames, options),
     // The metrical rhythm stage (D19); metronome-mode takes still use the click grid.
     transcribe: { rhythmModel: 'metrical' },
   },
+  v4: {
+    // The analysis is v3's: a stored v3 track can go straight to this note stage (sharesFrames).
+    analyze: (samples, sampleRate, onProgress) => analyzeTake(samples, sampleRate, { onsets: true }, onProgress),
+    analyzeAsync: (samples, sampleRate, onProgress) => analyzeTakeAsync(samples, sampleRate, { onsets: true }, onProgress),
+    detectionOptions: (user) => ({ ...user, joinBelow: user.joinBelow ?? DEFAULT_JOIN_BELOW }),
+    detect: (frames, options) => {
+      const found = segmentNotes(frames, options);
+      return { ...found, notes: joinSplitNotes(frames, found.notes, options) };
+    },
+    transcribe: { rhythmModel: 'metrical' },
+  },
 };
+
+/** Whether `b`'s note stage can run on a pitch track made by `a` (no new analysis needed). */
+export function sharesFrames(a: Engine, b: Engine): boolean {
+  const kind = (e: Engine) => (e === 'v4' ? 'v3' : e);
+  return kind(a) === kind(b);
+}
 
 /** Complete note-stage options for frames made by `engine`, from (at least) the user-level ones. */
 export function engineDetectionOptions(engine: Engine, user: Partial<NoteDetectionOptions>): NoteDetectionOptions {
@@ -179,7 +205,7 @@ export async function analyzeWithEngineAsync(
   return engineResult(engine, await ENGINE_DEFS[engine].analyzeAsync(samples, sampleRate, onProgress));
 }
 
-/** "New · detected as whistle", "New (earlier version) · …", "Classic (the new engine failed …)". */
+/** "New · detected as whistle", "Previous · …", "Classic (the new engine failed …)". */
 export function describeAnalysis(analysis: TuneAnalysis | undefined): string {
   const a = analysis ?? { engine: 'classic' as const };
   let s = ENGINE_LABEL[a.engine] ?? a.engine;

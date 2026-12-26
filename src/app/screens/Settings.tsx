@@ -120,7 +120,7 @@ export function SettingsScreen() {
             <div className="field">
               <span className="lbl">
                 <span>Recognition engine</span>
-                <span className="hint">New handles repeated notes and noise better</span>
+                <span className="hint">New keeps one whistled note as one note</span>
               </span>
               <div className="segmented" role="radiogroup" aria-label="Recognition engine">
                 {ENGINES.map((e) => (

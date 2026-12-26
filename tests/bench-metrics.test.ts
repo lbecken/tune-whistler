@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { alignTake } from '../bench/whistles';
 import { aggregate, align, barPosition, bestShift, editDistance, noteErrors, noteMetrics, rhythmMetrics, scoreClip } from '../bench/metrics';
 import type { Key } from '../src/music/theory';
 import type { Meter, Score } from '../src/music/score';
@@ -312,5 +313,15 @@ describe('aggregation', () => {
     const t = legato([[60, 12], [62, 12]]);
     const n = noteMetrics([60, 62], [60, 62]);
     expect(rhythmMetrics(t, t, n).rhythmExact).toBe(true);
+  });
+});
+
+describe('real-whistle scoring', () => {
+  const n = (pitch: number, sec = 0.4) => ({ start: 0, end: sec, pitch });
+  it('counts extra, missing and wrong notes against pitches in order', () => {
+    expect(alignTake([84, 86, 88], [n(84.2), n(86), n(88)])).toEqual({ takes: 1, notes: 3, extra: 0, missing: 0, wrongPitch: 0, rightCount: 1 });
+    expect(alignTake([84, 86, 88], [n(84), n(85.1, 0.1), n(86), n(88)])).toMatchObject({ extra: 1, missing: 0, wrongPitch: 0, rightCount: 0 });
+    expect(alignTake([84, 86, 88], [n(84), n(88)])).toMatchObject({ extra: 0, missing: 1, wrongPitch: 0 });
+    expect(alignTake([84, 86, 88], [n(84), n(87), n(88)])).toMatchObject({ extra: 0, missing: 0, wrongPitch: 1, rightCount: 1 });
   });
 });

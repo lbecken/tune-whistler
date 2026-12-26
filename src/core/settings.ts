@@ -28,7 +28,12 @@ export interface Settings {
   playMetronome: boolean;
   /** Seen the first-run tips. */
   onboarded: boolean;
+  /** Which default engine these settings were saved under (see mergeSettings). */
+  engineGeneration: number;
 }
+
+/** Goes up when a new engine becomes the default. 4: v4 (D22). */
+const ENGINE_GENERATION = 4;
 
 export const DEFAULT_SETTINGS: Settings = {
   a4: 440,
@@ -46,6 +51,7 @@ export const DEFAULT_SETTINGS: Settings = {
   playbackSpeed: 1,
   playMetronome: false,
   onboarded: false,
+  engineGeneration: ENGINE_GENERATION,
 };
 
 const KEY = 'tune-whistler.settings.v1';
@@ -53,11 +59,16 @@ const listeners = new Set<() => void>();
 
 /**
  * Stored settings over the defaults: keys added since they were saved get their default. An
- * engine that is no longer offered becomes the default: 'v2' (never released) is now 'v3'.
+ * engine that is no longer offered becomes the default ('v2', never released). So does 'v3' in
+ * settings from before v4: it was the default then, saved along with everything else. Picked
+ * again afterwards, it stays. 'classic' was always the user's choice.
  */
 export function mergeSettings(raw: string | null): Settings {
-  const s: Settings = raw ? { ...DEFAULT_SETTINGS, ...(JSON.parse(raw) as Partial<Settings>) } : { ...DEFAULT_SETTINGS };
-  if (!ENGINES.includes(s.engine)) s.engine = DEFAULT_ENGINE;
+  const stored = raw ? (JSON.parse(raw) as Partial<Settings>) : {};
+  const s: Settings = { ...DEFAULT_SETTINGS, ...stored };
+  const before = (stored.engineGeneration ?? 0) < ENGINE_GENERATION;
+  if (!ENGINES.includes(s.engine) || (before && s.engine === 'v3')) s.engine = DEFAULT_ENGINE;
+  s.engineGeneration = ENGINE_GENERATION;
   return s;
 }
 

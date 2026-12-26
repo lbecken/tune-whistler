@@ -115,6 +115,14 @@ export function ScoreView({ score, noteNames, selectedId, playingId, uncertain, 
     applyClass(elementsRef.current, 'tw-selected', selectedId !== null ? new Set([selectedId]) : new Set());
   }, [selectedId, abc, width]);
 
+  // Selected from outside the staff (stepping through the notes): scroll it above the tools.
+  useEffect(() => {
+    if (selectedId === null) return;
+    const el = elementsRef.current.get(selectedId)?.[0];
+    const r = el?.getBoundingClientRect();
+    if (r && (r.top < 70 || r.bottom > window.innerHeight - 280)) window.scrollBy({ top: r.top - window.innerHeight / 3, behavior: 'smooth' });
+  }, [selectedId]);
+
   useEffect(() => {
     applyClass(elementsRef.current, 'tw-playing', playingId !== null ? new Set([playingId]) : new Set());
     if (playingId !== null) {

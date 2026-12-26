@@ -35,6 +35,16 @@ export interface DetectedNote {
   confidence?: number;
   /** Optional: what that alternative is ('pitch', 'merge', 'split' or 'onset'; see segment.ts). */
   doubt?: 'pitch' | 'merge' | 'split' | 'onset';
+  /**
+   * Optional (the join step, src/dsp/join.ts, D22): 0 … 1, how likely this note only continues the
+   * one before it. Missing on the first note and after a longer gap.
+   */
+  samePrev?: number;
+  /**
+   * Optional (D22): this note was joined from several; if it is two notes after all, the second
+   * most likely starts `at` (s), and these are the two semitones.
+   */
+  cut?: { at: number; before: number; after: number };
 }
 
 export interface NoteDetectionOptions {
@@ -66,6 +76,11 @@ export interface NoteDetectionOptions {
    * turns ordinary fluctuations into "dips" (DECISIONS.md D17).
    */
   dipReference?: 'max' | 'median';
+  /**
+   * Engine v4 (D22): notes are joined where a new note is less likely than this (0 … 1). 0 keeps
+   * every note the search found; higher gives fewer notes. Set by the "fewer / more notes" slider.
+   */
+  joinBelow?: number;
 }
 
 export const DEFAULT_DETECTION: NoteDetectionOptions = {

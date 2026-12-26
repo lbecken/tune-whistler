@@ -72,7 +72,7 @@ describe('benchmark bundle', () => {
     expect(back.manifest.tune.analysis?.source).toBe('whistle');
     expect(back.manifest.tune.analysis?.routing?.reason).toMatch(/whistle-like/);
     expect(back.manifest.tune.detection.options).toEqual(tune.detection.options);
-    expect(back.manifest.settings.engine).toBe('v3');
+    expect(back.manifest.settings.engine).toBe('v4');
   });
 
   it('writes pretty-printed JSON', () => {

@@ -1,5 +1,5 @@
 // Take analysis with whistle/voice routing (DECISIONS.md D17): the analysis of the `v2` and `v3`
-// recognition engines (src/core/engine.ts; v3, the app's default, adds the onset strength);
+// recognition engines (src/core/engine.ts; v3, and v4 on top of it, adds the onset strength);
 // `classic` is analyzeBuffer (src/dsp/pitch.ts).
 //
 // 1. Zero-phase high-pass of the whole take (rumble, handling noise, DC). Neutral on the

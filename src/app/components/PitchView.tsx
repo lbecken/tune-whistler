@@ -1,6 +1,7 @@
 // Piano-roll style pitch display: the measured pitch contour plus the detected notes.
-// Used live while recording and as the "Pitch" view of a saved tune.
-import { useEffect, useRef, useState } from 'react';
+// Used live while recording and as the "Pitch" view of a saved tune, where the notes can be tapped
+// (to hear and select them) and dragged up or down to another pitch.
+import { type PointerEvent as ReactPointerEvent, useEffect, useMemo, useRef, useState } from 'react';
 import { type FrameTrack, frameTime, hzToMidi } from '../../dsp/pitch';
 import { type DetectedNote, detectNotes } from '../../dsp/notes';
 import { type NoteNaming, midiName } from '../../music/theory';
@@ -15,6 +16,11 @@ interface Palette {
   noteStroke: string;
   noteText: string;
   playhead: string;
+  select: string;
+  selectFill: string;
+  uncertain: string;
+  uncertainFill: string;
+  playing: string;
 }
 
 function palette(el: Element): Palette {
@@ -31,10 +37,23 @@ function palette(el: Element): Palette {
     noteStroke: v('--accent') || '#3c48c9',
     noteText: v('--fg') || '#111',
     playhead: v('--fg') || '#111',
+    select: v('--accent') || '#3c48c9',
+    selectFill: dark ? 'rgba(141,151,255,0.6)' : 'rgba(60,72,201,0.42)',
+    uncertain: v('--uncertain') || '#c26a00',
+    uncertainFill: dark ? 'rgba(241,161,13,0.3)' : 'rgba(194,106,0,0.2)',
+    playing: v('--playing') || '#e5484d',
   };
 }
 
 const BLACK = new Set([1, 3, 6, 8, 10]);
+
+/** What draw needs of a note. */
+interface DrawNote {
+  start: number;
+  end: number;
+  midi: number;
+  look?: 'selected' | 'playing' | 'uncertain';
+}
 
 interface DrawArgs {
   ctx: CanvasRenderingContext2D;
@@ -48,11 +67,12 @@ interface DrawArgs {
   track: FrameTrack | null;
   fromFrame: number;
   a4: number;
-  notes: DetectedNote[];
+  /** Semitones added to the measured pitch (a score is often written octaves lower). */
+  shift?: number;
+  notes: DrawNote[];
   naming: NoteNaming;
   playhead?: number;
   gutter: number;
-  highlight?: number; // index of note to emphasise
 }
 
 function draw(a: DrawArgs): void {
@@ -83,24 +103,24 @@ function draw(a: DrawArgs): void {
   // Detected notes.
   ctx.font = '600 11px -apple-system, system-ui, sans-serif';
   ctx.textBaseline = 'middle';
-  a.notes.forEach((n, i) => {
+  for (const n of a.notes) {
     const x0 = x(n.start);
     const x1 = x(n.end);
-    if (x1 < gutter || x0 > width) return;
+    if (x1 < gutter || x0 > width) continue;
     const yc = y(n.midi);
     const h = Math.max(6, rowH * 0.8);
-    ctx.fillStyle = pal.note;
-    ctx.strokeStyle = pal.noteStroke;
-    ctx.lineWidth = i === a.highlight ? 2.5 : 1.2;
+    ctx.fillStyle = n.look === 'selected' ? pal.selectFill : n.look === 'uncertain' ? pal.uncertainFill : pal.note;
+    ctx.strokeStyle = n.look === 'playing' ? pal.playing : n.look === 'uncertain' ? pal.uncertain : pal.noteStroke;
+    ctx.lineWidth = n.look === 'selected' || n.look === 'playing' ? 2.5 : 1.2;
     roundRect(ctx, Math.max(gutter, x0), yc - h / 2, Math.max(2, x1 - Math.max(gutter, x0)), h, Math.min(5, h / 2));
     ctx.fill();
     ctx.stroke();
     const label = midiName(n.midi, a.naming);
-    if (x1 - x0 > 30 && h >= 10) {
+    if ((x1 - x0 > 30 || n.look === 'selected') && h >= 10) {
       ctx.fillStyle = pal.noteText;
       ctx.fillText(label, Math.max(gutter, x0) + 4, yc - h / 2 - 7 < 0 ? yc + h / 2 + 7 : yc - h / 2 - 7);
     }
-  });
+  }
 
   // Pitch contour.
   const tr = a.track;
@@ -122,7 +142,7 @@ function draw(a: DrawArgs): void {
         drawing = false;
         continue;
       }
-      const m = hzToMidi(tr.f0[i], a.a4);
+      const m = hzToMidi(tr.f0[i], a.a4) + (a.shift ?? 0);
       const py = y(m);
       if (!drawing || Math.abs(m - prevM) > 3) ctx.moveTo(px, py);
       else ctx.lineTo(px, py);
@@ -262,32 +282,80 @@ export function LivePitch({
   return <canvas ref={canvasRef} aria-label="Live pitch display" role="img" />;
 }
 
-/** Whole-recording pitch roll with the detected notes; tap to play from a point. */
+/** A note of the score at the time it sounds in the recording. */
+export interface RollNote {
+  id: number;
+  midi: number;
+  start: number;
+  end: number;
+}
+
+const GUTTER = 34;
+/** A finger must move this far (px) before a tap becomes a drag. */
+const DRAG_FROM = 6;
+
+/**
+ * Whole-recording pitch roll with the score's notes over the measured pitch. Tap a note to hear
+ * and select it; drag the selected note (with a mouse: any note) up or down to change its pitch;
+ * tap beside the notes to hear the recording from there.
+ *
+ * Each note has a transparent button over the canvas: that gives keyboard and screen reader
+ * access, and lets the browser tell a vertical drag on the selected note (ours) from a scroll.
+ */
 export function PitchRoll({
   track,
   notes,
   a4,
+  shift,
   naming,
+  selectedId,
+  playingId,
+  uncertain,
   playheadRef,
+  onSelect,
+  onTranspose,
+  onPreview,
   onSeek,
 }: {
   track: FrameTrack | null;
-  notes: DetectedNote[];
+  notes: RollNote[];
   a4: number;
+  /** Semitones from the measured pitch to the written one, tuning included. */
+  shift: number;
   naming: NoteNaming;
+  selectedId: number | null;
+  playingId: number | null;
+  uncertain: Set<number>;
   /** Returns the current playback time in seconds, or null. */
   playheadRef: { current: () => number | null };
+  onSelect: (id: number) => void;
+  onTranspose: (id: number, semitones: number) => void;
+  onPreview: (midi: number) => void;
   onSeek?: (sec: number) => void;
 }) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [zoom, setZoom] = useState(90);
+  const [drag, setDrag] = useState<{ id: number; delta: number } | null>(null);
+  const press = useRef<{ id: number; y: number; delta: number; moved: boolean } | null>(null);
+  const dragged = useRef(false);
   const duration = track && track.length ? frameTime(track, track.length - 1) + 0.3 : Math.max(1, ...notes.map((n) => n.end + 0.3));
   const midis = notes.map((n) => n.midi);
   const lo = (midis.length ? Math.min(...midis) : 72) - 3;
   const hi = (midis.length ? Math.max(...midis) : 84) + 3;
-  const gutter = 34;
   const height = Math.max(220, Math.min(420, (hi - lo) * 16));
+  const rowH = height / (hi - lo);
+
+  const drawn = useMemo<DrawNote[]>(
+    () =>
+      notes.map((n) => ({
+        start: n.start,
+        end: n.end,
+        midi: n.midi + (drag?.id === n.id ? drag.delta : 0),
+        look: n.id === playingId ? 'playing' : n.id === selectedId || n.id === drag?.id ? 'selected' : uncertain.has(n.id) ? 'uncertain' : undefined,
+      })),
+    [notes, drag, playingId, selectedId, uncertain],
+  );
 
   useEffect(() => {
     const canvas = canvasRef.current!;
@@ -298,7 +366,7 @@ export function PitchRoll({
     let lastWidth = 0;
     const render = () => {
       raf = requestAnimationFrame(render);
-      const width = Math.max(wrap.clientWidth, gutter + duration * zoom);
+      const width = Math.max(wrap.clientWidth, GUTTER + duration * zoom);
       const head = playheadRef.current();
       if (head === lastHead && width === lastWidth) return;
       lastHead = head;
@@ -306,15 +374,58 @@ export function PitchRoll({
       canvas.style.width = `${width}px`;
       canvas.style.height = `${height}px`;
       const ctx = setupCanvas(canvas, width, height);
-      draw({ ctx, width, height, pal, t0: 0, pxPerSec: zoom, lo, hi, track, fromFrame: 0, a4, notes, naming, gutter, playhead: head ?? undefined });
+      draw({ ctx, width, height, pal, t0: 0, pxPerSec: zoom, lo, hi, track, fromFrame: 0, a4, shift, notes: drawn, naming, gutter: GUTTER, playhead: head ?? undefined });
       if (head !== null) {
-        const px = gutter + head * zoom;
+        const px = GUTTER + head * zoom;
         if (px > wrap.scrollLeft + wrap.clientWidth - 40 || px < wrap.scrollLeft) wrap.scrollLeft = px - 60;
       }
     };
     raf = requestAnimationFrame(render);
     return () => cancelAnimationFrame(raf);
-  }, [track, notes, a4, naming, zoom, duration, lo, hi, height, playheadRef]);
+  }, [track, drawn, a4, shift, naming, zoom, duration, lo, hi, height, playheadRef]);
+
+  // Bring the selected note into view (when stepping from note to note).
+  useEffect(() => {
+    const wrap = wrapRef.current!;
+    const n = notes.find((x) => x.id === selectedId);
+    if (!n) return;
+    const from = GUTTER + n.start * zoom;
+    const to = GUTTER + n.end * zoom;
+    if (from < wrap.scrollLeft + GUTTER || to > wrap.scrollLeft + wrap.clientWidth - 20) wrap.scrollTo({ left: Math.max(0, from - wrap.clientWidth / 3), behavior: 'smooth' });
+  }, [selectedId, zoom]);
+
+  const pointer = (n: RollNote) => ({
+    onPointerDown: (e: ReactPointerEvent<HTMLButtonElement>) => {
+      dragged.current = false;
+      if (e.button !== 0 || (n.id !== selectedId && e.pointerType !== 'mouse')) return;
+      press.current = { id: n.id, y: e.clientY, delta: 0, moved: false };
+      e.currentTarget.setPointerCapture(e.pointerId);
+    },
+    onPointerMove: (e: ReactPointerEvent<HTMLButtonElement>) => {
+      const p = press.current;
+      if (!p || p.id !== n.id) return;
+      const dy = e.clientY - p.y;
+      if (!p.moved && Math.abs(dy) < DRAG_FROM) return;
+      p.moved = dragged.current = true;
+      // Inside the picture; dragging again goes further.
+      const delta = Math.max(Math.ceil(lo + 1) - n.midi, Math.min(Math.floor(hi - 1) - n.midi, Math.round(-dy / rowH)));
+      if (delta === p.delta && drag) return;
+      if (delta !== p.delta) onPreview(n.midi + delta);
+      p.delta = delta;
+      setDrag({ id: n.id, delta });
+    },
+    onPointerUp: () => {
+      const p = press.current;
+      press.current = null;
+      setDrag(null);
+      if (p?.moved && p.delta !== 0) onTranspose(n.id, p.delta);
+    },
+    onPointerCancel: () => {
+      // The browser took the gesture over (a sideways scroll).
+      press.current = null;
+      setDrag(null);
+    },
+  });
 
   return (
     <>
@@ -324,21 +435,49 @@ export function PitchRoll({
         onClick={(e) => {
           if (!onSeek) return;
           const rect = canvasRef.current!.getBoundingClientRect();
-          const t = (e.clientX - rect.left - gutter) / zoom;
+          const t = (e.clientX - rect.left - GUTTER) / zoom;
           if (t >= 0) onSeek(t);
         }}
       >
-        <canvas ref={canvasRef} aria-label="Pitch of the recording with detected notes" role="img" />
+        <canvas ref={canvasRef} aria-label="Pitch of the recording with the notes of the score" role="img" />
+        {notes.map((n, i) => {
+          // As tall as a fingertip, and as wide as the neighbours leave room for.
+          const h = Math.max(36, rowH * 1.6);
+          const left = Math.min(6, i ? Math.max(0, ((n.start - notes[i - 1].end) * zoom) / 2) : 6);
+          const right = Math.min(6, i < notes.length - 1 ? Math.max(0, ((notes[i + 1].start - n.end) * zoom) / 2) : 6);
+          const midi = n.midi + (drag?.id === n.id ? drag.delta : 0);
+          return (
+            <button
+              key={n.id}
+              className={`roll-note${n.id === selectedId ? ' selected' : ''}`}
+              style={{ left: GUTTER + n.start * zoom - left, width: Math.max(4, (n.end - n.start) * zoom + left + right), top: height - (midi - lo) * rowH - h / 2, height: h }}
+              aria-label={`${midiName(midi, naming)}, note ${i + 1} of ${notes.length}${uncertain.has(n.id) ? ', to check' : ''}`}
+              aria-pressed={n.id === selectedId}
+              {...pointer(n)}
+              onClick={(e) => {
+                e.stopPropagation();
+                if (dragged.current) return;
+                onSelect(n.id);
+              }}
+            />
+          );
+        })}
       </div>
       <div className="legend">
         <span>
           <i style={{ background: 'var(--record)' }} />
-          Measured pitch
+          Whistled
         </span>
         <span>
           <i style={{ background: 'var(--accent)' }} />
-          Detected notes (as whistled)
+          Notes
         </span>
+        {uncertain.size > 0 && (
+          <span>
+            <i style={{ background: 'var(--uncertain)' }} />
+            To check
+          </span>
+        )}
         <span className="spacer" />
         <span className="row">
           <button className="chip" onClick={() => setZoom((z) => Math.max(30, z / 1.5))} aria-label="Zoom out">
@@ -349,6 +488,7 @@ export function PitchRoll({
           </button>
         </span>
       </div>
+      {notes.length > 0 && <p className="tiny muted">Tap a note to hear it, then drag it up or down to change its pitch.{onSeek && ' Tap beside the notes to hear your recording from there.'}</p>}
     </>
   );
 }

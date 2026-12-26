@@ -77,13 +77,14 @@ describe('engines', () => {
 
   it('describes the analysis for the tune sheet', () => {
     expect(describeAnalysis(undefined)).toBe('Classic');
-    expect(describeAnalysis({ engine: 'v3', source: 'whistle' })).toBe('New · detected as whistle');
-    expect(describeAnalysis({ engine: 'v3', source: 'voice' })).toBe('New · detected as voice (hum or song)');
-    expect(describeAnalysis({ engine: 'v2', source: 'whistle' })).toBe('New (earlier version) · detected as whistle');
+    expect(describeAnalysis({ engine: 'v4', source: 'whistle' })).toBe('New · detected as whistle');
+    expect(describeAnalysis({ engine: 'v4', source: 'voice' })).toBe('New · detected as voice (hum or song)');
+    expect(describeAnalysis({ engine: 'v3', source: 'whistle' })).toBe('Previous · detected as whistle');
+    expect(describeAnalysis({ engine: 'v2', source: 'whistle' })).toBe('Earlier version · detected as whistle');
     expect(describeAnalysis({ engine: 'classic', fallback: 'v2 analysis failed: x' })).toMatch(/^Classic \(/);
     expect(tuneEngine({})).toBe('classic');
     expect(tuneEngine({ analysis: { engine: 'v2' } })).toBe('v2');
-    expect(ENGINES).toEqual(['v3', 'classic']);
+    expect(ENGINES).toEqual(['v4', 'v3', 'classic']);
   });
 });
 
@@ -168,17 +169,23 @@ describe('benchmark pipelines', () => {
 });
 
 describe('settings', () => {
-  it('default to the new engine (v3), also for settings saved before it existed', () => {
-    expect(DEFAULT_SETTINGS.engine).toBe('v3');
+  it('default to the new engine (v4), also for settings saved before it existed', () => {
+    expect(DEFAULT_SETTINGS.engine).toBe('v4');
     const old = JSON.stringify({ ...DEFAULT_SETTINGS, engine: undefined, sensitivity: 0.7 });
     expect(mergeSettings(old)).toEqual({ ...DEFAULT_SETTINGS, sensitivity: 0.7 });
     expect(mergeSettings(JSON.stringify({ engine: 'classic' })).engine).toBe('classic');
     expect(mergeSettings(null)).toEqual(DEFAULT_SETTINGS);
   });
 
-  it('map the unreleased v2 (and anything unknown) to v3', () => {
-    expect(mergeSettings(JSON.stringify({ ...DEFAULT_SETTINGS, engine: 'v2', sensitivity: 0.3 }))).toEqual({ ...DEFAULT_SETTINGS, engine: 'v3', sensitivity: 0.3 });
-    expect(mergeSettings(JSON.stringify({ engine: 'v9' })).engine).toBe('v3');
+  it('move the old default (v3) to v4 once, and keep v3 when it was picked since', () => {
+    const { engineGeneration: _, ...before } = { ...DEFAULT_SETTINGS, engine: 'v3' as const };
+    expect(mergeSettings(JSON.stringify(before))).toEqual(DEFAULT_SETTINGS);
+    expect(mergeSettings(JSON.stringify({ ...DEFAULT_SETTINGS, engine: 'v3' })).engine).toBe('v3');
+  });
+
+  it('map the unreleased v2 (and anything unknown) to v4', () => {
+    expect(mergeSettings(JSON.stringify({ ...DEFAULT_SETTINGS, engine: 'v2', sensitivity: 0.3 }))).toEqual({ ...DEFAULT_SETTINGS, engine: 'v4', sensitivity: 0.3 });
+    expect(mergeSettings(JSON.stringify({ engine: 'v9' })).engine).toBe('v4');
   });
 });
 
@@ -260,7 +267,7 @@ describe('engine v3', () => {
     const again = redetect(tune, frameTrack(storedFrames(v2.frames)), { sensitivity: 0.4 });
     expect(again.detection.options).toEqual({ ...DEFAULT_DETECTION, sensitivity: 0.4, ...V2_OPTIONS });
     expect(again.detection.notes).toEqual(detectNotes(v2.frames, again.detection.options).notes);
-    expect(describeAnalysis(again.analysis)).toBe('New (earlier version) · detected as whistle');
+    expect(describeAnalysis(again.analysis)).toBe('Earlier version · detected as whistle');
   });
 
   it('the benchmark pipelines v3 and v3n are this engine with the metrical and the greedy rhythm stage', () => {
@@ -351,6 +358,6 @@ describe('engine v3', () => {
     expect(clip.manifest.tune.detection).toEqual(JSON.parse(JSON.stringify(tune.detection))); // JSON: -0 → 0
     expect(clip.manifest.tune.detection.notes[0].confidence).toBeTypeOf('number');
     expect(clip.manifest.tune.detection.notes[0].doubt).toBeTypeOf('string');
-    expect(clip.manifest.settings.engine).toBe('v3');
+    expect(clip.manifest.settings.engine).toBe('v4');
   });
 });

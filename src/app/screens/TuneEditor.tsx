@@ -5,6 +5,7 @@ import { goBack, navigate } from '../router';
 import { ScoreView } from '../components/ScoreView';
 import { NoteTools, type NoteAction } from '../components/NoteTools';
 import { PitchRoll } from '../components/PitchView';
+import { NoteAmount, redoNotes } from '../components/NoteAmount';
 import { ExportSheet, TuneSettingsSheet } from '../components/TuneSheets';
 import { Sheet } from '../components/Sheet';
 import { toast } from '../components/Toast';
@@ -12,15 +13,20 @@ import { AudioLockedError, player } from '../../audio/player';
 import { decodeWav } from '../../audio/wav';
 import { deleteTune, getAudio } from '../../core/db';
 import { frameTrack } from '../../core/tune';
+import { type Check, applyCheck, splitPoint, tuneChecks, writtenShift } from '../../core/checks';
+import { DEFAULT_ENGINE, sharesFrames, tuneEngine } from '../../core/engine';
+import { DEFAULT_JOIN_BELOW } from '../../dsp/join';
 import { updateSettings, useSettings } from '../../core/settings';
 import type { FrameTrack } from '../../dsp/pitch';
 import {
   deleteNote,
   displayTempo,
+  markChecked,
   meterLabel,
   mergeWithPrevious,
   nudgeStart,
   resizeNote,
+  soundingNotes,
   splitNote,
   transposeNote,
 } from '../../music/score';
@@ -45,6 +51,8 @@ export function TuneEditor({ id }: { id: string }) {
   const settings = useSettings();
   const [tab, setTab] = useState<'score' | 'pitch'>('score');
   const [selected, setSelected] = useState<number | null>(null);
+  /** Going through the marked notes: a fix or "Keep" moves on to the next one. */
+  const [reviewing, setReviewing] = useState(false);
   const [playingId, setPlayingId] = useState<number | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [source, setSource] = useState<'piano' | 'original'>('piano');
@@ -92,7 +100,16 @@ export function TuneEditor({ id }: { id: string }) {
   const selNote = selIndex >= 0 ? notes[selIndex] : null;
   const grid = tune?.rhythm.grid ?? 3;
 
-  const uncertain = useMemo(() => new Set(notes.filter((n) => n.src && Math.abs(n.src.cents) >= 35).map((n) => n.id)), [notes]);
+  // Notes detected again (or undone): the old selection means nothing.
+  useEffect(() => {
+    setSelected(null);
+    setReviewing(false);
+  }, [tune?.detection]);
+
+  const checks = useMemo(() => (tune ? tuneChecks(tune) : new Map<number, Check>()), [tune]);
+  const uncertain = useMemo(() => new Set(checks.keys()), [checks]);
+  const roll = useMemo(() => (score ? soundingNotes(score) : []), [score]);
+  const shift = useMemo(() => (tune ? writtenShift(tune) - tune.detection.tuningCents / 100 : 0), [tune]);
 
   const loadAudio = useCallback(async () => {
     if (audioRef.current) return audioRef.current;
@@ -108,7 +125,7 @@ export function TuneEditor({ id }: { id: string }) {
   }, []);
 
   const play = useCallback(
-    async (opts: { fromSec?: number } = {}) => {
+    async (opts: { fromSec?: number; toSec?: number } = {}) => {
       if (!tune) return;
       if (player.playing) {
         stop();
@@ -126,7 +143,8 @@ export function TuneEditor({ id }: { id: string }) {
           const from = opts.fromSec ?? (selNote?.src ? selNote.src.start : 0);
           await player.playOriginal(audio.samples, audio.sampleRate, {
             fromSec: Math.max(0, from - 0.05),
-            notes: tune.score.notes.filter((n) => n.src).map((n) => ({ id: n.id, start: n.src!.start, end: n.src!.end })),
+            toSec: opts.toSec,
+            notes: soundingNotes(tune.score),
             onNote: setPlayingId,
             onEnd: () => setPlayingId(null),
           });
@@ -148,10 +166,42 @@ export function TuneEditor({ id }: { id: string }) {
     [tune, source, selNote, settings.playbackSpeed, settings.playMetronome, loop, loadAudio, stop],
   );
 
+  const transposeTo = useCallback(
+    (nid: number, d: number) => editor.edit((s) => transposeNote(s, nid, d)),
+    [editor],
+  );
+  const preview = useCallback((midi: number) => {
+    if (!player.playing) player.previewNote(Math.max(21, Math.min(108, midi)), 0.35).catch(() => {});
+  }, []);
+  const select = useCallback(
+    (nid: number | null) => {
+      setSelected(nid);
+      setReviewing(false);
+      const n = notes.find((x) => x.id === nid);
+      if (n) preview(n.midi);
+    },
+    [notes, preview],
+  );
+  /** To the next marked note after `after` (or the first one); ends the review when none is left. */
+  const nextCheck = useCallback(
+    (after: number | null) => {
+      const ids = [...checks.keys()];
+      const at = after === null ? -1 : ids.indexOf(after);
+      const next = ids[at + 1] ?? ids.find((x) => x !== after);
+      setReviewing(next !== undefined);
+      setSelected(next ?? null);
+      const n = notes.find((x) => x.id === next);
+      if (n) preview(n.midi);
+      else toast('All notes checked.');
+    },
+    [checks, notes, preview],
+  );
+
   const act = useCallback(
     (a: NoteAction) => {
       if (!selNote || !score) return;
       const idn = selNote.id;
+      const check = checks.get(idn);
       switch (a) {
         case 'down':
         case 'up':
@@ -175,7 +225,8 @@ export function TuneEditor({ id }: { id: string }) {
           editor.edit((s) => resizeNote(s, idn, grid, grid));
           break;
         case 'split':
-          editor.edit((s) => splitNote(s, idn, grid));
+          // A note that was joined from two is cut where it was joined.
+          editor.edit((s) => splitNote(s, idn, grid, tune && splitPoint(tune, selNote)));
           break;
         case 'merge': {
           const prev = notes[selIndex - 1];
@@ -198,12 +249,32 @@ export function TuneEditor({ id }: { id: string }) {
         case 'preview':
           player.previewNote(selNote.midi).catch(() => toast('Tap again to hear the note.'));
           break;
+        case 'listen': {
+          if (!selNote.src) break;
+          player.stop();
+          // For a suspected double, both notes.
+          const from = (check?.kind === 'double' && notes[selIndex - 1]?.src) || selNote.src;
+          void play({ fromSec: from.start, toSec: selNote.src.end + 0.05 });
+          break;
+        }
+        case 'fix':
+          if (!check) break;
+          editor.edit((s) => applyCheck(s, idn, check, grid));
+          if (reviewing) nextCheck(idn);
+          else if (check.kind === 'double') setSelected(notes[selIndex - 1]?.id ?? null);
+          else if (check.kind === 'noise') setSelected(null);
+          break;
+        case 'keep':
+          editor.edit((s) => markChecked(s, idn));
+          if (reviewing) nextCheck(idn);
+          break;
         case 'close':
           setSelected(null);
+          setReviewing(false);
           break;
       }
     },
-    [selNote, score, editor, grid, notes, selIndex],
+    [selNote, score, editor, grid, notes, selIndex, tune, checks, reviewing, nextCheck, play],
   );
 
   // Keyboard shortcuts on computers.
@@ -306,7 +377,7 @@ export function TuneEditor({ id }: { id: string }) {
         </button>
       </header>
 
-      <main className="page">
+      <main className={`page${selNote ? ' tools-open' : ''}`}>
         <div className="info-row">
           <button className="chip" onClick={() => setSheet('tune')}>
             {keyName(score.key, settings.naming)}
@@ -325,6 +396,15 @@ export function TuneEditor({ id }: { id: string }) {
             {score.notes.length} notes
           </button>
         </div>
+
+        {tuneEngine(tune) !== DEFAULT_ENGINE && sharesFrames(tuneEngine(tune), DEFAULT_ENGINE) && settings.engine === DEFAULT_ENGINE && !tune.edited && (
+          <div className="banner info row no-print">
+            <span>This tune was made by the previous version, which often cut one note in two.</span>
+            <button className="btn small primary" onClick={() => void redoNotes(editor, DEFAULT_JOIN_BELOW).then((done) => done && toast('Notes updated. Undo brings the old ones back.'))}>
+              Update
+            </button>
+          </div>
+        )}
 
         <div className="tabs no-print">
           <div className="segmented" role="tablist">
@@ -346,15 +426,11 @@ export function TuneEditor({ id }: { id: string }) {
               selectedId={selected}
               playingId={playingId}
               uncertain={uncertain}
-              onSelect={(nid) => {
-                setSelected(nid);
-                const n = notes.find((x) => x.id === nid);
-                if (n && !player.playing) player.previewNote(n.midi, 0.35).catch(() => {});
-              }}
+              onSelect={select}
             />
             {score.notes.length > 0 && (
               <p className="tiny muted no-print">
-                Tap a note to fix it.{uncertain.size > 0 && ' Orange notes were between two pitches; check them.'}
+                Tap a note to fix it.{uncertain.size > 0 && ' Orange notes may be wrong.'}
               </p>
             )}
             {score.notes.length === 0 && (
@@ -368,20 +444,40 @@ export function TuneEditor({ id }: { id: string }) {
             )}
           </>
         ) : (
-          <PitchRoll
-            track={frames}
-            notes={tune.detection.notes}
-            a4={tune.detection.options.a4}
-            naming={settings.naming}
-            playheadRef={playheadRef}
-            onSeek={hasAudio ? (sec) => void (player.stop(), play({ fromSec: sec })) : undefined}
-          />
+          <>
+            <PitchRoll
+              track={frames}
+              notes={roll}
+              a4={tune.detection.options.a4}
+              shift={shift}
+              naming={settings.naming}
+              selectedId={selected}
+              playingId={playingId}
+              uncertain={uncertain}
+              playheadRef={playheadRef}
+              onSelect={select}
+              onTranspose={transposeTo}
+              onPreview={preview}
+              onSeek={hasAudio ? (sec) => void (player.stop(), play({ fromSec: sec })) : undefined}
+            />
+            {sharesFrames(tuneEngine(tune), DEFAULT_ENGINE) && <NoteAmount editor={editor} />}
+          </>
         )}
       </main>
 
       <div className="bottom-dock no-print">
         <div className="dock-inner">
-          {selNote && tab === 'score' && (
+          {!selNote && checks.size > 0 && !isPlaying && (
+            <div className="check-strip">
+              <span className="text">
+                {checks.size} {checks.size === 1 ? 'note' : 'notes'} to check
+              </span>
+              <button className="btn small primary" onClick={() => nextCheck(null)}>
+                Check
+              </button>
+            </div>
+          )}
+          {selNote && (
             <NoteTools
               note={selNote}
               score={score}
@@ -389,6 +485,8 @@ export function TuneEditor({ id }: { id: string }) {
               grid={grid}
               isFirst={selIndex === 0}
               isLast={selIndex === notes.length - 1}
+              check={checks.get(selNote.id)}
+              canListen={hasAudio && !!selNote.src}
               onAction={act}
             />
           )}

@@ -2,14 +2,16 @@
 //
 // Serves dist/ with `vite preview`, opens it in headless Chromium at iPhone 11 size, feeds
 // fixtures/whistle.wav in as the microphone, records, and checks the transcription (with the
-// default engine, v3, in the analysis worker), editing, playback, export and offline support
+// default engine, v4, in the analysis worker), editing, the correction flow (notes to check, dragging
+// a note, fewer/more notes, updating an older tune), playback, export and offline support
 // (including an import analysed offline). Screenshots go to test-results/.
 //
 //   node scripts/smoke.mjs [--shots] [--dark]
 import { spawn } from 'node:child_process';
-import { mkdirSync, readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { resolve } from 'node:path';
+import { SLIDING_TAKE, encodeWav, synthCurves } from './whistle-synth.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const root = resolve(import.meta.dirname, '..');
@@ -203,6 +205,84 @@ try {
   await page.click('button[aria-label="Settings"]');
   await page.waitForSelector('text=Sheet music');
   if (shots) await shot('11-settings');
+
+  // The correction flow, on a take with sliding notes (six whistled notes).
+  const sliding = resolve(out, 'sliding.wav');
+  writeFileSync(sliding, encodeWav(synthCurves(SLIDING_TAKE, 48000), 48000));
+  page.on('dialog', (d) => void d.accept());
+  const noteChip = () => page.$$eval('.info-row .chip', (els) => els.map((e) => e.textContent.trim()).find((c) => c.endsWith('notes')));
+  const waitNotes = (n) => page.waitForFunction((x) => [...document.querySelectorAll('.info-row .chip')].some((e) => e.textContent.trim() === x), `${n} notes`, { timeout: 5000 });
+  const importTake = async () => {
+    await page.goto(base);
+    await page.waitForSelector('button[aria-label="Record a new tune"]');
+    await page.setInputFiles('input[type=file]', sliding);
+    await page.waitForURL(/#\/tune\//, { timeout: 20000 });
+    await page.waitForSelector('.score-host svg', { timeout: 10000 });
+  };
+  await importTake();
+  check((await noteChip()) === '6 notes', `sliding notes stay whole (${await noteChip()})`);
+  const strip = () => page.$eval('.check-strip .text', (e) => e.textContent.trim());
+  check((await strip()) === '2 notes to check', `doubtful notes are counted (${await strip()})`);
+  await page.click('.check-strip button:has-text("Check")');
+  check((await strip()) === 'Two notes, F5 and E5?', `the first check offers a split (${await strip()})`);
+  if (shots) await page.waitForTimeout(400).then(() => shot('12-check'));
+  await page.click('.check-strip button:has-text("Split")');
+  await waitNotes(7);
+  check(/^Between D5 and /.test(await strip()), `the fix moves on to the next note (${await strip()})`);
+  await page.click('.check-strip button:has-text("Keep")');
+  await page.waitForSelector('.toast:has-text("All notes checked.")');
+  check((await page.locator('.check-strip').count()) === 0, 'nothing left to check');
+
+  // Pitch view: tap a note, then drag it up two semitones with a finger.
+  await page.click('role=tab[name="Pitch"]');
+  const first = page.locator('.roll-note').first();
+  check(/^C5, note 1 of 7/.test(await first.getAttribute('aria-label')), 'the pitch view shows the score’s notes');
+  await first.tap();
+  await page.waitForSelector('.roll-note.selected');
+  const cdp = await context.newCDPSession(page);
+  const drag = async (dx, dy) => {
+    const b = await first.boundingBox();
+    const [x, y] = [b.x + b.width / 2, b.y + b.height / 2];
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+    for (let i = 1; i <= 10; i++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: x + (dx * i) / 10, y: y + (dy * i) / 10 }] });
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+    await page.waitForTimeout(100);
+  };
+  const semitone = await page.$eval('.pitch-view canvas', (c) => c.getBoundingClientRect().height / (77 - 72 + 6));
+  await drag(0, -2 * semitone);
+  check(/^D5, /.test(await first.getAttribute('aria-label')), `dragging a note changes its pitch (${await first.getAttribute('aria-label')})`);
+  if (shots) await shot('13-pitch-edit');
+  await drag(-60, 0);
+  check(/^D5, /.test(await first.getAttribute('aria-label')), 'a sideways swipe on it does not');
+  await page.click('button[aria-label="Undo"]');
+  check(/^C5, /.test(await first.getAttribute('aria-label')), 'undo puts it back');
+  await page.click('button[aria-label="Done editing"]');
+
+  // Fewer / more notes: all the way to the right is the note search alone. One undo step.
+  const slider = page.locator('input[aria-label="Fewer or more notes"]');
+  await slider.focus();
+  await page.keyboard.press('End');
+  await waitNotes(8);
+  check(true, 'the slider finds more notes without recording again');
+  await page.click('button[aria-label="Undo"]');
+  await waitNotes(7);
+  check(true, 'undo brings the edited notes back');
+
+  // A tune made by the previous engine is updated from its stored pitch track.
+  const pickEngine = async (label) => {
+    await page.goto(`${base}#/settings`);
+    await page.click(`[role="radiogroup"][aria-label="Recognition engine"] button:has-text("${label}")`);
+  };
+  await pickEngine('Previous');
+  await importTake();
+  check((await noteChip()) === '8 notes', `the previous engine is still there (${await noteChip()})`);
+  check((await page.locator('.banner button:has-text("Update")').count()) === 0, 'no update offer while it is the chosen engine');
+  const oldTune = page.url();
+  await pickEngine('New');
+  await page.goto(oldTune);
+  await page.click('.banner button:has-text("Update")');
+  await waitNotes(6);
+  check((await page.locator('.banner button:has-text("Update")').count()) === 0, 'an older tune is updated in one tap');
 
   // An interruption (app sent to the background, screen locked) stops and keeps the recording.
   await page.goto(`${base}#/record`);

@@ -11,6 +11,7 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "bench": "vitest run --config vitest.bench.config.ts",
+    "bench:whistles": "vitest run --config vitest.bench.config.ts bench/whistles.bench.ts",
     "bench:update": "BENCH_UPDATE=1 vitest run --config vitest.bench.config.ts",
     "fixture": "node scripts/make-whistle.mjs",
     "smoke": "node scripts/smoke.mjs",

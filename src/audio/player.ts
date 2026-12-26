@@ -64,6 +64,8 @@ export interface ScorePlayOptions {
 
 export interface OriginalPlayOptions {
   fromSec?: number;
+  /** Stop here instead of at the end. */
+  toSec?: number;
   notes?: Array<{ id: number; start: number; end: number }>;
   onNote?: (id: number | null) => void;
   onEnd?: () => void;
@@ -229,7 +231,7 @@ class PianoPlayer {
     const transport = Tone.getTransport();
     const draw = Tone.getDraw();
     const from = Math.max(0, Math.min(o.fromSec ?? 0, buffer.duration));
-    const total = buffer.duration - from;
+    const total = Math.max(0.05, Math.min(o.toSec ?? buffer.duration, buffer.duration) - from);
     player.sync().start(0, from);
     for (const n of o.notes ?? []) {
       if (n.end <= from) continue;

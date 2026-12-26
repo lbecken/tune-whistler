@@ -126,14 +126,24 @@ function oraclePipeline(name: string, rhythmModel: RhythmModel, description: str
 }
 
 /**
- * The app's default engine since D18 (`v3`): v2's analysis plus onset strength from the audio,
+ * The app's default engine since D22 (`v4`): v3 with the join step, which removes boundaries that
+ * are probably not a new note.
+ */
+const v4 = enginePipeline(
+  'v4',
+  'v4',
+  'v3 + the join step (joinSplitNotes) between segmentNotes and the metrical rhythm stage, as in the app',
+);
+
+/**
+ * The app's default engine from D18 to D22 (`v3`): v2's analysis plus onset strength from the audio,
  * then the note segmentation as one global search (src/dsp/segment.ts) instead of detectNotes,
  * with the clip's user-level options only.
  */
 const v3 = enginePipeline(
   'v3',
   'v3',
-  'v2 analysis + onset strength → global note segmentation (segmentNotes) → metrical rhythm stage (D19), as in the app',
+  'v2 analysis + onset strength → global note segmentation (segmentNotes) → metrical rhythm stage (D19)',
 );
 
 /** v3's notes with the greedy rhythm stage (D5), as engine v3 was before D19. */
@@ -145,6 +155,7 @@ export const PIPELINES: Record<string, Pipeline> = {
   v2m,
   v3n,
   v3,
+  v4,
   'greedy-oracle': oraclePipeline(
     'greedy-oracle',
     'greedy',

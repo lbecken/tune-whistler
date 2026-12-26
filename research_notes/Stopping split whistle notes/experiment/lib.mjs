@@ -6,7 +6,7 @@ const EX=new Set(['s02','s24','s36','s27','s20']);
 export function real(){const o=[]; for(const f of fs.readdirSync(Z+'/fr').sort()){const k=f.replace('.json',''); const q=truth[k]; const t=load(path.join(Z,'fr',f)); const s=t.f.split('__')[1].slice(-3); if(EX.has(s)||!q||q.some(x=>!(x>300))) continue; t.subj=s; t.key=k; t.q=q.map(x=>69+12*Math.log2(x/440)); t.set=(+s.slice(1))%2?'dev':'test';
   // whistling already under way at the cut: not a complete response
   let loud=-200; for(let i=0;i<8;i++) loud=Math.max(loud,t.db[i]); if(loud>-45) {t.set='cut';continue;} o.push(t);} return o;}
-export const synth=()=>fs.readdirSync(Z+'/sy').map(f=>load(path.join(Z,'sy',f)));
+export const synth=(dir='/sy')=>fs.readdirSync(Z+dir).map(f=>load(path.join(Z+dir,f)));
 export function align(q,n){const T=q.length,D=n.length,gap=1.5; const dp=[...Array(T+1)].map(()=>Array(D+1).fill(1e9)),bt=[...Array(T+1)].map(()=>Array(D+1)); dp[0][0]=0;
  for(let i=0;i<=T;i++)for(let j=0;j<=D;j++){const d=dp[i][j]; if(i<T&&j<D){const v=d+Math.min(3,Math.abs(q[i]-n[j].pitch))-0.3*Math.min(1,(n[j].end-n[j].start)/0.4); if(v<dp[i+1][j+1]){dp[i+1][j+1]=v;bt[i+1][j+1]=[i,j,'m'];}} if(j<D&&d+gap<dp[i][j+1]){dp[i][j+1]=d+gap;bt[i][j+1]=[i,j,'x'];} if(i<T&&d+gap<dp[i+1][j]){dp[i+1][j]=d+gap;bt[i+1][j]=[i,j,'d'];}}
  let i=T,j=D;const ops=[];while(i||j){const [a,b,o]=bt[i][j];ops.push([o,a,b]);i=a;j=b;}return ops.reverse();}

@@ -2,6 +2,7 @@
 import {
   ArrowLeftToLine,
   ArrowRightToLine,
+  AudioLines,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
@@ -20,6 +21,7 @@ import type { ReactNode } from 'react';
 import { type Score, type ScoreNote, barTicks } from '../../music/score';
 import { isWritable } from '../../music/engrave';
 import { type NoteNaming, noteName, spell } from '../../music/theory';
+import type { Check } from '../../core/checks';
 
 const NAMES: Record<number, string> = {
   3: 'sixteenth',
@@ -59,7 +61,26 @@ export type NoteAction =
   | 'prev'
   | 'next'
   | 'preview'
+  | 'listen'
+  | 'fix'
+  | 'keep'
   | 'close';
+
+/** What a check says and what its button does. */
+function checkText(check: Check, name: (delta: number) => string): { text: string; fix: string } {
+  switch (check.kind) {
+    case 'double':
+      return { text: 'Same note as the one before?', fix: 'Join' };
+    case 'joined': {
+      const [a, b] = [name(check.point.before), name(check.point.after)];
+      return { text: a === b ? `Two ${a} notes?` : `Two notes, ${a} and ${b}?`, fix: 'Split' };
+    }
+    case 'noise':
+      return { text: 'Maybe not a note', fix: 'Delete' };
+    case 'pitch':
+      return { text: `Between ${name(0)} and ${name(check.delta)}`, fix: `Make it ${name(check.delta)}` };
+  }
+}
 
 export function NoteTools({
   note,
@@ -68,6 +89,8 @@ export function NoteTools({
   grid,
   isFirst,
   isLast,
+  check,
+  canListen,
   onAction,
 }: {
   note: ScoreNote;
@@ -76,9 +99,15 @@ export function NoteTools({
   grid: number;
   isFirst: boolean;
   isLast: boolean;
+  /** Why this note is marked, if it is. */
+  check?: Check;
+  /** The recording of this note can be played. */
+  canListen: boolean;
   onAction: (a: NoteAction) => void;
 }) {
-  const name = noteName(spell(note.midi, score.key.fifths, score.key.mode), naming);
+  const nameOf = (delta: number) => noteName(spell(note.midi + delta, score.key.fifths, score.key.mode), naming);
+  const name = nameOf(0);
+  const hint = check && checkText(check, nameOf);
   const Tool = ({ action, label, children, disabled, danger }: { action: NoteAction; label: string; children: ReactNode; disabled?: boolean; danger?: boolean }) => (
     <button className={`tool${danger ? ' danger' : ''}`} onClick={() => onAction(action)} disabled={disabled} aria-label={label} title={label}>
       {children}
@@ -87,6 +116,17 @@ export function NoteTools({
   );
   return (
     <div className="note-tools" role="toolbar" aria-label={`Edit note ${name}`}>
+      {hint && (
+        <div className="check-strip">
+          <span className="text">{hint.text}</span>
+          <button className="btn small primary" onClick={() => onAction('fix')}>
+            {hint.fix}
+          </button>
+          <button className="btn small" onClick={() => onAction('keep')}>
+            Keep
+          </button>
+        </div>
+      )}
       <div className="label">
         <button className="icon-btn" onClick={() => onAction('prev')} disabled={isFirst} aria-label="Previous note">
           <ChevronLeft size={20} />
@@ -94,9 +134,13 @@ export function NoteTools({
         <b>{name}</b>
         <span className="muted">
           {durationName(note.dur)} · bar {measureNumber(score, note.start)}
-          {note.src && Math.abs(note.src.cents) >= 35 ? ` · ${note.src.cents > 0 ? '+' : ''}${note.src.cents}¢, check pitch` : ''}
         </span>
         <span className="spacer" />
+        {canListen && (
+          <button className="icon-btn" onClick={() => onAction('listen')} aria-label="Hear it as you whistled it">
+            <AudioLines size={19} />
+          </button>
+        )}
         <button className="icon-btn" onClick={() => onAction('preview')} aria-label="Hear this note">
           <Volume2 size={19} />
         </button>

@@ -25,7 +25,7 @@ const KEY_OPTIONS: Key[] = (['major', 'minor'] as const).flatMap((mode) =>
   Array.from({ length: 12 }, (_, i) => ({ fifths: i - 5, mode })),
 );
 
-function confirmDiscard(tune: TuneRecord): boolean {
+export function confirmDiscard(tune: TuneRecord): boolean {
   return !tune.edited || window.confirm('This re-creates the score from the recording and replaces your edits (you can undo). Continue?');
 }
 
@@ -39,9 +39,9 @@ export function TuneSettingsSheet({ editor, onClose }: { editor: TuneEditor; onC
   const keyValue = `${score.key.fifths}:${score.key.mode}`;
   const grid = tune.rhythm.grid;
 
-  // Re-analysis: the other engine than the one that made the current notes, by default (a tune
-  // made with the earlier new engine, v2, offers Classic too; New is always the current one).
-  const otherEngine = (e: Engine): Engine => (e === 'classic' ? DEFAULT_ENGINE : 'classic');
+  // Re-analysis: the current engine is preselected for a tune made with any other one, and
+  // Classic, to compare, for a tune that already has it.
+  const otherEngine = (e: Engine): Engine => (e === DEFAULT_ENGINE ? 'classic' : DEFAULT_ENGINE);
   const [engine, setEngine] = useState<Engine>(otherEngine(tuneEngine(tune)));
   const [progress, setProgress] = useState<number | null>(null);
   const [hasAudio, setHasAudio] = useState<boolean | null>(null);

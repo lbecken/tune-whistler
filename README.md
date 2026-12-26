@@ -20,13 +20,16 @@ anything you want to keep long term.
   and shown as "tuning +25¢".
 - **Read and fix** the score: tap a note to move it up/down, change its length (later notes move
   along), move its start, split it, join it to the previous note, or delete it. Undo/redo.
-  Notes that sat between two pitches are shown in orange so you know where to look.
+  Doubtful notes are orange; **Check** goes through them one by one with a one-tap fix: *Join*
+  (same note as the one before), *Split*, *Delete* or the neighbouring pitch, or *Keep*.
+- **Pitch view:** the notes over the pitch you whistled. Tap a note to hear it on the piano, drag
+  it up or down to change it. The **fewer / more notes** slider redoes the notes without
+  recording again.
 - **Tune settings:** key, transpose, time signature, tempo, half/double note values, move the
   barlines, re-detect rhythm (8th or 16th grid) or notes (sensitivity), or re-analyse the
-  recording with the other recognition engine to compare.
+  recording with another recognition engine to compare.
 - **Play** on a sampled grand piano at 0.5×–1.25× speed, with loop and metronome, from the
-  selected note; or play your original recording with the notes highlighted. The **Pitch** view
-  shows the measured pitch curve against the detected notes.
+  selected note; or play your original recording with the notes highlighted.
 - **Export:** MIDI (GarageBand, Logic, any DAW), MusicXML (MuseScore, Sibelius, Finale, Dorico),
   ABC, the original WAV, or print/save as PDF. **Import** a voice memo or any audio file.
 - Optional note names under the staff (C D E or Do Re Mi), light and dark mode.
@@ -36,8 +39,10 @@ anything you want to keep long term.
 - Hold the phone 20–40 cm from your mouth, in a quiet room.
 - Start repeated notes with a light "tu" so they don't merge into one long note.
 - If notes are missed, raise **Sensitivity** (Settings, or Tune → Detect notes again).
-- Settings → **Recognition engine**: *New* (default) handles repeated notes, background noise and
-  fast tunes better; *Classic* is the original method. Tune → Re-analyse tries the other one.
+- One whistled note became two? Pitch view → slide towards **Fewer**. Notes missing? **More**.
+- Settings → **Recognition engine**: *New* (default) keeps one whistled note as one note;
+  *Previous* is the version before it, *Classic* the original method. Tunes made with *Previous*
+  offer an **Update** button; Tune → Re-analyse tries any of them.
 - If the rhythm reads twice too fast or slow, use Tune → Note values → Halve/Double.
 - Humming and singing work too; whistling is the most accurate.
 
@@ -47,7 +52,8 @@ Pitch detection is classic signal processing (the McLeod Pitch Method), which is
 whistling (an almost pure tone up to ~4 kHz) and costs well under 1% CPU on an iPhone 11. Neural
 pitch trackers such as CREPE stop at 1975 Hz and would add megabytes of model for no gain; language
 models do not do pitch at all. Notes are found by one search over the whole take (repeated notes,
-vibrato, glides, tuning drift); rhythm comes from one joint search over tempo and position in the
+vibrato, glides, tuning drift); a small trained model (11 kB) then joins notes that a slide or a
+wobble cut in two; rhythm comes from one joint search over tempo and position in the
 bar that writes what was performed when the timing is clear and follows natural speeding up and
 slowing down (the Classic engine keeps the earlier tempo search). The analysis of a recording runs in a background thread (a Web Worker), so the
 app stays responsive. The full reasoning, alternatives and measurements are in **[DECISIONS.md](DECISIONS.md)**.
@@ -64,7 +70,7 @@ app stays responsive. The full reasoning, alternatives and measurements are in *
 ## Project layout
 
 ```
-src/dsp/        pitch tracking (pitch.ts, analyze.ts), onset strength, note detection (segment.ts, notes.ts)
+src/dsp/        pitch tracking (pitch.ts, analyze.ts), onset strength, note detection (segment.ts, join.ts, notes.ts)
 src/music/      score model and edits, quantization, key/spelling, engraving, ABC/MusicXML/MIDI
 src/audio/      microphone recorder, iOS audio session, piano player, WAV
 src/core/       tune records, recognition engines, IndexedDB storage, settings
